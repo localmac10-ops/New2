@@ -1,0 +1,68 @@
+package com.recipeatlas.ui.screens
+
+import androidx.compose.foundation.layout.RowScope
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.State
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
+import com.recipeatlas.AppContainer
+import com.recipeatlas.R
+import com.recipeatlas.container
+import com.recipeatlas.data.Catalog
+import com.recipeatlas.domain.Diet
+import com.recipeatlas.domain.RecipeSummary
+import java.time.LocalDate
+import java.time.MonthDay
+
+@Composable
+fun rememberContainer(): AppContainer {
+    val ctx = LocalContext.current
+    return remember(ctx) { ctx.container }
+}
+
+@Composable
+fun catalogState(): State<Catalog?> = rememberContainer().content.catalog.collectAsState()
+
+@Composable
+fun favoritesState(): State<List<String>> = rememberContainer().user.favorites.collectAsState(initial = emptyList())
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun BackTopBar(title: String, onBack: () -> Unit, actions: @Composable RowScope.() -> Unit = {}) {
+    TopAppBar(
+        title = { Text(title, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+        navigationIcon = {
+            IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.back)) }
+        },
+        actions = actions,
+    )
+}
+
+fun List<RecipeSummary>.forDiet(diets: Set<Diet>) = if (diets.isEmpty()) this else filter { Diet.matches(it.dietMask, diets) }
+
+/** True when [today] falls inside an MM-DD window (inclusive), which may wrap the year end. */
+fun inWindow(from: String?, to: String?, today: LocalDate = LocalDate.now()): Boolean {
+    if (from == null || to == null) return false
+    val f = runCatching { MonthDay.parse("--$from") }.getOrNull() ?: return false
+    val t = runCatching { MonthDay.parse("--$to") }.getOrNull() ?: return false
+    val d = MonthDay.from(today)
+    return if (!f.isAfter(t)) !d.isBefore(f) && !d.isAfter(t) else !d.isBefore(f) || !d.isAfter(t)
+}
+
+/** Seasons that make sense for the current month (northern-hemisphere default plus Indian seasons). */
+fun currentSeasons(today: LocalDate = LocalDate.now()): Set<String> = when (today.monthValue) {
+    12, 1, 2 -> setOf("winter")
+    3, 4, 5 -> setOf("spring", "summer")
+    6, 7, 8 -> setOf("summer", "monsoon")
+    else -> setOf("autumn", "monsoon")
+}

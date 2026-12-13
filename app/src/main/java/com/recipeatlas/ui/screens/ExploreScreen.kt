@@ -1,0 +1,229 @@
+package com.recipeatlas.ui.screens
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Tune
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.recipeatlas.R
+import com.recipeatlas.data.Catalog
+import com.recipeatlas.data.prefs.AppSettings
+import com.recipeatlas.domain.RecipeSearch
+import com.recipeatlas.domain.RecipeSummary
+import com.recipeatlas.ui.Nav
+import com.recipeatlas.ui.SearchRoute
+import com.recipeatlas.ui.common.EmptyState
+import com.recipeatlas.ui.common.RecipeCarousel
+import com.recipeatlas.ui.common.SectionHeader
+import com.recipeatlas.ui.common.SummaryArt
+import com.recipeatlas.ui.common.dietLabel
+import com.recipeatlas.ui.common.flagEmoji
+import java.time.LocalDate
+
+private val RegionOrder = listOf("Asia", "Middle East", "Europe", "Africa", "Americas", "Oceania")
+
+@Composable
+fun ExploreScreen(nav: Nav, settings: AppSettings) {
+    val catalog by catalogState()
+    val favs by favoritesState()
+    val c = rememberContainer()
+    val log by c.user.cookLog.collectAsState(initial = emptyList())
+    val cat = catalog ?: return EmptyState(stringResource(R.string.loading_content))
+    val favSet = remember(favs) { favs.toSet() }
+    val visible = remember(cat, settings.diets) { cat.recipes.filterNot { it.isUser }.forDiet(settings.diets) }
+    val today = remember { LocalDate.now() }
+    var region by rememberSaveable { mutableStateOf("Asia") }
+
+    LazyColumn(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars), contentPadding = PaddingValues(bottom = 24.dp)) {
+        item {
+            Column(Modifier.padding(16.dp)) {
+                Text(stringResource(R.string.explore_greeting), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.height(12.dp))
+                SearchBarButton { nav.search() }
+                if (settings.diets.isNotEmpty()) {
+                    Spacer(Modifier.height(8.dp))
+                    val names = settings.diets.map { stringResource(dietLabel(it)) }.joinToString(", ")
+                    Text(stringResource(R.string.diet_filter_active, names), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
+                }
+            }
+        }
+        if (visible.isEmpty()) {
+            item { EmptyState(stringResource(R.string.no_results), Modifier.height(240.dp)) }
+            return@LazyColumn
+        }
+        RecipeSearch.dishOfDay(visible, today.toEpochDay())?.let { dod ->
+            item { SectionHeader(stringResource(R.string.dish_of_day)) }
+            item { HeroCard(dod, cat) { nav.recipe(dod.id) } }
+        }
+        val seasonal = cat.collections.filter { inWindow(it.from, it.to, today) }
+        val seasonTags = currentSeasons(today)
+        val inSeason = (seasonal.flatMap { it.recipeIds } .mapNotNull { cat.byId[it] }.forDiet(settings.diets) +
+            visible.filter { it.seasons.any { s -> s in seasonTags } }).distinctBy { it.id }
+        if (inSeason.isNotEmpty()) {
+            item { SectionHeader(seasonal.firstOrNull()?.title ?: stringResource(R.string.in_season)) }
+            item { RecipeCarousel(inSeason.shuffledStable(today.toEpochDay()).take(15), cat::countryName, favSet, nav::recipe) }
+        }
+        val recent = log.map { it.recipeId }.distinct().mapNotNull { cat.byId[it] }.take(12)
+        if (recent.isNotEmpty()) {
+            item { SectionHeader(stringResource(R.string.recently_cooked), action = stringResource(R.string.see_all)) { nav.list("history") } }
+            item { RecipeCarousel(recent, cat::countryName, favSet, nav::recipe) }
+        }
+        val quick = visible.filter { it.totalMin in 1..30 }
+        if (quick.isNotEmpty()) {
+            item { SectionHeader(stringResource(R.string.quick_meals), action = stringResource(R.string.see_all)) { nav.search(SearchRoute(quick = true)) } }
+            item { RecipeCarousel(quick.shuffledStable(today.toEpochDay() + 1).take(15), cat::countryName, favSet, nav::recipe) }
+        }
+        val cols = cat.collections.filter { col -> col.recipeIds.any { id -> visible.any { it.id == id } } }
+        if (cols.isNotEmpty()) {
+            item { SectionHeader(stringResource(R.string.collections)) }
+            item {
+                LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    items(cols, key = { it.id }) { col ->
+                        val cover = col.recipeIds.firstNotNullOfOrNull { cat.byId[it] }
+                        CollectionCard(col.title, col.recipeIds.size, cover) { nav.search(SearchRoute(collection = col.id)) }
+                    }
+                }
+            }
+        }
+        item { SectionHeader(stringResource(R.string.cuisines)) }
+        item {
+            LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                items(RegionOrder) { r -> FilterChip(selected = r == region, onClick = { region = r }, label = { Text(stringResource(regionLabel(r))) }) }
+            }
+        }
+        item { CuisineGrid(cat, region, visible) { nav.search(SearchRoute(cuisine = it)) } }
+        val byCourse = visible.groupBy { it.course }
+        item { SectionHeader(stringResource(R.string.all_recipes), action = stringResource(R.string.see_all)) { nav.search() } }
+        item {
+            LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                items(com.recipeatlas.ui.common.Courses.filter { byCourse.containsKey(it) }) { course ->
+                    FilterChip(selected = false, onClick = { nav.search(SearchRoute(course = course)) },
+                        label = { Text("${stringResource(com.recipeatlas.ui.common.courseLabel(course))} · ${byCourse[course]?.size ?: 0}") })
+                }
+            }
+        }
+    }
+}
+
+@androidx.annotation.StringRes
+fun regionLabel(r: String): Int = when (r) {
+    "Asia" -> R.string.region_asia
+    "Middle East" -> R.string.region_middle_east
+    "Europe" -> R.string.region_europe
+    "Africa" -> R.string.region_africa
+    "Americas" -> R.string.region_americas
+    else -> R.string.region_oceania
+}
+
+private fun List<RecipeSummary>.shuffledStable(seed: Long) = shuffled(kotlin.random.Random(seed))
+
+@Composable
+private fun SearchBarButton(onClick: () -> Unit) {
+    Surface(onClick = onClick, shape = RoundedCornerShape(28.dp), color = MaterialTheme.colorScheme.surfaceContainerHigh, modifier = Modifier.fillMaxWidth().height(52.dp)) {
+        Row(Modifier.padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+            Icon(Icons.Filled.Search, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(stringResource(R.string.search_hint), Modifier.weight(1f).padding(horizontal = 12.dp), color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Icon(Icons.Filled.Tune, stringResource(R.string.filters), tint = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+
+@Composable
+private fun HeroCard(r: RecipeSummary, cat: Catalog, onClick: () -> Unit) {
+    Card(onClick = onClick, modifier = Modifier.padding(horizontal = 16.dp).fillMaxWidth(), shape = MaterialTheme.shapes.large) {
+        Box {
+            SummaryArt(r, Modifier.fillMaxWidth().aspectRatio(16f / 10f))
+            Box(Modifier.fillMaxWidth().height(110.dp).align(Alignment.BottomCenter)
+                .background(Brush.verticalGradient(listOf(Color.Transparent, Color.Black.copy(alpha = 0.65f)))))
+            Column(Modifier.align(Alignment.BottomStart).padding(16.dp)) {
+                Text(r.title, style = MaterialTheme.typography.headlineSmall, color = Color.White, fontWeight = FontWeight.Bold, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                Text("${flagEmoji(r.country)} ${cat.countryName(r.country)} · ${cat.cuisineName(r.cuisine)}", color = Color.White.copy(alpha = 0.9f), style = MaterialTheme.typography.bodyMedium)
+            }
+        }
+    }
+}
+
+
+@Composable
+private fun CollectionCard(title: String, count: Int, cover: RecipeSummary?, onClick: () -> Unit) {
+    Card(onClick = onClick, modifier = Modifier.width(220.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer)) {
+        Row(Modifier.padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
+            if (cover != null) SummaryArt(cover, Modifier.size(56.dp).clip(MaterialTheme.shapes.small))
+            Column(Modifier.padding(start = 10.dp)) {
+                Text(title, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold, maxLines = 2, overflow = TextOverflow.Ellipsis, color = MaterialTheme.colorScheme.onTertiaryContainer)
+                Text(stringResource(R.string.recipes_count, count), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onTertiaryContainer)
+            }
+        }
+    }
+}
+
+@Composable
+private fun CuisineGrid(cat: Catalog, region: String, visible: List<RecipeSummary>, onOpen: (String) -> Unit) {
+    val counts = remember(visible) { visible.groupingBy { it.cuisine }.eachCount() }
+    val list = cat.cuisines.values.filter { cu -> cat.countries[cu.country]?.region == region && (counts[cu.id] ?: 0) > 0 }
+        .sortedWith(compareBy({ cat.countryName(it.country) }, { it.name }))
+    Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        list.chunked(2).forEach { row ->
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                row.forEach { cu ->
+                    Surface(
+                        Modifier.weight(1f).clip(MaterialTheme.shapes.small).clickable { onOpen(cu.id) },
+                        color = MaterialTheme.colorScheme.surfaceContainer, shape = MaterialTheme.shapes.small,
+                    ) {
+                        Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Text(flagEmoji(cu.country), style = MaterialTheme.typography.titleLarge)
+                            Column(Modifier.padding(start = 8.dp)) {
+                                Text(cu.name, style = MaterialTheme.typography.titleSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                                Text(stringResource(R.string.recipes_count, counts[cu.id] ?: 0), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                        }
+                    }
+                }
+                if (row.size == 1) Spacer(Modifier.weight(1f))
+            }
+        }
+    }
+}

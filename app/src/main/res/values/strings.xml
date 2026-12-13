@@ -1,3 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Recipe Atlas</string>
+    <string name="app_name" translatable="false">Recipe Atlas</string>
+
+    <!-- Navigation -->
+    <string name="nav_explore">Explore</string>
+    <string name="nav_pantry">Pantry</string>
+    <string name="nav_planner">Planner</string>
+    <string name="nav_passport">Passport</string>
+    <string name="nav_me">Me</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="done">Done</string>
+    <string name="add">Add</string>
+    <string name="edit">Edit</string>
+    <string name="share">Share</string>
+    <string name="see_all">See all</string>
+    <string name="clear">Clear</string>
+    <string name="apply">Apply</string>
+    <string name="retry">Retry</string>
+    <string name="loading_content">Setting up your kitchen…</string>
+    <string name="loading_failed">Could not load recipes. Please restart the app.</string>
+
+    <!-- Explore -->
+    <string name="explore_greeting">What shall we cook today?</string>
+    <string name="search_hint">Search dishes, ingredients, countries</string>
+    <string name="dish_of_day">Dish of the day</string>
+    <string name="in_season">In season now</string>
+    <string name="quick_meals">Ready in 30 minutes</string>
+    <string name="cuisines">Cuisines</string>
+    <string name="regions">Regions</string>
+    <string name="region_asia">Asia</string>
+    <string name="region_middle_east">Middle East</string>
+    <string name="region_europe">Europe</string>
+    <string name="region_africa">Africa</string>
+    <string name="region_americas">Americas</string>
+    <string name="region_oceania">Oceania</string>
+    <string name="collections">Collections</string>
+    <string name="your_diet">Matches your diet</string>
+    <string name="recently_cooked">Cook again</string>
+    <string name="favorites">Favorites</string>
+    <string name="all_recipes">All recipes</string>
+    <string name="recipes_count">%1$d recipes</string>
+    <string name="no_results">No recipes match. Try fewer filters.</string>
+    <string name="diet_filter_active">Diet filter on: %1$s</string>
+
+    <!-- Filters -->
+    <string name="filters">Filters</string>
+    <string name="filter_diet">Diet</string>
+    <string name="filter_course">Course</string>
+    <string name="filter_time">Max time</string>
+    <string name="filter_difficulty">Difficulty</string>
+    <string name="filter_spice">Max spice</string>
+    <string name="filter_any">Any</string>
+    <string name="minutes_short">%1$d min</string>
+    <string name="hours_minutes_short">%1$d h %2$d min</string>
+    <string name="sort_by">Sort by</string>
+
+    <string name="diet_veg">Vegetarian</string>
+    <string name="diet_eggetarian">Eggetarian</string>
+    <string name="diet_vegan">Vegan</string>
+    <string name="diet_jain">Jain</string>
+    <string name="diet_vrat">Vrat / fasting</string>
+    <string name="diet_no_pork_alcohol">No pork / alcohol</string>
+    <string name="diet_no_beef">No beef</string>
+    <string name="diet_gluten_free">Gluten-free</string>
+    <string name="diet_dairy_free">Dairy-free</string>
+    <string name="diet_nut_free">Nut-free</string>
+    <string name="diet_egg_free">Egg-free</string>
+    <string name="diet_info_title">How diet labels work</string>
+    <string name="diet_info_body">Labels are calculated from each ingredient. Vegetarian means no meat, fish or egg. Eggetarian allows eggs. Jain excludes onion, garlic, root vegetables, mushrooms, honey and eggs. Vrat lists only ingredients commonly eaten during Navratri fasts; customs vary by family. No pork / alcohol is not a halal certification. Optional ingredients are not counted. Always check packaged products.</string>
+
+    <string name="course_breakfast">Breakfast</string>
+    <string name="course_main">Main</string>
+    <string name="course_side">Side</string>
+    <string name="course_soup">Soup</string>
+    <string name="course_salad">Salad</string>
+    <string name="course_snack">Snack</string>
+    <string name="course_dessert">Dessert</string>
+    <string name="course_drink">Drink</string>
+    <string name="course_bread">Bread</string>
+    <string name="course_condiment">Condiment</string>
+
+    <string name="difficulty_1">Easy</string>
+    <string name="difficulty_2">Medium</string>
+    <string name="difficulty_3">Advanced</string>
+    <string name="spice_0">Mild</string>
+    <string name="spice_1">Gentle heat</string>
+    <string name="spice_2">Spicy</string>
+    <string name="spice_3">Hot</string>
+
+    <!-- Recipe -->
+    <string name="servings">Servings</string>
+    <string name="servings_n">%1$d servings</string>
+    <string name="prep">Prep</string>
+    <string name="cook">Cook</string>
+    <string name="total">Total</string>
+    <string name="ingredients">Ingredients</string>
+    <string name="method">Method</string>
+    <string name="tips">Tips</string>
+    <string name="story">The story</string>
+    <string name="nutrition">Nutrition per serving</string>
+    <string name="nutrition_note">Approximate, calculated from standard food tables for the amounts above. Excludes optional and \"to taste\" items.</string>
+    <string name="nutrition_unknown">%1$d ingredient(s) could not be measured and are not included.</string>
+    <string name="kcal">Calories</string>
+    <string name="kcal_value">%1$d kcal</string>
+    <string name="protein">Protein</string>
+    <string name="carbs">Carbs</string>
+    <string name="fat">Fat</string>
+    <string name="fiber">Fibre</string>
+    <string name="sugar">Sugar</string>
+    <string name="sodium">Sodium</string>
+    <string name="grams_value">%1$s g</string>
+    <string name="mg_value">%1$d mg</string>
+    <string name="cost_per_serving">Cost per serving</string>
+    <string name="cost_note">Rough estimate from average retail prices; your local prices will differ.</string>
+    <string name="allergens">Contains</string>
+    <string name="allergens_optional">Optional items may contain: %1$s</string>
+    <string name="allergen_note">Allergen info comes from ingredients; always check product labels.</string>
+    <string name="allergen_gluten">Gluten</string>
+    <string name="allergen_dairy">Milk</string>
+    <string name="allergen_egg">Egg</string>
+    <string name="allergen_peanut">Peanut</string>
+    <string name="allergen_tree_nut">Tree nuts</string>
+    <string name="allergen_soy">Soy</string>
+    <string name="allergen_fish">Fish</string>
+    <string name="allergen_shellfish">Shellfish</string>
+    <string name="allergen_sesame">Sesame</string>
+    <string name="allergen_mustard">Mustard</string>
+    <string name="allergen_celery">Celery</string>
+    <string name="allergen_sulphite">Sulphites</string>
+    <string name="allergen_lupin">Lupin</string>
+    <string name="allergen_mollusc">Molluscs</string>
+    <string name="no_allergens">No common allergens detected</string>
+    <string name="units">Units</string>
+    <string name="units_original">Original</string>
+    <string name="units_metric">Metric</string>
+    <string name="units_us">US</string>
+    <string name="optional">optional</string>
+    <string name="to_taste">to taste</string>
+    <string name="as_needed">as needed</string>
+    <string name="substitutes">Substitutes</string>
+    <string name="no_substitutes">No substitutes listed for this ingredient.</string>
+    <string name="start_cooking">Start cooking</string>
+    <string name="add_to_plan">Add to plan</string>
+    <string name="add_to_grocery">Add to grocery list</string>
+    <string name="added_to_grocery">%1$d items added to your grocery list</string>
+    <string name="favorite_add">Add to favorites</string>
+    <string name="favorite_remove">Remove from favorites</string>
+    <string name="mark_cooked">I cooked this</string>
+    <string name="cooked_stamp">Stamp collected for %1$s!</string>
+    <string name="recipe_missing">This recipe is no longer available.</string>
+    <string name="from_country">From %1$s</string>
+    <string name="cuisine_of">%1$s cuisine</string>
+    <string name="your_recipe">Your recipe</string>
+
+    <!-- Units display -->
+    <string name="unit_g">g</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_ml">ml</string>
+    <string name="unit_l">l</string>
+    <string name="unit_tsp">tsp</string>
+    <string name="unit_tbsp">tbsp</string>
+    <string name="unit_cup">cup</string>
+    <string name="unit_piece"></string>
+    <string name="unit_pinch">pinch</string>
+    <string name="unit_sprig">sprig</string>
+    <string name="unit_slice">slice</string>
+    <string name="unit_handful">handful</string>
+    <string name="unit_oz">oz</string>
+    <string name="unit_lb">lb</string>
+
+    <!-- Cook mode -->
+    <string name="cook_mode">Cook mode</string>
+    <string name="step_x_of_y">Step %1$d of %2$d</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="finish">Finish</string>
+    <string name="read_aloud">Read aloud</string>
+    <string name="stop_reading">Stop reading</string>
+    <string name="for_this_step">For this step</string>
+    <string name="start_timer">Start %1$s timer</string>
+    <string name="timers">Timers</string>
+    <string name="timer_done">%1$s is done!</string>
+    <string name="timer_running">%1$s: %2$s left</string>
+    <string name="timer_label_step">Step %1$d</string>
+    <string name="cancel_timer">Cancel timer</string>
+    <string name="add_minute">+1 min</string>
+    <string name="custom_timer">Custom timer</string>
+    <string name="timer_minutes">Minutes</string>
+    <string name="cooked_question">Did you cook it? Collect your stamp!</string>
+    <string name="rate_dish">How was it?</string>
+    <string name="notes_hint">Notes for next time (optional)</string>
+    <string name="tts_unavailable">Read-aloud is not available on this device.</string>
+    <string name="notif_channel_timers">Cooking timers</string>
+    <string name="notif_channel_timers_desc">Alerts when a cooking timer finishes</string>
+    <string name="notif_channel_updates">Recipe updates</string>
+    <string name="notif_channel_updates_desc">New cuisines and recipe packs</string>
+    <string name="notif_permission_why">Allow notifications so timers can alert you when the app is in the background.</string>
+
+    <!-- Pantry -->
+    <string name="pantry_title">Cook with what you have</string>
+    <string name="pantry_subtitle">Tick what is in your kitchen. We rank dishes by what is missing.</string>
+    <string name="pantry_search_hint">Find an ingredient</string>
+    <string name="pantry_you_have">You have %1$d ingredients</string>
+    <string name="pantry_assume_staples">Assume basics (salt, oil, water, common spices)</string>
+    <string name="pantry_cook_now">Cook now</string>
+    <string name="pantry_missing_n">Missing %1$d</string>
+    <string name="pantry_missing_list">Missing: %1$s</string>
+    <string name="pantry_swap_list">Swap-able: %1$s</string>
+    <string name="pantry_empty">Add a few ingredients to see what you can cook.</string>
+    <string name="pantry_no_match">Nothing close yet. Add more ingredients or allow more missing items.</string>
+    <string name="pantry_leftover">Leftover remix</string>
+    <string name="pantry_leftover_hint">Pick a leftover; every dish will use it.</string>
+    <string name="pantry_max_missing">Allow up to %1$d missing</string>
+    <string name="pantry_clear">Clear pantry</string>
+    <string name="pantry_matches">Dishes</string>
+    <string name="pantry_my_items">My pantry</string>
+    <string name="substitution_guide">Substitution guide</string>
+    <string name="substitution_search_hint">What are you out of?</string>
+
+    <!-- Planner / grocery -->
+    <string name="planner_title">Meal planner</string>
+    <string name="slot_breakfast">Breakfast</string>
+    <string name="slot_lunch">Lunch</string>
+    <string name="slot_dinner">Dinner</string>
+    <string name="slot_snack">Snack</string>
+    <string name="plan_empty_slot">Add a dish</string>
+    <string name="plan_pick_day">Which day?</string>
+    <string name="plan_pick_slot">Which meal?</string>
+    <string name="plan_added">Added to %1$s</string>
+    <string name="plan_week_to_grocery">Make grocery list for this week</string>
+    <string name="plan_skip_pantry">Skip items already in my pantry</string>
+    <string name="this_week">This week</string>
+    <string name="next_week">Next week</string>
+    <string name="prev_week">Previous week</string>
+    <string name="grocery_title">Grocery list</string>
+    <string name="grocery_empty">Your list is empty. Add recipes from the planner or any recipe page.</string>
+    <string name="grocery_add_item_hint">Add an item</string>
+    <string name="grocery_clear_checked">Remove ticked items</string>
+    <string name="grocery_archive">Finish shopping (archive list)</string>
+    <string name="grocery_archived">Past lists</string>
+    <string name="grocery_share_title">Grocery list</string>
+    <string name="grocery_list_title">Shopping %1$s</string>
+    <string name="aisle_produce">Fruit &amp; veg</string>
+    <string name="aisle_herbs">Herbs</string>
+    <string name="aisle_dairy">Dairy</string>
+    <string name="aisle_eggs">Eggs</string>
+    <string name="aisle_meat">Meat</string>
+    <string name="aisle_seafood">Fish &amp; seafood</string>
+    <string name="aisle_bakery">Bakery</string>
+    <string name="aisle_grains">Grains, flours &amp; pasta</string>
+    <string name="aisle_pulses">Lentils &amp; beans</string>
+    <string name="aisle_spices">Spices</string>
+    <string name="aisle_oils">Oils &amp; fats</string>
+    <string name="aisle_condiments">Sauces &amp; condiments</string>
+    <string name="aisle_baking">Baking</string>
+    <string name="aisle_nuts">Nuts, seeds &amp; dried fruit</string>
+    <string name="aisle_frozen">Frozen</string>
+    <string name="aisle_canned">Canned &amp; jars</string>
+    <string name="aisle_beverages">Drinks</string>
+    <string name="aisle_international">World foods</string>
+    <string name="aisle_other">Other</string>
+
+    <!-- Passport -->
+    <string name="passport_title">Atlas Passport</string>
+    <string name="passport_stats">%1$d countries · %2$d cuisines · %3$d dishes cooked</string>
+    <string name="passport_streak">%1$d-day streak</string>
+    <string name="passport_best_streak">Best streak: %1$d days</string>
+    <string name="stamps">Stamps</string>
+    <string name="badges">Badges</string>
+    <string name="badge_earned">Earned</string>
+    <string name="badge_progress">%1$d / %2$d</string>
+    <string name="map_hint">Tap a country to explore its food</string>
+    <string name="country_no_recipes">No recipes from here yet. Updates may add some!</string>
+    <string name="stamp_collected">Stamp collected</string>
+    <string name="stamp_missing">Cook a dish to collect this stamp</string>
+    <string name="quiz_title">Food quiz</string>
+    <string name="quiz_start">Play quiz</string>
+    <string name="quiz_q_dish_country">Where is %1$s from?</string>
+    <string name="quiz_q_country_dish">Which dish comes from %1$s?</string>
+    <string name="quiz_q_dish_cuisine">Which cuisine does %1$s belong to?</string>
+    <string name="quiz_correct">Correct!</string>
+    <string name="quiz_wrong">Not quite. It is %1$s.</string>
+    <string name="quiz_score">Score: %1$d / %2$d</string>
+    <string name="quiz_finished">Quiz complete!</string>
+    <string name="quiz_play_again">Play again</string>
+    <string name="quiz_lifetime">%1$d correct answers all-time</string>
+    <string name="region_progress">%1$d of %2$d countries</string>
+
+    <!-- Me -->
+    <string name="me_title">My kitchen</string>
+    <string name="history">Cooking history</string>
+    <string name="history_empty">Dishes you cook will appear here.</string>
+    <string name="favorites_empty">Tap the heart on any recipe to save it here.</string>
+    <string name="my_recipes">My recipes</string>
+    <string name="my_recipes_empty">Write down family recipes; they work everywhere in the app.</string>
+    <string name="new_recipe">New recipe</string>
+    <string name="settings">Settings</string>
+    <string name="updates">Updates &amp; new content</string>
+    <string name="about">About &amp; privacy</string>
+    <string name="backup">Backup &amp; restore</string>
+    <string name="backup_export">Export backup file</string>
+    <string name="backup_import">Restore from backup file</string>
+    <string name="backup_done">Backup saved</string>
+    <string name="backup_restored">Restored %1$d items</string>
+    <string name="backup_failed">That file could not be read as a Recipe Atlas backup.</string>
+    <string name="backup_explain">Your favorites, history, plans, grocery lists, pantry and own recipes are saved to a file you choose. Nothing is uploaded.</string>
+    <string name="backup_restore_warning">Restoring replaces your current favorites, history, plans, grocery lists, pantry and own recipes.</string>
+
+    <!-- Editor -->
+    <string name="editor_title">Your recipe</string>
+    <string name="editor_name">Dish name</string>
+    <string name="editor_description">Short description</string>
+    <string name="editor_country">Country</string>
+    <string name="editor_cuisine">Cuisine</string>
+    <string name="editor_ingredients">Ingredients</string>
+    <string name="editor_add_ingredient">Add ingredient</string>
+    <string name="editor_qty">Qty</string>
+    <string name="editor_unit">Unit</string>
+    <string name="editor_note">Note</string>
+    <string name="editor_steps">Steps</string>
+    <string name="editor_add_step">Add step</string>
+    <string name="editor_step_hint">Step %1$d</string>
+    <string name="editor_tips">Tips (one per line)</string>
+    <string name="editor_prep_min">Prep (min)</string>
+    <string name="editor_cook_min">Cook (min)</string>
+    <string name="editor_missing_name">Give your dish a name</string>
+    <string name="editor_missing_ingredients">Add at least one ingredient</string>
+    <string name="editor_missing_steps">Add at least one step</string>
+    <string name="editor_delete_confirm">Delete this recipe?</string>
+    <string name="editor_pick_ingredient">Pick ingredient</string>
+    <string name="editor_look">Plate style</string>
+
+    <!-- Settings -->
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">Phone language</string>
+    <string name="settings_diet">My diet (default filter)</string>
+    <string name="settings_units">Measurements</string>
+    <string name="settings_currency">Currency for cost estimates</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_keep_screen_on">Keep screen on in cook mode</string>
+    <string name="settings_tts_rate">Read-aloud speed</string>
+    <string name="settings_auto_update">Download new recipes automatically</string>
+    <string name="settings_wifi_only">Only on Wi-Fi</string>
+
+    <!-- Updates -->
+    <string name="updates_check">Check for updates</string>
+    <string name="updates_checking">Checking…</string>
+    <string name="updates_up_to_date">You have the latest recipes.</string>
+    <string name="updates_installed">Installed %1$s (version %2$d)</string>
+    <string name="updates_failed">Could not reach the update server. Your recipes still work offline.</string>
+    <string name="updates_whats_new">What\'s new</string>
+    <string name="updates_packs">Installed content</string>
+    <string name="updates_last_check">Last checked: %1$s</string>
+    <string name="updates_never">Never</string>
+    <string name="updates_explain">Recipe Atlas works fully offline. When online, it can download new cuisines, seasonal collections and fixes from a public content server. No personal data is sent.</string>
+    <string name="pack_version">Version %1$d</string>
+    <string name="new_content_banner">New recipes arrived: %1$s</string>
+
+    <!-- About -->
+    <string name="about_body">Recipe Atlas is free, has no ads, no accounts and no tracking. Your data stays on this phone. The only network request is an optional check for new recipe packs.\n\nNutrition, cost and diet labels are estimates for guidance only, not medical or dietary advice.\n\nWorld map: Natural Earth (public domain). Recipes and text: original content written for Recipe Atlas.</string>
+    <string name="version_x">Version %1$s</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_title">Welcome to Recipe Atlas</string>
+    <string name="onboard_body">Cook the world from your kitchen. Works offline, no ads, no sign-up.</string>
+    <string name="onboard_diet">Any diet preferences?</string>
+    <string name="onboard_start">Let\'s cook</string>
+    <string name="onboard_skip">Skip</string>
 </resources>

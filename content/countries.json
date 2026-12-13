@@ -1,0 +1,538 @@
+[
+  {
+    "code": "IN",
+    "name": "India",
+    "region": "Asia",
+    "lat": 22.0,
+    "lon": 79.0,
+    "story": "India cooks with a deep layering of spices, tempered in hot ghee or oil to wake up their aroma. Every region has its own staples, from wheat breads and creamy curries in the north to rice, lentils and coconut in the south. Vegetarian cooking is especially rich, and meals are often finished with pickles, chutneys and a sweet."
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "region": "Asia",
+    "lat": 30.0,
+    "lon": 70.0,
+    "story": "Pakistani cooking is generous and hearty, built around wheat flatbreads, slow-cooked meat curries and fragrant rice. Charcoal grills turn out kebabs and tikka, while karahi dishes are cooked quickly in a deep wok-like pan. Meals often end with sweet milky tea or rich desserts."
+  },
+  {
+    "code": "BD",
+    "name": "Bangladesh",
+    "region": "Asia",
+    "lat": 23.7,
+    "lon": 90.3,
+    "story": "In Bangladesh, rice and fish are the heart of the table, shaped by the country's many rivers. Mustard oil, mustard paste and the five-spice blend panch phoron give dishes a sharp, warming character. Lentil dal, leafy greens and an array of milk-based sweets round out everyday meals."
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "region": "Asia",
+    "lat": 7.9,
+    "lon": 80.7,
+    "story": "Sri Lankan food pairs rice with a spread of curries, sambols and mallums, all bright with coconut, chili and curry leaves. Roasted curry powders give a dark, toasty depth. Hoppers and string hoppers, made from fermented rice batter, are much-loved breakfasts."
+  },
+  {
+    "code": "NP",
+    "name": "Nepal",
+    "region": "Asia",
+    "lat": 28.4,
+    "lon": 84.1,
+    "story": "Nepali meals revolve around dal bhat: lentil soup with rice, served with vegetable curry and tangy pickle. Mountain influences bring hearty dumplings called momo, warming soups and dishes seasoned with timur, a citrusy relative of Sichuan pepper. Food is simple, nourishing and made to fuel long days."
+  },
+  {
+    "code": "AF",
+    "name": "Afghanistan",
+    "region": "Asia",
+    "lat": 33.9,
+    "lon": 67.7,
+    "story": "Afghan cooking is gently spiced and centred on fragrant pulao rice, often topped with carrots, raisins and nuts. Flatbreads, grilled kebabs and filled dumplings like mantu and ashak are favourites. Yogurt, fresh herbs and dried fruit appear throughout the cuisine."
+  },
+  {
+    "code": "CN",
+    "name": "China",
+    "region": "Asia",
+    "lat": 35.0,
+    "lon": 104.0,
+    "story": "China's vast cooking traditions range from fiery, numbing Sichuan dishes to delicate Cantonese steaming and the wheat noodles and dumplings of the north. The wok is central, used for stir-frying, braising and steaming alike. Balance of flavour, texture and colour guides every meal."
+  },
+  {
+    "code": "JP",
+    "name": "Japan",
+    "region": "Asia",
+    "lat": 36.2,
+    "lon": 138.3,
+    "story": "Japanese cooking celebrates seasonality and the natural taste of ingredients. Dashi broth made from kelp and bonito brings savoury depth to soups, simmered dishes and noodles. Rice is the foundation of a meal, joined by pickles, miso soup and carefully prepared fish or vegetables."
+  },
+  {
+    "code": "KR",
+    "name": "South Korea",
+    "region": "Asia",
+    "lat": 36.5,
+    "lon": 127.9,
+    "story": "Korean meals bring rice, soup and a colourful array of banchan side dishes to the table together. Fermentation is everywhere, from kimchi to chili paste gochujang and soybean paste doenjang. Grilled meats, hearty stews and mixed rice bowls are classic comforts."
+  },
+  {
+    "code": "TW",
+    "name": "Taiwan",
+    "region": "Asia",
+    "lat": 23.7,
+    "lon": 121.0,
+    "story": "Taiwan is famous for its night markets, where snacks like scallion pancakes, braised pork rice and fried chicken are made to order. Its cooking blends southern Chinese roots with local produce and seafood. Beef noodle soup and bubble tea have become national favourites."
+  },
+  {
+    "code": "TH",
+    "name": "Thailand",
+    "region": "Asia",
+    "lat": 15.9,
+    "lon": 100.9,
+    "story": "Thai cooking balances sweet, sour, salty and spicy in nearly every dish. Fresh herbs like lemongrass, galangal, Thai basil and kaffir lime leaves perfume curries, soups and salads. Street stalls and home kitchens alike turn out stir-fries, noodles and sticky rice."
+  },
+  {
+    "code": "VN",
+    "name": "Vietnam",
+    "region": "Asia",
+    "lat": 16.0,
+    "lon": 107.8,
+    "story": "Vietnamese food is light and fresh, layered with herbs, lime and fish sauce. Rice noodles star in soups like pho and in cool salads, while baguette sandwiches show a lasting French influence. Meals often come with a basket of herbs and a dipping sauce."
+  },
+  {
+    "code": "ID",
+    "name": "Indonesia",
+    "region": "Asia",
+    "lat": -2.5,
+    "lon": 118.0,
+    "story": "Spread across thousands of islands, Indonesian cooking is bold with chili, shallots, garlic and aromatic spice pastes. Rice is central, often served with sambal, satay and slow-cooked dishes like rendang. Peanut sauces, coconut milk and fermented soy products like tempeh add depth."
+  },
+  {
+    "code": "MY",
+    "name": "Malaysia",
+    "region": "Asia",
+    "lat": 4.2,
+    "lon": 101.9,
+    "story": "Malaysian food brings together Malay, Chinese and Indian traditions in one vibrant table. Coconut rice nasi lemak, spicy laksa noodle soups and grilled satay are everyday favourites. Pungent shrimp paste, tamarind and pandan give the cuisine its distinctive character."
+  },
+  {
+    "code": "SG",
+    "name": "Singapore",
+    "region": "Asia",
+    "lat": 1.35,
+    "lon": 103.82,
+    "story": "Singapore's hawker centres gather Malay, Chinese, Indian and Peranakan cooking under one roof. Chicken rice, chili crab, laksa and roti prata are beloved staples. Eating out is a way of life, and food is a shared national passion."
+  },
+  {
+    "code": "PH",
+    "name": "Philippines",
+    "region": "Asia",
+    "lat": 12.9,
+    "lon": 121.8,
+    "story": "Filipino cooking loves the interplay of sour, salty and sweet, often using vinegar, calamansi and soy sauce. Adobo, sinigang and pancit are household classics, and rice accompanies almost every meal. Spanish, Chinese and American influences mix with island traditions."
+  },
+  {
+    "code": "MM",
+    "name": "Myanmar",
+    "region": "Asia",
+    "lat": 21.9,
+    "lon": 95.96,
+    "story": "Burmese cooking sits at a crossroads between South and Southeast Asia. Curries are slow-cooked in oil with onion, garlic and ginger, while salads like tea-leaf salad are crunchy, tangy and savoury. Mohinga, a fish and rice noodle soup, is a cherished breakfast."
+  },
+  {
+    "code": "KH",
+    "name": "Cambodia",
+    "region": "Asia",
+    "lat": 12.6,
+    "lon": 104.99,
+    "story": "Cambodian food is built on rice, fish and fresh herbs, with flavours that are gently balanced rather than fiery. Kroeung, a fragrant paste of lemongrass, galangal and turmeric, seasons many dishes. Amok, a steamed coconut fish curry, is a celebrated speciality."
+  },
+  {
+    "code": "LB",
+    "name": "Lebanon",
+    "region": "Middle East",
+    "lat": 33.85,
+    "lon": 35.86,
+    "story": "Lebanese cooking shines with olive oil, lemon, garlic and handfuls of fresh herbs. Meals often begin with a generous mezze spread of hummus, tabbouleh, baba ghanoush and warm flatbread. Grilled meats, stuffed vegetables and syrupy pastries follow."
+  },
+  {
+    "code": "TR",
+    "name": "Turkey",
+    "region": "Middle East",
+    "lat": 39.0,
+    "lon": 35.2,
+    "story": "Turkish cuisine draws on centuries of palace kitchens and village cooking. Grilled kebabs, stuffed vegetables, savoury pastries and yogurt-rich dishes are everyday staples. Breakfast spreads are lavish, and meals often end with strong tea or coffee and a sweet."
+  },
+  {
+    "code": "IR",
+    "name": "Iran",
+    "region": "Middle East",
+    "lat": 32.4,
+    "lon": 53.7,
+    "story": "Persian cooking is known for perfumed rice with a crisp golden crust called tahdig. Slow-simmered stews, or khoresh, combine meat with herbs, fruit and nuts in a gentle sweet-sour balance. Saffron, dried lime, pomegranate and rose water give the cuisine its elegance."
+  },
+  {
+    "code": "SY",
+    "name": "Syria",
+    "region": "Middle East",
+    "lat": 35.0,
+    "lon": 38.5,
+    "story": "Syrian cooking is part of the rich Levantine tradition, with mezze, grilled meats and fragrant rice dishes. Aleppo pepper, pomegranate molasses and sumac bring warmth and tang. Kibbeh in its many forms is a much-loved speciality."
+  },
+  {
+    "code": "IQ",
+    "name": "Iraq",
+    "region": "Middle East",
+    "lat": 33.2,
+    "lon": 43.7,
+    "story": "Iraqi food is hearty and comforting, rooted in the fertile land between two great rivers. Rice with slow-cooked stews, stuffed vegetables called dolma and grilled fish are classics. Dates, dried lime and warm spice blends appear throughout."
+  },
+  {
+    "code": "JO",
+    "name": "Jordan",
+    "region": "Middle East",
+    "lat": 31.3,
+    "lon": 36.5,
+    "story": "Jordanian cooking reflects Bedouin hospitality and Levantine flavours. Mansaf, lamb cooked in fermented dried yogurt and served over rice, is the celebrated national dish. Mezze, flatbreads, olive oil and za'atar are part of daily meals."
+  },
+  {
+    "code": "YE",
+    "name": "Yemen",
+    "region": "Middle East",
+    "lat": 15.6,
+    "lon": 48.0,
+    "story": "Yemeni cooking is aromatic and warming, with spice blends like hawaij seasoning soups and coffee alike. Slow-cooked meat and rice dishes, fiery green chili relish called zhug, and flatbreads baked in clay ovens are staples. Saltah, a bubbling stew topped with fenugreek froth, is a beloved lunch."
+  },
+  {
+    "code": "AE",
+    "name": "United Arab Emirates",
+    "region": "Middle East",
+    "lat": 23.4,
+    "lon": 53.8,
+    "story": "Emirati cooking blends Bedouin and coastal traditions with spices that arrived through centuries of trade. Rice dishes like machboos are seasoned with dried lime, saffron and warm spice. Dates, cardamom coffee and sweet dumplings called luqaimat are signs of hospitality."
+  },
+  {
+    "code": "MA",
+    "name": "Morocco",
+    "region": "Africa",
+    "lat": 31.8,
+    "lon": -7.1,
+    "story": "Moroccan cooking is fragrant and layered, with slow-cooked tagines that pair meat with fruit, olives or preserved lemon. Couscous is a cherished shared dish, and spice blends like ras el hanout add warmth. Mint tea poured from a height is a symbol of welcome."
+  },
+  {
+    "code": "EG",
+    "name": "Egypt",
+    "region": "Africa",
+    "lat": 26.8,
+    "lon": 30.8,
+    "story": "Egyptian food is hearty and largely plant-based, built on beans, lentils, rice and bread. Ful medames and koshari are everyday favourites, and ta'ameya, fava bean falafel, is a beloved street snack. Garlic, cumin, coriander and lemon season many dishes."
+  },
+  {
+    "code": "TN",
+    "name": "Tunisia",
+    "region": "Africa",
+    "lat": 34.0,
+    "lon": 9.5,
+    "story": "Tunisian cooking is known for its heat, with harissa chili paste adding fire to stews, couscous and eggs. Olive oil, seafood and preserved lemons reflect its Mediterranean coast. Shakshuka, brik pastries and spiced couscous are popular dishes."
+  },
+  {
+    "code": "ET",
+    "name": "Ethiopia",
+    "region": "Africa",
+    "lat": 9.1,
+    "lon": 40.5,
+    "story": "Ethiopian meals are served on injera, a spongy, tangy flatbread made from teff that doubles as a utensil. Stews called wat are richly spiced with berbere and slowly cooked in clarified spiced butter. Many dishes are vegan, reflecting long traditions of fasting days."
+  },
+  {
+    "code": "NG",
+    "name": "Nigeria",
+    "region": "Africa",
+    "lat": 9.1,
+    "lon": 8.7,
+    "story": "Nigerian cooking is bold and hearty, with tomato, pepper and palm oil at the base of many dishes. Jollof rice, pepper soups and thick stews served with pounded yam or other swallows are everyday staples. Suya, spiced grilled meat, is a beloved street food."
+  },
+  {
+    "code": "GH",
+    "name": "Ghana",
+    "region": "Africa",
+    "lat": 7.9,
+    "lon": -1.0,
+    "story": "Ghanaian food is warm and comforting, built on staples like cassava, plantain, yam and maize. Rich soups and stews such as groundnut soup and light soup are served with fufu or banku. Jollof rice and kelewele, spiced fried plantain, are national favourites."
+  },
+  {
+    "code": "SN",
+    "name": "Senegal",
+    "region": "Africa",
+    "lat": 14.5,
+    "lon": -14.5,
+    "story": "Senegalese cooking is known for its fragrant rice and fish dishes, especially thieboudienne. Onions, lemon and mustard flavour yassa, while peanut-based mafé stew is comforting and rich. Meals are often shared from a single large platter."
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "region": "Africa",
+    "lat": 0.0,
+    "lon": 37.9,
+    "story": "Kenyan cooking is simple and satisfying, with ugali, a firm maize porridge, served alongside stews and greens. Nyama choma, grilled meat, is a social favourite. Coastal kitchens add coconut, spices and influences from centuries of Indian Ocean trade."
+  },
+  {
+    "code": "ZA",
+    "name": "South Africa",
+    "region": "Africa",
+    "lat": -30.6,
+    "lon": 22.9,
+    "story": "South African food mixes African, Dutch, Malay and Indian traditions. Braai, outdoor grilling, is a social ritual, while bobotie, bunny chow and chakalaka show the country's varied heritage. Maize porridge called pap is a widespread staple."
+  },
+  {
+    "code": "IT",
+    "name": "Italy",
+    "region": "Europe",
+    "lat": 42.8,
+    "lon": 12.8,
+    "story": "Italian cooking is regional and seasonal, built on a few excellent ingredients treated simply. Pasta, risotto, polenta and bread form the base, with olive oil, tomatoes, cheese and herbs adding flavour. Every region guards its own recipes and traditions."
+  },
+  {
+    "code": "FR",
+    "name": "France",
+    "region": "Europe",
+    "lat": 46.6,
+    "lon": 2.2,
+    "story": "French cooking has shaped culinary technique around the world, from mother sauces to pastry. Regional dishes range from buttery Normandy cooking to Provençal herbs and olive oil. Bread, cheese and wine are part of daily life."
+  },
+  {
+    "code": "ES",
+    "name": "Spain",
+    "region": "Europe",
+    "lat": 40.2,
+    "lon": -3.7,
+    "story": "Spanish cooking is lively and social, with tapas meant for sharing and long meals with family. Olive oil, garlic, paprika and saffron flavour dishes like paella, tortilla and stews. Each region has its own specialities, from Basque seafood to Andalusian chilled soups."
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "region": "Europe",
+    "lat": 39.6,
+    "lon": -8.0,
+    "story": "Portuguese cooking celebrates the sea, with salt cod, sardines and seafood stews at its core. Olive oil, garlic, piri-piri and smoked sausages add flavour. Custard tarts and egg-rich sweets are beloved treats."
+  },
+  {
+    "code": "GR",
+    "name": "Greece",
+    "region": "Europe",
+    "lat": 39.1,
+    "lon": 22.0,
+    "story": "Greek cooking is rooted in olive oil, fresh vegetables, herbs, legumes and seafood. Moussaka, souvlaki, spanakopita and simple salads with feta are classics. Meals are relaxed and shared, often with plenty of mezedes."
+  },
+  {
+    "code": "DE",
+    "name": "Germany",
+    "region": "Europe",
+    "lat": 51.2,
+    "lon": 10.4,
+    "story": "German cooking is hearty and comforting, with roasts, sausages, potatoes and cabbage at its core. Bread baking is a proud tradition, with countless rye and wheat loaves and rolls. Regional dishes, dumplings and festive baking give it variety."
+  },
+  {
+    "code": "GB",
+    "name": "United Kingdom",
+    "region": "Europe",
+    "lat": 54.0,
+    "lon": -2.5,
+    "story": "British cooking is built on roasts, pies, puddings and seasonal produce. Fish and chips, the Sunday roast and afternoon tea with scones are cherished traditions. Curry houses and global influences have also become part of everyday eating."
+  },
+  {
+    "code": "IE",
+    "name": "Ireland",
+    "region": "Europe",
+    "lat": 53.4,
+    "lon": -8.0,
+    "story": "Irish cooking is simple and wholesome, built on potatoes, dairy, lamb and seafood. Stews, soda bread and colcannon are comforting staples. Rich butter and fresh milk from grass-fed cattle are points of pride."
+  },
+  {
+    "code": "HU",
+    "name": "Hungary",
+    "region": "Europe",
+    "lat": 47.2,
+    "lon": 19.5,
+    "story": "Hungarian cooking is defined by paprika, used in both sweet and hot forms. Goulash, paprikash and stuffed cabbage are hearty classics, often served with dumplings or noodles. Pastries and layered cakes are a proud tradition."
+  },
+  {
+    "code": "PL",
+    "name": "Poland",
+    "region": "Europe",
+    "lat": 52.0,
+    "lon": 19.1,
+    "story": "Polish cooking is comforting and generous, with pierogi dumplings, hearty soups and cabbage dishes. Sour flavours from fermented cabbage, pickles and soured rye give character. Rye bread, sausages and festive baking are central to celebrations."
+  },
+  {
+    "code": "RU",
+    "name": "Russia",
+    "region": "Europe",
+    "lat": 61.5,
+    "lon": 105.3,
+    "story": "Russian cooking is built for long winters, with hearty soups, dumplings and preserved foods. Borscht, pelmeni and blini are classics, often served with sour cream and dill. Pickled vegetables, buckwheat and dark rye bread are everyday staples."
+  },
+  {
+    "code": "UA",
+    "name": "Ukraine",
+    "region": "Europe",
+    "lat": 48.4,
+    "lon": 31.2,
+    "story": "Ukrainian cooking is rich in grains, beets, cabbage and potatoes. Borscht, varenyky dumplings and holubtsi stuffed cabbage are much-loved dishes. Bread holds a special place, especially for festivals and welcoming guests."
+  },
+  {
+    "code": "GE",
+    "name": "Georgia",
+    "region": "Europe",
+    "lat": 42.3,
+    "lon": 43.4,
+    "story": "Georgian cooking is famous for its generous feasts, called supra. Khachapuri cheese bread, khinkali dumplings and walnut-based sauces are signature dishes. Fresh herbs, pomegranate and spice blends give the food a vivid, distinctive flavour."
+  },
+  {
+    "code": "SE",
+    "name": "Sweden",
+    "region": "Europe",
+    "lat": 62.0,
+    "lon": 15.0,
+    "story": "Swedish and wider Nordic cooking makes the most of short seasons with preserving, curing and smoking. Cured salmon, pickled herring, meatballs and crisp rye breads are traditional. Cardamom and cinnamon buns are enjoyed with coffee breaks."
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands",
+    "region": "Europe",
+    "lat": 52.1,
+    "lon": 5.3,
+    "story": "Dutch cooking is practical and hearty, featuring mashed vegetable stamppot, pea soup and cheese. Bakeries and street stalls offer stroopwafels, poffertjes and fried snacks. Trade history brought spices and Indonesian dishes into everyday Dutch meals."
+  },
+  {
+    "code": "BE",
+    "name": "Belgium",
+    "region": "Europe",
+    "lat": 50.5,
+    "lon": 4.5,
+    "story": "Belgian cooking blends French finesse with hearty northern dishes. Mussels with fries, beef stewed in beer and waffles are well loved. Chocolate making and a deep brewing tradition are points of national pride."
+  },
+  {
+    "code": "AT",
+    "name": "Austria",
+    "region": "Europe",
+    "lat": 47.5,
+    "lon": 14.6,
+    "story": "Austrian cooking is famed for its coffee house culture and elegant pastries. Wiener schnitzel, goulash and dumplings are hearty staples. Strudels, tortes and sweet yeast breads show off a long baking tradition."
+  },
+  {
+    "code": "CH",
+    "name": "Switzerland",
+    "region": "Europe",
+    "lat": 46.8,
+    "lon": 8.2,
+    "story": "Swiss cooking reflects its mountain setting and its German, French and Italian regions. Cheese is central, melted into fondue and raclette or baked into gratins. Rösti potato cakes, muesli and chocolate are well-known contributions."
+  },
+  {
+    "code": "US",
+    "name": "United States",
+    "region": "Americas",
+    "lat": 39.8,
+    "lon": -98.6,
+    "story": "American cooking is a patchwork of regional traditions and immigrant cuisines. Barbecue, burgers, pies and comfort food sit alongside Southern, Tex-Mex and Cajun specialities. Diners, cookouts and holiday feasts are central to its food culture."
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "region": "Americas",
+    "lat": 56.1,
+    "lon": -106.3,
+    "story": "Canadian cooking draws on Indigenous, French, British and immigrant traditions. Maple syrup, wild fish, game and hearty dishes like poutine and tourtière are iconic. Each province adds its own seasonal specialities."
+  },
+  {
+    "code": "MX",
+    "name": "Mexico",
+    "region": "Americas",
+    "lat": 23.6,
+    "lon": -102.5,
+    "story": "Mexican cooking is built on maize, beans and chilies, with nixtamalised corn masa shaping tortillas and tamales. Rich sauces like mole, fresh salsas and slow-cooked meats are hallmarks. Street food, from tacos to elote, is a vibrant part of daily life."
+  },
+  {
+    "code": "CU",
+    "name": "Cuba",
+    "region": "Americas",
+    "lat": 21.5,
+    "lon": -79.5,
+    "story": "Cuban cooking blends Spanish, African and Caribbean influences into warm, savoury comfort food. Black beans and rice, slow-cooked shredded beef and roast pork with citrus marinade are classics. A sofrito of onion, garlic and peppers forms the base of many dishes."
+  },
+  {
+    "code": "JM",
+    "name": "Jamaica",
+    "region": "Americas",
+    "lat": 18.1,
+    "lon": -77.3,
+    "story": "Jamaican cooking is bold and spicy, with allspice and Scotch bonnet chilies at its heart. Jerk chicken, ackee and saltfish, and curry goat are celebrated dishes. Rice and peas cooked in coconut milk is an everyday staple."
+  },
+  {
+    "code": "PE",
+    "name": "Peru",
+    "region": "Americas",
+    "lat": -9.2,
+    "lon": -75.0,
+    "story": "Peruvian cooking brings together Andean, Spanish, African, Chinese and Japanese influences. Ceviche, lomo saltado and potato dishes showcase local ingredients. Native chilies called ají give many dishes a bright, fruity heat."
+  },
+  {
+    "code": "BR",
+    "name": "Brazil",
+    "region": "Americas",
+    "lat": -14.2,
+    "lon": -51.9,
+    "story": "Brazilian cooking reflects Indigenous, Portuguese and African roots. Feijoada black bean stew, churrasco grilled meats and cheese bread are national favourites. Tropical fruits, cassava and coconut feature widely, especially in the north and northeast."
+  },
+  {
+    "code": "AR",
+    "name": "Argentina",
+    "region": "Americas",
+    "lat": -38.4,
+    "lon": -63.6,
+    "story": "Argentine cooking is famous for asado, wood-fire grilled beef shared among family and friends. Chimichurri, empanadas and Italian-influenced pasta and pizza are everyday favourites. Dulce de leche sweetens many desserts."
+  },
+  {
+    "code": "CO",
+    "name": "Colombia",
+    "region": "Americas",
+    "lat": 4.6,
+    "lon": -74.3,
+    "story": "Colombian cooking varies from coast to mountains but is hearty throughout. Arepas, hearty soups like ajiaco and the generous bandeja paisa platter are classics. Tropical fruits, plantains and fresh juices are everywhere."
+  },
+  {
+    "code": "CL",
+    "name": "Chile",
+    "region": "Americas",
+    "lat": -35.7,
+    "lon": -71.5,
+    "story": "Chilean cooking benefits from a long coastline and fertile central valleys. Seafood stews, empanadas and corn-based pastel de choclo are beloved. Fresh salsas like pebre accompany many meals."
+  },
+  {
+    "code": "VE",
+    "name": "Venezuela",
+    "region": "Americas",
+    "lat": 6.4,
+    "lon": -66.6,
+    "story": "Venezuelan cooking centres on the arepa, a griddled corn cake split and filled with all kinds of fillings. Pabellón criollo, with shredded beef, black beans, rice and fried plantain, is the national dish. Hallacas wrapped in plantain leaves are a festive tradition."
+  },
+  {
+    "code": "AU",
+    "name": "Australia",
+    "region": "Oceania",
+    "lat": -25.3,
+    "lon": 133.8,
+    "story": "Australian cooking mixes British roots, Indigenous ingredients and strong Mediterranean and Asian influences. Barbecues, fresh seafood and café culture are central to daily life. Meat pies, lamingtons and pavlova are much-loved classics."
+  },
+  {
+    "code": "NZ",
+    "name": "New Zealand",
+    "region": "Oceania",
+    "lat": -41.3,
+    "lon": 174.0,
+    "story": "New Zealand cooking celebrates lamb, seafood and fresh produce from its farms and coasts. The Māori hāngi, an earth-oven feast, is a cherished tradition. Pavlova, meat pies and kiwifruit desserts are popular favourites."
+  },
+  {
+    "code": "FJ",
+    "name": "Fiji",
+    "region": "Oceania",
+    "lat": -17.7,
+    "lon": 178.1,
+    "story": "Fijian cooking draws on island traditions and Indian influences. Kokoda, raw fish marinated in citrus and coconut milk, is a signature dish. Root crops like taro and cassava, along with curries and roti, are everyday staples."
+  }
+]

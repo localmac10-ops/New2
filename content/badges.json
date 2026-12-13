@@ -1,0 +1,375 @@
+[
+  {
+    "id": "countries-1",
+    "title": "First Stamp",
+    "description": "Cook a dish from any country.",
+    "icon": "flight",
+    "rule": {
+      "type": "countries",
+      "n": 1
+    }
+  },
+  {
+    "id": "countries-5",
+    "title": "Passport Ready",
+    "description": "Cook dishes from 5 countries.",
+    "icon": "explore",
+    "rule": {
+      "type": "countries",
+      "n": 5
+    }
+  },
+  {
+    "id": "countries-10",
+    "title": "Globetrotter",
+    "description": "Cook dishes from 10 countries.",
+    "icon": "public",
+    "rule": {
+      "type": "countries",
+      "n": 10
+    }
+  },
+  {
+    "id": "countries-20",
+    "title": "Jet-Setter Chef",
+    "description": "Cook dishes from 20 countries.",
+    "icon": "flight_takeoff",
+    "rule": {
+      "type": "countries",
+      "n": 20
+    }
+  },
+  {
+    "id": "countries-35",
+    "title": "Map Maker",
+    "description": "Cook dishes from 35 countries.",
+    "icon": "map",
+    "rule": {
+      "type": "countries",
+      "n": 35
+    }
+  },
+  {
+    "id": "countries-50",
+    "title": "World on a Plate",
+    "description": "Cook dishes from 50 countries.",
+    "icon": "travel_explore",
+    "rule": {
+      "type": "countries",
+      "n": 50
+    }
+  },
+  {
+    "id": "cooks-1",
+    "title": "First Bite",
+    "description": "Cook your first recipe.",
+    "icon": "restaurant",
+    "rule": {
+      "type": "cooks",
+      "n": 1
+    }
+  },
+  {
+    "id": "cooks-10",
+    "title": "Home Cook",
+    "description": "Cook 10 recipes.",
+    "icon": "restaurant_menu",
+    "rule": {
+      "type": "cooks",
+      "n": 10
+    }
+  },
+  {
+    "id": "cooks-25",
+    "title": "Kitchen Regular",
+    "description": "Cook 25 recipes.",
+    "icon": "outdoor_grill",
+    "rule": {
+      "type": "cooks",
+      "n": 25
+    }
+  },
+  {
+    "id": "cooks-50",
+    "title": "Sous Chef",
+    "description": "Cook 50 recipes.",
+    "icon": "military_tech",
+    "rule": {
+      "type": "cooks",
+      "n": 50
+    }
+  },
+  {
+    "id": "cooks-100",
+    "title": "Head Chef",
+    "description": "Cook 100 recipes.",
+    "icon": "workspace_premium",
+    "rule": {
+      "type": "cooks",
+      "n": 100
+    }
+  },
+  {
+    "id": "cooks-250",
+    "title": "Master of the Stove",
+    "description": "Cook 250 recipes.",
+    "icon": "emoji_events",
+    "rule": {
+      "type": "cooks",
+      "n": 250
+    }
+  },
+  {
+    "id": "region-africa",
+    "title": "Safari Supper",
+    "description": "Cook dishes from 3 African countries.",
+    "icon": "explore",
+    "rule": {
+      "type": "region",
+      "n": 3,
+      "region": "Africa"
+    }
+  },
+  {
+    "id": "region-americas",
+    "title": "Pan-American Pan",
+    "description": "Cook dishes from 3 countries in the Americas.",
+    "icon": "explore",
+    "rule": {
+      "type": "region",
+      "n": 3,
+      "region": "Americas"
+    }
+  },
+  {
+    "id": "region-asia",
+    "title": "Silk Road Spoon",
+    "description": "Cook dishes from 3 Asian countries.",
+    "icon": "explore",
+    "rule": {
+      "type": "region",
+      "n": 3,
+      "region": "Asia"
+    }
+  },
+  {
+    "id": "region-europe",
+    "title": "Grand Tour",
+    "description": "Cook dishes from 3 European countries.",
+    "icon": "explore",
+    "rule": {
+      "type": "region",
+      "n": 3,
+      "region": "Europe"
+    }
+  },
+  {
+    "id": "region-middle-east",
+    "title": "Spice Route",
+    "description": "Cook dishes from 3 Middle Eastern countries.",
+    "icon": "explore",
+    "rule": {
+      "type": "region",
+      "n": 3,
+      "region": "Middle East"
+    }
+  },
+  {
+    "id": "region-oceania",
+    "title": "Island Hopper",
+    "description": "Cook dishes from 3 countries in Oceania.",
+    "icon": "explore",
+    "rule": {
+      "type": "region",
+      "n": 3,
+      "region": "Oceania"
+    }
+  },
+  {
+    "id": "streak-3",
+    "title": "On a Roll",
+    "description": "Cook on 3 days in a row.",
+    "icon": "local_fire_department",
+    "rule": {
+      "type": "streak",
+      "n": 3
+    }
+  },
+  {
+    "id": "streak-7",
+    "title": "Week of Flavour",
+    "description": "Cook on 7 days in a row.",
+    "icon": "local_fire_department",
+    "rule": {
+      "type": "streak",
+      "n": 7
+    }
+  },
+  {
+    "id": "streak-14",
+    "title": "Fortnight Feast",
+    "description": "Cook on 14 days in a row.",
+    "icon": "local_fire_department",
+    "rule": {
+      "type": "streak",
+      "n": 14
+    }
+  },
+  {
+    "id": "streak-30",
+    "title": "Unstoppable Chef",
+    "description": "Cook on 30 days in a row.",
+    "icon": "whatshot",
+    "rule": {
+      "type": "streak",
+      "n": 30
+    }
+  },
+  {
+    "id": "cuisines-5",
+    "title": "Taste Tester",
+    "description": "Cook dishes from 5 different cuisines.",
+    "icon": "ramen_dining",
+    "rule": {
+      "type": "cuisines",
+      "n": 5
+    }
+  },
+  {
+    "id": "cuisines-15",
+    "title": "Flavour Collector",
+    "description": "Cook dishes from 15 different cuisines.",
+    "icon": "lunch_dining",
+    "rule": {
+      "type": "cuisines",
+      "n": 15
+    }
+  },
+  {
+    "id": "cuisines-30",
+    "title": "Cuisine Connoisseur",
+    "description": "Cook dishes from 30 different cuisines.",
+    "icon": "star",
+    "rule": {
+      "type": "cuisines",
+      "n": 30
+    }
+  },
+  {
+    "id": "diet-vegan-10",
+    "title": "Plant Power",
+    "description": "Cook 10 vegan recipes.",
+    "icon": "eco",
+    "rule": {
+      "type": "diet",
+      "n": 10,
+      "diet": "vegan"
+    }
+  },
+  {
+    "id": "diet-jain-10",
+    "title": "Root-Free Wonder",
+    "description": "Cook 10 Jain-friendly recipes.",
+    "icon": "spa",
+    "rule": {
+      "type": "diet",
+      "n": 10,
+      "diet": "jain"
+    }
+  },
+  {
+    "id": "diet-vrat-10",
+    "title": "Fasting Feast",
+    "description": "Cook 10 vrat-friendly recipes.",
+    "icon": "self_improvement",
+    "rule": {
+      "type": "diet",
+      "n": 10,
+      "diet": "vrat"
+    }
+  },
+  {
+    "id": "course-dessert-10",
+    "title": "Sweet Tooth",
+    "description": "Cook 10 desserts.",
+    "icon": "cake",
+    "rule": {
+      "type": "course",
+      "n": 10,
+      "course": "dessert"
+    }
+  },
+  {
+    "id": "course-bread-10",
+    "title": "Bread Winner",
+    "description": "Bake or cook 10 breads.",
+    "icon": "bakery_dining",
+    "rule": {
+      "type": "course",
+      "n": 10,
+      "course": "bread"
+    }
+  },
+  {
+    "id": "course-soup-10",
+    "title": "Soup Sage",
+    "description": "Cook 10 soups.",
+    "icon": "soup_kitchen",
+    "rule": {
+      "type": "course",
+      "n": 10,
+      "course": "soup"
+    }
+  },
+  {
+    "id": "course-breakfast-10",
+    "title": "Rise and Dine",
+    "description": "Cook 10 breakfasts.",
+    "icon": "breakfast_dining",
+    "rule": {
+      "type": "course",
+      "n": 10,
+      "course": "breakfast"
+    }
+  },
+  {
+    "id": "favorites-10",
+    "title": "Heart Collector",
+    "description": "Save 10 recipes to your favourites.",
+    "icon": "favorite",
+    "rule": {
+      "type": "favorites",
+      "n": 10
+    }
+  },
+  {
+    "id": "favorites-25",
+    "title": "Treasure Chest",
+    "description": "Save 25 recipes to your favourites.",
+    "icon": "bookmarks",
+    "rule": {
+      "type": "favorites",
+      "n": 25
+    }
+  },
+  {
+    "id": "quiz-10",
+    "title": "Quiz Whiz",
+    "description": "Answer 10 food quiz questions correctly.",
+    "icon": "quiz",
+    "rule": {
+      "type": "quiz",
+      "n": 10
+    }
+  },
+  {
+    "id": "quiz-50",
+    "title": "Food Scholar",
+    "description": "Answer 50 food quiz questions correctly.",
+    "icon": "school",
+    "rule": {
+      "type": "quiz",
+      "n": 50
+    }
+  }
+]
