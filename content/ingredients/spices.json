@@ -302,7 +302,7 @@
  {
   "id": "fenugreek_seeds",
   "name": "Fenugreek seeds",
-  "aka": ["methi dana", "methi seeds", "vendhayam", "menthulu", "menthya", "methi", "hilbeh", "shambalileh"],
+  "aka": ["methi dana", "methi seeds", "vendhayam", "menthulu", "menthya", "hilbeh", "shambalileh"],
   "aisle": "spices",
   "tags": ["spice", "seed"],
   "allergens": [],
@@ -326,7 +326,7 @@
  {
   "id": "mustard_seeds",
   "name": "Mustard seeds (black/brown)",
-  "aka": ["rai", "sarson", "kadugu", "avalu", "sasive", "shorshe", "mohri", "brown mustard seeds"],
+  "aka": ["rai", "kadugu", "avalu", "sasive", "shorshe", "mohri", "brown mustard seeds"],
   "aisle": "spices",
   "tags": ["spice", "seed"],
   "allergens": ["mustard"],
@@ -602,7 +602,7 @@
  {
   "id": "dried_rose_petals",
   "name": "Dried rose petals",
-  "aka": ["gulab ki pankhudi", "gul", "rose buds", "gol-e mohammadi"],
+  "aka": ["gulab ki pankhudi", "rose buds", "gol-e mohammadi"],
   "aisle": "spices",
   "tags": ["spice"],
   "allergens": [],
@@ -746,7 +746,7 @@
  {
   "id": "dried_oregano",
   "name": "Dried oregano",
-  "aka": ["oregano", "Mexican oregano", "rigani", "origano", "mexican oregano"],
+  "aka": ["oregano", "Mexican oregano", "rigani", "origano"],
   "aisle": "spices",
   "tags": ["herb", "spice"],
   "allergens": [],
@@ -836,18 +836,6 @@
   "allergens": [],
   "nutrition": {"kcal": 270, "protein": 20, "carbs": 45, "fat": 4.4, "fiber": 13.6, "sugar": 0, "sodium_mg": 208},
   "gramsPer": {"tsp": 1, "tbsp": 3},
-  "price": {"INR": 1200, "USD": 25},
-  "staple": false
- },
- {
-  "id": "dried_parsley",
-  "name": "Dried parsley",
-  "aka": ["parsley flakes"],
-  "aisle": "spices",
-  "tags": ["herb", "spice"],
-  "allergens": [],
-  "nutrition": {"kcal": 292, "protein": 26.6, "carbs": 50.6, "fat": 5.5, "fiber": 26.7, "sugar": 7.3, "sodium_mg": 452},
-  "gramsPer": {"tsp": 0.5, "tbsp": 1.5},
   "price": {"INR": 1200, "USD": 25},
   "staple": false
  },
@@ -1130,7 +1118,7 @@
  {
   "id": "shichimi_togarashi",
   "name": "Shichimi togarashi",
-  "aka": ["seven spice", "togarashi", "nanami togarashi"],
+  "aka": ["togarashi", "shichimi", "nanami togarashi"],
   "aisle": "spices",
   "tags": ["spice"],
   "allergens": ["sesame"],

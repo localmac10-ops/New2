@@ -744,18 +744,6 @@
   "staple": false
  },
  {
-  "id": "red_cabbage",
-  "name": "Red cabbage",
-  "aka": ["purple cabbage"],
-  "aisle": "produce",
-  "tags": ["vegetable", "leafy"],
-  "allergens": [],
-  "nutrition": {"kcal": 31, "protein": 1.4, "carbs": 7.4, "fat": 0.2, "fiber": 2.1, "sugar": 3.8, "sodium_mg": 27},
-  "gramsPer": {"piece": 900, "cup": 89},
-  "price": {"INR": 120, "USD": 3.5},
-  "staple": false
- },
- {
   "id": "napa_cabbage",
   "name": "Napa cabbage",
   "aka": ["chinese cabbage", "wombok", "baechu", "wong bok"],
@@ -825,18 +813,6 @@
   "nutrition": {"kcal": 81, "protein": 5.4, "carbs": 14.5, "fat": 0.4, "fiber": 5.1, "sugar": 5.7, "sodium_mg": 5},
   "gramsPer": {"cup": 145, "tbsp": 9},
   "price": {"INR": 80, "USD": 5},
-  "staple": false
- },
- {
-  "id": "snow_peas",
-  "name": "Snow peas",
-  "aka": ["mangetout", "sugar snap peas"],
-  "aisle": "produce",
-  "tags": ["vegetable"],
-  "allergens": [],
-  "nutrition": {"kcal": 42, "protein": 2.8, "carbs": 7.6, "fat": 0.2, "fiber": 2.6, "sugar": 4, "sodium_mg": 4},
-  "gramsPer": {"cup": 63, "handful": 30},
-  "price": {"INR": 400, "USD": 8},
   "staple": false
  },
  {
@@ -993,18 +969,6 @@
   "nutrition": {"kcal": 20, "protein": 2.2, "carbs": 3.9, "fat": 0.1, "fiber": 2.1, "sugar": 1.9, "sodium_mg": 2},
   "gramsPer": {"piece": 16, "cup": 134},
   "price": {"INR": 1200, "USD": 9},
-  "staple": false
- },
- {
-  "id": "rhubarb",
-  "name": "Rhubarb",
-  "aka": ["rhubarb stalks"],
-  "aisle": "produce",
-  "tags": ["vegetable"],
-  "allergens": [],
-  "nutrition": {"kcal": 21, "protein": 0.9, "carbs": 4.5, "fat": 0.2, "fiber": 1.8, "sugar": 1.1, "sodium_mg": 4},
-  "gramsPer": {"piece": 50, "cup": 122},
-  "price": {"INR": 600, "USD": 10},
   "staple": false
  },
  {
@@ -1332,18 +1296,6 @@
   "staple": false
  },
  {
-  "id": "sage",
-  "name": "Sage (fresh)",
-  "aka": ["salvia", "fresh sage leaves"],
-  "aisle": "herbs",
-  "tags": ["herb"],
-  "allergens": [],
-  "nutrition": {"kcal": 44, "protein": 1.6, "carbs": 6, "fat": 1.3, "fiber": 4, "sugar": 0, "sodium_mg": 4},
-  "gramsPer": {"piece": 1, "sprig": 2, "tbsp": 2},
-  "price": {"INR": 1500, "USD": 40},
-  "staple": false
- },
- {
   "id": "tarragon",
   "name": "Tarragon (fresh)",
   "aka": ["estragon", "tarkhun"],
@@ -1389,18 +1341,6 @@
   "nutrition": {"kcal": 35, "protein": 0.5, "carbs": 8, "fat": 0.2, "fiber": 3, "sugar": 0, "sodium_mg": 5},
   "gramsPer": {"piece": 4},
   "price": {"INR": 300, "USD": 20},
-  "staple": false
- },
- {
-  "id": "perilla_leaves",
-  "name": "Perilla leaves",
-  "aka": ["kkaennip", "sesame leaves", "shiso (substitute)"],
-  "aisle": "herbs",
-  "tags": ["herb", "leafy"],
-  "allergens": [],
-  "nutrition": {"kcal": 37, "protein": 3.9, "carbs": 7, "fat": 0.1, "fiber": 7, "sugar": 0, "sodium_mg": 3},
-  "gramsPer": {"piece": 2, "handful": 15},
-  "price": {"INR": 1500, "USD": 30},
   "staple": false
  },
  {
@@ -1629,18 +1569,6 @@
   "nutrition": {"kcal": 57, "protein": 0.7, "carbs": 14.5, "fat": 0.3, "fiber": 2.4, "sugar": 10, "sodium_mg": 1},
   "gramsPer": {"cup": 148, "handful": 40},
   "price": {"INR": 1500, "USD": 12},
-  "staple": false
- },
- {
-  "id": "raspberries",
-  "name": "Raspberries",
-  "aka": ["raspberry", "framboise"],
-  "aisle": "produce",
-  "tags": ["fruit", "vrat_ok"],
-  "allergens": [],
-  "nutrition": {"kcal": 52, "protein": 1.2, "carbs": 11.9, "fat": 0.7, "fiber": 6.5, "sugar": 4.4, "sodium_mg": 1},
-  "gramsPer": {"cup": 123, "handful": 40},
-  "price": {"INR": 2000, "USD": 14},
   "staple": false
  },
  {

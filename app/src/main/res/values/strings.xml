@@ -185,6 +185,7 @@
     <string name="start_timer">Start %1$s timer</string>
     <string name="timers">Timers</string>
     <string name="timer_done">%1$s is done!</string>
+    <string name="timer_finished">Done!</string>
     <string name="timer_running">%1$s: %2$s left</string>
     <string name="timer_label_step">Step %1$d</string>
     <string name="cancel_timer">Cancel timer</string>
@@ -374,4 +375,13 @@
     <string name="onboard_diet">Any diet preferences?</string>
     <string name="onboard_start">Let\'s cook</string>
     <string name="onboard_skip">Skip</string>
+    <string name="ok">OK</string>
+    <string name="all">All</string>
+    <string name="map_has_recipes">Has recipes</string>
+    <string name="passport_regions">Regions explored</string>
+    <string name="quiz_not_enough">Not enough dishes yet for a quiz. Check back after the next content update.</string>
+    <plurals name="cooked_times">
+        <item quantity="one">Cooked %1$d time</item>
+        <item quantity="other">Cooked %1$d times</item>
+    </plurals>
 </resources>

@@ -2,7 +2,7 @@
  {
   "id": "chicken_whole",
   "name": "Whole chicken",
-  "aka": ["murgh", "murgi", "kozhi", "kodi", "whole bird", "pollo entero"],
+  "aka": ["murgi", "kodi", "whole bird", "pollo entero"],
   "aisle": "meat",
   "tags": ["meat", "poultry"],
   "allergens": [],
@@ -578,7 +578,7 @@
  {
   "id": "salmon",
   "name": "Salmon",
-  "aka": ["salmon fillet", "laks", "lax", "sake (fish)"],
+  "aka": ["salmon fillet", "laks", "lax"],
   "aisle": "seafood",
   "tags": ["fish"],
   "allergens": ["fish"],
@@ -722,7 +722,7 @@
  {
   "id": "dried_fish",
   "name": "Dried salted fish",
-  "aka": ["sukhi machhi", "karuvadu", "unakka meen", "sukka bombil", "bombay duck (dried)", "shutki", "Maldive fish (substitute)"],
+  "aka": ["sukhi machhi", "karuvadu", "unakka meen", "sukka bombil", "bombay duck (dried)", "shutki"],
   "aisle": "seafood",
   "tags": ["fish"],
   "allergens": ["fish"],
@@ -746,7 +746,7 @@
  {
   "id": "prawns",
   "name": "Prawns (shrimp)",
-  "aka": ["jhinga", "jhinge", "chingri", "chemmeen", "era", "royya", "kolambi", "shrimp", "camarón", "gambas", "udang"],
+  "aka": ["jhinga", "chingri", "chemmeen", "era", "royya", "kolambi", "shrimp", "camarón", "gambas", "udang"],
   "aisle": "seafood",
   "tags": ["seafood"],
   "allergens": ["shellfish"],

@@ -19,6 +19,7 @@ class AppContainer(context: Context) {
     val settings = SettingsRepository(context)
     val content = ContentRepository(context, db, importer, appScope)
     val user = UserRepository(db, importer)
+    val timers = com.recipeatlas.timers.KitchenTimers(context.applicationContext, appScope)
 }
 
 class RecipeAtlasApp : Application() {

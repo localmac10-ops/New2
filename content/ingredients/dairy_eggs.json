@@ -194,7 +194,7 @@
  {
   "id": "heavy_cream",
   "name": "Heavy cream",
-  "aka": ["whipping cream", "double cream", "thickened cream", "crème fraîche (substitute)", "crème entière"],
+  "aka": ["whipping cream", "whipped cream", "double cream", "thickened cream", "crème fraîche (substitute)", "crème entière"],
   "aisle": "dairy",
   "tags": ["dairy", "liquid"],
   "allergens": ["dairy"],
@@ -449,7 +449,7 @@
   "aka": ["ice cream", "kulfi (substitute)", "helado"],
   "aisle": "frozen",
   "tags": ["dairy", "sweetener"],
-  "allergens": ["dairy", "egg"],
+  "allergens": ["dairy"],
   "nutrition": {"kcal": 207, "protein": 3.5, "carbs": 23.6, "fat": 11, "fiber": 0.7, "sugar": 21.2, "sodium_mg": 80},
   "gramsPer": {"cup": 132, "piece": 66},
   "price": {"INR": 300, "USD": 7},
@@ -489,30 +489,6 @@
   "nutrition": {"kcal": 322, "protein": 15.9, "carbs": 3.6, "fat": 26.5, "fiber": 0, "sugar": 0.6, "sodium_mg": 48},
   "gramsPer": {"piece": 17, "tbsp": 17},
   "price": {"INR": 140, "USD": 6.5},
-  "staple": false
- },
- {
-  "id": "duck_egg",
-  "name": "Duck egg",
-  "aka": ["batakh ka anda", "salted duck egg (substitute)"],
-  "aisle": "eggs",
-  "tags": ["egg", "whole"],
-  "allergens": ["egg"],
-  "nutrition": {"kcal": 185, "protein": 12.8, "carbs": 1.5, "fat": 13.8, "fiber": 0, "sugar": 0.9, "sodium_mg": 146},
-  "gramsPer": {"piece": 70},
-  "price": {"INR": 300, "USD": 12},
-  "staple": false
- },
- {
-  "id": "quail_egg",
-  "name": "Quail eggs",
-  "aka": ["bater ka anda", "uzura no tamago"],
-  "aisle": "eggs",
-  "tags": ["egg", "whole"],
-  "allergens": ["egg"],
-  "nutrition": {"kcal": 158, "protein": 13, "carbs": 0.4, "fat": 11.1, "fiber": 0, "sugar": 0.4, "sodium_mg": 141},
-  "gramsPer": {"piece": 9},
-  "price": {"INR": 500, "USD": 20},
   "staple": false
  }
 ]
