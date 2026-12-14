@@ -1,0 +1,1255 @@
+{
+ "cuisine": "bangladeshi",
+ "recipes": [
+  {
+   "id": "panta-ilish",
+   "title": "Panta Ilish",
+   "country": "BD",
+   "cuisine": "bangladeshi",
+   "course": "main",
+   "description": "Cool overnight-soaked rice with crisp turmeric-fried hilsa, raw onion, green chilli and mustard oil.",
+   "story": "Panta bhat, rice left to soak overnight in water, was long the breakfast of farmers in rural Bengal. Eating it with fried ilish has become the signature meal of Pohela Boishakh, the Bangla New Year, celebrated across Bangladesh in mid-April.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "rice",
+    "festive",
+    "comfort",
+    "fried"
+   ],
+   "seasons": [
+    "spring",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "cooked the day before, cooled"
+    },
+    {
+     "id": "water",
+     "qty": 750,
+     "unit": "ml",
+     "note": "cool drinking water"
+    },
+    {
+     "id": "hilsa",
+     "qty": 4,
+     "unit": "piece",
+     "note": "steaks, about 80 g each"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "green_chili",
+     "qty": 4,
+     "unit": "piece",
+     "group": "To serve"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 4,
+     "unit": "piece",
+     "note": "fried in the fish oil",
+     "group": "To serve"
+    },
+    {
+     "id": "lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "The night before, cover the cooled cooked rice with the water in a clay or steel bowl, cover with a cloth and leave at room temperature for 8-12 hours until it smells faintly sour.",
+     "timerSec": 36000
+    },
+    {
+     "text": "Rub the hilsa steaks with turmeric, chilli powder and 1 tsp salt and rest for 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the mustard oil in a frying pan over medium-high heat until it just smokes, then lower the heat to medium."
+    },
+    {
+     "text": "Slide in the fish and fry for 4 minutes per side until golden and crisp at the edges. Fry the dried chillies in the same oil for 20 seconds until dark red.",
+     "timerSec": 480
+    },
+    {
+     "text": "Season the soaked rice and some of its water with the remaining salt and spoon into bowls."
+    },
+    {
+     "text": "Serve with the fried hilsa, a drizzle of the fish oil, raw onion, green chillies, fried red chillies and lime, plus any bhorta you like."
+    }
+   ],
+   "tips": [
+    "Hilsa has many fine bones; eat slowly with your fingers to feel for them.",
+    "Save the fish-frying oil: it is the best part, poured over the rice."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2EEE3",
+     "#D9A436",
+     "#8B2E1A"
+    ]
+   }
+  },
+  {
+   "id": "dhakai-kacchi-biryani",
+   "title": "Dhakai Kacchi Biryani",
+   "country": "BD",
+   "cuisine": "bangladeshi",
+   "course": "main",
+   "description": "Raw marinated mutton sealed under rice and potatoes and slow-cooked together, scented with kewra, saffron and ghee.",
+   "story": "Kacchi means raw: the marinated meat goes into the pot uncooked and steams together with the parboiled rice. Old Dhaka's biryani houses made this the essential dish of Bangladeshi weddings and Eid feasts.",
+   "servings": 8,
+   "prepMin": 60,
+   "cookMin": 100,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "festive",
+    "party"
+   ],
+   "seasons": [
+    "eid",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "mutton",
+     "qty": 1200,
+     "unit": "g",
+     "note": "bone-in, large pieces"
+    },
+    {
+     "id": "curd",
+     "qty": 1,
+     "unit": "cup",
+     "note": "whisked"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "garam_masala",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "fried_onions",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "divided"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "plum",
+     "qty": 8,
+     "unit": "piece",
+     "note": "dried plums (alu bukhara)"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "ghee",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "potato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "peeled, halved, fried golden"
+    },
+    {
+     "id": "basmati_rice",
+     "qty": 4,
+     "unit": "cup",
+     "note": "soaked 30 min"
+    },
+    {
+     "id": "water",
+     "qty": 3500,
+     "unit": "ml",
+     "note": "for parboiling"
+    },
+    {
+     "id": "milk",
+     "qty": 120,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "saffron",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "kewra_water",
+     "qty": 10,
+     "unit": "ml"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "cup",
+     "note": "mixed with water into a dough to seal the lid"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Marinate the mutton with yogurt, ginger-garlic paste, chilli, garam masala, half the fried onions, 2 tsp salt, plums and whole spices. Cover and refrigerate for at least 4 hours.",
+     "timerSec": 14400
+    },
+    {
+     "text": "Spread the marinated meat in a wide heavy pot, drizzle with half the ghee and tuck the fried potatoes in between."
+    },
+    {
+     "text": "Boil the water with the remaining salt. Add the rice and cook for 5 minutes until just half cooked; drain well.",
+     "timerSec": 300
+    },
+    {
+     "text": "Layer the rice over the meat. Soak the saffron in the warm milk and pour it over with the kewra water, the rest of the ghee and fried onions."
+    },
+    {
+     "text": "Seal the lid with a rope of dough. Cook on medium-high heat for 10 minutes until you hear a strong sizzle, then on the lowest heat on a flat griddle for 80 minutes.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Rest 10 minutes before breaking the seal. Serve by digging deep so each plate gets meat, potato and rice, with borhani or salad.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Use young goat meat; tough meat will not cook through by steam alone.",
+    "Do not open the pot during cooking: the sealed steam does all the work."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#F1E1B0",
+     "#C47A2C",
+     "#7A3B1C"
+    ]
+   }
+  },
+  {
+   "id": "beef-kala-bhuna",
+   "title": "Beef Kala Bhuna",
+   "country": "BD",
+   "cuisine": "bangladeshi",
+   "course": "main",
+   "description": "Chattogram's near-black beef, fried for hours in mustard oil and roasted spices until dark, dry and intensely savoury.",
+   "story": "Kala bhuna, literally 'black fried', comes from the Chattogram region, where it is served at mezban feasts. The colour comes from long, patient frying rather than any dark ingredient.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 150,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "high-protein",
+    "make-ahead"
+   ],
+   "seasons": [
+    "eid",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 1000,
+     "unit": "g",
+     "note": "with a little fat, 4 cm cubes"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Roasted spice mix"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Roasted spice mix"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Roasted spice mix"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Roasted spice mix"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Roasted spice mix"
+    },
+    {
+     "id": "cloves",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Roasted spice mix"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Roasted spice mix"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "green_chili",
+     "qty": 4,
+     "unit": "piece",
+     "note": "slit"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dry-roast the spice mix in a pan over low heat for 3-4 minutes until fragrant and a shade darker, then grind to a powder.",
+     "timerSec": 210
+    },
+    {
+     "text": "Mix the beef with ginger-garlic paste, chilli powder, turmeric, salt and half the roasted spice powder. Rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the mustard oil in a heavy pot over medium-high heat until it smokes, then cool slightly. Add the bay leaves and onions and fry for 10 minutes until golden.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the beef and fry for 10 minutes on high heat, stirring, until the meat releases its juices.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the water, cover and cook on low heat for 1 to 1½ hours until the beef is tender.",
+     "timerSec": 4800
+    },
+    {
+     "text": "Uncover, add the rest of the spice powder and green chillies, and fry on medium heat, stirring often and scraping the bottom, for 30-40 minutes until all liquid is gone and the beef turns very dark brown and glossy.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Serve with plain rice, paratha or khichuri."
+    }
+   ],
+   "tips": [
+    "The final fry is the whole point: keep going until the meat is nearly black but not burnt.",
+    "It keeps 4-5 days refrigerated and tastes better each day."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#3B2014",
+     "#6E3B1E",
+     "#9C6B2E"
+    ]
+   }
+  },
+  {
+   "id": "bhuna-khichuri",
+   "title": "Bhuna Khichuri",
+   "country": "BD",
+   "cuisine": "bangladeshi",
+   "course": "main",
+   "description": "Fragrant short-grain rice and roasted moong dal cooked in ghee with whole spices, the classic rainy-day meal.",
+   "story": "When the monsoon rains arrive, Bangladeshi households cook khichuri and serve it with fried eggplant, omelette or beef. Bhuna khichuri is the drier, fried version, with every grain separate.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 40,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "comfort",
+    "one-pot"
+   ],
+   "seasons": [
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "short_grain_aromatic_rice",
+     "qty": 1,
+     "unit": "cup",
+     "note": "kalijeera or chinigura, rinsed"
+    },
+    {
+     "id": "moong_dal",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "ghee",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm, grated"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "cloves",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 4,
+     "unit": "piece",
+     "note": "slit"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 720,
+     "unit": "ml",
+     "note": "hot"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dry-roast the moong dal in a heavy pot over medium-low heat, stirring, for 5 minutes until golden and nutty. Rinse and drain.",
+     "timerSec": 300
+    },
+    {
+     "text": "Heat the ghee and oil in the pot over medium heat. Add the whole spices and bay leaves, then the onion, and fry for 6 minutes until golden.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the ginger, turmeric and cumin and stir for 30 seconds, then add the rice and dal and fry for 3-4 minutes until the grains look glossy.",
+     "timerSec": 240
+    },
+    {
+     "text": "Pour in the hot water with salt and green chillies. Bring to a boil, cover and cook on low heat for 18 minutes.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Turn off the heat and let it rest covered for 5 minutes, then fluff gently. Serve with fried eggplant, a fried egg or beef curry.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Roasting the dal is what gives bhuna khichuri its colour and aroma.",
+    "Use oil instead of ghee for a vegan version."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#E7C467",
+     "#B9853A",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "aloo-bhorta",
+   "title": "Aloo Bhorta",
+   "country": "BD",
+   "cuisine": "bangladeshi",
+   "course": "side",
+   "description": "Hand-mashed potato pungent with raw mustard oil, onion, fried chilli and coriander.",
+   "story": "Bhorta, mashed and seasoned vegetables or fish, is everyday Bangladeshi home food. Aloo bhorta is usually the first one children learn to make, mashed by hand with mustard oil.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "quick",
+    "budget",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "medium"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small, finely chopped"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes in salted water for 15-20 minutes until a knife slides in easily. Peel while warm.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Heat 1 tsp of the mustard oil in a small pan over medium heat and fry the dried chillies for 30 seconds until dark and crisp."
+    },
+    {
+     "text": "Crush the fried chillies with the salt and onion in a bowl using your fingers."
+    },
+    {
+     "text": "Add the potatoes, green chilli, coriander and remaining mustard oil and mash everything together by hand until smooth but rustic."
+    },
+    {
+     "text": "Shape into balls or mounds and serve with hot rice and dal."
+    }
+   ],
+   "tips": [
+    "Raw mustard oil is the key flavour; it should make your nose tingle."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F0D88C",
+     "#8B2E1A",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "begun-bhorta",
+   "title": "Begun Bhorta",
+   "country": "BD",
+   "cuisine": "bangladeshi",
+   "course": "side",
+   "description": "Smoky fire-roasted eggplant mashed with mustard oil, raw onion, garlic and green chilli.",
+   "story": "Traditionally the eggplant is buried in the embers of the clay stove after the rice is cooked, giving the mash its deep smoky taste. It is a fixture of winter meals when large round eggplants are in season.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "healthy",
+    "budget",
+    "grill"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 1,
+     "unit": "piece",
+     "note": "large, about 500 g"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small, finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the eggplant with a few drops of oil and roast it directly over a gas flame or under a hot grill, turning every few minutes, for 15-20 minutes until the skin is charred all over and the flesh collapses.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Cover with a bowl for 5 minutes to steam, then peel off the burnt skin and discard the stem.",
+     "timerSec": 300
+    },
+    {
+     "text": "Mash the flesh in a bowl with a fork or your hands."
+    },
+    {
+     "text": "Add onion, garlic, green chilli, coriander, salt and the mustard oil, and mix well. Taste and adjust salt. Serve at room temperature with rice."
+    }
+   ],
+   "tips": [
+    "A few blackened flecks of skin left in add extra smokiness."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A6A4F",
+     "#4C8C2B",
+     "#D8C9A3"
+    ]
+   }
+  },
+  {
+   "id": "morog-polao",
+   "title": "Morog Polao",
+   "country": "BD",
+   "cuisine": "bangladeshi",
+   "course": "main",
+   "description": "Wedding-style chicken pilaf: aromatic short-grain rice cooked in chicken broth and ghee, layered with a rich yogurt-braised chicken.",
+   "story": "Morog polao is the centrepiece of many Bangladeshi weddings and celebrations. It is traditionally made with small, fragrant chinigura or kalijeera rice and a mild, creamy chicken roast.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 70,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "festive",
+    "party"
+   ],
+   "seasons": [
+    "eid",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1000,
+     "unit": "g",
+     "note": "large pieces"
+    },
+    {
+     "id": "curd",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 1.5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 100,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "short_grain_aromatic_rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "chinigura or kalijeera, washed and drained"
+    },
+    {
+     "id": "water",
+     "qty": 1200,
+     "unit": "ml",
+     "note": "hot"
+    },
+    {
+     "id": "milk",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "kewra_water",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "id": "green_chili",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "raisins",
+     "qty": 2,
+     "unit": "tbsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Marinate the chicken with yogurt, ginger-garlic paste, white pepper and 2 tsp salt for 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat half the ghee in a heavy pot over medium heat and fry the onions for 12 minutes until golden; remove half for garnish.",
+     "timerSec": 720
+    },
+    {
+     "text": "Add half the whole spices and the chicken with its marinade. Cook covered on low heat for 25 minutes, stirring now and then, until tender in a thick white gravy. Lift out the chicken and keep the gravy in the pot.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Add the remaining ghee and spices to the pot, then the drained rice, and fry for 4 minutes until the grains turn opaque.",
+     "timerSec": 240
+    },
+    {
+     "text": "Pour in the hot water, remaining salt and sugar. Boil uncovered until the water drops to the level of the rice, about 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Bury the chicken pieces and green chillies in the rice, sprinkle with milk, kewra water and raisins. Cover tightly and cook on the lowest heat for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Rest 5 minutes, then serve topped with the fried onions, with salad and borhani."
+    }
+   ],
+   "tips": [
+    "Small aromatic rice absorbs the ghee beautifully; basmati also works with 10% less water."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#F4E9CC",
+     "#D9B26F",
+     "#8C5A2B"
+    ]
+   }
+  },
+  {
+   "id": "bhapa-pitha",
+   "title": "Bhapa Pitha",
+   "country": "BD",
+   "cuisine": "bangladeshi",
+   "course": "dessert",
+   "description": "Soft steamed rice-flour cakes with a molten centre of date-palm jaggery and fresh coconut.",
+   "story": "In winter, when fresh khejur gur (date palm jaggery) is tapped, steaming bhapa pitha is a cherished ritual. Street vendors sell them hot in the cold mornings and evenings across Bangladesh.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "steamed",
+    "festive"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_flour",
+     "qty": 2,
+     "unit": "cup",
+     "note": "fine, fresh if possible"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml",
+     "note": "lukewarm, approximately"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "date-palm jaggery, grated"
+    },
+    {
+     "id": "coconut",
+     "qty": 1,
+     "unit": "cup",
+     "note": "freshly grated"
+    },
+    {
+     "id": "water",
+     "qty": 1000,
+     "unit": "ml",
+     "note": "for steaming",
+     "group": "For steaming"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the rice flour with salt, then sprinkle in lukewarm water a little at a time, rubbing between your palms, until it feels like damp sand that holds when squeezed. Pass through a sieve to make it fluffy."
+    },
+    {
+     "text": "Bring water to a boil in a wide pot. Cover the mouth of the pot with a damp muslin cloth tied tightly, with a small hole in the centre for steam."
+    },
+    {
+     "text": "Loosely fill a small bowl halfway with flour, add a spoonful each of jaggery and coconut, then cover with more flour. Do not pack it down."
+    },
+    {
+     "text": "Cover the bowl with a damp cloth, invert it over the steam hole and lift the bowl away so the cake sits on the cloth."
+    },
+    {
+     "text": "Cover with a lid and steam for 4-5 minutes until the cake is firm and opaque.",
+     "timerSec": 270
+    },
+    {
+     "text": "Lift off with the cloth, repeat with the remaining mixture and serve hot."
+    }
+   ],
+   "tips": [
+    "The flour must be moist but loose; if it is too wet the cakes become dense.",
+    "Use soft dark jaggery if date-palm jaggery is unavailable."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F6F1E6",
+     "#7A4A24",
+     "#E9DCC0"
+    ]
+   }
+  },
+  {
+   "id": "mishti-doi-bogura",
+   "title": "Mishti Doi (Bogura style)",
+   "country": "BD",
+   "cuisine": "bangladeshi",
+   "course": "dessert",
+   "description": "Thick, caramel-sweet set yogurt made in clay pots, famous from the town of Bogura.",
+   "story": "Bogura in northern Bangladesh is renowned for its doi, made in unglazed clay pots that absorb excess moisture as the yogurt sets. A pot of sweet yogurt is a customary gift and a must at celebrations.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "make-ahead",
+    "festive"
+   ],
+   "seasons": [
+    "everyday",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "milk",
+     "qty": 1000,
+     "unit": "ml",
+     "note": "full-fat"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "divided"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "curd",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "plain yogurt starter, at room temperature"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the milk in a heavy pan, then simmer on low heat for 25-30 minutes, stirring often, until reduced to about two-thirds.",
+     "timerSec": 1650
+    },
+    {
+     "text": "In another pan melt 3 tbsp of the sugar with the water over medium heat, swirling, until it turns a deep amber caramel, about 4 minutes."
+    },
+    {
+     "text": "Carefully pour a ladle of hot milk into the caramel (it will splutter), stir until dissolved, then pour it back into the milk with the rest of the sugar. Stir until dissolved."
+    },
+    {
+     "text": "Cool the milk until it feels warm but not hot on your finger, about 40-45°C."
+    },
+    {
+     "text": "Whisk the starter with a little warm milk, then stir it into the pot. Pour into clay pots or a bowl."
+    },
+    {
+     "text": "Cover and leave in a warm, still place (such as an oven with only the light on) for 8-10 hours until set.",
+     "timerSec": 32400
+    },
+    {
+     "text": "Chill for at least 3 hours before serving.",
+     "timerSec": 10800
+    }
+   ],
+   "tips": [
+    "Clay pots give the firmest set; soak them in water and dry them before use.",
+    "Do not move the pots while the yogurt is setting."
+   ],
+   "art": {
+    "vessel": "jar",
+    "colors": [
+     "#D9A86C",
+     "#B3773C",
+     "#F3E2C7"
+    ]
+   }
+  },
+  {
+   "id": "chotpoti",
+   "title": "Chotpoti",
+   "country": "BD",
+   "cuisine": "bangladeshi",
+   "course": "snack",
+   "description": "Dhaka's favourite street snack: soft white peas and potato with egg, onion, chilli and a sharp tamarind dressing.",
+   "story": "Chotpoti is sold from carts all over Dhaka, often alongside fuchka, and is especially popular as an iftar snack in Ramadan. Vendors crush crisp fuchka shells on top for crunch.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 50,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "street-food",
+    "budget",
+    "high-protein"
+   ],
+   "seasons": [
+    "ramadan",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "dried_white_peas",
+     "qty": 1,
+     "unit": "cup",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "boiled, cubed"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "hard-boiled, grated or chopped"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "roasted_cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "puri_shells",
+     "qty": 8,
+     "unit": "piece",
+     "note": "crushed",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the drained peas with water, turmeric and salt for 40-45 minutes until very soft but still holding shape (or pressure-cook 12 minutes).",
+     "timerSec": 2550
+    },
+    {
+     "text": "Add the potato cubes and simmer 5 minutes, mashing a few peas to thicken the mixture slightly.",
+     "timerSec": 300
+    },
+    {
+     "text": "Make the tok (tamarind water): mix the tamarind paste with sugar, black salt, half the cumin and 4 tbsp water."
+    },
+    {
+     "text": "Spoon the warm peas into bowls. Top with onion, green chilli, egg and coriander."
+    },
+    {
+     "text": "Drizzle with tamarind water, sprinkle with chilli powder and remaining cumin, and finish with crushed fuchka shells. Serve immediately."
+    }
+   ],
+   "tips": [
+    "Keep toppings separate and assemble each bowl just before eating."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E6CF95",
+     "#8B4A1E",
+     "#4C8C2B"
+    ]
+   }
+  }
+ ]
+}

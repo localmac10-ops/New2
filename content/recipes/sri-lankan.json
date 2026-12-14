@@ -1,0 +1,1270 @@
+{
+ "cuisine": "sri-lankan",
+ "recipes": [
+  {
+   "id": "kiribath",
+   "title": "Kiribath with Lunu Miris",
+   "country": "LK",
+   "cuisine": "sri-lankan",
+   "course": "breakfast",
+   "description": "Creamy coconut-milk rice set into diamonds, served with a fiery onion-chilli relish.",
+   "story": "Kiribath, 'milk rice', is cooked for auspicious moments in Sri Lanka: the first meal of the Sinhala and Tamil New Year in April, the first day of each month, birthdays and new beginnings. It is cut into diamond shapes and eaten with lunu miris.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "breakfast",
+    "festive",
+    "rice"
+   ],
+   "seasons": [
+    "spring",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "white short- or medium-grain, rinsed"
+    },
+    {
+     "id": "water",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml",
+     "note": "thick"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "shallot",
+     "qty": 6,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Lunu miris"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Lunu miris"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Lunu miris"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Lunu miris"
+    },
+    {
+     "id": "bonito_flakes",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "Maldive fish, pounded",
+     "optional": true,
+     "group": "Lunu miris"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the rice and water in a heavy pot, bring to a boil, then cover and simmer on low heat for 15 minutes until the water is absorbed and the rice is very soft.",
+     "timerSec": 900
+    },
+    {
+     "text": "Stir in the coconut milk and salt and cook on low heat, stirring constantly, for 8-10 minutes until the mixture is thick and creamy and pulls away from the pot.",
+     "timerSec": 540
+    },
+    {
+     "text": "Spread onto a flat plate or tray lined with a banana leaf, to about 2.5 cm thick, and smooth the top with the back of an oiled spoon or a folded banana leaf."
+    },
+    {
+     "text": "Leave to cool and firm for 10 minutes, then cut into diamond shapes.",
+     "timerSec": 600
+    },
+    {
+     "text": "For lunu miris, pound the shallots, chilli flakes, salt and Maldive fish if using in a mortar to a coarse paste, then stir in the lime juice."
+    },
+    {
+     "text": "Serve the kiribath warm with lunu miris, or with jaggery and banana for a sweet version."
+    }
+   ],
+   "tips": [
+    "Stir constantly once the coconut milk goes in; it catches quickly.",
+    "Without the Maldive fish the whole plate is vegan."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F7F3E8",
+     "#C0392B",
+     "#8E44AD"
+    ]
+   }
+  },
+  {
+   "id": "pol-sambol",
+   "title": "Pol Sambol",
+   "country": "LK",
+   "cuisine": "sri-lankan",
+   "course": "condiment",
+   "description": "Fresh grated coconut rubbed with chilli, shallot and lime into a bright red, zingy relish.",
+   "story": "Pol sambol appears at almost every Sri Lankan meal, from rice and curry to hoppers and bread. It is traditionally ground on a stone grinding slab (miris gala) so the coconut stays fluffy rather than pasty.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "no-cook",
+    "quick",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "coconut",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "freshly grated"
+    },
+    {
+     "id": "shallot",
+     "qty": 4,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "for colour"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 20,
+     "unit": "ml"
+    },
+    {
+     "id": "bonito_flakes",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "Maldive fish, pounded",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the shallots, chilli flakes, chilli powder, salt and Maldive fish if using in a mortar until they form a rough paste."
+    },
+    {
+     "text": "Add the coconut and keep pounding lightly, or rub with your fingers, for 2 minutes until the coconut turns evenly red and slightly moist."
+    },
+    {
+     "text": "Squeeze in the lime juice, mix and taste: it should be salty, sour and hot in balance."
+    },
+    {
+     "text": "Serve fresh the same day with rice and curry, hoppers or bread."
+    }
+   ],
+   "tips": [
+    "Frozen grated coconut works well; thaw it fully first.",
+    "Dried coconut needs soaking in a little warm water to become soft."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E85D3A",
+     "#F6E9D7",
+     "#7A2E1A"
+    ]
+   }
+  },
+  {
+   "id": "parippu",
+   "title": "Parippu (Sri Lankan Dhal Curry)",
+   "country": "LK",
+   "cuisine": "sri-lankan",
+   "course": "main",
+   "description": "Red lentils simmered in coconut milk with turmeric and pandan, finished with a tempering of mustard seeds and curry leaves.",
+   "story": "Parippu is the most everyday curry in Sri Lanka, cooked in nearly every household and served at almost every rice-and-curry meal. Its gentle creaminess balances the hotter dishes on the plate.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "curry",
+    "healthy",
+    "budget",
+    "one-pot",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "masoor_dal",
+     "qty": 1,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "water",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "slit"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 1,
+     "unit": "piece",
+     "note": "5 cm piece"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "shallot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the lentils, water, onion, garlic, green chillies, turmeric, curry leaves, pandan and cinnamon in a pot. Bring to a boil and skim the foam."
+    },
+    {
+     "text": "Simmer on medium-low heat for 15 minutes until the lentils are soft and starting to break down.",
+     "timerSec": 900
+    },
+    {
+     "text": "Stir in the coconut milk and salt and simmer gently for 3-4 minutes; do not let it boil hard.",
+     "timerSec": 210
+    },
+    {
+     "text": "For the tempering, heat the coconut oil in a small pan over medium heat. Add mustard seeds and when they pop, the cumin, chillies, shallots and curry leaves. Fry 2 minutes until the shallots are golden."
+    },
+    {
+     "text": "Pour the tempering over the dhal, stir and serve with rice or bread."
+    }
+   ],
+   "tips": [
+    "Keep it pourable: it thickens as it stands, so add hot water when reheating."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2C14E",
+     "#E8A33D",
+     "#2E7D32"
+    ]
+   }
+  },
+  {
+   "id": "fish-ambul-thiyal",
+   "title": "Fish Ambul Thiyal",
+   "country": "LK",
+   "cuisine": "sri-lankan",
+   "course": "main",
+   "description": "Southern Sri Lankan sour fish curry: tuna cubes cooked dry with goraka and black pepper until dark and tangy.",
+   "story": "Ambul thiyal comes from the southern coast around Galle and Matara. Goraka, a sour dried fruit, preserved the fish so well that the dish was traditionally carried on long journeys, cooked in a clay pot until almost dry.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "high-protein",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "tuna",
+     "qty": 600,
+     "unit": "g",
+     "note": "firm fresh tuna, 4 cm cubes"
+    },
+    {
+     "id": "kudampuli",
+     "qty": 5,
+     "unit": "piece",
+     "note": "goraka, soaked 20 min in 4 tbsp hot water"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1.5,
+     "unit": "tbsp",
+     "note": "freshly ground"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grind the soaked goraka with its water, the garlic, ginger, pepper, chilli powder, turmeric and salt to a thick dark paste."
+    },
+    {
+     "text": "Toss the tuna in the paste until every piece is coated."
+    },
+    {
+     "text": "Lay the curry leaves, pandan and cinnamon in the bottom of a clay pot or heavy pan and arrange the fish on top in a single layer."
+    },
+    {
+     "text": "Add the water, cover and cook on low heat for 20 minutes, shaking the pot now and then instead of stirring, so the fish does not break.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Uncover and cook for another 10-15 minutes until the liquid has evaporated and the fish is coated in a thick, almost black sauce. Drizzle with coconut oil.",
+     "timerSec": 750
+    },
+    {
+     "text": "Serve with rice; it keeps for several days and tastes better the next day."
+    }
+   ],
+   "tips": [
+    "Shake rather than stir to keep the cubes whole.",
+    "Kingfish or mackerel can replace tuna."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#3E2418",
+     "#7A4A24",
+     "#2E7D32"
+    ]
+   }
+  },
+  {
+   "id": "kukul-mas-curry",
+   "title": "Sri Lankan Chicken Curry (Kukul Mas)",
+   "country": "LK",
+   "cuisine": "sri-lankan",
+   "course": "main",
+   "description": "Chicken simmered with dark-roasted curry powder, curry leaves, pandan and lemongrass, mellowed with coconut milk.",
+   "story": "Sri Lankan curry powder is roasted until dark before grinding, which gives local curries their deep colour and toasty aroma. Kukul mas curry is a Sunday lunch favourite in many homes.",
+   "servings": 5,
+   "prepMin": 20,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "comfort",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "roasted Sri Lankan type"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm, chopped"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 1,
+     "unit": "piece",
+     "note": "8 cm"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 1,
+     "unit": "piece",
+     "note": "bruised"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "cloves",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 250,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the chicken with curry powder, chilli, turmeric, salt and vinegar and marinate for 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the coconut oil in a heavy pot over medium heat. Add the cinnamon, cardamom, cloves, curry leaves, pandan and lemongrass and fry 1 minute until fragrant."
+    },
+    {
+     "text": "Add the onion, garlic and ginger and fry for 6 minutes until soft and golden.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the chicken and tomato and stir on medium-high heat for 5 minutes until the chicken is coated and sealed.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the water, cover and simmer for 25 minutes until the chicken is cooked through.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Pour in the coconut milk and simmer uncovered for 8-10 minutes until the gravy thickens. Serve with rice, string hoppers or roti.",
+     "timerSec": 540
+    }
+   ],
+   "tips": [
+    "To roast your own curry powder, dry-roast coriander, cumin, fennel, cinnamon, cloves, cardamom and curry leaves until dark brown, then grind."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#7B3A1A",
+     "#C8762E",
+     "#2E7D32"
+    ]
+   }
+  },
+  {
+   "id": "hoppers",
+   "title": "Hoppers (Appa) and Egg Hoppers",
+   "country": "LK",
+   "cuisine": "sri-lankan",
+   "course": "breakfast",
+   "description": "Bowl-shaped fermented rice-and-coconut pancakes, lacy-crisp at the edges and spongy in the centre, some with an egg cooked inside.",
+   "story": "Hoppers are a beloved Sri Lankan breakfast and dinner, cooked in small deep pans called appachatti at home and at roadside hopper stalls. An egg hopper, with a whole egg set in the middle, is eaten with lunu miris or pol sambol.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 30,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "breakfast",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday",
+    "spring"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_flour",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml",
+     "note": "thick"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "for the pan"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "for egg hoppers",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dissolve the sugar and yeast in 4 tbsp of the lukewarm water and leave 10 minutes until foamy.",
+     "timerSec": 600
+    },
+    {
+     "text": "Mix the rice flour with the yeast mixture and the remaining water to a thick batter. Cover and leave in a warm place for 6-8 hours until bubbly and doubled.",
+     "timerSec": 25200
+    },
+    {
+     "text": "Stir in the coconut milk, salt and baking soda to make a batter like thin cream. Rest 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Heat a hopper pan or small deep non-stick wok over medium heat and wipe with a little oil."
+    },
+    {
+     "text": "Pour in a small ladle of batter and immediately swirl the pan in a circle so the batter coats the sides thinly and pools in the centre."
+    },
+    {
+     "text": "For an egg hopper, crack an egg into the centre now. Cover and cook for 3-4 minutes until the edges are golden and crisp and the centre is set.",
+     "timerSec": 210
+    },
+    {
+     "text": "Ease the hopper out with a spatula and serve straight away with pol sambol, lunu miris or curry."
+    }
+   ],
+   "tips": [
+    "The first hopper is usually a test; adjust the batter with a little water if it will not swirl thinly.",
+    "Plain hoppers without egg are vegan."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3E6C8",
+     "#C99A55",
+     "#F2B705"
+    ]
+   }
+  },
+  {
+   "id": "kottu-roti",
+   "title": "Chicken Kottu Roti",
+   "country": "LK",
+   "cuisine": "sri-lankan",
+   "course": "main",
+   "description": "Chopped flatbread stir-fried on a griddle with curried chicken, egg, leek and carrot, the clatter of Sri Lankan nights.",
+   "story": "Kottu is Sri Lanka's best-known street food: cooks chop godamba roti, vegetables and curry on a big iron griddle with two steel blades, making a rhythmic clang you can hear down the street. It began as a way to use leftover roti.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "street-food",
+    "leftover-friendly",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "cup",
+     "group": "Godamba roti"
+    },
+    {
+     "id": "water",
+     "qty": 150,
+     "unit": "ml",
+     "group": "Godamba roti"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Godamba roti"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "divided",
+     "group": "Godamba roti"
+    },
+    {
+     "id": "chicken_thigh",
+     "qty": 350,
+     "unit": "g",
+     "note": "boneless, cubed"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig"
+    },
+    {
+     "id": "leek",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "julienned"
+    },
+    {
+     "id": "cabbage",
+     "qty": 1,
+     "unit": "cup",
+     "note": "shredded"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the maida, water, salt and 1 tbsp oil into a soft dough. Divide into 4 balls, coat with oil and rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Meanwhile simmer the chicken with curry powder, chilli, salt and water for 15 minutes until cooked, leaving a little thick gravy.",
+     "timerSec": 900
+    },
+    {
+     "text": "Stretch each dough ball on an oiled counter as thin as possible, fold into a square and cook on a hot griddle for 1-2 minutes per side until spotted golden. Cool slightly and cut into thin strips."
+    },
+    {
+     "text": "Heat 2 tbsp oil in a large wok or griddle over high heat. Fry the onion, garlic, chilli and curry leaves for 2 minutes, then add leek, carrot and cabbage and stir-fry 3 minutes until just soft.",
+     "timerSec": 180
+    },
+    {
+     "text": "Push the vegetables aside, crack in the eggs and scramble until just set."
+    },
+    {
+     "text": "Add the chicken with its gravy and the roti strips. Chop and toss with the edge of a metal spatula for 3-4 minutes until everything is hot, mixed and slightly crisp.",
+     "timerSec": 210
+    },
+    {
+     "text": "Taste for salt and serve hot, with extra curry gravy on the side."
+    }
+   ],
+   "tips": [
+    "Use leftover parathas or day-old roti to save time.",
+    "Swap the chicken for more egg and vegetables for a vegetarian kottu."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A75B",
+     "#7A4A24",
+     "#6A994E"
+    ]
+   }
+  },
+  {
+   "id": "gotu-kola-sambol",
+   "title": "Gotu Kola Sambol",
+   "country": "LK",
+   "cuisine": "sri-lankan",
+   "course": "salad",
+   "description": "A crisp, finely shredded salad of gotu kola leaves, shallot, green chilli, coconut and lime.",
+   "story": "Gotu kola is a small round-leafed herb that grows in damp ground across Sri Lanka. Mallum and sambols made from it are a common, refreshing side at rice-and-curry meals.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "no-cook",
+    "quick",
+    "healthy",
+    "salad"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "gotu_kola",
+     "qty": 3,
+     "unit": "cup",
+     "note": "leaves and tender stems"
+    },
+    {
+     "id": "shallot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "coconut",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "freshly grated"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small, seeded and diced",
+     "optional": true
+    },
+    {
+     "id": "lime_juice",
+     "qty": 20,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wash the gotu kola well in several changes of water and spin or pat completely dry."
+    },
+    {
+     "text": "Bunch the leaves tightly and slice them as finely as possible with a sharp knife."
+    },
+    {
+     "text": "In a bowl, mix the shallot, green chilli, coconut, tomato if using, and salt, rubbing lightly with your fingers."
+    },
+    {
+     "text": "Add the shredded gotu kola and lime juice and toss gently. Serve immediately so the leaves stay crisp."
+    }
+   ],
+   "tips": [
+    "Dress just before serving; the salt wilts the leaves quickly.",
+    "Watercress or flat parsley can stand in if gotu kola is unavailable."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#3E8E41",
+     "#F6F1E6",
+     "#C0392B"
+    ]
+   }
+  },
+  {
+   "id": "wattalapan",
+   "title": "Wattalapan",
+   "country": "LK",
+   "cuisine": "sri-lankan",
+   "course": "dessert",
+   "description": "A silky steamed custard of coconut milk, kithul jaggery, eggs and cardamom, scattered with cashews.",
+   "story": "Wattalapan was brought to Sri Lanka by the Malay community and is especially associated with Sri Lankan Muslims, who serve it during Ramadan and at Eid. Kithul jaggery, from the sap of the fishtail palm, gives it its colour and caramel taste.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "steamed",
+    "make-ahead",
+    "festive"
+   ],
+   "seasons": [
+    "eid",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "cup",
+     "note": "kithul jaggery, grated"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "coconut_cream",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.125,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "cashews",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the jaggery with the water over low heat, stirring, until melted. Strain and cool to lukewarm."
+    },
+    {
+     "text": "Beat the eggs in a bowl just until blended, without making them foamy."
+    },
+    {
+     "text": "Whisk in the coconut cream, then the jaggery syrup, cardamom, nutmeg and salt. Strain the mixture through a fine sieve into a heatproof dish or small cups."
+    },
+    {
+     "text": "Cover with foil and steam over gently simmering water for 35-45 minutes until set with a slight wobble in the centre; a knife inserted near the middle should come out clean.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Scatter the cashews over the top during the last 5 minutes, or toast them and add after steaming."
+    },
+    {
+     "text": "Cool, then chill for at least 2 hours before serving.",
+     "timerSec": 7200
+    }
+   ],
+   "tips": [
+    "Keep the water at a gentle simmer; boiling makes the custard pitted and spongy.",
+    "Dark muscovado or panela can replace kithul jaggery."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#7A4A24",
+     "#B07A45",
+     "#E6C79C"
+    ]
+   }
+  },
+  {
+   "id": "polos-curry",
+   "title": "Polos Curry (Young Jackfruit)",
+   "country": "LK",
+   "cuisine": "sri-lankan",
+   "course": "main",
+   "description": "Tender young jackfruit simmered in roasted curry spices and coconut milk until it soaks up the flavour like meat.",
+   "story": "Polos, the young green jackfruit, is so prized for its meaty texture in Sri Lanka that it is nicknamed 'tree mutton'. Polos ambula is a classic of Sinhala and Tamil New Year and festive tables.",
+   "servings": 5,
+   "prepMin": 25,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "healthy",
+    "make-ahead"
+   ],
+   "seasons": [
+    "spring",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "raw_jackfruit",
+     "qty": 4,
+     "unit": "cup",
+     "note": "peeled, cubed (about 600 g)"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 1000,
+     "unit": "ml",
+     "note": "for boiling"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm, chopped"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "roasted Sri Lankan type"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "kudampuli",
+     "qty": 2,
+     "unit": "piece",
+     "note": "goraka, soaked",
+     "optional": true
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Oil your hands and knife before cutting the jackfruit to stop the sap sticking. Boil the cubes in water with the turmeric and 1 tsp salt for 15 minutes until a knife goes in easily. Drain.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat the coconut oil in a heavy pot over medium heat. Add the mustard seeds and when they pop, the curry leaves, pandan and cinnamon."
+    },
+    {
+     "text": "Add the onion, garlic and ginger and fry for 6 minutes until golden.",
+     "timerSec": 360
+    },
+    {
+     "text": "Stir in the curry powder and chilli powder for 30 seconds, then add the jackfruit, goraka and remaining salt and toss to coat."
+    },
+    {
+     "text": "Pour in the coconut milk, bring to a gentle simmer and cook uncovered for 20-25 minutes, stirring now and then, until the gravy is thick and clings to the jackfruit.",
+     "timerSec": 1350
+    },
+    {
+     "text": "Rest 10 minutes before serving with rice; the flavour deepens as it stands.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Canned young jackfruit in brine works well: rinse it and skip the boiling step."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#8A5A2B",
+     "#C9A15A",
+     "#2E7D32"
+    ]
+   }
+  }
+ ]
+}
