@@ -11,6 +11,9 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 RES = Path(__file__).resolve().parents[2] / "app/src/main/res"
+# CLDR plural categories Android needs per language (others: one + other).
+REQUIRED_PLURALS = {"ar": {"zero", "one", "two", "few", "many", "other"}, "fr": {"one", "many", "other"},
+                    "es": {"one", "many", "other"}}
 PH = re.compile(r"%(?:\d+\$)?[-#+ 0,(]*\d*(?:\.\d+)?[sdfx%]")
 
 
@@ -56,8 +59,9 @@ def main() -> int:
             if k not in base_p:
                 errors.append(f"{lang}: unknown plurals {k}")
                 continue
-            if "other" not in q:
-                errors.append(f"{lang}: plurals {k} missing 'other'")
+            need = REQUIRED_PLURALS.get(lang.removeprefix("values-"), {"one", "other"})
+            if need - set(q):
+                errors.append(f"{lang}: plurals {k} missing {sorted(need - set(q))}")
             want = placeholders(base_p[k]["other"])
             for qty, v in q.items():
                 if placeholders(v) != want:

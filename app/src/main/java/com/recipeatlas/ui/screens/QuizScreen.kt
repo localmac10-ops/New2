@@ -26,6 +26,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -69,7 +70,7 @@ fun QuizScreen(nav: Nav) {
                 Spacer(Modifier.height(32.dp))
                 Text(stringResource(R.string.quiz_finished), style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
                 Text(stringResource(R.string.quiz_score, score, questions.size), style = MaterialTheme.typography.titleLarge, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
-                stat?.let { Text(stringResource(R.string.quiz_lifetime, it.correct), Modifier.fillMaxWidth(), textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+                stat?.let { Text(pluralStringResource(R.plurals.quiz_lifetime, it.correct, it.correct), Modifier.fillMaxWidth(), textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant) }
                 Button(onClick = { seed = System.currentTimeMillis() }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.quiz_play_again)) }
                 return@Column
             }

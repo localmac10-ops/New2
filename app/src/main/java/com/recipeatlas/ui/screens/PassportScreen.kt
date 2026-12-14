@@ -131,7 +131,7 @@ fun PassportScreen(nav: Nav) {
             Row(Modifier.padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 AssistChip(onClick = {}, label = { Text(stringResource(R.string.passport_streak, stats.currentStreak)) },
                     leadingIcon = { Icon(Icons.Filled.LocalFireDepartment, null, Modifier.size(18.dp)) })
-                AssistChip(onClick = {}, label = { Text(stringResource(R.string.passport_best_streak, stats.bestStreak)) })
+                AssistChip(onClick = {}, label = { Text(pluralStringResource(R.plurals.passport_best_streak, stats.bestStreak, stats.bestStreak)) })
             }
         }
         item {

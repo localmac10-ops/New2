@@ -41,7 +41,10 @@
     <string name="recently_cooked">Cook again</string>
     <string name="favorites">Favorites</string>
     <string name="all_recipes">All recipes</string>
-    <string name="recipes_count">%1$d recipes</string>
+    <plurals name="recipes_count">
+        <item quantity="one">%1$d recipe</item>
+        <item quantity="other">%1$d recipes</item>
+    </plurals>
     <string name="no_results">No recipes match. Try fewer filters.</string>
     <string name="diet_filter_active">Diet filter on: %1$s</string>
 
@@ -91,7 +94,10 @@
 
     <!-- Recipe -->
     <string name="servings">Servings</string>
-    <string name="servings_n">%1$d servings</string>
+    <plurals name="servings_n">
+        <item quantity="one">%1$d serving</item>
+        <item quantity="other">%1$d servings</item>
+    </plurals>
     <string name="prep">Prep</string>
     <string name="cook">Cook</string>
     <string name="ingredients">Ingredients</string>
@@ -140,7 +146,10 @@
     <string name="start_cooking">Start cooking</string>
     <string name="add_to_plan">Add to plan</string>
     <string name="add_to_grocery">Add to grocery list</string>
-    <string name="added_to_grocery">%1$d items added to your grocery list</string>
+    <plurals name="added_to_grocery">
+        <item quantity="one">%1$d item added to your grocery list</item>
+        <item quantity="other">%1$d items added to your grocery list</item>
+    </plurals>
     <string name="favorite_add">Add to favorites</string>
     <string name="favorite_remove">Remove from favorites</string>
     <string name="mark_cooked">I cooked this</string>
@@ -191,7 +200,10 @@
     <string name="pantry_title">Cook with what you have</string>
     <string name="pantry_subtitle">Tick what is in your kitchen. We rank dishes by what is missing.</string>
     <string name="pantry_search_hint">Find an ingredient</string>
-    <string name="pantry_you_have">You have %1$d ingredients</string>
+    <plurals name="pantry_you_have">
+        <item quantity="one">You have %1$d ingredient</item>
+        <item quantity="other">You have %1$d ingredients</item>
+    </plurals>
     <string name="pantry_assume_staples">Assume basics (salt, oil, water, common spices)</string>
     <string name="pantry_cook_now">Cook now</string>
     <string name="pantry_missing_list">Missing: %1$s</string>
@@ -252,7 +264,10 @@
     <string name="passport_title">Atlas Passport</string>
     <string name="passport_stats">%1$d countries · %2$d cuisines · %3$d dishes cooked</string>
     <string name="passport_streak">%1$d-day streak</string>
-    <string name="passport_best_streak">Best streak: %1$d days</string>
+    <plurals name="passport_best_streak">
+        <item quantity="one">Best streak: %1$d day</item>
+        <item quantity="other">Best streak: %1$d days</item>
+    </plurals>
     <string name="stamps">Stamps</string>
     <string name="badges">Badges</string>
     <string name="badge_earned">Earned</string>
@@ -270,7 +285,10 @@
     <string name="quiz_score">Score: %1$d / %2$d</string>
     <string name="quiz_finished">Quiz complete!</string>
     <string name="quiz_play_again">Play again</string>
-    <string name="quiz_lifetime">%1$d correct answers all-time</string>
+    <plurals name="quiz_lifetime">
+        <item quantity="one">%1$d correct answer all-time</item>
+        <item quantity="other">%1$d correct answers all-time</item>
+    </plurals>
 
     <!-- Me -->
     <string name="me_title">My kitchen</string>
@@ -287,7 +305,10 @@
     <string name="backup_export">Export backup file</string>
     <string name="backup_import">Restore from backup file</string>
     <string name="backup_done">Backup saved</string>
-    <string name="backup_restored">Restored %1$d items</string>
+    <plurals name="backup_restored">
+        <item quantity="one">Restored %1$d item</item>
+        <item quantity="other">Restored %1$d items</item>
+    </plurals>
     <string name="backup_failed">That file could not be read as a Recipe Atlas backup.</string>
     <string name="backup_explain">Your favorites, history, plans, grocery lists, pantry and own recipes are saved to a file you choose. Nothing is uploaded.</string>
     <string name="backup_restore_warning">Restoring replaces your current favorites, history, plans, grocery lists, pantry and own recipes.</string>

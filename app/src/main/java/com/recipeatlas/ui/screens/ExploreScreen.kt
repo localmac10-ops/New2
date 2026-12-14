@@ -44,6 +44,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -203,7 +204,7 @@ private fun CollectionCard(title: String, count: Int, cover: RecipeSummary?, onC
             if (cover != null) SummaryArt(cover, Modifier.size(56.dp).clip(MaterialTheme.shapes.small))
             Column(Modifier.padding(start = 10.dp)) {
                 Text(title, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold, maxLines = 2, overflow = TextOverflow.Ellipsis, color = MaterialTheme.colorScheme.onTertiaryContainer)
-                Text(stringResource(R.string.recipes_count, count), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onTertiaryContainer)
+                Text(pluralStringResource(R.plurals.recipes_count, count, count), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onTertiaryContainer)
             }
         }
     }
@@ -226,7 +227,7 @@ private fun CuisineGrid(cat: Catalog, region: String, visible: List<RecipeSummar
                             Text(flagEmoji(cu.country), style = MaterialTheme.typography.titleLarge)
                             Column(Modifier.padding(start = 8.dp)) {
                                 Text(cu.name, style = MaterialTheme.typography.titleSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                                Text(stringResource(R.string.recipes_count, counts[cu.id] ?: 0), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                Text((counts[cu.id] ?: 0).let { n -> pluralStringResource(R.plurals.recipes_count, n, n) }, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             }
                         }
                     }

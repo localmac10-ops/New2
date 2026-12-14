@@ -39,7 +39,10 @@
     <string name="recently_cooked">ફરી બનાવો</string>
     <string name="favorites">મનપસંદ</string>
     <string name="all_recipes">બધી રેસીપી</string>
-    <string name="recipes_count">%1$d રેસીપી</string>
+    <plurals name="recipes_count">
+        <item quantity="one">%1$d રેસીપી</item>
+        <item quantity="other">%1$d રેસીપી</item>
+    </plurals>
     <string name="no_results">કોઈ રેસીપી મળી નહીં. ઓછા ફિલ્ટર લગાવી જુઓ.</string>
     <string name="diet_filter_active">આહાર ફિલ્ટર ચાલુ: %1$s</string>
 
@@ -89,7 +92,10 @@
 
     <!-- Recipe -->
     <string name="servings">સર્વિંગ</string>
-    <string name="servings_n">%1$d સર્વિંગ</string>
+    <plurals name="servings_n">
+        <item quantity="one">%1$d સર્વિંગ</item>
+        <item quantity="other">%1$d સર્વિંગ</item>
+    </plurals>
     <string name="prep">તૈયારી</string>
     <string name="cook">રાંધવું</string>
     <string name="ingredients">સામગ્રી</string>
@@ -138,7 +144,10 @@
     <string name="start_cooking">રાંધવાનું શરૂ કરો</string>
     <string name="add_to_plan">પ્લાનમાં ઉમેરો</string>
     <string name="add_to_grocery">કરિયાણાની યાદીમાં ઉમેરો</string>
-    <string name="added_to_grocery">%1$d વસ્તુઓ કરિયાણાની યાદીમાં ઉમેરાઈ</string>
+    <plurals name="added_to_grocery">
+        <item quantity="one">%1$d વસ્તુઓ કરિયાણાની યાદીમાં ઉમેરાઈ</item>
+        <item quantity="other">%1$d વસ્તુઓ કરિયાણાની યાદીમાં ઉમેરાઈ</item>
+    </plurals>
     <string name="favorite_add">મનપસંદમાં ઉમેરો</string>
     <string name="favorite_remove">મનપસંદમાંથી કાઢો</string>
     <string name="mark_cooked">મેં આ બનાવ્યું</string>
@@ -189,7 +198,10 @@
     <string name="pantry_title">જે છે તેમાંથી બનાવો</string>
     <string name="pantry_subtitle">રસોડામાં જે છે તેના પર ટિક કરો. શું ખૂટે છે તે મુજબ અમે વાનગીઓ બતાવીશું.</string>
     <string name="pantry_search_hint">સામગ્રી શોધો</string>
-    <string name="pantry_you_have">તમારી પાસે %1$d સામગ્રી છે</string>
+    <plurals name="pantry_you_have">
+        <item quantity="one">તમારી પાસે %1$d સામગ્રી છે</item>
+        <item quantity="other">તમારી પાસે %1$d સામગ્રી છે</item>
+    </plurals>
     <string name="pantry_assume_staples">રોજની વસ્તુઓ છે એમ માની લો (મીઠું, તેલ, પાણી, સામાન્ય મસાલા)</string>
     <string name="pantry_cook_now">હમણાં બનાવો</string>
     <string name="pantry_missing_list">ખૂટે છે: %1$s</string>
@@ -250,7 +262,10 @@
     <string name="passport_title">એટલસ પાસપોર્ટ</string>
     <string name="passport_stats">%1$d દેશ · %2$d રસોઈ શૈલી · %3$d વાનગી બનાવી</string>
     <string name="passport_streak">%1$d દિવસની સ્ટ્રીક</string>
-    <string name="passport_best_streak">સૌથી લાંબી સ્ટ્રીક: %1$d દિવસ</string>
+    <plurals name="passport_best_streak">
+        <item quantity="one">સૌથી લાંબી સ્ટ્રીક: %1$d દિવસ</item>
+        <item quantity="other">સૌથી લાંબી સ્ટ્રીક: %1$d દિવસ</item>
+    </plurals>
     <string name="stamps">સ્ટેમ્પ</string>
     <string name="badges">બેજ</string>
     <string name="badge_earned">મળ્યો</string>
@@ -268,7 +283,10 @@
     <string name="quiz_score">સ્કોર: %1$d / %2$d</string>
     <string name="quiz_finished">ક્વિઝ પૂરી!</string>
     <string name="quiz_play_again">ફરી રમો</string>
-    <string name="quiz_lifetime">અત્યાર સુધી %1$d સાચા જવાબ</string>
+    <plurals name="quiz_lifetime">
+        <item quantity="one">અત્યાર સુધી %1$d સાચા જવાબ</item>
+        <item quantity="other">અત્યાર સુધી %1$d સાચા જવાબ</item>
+    </plurals>
 
     <!-- Me -->
     <string name="me_title">મારું રસોડું</string>
@@ -285,7 +303,10 @@
     <string name="backup_export">બેકઅપ ફાઇલ બનાવો</string>
     <string name="backup_import">બેકઅપ ફાઇલમાંથી રિસ્ટોર કરો</string>
     <string name="backup_done">બેકઅપ સેવ થયો</string>
-    <string name="backup_restored">%1$d વસ્તુઓ રિસ્ટોર થઈ</string>
+    <plurals name="backup_restored">
+        <item quantity="one">%1$d વસ્તુઓ રિસ્ટોર થઈ</item>
+        <item quantity="other">%1$d વસ્તુઓ રિસ્ટોર થઈ</item>
+    </plurals>
     <string name="backup_failed">આ ફાઇલ Recipe Atlas બેકઅપ તરીકે વાંચી ન શકાઈ.</string>
     <string name="backup_explain">તમારી મનપસંદ, ઇતિહાસ, પ્લાન, કરિયાણાની યાદીઓ, પેન્ટ્રી અને પોતાની રેસીપી તમે પસંદ કરેલી ફાઇલમાં સેવ થાય છે. કંઈ પણ અપલોડ થતું નથી.</string>
     <string name="backup_restore_warning">રિસ્ટોર કરવાથી તમારી હાલની મનપસંદ, ઇતિહાસ, પ્લાન, કરિયાણાની યાદીઓ, પેન્ટ્રી અને પોતાની રેસીપી બદલાઈ જશે.</string>

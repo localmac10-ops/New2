@@ -69,6 +69,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
@@ -182,7 +183,7 @@ fun RecipeScreen(nav: Nav, id: String, settings: AppSettings) {
                     FilledTonalButton(onClick = {
                         c.appScope.launch {
                             val n = c.user.addToGrocery(mapOf(r.id to servings), cat.ingredients, groceryskip(cat, pantry, settings), groceryTitle, fmt::format)
-                            snack.showSnackbar(ctx.getString(R.string.added_to_grocery, n))
+                            snack.showSnackbar(ctx.resources.getQuantityString(R.plurals.added_to_grocery, n, n))
                         }
                     }, Modifier.weight(1f)) {
                         Icon(Icons.Filled.ShoppingCart, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.add_to_grocery), maxLines = 1)
@@ -193,7 +194,7 @@ fun RecipeScreen(nav: Nav, id: String, settings: AppSettings) {
                 Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 16.dp, top = 24.dp), verticalAlignment = Alignment.CenterVertically) {
                     Text(stringResource(R.string.ingredients), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
                     IconButton(onClick = { if (servings > 1) servings-- }) { Icon(Icons.Filled.Remove, null) }
-                    Text(stringResource(R.string.servings_n, servings), style = MaterialTheme.typography.titleSmall)
+                    Text(pluralStringResource(R.plurals.servings_n, servings, servings), style = MaterialTheme.typography.titleSmall)
                     IconButton(onClick = { if (servings < 50) servings++ }) { Icon(Icons.Filled.Add, null) }
                 }
                 SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp)) {
@@ -486,7 +487,7 @@ private fun share(ctx: android.content.Context, r: RecipeDetail, cat: Catalog, f
         appendLine(r.title)
         appendLine("${cat.countryName(r.country)} · ${cat.cuisineName(r.cuisine)}")
         appendLine()
-        appendLine("${ctx.getString(R.string.ingredients)} (${ctx.getString(R.string.servings_n, servings)})")
+        appendLine("${ctx.getString(R.string.ingredients)} (${ctx.resources.getQuantityString(R.plurals.servings_n, servings, servings)})")
         r.lines.forEach { l ->
             appendLine("• ${lineText(l, r.servings, servings, units, cat, fmt)} ${cat.ingredientName(l.ingredientId)}" + (l.note?.let { " ($it)" } ?: ""))
         }

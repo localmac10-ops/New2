@@ -39,7 +39,14 @@
     <string name="recently_cooked">اطبخه مجددًا</string>
     <string name="favorites">المفضلة</string>
     <string name="all_recipes">كل الوصفات</string>
-    <string name="recipes_count">%1$d وصفة</string>
+    <plurals name="recipes_count">
+        <item quantity="zero">%1$d وصفة</item>
+        <item quantity="one">%1$d وصفة</item>
+        <item quantity="two">%1$d وصفتان</item>
+        <item quantity="few">%1$d وصفات</item>
+        <item quantity="many">%1$d وصفة</item>
+        <item quantity="other">%1$d وصفة</item>
+    </plurals>
     <string name="no_results">لا توجد وصفات مطابقة. جرّب فلاتر أقل.</string>
     <string name="diet_filter_active">فلتر النظام الغذائي مفعّل: %1$s</string>
 
@@ -89,7 +96,14 @@
 
     <!-- Recipe -->
     <string name="servings">الحصص</string>
-    <string name="servings_n">%1$d حصص</string>
+    <plurals name="servings_n">
+        <item quantity="zero">%1$d حصة</item>
+        <item quantity="one">%1$d حصة</item>
+        <item quantity="two">%1$d حصتان</item>
+        <item quantity="few">%1$d حصص</item>
+        <item quantity="many">%1$d حصة</item>
+        <item quantity="other">%1$d حصة</item>
+    </plurals>
     <string name="prep">التحضير</string>
     <string name="cook">الطهي</string>
     <string name="ingredients">المكونات</string>
@@ -138,7 +152,14 @@
     <string name="start_cooking">ابدأ الطبخ</string>
     <string name="add_to_plan">أضف إلى الخطة</string>
     <string name="add_to_grocery">أضف إلى قائمة التسوق</string>
-    <string name="added_to_grocery">أُضيف %1$d عنصر إلى قائمة التسوق</string>
+    <plurals name="added_to_grocery">
+        <item quantity="zero">أُضيف %1$d عنصر إلى قائمة التسوق</item>
+        <item quantity="one">أُضيف %1$d عنصر إلى قائمة التسوق</item>
+        <item quantity="two">أُضيف %1$d عنصران إلى قائمة التسوق</item>
+        <item quantity="few">أُضيفت %1$d عناصر إلى قائمة التسوق</item>
+        <item quantity="many">أُضيف %1$d عنصر إلى قائمة التسوق</item>
+        <item quantity="other">أُضيف %1$d عنصر إلى قائمة التسوق</item>
+    </plurals>
     <string name="favorite_add">أضف إلى المفضلة</string>
     <string name="favorite_remove">إزالة من المفضلة</string>
     <string name="mark_cooked">طبختُ هذا</string>
@@ -189,7 +210,14 @@
     <string name="pantry_title">اطبخ بما لديك</string>
     <string name="pantry_subtitle">حدّد ما في مطبخك، وسنرتّب الأطباق حسب ما ينقصك.</string>
     <string name="pantry_search_hint">ابحث عن مكوّن</string>
-    <string name="pantry_you_have">لديك %1$d مكوّن</string>
+    <plurals name="pantry_you_have">
+        <item quantity="zero">لديك %1$d مكوّن</item>
+        <item quantity="one">لديك %1$d مكوّن</item>
+        <item quantity="two">لديك %1$d مكوّنان</item>
+        <item quantity="few">لديك %1$d مكونات</item>
+        <item quantity="many">لديك %1$d مكوّن</item>
+        <item quantity="other">لديك %1$d مكوّن</item>
+    </plurals>
     <string name="pantry_assume_staples">افترض توفر الأساسيات (ملح، زيت، ماء، توابل شائعة)</string>
     <string name="pantry_cook_now">اطبخ الآن</string>
     <string name="pantry_missing_list">ينقصك: %1$s</string>
@@ -250,7 +278,14 @@
     <string name="passport_title">جواز Atlas</string>
     <string name="passport_stats">%1$d بلد · %2$d مطبخ · %3$d طبق مطبوخ</string>
     <string name="passport_streak">سلسلة %1$d يوم</string>
-    <string name="passport_best_streak">أطول سلسلة: %1$d يوم</string>
+    <plurals name="passport_best_streak">
+        <item quantity="zero">أطول سلسلة: %1$d يوم</item>
+        <item quantity="one">أطول سلسلة: %1$d يوم</item>
+        <item quantity="two">أطول سلسلة: %1$d يومان</item>
+        <item quantity="few">أطول سلسلة: %1$d أيام</item>
+        <item quantity="many">أطول سلسلة: %1$d يوم</item>
+        <item quantity="other">أطول سلسلة: %1$d يوم</item>
+    </plurals>
     <string name="stamps">الأختام</string>
     <string name="badges">الشارات</string>
     <string name="badge_earned">مُكتسبة</string>
@@ -268,7 +303,14 @@
     <string name="quiz_score">النتيجة: %1$d / %2$d</string>
     <string name="quiz_finished">انتهى الاختبار!</string>
     <string name="quiz_play_again">العب مجددًا</string>
-    <string name="quiz_lifetime">%1$d إجابة صحيحة في المجمل</string>
+    <plurals name="quiz_lifetime">
+        <item quantity="zero">%1$d إجابة صحيحة في المجمل</item>
+        <item quantity="one">%1$d إجابة صحيحة في المجمل</item>
+        <item quantity="two">%1$d إجابتان صحيحتان في المجمل</item>
+        <item quantity="few">%1$d إجابات صحيحة في المجمل</item>
+        <item quantity="many">%1$d إجابة صحيحة في المجمل</item>
+        <item quantity="other">%1$d إجابة صحيحة في المجمل</item>
+    </plurals>
 
     <!-- Me -->
     <string name="me_title">مطبخي</string>
@@ -285,7 +327,14 @@
     <string name="backup_export">تصدير ملف نسخة احتياطية</string>
     <string name="backup_import">الاستعادة من ملف نسخة احتياطية</string>
     <string name="backup_done">تم حفظ النسخة الاحتياطية</string>
-    <string name="backup_restored">تمت استعادة %1$d عنصر</string>
+    <plurals name="backup_restored">
+        <item quantity="zero">تمت استعادة %1$d عنصر</item>
+        <item quantity="one">تمت استعادة %1$d عنصر</item>
+        <item quantity="two">تمت استعادة %1$d عنصرين</item>
+        <item quantity="few">تمت استعادة %1$d عناصر</item>
+        <item quantity="many">تمت استعادة %1$d عنصر</item>
+        <item quantity="other">تمت استعادة %1$d عنصر</item>
+    </plurals>
     <string name="backup_failed">تعذّرت قراءة هذا الملف كنسخة احتياطية من Recipe Atlas.</string>
     <string name="backup_explain">تُحفظ مفضلتك وسجلك وخططك وقوائم التسوق ومخزنك ووصفاتك الخاصة في ملف تختاره أنت. لا يُرفع أي شيء.</string>
     <string name="backup_restore_warning">الاستعادة تستبدل مفضلتك وسجلك وخططك وقوائم التسوق ومخزنك ووصفاتك الخاصة الحالية.</string>

@@ -39,7 +39,11 @@
     <string name="recently_cooked">À refaire</string>
     <string name="favorites">Favoris</string>
     <string name="all_recipes">Toutes les recettes</string>
-    <string name="recipes_count">%1$d recettes</string>
+    <plurals name="recipes_count">
+        <item quantity="one">%1$d recette</item>
+        <item quantity="many">%1$d recettes</item>
+        <item quantity="other">%1$d recettes</item>
+    </plurals>
     <string name="no_results">Aucune recette trouvée. Essaie avec moins de filtres.</string>
     <string name="diet_filter_active">Filtre régime actif : %1$s</string>
 
@@ -89,7 +93,11 @@
 
     <!-- Recipe -->
     <string name="servings">Portions</string>
-    <string name="servings_n">%1$d portions</string>
+    <plurals name="servings_n">
+        <item quantity="one">%1$d portion</item>
+        <item quantity="many">%1$d portions</item>
+        <item quantity="other">%1$d portions</item>
+    </plurals>
     <string name="prep">Préparation</string>
     <string name="cook">Cuisson</string>
     <string name="ingredients">Ingrédients</string>
@@ -138,7 +146,11 @@
     <string name="start_cooking">Commencer à cuisiner</string>
     <string name="add_to_plan">Ajouter au planning</string>
     <string name="add_to_grocery">Ajouter à la liste de courses</string>
-    <string name="added_to_grocery">%1$d articles ajoutés à ta liste de courses</string>
+    <plurals name="added_to_grocery">
+        <item quantity="one">%1$d article ajouté à ta liste de courses</item>
+        <item quantity="many">%1$d articles ajoutés à ta liste de courses</item>
+        <item quantity="other">%1$d articles ajoutés à ta liste de courses</item>
+    </plurals>
     <string name="favorite_add">Ajouter aux favoris</string>
     <string name="favorite_remove">Retirer des favoris</string>
     <string name="mark_cooked">Je l\'ai cuisiné</string>
@@ -189,7 +201,11 @@
     <string name="pantry_title">Cuisine avec ce que tu as</string>
     <string name="pantry_subtitle">Coche ce que tu as dans ta cuisine. On classe les plats selon ce qui manque.</string>
     <string name="pantry_search_hint">Chercher un ingrédient</string>
-    <string name="pantry_you_have">Tu as %1$d ingrédients</string>
+    <plurals name="pantry_you_have">
+        <item quantity="one">Tu as %1$d ingrédient</item>
+        <item quantity="many">Tu as %1$d ingrédients</item>
+        <item quantity="other">Tu as %1$d ingrédients</item>
+    </plurals>
     <string name="pantry_assume_staples">Inclure les basiques (sel, huile, eau, épices courantes)</string>
     <string name="pantry_cook_now">Cuisiner</string>
     <string name="pantry_missing_list">Manque : %1$s</string>
@@ -250,7 +266,11 @@
     <string name="passport_title">Passeport Atlas</string>
     <string name="passport_stats">%1$d pays · %2$d cuisines · %3$d plats cuisinés</string>
     <string name="passport_streak">Série de %1$d jours</string>
-    <string name="passport_best_streak">Meilleure série : %1$d jours</string>
+    <plurals name="passport_best_streak">
+        <item quantity="one">Meilleure série : %1$d jour</item>
+        <item quantity="many">Meilleure série : %1$d jours</item>
+        <item quantity="other">Meilleure série : %1$d jours</item>
+    </plurals>
     <string name="stamps">Tampons</string>
     <string name="badges">Badges</string>
     <string name="badge_earned">Obtenu</string>
@@ -268,7 +288,11 @@
     <string name="quiz_score">Score : %1$d / %2$d</string>
     <string name="quiz_finished">Quiz terminé !</string>
     <string name="quiz_play_again">Rejouer</string>
-    <string name="quiz_lifetime">%1$d bonnes réponses au total</string>
+    <plurals name="quiz_lifetime">
+        <item quantity="one">%1$d bonne réponse au total</item>
+        <item quantity="many">%1$d bonnes réponses au total</item>
+        <item quantity="other">%1$d bonnes réponses au total</item>
+    </plurals>
 
     <!-- Me -->
     <string name="me_title">Ma cuisine</string>
@@ -285,7 +309,11 @@
     <string name="backup_export">Exporter une sauvegarde</string>
     <string name="backup_import">Restaurer une sauvegarde</string>
     <string name="backup_done">Sauvegarde enregistrée</string>
-    <string name="backup_restored">%1$d éléments restaurés</string>
+    <plurals name="backup_restored">
+        <item quantity="one">%1$d élément restauré</item>
+        <item quantity="many">%1$d éléments restaurés</item>
+        <item quantity="other">%1$d éléments restaurés</item>
+    </plurals>
     <string name="backup_failed">Ce fichier n\'est pas une sauvegarde Recipe Atlas lisible.</string>
     <string name="backup_explain">Tes favoris, ton historique, tes plannings, tes listes de courses, ton placard et tes recettes sont enregistrés dans un fichier de ton choix. Rien n\'est envoyé en ligne.</string>
     <string name="backup_restore_warning">La restauration remplace tes favoris, ton historique, tes plannings, tes listes de courses, ton placard et tes recettes actuels.</string>

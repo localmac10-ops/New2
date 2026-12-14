@@ -39,7 +39,10 @@
     <string name="recently_cooked">വീണ്ടും ഉണ്ടാക്കാം</string>
     <string name="favorites">ഇഷ്ടപ്പെട്ടവ</string>
     <string name="all_recipes">എല്ലാ റെസിപ്പികളും</string>
-    <string name="recipes_count">%1$d റെസിപ്പികൾ</string>
+    <plurals name="recipes_count">
+        <item quantity="one">%1$d റെസിപ്പികൾ</item>
+        <item quantity="other">%1$d റെസിപ്പികൾ</item>
+    </plurals>
     <string name="no_results">റെസിപ്പികളൊന്നും കിട്ടിയില്ല. ഫിൽട്ടറുകൾ കുറച്ചു നോക്കൂ.</string>
     <string name="diet_filter_active">ഭക്ഷണരീതി ഫിൽട്ടർ ഓൺ: %1$s</string>
 
@@ -89,7 +92,10 @@
 
     <!-- Recipe -->
     <string name="servings">എത്ര പേർക്ക്</string>
-    <string name="servings_n">%1$d പേർക്ക്</string>
+    <plurals name="servings_n">
+        <item quantity="one">%1$d പേർക്ക്</item>
+        <item quantity="other">%1$d പേർക്ക്</item>
+    </plurals>
     <string name="prep">തയ്യാറെടുപ്പ്</string>
     <string name="cook">പാചകം</string>
     <string name="ingredients">ചേരുവകൾ</string>
@@ -138,7 +144,10 @@
     <string name="start_cooking">പാചകം തുടങ്ങാം</string>
     <string name="add_to_plan">പ്ലാനിൽ ചേർക്കുക</string>
     <string name="add_to_grocery">പലചരക്ക് ലിസ്റ്റിൽ ചേർക്കുക</string>
-    <string name="added_to_grocery">%1$d സാധനങ്ങൾ പലചരക്ക് ലിസ്റ്റിൽ ചേർത്തു</string>
+    <plurals name="added_to_grocery">
+        <item quantity="one">%1$d സാധനങ്ങൾ പലചരക്ക് ലിസ്റ്റിൽ ചേർത്തു</item>
+        <item quantity="other">%1$d സാധനങ്ങൾ പലചരക്ക് ലിസ്റ്റിൽ ചേർത്തു</item>
+    </plurals>
     <string name="favorite_add">ഇഷ്ടപ്പെട്ടവയിൽ ചേർക്കുക</string>
     <string name="favorite_remove">ഇഷ്ടപ്പെട്ടവയിൽ നിന്ന് മാറ്റുക</string>
     <string name="mark_cooked">ഞാൻ ഇത് ഉണ്ടാക്കി</string>
@@ -189,7 +198,10 @@
     <string name="pantry_title">ഉള്ളതുകൊണ്ട് ഉണ്ടാക്കാം</string>
     <string name="pantry_subtitle">അടുക്കളയിൽ ഉള്ളവ ടിക്ക് ചെയ്യുക. എന്തൊക്കെ കുറവുണ്ടെന്ന് നോക്കി വിഭവങ്ങൾ ക്രമത്തിൽ കാണിക്കാം.</string>
     <string name="pantry_search_hint">ചേരുവ തിരയുക</string>
-    <string name="pantry_you_have">നിങ്ങളുടെ കൈയിൽ %1$d ചേരുവകൾ ഉണ്ട്</string>
+    <plurals name="pantry_you_have">
+        <item quantity="one">നിങ്ങളുടെ കൈയിൽ %1$d ചേരുവകൾ ഉണ്ട്</item>
+        <item quantity="other">നിങ്ങളുടെ കൈയിൽ %1$d ചേരുവകൾ ഉണ്ട്</item>
+    </plurals>
     <string name="pantry_assume_staples">അടിസ്ഥാന സാധനങ്ങൾ ഉണ്ടെന്ന് കരുതുക (ഉപ്പ്, എണ്ണ, വെള്ളം, സാധാരണ മസാലകൾ)</string>
     <string name="pantry_cook_now">ഇപ്പോൾ ഉണ്ടാക്കാം</string>
     <string name="pantry_missing_list">ഇല്ലാത്തത്: %1$s</string>
@@ -250,7 +262,10 @@
     <string name="passport_title">അറ്റ്ലസ് പാസ്‌പോർട്ട്</string>
     <string name="passport_stats">%1$d രാജ്യങ്ങൾ · %2$d പാചകരീതികൾ · %3$d വിഭവങ്ങൾ ഉണ്ടാക്കി</string>
     <string name="passport_streak">തുടർച്ചയായി %1$d ദിവസം</string>
-    <string name="passport_best_streak">റെക്കോർഡ്: തുടർച്ചയായി %1$d ദിവസം</string>
+    <plurals name="passport_best_streak">
+        <item quantity="one">റെക്കോർഡ്: തുടർച്ചയായി %1$d ദിവസം</item>
+        <item quantity="other">റെക്കോർഡ്: തുടർച്ചയായി %1$d ദിവസം</item>
+    </plurals>
     <string name="stamps">സ്റ്റാമ്പുകൾ</string>
     <string name="badges">ബാഡ്ജുകൾ</string>
     <string name="badge_earned">നേടി</string>
@@ -268,7 +283,10 @@
     <string name="quiz_score">സ്കോർ: %1$d / %2$d</string>
     <string name="quiz_finished">ക്വിസ് കഴിഞ്ഞു!</string>
     <string name="quiz_play_again">വീണ്ടും കളിക്കാം</string>
-    <string name="quiz_lifetime">ആകെ %1$d ശരിയുത്തരങ്ങൾ</string>
+    <plurals name="quiz_lifetime">
+        <item quantity="one">ആകെ %1$d ശരിയുത്തരങ്ങൾ</item>
+        <item quantity="other">ആകെ %1$d ശരിയുത്തരങ്ങൾ</item>
+    </plurals>
 
     <!-- Me -->
     <string name="me_title">എന്റെ അടുക്കള</string>
@@ -285,7 +303,10 @@
     <string name="backup_export">ബാക്കപ്പ് ഫയൽ എക്സ്പോർട്ട് ചെയ്യുക</string>
     <string name="backup_import">ബാക്കപ്പ് ഫയലിൽ നിന്ന് റീസ്റ്റോർ ചെയ്യുക</string>
     <string name="backup_done">ബാക്കപ്പ് സേവ് ചെയ്തു</string>
-    <string name="backup_restored">%1$d ഇനങ്ങൾ റീസ്റ്റോർ ചെയ്തു</string>
+    <plurals name="backup_restored">
+        <item quantity="one">%1$d ഇനങ്ങൾ റീസ്റ്റോർ ചെയ്തു</item>
+        <item quantity="other">%1$d ഇനങ്ങൾ റീസ്റ്റോർ ചെയ്തു</item>
+    </plurals>
     <string name="backup_failed">ഈ ഫയൽ Recipe Atlas ബാക്കപ്പായി വായിക്കാനായില്ല.</string>
     <string name="backup_explain">ഇഷ്ടപ്പെട്ടവ, ചരിത്രം, പ്ലാനുകൾ, പലചരക്ക് ലിസ്റ്റുകൾ, കലവറ, സ്വന്തം റെസിപ്പികൾ എന്നിവ നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ഫയലിൽ സേവ് ചെയ്യും. ഒന്നും അപ്‌ലോഡ് ചെയ്യുന്നില്ല.</string>
     <string name="backup_restore_warning">റീസ്റ്റോർ ചെയ്താൽ ഇപ്പോഴുള്ള ഇഷ്ടപ്പെട്ടവ, ചരിത്രം, പ്ലാനുകൾ, പലചരക്ക് ലിസ്റ്റുകൾ, കലവറ, സ്വന്തം റെസിപ്പികൾ എന്നിവ മാറ്റിസ്ഥാപിക്കപ്പെടും.</string>

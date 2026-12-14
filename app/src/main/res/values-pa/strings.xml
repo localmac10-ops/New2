@@ -39,7 +39,10 @@
     <string name="recently_cooked">ਫਿਰ ਬਣਾਓ</string>
     <string name="favorites">ਪਸੰਦੀਦਾ</string>
     <string name="all_recipes">ਸਾਰੀਆਂ ਰੈਸਿਪੀਆਂ</string>
-    <string name="recipes_count">%1$d ਰੈਸਿਪੀਆਂ</string>
+    <plurals name="recipes_count">
+        <item quantity="one">%1$d ਰੈਸਿਪੀਆਂ</item>
+        <item quantity="other">%1$d ਰੈਸਿਪੀਆਂ</item>
+    </plurals>
     <string name="no_results">ਕੋਈ ਰੈਸਿਪੀ ਨਹੀਂ ਮਿਲੀ। ਘੱਟ ਫਿਲਟਰ ਲਾ ਕੇ ਵੇਖੋ।</string>
     <string name="diet_filter_active">ਡਾਈਟ ਫਿਲਟਰ ਚਾਲੂ: %1$s</string>
 
@@ -89,7 +92,10 @@
 
     <!-- Recipe -->
     <string name="servings">ਸਰਵਿੰਗ</string>
-    <string name="servings_n">%1$d ਸਰਵਿੰਗ</string>
+    <plurals name="servings_n">
+        <item quantity="one">%1$d ਸਰਵਿੰਗ</item>
+        <item quantity="other">%1$d ਸਰਵਿੰਗ</item>
+    </plurals>
     <string name="prep">ਤਿਆਰੀ</string>
     <string name="cook">ਪਕਾਉਣਾ</string>
     <string name="ingredients">ਸਮੱਗਰੀ</string>
@@ -138,7 +144,10 @@
     <string name="start_cooking">ਬਣਾਉਣਾ ਸ਼ੁਰੂ ਕਰੋ</string>
     <string name="add_to_plan">ਪਲੈਨ ਵਿੱਚ ਜੋੜੋ</string>
     <string name="add_to_grocery">ਸੌਦੇ ਦੀ ਲਿਸਟ ਵਿੱਚ ਜੋੜੋ</string>
-    <string name="added_to_grocery">%1$d ਚੀਜ਼ਾਂ ਸੌਦੇ ਦੀ ਲਿਸਟ ਵਿੱਚ ਜੋੜੀਆਂ ਗਈਆਂ</string>
+    <plurals name="added_to_grocery">
+        <item quantity="one">%1$d ਚੀਜ਼ਾਂ ਸੌਦੇ ਦੀ ਲਿਸਟ ਵਿੱਚ ਜੋੜੀਆਂ ਗਈਆਂ</item>
+        <item quantity="other">%1$d ਚੀਜ਼ਾਂ ਸੌਦੇ ਦੀ ਲਿਸਟ ਵਿੱਚ ਜੋੜੀਆਂ ਗਈਆਂ</item>
+    </plurals>
     <string name="favorite_add">ਪਸੰਦੀਦਾ ਵਿੱਚ ਜੋੜੋ</string>
     <string name="favorite_remove">ਪਸੰਦੀਦਾ ਵਿੱਚੋਂ ਹਟਾਓ</string>
     <string name="mark_cooked">ਮੈਂ ਇਹ ਬਣਾਇਆ</string>
@@ -189,7 +198,10 @@
     <string name="pantry_title">ਜੋ ਹੈ, ਉਸੇ ਨਾਲ ਬਣਾਓ</string>
     <string name="pantry_subtitle">ਰਸੋਈ ਵਿੱਚ ਜੋ ਹੈ ਉਸ ਉੱਤੇ ਟਿੱਕ ਕਰੋ। ਜੋ ਘੱਟ ਹੈ, ਉਸ ਮੁਤਾਬਕ ਅਸੀਂ ਪਕਵਾਨ ਵਿਖਾਵਾਂਗੇ।</string>
     <string name="pantry_search_hint">ਸਮੱਗਰੀ ਲੱਭੋ</string>
-    <string name="pantry_you_have">ਤੁਹਾਡੇ ਕੋਲ %1$d ਸਮੱਗਰੀਆਂ ਹਨ</string>
+    <plurals name="pantry_you_have">
+        <item quantity="one">ਤੁਹਾਡੇ ਕੋਲ %1$d ਸਮੱਗਰੀਆਂ ਹਨ</item>
+        <item quantity="other">ਤੁਹਾਡੇ ਕੋਲ %1$d ਸਮੱਗਰੀਆਂ ਹਨ</item>
+    </plurals>
     <string name="pantry_assume_staples">ਰੋਜ਼ ਦੀਆਂ ਚੀਜ਼ਾਂ ਮੰਨ ਲਓ (ਲੂਣ, ਤੇਲ, ਪਾਣੀ, ਆਮ ਮਸਾਲੇ)</string>
     <string name="pantry_cook_now">ਹੁਣੇ ਬਣਾਓ</string>
     <string name="pantry_missing_list">ਘੱਟ ਹੈ: %1$s</string>
@@ -250,7 +262,10 @@
     <string name="passport_title">ਐਟਲਸ ਪਾਸਪੋਰਟ</string>
     <string name="passport_stats">%1$d ਦੇਸ਼ · %2$d ਖਾਣ-ਪੀਣ · %3$d ਪਕਵਾਨ ਬਣਾਏ</string>
     <string name="passport_streak">%1$d ਦਿਨਾਂ ਦੀ ਸਟ੍ਰੀਕ</string>
-    <string name="passport_best_streak">ਸਭ ਤੋਂ ਲੰਮੀ ਸਟ੍ਰੀਕ: %1$d ਦਿਨ</string>
+    <plurals name="passport_best_streak">
+        <item quantity="one">ਸਭ ਤੋਂ ਲੰਮੀ ਸਟ੍ਰੀਕ: %1$d ਦਿਨ</item>
+        <item quantity="other">ਸਭ ਤੋਂ ਲੰਮੀ ਸਟ੍ਰੀਕ: %1$d ਦਿਨ</item>
+    </plurals>
     <string name="stamps">ਸਟੈਂਪਾਂ</string>
     <string name="badges">ਬੈਜ</string>
     <string name="badge_earned">ਮਿਲ ਗਿਆ</string>
@@ -268,7 +283,10 @@
     <string name="quiz_score">ਸਕੋਰ: %1$d / %2$d</string>
     <string name="quiz_finished">ਕੁਇਜ਼ ਪੂਰਾ!</string>
     <string name="quiz_play_again">ਫਿਰ ਖੇਡੋ</string>
-    <string name="quiz_lifetime">ਹੁਣ ਤੱਕ %1$d ਸਹੀ ਜਵਾਬ</string>
+    <plurals name="quiz_lifetime">
+        <item quantity="one">ਹੁਣ ਤੱਕ %1$d ਸਹੀ ਜਵਾਬ</item>
+        <item quantity="other">ਹੁਣ ਤੱਕ %1$d ਸਹੀ ਜਵਾਬ</item>
+    </plurals>
 
     <!-- Me -->
     <string name="me_title">ਮੇਰੀ ਰਸੋਈ</string>
@@ -285,7 +303,10 @@
     <string name="backup_export">ਬੈਕਅੱਪ ਫ਼ਾਈਲ ਬਣਾਓ</string>
     <string name="backup_import">ਬੈਕਅੱਪ ਫ਼ਾਈਲ ਤੋਂ ਰੀਸਟੋਰ ਕਰੋ</string>
     <string name="backup_done">ਬੈਕਅੱਪ ਸੇਵ ਹੋ ਗਿਆ</string>
-    <string name="backup_restored">%1$d ਚੀਜ਼ਾਂ ਰੀਸਟੋਰ ਹੋਈਆਂ</string>
+    <plurals name="backup_restored">
+        <item quantity="one">%1$d ਚੀਜ਼ਾਂ ਰੀਸਟੋਰ ਹੋਈਆਂ</item>
+        <item quantity="other">%1$d ਚੀਜ਼ਾਂ ਰੀਸਟੋਰ ਹੋਈਆਂ</item>
+    </plurals>
     <string name="backup_failed">ਇਹ ਫ਼ਾਈਲ Recipe Atlas ਬੈਕਅੱਪ ਵਜੋਂ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ।</string>
     <string name="backup_explain">ਤੁਹਾਡੇ ਪਸੰਦੀਦਾ, ਹਿਸਟਰੀ, ਪਲੈਨ, ਸੌਦੇ ਦੀਆਂ ਲਿਸਟਾਂ, ਪੈਂਟਰੀ ਅਤੇ ਆਪਣੀਆਂ ਰੈਸਿਪੀਆਂ ਤੁਹਾਡੀ ਚੁਣੀ ਹੋਈ ਫ਼ਾਈਲ ਵਿੱਚ ਸੇਵ ਹੁੰਦੀਆਂ ਹਨ। ਕੁਝ ਵੀ ਅੱਪਲੋਡ ਨਹੀਂ ਹੁੰਦਾ।</string>
     <string name="backup_restore_warning">ਰੀਸਟੋਰ ਕਰਨ ਨਾਲ ਤੁਹਾਡੇ ਮੌਜੂਦਾ ਪਸੰਦੀਦਾ, ਹਿਸਟਰੀ, ਪਲੈਨ, ਸੌਦੇ ਦੀਆਂ ਲਿਸਟਾਂ, ਪੈਂਟਰੀ ਅਤੇ ਆਪਣੀਆਂ ਰੈਸਿਪੀਆਂ ਬਦਲ ਜਾਣਗੀਆਂ।</string>

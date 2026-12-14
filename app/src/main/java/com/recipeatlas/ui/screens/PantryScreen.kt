@@ -39,6 +39,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -150,7 +151,7 @@ private fun PantryItems(cat: Catalog, pantry: Set<String>, settings: AppSettings
                 Switch(settings.assumeStaples, onStaples)
             }
             Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
-                Text(stringResource(R.string.pantry_you_have, pantry.size), Modifier.weight(1f), style = MaterialTheme.typography.labelLarge)
+                Text(pluralStringResource(R.plurals.pantry_you_have, pantry.size, pantry.size), Modifier.weight(1f), style = MaterialTheme.typography.labelLarge)
                 if (pantry.isNotEmpty()) TextButton(onClick = onClear) { Text(stringResource(R.string.pantry_clear)) }
             }
             if (pantry.isNotEmpty()) {

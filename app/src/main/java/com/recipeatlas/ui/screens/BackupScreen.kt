@@ -82,7 +82,7 @@ fun BackupScreen(nav: Nav) {
                     pending = null
                     scope.launch {
                         val n = runCatching { c.backup.restore(doc) }.getOrNull()
-                        toast(if (n != null) ctx.getString(R.string.backup_restored, n) else ctx.getString(R.string.backup_failed))
+                        toast(if (n != null) ctx.resources.getQuantityString(R.plurals.backup_restored, n, n) else ctx.getString(R.string.backup_failed))
                     }
                 }) { Text(stringResource(R.string.backup_import)) }
             },
