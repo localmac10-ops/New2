@@ -42,8 +42,8 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
-      - name: Unit tests + debug APK
-        run: ./gradlew --no-daemon testDebugUnitTest assembleDebug
+      - name: Unit tests, debug APK, R8 release build
+        run: ./gradlew --no-daemon testDebugUnitTest assembleDebug assembleRelease
 
       - uses: actions/upload-artifact@v4
         with:
