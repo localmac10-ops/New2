@@ -38,12 +38,14 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.recipeatlas.R
+import com.recipeatlas.data.content.ImageStore
 import com.recipeatlas.domain.Diet
 import com.recipeatlas.domain.RecipeSummary
 import com.recipeatlas.ui.art.DishArt
@@ -62,19 +64,18 @@ fun RecipeImage(
     modifier: Modifier = Modifier,
     description: String? = null,
 ) {
-    val bmp by produceState<ImageBitmap?>(null, imagePath) {
-        value = imagePath?.let { path ->
-            withContext(Dispatchers.IO) {
-                runCatching {
-                    val f = File(path)
-                    if (!f.isFile) return@runCatching null
-                    val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-                    BitmapFactory.decodeFile(path, bounds)
-                    var sample = 1
-                    while (bounds.outWidth / (sample * 2) >= 720) sample *= 2
-                    BitmapFactory.decodeFile(path, BitmapFactory.Options().apply { inSampleSize = sample })?.asImageBitmap()
-                }.getOrNull()
-            }
+    val ctx = LocalContext.current
+    val bmp by produceState<ImageBitmap?>(null, id, imagePath) {
+        value = withContext(Dispatchers.IO) {
+            runCatching {
+                val f = imagePath?.let(::File)?.takeIf { it.isFile } ?: ImageStore.find(ctx.filesDir, id) ?: return@runCatching null
+                val path = f.path
+                val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+                BitmapFactory.decodeFile(path, bounds)
+                var sample = 1
+                while (bounds.outWidth / (sample * 2) >= 720) sample *= 2
+                BitmapFactory.decodeFile(path, BitmapFactory.Options().apply { inSampleSize = sample })?.asImageBitmap()
+            }.getOrNull()
         }
     }
     val b = bmp

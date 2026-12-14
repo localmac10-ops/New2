@@ -25,7 +25,7 @@ class AppContainer(context: Context) {
     val content = ContentRepository(context, db, importer, appScope)
     val user = UserRepository(db, importer)
     val backup = com.recipeatlas.data.Backup(db, importer)
-    val updater = com.recipeatlas.data.update.PackUpdater(db, importer, content, settings)
+    val updater = com.recipeatlas.data.update.PackUpdater(db, importer, content, settings, context.filesDir)
     val timers = com.recipeatlas.timers.KitchenTimers(context.applicationContext, appScope)
 }
 

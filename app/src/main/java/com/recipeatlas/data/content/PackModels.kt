@@ -176,7 +176,14 @@ data class ManifestPack(
     val minApp: Int = 1,
     val title: String = "",
     val notes: String = "",
-)
+    /** "content" = gzip JSON pack; "images" = zip of `<recipeId>.webp` pictures (see ImageStore). */
+    val kind: String = KIND_CONTENT,
+) {
+    companion object {
+        const val KIND_CONTENT = "content"
+        const val KIND_IMAGES = "images"
+    }
+}
 
 val PackJson = Json {
     ignoreUnknownKeys = true

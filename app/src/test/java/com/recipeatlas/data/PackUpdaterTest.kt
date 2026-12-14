@@ -3,6 +3,7 @@ package com.recipeatlas.data
 import android.content.Context
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
+import com.recipeatlas.data.content.ImageStore
 import com.recipeatlas.data.content.Manifest
 import com.recipeatlas.data.content.ManifestPack
 import com.recipeatlas.data.content.Pack
@@ -18,12 +19,16 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import java.io.ByteArrayOutputStream
+import java.util.zip.ZipEntry
+import java.util.zip.ZipOutputStream
 import java.util.zip.GZIPOutputStream
 
 @RunWith(RobolectricTestRunner::class)
@@ -42,7 +47,7 @@ class PackUpdaterTest {
     }.toByteArray()
 
     private fun updater(files: Map<String, ByteArray>, appVersion: Int = 1) =
-        PackUpdater(db, importer, content, SettingsRepository(ctx), base, appVersion) { url, limit ->
+        PackUpdater(db, importer, content, SettingsRepository(ctx), ctx.filesDir, base, appVersion) { url, limit ->
             val b = files[url.removePrefix(base)] ?: throw java.io.IOException("404 $url")
             if (b.size > limit) throw java.io.IOException("too large")
             b
@@ -86,6 +91,43 @@ class PackUpdaterTest {
         assertTrue(updater(mapOf("manifest.json" to manifest(sneaky), "../evil.pack" to bytes)).check() is UpdateResult.Failed)
         val future = ManifestPack("core", old.version + 1, "core-v2.pack", PackUpdater.sha256(bytes), bytes.size.toLong(), minApp = 99)
         assertEquals(UpdateResult.UpToDate, updater(mapOf("manifest.json" to manifest(future), "core-v2.pack" to bytes)).check())
+        assertEquals(old.version, db.content().pack("core")?.version)
+    }
+
+    private fun zip(vararg entries: Pair<String, ByteArray>): ByteArray = ByteArrayOutputStream().also { o ->
+        ZipOutputStream(o).use { z -> entries.forEach { (n, b) -> z.putNextEntry(ZipEntry(n)); z.write(b); z.closeEntry() } }
+    }.toByteArray()
+
+    @Test
+    fun installsImagePackSafely() = runBlocking {
+        setup()
+        val pic = byteArrayOf(1, 2, 3)
+        val bytes = zip(
+            "images/butter-chicken.webp" to pic,
+            "../evil.webp" to pic,
+            "images/../../evil2.webp" to pic,
+            "images/run.exe" to pic,
+            "images/Bad Name.webp" to pic,
+        )
+        val mp = ManifestPack("images-1", 1, "images-1-v1.zip", PackUpdater.sha256(bytes), bytes.size.toLong(), kind = ManifestPack.KIND_IMAGES)
+        val files = mapOf("manifest.json" to manifest(mp), "images-1-v1.zip" to bytes)
+        assertTrue(updater(files).check() is UpdateResult.Installed)
+        assertEquals(3L, ImageStore.find(ctx.filesDir, "butter-chicken")?.length())
+        assertEquals(listOf("butter-chicken.webp"), ImageStore.dir(ctx.filesDir).list()!!.sorted())
+        assertFalse(java.io.File(ctx.filesDir.parentFile, "evil.webp").exists())
+        assertNull(ImageStore.find(ctx.filesDir, "run"))
+        assertEquals(1, db.content().pack("images-1")?.version)
+        assertEquals(UpdateResult.UpToDate, updater(files).check())
+    }
+
+    @Test
+    fun skipsUnknownKindsAndImagePacksNamedLikeContent() = runBlocking {
+        val old = setup()
+        val bytes = zip("images/x.webp" to byteArrayOf(1))
+        val future = ManifestPack("video-1", 1, "v.zip", PackUpdater.sha256(bytes), bytes.size.toLong(), kind = "video")
+        assertEquals(UpdateResult.UpToDate, updater(mapOf("manifest.json" to manifest(future), "v.zip" to bytes)).check())
+        val hijack = ManifestPack("core", old.version + 1, "c.zip", PackUpdater.sha256(bytes), bytes.size.toLong(), kind = ManifestPack.KIND_IMAGES)
+        assertTrue(updater(mapOf("manifest.json" to manifest(hijack), "c.zip" to bytes)).check() is UpdateResult.Failed)
         assertEquals(old.version, db.content().pack("core")?.version)
     }
 

@@ -11,15 +11,19 @@ import androidx.work.WorkerParameters
 import com.recipeatlas.BuildConfig
 import com.recipeatlas.container
 import com.recipeatlas.data.ContentRepository
+import com.recipeatlas.data.content.ImageStore
 import com.recipeatlas.data.content.Manifest
+import com.recipeatlas.data.content.ManifestPack
 import com.recipeatlas.data.content.PackImporter
 import com.recipeatlas.data.content.PackJson
 import com.recipeatlas.data.db.AppDatabase
+import com.recipeatlas.data.db.PackEntity
 import com.recipeatlas.data.prefs.SettingsRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
+import java.io.File
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URL
@@ -42,6 +46,7 @@ class PackUpdater(
     private val importer: PackImporter,
     private val content: ContentRepository,
     private val settings: SettingsRepository,
+    private val filesDir: File,
     private val baseUrl: String = BuildConfig.PACK_BASE_URL,
     private val appVersion: Int = BuildConfig.VERSION_CODE,
     private val fetch: (String, Int) -> ByteArray = ::httpsGet,
@@ -51,7 +56,10 @@ class PackUpdater(
             val manifest = PackJson.decodeFromString(Manifest.serializer(), fetch(baseUrl + "manifest.json", MAX_MANIFEST).decodeToString())
             require(manifest.schema == PackImporter.SUPPORTED_SCHEMA) { "manifest schema ${manifest.schema}" }
             val installed = db.content().packsOnce().associate { it.id to it.version }
-            val wanted = manifest.packs.filter { it.minApp <= appVersion && it.version > (installed[it.id] ?: 0) && it.id != PackImporter.USER_PACK }
+            // A pack kind this app does not know (from a newer app) is skipped, not an error.
+            val wanted = manifest.packs.filter {
+                it.minApp <= appVersion && it.version > (installed[it.id] ?: 0) && it.id != PackImporter.USER_PACK && it.kind in KNOWN_KINDS
+            }
             val done = mutableListOf<Pair<String, Int>>()
             for (mp in wanted) {
                 require(SAFE_FILE.matches(mp.file)) { "bad file name ${mp.file}" }
@@ -59,6 +67,14 @@ class PackUpdater(
                 val bytes = fetch(baseUrl + mp.file, mp.size.toInt())
                 require(bytes.size.toLong() == mp.size) { "size mismatch for ${mp.id}" }
                 require(sha256(bytes).equals(mp.sha256, ignoreCase = true)) { "checksum mismatch for ${mp.id}" }
+                if (mp.kind == ManifestPack.KIND_IMAGES) {
+                    // Pictures only: unpack, then record the version so it is not fetched again.
+                    require(mp.id.startsWith("images")) { "image pack id ${mp.id}" }
+                    val n = ImageStore.install(filesDir, bytes)
+                    db.content().upsertPack(PackEntity(mp.id, mp.version, mp.title, mp.notes, System.currentTimeMillis(), ImageStore.dir(filesDir).absolutePath))
+                    if (n > 0) done += (mp.title.ifBlank { mp.id }) to mp.version
+                    continue
+                }
                 val pack = importer.parseGz(ByteArrayInputStream(bytes))
                 require(pack.packId == mp.id && pack.version == mp.version) { "manifest/pack mismatch for ${mp.id}" }
                 content.withImportLock { importer.import(pack, packDir = null) }
@@ -73,6 +89,7 @@ class PackUpdater(
 
     companion object {
         const val MAX_MANIFEST = 256 * 1024
+        private val KNOWN_KINDS = setOf(ManifestPack.KIND_CONTENT, ManifestPack.KIND_IMAGES)
         const val MAX_PACK = 64L * 1024 * 1024
         private val SAFE_FILE = Regex("^[A-Za-z0-9][A-Za-z0-9._-]{0,120}$")
 

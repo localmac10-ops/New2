@@ -16,6 +16,22 @@ plans and own recipes are never touched.
 
 `minApp` in `content/pack.json` (optional) keeps a pack away from app versions too old to read it.
 
+## Release dish pictures (image packs)
+
+Every dish has drawn art built in. Real pictures arrive later as image packs, without an app update:
+
+1. `python3 tools/content/image_pack.py prompts` writes `images/prompts.jsonl`, one text-to-image prompt per
+   recipe (id, file name, prompt). Generate pictures with any image tool; save each as `<recipeId>.webp`,
+   `.jpg` or `.png` in one folder.
+2. `python3 tools/content/image_pack.py pack <folder> --id images-1 --version 1 --notes "Pictures for 200 dishes"`
+   - checks every file name is a real recipe id, resizes to 960 px WebP, zips deterministically
+   - writes `packs/images-1-v1.zip` and its `manifest.json` entry (`"kind": "images"`)
+   - keep each pack under 48 MiB; split big sets into `images-2`, `images-3`, ...
+3. Commit and push. To replace pictures, run again with a higher `--version`.
+
+Phones unpack pictures into app storage (only `<id>.<webp|jpg|png>` names, 3 MiB each at most; anything else in
+the zip is ignored). Pictures are keyed by recipe id, so they survive content updates. No picture = drawn art.
+
 ## Hosting
 
 `PACK_BASE_URL` (in `app/build.gradle.kts`) must be a public HTTPS folder serving `packs/`.
