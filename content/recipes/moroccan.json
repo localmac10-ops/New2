@@ -1,0 +1,1640 @@
+{
+ "cuisine": "moroccan",
+ "recipes": [
+  {
+   "id": "chicken-tagine-preserved-lemon",
+   "title": "Chicken Tagine with Preserved Lemon and Olives",
+   "country": "MA",
+   "cuisine": "moroccan",
+   "course": "main",
+   "description": "Tender chicken braised with saffron, ginger, preserved lemon and green olives in a silky onion sauce.",
+   "story": "This tagine, djaj mqualli, is one of the best-known dishes of Fez and Marrakech. Preserved lemons, cured in salt for weeks, give a perfumed sourness found nowhere else.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1.3,
+     "unit": "kg",
+     "note": "bone-in pieces, skin on"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch",
+     "note": "crumbled"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "water",
+     "qty": 360,
+     "unit": "ml"
+    },
+    {
+     "id": "preserved_lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "rind only, cut in strips"
+    },
+    {
+     "id": "olives",
+     "qty": 1,
+     "unit": "cup",
+     "note": "green or violet, rinsed"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the chicken with the onion, garlic, ginger, spices, salt, olive oil and half the herbs; marinate 30 minutes or overnight.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Put everything into a tagine or heavy pot, add the water, cover and bring to a simmer over medium-low heat."
+    },
+    {
+     "text": "Cook gently, turning the chicken occasionally, until very tender, 50-60 minutes.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Add the preserved lemon and olives and simmer uncovered for 10-15 minutes until the sauce is thick and clinging.",
+     "timerSec": 750
+    },
+    {
+     "text": "Scatter with the remaining herbs and serve with crusty bread."
+    }
+   ],
+   "tips": [
+    "Grated onion melts into the sauce and thickens it naturally.",
+    "Taste before adding more salt: both lemon and olives are salty."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#D9A62E",
+     "#6E8B3D",
+     "#E8D8A6"
+    ]
+   }
+  },
+  {
+   "id": "lamb-tagine-apricots",
+   "title": "Lamb Tagine with Apricots and Almonds",
+   "country": "MA",
+   "cuisine": "moroccan",
+   "course": "main",
+   "description": "Slow-cooked lamb in a honeyed, cinnamon-scented sauce with apricots and toasted almonds.",
+   "story": "Sweet-savoury lamb tagines with dried fruit are served at Moroccan weddings and Eid al-Adha feasts. The blend of meat with honey and cinnamon reflects centuries of Andalusian and Arab influence.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 150,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "one-pot",
+    "comfort"
+   ],
+   "seasons": [
+    "eid",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb",
+     "qty": 1.2,
+     "unit": "kg",
+     "note": "shoulder, large chunks"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "ras_el_hanout",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "id": "dried_apricots",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "honey",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "almonds",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "blanched, fried golden",
+     "group": "To finish"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "toasted",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the lamb with onion, garlic, ras el hanout, ginger, saffron, salt, olive oil and butter in a heavy pot and cook over medium heat, turning, for 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the water and cinnamon stick, cover and simmer gently until the lamb is very tender, about 2 hours, adding water if needed.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Meanwhile simmer the apricots with the honey, ground cinnamon and 120 ml water until soft and syrupy, 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Uncover the lamb and reduce the sauce until thick, 10 minutes, then fold in the apricots and their syrup.",
+     "timerSec": 600
+    },
+    {
+     "text": "Serve topped with fried almonds and sesame seeds, with bread."
+    }
+   ],
+   "tips": [
+    "Prunes are the classic alternative to apricots.",
+    "A heavy pot on low heat mimics the gentle cooking of a clay tagine."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#7A3E1E",
+     "#E39B3A",
+     "#F1DEB0"
+    ]
+   }
+  },
+  {
+   "id": "couscous-seven-vegetables",
+   "title": "Couscous with Seven Vegetables",
+   "country": "MA",
+   "cuisine": "moroccan",
+   "course": "main",
+   "description": "Fluffy steamed couscous under a fragrant broth loaded with vegetables and chickpeas.",
+   "story": "Couscous is the traditional Friday lunch across Morocco, shared from one large platter after midday prayers. The seven-vegetable version is said to bring good luck.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "festive",
+    "healthy",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "tied in a bunch with parsley"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "canned_chickpeas",
+     "qty": 1,
+     "unit": "cup",
+     "note": "drained"
+    },
+    {
+     "id": "carrot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "halved lengthways"
+    },
+    {
+     "id": "turnip",
+     "qty": 2,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "cabbage",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "in a wedge"
+    },
+    {
+     "id": "pumpkin",
+     "qty": 2,
+     "unit": "cup",
+     "note": "large chunks"
+    },
+    {
+     "id": "zucchini",
+     "qty": 2,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "eggplant",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small, quartered"
+    },
+    {
+     "id": "couscous",
+     "qty": 3,
+     "unit": "cup",
+     "group": "Couscous"
+    },
+    {
+     "id": "water",
+     "qty": 2.5,
+     "unit": "cup",
+     "note": "salted, warm",
+     "group": "Couscous"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Couscous"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Couscous"
+    }
+   ],
+   "steps": [
+    {
+     "text": "In a large pot or couscoussier base, cook the onions, tomatoes and spices in olive oil for 5 minutes, then add the water, salt and herb bundle and bring to a boil.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the carrots, turnips and cabbage and simmer 25 minutes.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Add the pumpkin, zucchini, aubergine and chickpeas and simmer until all are tender, 20-25 minutes.",
+     "timerSec": 1350
+    },
+    {
+     "text": "Meanwhile rub the couscous with the olive oil, sprinkle over the warm salted water in stages, cover and leave 10 minutes; fluff with your fingers.",
+     "timerSec": 600
+    },
+    {
+     "text": "Steam the couscous over the simmering broth, uncovered, for 15 minutes, then fluff again with the butter.",
+     "timerSec": 900
+    },
+    {
+     "text": "Mound the couscous on a platter, make a well, arrange the vegetables on top and spoon over plenty of broth. Serve extra broth alongside."
+    }
+   ],
+   "tips": [
+    "Steaming the couscous over the broth is what makes it light and fragrant.",
+    "Many families add lamb or beef to the broth at the start."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E8C36A",
+     "#D9662B",
+     "#6E8B3D"
+    ]
+   }
+  },
+  {
+   "id": "harira",
+   "title": "Harira",
+   "country": "MA",
+   "cuisine": "moroccan",
+   "course": "soup",
+   "description": "Tomato, lentil and chickpea soup thickened with flour and fragrant with herbs and ginger.",
+   "story": "Harira is the soup that breaks the fast every evening of Ramadan in Morocco, served with dates and chebakia. Each family has its own version.",
+   "servings": 8,
+   "prepMin": 25,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "healthy",
+    "budget"
+   ],
+   "seasons": [
+    "ramadan",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "olive_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece",
+     "note": "stalks with leaves, finely chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "canned_tomatoes",
+     "qty": 2,
+     "unit": "cup",
+     "note": "pureed"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "brown_lentils",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "canned_chickpeas",
+     "qty": 1,
+     "unit": "cup",
+     "note": "drained"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "wheat_vermicelli",
+     "qty": 0.33,
+     "unit": "cup",
+     "note": "broken"
+    },
+    {
+     "id": "maida",
+     "qty": 0.33,
+     "unit": "cup",
+     "note": "whisked with 240 ml water"
+    },
+    {
+     "id": "lemon",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges, to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil and cook the onion, celery and half the herbs for 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the spices, tomatoes, tomato paste, lentils and water, bring to a boil and simmer 40 minutes.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Add the chickpeas, salt and vermicelli and simmer 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Whisk the flour slurry again and pour it in slowly, stirring constantly, until the soup turns silky and thick, about 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Stir in the remaining herbs and serve with lemon wedges, dates and bread."
+    }
+   ],
+   "tips": [
+    "Stir constantly while adding the flour paste so it does not lump.",
+    "Add small cubes of lamb with the onions for a meat version."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#B5401F",
+     "#E08A3A",
+     "#4C7A2B"
+    ]
+   }
+  },
+  {
+   "id": "chicken-pastilla",
+   "title": "Chicken Pastilla",
+   "country": "MA",
+   "cuisine": "moroccan",
+   "course": "main",
+   "description": "Flaky pastry pie filled with spiced chicken, eggs and sweet cinnamon almonds, dusted with sugar.",
+   "story": "Pastilla, or bastila, is a festive dish of Fez with roots in Andalusian cooking, traditionally made with pigeon. Its mix of sweet and savoury makes it the star of weddings and celebrations.",
+   "servings": 8,
+   "prepMin": 60,
+   "cookMin": 100,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "baked",
+    "party"
+   ],
+   "seasons": [
+    "eid",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 1,
+     "unit": "kg",
+     "note": "bone-in or boneless"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "ras_el_hanout",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "almonds",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "blanched, fried and coarsely ground",
+     "group": "Almond layer"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 0.33,
+     "unit": "cup",
+     "group": "Almond layer"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Almond layer"
+    },
+    {
+     "id": "orange_blossom_water",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Almond layer"
+    },
+    {
+     "id": "phyllo_dough",
+     "qty": 10,
+     "unit": "piece",
+     "note": "warqa or phyllo",
+     "group": "Assembly"
+    },
+    {
+     "id": "butter",
+     "qty": 100,
+     "unit": "g",
+     "note": "melted",
+     "group": "Assembly"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "to dust",
+     "group": "Assembly"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "to decorate",
+     "group": "Assembly"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the chicken with onions, ginger, ras el hanout, cinnamon, saffron, salt, butter and water, covered, until tender, 45 minutes. Lift out and shred, discarding bones.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Boil the sauce down until about 240 ml remains, add the herbs, then pour in the eggs and stir over low heat until softly set and dry, 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Mix the ground almonds with powdered sugar, cinnamon and orange blossom water."
+    },
+    {
+     "text": "Heat the oven to 190°C. Brush a 28 cm round pan with butter and overlap 6 pastry sheets so they hang over the edges, brushing each with butter."
+    },
+    {
+     "text": "Spread the egg mixture, then the chicken, then the almond mixture, and fold the overhanging sheets over the top."
+    },
+    {
+     "text": "Cover with the remaining sheets, buttered, tucking the edges underneath, and brush the top with butter."
+    },
+    {
+     "text": "Bake until crisp and golden, 25-30 minutes.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Dust generously with powdered sugar and draw a lattice of cinnamon on top. Serve hot."
+    }
+   ],
+   "tips": [
+    "Drain off excess liquid from the egg mixture or the base will be soggy.",
+    "Keep the pastry covered with a damp cloth while assembling."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#D9A441",
+     "#FFFFFF",
+     "#7A4A2A"
+    ]
+   }
+  },
+  {
+   "id": "kefta-tagine",
+   "title": "Kefta Tagine with Eggs",
+   "country": "MA",
+   "cuisine": "moroccan",
+   "course": "main",
+   "description": "Little spiced meatballs simmered in a cumin-tomato sauce with eggs poached on top.",
+   "story": "Kefta mkaouara is a favourite family tagine in Morocco, often cooked at street grills and in home kitchens alike and eaten straight from the pot with bread.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_mince",
+     "qty": 500,
+     "unit": "g",
+     "note": "or lamb mince"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Kefta"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "finely chopped",
+     "group": "Kefta"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Kefta"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Kefta"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Kefta"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Sauce"
+    },
+    {
+     "id": "tomato",
+     "qty": 5,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Sauce"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the mince with all the kefta ingredients and roll into marble-size balls."
+    },
+    {
+     "text": "In a tagine or wide pan, soften the onion and garlic in the olive oil for 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the grated tomatoes, spices and salt and simmer for 10 minutes until slightly thickened.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the meatballs in one layer, cover and simmer until cooked through, 12-15 minutes, shaking the pan now and then.",
+     "timerSec": 840
+    },
+    {
+     "text": "Make 4 wells and crack in the eggs, cover and cook until the whites set and the yolks are still soft, 5-6 minutes.",
+     "timerSec": 330
+    },
+    {
+     "text": "Scatter with coriander and serve from the pan with bread."
+    }
+   ],
+   "tips": [
+    "Small meatballs cook evenly and soak up the sauce.",
+    "Grating tomatoes removes the skins without blanching."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#C2401E",
+     "#7A3E22",
+     "#F4D35E"
+    ]
+   }
+  },
+  {
+   "id": "zaalouk",
+   "title": "Zaalouk",
+   "country": "MA",
+   "cuisine": "moroccan",
+   "course": "salad",
+   "description": "Smoky cooked aubergine and tomato salad with garlic, cumin and paprika.",
+   "story": "Zaalouk is one of the cooked salads served at the start of a Moroccan meal, eaten warm or cold with bread.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "healthy",
+    "make-ahead",
+    "budget"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 2,
+     "unit": "piece",
+     "note": "peeled in stripes, cubed"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "peeled and chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.25,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Steam or boil the aubergine cubes until very soft, 12-15 minutes, then drain well.",
+     "timerSec": 840
+    },
+    {
+     "text": "Warm the olive oil in a pan and add the tomatoes, garlic, spices and salt; cook 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the aubergine and half the herbs, and cook, mashing with a fork, until thick and most liquid has evaporated, 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Stir in the lemon juice and remaining herbs, drizzle with olive oil and serve warm or at room temperature."
+    }
+   ],
+   "tips": [
+    "For more smokiness, char the aubergines whole over a flame first.",
+    "It keeps 3 days in the fridge."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#8C3A22",
+     "#5E4A2A",
+     "#4C7A2B"
+    ]
+   }
+  },
+  {
+   "id": "bessara",
+   "title": "Bessara",
+   "country": "MA",
+   "cuisine": "moroccan",
+   "course": "soup",
+   "description": "Creamy split fava bean soup drizzled with olive oil, cumin and paprika.",
+   "story": "Bessara is a cheap, warming soup eaten for breakfast on cold mornings, especially in northern Morocco and Marrakech's street stalls.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 60,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "budget",
+    "healthy",
+    "comfort",
+    "one-pot"
+   ],
+   "seasons": [
+    "winter",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "fava_beans",
+     "qty": 2,
+     "unit": "cup",
+     "note": "dried split, skinless; soaked overnight"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the beans and simmer with the garlic and water until completely soft and falling apart, 50-60 minutes.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Blend until smooth with half the olive oil, 1 tsp cumin, paprika, salt and lemon juice, adding hot water to make a thick, pourable soup."
+    },
+    {
+     "text": "Reheat for 5 minutes, stirring.",
+     "timerSec": 300
+    },
+    {
+     "text": "Serve in bowls topped with olive oil, cumin and chili, with bread."
+    }
+   ],
+   "tips": [
+    "Buy split, skinned dried fava beans; whole ones need peeling.",
+    "As it cools it thickens into a dip, eaten the same way."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9C37A",
+     "#6B8E23",
+     "#B5651D"
+    ]
+   }
+  },
+  {
+   "id": "msemen",
+   "title": "Msemen",
+   "country": "MA",
+   "cuisine": "moroccan",
+   "course": "bread",
+   "description": "Flaky square pan-fried flatbreads, layered with butter and semolina.",
+   "story": "Msemen are the folded flatbreads sold at every Moroccan breakfast stall and made at home for Ramadan. They are eaten with honey and butter or with mint tea.",
+   "servings": 10,
+   "prepMin": 40,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "bread",
+    "breakfast"
+   ],
+   "seasons": [
+    "ramadan",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "semolina",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "fine, plus extra for folding"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 80,
+     "unit": "ml",
+     "note": "for shaping"
+    },
+    {
+     "id": "butter",
+     "qty": 60,
+     "unit": "g",
+     "note": "softened"
+    },
+    {
+     "id": "honey",
+     "qty": 60,
+     "unit": "ml",
+     "note": "to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the flour, semolina, salt, sugar, yeast and water into a soft, very smooth dough, 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Divide into 10 balls, coat with oil and rest 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "With oiled hands, stretch each ball on an oiled surface into a very thin sheet. Dot with butter and sprinkle with semolina."
+    },
+    {
+     "text": "Fold the top and bottom thirds to the centre, then the sides, to make a square. Rest 10 minutes, then press each square out to about double its size.",
+     "timerSec": 600
+    },
+    {
+     "text": "Cook on a hot griddle over medium heat until golden and crisp in patches, 2-3 minutes per side.",
+     "timerSec": 300
+    },
+    {
+     "text": "Serve warm with honey and butter, or with mint tea."
+    }
+   ],
+   "tips": [
+    "Generously oil your hands and surface; you need no flour.",
+    "Squeeze the cooked msemen gently to separate the layers."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A65B",
+     "#F3DFB2"
+    ]
+   }
+  },
+  {
+   "id": "chebakia",
+   "title": "Chebakia",
+   "country": "MA",
+   "cuisine": "moroccan",
+   "course": "dessert",
+   "description": "Flower-shaped sesame cookies fried and dipped in honey with orange blossom.",
+   "story": "Chebakia are made in huge batches before Ramadan and served alongside harira at every iftar. The intricate rose shape is folded by hand.",
+   "servings": 40,
+   "prepMin": 90,
+   "cookMin": 45,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "fried",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "cup",
+     "note": "toasted and ground",
+     "group": "Dough"
+    },
+    {
+     "id": "anise_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "ground",
+     "group": "Dough"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch",
+     "note": "steeped in 2 tbsp warm orange blossom water",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Dough"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 60,
+     "unit": "g",
+     "note": "melted",
+     "group": "Dough"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dough"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Dough"
+    },
+    {
+     "id": "orange_blossom_water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "divided",
+     "group": "Dough"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "l",
+     "note": "for frying"
+    },
+    {
+     "id": "honey",
+     "qty": 700,
+     "unit": "ml",
+     "note": "warmed with 2 tbsp orange blossom water"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "for sprinkling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour with ground sesame, anise, cinnamon, salt and yeast. Add the egg, butter, olive oil, vinegar, saffron water and enough orange blossom water to make a firm dough. Knead 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Rest the dough covered for 15 minutes, then roll it 2-3 mm thick.",
+     "timerSec": 900
+    },
+    {
+     "text": "Cut into 8 x 10 cm rectangles and make 4 parallel cuts in each, leaving the edges intact."
+    },
+    {
+     "text": "Thread a finger through alternate strips, then pinch the corners together to form a rose shape."
+    },
+    {
+     "text": "Fry in oil at 170°C until deep golden-brown, 5-6 minutes per batch.",
+     "timerSec": 330
+    },
+    {
+     "text": "Lift straight into the warm honey and leave to soak 5 minutes, then drain and sprinkle with sesame.",
+     "timerSec": 300
+    },
+    {
+     "text": "Cool completely on a rack and store in an airtight tin for up to a month."
+    }
+   ],
+   "tips": [
+    "Keep the honey warm so it soaks in evenly.",
+    "Practice the fold on a few pieces; the dough is forgiving."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#7A3E15",
+     "#C8862E",
+     "#F1D48A"
+    ]
+   }
+  },
+  {
+   "id": "moroccan-mint-tea",
+   "title": "Moroccan Mint Tea",
+   "country": "MA",
+   "cuisine": "moroccan",
+   "course": "drink",
+   "description": "Sweet green tea with fresh spearmint, poured from a height until frothy.",
+   "story": "Atay, mint tea, is the heart of Moroccan hospitality, offered to every guest and poured from high above the glass to form a foam. Gunpowder green tea arrived through trade in the 19th century.",
+   "servings": 4,
+   "prepMin": 5,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "green_tea_leaves",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "Chinese gunpowder tea"
+    },
+    {
+     "id": "water",
+     "qty": 900,
+     "unit": "ml",
+     "note": "boiling"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "large, fresh spearmint sprigs"
+    },
+    {
+     "id": "sugar",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "or to taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the tea in a teapot, add 240 ml boiling water, swirl for 30 seconds and pour this first bitter glass out (some keep it as the 'spirit' of the tea).",
+     "timerSec": 30
+    },
+    {
+     "text": "Add a small splash of boiling water, swirl and discard to rinse the leaves."
+    },
+    {
+     "text": "Add the mint and sugar, fill the pot with the remaining boiling water and steep over low heat for 3-4 minutes.",
+     "timerSec": 210
+    },
+    {
+     "text": "Pour a glass and return it to the pot two or three times to mix. Serve in small glasses, pouring from a height to make foam."
+    }
+   ],
+   "tips": [
+    "Push the mint under the water so it does not turn bitter.",
+    "Adjust sugar: in Morocco it is traditionally quite sweet."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#B98A2E",
+     "#4E8A2B"
+    ]
+   }
+  },
+  {
+   "id": "moroccan-carrot-salad",
+   "title": "Moroccan Carrot Salad",
+   "country": "MA",
+   "cuisine": "moroccan",
+   "course": "salad",
+   "description": "Tender carrots tossed with garlic, cumin, paprika, lemon and herbs.",
+   "story": "Cooked carrot salad is one of many small vegetable salads that start a Moroccan meal, set out together on the table before the tagine.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "healthy",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "carrot",
+     "qty": 5,
+     "unit": "piece",
+     "note": "sliced in coins"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the carrots in salted water until just tender, 7-8 minutes. Drain.",
+     "timerSec": 450
+    },
+    {
+     "text": "Warm the olive oil with the garlic, cumin and paprika for 1 minute without browning.",
+     "timerSec": 60
+    },
+    {
+     "text": "Toss the carrots with the spiced oil, lemon juice and salt."
+    },
+    {
+     "text": "Cool, fold in the herbs and serve at room temperature."
+    }
+   ],
+   "tips": [
+    "Do not overcook the carrots: they should keep a slight bite.",
+    "A pinch of sugar balances the lemon if your carrots are not sweet."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E5771E",
+     "#4C7A2B"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1259 @@
+{
+ "cuisine": "filipino",
+ "recipes": [
+  {
+   "id": "chicken-adobo",
+   "title": "Chicken Adobo",
+   "country": "PH",
+   "cuisine": "filipino",
+   "course": "main",
+   "description": "Chicken braised in vinegar, soy sauce, garlic, bay leaf and peppercorns until tender and tangy.",
+   "story": "Adobo is often called the national dish of the Philippines. Braising in vinegar kept food from spoiling in the tropical heat long before refrigeration; the Spanish name was given to a much older local technique.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 45,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "rice",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1000,
+     "unit": "g",
+     "note": "bone-in thighs and drumsticks"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 120,
+     "unit": "ml",
+     "note": "or cane vinegar"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 10,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "lightly crushed"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the chicken, soy sauce, half the garlic, bay leaves and peppercorns in a pot and leave to marinate for 30 minutes."
+    },
+    {
+     "text": "Add the vinegar and water and bring to a boil without stirring, letting it boil for 2 minutes to mellow the sharpness of the vinegar."
+    },
+    {
+     "text": "Cover and simmer over low heat for 30 minutes, turning the chicken once, until tender.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Lift out the chicken. Boil the sauce for 5-8 minutes until reduced by half; add the sugar if using."
+    },
+    {
+     "text": "Meanwhile fry the remaining garlic in the oil until golden, lift it out, then brown the chicken in the same oil for 2-3 minutes per side."
+    },
+    {
+     "text": "Return the chicken to the reduced sauce, toss to coat, top with the fried garlic and serve with rice."
+    }
+   ],
+   "tips": [
+    "Do not stir right after adding the vinegar; letting it boil first takes off the raw edge.",
+    "Adobo tastes better the next day."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#5A3218",
+     "#8A5A2E",
+     "#E8D7B0"
+    ]
+   }
+  },
+  {
+   "id": "sinigang-na-baboy",
+   "title": "Sinigang na Baboy",
+   "country": "PH",
+   "cuisine": "filipino",
+   "course": "soup",
+   "description": "A comforting sour tamarind broth with tender pork ribs, radish, beans and greens.",
+   "story": "Sinigang is one of the most loved Filipino dishes, defined by its sour broth. Tamarind is the classic souring agent, but cooks also use green mango, guava or calamansi depending on the region and season.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 90,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "soup",
+    "comfort",
+    "one-pot"
+   ],
+   "seasons": [
+    "monsoon",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_ribs",
+     "qty": 900,
+     "unit": "g",
+     "note": "cut into pieces"
+    },
+    {
+     "id": "water",
+     "qty": 2000,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "tamarind",
+     "qty": 120,
+     "unit": "g",
+     "note": "pulp, or 3 tbsp tamarind paste"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "radish",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced into half-moons"
+    },
+    {
+     "id": "colocasia",
+     "qty": 4,
+     "unit": "piece",
+     "note": "taro, peeled and halved"
+    },
+    {
+     "id": "yardlong_beans",
+     "qty": 8,
+     "unit": "piece",
+     "note": "cut in 5 cm lengths"
+    },
+    {
+     "id": "okra",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "eggplant",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "water_spinach",
+     "qty": 3,
+     "unit": "cup",
+     "note": "kangkong"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "long green chilies, whole"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the pork in the water, bring to a boil and skim off the scum."
+    },
+    {
+     "text": "Add the onion and tomatoes."
+    },
+    {
+     "text": "Simmer partly covered for 1 hour until the pork is tender.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Meanwhile soak the tamarind in 250 ml hot water for 10 minutes, mash and strain the sour liquid into the pot, pressing the pulp."
+    },
+    {
+     "text": "Add the taro and radish and simmer 10 minutes until the taro softens and starts to thicken the broth.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the beans, okra, eggplant and green chilies and simmer 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Season with fish sauce; taste and add more tamarind if you like it sourer."
+    },
+    {
+     "text": "Add the water spinach, turn off the heat, cover for 1 minute and serve hot with rice."
+    }
+   ],
+   "tips": [
+    "Adjust sourness at the end, a little at a time; it should make you pucker pleasantly."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#D9C88A",
+     "#4F8A2E",
+     "#C2401E"
+    ]
+   }
+  },
+  {
+   "id": "kare-kare",
+   "title": "Kare-Kare",
+   "country": "PH",
+   "cuisine": "filipino",
+   "course": "main",
+   "description": "Oxtail and vegetables in a thick, golden peanut sauce, served with salty shrimp paste.",
+   "story": "Kare-kare is a festive Filipino stew associated with Pampanga, the country's culinary heartland. It is mild on its own and always eaten with bagoong, fermented shrimp paste, on the side.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 180,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "comfort",
+    "party"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "oxtail",
+     "qty": 1200,
+     "unit": "g",
+     "note": "cut into pieces"
+    },
+    {
+     "id": "water",
+     "qty": 2500,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "annatto_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Sauce"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Sauce"
+    },
+    {
+     "id": "peanut_butter",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "unsweetened",
+     "group": "Sauce"
+    },
+    {
+     "id": "rice",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "toasted and ground",
+     "group": "Sauce"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "eggplant",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "yardlong_beans",
+     "qty": 12,
+     "unit": "piece",
+     "note": "cut in lengths"
+    },
+    {
+     "id": "bok_choy",
+     "qty": 3,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "banana_flower",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "optional": true
+    },
+    {
+     "id": "shrimp_paste",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "sautéed bagoong, to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the oxtail, water, quartered onion and salt in a large pot, bring to a boil and skim."
+    },
+    {
+     "text": "Simmer covered for 2½ hours until the meat is very tender; keep the broth.",
+     "timerSec": 9000
+    },
+    {
+     "text": "Steep the annatto seeds in the warm oil for 5 minutes until deep orange, then strain out the seeds."
+    },
+    {
+     "text": "Toast the rice in a dry pan over medium heat for 5-6 minutes until golden, then grind finely."
+    },
+    {
+     "text": "Fry the garlic and chopped onion in the annatto oil for 3 minutes. Add 1 litre of the broth, the peanut butter and the ground rice and whisk smooth."
+    },
+    {
+     "text": "Simmer for 10 minutes, stirring, until thick and creamy. Add the oxtail and fish sauce.",
+     "timerSec": 600
+    },
+    {
+     "text": "Blanch the eggplant, beans and bok choy separately in boiling water for 1-2 minutes until just tender."
+    },
+    {
+     "text": "Arrange the vegetables over the oxtail and sauce and serve with rice and shrimp paste for everyone to add to taste."
+    }
+   ],
+   "tips": [
+    "The toasted rice thickens the sauce and adds a nutty depth."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#D98A2E",
+     "#6A3A1E",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "lumpia-shanghai",
+   "title": "Lumpia Shanghai",
+   "country": "PH",
+   "cuisine": "filipino",
+   "course": "snack",
+   "description": "Slim, crackling spring rolls filled with seasoned pork and vegetables, with sweet chili sauce.",
+   "story": "Lumpia came to the Philippines with Chinese traders from Fujian. The thin, pork-filled Shanghai style is a must at Filipino parties, birthdays and Christmas gatherings.",
+   "servings": 8,
+   "prepMin": 45,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "party",
+    "festive",
+    "make-ahead",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_mince",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely grated"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely sliced"
+    },
+    {
+     "id": "water_chestnut",
+     "qty": 4,
+     "unit": "piece",
+     "note": "chopped",
+     "optional": true
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "spring_roll_wrappers",
+     "qty": 30,
+     "unit": "piece",
+     "note": "thin, cut in half"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "sweet_chili_sauce",
+     "qty": 120,
+     "unit": "ml",
+     "note": "to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the pork, carrot, onion, garlic, spring onion, water chestnut, egg, soy sauce, salt and pepper thoroughly."
+    },
+    {
+     "text": "Lay a wrapper on a board, spread a thin line of filling (about 1 tablespoon) along the near edge, leaving 2 cm at each end."
+    },
+    {
+     "text": "Roll tightly, folding in the sides as you go, and seal the end with a dab of water. Make the rolls about pencil-thick."
+    },
+    {
+     "text": "Heat the oil to 175 °C in a deep pan."
+    },
+    {
+     "text": "Fry the rolls in batches for 4-5 minutes, turning, until golden and crisp and the filling is cooked through.",
+     "timerSec": 270
+    },
+    {
+     "text": "Drain upright on paper or a rack, cut in half diagonally and serve with sweet chili sauce."
+    }
+   ],
+   "tips": [
+    "Freeze uncooked rolls on a tray; fry from frozen, adding a couple of minutes."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D99A3E",
+     "#F2D08A",
+     "#C2361E"
+    ]
+   }
+  },
+  {
+   "id": "pancit-bihon",
+   "title": "Pancit Bihon",
+   "country": "PH",
+   "cuisine": "filipino",
+   "course": "main",
+   "description": "Thin rice noodles stir-fried with chicken, vegetables and soy, finished with calamansi.",
+   "story": "Pancit was introduced by Chinese settlers, and its name comes from a Hokkien phrase for 'something conveniently cooked'. Filipinos serve it at birthdays and New Year because long noodles symbolise long life.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "noodles",
+    "festive",
+    "party"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_vermicelli",
+     "qty": 4,
+     "unit": "cup",
+     "note": "bihon, soaked 10 minutes"
+    },
+    {
+     "id": "chicken_breast",
+     "qty": 1,
+     "unit": "piece",
+     "note": "poached and shredded"
+    },
+    {
+     "id": "chinese_sausage",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "julienned"
+    },
+    {
+     "id": "cabbage",
+     "qty": 3,
+     "unit": "cup",
+     "note": "shredded"
+    },
+    {
+     "id": "french_beans",
+     "qty": 1,
+     "unit": "handful",
+     "note": "sliced diagonally"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "oyster_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "lime",
+     "qty": 4,
+     "unit": "piece",
+     "note": "calamansi or lime, halved"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a large wok over medium-high heat and fry the onion and garlic for 2 minutes until soft."
+    },
+    {
+     "text": "Add the chicken and sausage and stir-fry 1 minute."
+    },
+    {
+     "text": "Add the carrot and beans and stir-fry 2 minutes, then the cabbage for 1 minute. Remove half the vegetables to use as a topping."
+    },
+    {
+     "text": "Pour in the stock, soy sauce, oyster sauce and pepper and bring to a boil."
+    },
+    {
+     "text": "Add the drained noodles and toss continuously for 4-5 minutes until they absorb all the liquid and are tender."
+    },
+    {
+     "text": "Top with the reserved vegetables and spring onion, and serve with calamansi to squeeze over."
+    }
+   ],
+   "tips": [
+    "Soak, do not boil, the noodles; they finish cooking in the stock."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8D2A0",
+     "#E07A2E",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "leche-flan",
+   "title": "Leche Flan",
+   "country": "PH",
+   "cuisine": "filipino",
+   "course": "dessert",
+   "description": "A dense, silky egg yolk and milk custard under a shining layer of amber caramel.",
+   "story": "Leche flan came to the Philippines with Spanish colonisers, and Filipino cooks made it richer with egg yolks and condensed milk. It is steamed in oval tins called llaneras and is a must at Christmas and fiestas.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "festive",
+    "steamed",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "for the caramel"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 10,
+     "unit": "piece"
+    },
+    {
+     "id": "condensed_milk",
+     "qty": 390,
+     "unit": "ml"
+    },
+    {
+     "id": "evaporated_milk",
+     "qty": 350,
+     "unit": "ml"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the sugar with the water in a small pan over medium heat, swirling but not stirring, until it becomes a deep amber caramel, about 6-8 minutes."
+    },
+    {
+     "text": "Quickly pour the caramel into a 20 cm round tin or two llaneras and tilt to coat the base. Let it harden."
+    },
+    {
+     "text": "Gently whisk the yolks, condensed milk, evaporated milk, vanilla and lime zest without creating foam."
+    },
+    {
+     "text": "Strain the mixture twice through a fine sieve onto the caramel. Cover tightly with foil."
+    },
+    {
+     "text": "Steam over low-medium heat for 40-50 minutes, or bake in a water bath at 160 °C, until set with a slight wobble in the centre.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Cool, then chill for at least 4 hours.",
+     "timerSec": 14400
+    },
+    {
+     "text": "Run a knife around the edge, invert onto a plate and let the caramel pour over the flan."
+    }
+   ],
+   "tips": [
+    "Gentle heat gives a smooth flan without bubbles or holes.",
+    "Use the leftover whites for meringues or an omelette."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2C14E",
+     "#B5651D",
+     "#F8E3A0"
+    ]
+   }
+  },
+  {
+   "id": "turon",
+   "title": "Turon",
+   "country": "PH",
+   "cuisine": "filipino",
+   "course": "dessert",
+   "description": "Banana and jackfruit wrapped in spring roll pastry, fried in caramelised sugar until crackly.",
+   "story": "Turon is a favourite Filipino merienda, or afternoon snack, sold by street vendors. Saba bananas are rolled with sugar and fried so the sugar melts into a crunchy glaze.",
+   "servings": 8,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "sweet",
+    "street-food",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "plantain",
+     "qty": 4,
+     "unit": "piece",
+     "note": "saba or firm ripe plantains, halved lengthwise"
+    },
+    {
+     "id": "ripe_jackfruit",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "sliced into strips",
+     "optional": true
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "spring_roll_wrappers",
+     "qty": 8,
+     "unit": "piece"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 250,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "for sealing"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Roll each banana piece in brown sugar so it is well coated."
+    },
+    {
+     "text": "Lay a banana piece and a strip of jackfruit on a wrapper, fold in the sides and roll up tightly. Seal with a little water."
+    },
+    {
+     "text": "Heat the oil in a frying pan over medium heat and fry the rolls for 2 minutes per side until light golden."
+    },
+    {
+     "text": "Sprinkle the remaining brown sugar into the oil around the rolls; it will melt and caramelise."
+    },
+    {
+     "text": "Keep turning the rolls in the caramel for 2-3 minutes until coated in a glossy amber glaze.",
+     "timerSec": 150
+    },
+    {
+     "text": "Lift out onto an oiled tray or baking paper so they do not stick, cool for 5 minutes and serve warm."
+    }
+   ],
+   "tips": [
+    "The caramel is very hot; let them cool briefly before eating."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#B5651D",
+     "#E8B84A",
+     "#F2D08A"
+    ]
+   }
+  },
+  {
+   "id": "arroz-caldo",
+   "title": "Arroz Caldo",
+   "country": "PH",
+   "cuisine": "filipino",
+   "course": "breakfast",
+   "description": "Gingery chicken and rice porridge topped with crisp garlic, spring onion, egg and calamansi.",
+   "story": "Arroz caldo is the Filipino version of Chinese congee, given a Spanish name. It is a comfort food eaten on rainy days, for breakfast and when someone is feeling under the weather.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 50,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "rice",
+    "breakfast",
+    "one-pot"
+   ],
+   "seasons": [
+    "monsoon",
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "glutinous_rice",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "jasmine_rice",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "chicken_curry_cut",
+     "qty": 600,
+     "unit": "g",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 8,
+     "unit": "piece",
+     "note": "minced, divided"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "ginger",
+     "qty": 4,
+     "unit": "piece",
+     "note": "cut into thin strips"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch",
+     "note": "or turmeric for colour",
+     "optional": true
+    },
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece",
+     "note": "hard-boiled, halved"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "lime",
+     "qty": 3,
+     "unit": "piece",
+     "note": "calamansi or lime, halved"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry half the garlic in the oil over medium-low heat until golden and crisp. Lift out and keep for topping."
+    },
+    {
+     "text": "In the same oil, fry the onion, remaining garlic and ginger for 3 minutes."
+    },
+    {
+     "text": "Add the chicken and fish sauce and cook 5 minutes until the chicken is lightly browned."
+    },
+    {
+     "text": "Add both rices and stir for 2 minutes to coat, then pour in the stock and saffron and bring to a boil."
+    },
+    {
+     "text": "Simmer partly covered for 35-40 minutes, stirring often, until the rice is soft and the porridge is thick.",
+     "timerSec": 2250
+    },
+    {
+     "text": "Taste and season with more fish sauce and pepper. Add hot water if too thick."
+    },
+    {
+     "text": "Serve topped with egg, fried garlic and spring onion, with calamansi to squeeze over."
+    }
+   ],
+   "tips": [
+    "Stir frequently, as the glutinous rice sticks to the pot."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2E2A8",
+     "#C99A3E",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "ginataang-kalabasa",
+   "title": "Ginataang Kalabasa at Sitaw",
+   "country": "PH",
+   "cuisine": "filipino",
+   "course": "main",
+   "description": "Tender squash and long beans simmered in creamy coconut milk with garlic and ginger.",
+   "story": "Ginataan means cooked in coconut milk, a staple technique across the coconut-growing Philippines. This squash and long bean version is everyday home cooking, often with shrimp or pork; here it is purely vegetables.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "curry",
+    "healthy",
+    "budget",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pumpkin",
+     "qty": 4,
+     "unit": "cup",
+     "note": "kalabasa, peeled and cubed"
+    },
+    {
+     "id": "yardlong_beans",
+     "qty": 12,
+     "unit": "piece",
+     "note": "sitaw, cut in 5 cm lengths"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "whole, optional heat"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a pot over medium heat and fry the garlic, onion and ginger for 3 minutes until soft."
+    },
+    {
+     "text": "Add the pumpkin and stir for 1 minute."
+    },
+    {
+     "text": "Pour in the coconut milk and water and bring to a gentle boil."
+    },
+    {
+     "text": "Simmer for 10-12 minutes until the pumpkin is almost tender and starting to thicken the sauce.",
+     "timerSec": 660
+    },
+    {
+     "text": "Add the long beans and green chilies and simmer 4-5 minutes until the beans are tender-crisp.",
+     "timerSec": 270
+    },
+    {
+     "text": "Season with salt and pepper and serve with rice."
+    }
+   ],
+   "tips": [
+    "Some pumpkin pieces will break down into the sauce, making it naturally creamy."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E8962E",
+     "#F4E3C0",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "pandesal",
+   "title": "Pandesal",
+   "country": "PH",
+   "cuisine": "filipino",
+   "course": "bread",
+   "description": "Soft, slightly sweet bread rolls with a fine crumb and a breadcrumb crust.",
+   "story": "Pandesal, 'salt bread', descends from Spanish bread but became soft and lightly sweet in Filipino bakeries. Neighbourhood panaderias sell it hot at dawn for breakfast with coffee.",
+   "servings": 16,
+   "prepMin": 30,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "bread",
+    "breakfast",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "bread_flour",
+     "qty": 4,
+     "unit": "cup"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.33,
+     "unit": "cup"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "milk",
+     "qty": 240,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "butter",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "softened"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "fine"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dissolve the yeast and a pinch of sugar in the warm water and leave 5 minutes until foamy."
+    },
+    {
+     "text": "Mix the flour, remaining sugar and salt. Add the yeast, milk and egg and knead 5 minutes, then knead in the butter for 8-10 minutes more until smooth and elastic."
+    },
+    {
+     "text": "Cover and leave in a warm place until doubled, about 1 to 1½ hours.",
+     "timerSec": 4500
+    },
+    {
+     "text": "Punch down and roll into two long logs about 4 cm thick. Roll each log in breadcrumbs."
+    },
+    {
+     "text": "Cut each log diagonally into 8 pieces and place them cut-side up on a tray lined with baking paper, a little apart. Sprinkle with more breadcrumbs."
+    },
+    {
+     "text": "Cover and leave to rise for 45 minutes until puffy.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Bake at 190 °C for 15-18 minutes until light golden.",
+     "timerSec": 1000
+    },
+    {
+     "text": "Serve warm, with butter, cheese or dipped in coffee."
+    }
+   ],
+   "tips": [
+    "Reheat day-old pandesal in a hot oven for 3 minutes to bring back the soft crumb."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#D9A85B",
+     "#F2E3B0",
+     "#B5762E"
+    ]
+   }
+  }
+ ]
+}

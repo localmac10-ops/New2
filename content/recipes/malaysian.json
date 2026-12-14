@@ -1,0 +1,1394 @@
+{
+ "cuisine": "malaysian",
+ "recipes": [
+  {
+   "id": "nasi-lemak",
+   "title": "Nasi Lemak",
+   "country": "MY",
+   "cuisine": "malaysian",
+   "course": "main",
+   "description": "Fragrant coconut rice with fiery anchovy sambal, crisp anchovies, peanuts, egg and cucumber.",
+   "story": "Nasi lemak, 'rich rice', is widely regarded as Malaysia's national dish. Traditionally wrapped in banana leaf and eaten for breakfast, it is now eaten at any hour.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "rice",
+    "breakfast",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "jasmine_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 300,
+     "unit": "ml",
+     "group": "Coconut rice"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "group": "Coconut rice"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 3,
+     "unit": "piece",
+     "note": "knotted",
+     "group": "Coconut rice"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Coconut rice"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 1,
+     "unit": "piece",
+     "note": "bruised",
+     "optional": true,
+     "group": "Coconut rice"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Coconut rice"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 20,
+     "unit": "piece",
+     "note": "soaked, deseeded",
+     "group": "Sambal"
+    },
+    {
+     "id": "shallot",
+     "qty": 8,
+     "unit": "piece",
+     "group": "Sambal"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Sambal"
+    },
+    {
+     "id": "shrimp_paste",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sambal"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 6,
+     "unit": "tbsp",
+     "group": "Sambal"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced into rings",
+     "group": "Sambal"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sambal"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sambal"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Sambal"
+    },
+    {
+     "id": "dried_anchovies",
+     "qty": 1,
+     "unit": "cup",
+     "note": "rinsed and dried, divided"
+    },
+    {
+     "id": "peanuts",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "raw, skin on"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the rice, coconut milk, water, pandan, ginger, lemongrass and salt in a pot. Bring to a boil, stir once, then cover and cook on the lowest heat."
+    },
+    {
+     "text": "Cook the rice for 15 minutes, then rest covered 10 minutes before fluffing.",
+     "timerSec": 900
+    },
+    {
+     "text": "Blend the soaked chilies, shallots, garlic and shrimp paste with a little water into a smooth paste."
+    },
+    {
+     "text": "In a wok, fry the peanuts in the sambal oil over medium-low heat for 4-5 minutes until golden, then the anchovies for 3-4 minutes until crisp. Drain both."
+    },
+    {
+     "text": "In the same oil, fry the chili paste over low-medium heat, stirring often, for 15-20 minutes until dark red and the oil separates.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Add the onion rings, tamarind, palm sugar, salt and a third of the fried anchovies and simmer 5 minutes until thick and glossy."
+    },
+    {
+     "text": "Boil the eggs for 9 minutes, cool and halve them; or fry them.",
+     "timerSec": 540
+    },
+    {
+     "text": "Serve the rice with a spoon of sambal, the remaining anchovies and peanuts, egg and cucumber slices."
+    }
+   ],
+   "tips": [
+    "The sambal is ready when a layer of red oil floats on top; undercooked chili paste tastes raw.",
+    "Make the sambal ahead; it keeps a week in the fridge."
+   ],
+   "art": {
+    "vessel": "leaf",
+    "colors": [
+     "#F4EEDF",
+     "#B5281A",
+     "#5E8C33"
+    ]
+   }
+  },
+  {
+   "id": "char-kway-teow",
+   "title": "Char Kway Teow",
+   "country": "MY",
+   "cuisine": "malaysian",
+   "course": "main",
+   "description": "Flat rice noodles fried in a scorching wok with prawns, Chinese sausage, egg, bean sprouts and chives.",
+   "story": "Char kway teow is a famous hawker dish of Penang, created by Teochew cooks. It was once cheap, filling food for labourers, fried in pork lard for flavour and energy.",
+   "servings": 2,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "noodles",
+    "street-food",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_noodles",
+     "qty": 3,
+     "unit": "cup",
+     "note": "fresh flat kway teow, separated"
+    },
+    {
+     "id": "prawns",
+     "qty": 10,
+     "unit": "piece",
+     "note": "peeled"
+    },
+    {
+     "id": "chinese_sausage",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced diagonally"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "or lard"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "chives",
+     "qty": 1,
+     "unit": "handful",
+     "note": "garlic chives, cut in 4 cm lengths"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "dark_soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "oyster_sauce",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sambal_oelek",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the sauce ingredients in a small bowl."
+    },
+    {
+     "text": "Heat 2 tablespoons of oil in a wok over high heat until smoking. Fry the garlic for 10 seconds, then add the sausage and prawns and stir-fry 1 minute."
+    },
+    {
+     "text": "Add the noodles and the sauce and toss with a lifting motion for 1-2 minutes until evenly coloured and slightly charred."
+    },
+    {
+     "text": "Push the noodles aside, add the remaining oil and crack in the eggs. Let them set slightly, then scramble and fold through the noodles."
+    },
+    {
+     "text": "Add the bean sprouts and chives and toss 30-60 seconds until just wilted."
+    },
+    {
+     "text": "Serve immediately, piping hot."
+    }
+   ],
+   "tips": [
+    "Cook one or two portions at a time; overloading the wok kills the smoky wok hei."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6A3A1E",
+     "#E8C27A",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "curry-laksa",
+   "title": "Curry Laksa",
+   "country": "MY",
+   "cuisine": "malaysian",
+   "course": "main",
+   "description": "Noodles in a rich, spicy coconut curry broth with chicken, prawns, tofu puffs and bean sprouts.",
+   "story": "Curry laksa, also called curry mee, is a Peranakan and Chinese-Malaysian noodle soup much loved in Kuala Lumpur and Penang, built on a fragrant rempah, or spice paste.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "noodles",
+    "soup",
+    "curry",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "dried_red_chili",
+     "qty": 12,
+     "unit": "piece",
+     "note": "soaked",
+     "group": "Rempah"
+    },
+    {
+     "id": "shallot",
+     "qty": 8,
+     "unit": "piece",
+     "group": "Rempah"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Rempah"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 3,
+     "unit": "piece",
+     "note": "tender parts",
+     "group": "Rempah"
+    },
+    {
+     "id": "galangal",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Rempah"
+    },
+    {
+     "id": "candlenuts",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Rempah"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Rempah"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Rempah"
+    },
+    {
+     "id": "shrimp_paste",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Rempah"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "soaked",
+     "group": "Rempah"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "chicken_breast",
+     "qty": 1,
+     "unit": "piece",
+     "note": "poached and shredded"
+    },
+    {
+     "id": "prawns",
+     "qty": 12,
+     "unit": "piece",
+     "note": "peeled"
+    },
+    {
+     "id": "tofu",
+     "qty": 200,
+     "unit": "g",
+     "note": "fried until puffy, halved"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg_noodles",
+     "qty": 2,
+     "unit": "cup",
+     "note": "yellow noodles"
+    },
+    {
+     "id": "rice_vermicelli",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 2,
+     "unit": "cup",
+     "note": "blanched"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "hard-boiled, halved"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "or laksa leaves",
+     "group": "To serve"
+    },
+    {
+     "id": "lime",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the rempah ingredients with a little water into a smooth paste."
+    },
+    {
+     "text": "Fry the paste in the oil in a large pot over medium-low heat for 10-12 minutes, stirring, until deep red, fragrant and the oil separates.",
+     "timerSec": 660
+    },
+    {
+     "text": "Add the stock, bring to a boil and simmer 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Stir in the coconut milk, palm sugar and salt and bring back to a gentle simmer; do not boil hard."
+    },
+    {
+     "text": "Add the tofu puffs and prawns and simmer 3 minutes until the prawns turn pink."
+    },
+    {
+     "text": "Cook the noodles and vermicelli separately according to the packet and divide between deep bowls with the bean sprouts."
+    },
+    {
+     "text": "Ladle the hot curry over, add chicken, prawns, tofu and egg, and top with mint and lime."
+    }
+   ],
+   "tips": [
+    "Tofu puffs soak up the broth like sponges; buy them ready-made if you prefer."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9661E",
+     "#F2C14E",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "roti-canai",
+   "title": "Roti Canai",
+   "country": "MY",
+   "cuisine": "malaysian",
+   "course": "bread",
+   "description": "Flaky, chewy layered flatbread, stretched paper-thin and folded, served with curry.",
+   "story": "Roti canai was brought to Malaya by Indian Muslim (mamak) cooks and is now a favourite breakfast across Malaysia, stretched and flipped with showmanship at mamak stalls.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 30,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "bread",
+    "breakfast",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "condensed_milk",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 180,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "ghee",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "melted, plus more"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "for soaking the dough balls"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, salt and sugar. Whisk the condensed milk, egg and water, add to the flour with 1 tablespoon ghee and knead 10 minutes into a very smooth, soft dough."
+    },
+    {
+     "text": "Divide into 8 balls, coat each generously with oil and place in a covered container."
+    },
+    {
+     "text": "Rest at room temperature for at least 4 hours, or overnight in the fridge (bring back to room temperature).",
+     "timerSec": 14400
+    },
+    {
+     "text": "Oil a clean work surface. Flatten a ball with your palm, then stretch it outwards with your fingertips, lifting the edges, until it is paper-thin and translucent. Holes are fine."
+    },
+    {
+     "text": "Drizzle with ghee, fold the edges into the centre to form a square, then rest 5 minutes."
+    },
+    {
+     "text": "Heat a heavy pan or griddle over medium heat. Cook each roti for 2 minutes per side, adding a little ghee, until golden and crisp in patches."
+    },
+    {
+     "text": "While hot, clap the roti between your hands or scrunch it from the sides to fluff the layers. Serve with dhal or chicken curry."
+    }
+   ],
+   "tips": [
+    "Long resting relaxes the gluten so the dough stretches without tearing."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E2B45A",
+     "#F4E3B0",
+     "#B5762E"
+    ]
+   }
+  },
+  {
+   "id": "teh-tarik",
+   "title": "Teh Tarik",
+   "country": "MY",
+   "cuisine": "malaysian",
+   "course": "drink",
+   "description": "Strong black tea and condensed milk 'pulled' between jugs into a frothy, sweet, creamy drink.",
+   "story": "Teh tarik, 'pulled tea', is poured repeatedly from a height between two vessels to cool it and build froth. It is the signature drink of mamak stalls and is often named Malaysia's national drink.",
+   "servings": 2,
+   "prepMin": 5,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "sweet"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "tea_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "strong black tea dust or leaves"
+    },
+    {
+     "id": "water",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "condensed_milk",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "evaporated_milk",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the water to a boil, add the tea and simmer for 3 minutes until very dark."
+    },
+    {
+     "text": "Turn off the heat and steep 3 minutes more.",
+     "timerSec": 180
+    },
+    {
+     "text": "Strain the tea into a jug with the condensed milk, evaporated milk and sugar and stir."
+    },
+    {
+     "text": "Pour from one jug into a second jug held lower, raising the pouring jug as you go, then pour back. Repeat 5-6 times until a thick foam forms on top."
+    },
+    {
+     "text": "Pour into glasses with the foam on top and serve hot."
+    }
+   ],
+   "tips": [
+    "Practise pulling over the sink at first; start low and raise the jug gradually."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#B88A5A",
+     "#E8D2B0",
+     "#F4EEDF"
+    ]
+   }
+  },
+  {
+   "id": "ayam-masak-merah",
+   "title": "Ayam Masak Merah",
+   "country": "MY",
+   "cuisine": "malaysian",
+   "course": "main",
+   "description": "Fried chicken simmered in a sweet, spicy and tangy red tomato-chili gravy.",
+   "story": "Ayam masak merah, 'chicken cooked red', is a Malay classic served at weddings and the Hari Raya Aidilfitri table, as well as with nasi tomato on special occasions.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "festive",
+    "comfort"
+   ],
+   "seasons": [
+    "eid",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1200,
+     "unit": "g",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 6,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 15,
+     "unit": "piece",
+     "note": "soaked",
+     "group": "Paste"
+    },
+    {
+     "id": "shallot",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Paste"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Paste"
+    },
+    {
+     "id": "ginger",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Paste"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "star_anise",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "cloves",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 2,
+     "unit": "piece",
+     "note": "bruised"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "blended"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced into rings"
+    },
+    {
+     "id": "green_peas",
+     "qty": 0.5,
+     "unit": "cup",
+     "optional": true
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the chicken with turmeric and 1 teaspoon salt."
+    },
+    {
+     "text": "Fry the chicken in the oil in batches over medium-high heat for 8-10 minutes until golden and mostly cooked. Set aside."
+    },
+    {
+     "text": "Blend the paste ingredients until smooth."
+    },
+    {
+     "text": "Pour off all but 3 tablespoons of oil. Fry the whole spices and lemongrass for 1 minute, then add the paste."
+    },
+    {
+     "text": "Fry the paste over medium-low heat for 10-12 minutes, stirring, until dark red and the oil separates.",
+     "timerSec": 660
+    },
+    {
+     "text": "Add the blended tomato, ketchup, sugar, remaining salt and water and simmer 5 minutes."
+    },
+    {
+     "text": "Return the chicken and simmer 10-12 minutes, turning, until the gravy is thick and coats the chicken.",
+     "timerSec": 660
+    },
+    {
+     "text": "Add the onion rings and peas for the last 2 minutes, then scatter with coriander and serve with rice."
+    }
+   ],
+   "tips": [
+    "Frying the chicken first gives it texture and keeps the gravy rich rather than watery."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#B5281A",
+     "#D9542B",
+     "#F2D08A"
+    ]
+   }
+  },
+  {
+   "id": "kangkung-belacan",
+   "title": "Kangkung Belacan",
+   "country": "MY",
+   "cuisine": "malaysian",
+   "course": "side",
+   "description": "Water spinach flash-fried with garlic, chili and pungent shrimp paste.",
+   "story": "Kangkung, water spinach, grows quickly in Malaysian wetlands and is one of the most common greens at home and in zi char restaurants, where it is fried with belacan.",
+   "servings": 3,
+   "prepMin": 10,
+   "cookMin": 5,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "quick",
+    "healthy",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "water_spinach",
+     "qty": 6,
+     "unit": "cup",
+     "note": "cut into 8 cm lengths, stems and leaves separate"
+    },
+    {
+     "id": "shrimp_paste",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "toasted"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "soaked",
+     "optional": true
+    },
+    {
+     "id": "shallot",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Paste"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Paste"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Paste"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the shallots, garlic, chilies, shrimp paste and dried shrimp into a coarse paste."
+    },
+    {
+     "text": "Heat the oil in a wok over medium heat and fry the paste for 2 minutes until fragrant."
+    },
+    {
+     "text": "Turn the heat to maximum, add the stems and toss for 30 seconds."
+    },
+    {
+     "text": "Add the leaves, sugar and water and toss for 1 minute until just wilted but still bright green."
+    },
+    {
+     "text": "Serve immediately with rice."
+    }
+   ],
+   "tips": [
+    "Cook it fast and hot; overcooked kangkung turns limp and dark."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#2F6B2A",
+     "#B5281A",
+     "#7FB55C"
+    ]
+   }
+  },
+  {
+   "id": "apam-balik",
+   "title": "Apam Balik",
+   "country": "MY",
+   "cuisine": "malaysian",
+   "course": "dessert",
+   "description": "A crisp-edged, fluffy folded pancake filled with crushed peanuts, sugar and sweet corn.",
+   "story": "Apam balik, 'turnover pancake', is a beloved Malaysian street snack cooked in large round pans at pasar malam night markets, often with peanuts, sugar and creamed corn.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "street-food",
+    "sweet",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "milk",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "peanuts",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "roasted, coarsely crushed",
+     "group": "Filling"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "sweet_corn",
+     "qty": 0.5,
+     "unit": "cup",
+     "optional": true,
+     "group": "Filling"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour, sugar, baking soda, baking powder and salt, then whisk in the egg and milk into a smooth, thick batter."
+    },
+    {
+     "text": "Rest for 30 minutes so it becomes bubbly.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Mix the crushed peanuts and sugar for the filling."
+    },
+    {
+     "text": "Heat a non-stick frying pan over medium-low heat and wipe with a little butter. Pour in a quarter of the batter and swirl up the sides to make a thin edge."
+    },
+    {
+     "text": "Cover and cook 2-3 minutes until bubbles cover the top and the base is golden."
+    },
+    {
+     "text": "Dot with butter, sprinkle generously with the peanut sugar and corn, then fold in half and press gently."
+    },
+    {
+     "text": "Cut into wedges and serve warm. Repeat with the remaining batter."
+    }
+   ],
+   "tips": [
+    "The thin edges should become lacy and crisp while the centre stays fluffy."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A35B",
+     "#8A5A2E",
+     "#F2D25A"
+    ]
+   }
+  },
+  {
+   "id": "bubur-cha-cha",
+   "title": "Bubur Cha Cha",
+   "country": "MY",
+   "cuisine": "malaysian",
+   "course": "dessert",
+   "description": "Cubes of sweet potato and taro with chewy sago in warm pandan coconut milk.",
+   "story": "Bubur cha cha is a Nyonya dessert soup, often served during Chap Goh Meh, the fifteenth day of Lunar New Year. The colourful cubes of tuber make it look festive.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "comfort"
+   ],
+   "seasons": [
+    "lunar-new-year",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sweet_potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "orange and purple if possible, cubed"
+    },
+    {
+     "id": "colocasia",
+     "qty": 4,
+     "unit": "piece",
+     "note": "taro, peeled and cubed"
+    },
+    {
+     "id": "sabudana",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "small sago pearls"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 4,
+     "unit": "piece",
+     "note": "knotted"
+    },
+    {
+     "id": "sugar",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Steam the sweet potato and taro cubes separately for 12-15 minutes until just tender but holding their shape.",
+     "timerSec": 780
+    },
+    {
+     "text": "Boil the sago in plenty of water for 10 minutes until translucent with a small white dot, then turn off the heat and cover 5 minutes. Rinse in cold water.",
+     "timerSec": 600
+    },
+    {
+     "text": "Simmer the water with the pandan leaves and sugars for 5 minutes until fragrant."
+    },
+    {
+     "text": "Add the coconut milk and salt and heat gently, stirring, without boiling."
+    },
+    {
+     "text": "Add the steamed cubes and sago and warm through for 2 minutes. Remove the pandan."
+    },
+    {
+     "text": "Serve warm, or chilled on hot days."
+    }
+   ],
+   "tips": [
+    "Steaming the tubers separately keeps the colours distinct."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F4EEDF",
+     "#E07A2E",
+     "#8A5AA8"
+    ]
+   }
+  },
+  {
+   "id": "mee-goreng-mamak",
+   "title": "Mee Goreng Mamak",
+   "country": "MY",
+   "cuisine": "malaysian",
+   "course": "main",
+   "description": "Spicy, tangy fried yellow noodles with tofu, potato, egg and a squeeze of lime.",
+   "story": "Mee goreng mamak is a fusion created by Malaysia's Indian Muslim community, combining Chinese-style noodles with tomato, chili and curry flavours. It is a late-night favourite at mamak stalls.",
+   "servings": 2,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "noodles",
+    "street-food",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "egg_noodles",
+     "qty": 3,
+     "unit": "cup",
+     "note": "yellow noodles"
+    },
+    {
+     "id": "prawns",
+     "qty": 8,
+     "unit": "piece",
+     "note": "peeled",
+     "optional": true
+    },
+    {
+     "id": "tofu",
+     "qty": 100,
+     "unit": "g",
+     "note": "firm, cubed and fried"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "boiled and cubed"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "bok_choy",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges"
+    },
+    {
+     "id": "sambal_oelek",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "kecap_manis",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "fried_onions",
+     "qty": 2,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the sauce ingredients."
+    },
+    {
+     "text": "Heat the oil in a wok over high heat and fry the garlic and shallots for 30 seconds."
+    },
+    {
+     "text": "Add the prawns, tofu and potato and stir-fry 2 minutes, letting the potato catch and break up a little."
+    },
+    {
+     "text": "Push aside, crack in the eggs and scramble until half set."
+    },
+    {
+     "text": "Add the noodles and sauce and toss for 2 minutes until evenly coated."
+    },
+    {
+     "text": "Add the greens, bean sprouts and tomato and toss 1 minute more until just wilted."
+    },
+    {
+     "text": "Serve with lime to squeeze over and fried shallots on top."
+    }
+   ],
+   "tips": [
+    "The potato pieces break down slightly and thicken the sauce, a mamak hallmark."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C2481E",
+     "#E8B84A",
+     "#4F8A2E"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1337 @@
+{
+ "cuisine": "egyptian",
+ "recipes": [
+  {
+   "id": "koshari",
+   "title": "Koshari",
+   "country": "EG",
+   "cuisine": "egyptian",
+   "course": "main",
+   "description": "Rice, lentils and pasta layered with spiced tomato sauce, garlic vinegar and crisp onions.",
+   "story": "Koshari is Egypt's national street food, sold from dedicated shops across Cairo. It brings together cheap pantry staples into one hugely satisfying bowl.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "street-food",
+    "budget",
+    "comfort",
+    "rice"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "brown_lentils",
+     "qty": 1,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "rice",
+     "qty": 1,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "short_pasta",
+     "qty": 2,
+     "unit": "cup",
+     "note": "small macaroni"
+    },
+    {
+     "id": "canned_chickpeas",
+     "qty": 1,
+     "unit": "cup",
+     "note": "drained, warmed"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 160,
+     "unit": "ml",
+     "note": "for frying onions"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2.5,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l",
+     "note": "divided"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Tomato sauce"
+    },
+    {
+     "id": "tomato_puree",
+     "qty": 600,
+     "unit": "ml",
+     "group": "Tomato sauce"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Tomato sauce"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tomato sauce"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tomato sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tomato sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Da'a (garlic vinegar)"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Da'a (garlic vinegar)"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Da'a (garlic vinegar)"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Da'a (garlic vinegar)"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Da'a (garlic vinegar)"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the onions in the oil over medium heat until deep brown and crisp, about 20 minutes. Drain on paper and keep the oil.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Boil the lentils in 750 ml water for 15 minutes until half-cooked.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the rice, cumin, 1 tsp salt and 2 tbsp of the onion oil, plus water to cover by 1 cm. Bring to a boil, cover and cook on low until tender, 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Boil the pasta in salted water until tender, drain and toss with a little onion oil."
+    },
+    {
+     "text": "For the sauce, fry the garlic in 2 tbsp onion oil for 30 seconds, add the tomato puree, cumin, chili, sugar and 1 tsp salt and simmer 15 minutes; stir in the vinegar.",
+     "timerSec": 900
+    },
+    {
+     "text": "Mix all the da'a ingredients with a pinch of salt."
+    },
+    {
+     "text": "Layer rice-lentils, pasta and chickpeas in bowls, ladle over tomato sauce, splash with da'a and top with crisp onions."
+    }
+   ],
+   "tips": [
+    "The onion-frying oil is the secret flavour; use it throughout.",
+    "Let everyone add sauce and da'a to taste at the table."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#B5401F",
+     "#7A5A3A",
+     "#E8D4A0"
+    ]
+   }
+  },
+  {
+   "id": "ful-medames",
+   "title": "Ful Medames",
+   "country": "EG",
+   "cuisine": "egyptian",
+   "course": "breakfast",
+   "description": "Slow-simmered fava beans mashed with cumin, garlic, lemon and olive oil.",
+   "story": "Ful has been eaten in Egypt since ancient times and is still the everyday breakfast, sold from great copper pots by street vendors. It is also a common suhoor meal before the Ramadan fast.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "breakfast",
+    "budget",
+    "healthy",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "fava_beans",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cooked small fava beans (or canned ful), with liquid"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced",
+     "group": "Toppings"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Toppings"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "optional": true,
+     "group": "Toppings"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "hard-boiled, to serve",
+     "optional": true,
+     "group": "Toppings"
+    },
+    {
+     "id": "pita_bread",
+     "qty": 4,
+     "unit": "piece",
+     "note": "baladi bread, to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the beans with a splash of their liquid in a saucepan over medium heat for 8-10 minutes.",
+     "timerSec": 540
+    },
+    {
+     "text": "Mash roughly with a potato masher or fork, leaving some whole."
+    },
+    {
+     "text": "Stir in the garlic, cumin, salt and lemon juice and simmer 2 minutes.",
+     "timerSec": 120
+    },
+    {
+     "text": "Spoon into a shallow bowl, drizzle with olive oil and top with tomato, parsley and chili. Serve with bread and eggs."
+    }
+   ],
+   "tips": [
+    "If starting with dried beans, soak overnight and simmer gently for 2-3 hours until creamy.",
+    "Linseed oil or tahini are popular alternative toppings."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#7A5A3A",
+     "#4C7A2B",
+     "#D7322B"
+    ]
+   }
+  },
+  {
+   "id": "taameya",
+   "title": "Ta'ameya",
+   "country": "EG",
+   "cuisine": "egyptian",
+   "course": "snack",
+   "description": "Bright green fava bean fritters crusted with sesame, crisp outside and fluffy within.",
+   "story": "Egyptian falafel, ta'ameya, is made with dried fava beans rather than chickpeas, which gives it a greener colour and softer centre. It is stuffed into baladi bread with ful for breakfast.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "street-food",
+    "fried",
+    "breakfast"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "fava_beans",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "dried split skinless, soaked overnight, NOT cooked"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "roughly chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "leek",
+     "qty": 1,
+     "unit": "piece",
+     "note": "green part, chopped",
+     "optional": true
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "dill",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the soaked beans very well and pat dry."
+    },
+    {
+     "text": "Pulse the beans, onion, garlic, leek and herbs in a food processor until finely ground and bright green, scraping down often."
+    },
+    {
+     "text": "Add the cumin, coriander and salt, pulse to combine and chill for 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Just before frying, mix in the baking soda. Shape into small flat patties and press one side into sesame seeds."
+    },
+    {
+     "text": "Fry at 175°C until deep golden and crisp, 3-4 minutes.",
+     "timerSec": 210
+    },
+    {
+     "text": "Drain and serve hot in bread with tahini, tomatoes and pickles."
+    }
+   ],
+   "tips": [
+    "Adding the baking soda at the end keeps the inside fluffy.",
+    "The mixture freezes well raw for future batches."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6B4E2A",
+     "#5E9B3A",
+     "#E8DCC0"
+    ]
+   }
+  },
+  {
+   "id": "molokhia",
+   "title": "Molokhia",
+   "country": "EG",
+   "cuisine": "egyptian",
+   "course": "soup",
+   "description": "Silky green jute-leaf soup with fried garlic and coriander, served with chicken and rice.",
+   "story": "Molokhia is one of Egypt's most loved home dishes, its leaves finely chopped with a two-handled blade called a makhrata. The sizzle of garlic and coriander added at the end is called the ta'leya.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1,
+     "unit": "kg",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "jute_leaves",
+     "qty": 400,
+     "unit": "g",
+     "note": "frozen finely chopped molokhia, thawed"
+    },
+    {
+     "id": "ghee",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Ta'leya"
+    },
+    {
+     "id": "garlic",
+     "qty": 8,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Ta'leya"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Ta'leya"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges, to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the chicken with the onion, bay leaves, cardamom, salt and water until tender, 40 minutes. Strain the broth and keep 1 litre.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Brown the chicken pieces in a hot oven or pan for colour, if you like."
+    },
+    {
+     "text": "Bring the broth to a simmer, add the molokhia and stir well. Heat until it just returns to a simmer, about 5 minutes; do not boil hard or it will sink.",
+     "timerSec": 300
+    },
+    {
+     "text": "For the ta'leya, fry the garlic in the ghee over medium heat until golden, add the coriander and stir for 30 seconds.",
+     "timerSec": 120
+    },
+    {
+     "text": "Pour the sizzling garlic into the molokhia, stir and remove from the heat at once."
+    },
+    {
+     "text": "Serve with white rice, the chicken, bread and lemon wedges."
+    }
+   ],
+   "tips": [
+    "Keep the heat low after adding the leaves so the soup stays suspended and green.",
+    "Rabbit is the traditional meat in many Egyptian homes."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#2F5A1E",
+     "#4C7A2B",
+     "#E8D9A0"
+    ]
+   }
+  },
+  {
+   "id": "mahshi-kromb",
+   "title": "Mahshi Kromb",
+   "country": "EG",
+   "cuisine": "egyptian",
+   "course": "main",
+   "description": "Tender cabbage rolls stuffed with herby tomato rice and simmered in broth.",
+   "story": "Mahshi, stuffed vegetables, are the pride of an Egyptian home cook, and cabbage rolls are a winter favourite. Rolling them is often a shared family job.",
+   "servings": 6,
+   "prepMin": 60,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "cabbage",
+     "qty": 1,
+     "unit": "piece",
+     "note": "large, about 1.5 kg"
+    },
+    {
+     "id": "sushi_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "short or medium grain (Egyptian), rinsed"
+    },
+    {
+     "id": "tomato_puree",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "dill",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "vegetable_stock",
+     "qty": 720,
+     "unit": "ml",
+     "note": "or chicken stock, hot"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Core the cabbage and boil it whole until the outer leaves soften, peeling them off as they loosen, about 10 minutes in total. Cut out the thick ribs and halve large leaves.",
+     "timerSec": 600
+    },
+    {
+     "text": "Mix the rice, tomato puree, onion, herbs, cumin, salt, pepper and oil."
+    },
+    {
+     "text": "Put a tablespoon of filling at the edge of each leaf piece and roll tightly into finger-thick rolls; no need to tuck the ends."
+    },
+    {
+     "text": "Line a pot with the cabbage ribs and torn leaves, then pack the rolls tightly in layers, scattering garlic between."
+    },
+    {
+     "text": "Pour over the hot stock to just cover, weigh down with a plate, bring to a boil and cook on low until the rice is tender, 45-50 minutes.",
+     "timerSec": 2850
+    },
+    {
+     "text": "Rest 10 minutes and serve warm with lemon wedges.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Roll them thin and tight so they cook evenly.",
+    "Adding a little mince to the filling is common for a meat version."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#A7BE6A",
+     "#C9542B",
+     "#E8E2C5"
+    ]
+   }
+  },
+  {
+   "id": "fatta-egyptian",
+   "title": "Fatta",
+   "country": "EG",
+   "cuisine": "egyptian",
+   "course": "main",
+   "description": "Crisp bread and rice layered with garlic-vinegar tomato sauce and tender beef.",
+   "story": "Fatta is the traditional feast for Eid al-Adha in Egypt, made with meat from the sacrifice. Layers of bread, rice and meat are soaked with garlicky broth.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 120,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "rice",
+    "high-protein"
+   ],
+   "seasons": [
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 1,
+     "unit": "kg",
+     "note": "or lamb, large chunks"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 2.5,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "ghee",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "pita_bread",
+     "qty": 3,
+     "unit": "piece",
+     "note": "baladi bread, cut in squares and toasted"
+    },
+    {
+     "id": "garlic",
+     "qty": 8,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Sauce"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "tomato_puree",
+     "qty": 360,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the meat with the onion, bay, cardamom, 1.5 tsp salt and water, skimming, until very tender, 1.5-2 hours. Keep the broth.",
+     "timerSec": 6300
+    },
+    {
+     "text": "Toast the rice in 1 tbsp ghee, add 3 cups of broth and 0.5 tsp salt, cover and cook on low for 18 minutes.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Fry the garlic in 1 tbsp ghee until golden, add the vinegar and let it bubble 1 minute; reserve half. Add the tomato puree, cumin and remaining salt to the rest and simmer 10 minutes.",
+     "timerSec": 720
+    },
+    {
+     "text": "Brown the meat in the remaining ghee for colour."
+    },
+    {
+     "text": "Lay the toasted bread in a deep dish and soak it with a ladle of hot broth and the reserved garlic vinegar."
+    },
+    {
+     "text": "Spread the rice over the bread, top with tomato sauce and arrange the meat on top. Serve hot."
+    }
+   ],
+   "tips": [
+    "Toast the bread well so it softens without going mushy.",
+    "Some cooks put the tomato sauce under the rice; both ways are traditional."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#F1E6CC",
+     "#B5401F",
+     "#7A4A2A"
+    ]
+   }
+  },
+  {
+   "id": "hawawshi",
+   "title": "Hawawshi",
+   "country": "EG",
+   "cuisine": "egyptian",
+   "course": "main",
+   "description": "Crisp flatbreads stuffed with spiced minced meat, onions and peppers, baked until sizzling.",
+   "story": "Hawawshi is a Cairo street food named after the butcher Ahmed el-Hawawshi, said to have created it in the 1970s. The meat juices fry the bread from the inside.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "street-food",
+    "baked",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_mince",
+     "qty": 500,
+     "unit": "g",
+     "note": "with some fat"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "baharat",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "pita_bread",
+     "qty": 4,
+     "unit": "piece",
+     "note": "pocket bread"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "melted"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the mince with onion, pepper, chili, parsley, spices and salt."
+    },
+    {
+     "text": "Heat the oven to 220°C. Cut a slit in each pita and spread a thin, even layer of meat inside, pressing it flat to the edges."
+    },
+    {
+     "text": "Brush the outside of the breads with melted butter and place on a tray."
+    },
+    {
+     "text": "Bake, turning once, until the bread is crisp and the meat cooked through, 20-25 minutes.",
+     "timerSec": 1350
+    },
+    {
+     "text": "Cut into wedges and serve with tahini, pickles and salad."
+    }
+   ],
+   "tips": [
+    "Keep the meat layer thin so it cooks before the bread burns.",
+    "They can also be cooked in a dry pan over medium heat, pressed down."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#B37A3A",
+     "#7A3E22",
+     "#4C7A2B"
+    ]
+   }
+  },
+  {
+   "id": "mesakaa",
+   "title": "Mesaka'a",
+   "country": "EG",
+   "cuisine": "egyptian",
+   "course": "main",
+   "description": "Fried aubergine slices baked in a garlicky tomato and pepper sauce.",
+   "story": "Egyptian mesaka'a, unlike the Greek moussaka, has no béchamel. This meatless version is cooked on fasting days by Coptic Christians and enjoyed by everyone, warm or cold.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 50,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "baked",
+    "healthy",
+    "make-ahead"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced 1 cm thick"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Salt the aubergine slices for 15 minutes, pat dry and fry in batches until golden. Drain.",
+     "timerSec": 900
+    },
+    {
+     "text": "In 2 tbsp of the oil, soften the onion, pepper and chili for 6 minutes, add the garlic for 1 minute.",
+     "timerSec": 420
+    },
+    {
+     "text": "Add the tomatoes, tomato paste, vinegar, cumin, salt and water and simmer 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Layer the aubergine and sauce in a baking dish, finishing with sauce."
+    },
+    {
+     "text": "Bake at 190°C until bubbling and thick, 25 minutes. Serve warm or cold with bread.",
+     "timerSec": 1500
+    }
+   ],
+   "tips": [
+    "Brush slices with oil and roast at 220°C instead of frying for a lighter dish.",
+    "It is even better the next day."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#8C2F22",
+     "#3E2A3B",
+     "#5C8A2C"
+    ]
+   }
+  },
+  {
+   "id": "basbousa",
+   "title": "Basbousa",
+   "country": "EG",
+   "cuisine": "egyptian",
+   "course": "dessert",
+   "description": "Tender semolina and coconut cake soaked in lemon syrup.",
+   "story": "Basbousa is sold in every Egyptian sweet shop and baked at home for Ramadan and Eid. The cake is cut into diamonds before baking, each topped with an almond.",
+   "servings": 12,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "baked",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "ramadan",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "semolina",
+     "qty": 2,
+     "unit": "cup",
+     "note": "coarse or fine"
+    },
+    {
+     "id": "desiccated_coconut",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "curd",
+     "qty": 1,
+     "unit": "cup",
+     "note": "plain yogurt"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 120,
+     "unit": "g",
+     "note": "melted"
+    },
+    {
+     "id": "milk",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "almonds",
+     "qty": 24,
+     "unit": "piece",
+     "note": "blanched"
+    },
+    {
+     "id": "tahini",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "to grease the tin",
+     "optional": true
+    },
+    {
+     "id": "sugar",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Syrup"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Syrup"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Syrup"
+    },
+    {
+     "id": "orange_blossom_water",
+     "qty": 15,
+     "unit": "ml",
+     "optional": true,
+     "group": "Syrup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the syrup sugar and water for 10 minutes, add lemon juice and orange blossom water and cool.",
+     "timerSec": 600
+    },
+    {
+     "text": "Mix the semolina, coconut, sugar and baking powder, then stir in the yogurt, melted butter, milk and vanilla to a thick batter. Rest 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Grease a 23 x 30 cm tin with tahini or butter, spread the batter evenly and smooth with wet hands."
+    },
+    {
+     "text": "Score into diamonds and press an almond into each."
+    },
+    {
+     "text": "Bake at 180°C until golden brown on top, 30-35 minutes; grill for 2 minutes for more colour.",
+     "timerSec": 1950
+    },
+    {
+     "text": "Pour the cool syrup over the hot cake, recut along the lines and leave 1 hour to absorb before serving.",
+     "timerSec": 3600
+    }
+   ],
+   "tips": [
+    "Hot cake and cool syrup keep it moist but not soggy.",
+    "Greasing with tahini is a traditional trick that adds flavour."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#D9A441",
+     "#F3DFB0",
+     "#8C5A2B"
+    ]
+   }
+  },
+  {
+   "id": "umm-ali",
+   "title": "Umm Ali",
+   "country": "EG",
+   "cuisine": "egyptian",
+   "course": "dessert",
+   "description": "Warm baked pastry pudding with milk, cream, nuts and raisins.",
+   "story": "Umm Ali, 'mother of Ali', is a cosy Egyptian bread-and-milk pudding named in popular legend after a Mamluk-era wife. It is a favourite Ramadan dessert.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "baked",
+    "comfort",
+    "festive"
+   ],
+   "seasons": [
+    "ramadan",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "puff_pastry",
+     "qty": 300,
+     "unit": "g",
+     "note": "baked until crisp and broken into pieces"
+    },
+    {
+     "id": "milk",
+     "qty": 750,
+     "unit": "ml"
+    },
+    {
+     "id": "fresh_cream",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "almonds",
+     "qty": 0.33,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "pistachios",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "raisins",
+     "qty": 0.33,
+     "unit": "cup"
+    },
+    {
+     "id": "desiccated_coconut",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200°C. Scatter half the broken pastry in a baking dish, then the nuts, raisins and coconut, then the remaining pastry."
+    },
+    {
+     "text": "Heat the milk with the sugar and vanilla until the sugar dissolves and it is just steaming, 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Pour the hot milk evenly over the pastry and leave 5 minutes to soak.",
+     "timerSec": 300
+    },
+    {
+     "text": "Whip the cream lightly and spread it over the top."
+    },
+    {
+     "text": "Bake until puffed and browned on top, 15-20 minutes, finishing under the grill if needed.",
+     "timerSec": 1050
+    },
+    {
+     "text": "Serve hot, dusted with cinnamon if you like."
+    }
+   ],
+   "tips": [
+    "Croissants or baked phyllo also make a good base.",
+    "Serve immediately while the top is crisp."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E3C17A",
+     "#F5EEDC",
+     "#6E9B3A"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,800 @@
+{
+ "cuisine": "tunisian",
+ "recipes": [
+  {
+   "id": "lablabi",
+   "title": "Lablabi",
+   "country": "TN",
+   "cuisine": "tunisian",
+   "course": "soup",
+   "description": "Garlicky chickpea soup ladled over torn bread with harissa, cumin, olive oil and a soft egg.",
+   "story": "Lablabi is Tunisia's favourite winter breakfast, served in workers' cafés from early morning. Each diner tears stale bread into the bowl and adds toppings to taste.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "budget",
+    "comfort",
+    "breakfast",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "canned_chickpeas",
+     "qty": 3,
+     "unit": "cup",
+     "note": "drained"
+    },
+    {
+     "id": "water",
+     "qty": 1.2,
+     "unit": "l"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "baguette",
+     "qty": 8,
+     "unit": "slice",
+     "note": "day-old, torn"
+    },
+    {
+     "id": "harissa",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "soft-boiled or poached",
+     "group": "Toppings"
+    },
+    {
+     "id": "canned_tuna",
+     "qty": 0.5,
+     "unit": "cup",
+     "optional": true,
+     "group": "Toppings"
+    },
+    {
+     "id": "capers",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true,
+     "group": "Toppings"
+    },
+    {
+     "id": "olives",
+     "qty": 8,
+     "unit": "piece",
+     "optional": true,
+     "group": "Toppings"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the chickpeas with the water, half the garlic, 1 tsp cumin and the salt for 25 minutes until very soft.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Mash the remaining garlic with a little salt and stir it into the soup off the heat."
+    },
+    {
+     "text": "Put torn bread in each bowl and ladle the hot soup and chickpeas over it."
+    },
+    {
+     "text": "Top each bowl with harissa, a pinch of cumin, a good drizzle of olive oil, lemon juice and a soft egg, broken open."
+    },
+    {
+     "text": "Add tuna, capers and olives if you like, stir everything together and eat at once."
+    }
+   ],
+   "tips": [
+    "Stale bread is best: it soaks up broth without disintegrating.",
+    "Thin a spoon of harissa with broth so it spreads through the bowl."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9B26B",
+     "#C2401E",
+     "#F4D35E"
+    ]
+   }
+  },
+  {
+   "id": "brik-a-loeuf",
+   "title": "Brik à l'Oeuf",
+   "country": "TN",
+   "cuisine": "tunisian",
+   "course": "snack",
+   "description": "Crisp fried pastry triangle around tuna, capers and a runny egg.",
+   "story": "Brik is Tunisia's iconic snack and a must on the Ramadan iftar table. The challenge is to eat it without letting the egg yolk drip.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "quick",
+    "street-food"
+   ],
+   "seasons": [
+    "ramadan",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "phyllo_dough",
+     "qty": 8,
+     "unit": "piece",
+     "note": "brik/warqa pastry, or 2 layers of phyllo per brik"
+    },
+    {
+     "id": "canned_tuna",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "drained"
+    },
+    {
+     "id": "capers",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "parsley",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "onion",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "harissa",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the tuna, capers, parsley, onion and harissa."
+    },
+    {
+     "text": "Heat the oil to 180°C in a wide pan."
+    },
+    {
+     "text": "Lay a pastry sheet (or doubled phyllo) on a plate, spoon a quarter of the filling to one side, making a well, and crack an egg into it. Season."
+    },
+    {
+     "text": "Fold the pastry over into a half-moon or triangle and slide straight into the oil."
+    },
+    {
+     "text": "Fry, spooning oil over the top, until golden and crisp, about 1 minute per side, so the yolk stays runny.",
+     "timerSec": 120
+    },
+    {
+     "text": "Drain and serve immediately with lemon wedges."
+    }
+   ],
+   "tips": [
+    "Work quickly: the egg should go into the oil within seconds of folding.",
+    "Mashed potato is a common addition to bind the filling."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A441",
+     "#F5E6B5",
+     "#5E8C31"
+    ]
+   }
+  },
+  {
+   "id": "chakchouka-tunisian",
+   "title": "Tunisian Chakchouka",
+   "country": "TN",
+   "cuisine": "tunisian",
+   "course": "breakfast",
+   "description": "Peppers and tomatoes stewed with harissa and caraway, with eggs poached in the sauce.",
+   "story": "Chakchouka is a North African staple claimed by Tunisia, where it is spiced with harissa and tabil. It is a common light supper and Ramadan dish.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "one-pot",
+    "breakfast",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "harissa",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "caraway_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "ground"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a wide pan and cook the onion and peppers over medium heat until soft, 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the garlic, harissa, tomato paste and spices and stir for 1 minute.",
+     "timerSec": 60
+    },
+    {
+     "text": "Add the tomatoes, salt and water and simmer until thick and jammy, 12 minutes.",
+     "timerSec": 720
+    },
+    {
+     "text": "Make 4 wells, crack in the eggs, cover and cook on low until the whites set, 5-6 minutes.",
+     "timerSec": 330
+    },
+    {
+     "text": "Scatter with parsley and serve in the pan with crusty bread."
+    }
+   ],
+   "tips": [
+    "Ground caraway and coriander together are the base of Tunisian tabil.",
+    "Add sliced merguez sausage for a heartier version."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#C2401E",
+     "#F4D35E",
+     "#5B8C2A"
+    ]
+   }
+  },
+  {
+   "id": "salata-mechouia",
+   "title": "Salata Mechouia",
+   "country": "TN",
+   "cuisine": "tunisian",
+   "course": "salad",
+   "description": "Chopped grilled peppers, tomatoes and onion with olive oil, garnished with egg and tuna.",
+   "story": "Mechouia means 'grilled', and this smoky salad is served at almost every Tunisian meal, especially in summer. It is traditionally chopped with a knife, never blended.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "healthy",
+    "grill",
+    "make-ahead"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "bell_pepper",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "long, mild-hot"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "unpeeled"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "unpeeled"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "caraway_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "ground"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "hard-boiled, quartered",
+     "group": "Garnish"
+    },
+    {
+     "id": "canned_tuna",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Garnish"
+    },
+    {
+     "id": "olives",
+     "qty": 8,
+     "unit": "piece",
+     "group": "Garnish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grill the peppers, chilies, tomatoes, onion and garlic over charcoal or under a hot grill, turning, until blackened and soft, 20-25 minutes.",
+     "timerSec": 1350
+    },
+    {
+     "text": "Seal in a bowl for 10 minutes, then peel and seed the peppers and tomatoes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Chop everything finely with a knife and mix together."
+    },
+    {
+     "text": "Season with olive oil, lemon juice, caraway and salt."
+    },
+    {
+     "text": "Spread on a plate and top with eggs, tuna and olives."
+    }
+   ],
+   "tips": [
+    "Charcoal grilling gives the best flavour.",
+    "Keep it vegan by skipping the egg and tuna garnish."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#5F7A2A",
+     "#B5401F",
+     "#F4D35E"
+    ]
+   }
+  },
+  {
+   "id": "kousksi-bil-hout",
+   "title": "Kousksi bil Hout",
+   "country": "TN",
+   "cuisine": "tunisian",
+   "course": "main",
+   "description": "Couscous steamed over a spicy red fish broth with potatoes and peppers.",
+   "story": "Fish couscous is a speciality of Tunisia's coast, especially Sfax and the islands. Unlike Moroccan couscous, the Tunisian version is boldly red with tomato and harissa.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 60,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "festive",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "snapper",
+     "qty": 1,
+     "unit": "kg",
+     "note": "grouper or sea bream, cut in thick steaks"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "harissa",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "caraway_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "ground"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 2,
+     "unit": "piece",
+     "note": "whole"
+    },
+    {
+     "id": "pumpkin",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "chunks"
+    },
+    {
+     "id": "couscous",
+     "qty": 3,
+     "unit": "cup",
+     "note": "medium grain"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the fish with 1 tsp salt and the cumin and refrigerate while you make the broth."
+    },
+    {
+     "text": "Heat the oil in the base of a couscoussier and soften the onion and garlic, 5 minutes. Add tomato paste, harissa and spices and fry 2 minutes until the oil turns red.",
+     "timerSec": 420
+    },
+    {
+     "text": "Add the water and remaining salt, bring to a boil, add potatoes, carrots, peppers and pumpkin and simmer 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Moisten the couscous with a ladle of the red broth and some oil, rub between your hands and steam over the pot, uncovered, for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Lift off the couscous, fluff with butter and a little broth. Add the fish to the broth and poach gently until just flaking, 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Mound the couscous on a platter, moisten with broth and arrange the fish and vegetables on top. Serve extra broth on the side."
+    }
+   ],
+   "tips": [
+    "Poach the fish gently at the end so it does not break up.",
+    "Instant couscous can be soaked in the hot broth instead of steaming."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C2401E",
+     "#E8C36A",
+     "#F2E6CC"
+    ]
+   }
+  },
+  {
+   "id": "makroudh",
+   "title": "Makroudh",
+   "country": "TN",
+   "cuisine": "tunisian",
+   "course": "dessert",
+   "description": "Semolina diamonds filled with spiced date paste, fried and soaked in honey syrup.",
+   "story": "Makroudh is a speciality of Kairouan, Tunisia's holy city, and is made for Eid and family celebrations across the Maghreb.",
+   "servings": 30,
+   "prepMin": 60,
+   "cookMin": 40,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "fried",
+    "festive"
+   ],
+   "seasons": [
+    "eid",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "semolina",
+     "qty": 3,
+     "unit": "cup",
+     "note": "medium"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 180,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 180,
+     "unit": "ml",
+     "note": "warm, with 1 tbsp orange blossom water"
+    },
+    {
+     "id": "orange_blossom_water",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "dates",
+     "qty": 400,
+     "unit": "g",
+     "note": "pitted",
+     "group": "Filling"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "cloves",
+     "qty": 2,
+     "unit": "piece",
+     "note": "ground",
+     "group": "Filling"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "honey",
+     "qty": 300,
+     "unit": "ml",
+     "note": "warmed with 2 tbsp water and a squeeze of lemon"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the olive oil and salt into the semolina until every grain is coated; rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Knead the dates with cinnamon, cloves and oil into a smooth paste and roll into thin ropes."
+    },
+    {
+     "text": "Sprinkle the semolina with the warm flower water and bring together gently into a soft dough without kneading hard."
+    },
+    {
+     "text": "Shape the dough into a 4 cm thick log, press a channel along it, lay in a date rope and close the dough over it."
+    },
+    {
+     "text": "Flatten the log slightly, mark a pattern on top and cut into 4 cm diamonds."
+    },
+    {
+     "text": "Fry at 170°C until golden, 4-5 minutes, then plunge into the warm honey for 2 minutes.",
+     "timerSec": 270
+    },
+    {
+     "text": "Drain on a rack and store in an airtight tin."
+    }
+   ],
+   "tips": [
+    "Do not overwork the dough or the makroudh turn hard.",
+    "For a lighter version, bake at 180°C for 25 minutes before dipping."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C8862E",
+     "#5A2E17",
+     "#F1D48A"
+    ]
+   }
+  }
+ ]
+}

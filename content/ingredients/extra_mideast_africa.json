@@ -140,6 +140,74 @@
   "staple": false
  },
  {
+  "id": "pepper_soup_spice",
+  "name": "Pepper soup spice",
+  "aka": [
+   "pepper soup seasoning",
+   "pepper soup mix",
+   "calabash nutmeg blend"
+  ],
+  "aisle": "international",
+  "tags": [
+   "spice"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 330,
+   "protein": 10,
+   "carbs": 55,
+   "fat": 9,
+   "fiber": 25,
+   "sugar": 3,
+   "sodium_mg": 40
+  },
+  "gramsPer": {
+   "tsp": 2.5,
+   "tbsp": 7.5
+  },
+  "price": {
+   "INR": 2000,
+   "USD": 30
+  },
+  "staple": false
+ },
+ {
+  "id": "anise_seeds",
+  "name": "Anise seeds",
+  "aka": [
+   "aniseed",
+   "anis",
+   "habbet hlawa",
+   "nafaa",
+   "yansun",
+   "saunf vilayati"
+  ],
+  "aisle": "spices",
+  "tags": [
+   "spice",
+   "seed"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 337,
+   "protein": 17.6,
+   "carbs": 50,
+   "fat": 15.9,
+   "fiber": 14.6,
+   "sugar": 0,
+   "sodium_mg": 16
+  },
+  "gramsPer": {
+   "tsp": 2.1,
+   "tbsp": 6.7
+  },
+  "price": {
+   "INR": 800,
+   "USD": 25
+  },
+  "staple": false
+ },
+ {
   "id": "wheat_berries",
   "name": "Whole wheat grain (harees wheat)",
   "aka": [
