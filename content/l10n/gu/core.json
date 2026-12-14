@@ -2247,7 +2247,7 @@
    "aka": [
     "ketchup",
     "tomato sauce",
-    "ટમેટા સોસ"
+    "ટામેટા સોસ"
    ]
   },
   "bbq_sauce": {
@@ -2395,14 +2395,14 @@
    ]
   },
   "canned_tomatoes": {
-   "name": "ડબ્બાબંધ ટમેટાં",
+   "name": "ડબ્બાબંધ ટામેટાં",
    "aka": [
     "canned tomatoes",
     "tinned tomatoes"
    ]
   },
   "tomato_puree": {
-   "name": "ટમેટાની પ્યુરી",
+   "name": "ટામેટાની પ્યુરી",
    "aka": [
     "tomato puree",
     "passata"
@@ -2919,6 +2919,1858 @@
     "onion",
     "કાંદા"
    ]
+  },
+  "red_onion": {
+   "name": "લાલ ડુંગળી",
+   "aka": [
+    "lal dungli",
+    "red onion"
+   ]
+  },
+  "shallot": {
+   "name": "નાની ડુંગળી (સાંભાર ડુંગળી)",
+   "aka": [
+    "shallots",
+    "sambar onion",
+    "small onion"
+   ]
+  },
+  "spring_onion": {
+   "name": "લીલી ડુંગળી",
+   "aka": [
+    "lili dungli",
+    "spring onion",
+    "scallion",
+    "green onion"
+   ]
+  },
+  "leek": {
+   "name": "લીક",
+   "aka": [
+    "leek"
+   ]
+  },
+  "chives": {
+   "name": "ચાઇવ્સ (લીલી લસણ પત્તી)",
+   "aka": [
+    "chives"
+   ]
+  },
+  "garlic": {
+   "name": "લસણ",
+   "aka": [
+    "lasan",
+    "garlic",
+    "lehsun"
+   ]
+  },
+  "ginger": {
+   "name": "આદુ",
+   "aka": [
+    "adu",
+    "ginger",
+    "adrak"
+   ]
+  },
+  "fresh_turmeric": {
+   "name": "લીલી હળદર",
+   "aka": [
+    "lili haldar",
+    "fresh turmeric",
+    "કાચી હળદર"
+   ]
+  },
+  "galangal": {
+   "name": "ગલંગલ (થાઈ આદુ)",
+   "aka": [
+    "galangal"
+   ]
+  },
+  "potato": {
+   "name": "બટાકા",
+   "aka": [
+    "bataka",
+    "batata",
+    "aloo",
+    "potato",
+    "બટેટા"
+   ]
+  },
+  "baby_potato": {
+   "name": "નાની બટાકી",
+   "aka": [
+    "nani bataki",
+    "baby potatoes",
+    "નાના બટાકા"
+   ]
+  },
+  "sweet_potato": {
+   "name": "શક્કરિયાં",
+   "aka": [
+    "shakkariya",
+    "sweet potato"
+   ]
+  },
+  "carrot": {
+   "name": "ગાજર",
+   "aka": [
+    "gajar",
+    "carrot"
+   ]
+  },
+  "beetroot": {
+   "name": "બીટ",
+   "aka": [
+    "beet",
+    "beetroot"
+   ]
+  },
+  "radish": {
+   "name": "મૂળો (સફેદ)",
+   "aka": [
+    "mulo",
+    "mooli",
+    "radish"
+   ]
+  },
+  "turnip": {
+   "name": "સલગમ",
+   "aka": [
+    "salgam",
+    "turnip"
+   ]
+  },
+  "parsnip": {
+   "name": "પાર્સનિપ",
+   "aka": [
+    "parsnip"
+   ]
+  },
+  "colocasia": {
+   "name": "અળવી",
+   "aka": [
+    "alvi",
+    "arbi",
+    "arvi",
+    "taro"
+   ]
+  },
+  "elephant_yam": {
+   "name": "સૂરણ",
+   "aka": [
+    "suran",
+    "elephant yam",
+    "jimikand"
+   ]
+  },
+  "yam": {
+   "name": "રતાળુ (કંદ)",
+   "aka": [
+    "ratalu",
+    "kand",
+    "purple yam",
+    "yam"
+   ]
+  },
+  "cassava": {
+   "name": "કસાવા (ટેપિઓકા કંદ)",
+   "aka": [
+    "cassava",
+    "tapioca",
+    "kappa"
+   ]
+  },
+  "lotus_stem": {
+   "name": "કમળ કાકડી",
+   "aka": [
+    "kamal kakdi",
+    "lotus stem"
+   ]
+  },
+  "water_chestnut": {
+   "name": "શિંગોડા (તાજાં)",
+   "aka": [
+    "shingoda",
+    "water chestnut"
+   ]
+  },
+  "tomato": {
+   "name": "ટામેટાં",
+   "aka": [
+    "tameta",
+    "tamatar",
+    "tomato",
+    "ટમેટાં"
+   ]
+  },
+  "cherry_tomato": {
+   "name": "ચેરી ટામેટાં",
+   "aka": [
+    "cherry tomatoes"
+   ]
+  },
+  "tomatillo": {
+   "name": "ટોમાટિયો (લીલાં મેક્સિકન ટામેટાં)",
+   "aka": [
+    "tomatillo"
+   ]
+  },
+  "eggplant": {
+   "name": "રીંગણ (મોટાં, ઓળાનાં)",
+   "aka": [
+    "ringan",
+    "ringna",
+    "baingan",
+    "eggplant",
+    "brinjal",
+    "ઓળાનાં રીંગણાં"
+   ]
+  },
+  "small_eggplant": {
+   "name": "નાનાં રીંગણ (રવૈયા માટે)",
+   "aka": [
+    "ravaiya",
+    "nana ringan",
+    "baby brinjal"
+   ]
+  },
+  "okra": {
+   "name": "ભીંડા",
+   "aka": [
+    "bhinda",
+    "bhindi",
+    "okra",
+    "ladies finger"
+   ]
+  },
+  "bell_pepper": {
+   "name": "સિમલા મરચાં (લીલાં)",
+   "aka": [
+    "simla marcha",
+    "capsicum",
+    "bell pepper"
+   ]
+  },
+  "red_bell_pepper": {
+   "name": "લાલ સિમલા મરચાં",
+   "aka": [
+    "red capsicum",
+    "red bell pepper"
+   ]
+  },
+  "yellow_bell_pepper": {
+   "name": "પીળાં સિમલા મરચાં",
+   "aka": [
+    "yellow capsicum",
+    "yellow bell pepper"
+   ]
+  },
+  "green_chili": {
+   "name": "લીલાં મરચાં",
+   "aka": [
+    "lila marcha",
+    "green chilli",
+    "mirchi"
+   ]
+  },
+  "fresh_red_chili": {
+   "name": "તાજાં લાલ મરચાં",
+   "aka": [
+    "lal marcha",
+    "fresh red chilli"
+   ]
+  },
+  "bird_eye_chili": {
+   "name": "બર્ડ્સ આઇ મરચાં (નાનાં તીખાં)",
+   "aka": [
+    "bird's eye chili",
+    "thai chili"
+   ]
+  },
+  "bhavnagri_chili": {
+   "name": "ભાવનગરી મરચાં",
+   "aka": [
+    "bhavnagri marcha",
+    "bhavnagri mirch",
+    "bajji mirchi"
+   ]
+  },
+  "jalapeno": {
+   "name": "હાલાપેનો",
+   "aka": [
+    "jalapeno"
+   ]
+  },
+  "poblano": {
+   "name": "પોબ્લાનો મરચાં",
+   "aka": [
+    "poblano"
+   ]
+  },
+  "scotch_bonnet": {
+   "name": "સ્કોચ બોનેટ મરચાં",
+   "aka": [
+    "scotch bonnet",
+    "habanero"
+   ]
+  },
+  "cucumber": {
+   "name": "કાકડી",
+   "aka": [
+    "kakdi",
+    "cucumber",
+    "kheera"
+   ]
+  },
+  "zucchini": {
+   "name": "ઝુકીની",
+   "aka": [
+    "zucchini",
+    "courgette"
+   ]
+  },
+  "pumpkin": {
+   "name": "લાલ કોળું",
+   "aka": [
+    "kolu",
+    "pumpkin",
+    "kaddu"
+   ]
+  },
+  "butternut_squash": {
+   "name": "બટરનટ સ્ક્વૉશ",
+   "aka": [
+    "butternut squash"
+   ]
+  },
+  "bottle_gourd": {
+   "name": "દૂધી",
+   "aka": [
+    "dudhi",
+    "lauki",
+    "bottle gourd"
+   ]
+  },
+  "ridge_gourd": {
+   "name": "તુરિયાં",
+   "aka": [
+    "turiya",
+    "turai",
+    "ridge gourd"
+   ]
+  },
+  "bitter_gourd": {
+   "name": "કારેલાં",
+   "aka": [
+    "karela",
+    "bitter gourd"
+   ]
+  },
+  "snake_gourd": {
+   "name": "પંડોળાં",
+   "aka": [
+    "pandola",
+    "snake gourd",
+    "padwal"
+   ]
+  },
+  "ash_gourd": {
+   "name": "ભૂરું કોળું (પેઠા)",
+   "aka": [
+    "bhuru kolu",
+    "petha",
+    "ash gourd"
+   ]
+  },
+  "ivy_gourd": {
+   "name": "ટીંડોરાં",
+   "aka": [
+    "tindora",
+    "tindoda",
+    "ivy gourd"
+   ]
+  },
+  "pointed_gourd": {
+   "name": "પરવળ",
+   "aka": [
+    "parval",
+    "parwal",
+    "pointed gourd"
+   ]
+  },
+  "chayote": {
+   "name": "ચાયોટ (ચાઉ ચાઉ)",
+   "aka": [
+    "chayote",
+    "chow chow"
+   ]
+  },
+  "drumstick": {
+   "name": "સરગવાની શીંગ",
+   "aka": [
+    "sargavo",
+    "saragva",
+    "drumsticks",
+    "moringa"
+   ]
+  },
+  "raw_banana": {
+   "name": "કાચાં કેળાં",
+   "aka": [
+    "kacha kela",
+    "raw banana"
+   ]
+  },
+  "plantain": {
+   "name": "પાકું પ્લાન્ટેન (રાંધવાનાં કેળાં)",
+   "aka": [
+    "plantain"
+   ]
+  },
+  "banana_flower": {
+   "name": "કેળનું ફૂલ",
+   "aka": [
+    "banana flower"
+   ]
+  },
+  "raw_jackfruit": {
+   "name": "કાચું ફણસ",
+   "aka": [
+    "fanas",
+    "kathal",
+    "raw jackfruit"
+   ]
+  },
+  "bamboo_shoot": {
+   "name": "વાંસના કોંટા (બામ્બૂ શૂટ)",
+   "aka": [
+    "bamboo shoots"
+   ]
+  },
+  "sweet_corn": {
+   "name": "મકાઈ (અમેરિકન મકાઈ)",
+   "aka": [
+    "makai",
+    "sweet corn",
+    "bhutta",
+    "ભુટ્ટા"
+   ]
+  },
+  "baby_corn": {
+   "name": "બેબી કોર્ન",
+   "aka": [
+    "baby corn"
+   ]
+  },
+  "cauliflower": {
+   "name": "ફ્લાવર (ફૂલકોબી)",
+   "aka": [
+    "flower",
+    "cauliflower",
+    "gobi",
+    "ફૂલગોબી"
+   ]
+  },
+  "cabbage": {
+   "name": "કોબીજ",
+   "aka": [
+    "kobij",
+    "kobi",
+    "cabbage"
+   ]
+  },
+  "napa_cabbage": {
+   "name": "ચાઈનીઝ કોબી (નાપા)",
+   "aka": [
+    "napa cabbage",
+    "chinese cabbage"
+   ]
+  },
+  "bok_choy": {
+   "name": "બોક ચોય",
+   "aka": [
+    "bok choy",
+    "pak choi"
+   ]
+  },
+  "gai_lan": {
+   "name": "ચાઈનીઝ બ્રોકલી",
+   "aka": [
+    "gai lan",
+    "kai lan"
+   ]
+  },
+  "broccoli": {
+   "name": "બ્રોકલી",
+   "aka": [
+    "broccoli"
+   ]
+  },
+  "kohlrabi": {
+   "name": "નોલકોલ",
+   "aka": [
+    "knol khol",
+    "kohlrabi"
+   ]
+  },
+  "green_peas": {
+   "name": "લીલા વટાણા",
+   "aka": [
+    "vatana",
+    "matar",
+    "green peas"
+   ]
+  },
+  "french_beans": {
+   "name": "ફણસી",
+   "aka": [
+    "fansi",
+    "french beans",
+    "green beans"
+   ]
+  },
+  "flat_beans": {
+   "name": "વાલોળ પાપડી (સુરતી પાપડી)",
+   "aka": [
+    "papdi",
+    "surti papdi",
+    "valor",
+    "valod",
+    "flat beans"
+   ]
+  },
+  "cluster_beans": {
+   "name": "ગુવાર",
+   "aka": [
+    "guvar",
+    "gavar",
+    "cluster beans"
+   ]
+  },
+  "yardlong_beans": {
+   "name": "ચોળાફળી",
+   "aka": [
+    "chora fali",
+    "chola fali",
+    "long beans"
+   ]
+  },
+  "bean_sprouts": {
+   "name": "ફણગાવેલા મગ",
+   "aka": [
+    "fangavela mag",
+    "bean sprouts",
+    "sprouts"
+   ]
+  },
+  "mushroom": {
+   "name": "મશરૂમ (બટન)",
+   "aka": [
+    "mushroom",
+    "khumb"
+   ]
+  },
+  "shiitake": {
+   "name": "શિટાકે મશરૂમ (તાજા)",
+   "aka": [
+    "shiitake"
+   ]
+  },
+  "dried_shiitake": {
+   "name": "સૂકા શિટાકે મશરૂમ",
+   "aka": [
+    "dried shiitake"
+   ]
+  },
+  "oyster_mushroom": {
+   "name": "ઓઇસ્ટર મશરૂમ",
+   "aka": [
+    "oyster mushroom"
+   ]
+  },
+  "wood_ear_mushroom": {
+   "name": "વુડ ઇયર મશરૂમ (સૂકા)",
+   "aka": [
+    "wood ear",
+    "black fungus"
+   ]
+  },
+  "celery": {
+   "name": "સેલરી",
+   "aka": [
+    "celery"
+   ]
+  },
+  "fennel_bulb": {
+   "name": "ફેનલ બલ્બ (વરિયાળીનો કંદ)",
+   "aka": [
+    "fennel bulb"
+   ]
+  },
+  "asparagus": {
+   "name": "એસ્પરેગસ",
+   "aka": [
+    "asparagus"
+   ]
+  },
+  "spinach": {
+   "name": "પાલક",
+   "aka": [
+    "palak",
+    "spinach"
+   ]
+  },
+  "fenugreek_leaves": {
+   "name": "મેથીની ભાજી",
+   "aka": [
+    "methi",
+    "methi bhaji",
+    "fenugreek leaves"
+   ]
+  },
+  "mustard_greens": {
+   "name": "સરસવની ભાજી",
+   "aka": [
+    "sarson",
+    "sarson ka saag",
+    "mustard greens"
+   ]
+  },
+  "bathua": {
+   "name": "ચીલની ભાજી (બથુઆ)",
+   "aka": [
+    "chil",
+    "bathua"
+   ]
+  },
+  "amaranth_leaves": {
+   "name": "તાંદળજાની ભાજી",
+   "aka": [
+    "tandalja",
+    "amaranth leaves",
+    "chaulai"
+   ]
+  },
+  "colocasia_leaves": {
+   "name": "અળવીનાં પાન (પાત્રાનાં પાન)",
+   "aka": [
+    "patra",
+    "alvi na pan",
+    "colocasia leaves"
+   ]
+  },
+  "sorrel_leaves": {
+   "name": "ગોંગુરા (અંબાડીનાં પાન)",
+   "aka": [
+    "gongura",
+    "ambadi",
+    "sorrel leaves"
+   ]
+  },
+  "moringa_leaves": {
+   "name": "સરગવાનાં પાન",
+   "aka": [
+    "sargava na pan",
+    "moringa leaves"
+   ]
+  },
+  "water_spinach": {
+   "name": "કલમી ભાજી (વોટર સ્પિનચ)",
+   "aka": [
+    "kangkong",
+    "water spinach"
+   ]
+  },
+  "jute_leaves": {
+   "name": "શણનાં પાન (મોલોખિયા)",
+   "aka": [
+    "molokhia",
+    "jute leaves"
+   ]
+  },
+  "ugu_leaves": {
+   "name": "ઉગુ પાન (ફ્લુટેડ પમ્પકિન પાન)",
+   "aka": [
+    "ugu"
+   ]
+  },
+  "collard_greens": {
+   "name": "કોલાર્ડ ગ્રીન્સ (હાખ)",
+   "aka": [
+    "collard greens",
+    "haak"
+   ]
+  },
+  "kale": {
+   "name": "કેલ",
+   "aka": [
+    "kale"
+   ]
+  },
+  "lettuce": {
+   "name": "લેટ્યુસ (આઇસબર્ગ)",
+   "aka": [
+    "lettuce",
+    "salad patta"
+   ]
+  },
+  "romaine": {
+   "name": "રોમેઇન લેટ્યુસ",
+   "aka": [
+    "romaine"
+   ]
+  },
+  "arugula": {
+   "name": "રોકેટ (અરુગુલા)",
+   "aka": [
+    "rocket",
+    "arugula"
+   ]
+  },
+  "betel_leaves": {
+   "name": "નાગરવેલનાં પાન",
+   "aka": [
+    "pan",
+    "paan",
+    "betel leaves"
+   ]
+  },
+  "banana_leaf": {
+   "name": "કેળનું પાન",
+   "aka": [
+    "kel nu pan",
+    "banana leaf"
+   ]
+  },
+  "coriander_leaves": {
+   "name": "કોથમીર",
+   "aka": [
+    "kothmir",
+    "dhania",
+    "coriander",
+    "cilantro"
+   ]
+  },
+  "mint_leaves": {
+   "name": "ફુદીનો",
+   "aka": [
+    "fudino",
+    "pudina",
+    "mint"
+   ]
+  },
+  "curry_leaves": {
+   "name": "મીઠો લીમડો",
+   "aka": [
+    "mitho limdo",
+    "kadi patta",
+    "curry leaves"
+   ]
+  },
+  "dill": {
+   "name": "સુવાની ભાજી",
+   "aka": [
+    "suva",
+    "dill"
+   ]
+  },
+  "basil": {
+   "name": "બેસિલ (ઇટાલિયન તુલસી)",
+   "aka": [
+    "basil"
+   ]
+  },
+  "thai_basil": {
+   "name": "થાઈ બેસિલ",
+   "aka": [
+    "thai basil",
+    "tulsi"
+   ]
+  },
+  "parsley": {
+   "name": "પાર્સલી",
+   "aka": [
+    "parsley"
+   ]
+  },
+  "rosemary": {
+   "name": "રોઝમેરી (તાજી)",
+   "aka": [
+    "rosemary"
+   ]
+  },
+  "thyme": {
+   "name": "થાઇમ (તાજી)",
+   "aka": [
+    "thyme"
+   ]
+  },
+  "tarragon": {
+   "name": "ટેરેગન (તાજું)",
+   "aka": [
+    "tarragon"
+   ]
+  },
+  "lemongrass": {
+   "name": "લીલી ચા (લેમનગ્રાસ)",
+   "aka": [
+    "lili cha",
+    "lemongrass"
+   ]
+  },
+  "kaffir_lime_leaves": {
+   "name": "કફિર લાઇમનાં પાન",
+   "aka": [
+    "kaffir lime leaves",
+    "makrut lime"
+   ]
+  },
+  "pandan_leaves": {
+   "name": "પાંડન પાન (કેવડાનાં પાન)",
+   "aka": [
+    "pandan"
+   ]
+  },
+  "lemon": {
+   "name": "લીંબુ",
+   "aka": [
+    "limbu",
+    "nimbu",
+    "lemon"
+   ]
+  },
+  "lemon_juice": {
+   "name": "લીંબુનો રસ",
+   "aka": [
+    "limbu no ras",
+    "lemon juice"
+   ]
+  },
+  "lime": {
+   "name": "લીલું લીંબુ (લાઇમ)",
+   "aka": [
+    "lime",
+    "kagdi limbu"
+   ]
+  },
+  "lime_juice": {
+   "name": "લાઇમનો રસ",
+   "aka": [
+    "lime juice"
+   ]
+  },
+  "orange": {
+   "name": "સંતરું (નારંગી)",
+   "aka": [
+    "santra",
+    "narangi",
+    "orange"
+   ]
+  },
+  "raw_mango": {
+   "name": "કાચી કેરી",
+   "aka": [
+    "kachi keri",
+    "raw mango"
+   ]
+  },
+  "mango": {
+   "name": "પાકી કેરી",
+   "aka": [
+    "keri",
+    "mango",
+    "aafus",
+    "હાફૂસ"
+   ]
+  },
+  "banana": {
+   "name": "કેળાં",
+   "aka": [
+    "kela",
+    "banana"
+   ]
+  },
+  "apple": {
+   "name": "સફરજન",
+   "aka": [
+    "safarjan",
+    "apple"
+   ]
+  },
+  "pear": {
+   "name": "નાસપતી",
+   "aka": [
+    "naspati",
+    "pear"
+   ]
+  },
+  "pineapple": {
+   "name": "અનાનસ",
+   "aka": [
+    "ananas",
+    "pineapple"
+   ]
+  },
+  "papaya": {
+   "name": "પપૈયું (પાકું)",
+   "aka": [
+    "papaiyu",
+    "papaya",
+    "પપૈયા"
+   ]
+  },
+  "raw_papaya": {
+   "name": "કાચું પપૈયું",
+   "aka": [
+    "kachu papaiyu",
+    "raw papaya",
+    "green papaya"
+   ]
+  },
+  "pomegranate": {
+   "name": "દાડમ",
+   "aka": [
+    "dadam",
+    "anar",
+    "pomegranate"
+   ]
+  },
+  "grapes": {
+   "name": "દ્રાક્ષ",
+   "aka": [
+    "draksh",
+    "angoor",
+    "grapes"
+   ]
+  },
+  "watermelon": {
+   "name": "તરબૂચ",
+   "aka": [
+    "tarbuch",
+    "watermelon"
+   ]
+  },
+  "muskmelon": {
+   "name": "શક્કરટેટી",
+   "aka": [
+    "shakkarteti",
+    "teti",
+    "muskmelon",
+    "kharbuja"
+   ]
+  },
+  "strawberry": {
+   "name": "સ્ટ્રોબેરી",
+   "aka": [
+    "strawberry"
+   ]
+  },
+  "blueberries": {
+   "name": "બ્લૂબેરી",
+   "aka": [
+    "blueberries"
+   ]
+  },
+  "cherries": {
+   "name": "ચેરી",
+   "aka": [
+    "cherries"
+   ]
+  },
+  "peach": {
+   "name": "પીચ (આડુ)",
+   "aka": [
+    "peach",
+    "aadu"
+   ]
+  },
+  "plum": {
+   "name": "આલુ (પ્લમ)",
+   "aka": [
+    "alu bukhara",
+    "plum"
+   ]
+  },
+  "guava": {
+   "name": "જામફળ",
+   "aka": [
+    "jamfal",
+    "peru",
+    "guava",
+    "amrood"
+   ]
+  },
+  "kiwi": {
+   "name": "કીવી",
+   "aka": [
+    "kiwi"
+   ]
+  },
+  "passion_fruit": {
+   "name": "પેશન ફ્રૂટ",
+   "aka": [
+    "passion fruit"
+   ]
+  },
+  "ripe_jackfruit": {
+   "name": "પાકું ફણસ",
+   "aka": [
+    "fanas",
+    "jackfruit"
+   ]
+  },
+  "amla": {
+   "name": "આમળાં",
+   "aka": [
+    "amla",
+    "aamla",
+    "indian gooseberry"
+   ]
+  },
+  "avocado": {
+   "name": "એવોકાડો",
+   "aka": [
+    "avocado",
+    "butter fruit"
+   ]
+  },
+  "breadfruit": {
+   "name": "બ્રેડફ્રૂટ",
+   "aka": [
+    "breadfruit"
+   ]
+  },
+  "coconut": {
+   "name": "તાજું નારિયેળ (છીણેલું)",
+   "aka": [
+    "nariyel",
+    "naliyer",
+    "coconut",
+    "લીલું નાળિયેર",
+    "કોપરું"
+   ]
+  },
+  "salt": {
+   "name": "મીઠું",
+   "aka": [
+    "mithu",
+    "namak",
+    "salt"
+   ]
+  },
+  "rock_salt": {
+   "name": "સિંધવ મીઠું (સિંધાલૂણ)",
+   "aka": [
+    "sindhav",
+    "sindhalun",
+    "sendha namak",
+    "rock salt",
+    "ફરાળી મીઠું"
+   ]
+  },
+  "black_salt": {
+   "name": "સંચળ",
+   "aka": [
+    "sanchal",
+    "kala namak",
+    "black salt"
+   ]
+  },
+  "turmeric_powder": {
+   "name": "હળદર",
+   "aka": [
+    "haldar",
+    "haldi",
+    "turmeric"
+   ]
+  },
+  "red_chili_powder": {
+   "name": "લાલ મરચું પાઉડર",
+   "aka": [
+    "lal marchu",
+    "marchu",
+    "red chilli powder",
+    "મરચું"
+   ]
+  },
+  "kashmiri_chili_powder": {
+   "name": "કાશ્મીરી લાલ મરચું",
+   "aka": [
+    "kashmiri marchu",
+    "kashmiri mirch",
+    "deggi mirch"
+   ]
+  },
+  "paprika": {
+   "name": "પેપ્રિકા (મીઠું, તીખું નહીં)",
+   "aka": [
+    "paprika"
+   ]
+  },
+  "smoked_paprika": {
+   "name": "સ્મોક્ડ પેપ્રિકા",
+   "aka": [
+    "smoked paprika"
+   ]
+  },
+  "chili_flakes": {
+   "name": "ચીલી ફ્લેક્સ (અધકચરું મરચું)",
+   "aka": [
+    "chili flakes",
+    "chilli flakes"
+   ]
+  },
+  "gochugaru": {
+   "name": "ગોચુગારુ (કોરિયન મરચાંના ફ્લેક્સ)",
+   "aka": [
+    "gochugaru"
+   ]
+  },
+  "aleppo_pepper": {
+   "name": "અલેપ્પો મરચું",
+   "aka": [
+    "aleppo pepper",
+    "pul biber"
+   ]
+  },
+  "chili_powder_blend": {
+   "name": "ચીલી પાઉડર (અમેરિકન મિશ્રણ)",
+   "aka": [
+    "chili powder blend",
+    "american chili powder"
+   ]
+  },
+  "dried_red_chili": {
+   "name": "સૂકાં લાલ મરચાં",
+   "aka": [
+    "suka lal marcha",
+    "dried red chilli",
+    "આખાં લાલ મરચાં"
+   ]
+  },
+  "kashmiri_dried_chili": {
+   "name": "આખાં કાશ્મીરી લાલ મરચાં",
+   "aka": [
+    "kashmiri marcha",
+    "kashmiri chillies"
+   ]
+  },
+  "ancho_chili": {
+   "name": "આંચો મરચાં (સૂકાં)",
+   "aka": [
+    "ancho"
+   ]
+  },
+  "guajillo_chili": {
+   "name": "ગ્વાહીયો મરચાં (સૂકાં)",
+   "aka": [
+    "guajillo"
+   ]
+  },
+  "sichuan_peppercorns": {
+   "name": "સિચુઆન મરી",
+   "aka": [
+    "sichuan pepper",
+    "timur"
+   ]
+  },
+  "tirphal": {
+   "name": "તિરફળ",
+   "aka": [
+    "tirphal",
+    "teppal"
+   ]
+  },
+  "cumin_seeds": {
+   "name": "જીરું",
+   "aka": [
+    "jiru",
+    "jeera",
+    "cumin"
+   ]
+  },
+  "cumin_powder": {
+   "name": "જીરું પાઉડર",
+   "aka": [
+    "jiru powder",
+    "jeera powder",
+    "cumin powder"
+   ]
+  },
+  "roasted_cumin_powder": {
+   "name": "શેકેલું જીરું પાઉડર",
+   "aka": [
+    "shekelu jiru",
+    "bhuna jeera",
+    "roasted cumin"
+   ]
+  },
+  "coriander_seeds": {
+   "name": "આખા ધાણા",
+   "aka": [
+    "dhana",
+    "coriander seeds"
+   ]
+  },
+  "coriander_powder": {
+   "name": "ધાણા પાઉડર",
+   "aka": [
+    "dhana powder",
+    "coriander powder",
+    "ધાણાજીરું"
+   ]
+  },
+  "fennel_seeds": {
+   "name": "વરિયાળી",
+   "aka": [
+    "variyali",
+    "saunf",
+    "fennel seeds"
+   ]
+  },
+  "fennel_powder": {
+   "name": "વરિયાળી પાઉડર",
+   "aka": [
+    "variyali powder",
+    "saunf powder"
+   ]
+  },
+  "fenugreek_seeds": {
+   "name": "મેથી દાણા",
+   "aka": [
+    "methi dana",
+    "methi",
+    "fenugreek seeds"
+   ]
+  },
+  "kasuri_methi": {
+   "name": "કસૂરી મેથી",
+   "aka": [
+    "kasuri methi",
+    "dried methi"
+   ]
+  },
+  "mustard_seeds": {
+   "name": "રાઈ",
+   "aka": [
+    "rai",
+    "mustard seeds"
+   ]
+  },
+  "yellow_mustard_seeds": {
+   "name": "પીળી રાઈ (રાઈના કુરિયા)",
+   "aka": [
+    "pili rai",
+    "yellow mustard",
+    "rai na kuriya"
+   ]
+  },
+  "mustard_powder": {
+   "name": "રાઈ પાઉડર",
+   "aka": [
+    "rai powder",
+    "mustard powder"
+   ]
+  },
+  "nigella_seeds": {
+   "name": "કલોંજી",
+   "aka": [
+    "kalonji",
+    "nigella seeds",
+    "onion seeds"
+   ]
+  },
+  "ajwain": {
+   "name": "અજમો",
+   "aka": [
+    "ajmo",
+    "ajwain",
+    "carom seeds"
+   ]
+  },
+  "shahi_jeera": {
+   "name": "શાહજીરું (કાળું જીરું)",
+   "aka": [
+    "shahjiru",
+    "shahi jeera",
+    "kala jeera"
+   ]
+  },
+  "caraway_seeds": {
+   "name": "કેરાવે સીડ્સ",
+   "aka": [
+    "caraway seeds"
+   ]
+  },
+  "annatto_seeds": {
+   "name": "અનાટો બીજ (અચિઓટે)",
+   "aka": [
+    "annatto",
+    "achiote"
+   ]
+  },
+  "juniper_berries": {
+   "name": "જ્યુનિપર બેરી",
+   "aka": [
+    "juniper berries"
+   ]
+  },
+  "black_peppercorns": {
+   "name": "આખાં કાળાં મરી",
+   "aka": [
+    "mari",
+    "kali mirch",
+    "black peppercorns"
+   ]
+  },
+  "black_pepper": {
+   "name": "મરી પાઉડર",
+   "aka": [
+    "mari powder",
+    "black pepper",
+    "કાળાં મરી"
+   ]
+  },
+  "white_pepper": {
+   "name": "સફેદ મરી પાઉડર",
+   "aka": [
+    "safed mari",
+    "white pepper"
+   ]
+  },
+  "green_cardamom": {
+   "name": "એલચી",
+   "aka": [
+    "elchi",
+    "ilaychi",
+    "cardamom",
+    "ઈલાયચી"
+   ]
+  },
+  "cardamom_powder": {
+   "name": "એલચી પાઉડર",
+   "aka": [
+    "elchi powder",
+    "cardamom powder"
+   ]
+  },
+  "black_cardamom": {
+   "name": "મોટી એલચી (કાળી એલચી)",
+   "aka": [
+    "moti elchi",
+    "badi elaichi",
+    "black cardamom"
+   ]
+  },
+  "cloves": {
+   "name": "લવિંગ",
+   "aka": [
+    "laving",
+    "laung",
+    "cloves"
+   ]
+  },
+  "cinnamon_stick": {
+   "name": "તજ",
+   "aka": [
+    "taj",
+    "dalchini",
+    "cinnamon"
+   ]
+  },
+  "cinnamon_powder": {
+   "name": "તજ પાઉડર",
+   "aka": [
+    "taj powder",
+    "cinnamon powder"
+   ]
+  },
+  "bay_leaf": {
+   "name": "તમાલપત્ર",
+   "aka": [
+    "tamalpatra",
+    "tej patta",
+    "bay leaf"
+   ]
+  },
+  "star_anise": {
+   "name": "બાદિયાં (ચક્રફૂલ)",
+   "aka": [
+    "badiya",
+    "chakra phool",
+    "star anise"
+   ]
+  },
+  "mace": {
+   "name": "જાવંત્રી",
+   "aka": [
+    "javantri",
+    "javitri",
+    "mace"
+   ]
+  },
+  "nutmeg": {
+   "name": "જાયફળ",
+   "aka": [
+    "jayfal",
+    "jaiphal",
+    "nutmeg"
+   ]
+  },
+  "allspice": {
+   "name": "ઓલસ્પાઇસ",
+   "aka": [
+    "allspice"
+   ]
+  },
+  "dried_rose_petals": {
+   "name": "સૂકી ગુલાબની પાંખડી",
+   "aka": [
+    "gulab pankhdi",
+    "rose petals"
+   ]
+  },
+  "stone_flower": {
+   "name": "પથ્થર ફૂલ (કલ્પાસી)",
+   "aka": [
+    "patthar phool",
+    "dagad phool",
+    "kalpasi",
+    "stone flower"
+   ]
+  },
+  "dried_lime": {
+   "name": "સૂકું લીંબુ (લૂમી)",
+   "aka": [
+    "loomi",
+    "dried lime",
+    "black lime"
+   ]
+  },
+  "kokum": {
+   "name": "કોકમ",
+   "aka": [
+    "kokam",
+    "kokum"
+   ]
+  },
+  "kudampuli": {
+   "name": "કુડમપુલી (મલબારી આમલી)",
+   "aka": [
+    "kudampuli",
+    "malabar tamarind"
+   ]
+  },
+  "amchur": {
+   "name": "આમચૂર",
+   "aka": [
+    "amchur",
+    "dry mango powder"
+   ]
+  },
+  "anardana": {
+   "name": "અનારદાણા (સૂકા દાડમના દાણા)",
+   "aka": [
+    "anardana"
+   ]
+  },
+  "sumac": {
+   "name": "સુમાક",
+   "aka": [
+    "sumac"
+   ]
+  },
+  "dry_ginger_powder": {
+   "name": "સૂંઠ",
+   "aka": [
+    "sunth",
+    "saunth",
+    "dry ginger"
+   ]
+  },
+  "asafoetida": {
+   "name": "હિંગ",
+   "aka": [
+    "hing",
+    "asafoetida"
+   ]
+  },
+  "garlic_powder": {
+   "name": "લસણ પાઉડર",
+   "aka": [
+    "lasan powder",
+    "garlic powder"
+   ]
+  },
+  "onion_powder": {
+   "name": "ડુંગળી પાઉડર",
+   "aka": [
+    "dungli powder",
+    "onion powder"
+   ]
+  },
+  "dried_oregano": {
+   "name": "સૂકો ઓરેગાનો",
+   "aka": [
+    "oregano"
+   ]
+  },
+  "dried_thyme": {
+   "name": "સૂકી થાઇમ",
+   "aka": [
+    "dried thyme"
+   ]
+  },
+  "dried_rosemary": {
+   "name": "સૂકી રોઝમેરી",
+   "aka": [
+    "dried rosemary"
+   ]
+  },
+  "dried_basil": {
+   "name": "સૂકી બેસિલ",
+   "aka": [
+    "dried basil"
+   ]
+  },
+  "dried_mint": {
+   "name": "સૂકો ફુદીનો",
+   "aka": [
+    "suko fudino",
+    "dried mint",
+    "pudina powder"
+   ]
+  },
+  "dried_sage": {
+   "name": "સૂકી સેજ",
+   "aka": [
+    "dried sage"
+   ]
+  },
+  "dried_marjoram": {
+   "name": "સૂકું માર્જોરમ",
+   "aka": [
+    "marjoram"
+   ]
+  },
+  "dried_dill": {
+   "name": "સૂકી સુવા",
+   "aka": [
+    "dried dill"
+   ]
+  },
+  "herbes_de_provence": {
+   "name": "એર્બ દ પ્રોવાંસ (ફ્રેન્ચ હર્બ મિક્સ)",
+   "aka": [
+    "herbes de provence"
+   ]
+  },
+  "italian_seasoning": {
+   "name": "ઇટાલિયન સીઝનિંગ (મિક્સ હર્બ્સ)",
+   "aka": [
+    "italian seasoning",
+    "mixed herbs",
+    "oregano mix"
+   ]
+  },
+  "garam_masala": {
+   "name": "ગરમ મસાલો",
+   "aka": [
+    "garam masalo",
+    "garam masala"
+   ]
+  },
+  "chaat_masala": {
+   "name": "ચાટ મસાલો",
+   "aka": [
+    "chaat masala",
+    "chat masalo"
+   ]
+  },
+  "sambar_powder": {
+   "name": "સાંભાર મસાલો",
+   "aka": [
+    "sambhar masalo",
+    "sambar powder"
+   ]
+  },
+  "rasam_powder": {
+   "name": "રસમ પાઉડર",
+   "aka": [
+    "rasam powder"
+   ]
+  },
+  "goda_masala": {
+   "name": "ગોડા મસાલો (મહારાષ્ટ્રીયન)",
+   "aka": [
+    "goda masala",
+    "kala masala"
+   ]
+  },
+  "pav_bhaji_masala": {
+   "name": "પાઉંભાજી મસાલો",
+   "aka": [
+    "pav bhaji masala",
+    "pavbhaji masalo"
+   ]
+  },
+  "chole_masala": {
+   "name": "છોલે મસાલો",
+   "aka": [
+    "chole masala",
+    "chana masala"
+   ]
+  },
+  "biryani_masala": {
+   "name": "બિરયાની મસાલો",
+   "aka": [
+    "biryani masala"
+   ]
+  },
+  "tandoori_masala": {
+   "name": "તંદૂરી મસાલો",
+   "aka": [
+    "tandoori masala",
+    "tikka masala"
+   ]
+  },
+  "meat_masala": {
+   "name": "મીટ મસાલો",
+   "aka": [
+    "meat masala",
+    "mutton masala",
+    "chicken masala"
+   ]
+  },
+  "panch_phoron": {
+   "name": "પાંચ ફોરન (બંગાળી પંચમસાલો)",
+   "aka": [
+    "panch phoron"
+   ]
+  },
+  "curry_powder": {
+   "name": "કરી પાઉડર",
+   "aka": [
+    "curry powder"
+   ]
+  },
+  "five_spice_powder": {
+   "name": "ચાઈનીઝ ફાઇવ સ્પાઇસ પાઉડર",
+   "aka": [
+    "five spice"
+   ]
+  },
+  "ras_el_hanout": {
+   "name": "રાસ અલ હાનૂત (મોરોક્કન મસાલો)",
+   "aka": [
+    "ras el hanout"
+   ]
+  },
+  "zaatar": {
+   "name": "ઝાતાર",
+   "aka": [
+    "zaatar",
+    "za'atar"
+   ]
+  },
+  "baharat": {
+   "name": "બહારાત (સાત મસાલા)",
+   "aka": [
+    "baharat",
+    "seven spice"
+   ]
+  },
+  "berbere": {
+   "name": "બેરબેરે (ઇથિયોપિયન મસાલો)",
+   "aka": [
+    "berbere"
+   ]
+  },
+  "mitmita": {
+   "name": "મિટમિટા",
+   "aka": [
+    "mitmita"
+   ]
+  },
+  "hawaij": {
+   "name": "હવાઇજ (યમની મસાલો)",
+   "aka": [
+    "hawaij"
+   ]
+  },
+  "advieh": {
+   "name": "અદવીહ (ઈરાની મસાલો)",
+   "aka": [
+    "advieh"
+   ]
+  },
+  "khmeli_suneli": {
+   "name": "ખ્મેલી સુનેલી (જ્યોર્જિયન મસાલો)",
+   "aka": [
+    "khmeli suneli"
+   ]
+  },
+  "shichimi_togarashi": {
+   "name": "શિચિમી તોગારાશી",
+   "aka": [
+    "togarashi",
+    "shichimi"
+   ]
+  },
+  "cajun_seasoning": {
+   "name": "કેજન સીઝનિંગ",
+   "aka": [
+    "cajun seasoning"
+   ]
+  },
+  "suya_spice": {
+   "name": "સુયા મસાલો (યાજી)",
+   "aka": [
+    "suya",
+    "yaji"
+   ]
+  }
+ },
+ "countries": {
+  "IN": {
+   "name": "ભારત",
+   "story": "ભારતમાં મસાલાનાં ઘણાં પડ સાથે રસોઈ થાય છે, અને ગરમ ઘી કે તેલમાં વઘાર કરીને તેમની સુગંધ જગાડવામાં આવે છે. દરેક પ્રદેશનો પોતાનો મુખ્ય ખોરાક છે: ઉત્તરમાં ઘઉંની રોટલી અને મલાઈદાર શાક, તો દક્ષિણમાં ભાત, દાળ અને નારિયેળ. શાકાહારી રસોઈ ખાસ સમૃદ્ધ છે, અને જમણ ઘણીવાર અથાણાં, ચટણી અને કંઈક ગળ્યા સાથે પૂરું થાય છે."
+  },
+  "PK": {
+   "name": "પાકિસ્તાન",
+   "story": "પાકિસ્તાની રસોઈ ભરપૂર અને પેટ ભરે એવી છે, જેમાં ઘઉંની રોટી, ધીમે તાપે રંધાયેલી માંસની કરી અને સુગંધીદાર ભાત મુખ્ય છે. કોલસાની સગડી પર કબાબ અને ટિક્કા શેકાય છે, અને કડાઈ વાનગીઓ ઊંડી કડાઈમાં ઝડપથી બને છે. જમણ પછી ઘણીવાર મીઠી દૂધવાળી ચા કે ભારે મીઠાઈ હોય છે."
+  },
+  "BD": {
+   "name": "બાંગ્લાદેશ",
+   "story": "બાંગ્લાદેશમાં ભાત અને માછલી થાળીનું હૃદય છે, જે દેશની અનેક નદીઓની દેન છે. સરસવનું તેલ, રાઈની પેસ્ટ અને પાંચ ફોરન મસાલો વાનગીઓને તીખો, ગરમાવો આપતો સ્વાદ આપે છે. દાળ, લીલી ભાજી અને દૂધમાંથી બનતી અનેક મીઠાઈઓ રોજના જમણને પૂરું કરે છે."
+  },
+  "LK": {
+   "name": "શ્રીલંકા",
+   "story": "શ્રીલંકાના ખોરાકમાં ભાત સાથે કરી, સંબોલ અને મલ્લુમની આખી થાળી હોય છે, જે નારિયેળ, મરચાં અને મીઠા લીમડાથી મહેકે છે. શેકેલા કરી પાઉડર ઘેરો, શેકેલો સ્વાદ આપે છે. આથેલા ચોખાના ખીરામાંથી બનતા હોપર્સ અને સ્ટ્રિંગ હોપર્સ લોકોનો મનગમતો નાસ્તો છે."
+  },
+  "NP": {
+   "name": "નેપાળ",
+   "story": "નેપાળી જમણ દાળ-ભાતની આસપાસ ફરે છે: ભાત સાથે દાળ, શાક અને ખાટું અથાણું. પહાડી પ્રભાવથી મોમો જેવા ભરેલા ડમ્પલિંગ, ગરમાગરમ સૂપ અને તિમુર (સિચુઆન મરી જેવો લીંબુ-સુગંધી મસાલો) વાળી વાનગીઓ આવે છે. ખોરાક સાદો, પૌષ્ટિક અને લાંબા દિવસની મહેનત માટે બનેલો છે."
+  },
+  "AF": {
+   "name": "અફઘાનિસ્તાન",
+   "story": "અફઘાની રસોઈમાં હળવા મસાલા હોય છે અને કેન્દ્રમાં સુગંધીદાર પુલાવ છે, જેની ઉપર ઘણીવાર ગાજર, કિસમિસ અને સૂકો મેવો હોય છે. રોટી, શેકેલા કબાબ અને મંતુ તથા આશક જેવા ભરેલા ડમ્પલિંગ લોકપ્રિય છે. દહીં, તાજી લીલી ભાજી અને સૂકો મેવો આખી રસોઈમાં દેખાય છે."
+  },
+  "CN": {
+   "name": "ચીન",
+   "story": "ચીનની વિશાળ રસોઈ પરંપરામાં તીખી, જીભ ઝણઝણાવે એવી સિચુઆન વાનગીઓથી લઈને નાજુક કેન્ટોનીઝ બાફેલી વાનગીઓ અને ઉત્તરના ઘઉંના નૂડલ્સ તથા ડમ્પલિંગ સુધી બધું છે. વૉક (ચાઈનીઝ કડાઈ) કેન્દ્રમાં છે, જેમાં સાંતળવું, ધીમે રાંધવું અને બાફવું બધું થાય છે. સ્વાદ, ટેક્સચર અને રંગનું સંતુલન દરેક જમણનો આધાર છે."
+  },
+  "JP": {
+   "name": "જાપાન",
+   "story": "જાપાની રસોઈ ઋતુ અને સામગ્રીના કુદરતી સ્વાદની ઉજવણી કરે છે. કોમ્બુ શેવાળ અને બોનિટોમાંથી બનતો દાશી સૂપ, ઉકાળેલી વાનગીઓ અને નૂડલ્સને ઊંડો સ્વાદ આપે છે. ભાત જમણનો પાયો છે, અને તેની સાથે અથાણાં, મિસો સૂપ અને કાળજીથી બનાવેલી માછલી કે શાકભાજી હોય છે."
+  },
+  "KR": {
+   "name": "દક્ષિણ કોરિયા",
+   "story": "કોરિયન જમણમાં ભાત, સૂપ અને બનચાન કહેવાતી રંગબેરંગી નાની વાનગીઓ એકસાથે પીરસાય છે. આથો બધે જ છે: કિમચીથી લઈને ગોચુજાંગ મરચાંની પેસ્ટ અને દોએનજાંગ સોયાબીન પેસ્ટ સુધી. શેકેલું માંસ, ભરપૂર સ્ટ્યૂ અને મિક્સ ભાતના બાઉલ ક્લાસિક આરામદાયક ખોરાક છે."
+  },
+  "TW": {
+   "name": "તાઇવાન",
+   "story": "તાઇવાન તેના નાઇટ માર્કેટ માટે જાણીતું છે, જ્યાં લીલી ડુંગળીના પેનકેક, બ્રેઝ્ડ પોર્ક રાઇસ અને તળેલું ચિકન તરત જ બનાવીને અપાય છે. તેની રસોઈ દક્ષિણ ચીનનાં મૂળને સ્થાનિક પેદાશ અને સી-ફૂડ સાથે જોડે છે. બીફ નૂડલ સૂપ અને બબલ ટી રાષ્ટ્રીય મનપસંદ બની ગયાં છે."
+  },
+  "TH": {
+   "name": "થાઇલેન્ડ",
+   "story": "થાઈ રસોઈ લગભગ દરેક વાનગીમાં ગળ્યું, ખાટું, ખારું અને તીખું સંતુલિત કરે છે. લીલી ચા, ગલંગલ, થાઈ બેસિલ અને કફિર લાઇમનાં પાન જેવી તાજી વનસ્પતિઓ કરી, સૂપ અને સલાડને સુગંધિત કરે છે. રસ્તા પરની લારીઓ અને ઘરનાં રસોડાં બંનેમાં સ્ટર-ફ્રાય, નૂડલ્સ અને સ્ટિકી રાઇસ બને છે."
+  },
+  "VN": {
+   "name": "વિયેતનામ",
+   "story": "વિયેતનામી ખોરાક હળવો અને તાજો છે, જેમાં લીલી વનસ્પતિ, લાઇમ અને ફિશ સૉસનાં પડ હોય છે. ફો જેવા સૂપ અને ઠંડા સલાડમાં રાઇસ નૂડલ્સ મુખ્ય છે, અને બગેટ સેન્ડવિચ ફ્રેન્ચ પ્રભાવ બતાવે છે. જમણ સાથે ઘણીવાર તાજી વનસ્પતિની ટોપલી અને ડૂબાડવાનો સૉસ આવે છે."
+  },
+  "ID": {
+   "name": "ઇન્ડોનેશિયા",
+   "story": "હજારો ટાપુઓમાં ફેલાયેલી ઇન્ડોનેશિયન રસોઈ મરચાં, નાની ડુંગળી, લસણ અને સુગંધી મસાલા પેસ્ટથી જોરદાર છે. ભાત કેન્દ્રમાં છે, જે ઘણીવાર સંબલ, સાતે અને રેન્ડાંગ જેવી ધીમે રંધાયેલી વાનગીઓ સાથે પીરસાય છે. સીંગનો સૉસ, નારિયેળનું દૂધ અને ટેમ્પેહ જેવી આથેલી સોયા વસ્તુઓ ઊંડાણ ઉમેરે છે."
+  },
+  "MY": {
+   "name": "મલેશિયા",
+   "story": "મલેશિયન ખોરાક મલય, ચાઈનીઝ અને ભારતીય પરંપરાઓને એક જીવંત થાળીમાં લાવે છે. નારિયેળવાળો ભાત નાસી લેમાક, તીખો લક્સા નૂડલ સૂપ અને શેકેલા સાતે રોજના મનપસંદ છે. તીવ્ર ઝીંગાની પેસ્ટ, આમલી અને પાંડન આ રસોઈને તેની અલગ ઓળખ આપે છે."
+  },
+  "SG": {
+   "name": "સિંગાપોર",
+   "story": "સિંગાપોરનાં હૉકર સેન્ટર મલય, ચાઈનીઝ, ભારતીય અને પેરાનાકન રસોઈને એક છત નીચે ભેગી કરે છે. ચિકન રાઇસ, ચીલી ક્રેબ, લક્સા અને રોટી પ્રાટા બહુ ગમતી વાનગીઓ છે. બહાર જમવું જીવનનો ભાગ છે, અને ખોરાક આખા દેશનો સહિયારો શોખ છે."
+  },
+  "PH": {
+   "name": "ફિલિપાઇન્સ",
+   "story": "ફિલિપિનો રસોઈને ખાટા, ખારા અને ગળ્યા સ્વાદની રમત ગમે છે, જેમાં ઘણીવાર સરકો, કાલામાન્સી અને સોયા સૉસ વપરાય છે. અડોબો, સિનિગાંગ અને પાંસિત ઘરઘરની વાનગીઓ છે, અને લગભગ દરેક જમણ સાથે ભાત હોય છે. સ્પેનિશ, ચાઈનીઝ અને અમેરિકન પ્રભાવ ટાપુની પરંપરાઓ સાથે ભળે છે."
+  },
+  "MM": {
+   "name": "મ્યાનમાર",
+   "story": "બર્મીઝ રસોઈ દક્ષિણ અને દક્ષિણ-પૂર્વ એશિયાના સંગમ પર છે. કરી ડુંગળી, લસણ અને આદુ સાથે તેલમાં ધીમે તાપે રંધાય છે, અને ચાની પત્તીના સલાડ જેવા સલાડ કરકરા, ખટમીઠા અને સ્વાદિષ્ટ હોય છે. માછલી અને રાઇસ નૂડલ્સનો સૂપ મોહિંગા પ્રિય નાસ્તો છે."
+  },
+  "KH": {
+   "name": "કંબોડિયા",
+   "story": "કંબોડિયન ખોરાક ભાત, માછલી અને તાજી વનસ્પતિ પર બનેલો છે, અને તેના સ્વાદ તીખા કરતાં વધુ સંતુલિત હોય છે. લીલી ચા, ગલંગલ અને હળદરની સુગંધી પેસ્ટ ક્રોએંગ ઘણી વાનગીઓમાં વપરાય છે. નારિયેળવાળી બાફેલી માછલીની કરી આમોક ખાસ જાણીતી વાનગી છે."
+  },
+  "LB": {
+   "name": "લેબનોન",
+   "story": "લેબનીઝ રસોઈ ઓલિવ ઓઇલ, લીંબુ, લસણ અને મુઠ્ઠીભર તાજી વનસ્પતિથી ઝળકે છે. જમણ ઘણીવાર હમસ, તબુલેહ, બાબા ગનુશ અને ગરમ રોટીના ભરપૂર મેઝે સાથે શરૂ થાય છે. ત્યાર પછી શેકેલું માંસ, ભરેલાં શાક અને ચાસણીવાળી પેસ્ટ્રી આવે છે."
+  },
+  "TR": {
+   "name": "તુર્કી",
+   "story": "તુર્કી રસોઈ સદીઓ જૂનાં રાજમહેલનાં રસોડાં અને ગામડાંની રસોઈમાંથી આવે છે. શેકેલા કબાબ, ભરેલાં શાક, નમકીન પેસ્ટ્રી અને દહીંવાળી વાનગીઓ રોજનો ખોરાક છે. નાસ્તાની થાળી ભવ્ય હોય છે, અને જમણ ઘણીવાર કડક ચા કે કૉફી અને મીઠાઈ સાથે પૂરું થાય છે."
+  },
+  "IR": {
+   "name": "ઈરાન",
+   "story": "પર્શિયન રસોઈ તાહદીગ નામના કરકરા સોનેરી પડવાળા સુગંધી ભાત માટે જાણીતી છે. ધીમે તાપે રંધાતા ખોરેશ (સ્ટ્યૂ)માં માંસ સાથે લીલી વનસ્પતિ, ફળ અને સૂકો મેવો હળવા ખટમીઠા સંતુલનમાં ભળે છે. કેસર, સૂકું લીંબુ, દાડમ અને ગુલાબ જળ આ રસોઈને નજાકત આપે છે."
+  },
+  "SY": {
+   "name": "સીરિયા",
+   "story": "સીરિયન રસોઈ લેવાન્ટની સમૃદ્ધ પરંપરાનો ભાગ છે, જેમાં મેઝે, શેકેલું માંસ અને સુગંધી ભાતની વાનગીઓ છે. અલેપ્પો મરચું, દાડમનું મોલાસીસ અને સુમાક ગરમાવો અને ખટાશ લાવે છે. અનેક રૂપમાં બનતી કિબ્બેહ ખાસ પ્રિય વાનગી છે."
+  },
+  "IQ": {
+   "name": "ઇરાક",
+   "story": "ઇરાકી ખોરાક પેટ ભરે એવો અને દિલને સુકૂન આપે એવો છે, જેનાં મૂળ બે મોટી નદીઓ વચ્ચેની ફળદ્રુપ જમીનમાં છે. ધીમે રંધાતા સ્ટ્યૂ સાથે ભાત, ડોલ્મા કહેવાતાં ભરેલાં શાક અને શેકેલી માછલી ક્લાસિક છે. ખજૂર, સૂકું લીંબુ અને ગરમ મસાલાનાં મિશ્રણ બધે દેખાય છે."
+  },
+  "JO": {
+   "name": "જોર્ડન",
+   "story": "જોર્ડનની રસોઈમાં બેદુઈન મહેમાનગતિ અને લેવાન્ટના સ્વાદ દેખાય છે. આથેલા સૂકા દહીંમાં રાંધેલું અને ભાત પર પીરસાતું ઘેટાનું માંસ મનસફ રાષ્ટ્રીય વાનગી છે. મેઝે, રોટી, ઓલિવ ઓઇલ અને ઝાતાર રોજના જમણનો ભાગ છે."
+  },
+  "YE": {
+   "name": "યમન",
+   "story": "યમની રસોઈ સુગંધી અને ગરમાવો આપતી છે, જ્યાં હવાઇજ જેવા મસાલા સૂપ અને કૉફી બંનેમાં વપરાય છે. ધીમે રંધાતી માંસ-ભાતની વાનગીઓ, ઝૂગ નામની તીખી લીલા મરચાંની ચટણી અને માટીના તંદૂરમાં શેકાતી રોટી મુખ્ય છે. મેથીના ફીણથી ઢંકાયેલો ઉકળતો સ્ટ્યૂ સલતાહ પ્રિય બપોરનું ભોજન છે."
+  },
+  "AE": {
+   "name": "સંયુક્ત આરબ અમીરાત",
+   "story": "અમીરાતી રસોઈ બેદુઈન અને દરિયાકાંઠાની પરંપરાઓને સદીઓના વેપારથી આવેલા મસાલા સાથે જોડે છે. મચબૂસ જેવી ભાતની વાનગીઓમાં સૂકું લીંબુ, કેસર અને ગરમ મસાલા હોય છે. ખજૂર, એલચીવાળી કૉફી અને લુકૈમાત નામના મીઠા ગોળા મહેમાનગતિની નિશાની છે."
+  },
+  "MA": {
+   "name": "મોરોક્કો",
+   "story": "મોરોક્કન રસોઈ સુગંધી અને સ્તરવાળી છે, જેમાં ધીમે રંધાતા ટાજીનમાં માંસ સાથે ફળ, ઓલિવ કે મીઠાવાળાં લીંબુ હોય છે. કુસકુસ સાથે મળીને ખવાતી પ્રિય વાનગી છે, અને રાસ અલ હાનૂત જેવા મસાલા ગરમાવો ઉમેરે છે. ઊંચેથી રેડાતી ફુદીનાની ચા સ્વાગતનું પ્રતીક છે."
+  },
+  "EG": {
+   "name": "ઇજિપ્ત",
+   "story": "ઇજિપ્તનો ખોરાક પેટ ભરે એવો અને મોટેભાગે વનસ્પતિ આધારિત છે, જે કઠોળ, દાળ, ભાત અને રોટી પર બનેલો છે. ફૂલ મેદમ્સ અને કોશારી રોજના મનપસંદ છે, અને ફાવા બીન્સની ફલાફલ તામેયા પ્રિય સ્ટ્રીટ નાસ્તો છે. લસણ, જીરું, ધાણા અને લીંબુ ઘણી વાનગીઓમાં સ્વાદ લાવે છે."
+  },
+  "TN": {
+   "name": "ટ્યુનિશિયા",
+   "story": "ટ્યુનિશિયન રસોઈ તેની તીખાશ માટે જાણીતી છે, જ્યાં હરીસા મરચાંની પેસ્ટ સ્ટ્યૂ, કુસકુસ અને ઈંડાંમાં આગ ઉમેરે છે. ઓલિવ ઓઇલ, સી-ફૂડ અને મીઠાવાળાં લીંબુ તેના ભૂમધ્ય કિનારાની ઓળખ છે. શક્શુકા, બ્રિક પેસ્ટ્રી અને મસાલેદાર કુસકુસ લોકપ્રિય વાનગીઓ છે."
+  },
+  "ET": {
+   "name": "ઇથિયોપિયા",
+   "story": "ઇથિયોપિયન જમણ ઇન્જેરા પર પીરસાય છે, જે ટેફમાંથી બનતી નરમ, ખાટી રોટી છે અને ચમચીનું કામ પણ કરે છે. વોટ નામના સ્ટ્યૂ બેરબેરે મસાલાથી ભરપૂર હોય છે અને મસાલાવાળા ઘીમાં ધીમે રંધાય છે. ઉપવાસના દિવસોની લાંબી પરંપરાને કારણે ઘણી વાનગીઓ સંપૂર્ણ વનસ્પતિ આધારિત (વીગન) છે."
+  },
+  "NG": {
+   "name": "નાઇજીરિયા",
+   "story": "નાઇજીરિયન રસોઈ જોરદાર અને ભરપૂર છે, જ્યાં ઘણી વાનગીઓનો આધાર ટામેટાં, મરચાં અને પામ તેલ છે. જોલોફ રાઇસ, પેપર સૂપ અને ખાંડેલા રતાળુ સાથે પીરસાતા ઘટ્ટ સ્ટ્યૂ રોજનો ખોરાક છે. મસાલેદાર શેકેલું માંસ સુયા પ્રિય સ્ટ્રીટ ફૂડ છે."
+  },
+  "GH": {
+   "name": "ઘાના",
+   "story": "ઘાનાનો ખોરાક ગરમાવો અને સુકૂન આપે છે, જે કસાવા, પ્લાન્ટેન, રતાળુ અને મકાઈ પર બનેલો છે. સીંગદાણાનો સૂપ અને લાઇટ સૂપ જેવા ઘટ્ટ સૂપ-સ્ટ્યૂ ફુફુ કે બાંકુ સાથે પીરસાય છે. જોલોફ રાઇસ અને મસાલેદાર તળેલાં પ્લાન્ટેન કેલેવેલે રાષ્ટ્રીય મનપસંદ છે."
+  },
+  "SN": {
+   "name": "સેનેગલ",
+   "story": "સેનેગલની રસોઈ તેના સુગંધી ભાત અને માછલીની વાનગીઓ માટે જાણીતી છે, ખાસ કરીને ચેબુજેન. ડુંગળી, લીંબુ અને રાઈ યાસાને સ્વાદ આપે છે, જ્યારે સીંગદાણા આધારિત માફે સ્ટ્યૂ ભરપૂર અને આરામદાયક છે. જમણ ઘણીવાર એક મોટી થાળીમાંથી સાથે મળીને ખવાય છે."
+  },
+  "KE": {
+   "name": "કેન્યા",
+   "story": "કેન્યાની રસોઈ સાદી અને સંતોષ આપનારી છે, જ્યાં મકાઈની કડક ઘેંસ ઉગાલી સ્ટ્યૂ અને ભાજી સાથે પીરસાય છે. શેકેલું માંસ ન્યામા ચોમા મિત્રો સાથે ખાવાની પ્રિય વાનગી છે. દરિયાકાંઠાનાં રસોડાં નારિયેળ, મસાલા અને હિંદ મહાસાગરના સદીઓ જૂના વેપારનો પ્રભાવ ઉમેરે છે."
+  },
+  "ZA": {
+   "name": "દક્ષિણ આફ્રિકા",
+   "story": "દક્ષિણ આફ્રિકન ખોરાકમાં આફ્રિકન, ડચ, મલય અને ભારતીય પરંપરાઓ ભળે છે. બ્રાઈ એટલે ખુલ્લામાં શેકવું, જે એક સામાજિક રિવાજ છે, અને બોબોટી, બની ચાઉ તથા ચકાલાકા દેશનો વૈવિધ્યસભર વારસો બતાવે છે. પાપ નામની મકાઈની ઘેંસ બધે ખવાતો મુખ્ય ખોરાક છે."
   }
  }
 }
