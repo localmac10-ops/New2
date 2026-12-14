@@ -1,0 +1,883 @@
+{
+ "cuisine": "iraqi",
+ "recipes": [
+  {
+   "id": "masgouf",
+   "title": "Masgouf",
+   "country": "IQ",
+   "cuisine": "iraqi",
+   "course": "main",
+   "description": "Butterflied whole fish rubbed with turmeric and grilled until smoky, topped with tomato and onion.",
+   "story": "Masgouf is Iraq's national dish, traditionally carp from the Tigris split open and propped up beside an apricot-wood fire along Baghdad's Abu Nuwas riverfront. This home version finishes the fish on a grill or in the oven.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "grill",
+    "high-protein",
+    "healthy"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rohu",
+     "qty": 1.5,
+     "unit": "kg",
+     "note": "1 whole carp (or other freshwater fish), scaled and butterflied along the back"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "loosened with 2 tbsp water"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Topping"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Topping"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "Iraqi-style mild blend",
+     "group": "Topping"
+    },
+    {
+     "id": "lemon",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "pita_bread",
+     "qty": 4,
+     "unit": "piece",
+     "note": "flatbread (samoon or khubz)",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Open the fish flat like a book, rinse and pat dry. Rub the flesh side with salt, turmeric and olive oil and leave 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Grill skin side down over medium-hot charcoal, or bake skin side down at 230°C on an oiled tray, for 20 minutes until the flesh turns opaque.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Brush the flesh with the tamarind, then cover with sliced tomatoes and onions and sprinkle with the curry powder."
+    },
+    {
+     "text": "Cook 10-15 minutes more until the fish flakes easily and the topping softens and chars at the edges; finish under the grill for colour.",
+     "timerSec": 750
+    },
+    {
+     "text": "Serve on flatbread with lemon wedges, parsley and pickles, eating it with your hands."
+    }
+   ],
+   "tips": [
+    "Ask the fishmonger to butterfly the fish from the back so the belly stays intact.",
+    "Any firm freshwater fish or sea bream works if carp is hard to find."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C9862E",
+     "#D7322B",
+     "#F2E1B4"
+    ]
+   }
+  },
+  {
+   "id": "dolma-iraqi",
+   "title": "Iraqi Dolma",
+   "country": "IQ",
+   "cuisine": "iraqi",
+   "course": "main",
+   "description": "A pot of vine leaves, onions, aubergines and peppers stuffed with tangy spiced rice and meat.",
+   "story": "Iraqi dolma mixes many stuffed vegetables in one pot and is soured with tamarind or pomegranate. The pot is flipped onto a large tray for Friday family lunches.",
+   "servings": 6,
+   "prepMin": 75,
+   "cookMin": 75,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "festive",
+    "make-ahead",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "vine_leaves",
+     "qty": 30,
+     "unit": "piece",
+     "note": "rinsed"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "large, for stuffing"
+    },
+    {
+     "id": "small_eggplant",
+     "qty": 4,
+     "unit": "piece",
+     "note": "hollowed"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 3,
+     "unit": "piece",
+     "note": "small, cored"
+    },
+    {
+     "id": "rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "short or medium grain, rinsed",
+     "group": "Filling"
+    },
+    {
+     "id": "lamb_mince",
+     "qty": 300,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Filling"
+    },
+    {
+     "id": "baharat",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Cooking liquid"
+    },
+    {
+     "id": "pomegranate_molasses",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Cooking liquid"
+    },
+    {
+     "id": "water",
+     "qty": 720,
+     "unit": "ml",
+     "note": "hot",
+     "group": "Cooking liquid"
+    },
+    {
+     "id": "lamb_chops",
+     "qty": 4,
+     "unit": "piece",
+     "note": "or ribs, to line the pot",
+     "optional": true,
+     "group": "Cooking liquid"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix all the filling ingredients well."
+    },
+    {
+     "text": "Cut a slit to the centre of each onion and boil 8 minutes; separate the soft layers.",
+     "timerSec": 480
+    },
+    {
+     "text": "Hollow the aubergines with a corer and core the peppers, keeping a little flesh inside."
+    },
+    {
+     "text": "Fill the onion layers and roll them closed, stuff the aubergines and peppers three-quarters full, and roll the vine leaves around a spoonful of filling each."
+    },
+    {
+     "text": "Line a heavy pot with the lamb (if using) or a layer of leaves, then pack in the vegetables tightly, vine leaves on top."
+    },
+    {
+     "text": "Mix the tamarind, molasses and hot water with a little salt and pour over. Weigh down with a plate."
+    },
+    {
+     "text": "Bring to a boil, cover and cook on low until the rice is tender, 60-70 minutes.",
+     "timerSec": 3900
+    },
+    {
+     "text": "Rest 10 minutes, then invert the pot onto a large tray and serve.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Pack the pot tightly so nothing moves as it cooks.",
+    "Taste the cooking liquid: it should be clearly sour."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#5A6B2A",
+     "#8C2F22",
+     "#D9B26B"
+    ]
+   }
+  },
+  {
+   "id": "tepsi-baytinjan",
+   "title": "Tepsi Baytinjan",
+   "country": "IQ",
+   "cuisine": "iraqi",
+   "course": "main",
+   "description": "Baked tray of fried aubergine, meatballs, potatoes and tomatoes in a tangy sauce.",
+   "story": "Tepsi baytinjan, an aubergine tray bake, is a much-loved Baghdadi family dish served over rice. Tepsi comes from the Turkish word for a baking tray.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "baked",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced in 1 cm rounds"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced in 1 cm rounds"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 150,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 500,
+     "unit": "g",
+     "note": "or lamb"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "one grated, one sliced"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "baharat",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 480,
+     "unit": "ml",
+     "note": "hot"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Salt the aubergine for 15 minutes, pat dry, then fry the aubergine and potato slices in batches until golden. Drain.",
+     "timerSec": 900
+    },
+    {
+     "text": "Knead the mince with the grated onion, parsley, baharat and 1 tsp salt, and shape into walnut-size meatballs. Brown them quickly in the same pan, 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Heat the oven to 190°C. Arrange the aubergine, potato, meatballs, tomato, onion and pepper slices in rows in a deep baking tray, tucking the garlic between."
+    },
+    {
+     "text": "Whisk the tomato paste, tamarind, remaining salt and hot water and pour over."
+    },
+    {
+     "text": "Cover with foil and bake 35 minutes, then uncover and bake until the sauce thickens and the top browns, 20 minutes.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Serve with plain white rice or vermicelli rice."
+    }
+   ],
+   "tips": [
+    "Frying the vegetables first gives the best flavour; brush with oil and roast them for a lighter version.",
+    "The sauce should be sweet-sour; adjust with a little sugar or more tamarind."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#7A2E22",
+     "#3E2A3B",
+     "#E3B25A"
+    ]
+   }
+  },
+  {
+   "id": "kleicha",
+   "title": "Kleicha",
+   "country": "IQ",
+   "cuisine": "iraqi",
+   "course": "dessert",
+   "description": "Cardamom-scented cookies rolled with a sticky date filling.",
+   "story": "Kleicha is considered Iraq's national cookie, baked in large batches for Eid al-Fitr and shared with neighbours. The date filling reflects Iraq's long history of date growing.",
+   "servings": 30,
+   "prepMin": 50,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "festive",
+    "baked",
+    "make-ahead"
+   ],
+   "seasons": [
+    "eid",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 170,
+     "unit": "g",
+     "note": "melted"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "nigella_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "milk",
+     "qty": 120,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "dates",
+     "qty": 400,
+     "unit": "g",
+     "note": "pitted",
+     "group": "Filling"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten with 1 tbsp milk, to glaze"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the melted butter into the flour, sugar, yeast, cardamom, nigella and salt, then add the warm milk and knead into a soft dough. Cover and rest 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Warm the dates with the butter and cardamom over low heat, mashing into a smooth paste, 5 minutes. Cool.",
+     "timerSec": 300
+    },
+    {
+     "text": "Divide the dough in two. Roll each into a 25 x 35 cm rectangle about 4 mm thick."
+    },
+    {
+     "text": "Spread a thin layer of date paste over each rectangle, roll up tightly from the long side and cut into 2 cm slices."
+    },
+    {
+     "text": "Place on lined trays, brush with egg glaze and leave 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Bake at 180°C until golden, 18-20 minutes. Cool on the trays.",
+     "timerSec": 1140
+    }
+   ],
+   "tips": [
+    "Warm dates mash much more easily.",
+    "Kleicha keep for two weeks in an airtight tin."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C8893A",
+     "#5A2E17",
+     "#F3D9A4"
+    ]
+   }
+  },
+  {
+   "id": "quzi",
+   "title": "Quzi",
+   "country": "IQ",
+   "cuisine": "iraqi",
+   "course": "main",
+   "description": "Slow-braised spiced lamb shanks over fragrant rice with almonds and raisins.",
+   "story": "Quzi, a whole roast lamb on spiced rice, is the centrepiece of Iraqi weddings and Eid feasts. Home cooks make this smaller version with lamb shanks.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 150,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "high-protein",
+    "rice"
+   ],
+   "seasons": [
+    "eid",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb_shank",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "dried_lime",
+     "qty": 2,
+     "unit": "piece",
+     "note": "pierced"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "baharat",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "basmati_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "soaked 30 minutes",
+     "group": "Rice"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Rice"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Rice"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Rice"
+    },
+    {
+     "id": "baharat",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Rice"
+    },
+    {
+     "id": "green_peas",
+     "qty": 0.5,
+     "unit": "cup",
+     "optional": true,
+     "group": "Rice"
+    },
+    {
+     "id": "almonds",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "blanched",
+     "group": "Garnish"
+    },
+    {
+     "id": "raisins",
+     "qty": 0.33,
+     "unit": "cup",
+     "group": "Garnish"
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Garnish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the shanks with baharat and salt and brown them in a heavy pot. Add the onion, dried limes, cinnamon, cardamom and water, bring to a boil and skim.",
+     "timerSec": 600
+    },
+    {
+     "text": "Cover and simmer on low until the meat is almost falling off the bone, about 2 hours. Reserve 750 ml of broth.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Heat the oil and fry the chopped onion until golden, add turmeric, baharat and the drained rice and stir 2 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the reserved broth and peas, bring to a boil, then cover and cook on the lowest heat for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Meanwhile roast the shanks at 220°C for 15 minutes to brown the outside.",
+     "timerSec": 900
+    },
+    {
+     "text": "Fry the almonds in ghee until golden, add raisins until plump. Pile the rice on a platter, set the shanks on top and scatter with nuts and raisins."
+    }
+   ],
+   "tips": [
+    "Use the shank broth for the rice: it carries the flavour.",
+    "Serve with a tomato and cucumber salad and yogurt."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A4A2A",
+     "#E3B04B",
+     "#F2E2C0"
+    ]
+   }
+  },
+  {
+   "id": "kubbat-halab",
+   "title": "Kubbat Halab",
+   "country": "IQ",
+   "cuisine": "iraqi",
+   "course": "snack",
+   "description": "Golden fried rice-shell croquettes filled with spiced meat, almonds and raisins.",
+   "story": "Despite its name ('Aleppo kubba'), this rice-shelled kubba is an Iraqi favourite, especially for Ramadan iftar. The yellow shell is coloured with turmeric.",
+   "servings": 6,
+   "prepMin": 60,
+   "cookMin": 30,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "party",
+    "festive"
+   ],
+   "seasons": [
+    "ramadan",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "short or medium grain, rinsed",
+     "group": "Shell"
+    },
+    {
+     "id": "water",
+     "qty": 720,
+     "unit": "ml",
+     "group": "Shell"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Shell"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "boiled and mashed",
+     "group": "Shell"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Shell"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 300,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "almonds",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "slivered",
+     "group": "Filling"
+    },
+    {
+     "id": "raisins",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "baharat",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice with the water and turmeric until very soft and all water is absorbed, about 25 minutes. Cool slightly.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Mash or pulse the rice with the potato and salt into a smooth, sticky dough."
+    },
+    {
+     "text": "Fry the onion until soft, add the mince and baharat and brown, then stir in almonds, raisins, parsley and salt. Cool.",
+     "timerSec": 720
+    },
+    {
+     "text": "With wet hands, take a golf-ball piece of rice dough, flatten it in your palm, add a spoon of filling and close it into a flat disc or ball."
+    },
+    {
+     "text": "Chill the kubba for 30 minutes to firm up.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Fry in oil at 180°C until crisp and golden, 4-5 minutes.",
+     "timerSec": 270
+    },
+    {
+     "text": "Drain and serve hot with pickles or a squeeze of lemon."
+    }
+   ],
+   "tips": [
+    "Keep your hands wet so the rice dough does not stick.",
+    "Shaped kubba freeze well before frying."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8B13A",
+     "#8C4B22",
+     "#F4E6C0"
+    ]
+   }
+  }
+ ]
+}

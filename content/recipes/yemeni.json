@@ -1,0 +1,620 @@
+{
+ "cuisine": "yemeni",
+ "recipes": [
+  {
+   "id": "chicken-mandi",
+   "title": "Chicken Mandi",
+   "country": "YE",
+   "cuisine": "yemeni",
+   "course": "main",
+   "description": "Fall-apart spiced chicken roasted over fragrant, lightly smoky rice.",
+   "story": "Mandi comes from the Hadramaut region of Yemen, where meat is cooked in a sealed pit oven above the rice so the juices drip down. Home cooks recreate the smoky flavour with a piece of glowing charcoal.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 100,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "festive",
+    "high-protein",
+    "one-pot"
+   ],
+   "seasons": [
+    "eid",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_whole",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 1.5 kg, quartered"
+    },
+    {
+     "id": "hawaij",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "plus 1 tsp for the rice"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2.5,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "ghee",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "basmati_rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "rinsed and soaked 30 minutes"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "cloves",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "dried_lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "pierced"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l"
+    },
+    {
+     "id": "raisins",
+     "qty": 3,
+     "unit": "tbsp",
+     "optional": true,
+     "group": "To finish"
+    },
+    {
+     "id": "almonds",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "fried",
+     "optional": true,
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the chicken with 1 tbsp hawaij, turmeric, 1 tsp salt and 1 tbsp melted ghee; leave 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Melt the remaining ghee in a pot, fry the onion until golden, add the whole spices and dried lime, then the water and 1.5 tsp salt. Add the chicken and simmer 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Lift out the chicken. Measure 4.5 cups of the broth back into the pot, add the drained rice and 1 tsp hawaij and bring to a boil."
+    },
+    {
+     "text": "Set the chicken on a rack over the pot (or on top of the rice), cover tightly and cook on the lowest heat for 25 minutes.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Transfer the chicken to a tray and roast at 230°C until the skin is browned and crisp, 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "For smoke, place a small foil cup on the rice, put a red-hot piece of charcoal in it, drizzle a few drops of ghee on top and cover the pot for 5 minutes. Remove the charcoal.",
+     "timerSec": 300
+    },
+    {
+     "text": "Spread the rice on a platter, set the chicken on top and scatter with raisins and almonds. Serve with zhug and a tomato sauce."
+    }
+   ],
+   "tips": [
+    "The charcoal step is optional but gives the authentic smoky taste.",
+    "Use the chicken broth, not water, for the rice."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#D9A441",
+     "#8C4B1E",
+     "#F2E6C9"
+    ]
+   }
+  },
+  {
+   "id": "saltah",
+   "title": "Saltah",
+   "country": "YE",
+   "cuisine": "yemeni",
+   "course": "main",
+   "description": "Bubbling meat and vegetable stew crowned with a whipped fenugreek froth and green chili relish.",
+   "story": "Saltah is Yemen's national dish, served boiling hot in a stone pot called a maddara at lunchtime, especially in Sanaa. The frothy fenugreek topping, hulba, is its signature.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 60,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "fenugreek_seeds",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "ground, soaked 3 hours in 240 ml water",
+     "group": "Hulba"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "ice-cold",
+     "group": "Hulba"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Hulba"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Hulba"
+    },
+    {
+     "id": "lamb",
+     "qty": 400,
+     "unit": "g",
+     "note": "boneless, small pieces"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "id": "hawaij",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "small cubes"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "optional": true
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the lamb in the water with 1 tsp hawaij until tender, about 45 minutes. Shred the meat and keep the broth.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Drain the soaked fenugreek, discarding the soaking water. Whisk with an electric mixer, adding the ice water a spoonful at a time, until it turns pale and frothy like whipped egg white, 5 minutes. Beat in the lemon juice and salt.",
+     "timerSec": 300
+    },
+    {
+     "text": "In a heavy pot or stone pot, fry the onion in oil until soft, add garlic, chili and tomatoes and cook to a thick sauce, 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the potatoes, remaining hawaij, salt and 480 ml of the broth and boil hard until the potatoes are tender and the sauce thick, 12-15 minutes.",
+     "timerSec": 840
+    },
+    {
+     "text": "Stir in the shredded lamb and crack in the eggs if using, stirring to scramble lightly."
+    },
+    {
+     "text": "Spoon the hulba over the top while the stew is bubbling, scatter with coriander and serve at once, scooped up with flatbread."
+    }
+   ],
+   "tips": [
+    "Ground fenugreek must be soaked and the bitter water discarded.",
+    "The stew should reach the table still bubbling; heat the pot well."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#8C3A1E",
+     "#E8DDBF",
+     "#4F7A2B"
+    ]
+   }
+  },
+  {
+   "id": "bint-al-sahn",
+   "title": "Bint al Sahn",
+   "country": "YE",
+   "cuisine": "yemeni",
+   "course": "dessert",
+   "description": "Layered, buttery honey bread sprinkled with black seeds.",
+   "story": "Bint al sahn, 'daughter of the plate', is a rich Yemeni layered bread drenched in honey, served at celebrations and to guests. Yemen is famous for its sidr honey.",
+   "servings": 8,
+   "prepMin": 60,
+   "cookMin": 35,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "seasons": [
+    "eid",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "milk",
+     "qty": 120,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "ghee",
+     "qty": 150,
+     "unit": "g",
+     "note": "melted, for layering"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 1,
+     "unit": "piece",
+     "note": "for glazing"
+    },
+    {
+     "id": "nigella_seeds",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "honey",
+     "qty": 120,
+     "unit": "ml",
+     "note": "warmed"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, yeast, sugar and salt, add the eggs and warm milk and knead into a soft, sticky-smooth dough, 10 minutes. Cover and rise 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Divide into 12 balls. Roll each paper-thin on an oiled surface into a 25 cm circle."
+    },
+    {
+     "text": "Stack the circles in a greased 25 cm round pan, brushing each layer generously with ghee."
+    },
+    {
+     "text": "Cut the stack into 8 wedges, brush the top with egg yolk and sprinkle with nigella seeds. Leave to rise 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Bake at 180°C until deep golden and puffed, 30-35 minutes.",
+     "timerSec": 1950
+    },
+    {
+     "text": "Pour the warm honey over the hot bread and serve warm."
+    }
+   ],
+   "tips": [
+    "Roll the layers as thin as possible: the more layers, the flakier.",
+    "Serve with extra honey and black coffee or cardamom tea."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#D79A3A",
+     "#2B1F1A",
+     "#F4D27A"
+    ]
+   }
+  },
+  {
+   "id": "zhug",
+   "title": "Zhug",
+   "country": "YE",
+   "cuisine": "yemeni",
+   "course": "condiment",
+   "description": "Fiery green chili and herb relish with cumin and cardamom.",
+   "story": "Zhug, or sahawiq, is the essential Yemeni table relish, pounded on a stone and served with nearly every meal, from saltah to mandi.",
+   "servings": 8,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 3,
+   "tags": [
+    "quick",
+    "no-cook",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "cup",
+     "note": "with tender stems"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "green_chili",
+     "qty": 6,
+     "unit": "piece",
+     "note": "hot"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wash the herbs and dry well. Roughly chop the chilies, keeping seeds for more heat."
+    },
+    {
+     "text": "Pound the garlic, chilies and salt in a mortar, or pulse in a food processor."
+    },
+    {
+     "text": "Add the herbs and spices and pound or pulse into a coarse paste."
+    },
+    {
+     "text": "Stir in the lemon juice, olive oil and water. Keep in a jar in the fridge, covered with a film of oil, for up to a week."
+    }
+   ],
+   "tips": [
+    "Remove chili seeds for a milder relish.",
+    "A spoonful stirred into soup or eggs wakes them up."
+   ],
+   "art": {
+    "vessel": "jar",
+    "colors": [
+     "#3F6B22",
+     "#6E9B3A"
+    ]
+   }
+  },
+  {
+   "id": "lahoh",
+   "title": "Lahoh",
+   "country": "YE",
+   "cuisine": "yemeni",
+   "course": "bread",
+   "description": "Spongy, bubbly fermented flatbread cooked on one side only.",
+   "story": "Lahoh is a pancake-like Yemeni bread made from a loose fermented batter, similar to the canjeero of Somalia. It is eaten at breakfast and soaked in yogurt for the Ramadan dish shafout.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "bread",
+    "breakfast",
+    "budget"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "semolina",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "fine"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 480,
+     "unit": "ml",
+     "note": "lukewarm"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour, semolina, yeast, sugar and salt with the water into a smooth, pourable batter like thin pancake batter."
+    },
+    {
+     "text": "Cover and leave in a warm place until bubbly and doubled, about 1.5-2 hours.",
+     "timerSec": 6000
+    },
+    {
+     "text": "Stir in the baking soda. Heat a non-stick pan over medium-low heat."
+    },
+    {
+     "text": "Pour in a ladle of batter, spread it in a circle with the back of the ladle, cover and cook only on one side until the top is full of holes and dry, 2-3 minutes.",
+     "timerSec": 150
+    },
+    {
+     "text": "Stack the breads under a cloth to keep them soft and serve with honey, eggs or stews."
+    }
+   ],
+   "tips": [
+    "Do not flip lahoh: the bubbly top should stay pale.",
+    "A traditional batter uses sorghum flour; swap in half sorghum if you have it."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F1E3C2",
+     "#C9A35A"
+    ]
+   }
+  }
+ ]
+}

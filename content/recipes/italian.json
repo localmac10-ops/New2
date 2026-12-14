@@ -1,0 +1,3647 @@
+{
+ "cuisine": "italian",
+ "recipes": [
+  {
+   "id": "spaghetti-carbonara",
+   "title": "Spaghetti alla Carbonara",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Silky Roman pasta of crisp guanciale, egg yolks, sharp pecorino and plenty of black pepper - no cream needed.",
+   "story": "Carbonara is a Roman dish whose exact origin is still argued over; it only appears in print after the Second World War. In Rome it is made with guanciale (cured pork cheek), eggs, pecorino and pepper, and the sauce gets its creaminess from emulsified pasta water.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "spaghetti",
+     "qty": 400,
+     "unit": "g",
+     "note": "or rigatoni"
+    },
+    {
+     "id": "bacon",
+     "qty": 150,
+     "unit": "g",
+     "note": "guanciale or pancetta, cut into thick batons"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "pecorino",
+     "qty": 70,
+     "unit": "g",
+     "note": "finely grated, plus extra to serve"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "freshly crushed"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "note": "for the pasta water"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring a large pot of water to the boil and salt it lightly - the guanciale and pecorino are already salty."
+    },
+    {
+     "text": "In a bowl whisk the yolks, whole egg, pecorino and most of the crushed pepper into a thick paste."
+    },
+    {
+     "text": "Put the guanciale in a cold wide frying pan, then cook over medium-low heat, stirring now and then, until the fat has run and the edges are golden and crisp. Turn off the heat.",
+     "timerSec": 480
+    },
+    {
+     "text": "Cook the spaghetti until just short of al dente, about 1 minute less than the packet says.",
+     "timerSec": 540
+    },
+    {
+     "text": "Scoop out a mug of pasta water, then lift the spaghetti straight into the guanciale pan and toss well over no heat so the pasta is coated in fat."
+    },
+    {
+     "text": "Let the pan cool for 30 seconds, then pour in the egg mixture with 3-4 tbsp of pasta water and toss vigorously. Add more water a spoonful at a time until the sauce is glossy and creamy, not scrambled."
+    },
+    {
+     "text": "Serve at once with extra pecorino and the remaining pepper."
+    }
+   ],
+   "tips": [
+    "If the pan is too hot the eggs scramble - work off the heat, or toss over a bowl of simmering water for gentle warmth.",
+    "Rigatoni is the other classic Roman shape and holds the sauce well."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2D27A",
+     "#C9A35B",
+     "#5A3B22"
+    ]
+   }
+  },
+  {
+   "id": "cacio-e-pepe",
+   "title": "Cacio e Pepe",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Three-ingredient Roman pasta where pecorino and toasted pepper melt into a creamy, peppery sauce.",
+   "story": "The name simply means 'cheese and pepper' in Roman dialect. Hard aged pecorino, dried pasta and pepper all keep well, which made it practical food for the shepherds of the Lazio countryside long before it became a trattoria favourite.",
+   "servings": 4,
+   "prepMin": 5,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "budget",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "spaghetti",
+     "qty": 400,
+     "unit": "g",
+     "note": "tonnarelli or spaghetti"
+    },
+    {
+     "id": "pecorino",
+     "qty": 120,
+     "unit": "g",
+     "note": "very finely grated"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "coarsely crushed"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "note": "for the pasta water"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring a pot of water to the boil, using a little less water than usual so it becomes starchy, and salt it lightly."
+    },
+    {
+     "text": "Toast the crushed pepper in a dry wide pan over medium heat for 1 minute until fragrant, then add a ladle of the boiling water and turn off the heat."
+    },
+    {
+     "text": "Cook the pasta until 2 minutes short of al dente.",
+     "timerSec": 480
+    },
+    {
+     "text": "Meanwhile mash the pecorino in a bowl with 4-5 tbsp of warm (not boiling) pasta water to a smooth, thick cream."
+    },
+    {
+     "text": "Transfer the pasta to the pepper pan with a splash more water and toss over medium heat for 1-2 minutes until it is al dente and the water has reduced.",
+     "timerSec": 90
+    },
+    {
+     "text": "Take the pan off the heat, wait 30 seconds, then add the pecorino cream and toss hard, adding pasta water a spoonful at a time until the sauce coats every strand."
+    },
+    {
+     "text": "Serve immediately in warmed bowls."
+    }
+   ],
+   "tips": [
+    "Grate the cheese as finely as possible and never add it over direct heat, or it will clump.",
+    "Starchy pasta water is the emulsifier - save more than you think you need."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#EEE3C4",
+     "#D9C08A",
+     "#3A3A3A"
+    ]
+   }
+  },
+  {
+   "id": "bucatini-all-amatriciana",
+   "title": "Bucatini all'Amatriciana",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Hollow bucatini in a tomato sauce rich with crisp guanciale, a hint of chili and grated pecorino.",
+   "story": "The dish is named after Amatrice, a mountain town in Lazio, where the accepted version uses only guanciale, tomato, pecorino, a little chili and sometimes white wine. Onion and garlic are considered intruders by purists.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "spaghetti",
+     "qty": 400,
+     "unit": "g",
+     "note": "bucatini or spaghetti"
+    },
+    {
+     "id": "bacon",
+     "qty": 150,
+     "unit": "g",
+     "note": "guanciale, cut into strips"
+    },
+    {
+     "id": "canned_tomatoes",
+     "qty": 400,
+     "unit": "g",
+     "note": "or peeled plum tomatoes, crushed"
+    },
+    {
+     "id": "white_wine",
+     "qty": 60,
+     "unit": "ml",
+     "optional": true
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "crumbled"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "pecorino",
+     "qty": 50,
+     "unit": "g",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the olive oil in a wide pan over medium-low heat, add the guanciale and cook gently until the fat runs and the pieces turn golden."
+    },
+    {
+     "text": "Add the chili, then pour in the wine if using and let it bubble away for 1 minute."
+    },
+    {
+     "text": "Lift out half the crisp guanciale and set aside so it stays crunchy."
+    },
+    {
+     "text": "Add the tomatoes, season lightly with salt and simmer uncovered over medium heat, stirring occasionally, until thickened and glossy.",
+     "timerSec": 900
+    },
+    {
+     "text": "Meanwhile cook the bucatini in salted boiling water until al dente.",
+     "timerSec": 600
+    },
+    {
+     "text": "Drain the pasta, keeping a little water, and toss it in the sauce over medium heat for 1 minute, loosening with pasta water if needed."
+    },
+    {
+     "text": "Off the heat stir in most of the pecorino and the reserved guanciale; serve with the rest of the cheese on top."
+    }
+   ],
+   "tips": [
+    "Bucatini are slippery - twirl them against the side of the plate rather than a spoon."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#B8341B",
+     "#E9C9A0",
+     "#F1E4C4"
+    ]
+   }
+  },
+  {
+   "id": "penne-all-arrabbiata",
+   "title": "Penne all'Arrabbiata",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Fiery garlic and chili tomato sauce clinging to penne, finished with fresh parsley.",
+   "story": "Arrabbiata means 'angry' in Italian, a nod to the chili heat. It is a Roman staple that needs nothing more than good tomatoes, garlic, olive oil and dried chili.",
+   "servings": 4,
+   "prepMin": 5,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 3,
+   "tags": [
+    "quick",
+    "budget",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "short_pasta",
+     "qty": 400,
+     "unit": "g",
+     "note": "penne rigate"
+    },
+    {
+     "id": "canned_tomatoes",
+     "qty": 400,
+     "unit": "g",
+     "note": "whole peeled, crushed by hand"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "or 2 dried chilies, crumbled"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put a large pot of salted water on to boil."
+    },
+    {
+     "text": "Warm the olive oil in a wide pan over low heat with the garlic and chili; cook gently until the garlic is pale gold and fragrant, about 2 minutes. Do not let it brown."
+    },
+    {
+     "text": "Add the tomatoes and a pinch of salt, raise the heat to medium and simmer until the sauce thickens and the oil turns red at the edges.",
+     "timerSec": 720
+    },
+    {
+     "text": "Cook the penne until al dente.",
+     "timerSec": 660
+    },
+    {
+     "text": "Drain, keeping a cup of water, and toss the penne in the sauce over high heat for 1 minute with a splash of pasta water."
+    },
+    {
+     "text": "Stir in the parsley, taste for salt and heat, and serve."
+    }
+   ],
+   "tips": [
+    "Traditionally no cheese is added, but a little pecorino is a common trattoria touch."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C1361C",
+     "#E7B04B",
+     "#3E7B2A"
+    ]
+   }
+  },
+  {
+   "id": "pasta-alla-norma",
+   "title": "Pasta alla Norma",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Sicilian pasta with silky fried aubergine, basil-scented tomato sauce and a snowfall of salted ricotta.",
+   "story": "A signature of Catania in Sicily. It is commonly said to be named after Bellini's opera 'Norma', the composer being a son of Catania, as a way of calling the dish a masterpiece.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "fried"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "short_pasta",
+     "qty": 400,
+     "unit": "g",
+     "note": "rigatoni or maccheroni"
+    },
+    {
+     "id": "eggplant",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cut into 2 cm cubes"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 150,
+     "unit": "ml",
+     "note": "for frying, or olive oil"
+    },
+    {
+     "id": "tomato_puree",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "lightly crushed"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "basil",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "ricotta_salata",
+     "qty": 80,
+     "unit": "g",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the aubergine cubes with 1 tsp salt and leave in a colander to drain, then pat very dry.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the frying oil in a deep pan over medium-high heat and fry the aubergine in batches, turning, until deep golden and soft, 4-5 minutes per batch. Drain on paper."
+    },
+    {
+     "text": "In another pan warm the olive oil with the garlic over medium-low heat until golden, then remove the garlic."
+    },
+    {
+     "text": "Add the passata, a pinch of salt and half the basil and simmer gently until thickened.",
+     "timerSec": 900
+    },
+    {
+     "text": "Cook the pasta in salted boiling water until al dente.",
+     "timerSec": 660
+    },
+    {
+     "text": "Drain the pasta and toss with the sauce and two-thirds of the aubergine."
+    },
+    {
+     "text": "Serve topped with the remaining aubergine, torn basil and plenty of grated ricotta salata."
+    }
+   ],
+   "tips": [
+    "Salting the aubergine first helps it absorb less oil.",
+    "If you cannot find ricotta salata, use a young pecorino."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#A8321E",
+     "#4A2A3F",
+     "#F4EEE1"
+    ]
+   }
+  },
+  {
+   "id": "trofie-al-pesto-genovese",
+   "title": "Trofie al Pesto Genovese",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Ligurian twists of pasta cooked with potato and green beans and tossed in fresh basil pesto.",
+   "story": "Pesto comes from Genoa, where it is traditionally pounded in a marble mortar with a wooden pestle - the name comes from the Italian for 'to pound'. Cooking potatoes and green beans with the pasta is a typical Genoese habit.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "no-cook",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "basil",
+     "qty": 50,
+     "unit": "g",
+     "note": "young leaves only, washed and dried",
+     "group": "Pesto"
+    },
+    {
+     "id": "pine_nuts",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Pesto"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Pesto"
+    },
+    {
+     "id": "parmesan",
+     "qty": 40,
+     "unit": "g",
+     "note": "finely grated",
+     "group": "Pesto"
+    },
+    {
+     "id": "pecorino",
+     "qty": 20,
+     "unit": "g",
+     "note": "finely grated",
+     "group": "Pesto"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 100,
+     "unit": "ml",
+     "note": "mild extra virgin",
+     "group": "Pesto"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "note": "coarse",
+     "group": "Pesto"
+    },
+    {
+     "id": "short_pasta",
+     "qty": 400,
+     "unit": "g",
+     "note": "trofie or trenette"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peeled, cut into small cubes"
+    },
+    {
+     "id": "french_beans",
+     "qty": 100,
+     "unit": "g",
+     "note": "cut into 3 cm lengths"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "note": "for the water"
+    }
+   ],
+   "steps": [
+    {
+     "text": "In a mortar crush the garlic with the coarse salt to a paste, then add the pine nuts and pound until creamy."
+    },
+    {
+     "text": "Add the basil a handful at a time, grinding the leaves against the sides with a circular motion rather than hammering, until you have a bright green paste."
+    },
+    {
+     "text": "Work in the cheeses, then stir in the olive oil in a thin stream. (Or pulse briefly in a chilled food processor.)"
+    },
+    {
+     "text": "Bring a large pot of salted water to the boil, add the potato cubes and cook for 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the pasta and the green beans and cook together until the pasta is al dente.",
+     "timerSec": 600
+    },
+    {
+     "text": "Loosen the pesto in a large bowl with 2-3 tbsp of the cooking water."
+    },
+    {
+     "text": "Drain the pasta and vegetables and toss with the pesto off the heat; serve immediately."
+    }
+   ],
+   "tips": [
+    "Never heat pesto - the basil turns dark and bitter.",
+    "A few softened potato cubes help make the sauce creamy."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#4E8B2E",
+     "#E8D9A8",
+     "#8DB851"
+    ]
+   }
+  },
+  {
+   "id": "tagliatelle-al-ragu-bolognese",
+   "title": "Tagliatelle al Ragù Bolognese",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Slow-simmered Bolognese meat sauce with wine and milk, tossed through ribbons of egg tagliatelle.",
+   "story": "In 1982 the Bologna delegation of the Accademia Italiana della Cucina registered a reference recipe for ragù with the city's chamber of commerce. In Bologna the sauce is served with fresh egg tagliatelle, never spaghetti, and is used to layer lasagne.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 180,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "make-ahead",
+    "leftover-friendly"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "bacon",
+     "qty": 100,
+     "unit": "g",
+     "note": "pancetta, finely chopped",
+     "group": "Ragù"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Ragù"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Ragù"
+    },
+    {
+     "id": "celery",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Ragù"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Ragù"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Ragù"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 350,
+     "unit": "g",
+     "note": "coarse, not too lean",
+     "group": "Ragù"
+    },
+    {
+     "id": "pork_mince",
+     "qty": 150,
+     "unit": "g",
+     "group": "Ragù"
+    },
+    {
+     "id": "white_wine",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Ragù"
+    },
+    {
+     "id": "tomato_puree",
+     "qty": 250,
+     "unit": "ml",
+     "group": "Ragù"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Ragù"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 250,
+     "unit": "ml",
+     "note": "hot",
+     "group": "Ragù"
+    },
+    {
+     "id": "milk",
+     "qty": 120,
+     "unit": "ml",
+     "note": "whole",
+     "group": "Ragù"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Ragù"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Ragù"
+    },
+    {
+     "id": "egg_noodles",
+     "qty": 500,
+     "unit": "g",
+     "note": "egg tagliatelle"
+    },
+    {
+     "id": "parmesan",
+     "qty": 60,
+     "unit": "g",
+     "note": "grated, to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter with the oil in a heavy pot over medium-low heat, add the pancetta and cook until the fat runs, about 4 minutes."
+    },
+    {
+     "text": "Add the onion, carrot and celery and cook slowly, stirring, until soft and sweet but not browned.",
+     "timerSec": 600
+    },
+    {
+     "text": "Raise the heat to medium-high, add both minces and break them up with a wooden spoon; cook until the meat loses its pink colour and starts to sizzle and brown lightly, about 10 minutes."
+    },
+    {
+     "text": "Pour in the wine and let it bubble until it has almost evaporated."
+    },
+    {
+     "text": "Stir in the passata, tomato paste and half the stock, season lightly, and bring to a bare simmer."
+    },
+    {
+     "text": "Cover partly and cook on the lowest heat for 2.5 hours, stirring now and then and adding a little stock whenever it looks dry.",
+     "timerSec": 9000
+    },
+    {
+     "text": "Stir in the milk and cook 15 minutes more; the ragù should be thick and glossy rather than watery. Adjust salt and pepper.",
+     "timerSec": 900
+    },
+    {
+     "text": "Cook the tagliatelle in salted boiling water until al dente, 2-4 minutes for fresh or as the packet says for dried.",
+     "timerSec": 240
+    },
+    {
+     "text": "Drain, toss with a few ladles of ragù and a splash of cooking water, and serve with Parmesan."
+    }
+   ],
+   "tips": [
+    "Ragù tastes even better the next day; it also freezes well.",
+    "The milk softens the acidity of the tomato and makes the meat tender."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#8E3B1F",
+     "#E8C46A",
+     "#5B2A16"
+    ]
+   }
+  },
+  {
+   "id": "spaghetti-alle-vongole",
+   "title": "Spaghetti alle Vongole",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Neapolitan spaghetti with sweet clams, garlic, white wine and parsley in a light, briny sauce.",
+   "story": "A great Neapolitan classic made 'in bianco', without tomato. Many families in Naples and across southern Italy serve it at the Christmas Eve dinner, when meat is traditionally avoided.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "quick"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "clams",
+     "qty": 1000,
+     "unit": "g",
+     "note": "small hard-shell clams in the shell"
+    },
+    {
+     "id": "spaghetti",
+     "qty": 400,
+     "unit": "g",
+     "note": "or linguine"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "lightly crushed"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "white_wine",
+     "qty": 100,
+     "unit": "ml",
+     "note": "dry"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "pinch",
+     "optional": true
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the clams in cold, well-salted water so they release any sand; discard any that stay open when tapped.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Bring a large pot of salted water to the boil."
+    },
+    {
+     "text": "In a wide pan warm 3 tbsp oil with the garlic and chili over medium heat until the garlic is golden."
+    },
+    {
+     "text": "Add the drained clams, pour in the wine, cover and cook over high heat, shaking the pan, until the shells open.",
+     "timerSec": 180
+    },
+    {
+     "text": "Lift out the clams, discard any that stayed closed, and strain the pan juices through a fine sieve to remove grit. Shell about half the clams."
+    },
+    {
+     "text": "Cook the spaghetti for 2 minutes less than the packet says.",
+     "timerSec": 480
+    },
+    {
+     "text": "Return the clam juices to the pan, add the drained spaghetti and toss over high heat, adding pasta water as needed, until al dente and coated in a light, cloudy sauce, about 2 minutes."
+    },
+    {
+     "text": "Add all the clams, the parsley and the remaining oil, toss once more and serve."
+    }
+   ],
+   "tips": [
+    "Finish cooking the pasta in the clam juices so it absorbs their flavour.",
+    "No cheese - Neapolitans never pair it with clams."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#EFE4C8",
+     "#4C7A2C",
+     "#C9B79C"
+    ]
+   }
+  },
+  {
+   "id": "pasta-e-fagioli",
+   "title": "Pasta e Fagioli",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "soup",
+   "description": "Thick, rustic bean and pasta soup scented with rosemary and finished with good olive oil.",
+   "story": "A dish of cucina povera cooked all over Italy, from Naples ('pasta e fasule') to the Veneto, each region with its own beans and pasta shape. It is meant to be so thick a spoon nearly stands up in it.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 120,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "budget",
+    "one-pot",
+    "healthy"
+   ],
+   "seasons": [
+    "winter",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "pinto_beans",
+     "qty": 250,
+     "unit": "g",
+     "note": "borlotti if available, soaked overnight"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "plus extra to serve"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "celery",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "rosemary",
+     "qty": 1,
+     "unit": "sprig"
+    },
+    {
+     "id": "canned_tomatoes",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "water",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "short_pasta",
+     "qty": 150,
+     "unit": "g",
+     "note": "ditalini or broken spaghetti"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the soaked beans, cover with the fresh water in a large pot and simmer gently with the lid ajar until tender.",
+     "timerSec": 4800
+    },
+    {
+     "text": "Meanwhile warm the oil in a frying pan over medium heat and cook the onion, carrot and celery until soft, about 10 minutes; add the garlic and rosemary for the last 2 minutes."
+    },
+    {
+     "text": "Add the tomatoes and cook for 5 minutes, then tip everything into the beans. Season with salt."
+    },
+    {
+     "text": "Scoop out a ladle of beans, mash them and stir back in to thicken the soup."
+    },
+    {
+     "text": "Bring back to a simmer, add the pasta and cook, stirring often so it doesn't stick, until al dente. Add hot water if it gets too thick.",
+     "timerSec": 600
+    },
+    {
+     "text": "Remove the rosemary, turn off the heat and let it rest so it thickens further.",
+     "timerSec": 300
+    },
+    {
+     "text": "Serve with black pepper and a thread of raw olive oil."
+    }
+   ],
+   "tips": [
+    "Using canned beans? Use two 400 g cans, drained, and simmer with the vegetables for 15 minutes before adding the pasta.",
+    "A Parmesan rind simmered with the beans adds depth if you are not keeping it vegan."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#9C6B4A",
+     "#D9B890",
+     "#C2512F"
+    ]
+   }
+  },
+  {
+   "id": "risotto-alla-milanese",
+   "title": "Risotto alla Milanese",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Golden saffron risotto, creamy and buttery, the pride of Milan.",
+   "story": "Milan's saffron risotto is the classic partner of ossobuco. A well-known legend credits its colour to a sixteenth-century apprentice working on the stained glass of Milan's cathedral, who supposedly tinted a wedding risotto with saffron.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "rice"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "arborio_rice",
+     "qty": 320,
+     "unit": "g",
+     "note": "carnaroli if possible"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 1200,
+     "unit": "ml",
+     "note": "kept hot"
+    },
+    {
+     "id": "saffron",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "threads, soaked in 3 tbsp hot stock"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small, very finely chopped"
+    },
+    {
+     "id": "butter",
+     "qty": 60,
+     "unit": "g",
+     "note": "cold, divided"
+    },
+    {
+     "id": "white_wine",
+     "qty": 100,
+     "unit": "ml",
+     "note": "dry"
+    },
+    {
+     "id": "parmesan",
+     "qty": 60,
+     "unit": "g",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Keep the stock at a bare simmer in a pot next to the stove."
+    },
+    {
+     "text": "Melt 20 g butter in a heavy pan over medium-low heat and cook the onion until soft and translucent.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the rice and toast it, stirring, over medium heat until the grains look glassy and feel hot to the touch, about 2 minutes."
+    },
+    {
+     "text": "Pour in the wine and stir until it has evaporated."
+    },
+    {
+     "text": "Add hot stock a ladle at a time, stirring often and waiting until each ladle is almost absorbed before adding the next.",
+     "timerSec": 1020
+    },
+    {
+     "text": "Halfway through, stir in the saffron and its liquid. Taste the rice: it is ready when tender with a slight bite at the centre and the texture flows like slow lava."
+    },
+    {
+     "text": "Take the pan off the heat, add the remaining cold butter and the Parmesan and beat vigorously with a wooden spoon (the 'mantecatura'). Cover and rest.",
+     "timerSec": 120
+    },
+    {
+     "text": "Serve on flat plates, tapping the plate so the risotto spreads in a wave."
+    }
+   ],
+   "tips": [
+    "Cold butter beaten in at the end gives the classic creamy finish.",
+    "For a vegetarian version use vegetable stock."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2B632",
+     "#F6DC85",
+     "#E8A32B"
+    ]
+   }
+  },
+  {
+   "id": "risotto-ai-funghi",
+   "title": "Risotto ai Funghi Porcini",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Earthy porcini and fresh mushroom risotto, rich with butter and Parmesan.",
+   "story": "Porcini are foraged in the chestnut and beech woods of the Alps and Apennines in late summer and autumn. Dried porcini carry that woodland flavour through the year and turn a few fresh mushrooms into a deeply savoury risotto.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "rice"
+   ],
+   "seasons": [
+    "autumn",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "dried_porcini",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "id": "water",
+     "qty": 250,
+     "unit": "ml",
+     "note": "hot, for soaking"
+    },
+    {
+     "id": "mushroom",
+     "qty": 300,
+     "unit": "g",
+     "note": "chestnut or button, sliced"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "arborio_rice",
+     "qty": 320,
+     "unit": "g"
+    },
+    {
+     "id": "white_wine",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "id": "vegetable_stock",
+     "qty": 1000,
+     "unit": "ml",
+     "note": "hot"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "id": "parmesan",
+     "qty": 50,
+     "unit": "g",
+     "note": "grated"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the porcini in the hot water until soft.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Lift out the porcini, squeeze them and chop; strain the soaking liquid through a paper towel and add it to the hot stock."
+    },
+    {
+     "text": "Heat the oil in a frying pan over high heat and saute the fresh mushrooms with the garlic until golden and any liquid has evaporated, about 6 minutes. Season and set aside."
+    },
+    {
+     "text": "In a heavy pan melt half the butter over medium-low heat and soften the shallots for 4 minutes, then add the rice and toast for 2 minutes."
+    },
+    {
+     "text": "Add the wine and stir until absorbed, then add the chopped porcini."
+    },
+    {
+     "text": "Add the hot stock a ladle at a time, stirring often, until the rice is creamy and just tender.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Stir in the sauteed mushrooms for the last 2 minutes."
+    },
+    {
+     "text": "Off the heat beat in the remaining butter and the Parmesan, cover and rest, then sprinkle with parsley.",
+     "timerSec": 120
+    }
+   ],
+   "tips": [
+    "Strain the porcini liquid carefully - it often holds grit, but it is full of flavour."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C9A774",
+     "#6E4A2E",
+     "#F1E3C2"
+    ]
+   }
+  },
+  {
+   "id": "pizza-margherita",
+   "title": "Pizza Margherita",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Neapolitan-style pizza with a blistered crust, bright tomato, melting mozzarella and fresh basil.",
+   "story": "Pizza grew up as street food in Naples. A popular story says the Margherita was named in 1889 for Queen Margherita, its red, white and green echoing the Italian flag; whatever the truth, it remains the benchmark pizza.",
+   "servings": 2,
+   "prepMin": 30,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "party",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "bread_flour",
+     "qty": 300,
+     "unit": "g",
+     "note": "'00' or strong bread flour",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 195,
+     "unit": "ml",
+     "note": "lukewarm",
+     "group": "Dough"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "canned_tomatoes",
+     "qty": 200,
+     "unit": "g",
+     "note": "peeled plum tomatoes, crushed",
+     "group": "Topping"
+    },
+    {
+     "id": "mozzarella",
+     "qty": 200,
+     "unit": "g",
+     "note": "torn and drained",
+     "group": "Topping"
+    },
+    {
+     "id": "basil",
+     "qty": 6,
+     "unit": "sprig",
+     "group": "Topping"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Topping"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the yeast into the water, then mix with the flour in a bowl. Add the salt and knead for 10 minutes until smooth and elastic."
+    },
+    {
+     "text": "Cover and let the dough rise at room temperature until doubled (or refrigerate overnight for better flavour).",
+     "timerSec": 7200
+    },
+    {
+     "text": "Divide into 2 balls, cover and rest again.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Put a pizza stone, steel or upturned heavy tray on the top shelf and heat the oven to its maximum, at least 250 C.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Season the crushed tomatoes with a pinch of salt and 1 tsp oil. Leave the mozzarella to drain in a sieve so the pizza doesn't go soggy."
+    },
+    {
+     "text": "On a floured surface press each ball from the centre outwards with your fingertips, leaving a puffy rim, and stretch to about 28 cm."
+    },
+    {
+     "text": "Spread a thin layer of tomato, scatter the mozzarella, then slide onto the hot stone."
+    },
+    {
+     "text": "Bake until the rim is puffed and blistered and the cheese is bubbling.",
+     "timerSec": 480
+    },
+    {
+     "text": "Finish with basil leaves and a drizzle of olive oil; slice and eat at once."
+    }
+   ],
+   "tips": [
+    "Without a stone, cook the base in a very hot dry cast-iron pan for 3 minutes, then finish under a hot grill.",
+    "A wetter, slower-risen dough gives a lighter, more open crust."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#C8321F",
+     "#F6F1E3",
+     "#3F8B2E"
+    ]
+   }
+  },
+  {
+   "id": "focaccia-genovese",
+   "title": "Focaccia Genovese",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "bread",
+   "description": "Golden, dimpled Ligurian flatbread with a crisp base and pools of salty olive oil brine.",
+   "story": "In Genoa focaccia is eaten at any hour, and many locals start the day with a slice dipped in milky coffee. Its hallmark is the salty brine poured into the dimples just before baking.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 22,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "bread_flour",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "id": "water",
+     "qty": 350,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 80,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Brine"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "flaky or coarse",
+     "group": "Brine"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, yeast and water, then add the salt and 2 tbsp olive oil and knead for 8 minutes until smooth and soft."
+    },
+    {
+     "text": "Cover and leave to rise until doubled.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Oil a 30 x 40 cm baking tray generously, put in the dough and stretch it gently towards the corners; if it springs back, rest it 10 minutes and try again."
+    },
+    {
+     "text": "Cover and let it rise again in the tray until puffy.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Heat the oven to 230 C.",
+     "timerSec": 900
+    },
+    {
+     "text": "Press deep dimples all over with oiled fingertips, almost to the tray."
+    },
+    {
+     "text": "Whisk the brine water and salt with the remaining oil and pour it over so it pools in the holes. Rest 10 minutes."
+    },
+    {
+     "text": "Bake on the lowest shelf until deep golden on top and crisp underneath.",
+     "timerSec": 1320
+    },
+    {
+     "text": "Brush with a little more oil while hot and cool on a rack before slicing."
+    }
+   ],
+   "tips": [
+    "Don't skimp on oil in the tray - it is what fries the base crisp.",
+    "Best eaten the day it is baked; revive leftovers in a hot oven for 5 minutes."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E2B45C",
+     "#F5DDA0",
+     "#B07A2E"
+    ]
+   }
+  },
+  {
+   "id": "minestrone",
+   "title": "Minestrone",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "soup",
+   "description": "Hearty Italian vegetable soup with beans, greens and a little pasta, changing with the seasons.",
+   "story": "There is no single minestrone: every region and family uses what the garden offers. In Genoa it is finished with a spoonful of pesto; in Milan it is often served at room temperature in summer.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 75,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "one-pot",
+    "budget",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "white_beans",
+     "qty": 120,
+     "unit": "g",
+     "note": "cannellini, soaked overnight"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "zucchini",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "french_beans",
+     "qty": 100,
+     "unit": "g",
+     "note": "cut short"
+    },
+    {
+     "id": "cabbage",
+     "qty": 2,
+     "unit": "cup",
+     "note": "savoy, shredded"
+    },
+    {
+     "id": "canned_tomatoes",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "vegetable_stock",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "short_pasta",
+     "qty": 100,
+     "unit": "g",
+     "note": "small soup pasta"
+    },
+    {
+     "id": "basil",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "parmesan",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "grated, to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the soaked beans in fresh unsalted water until just tender, then drain.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Warm the oil in a large pot over medium heat and soften the onion, carrot and celery.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the garlic and potatoes and stir for 2 minutes, then add the tomatoes, stock and beans and bring to a simmer."
+    },
+    {
+     "text": "Simmer gently for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Add the zucchini, green beans and cabbage and cook until all the vegetables are tender.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the pasta and cook until al dente; season with salt.",
+     "timerSec": 600
+    },
+    {
+     "text": "Stir in torn basil and serve with olive oil and Parmesan if you like."
+    }
+   ],
+   "tips": [
+    "Make it a day ahead - the flavours deepen overnight.",
+    "Swap in peas and asparagus in spring or pumpkin in autumn."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C97B3C",
+     "#6E9B3A",
+     "#E8C68E"
+    ]
+   }
+  },
+  {
+   "id": "ribollita",
+   "title": "Ribollita",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "soup",
+   "description": "Thick Tuscan bread soup of cannellini beans, cavolo nero and vegetables, reboiled until spoonable.",
+   "story": "Ribollita means 'reboiled': Tuscan cooks would make a big pot of bean and vegetable soup, layer the leftovers with stale unsalted bread and heat it again the next day. It is a winter dish, best when black kale has been touched by frost.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 150,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "budget",
+    "leftover-friendly",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "white_beans",
+     "qty": 250,
+     "unit": "g",
+     "note": "cannellini, soaked overnight"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 6,
+     "unit": "tbsp",
+     "note": "plus extra to serve"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "canned_tomatoes",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "kale",
+     "qty": 300,
+     "unit": "g",
+     "note": "cavolo nero, stems removed, shredded"
+    },
+    {
+     "id": "cabbage",
+     "qty": 2,
+     "unit": "cup",
+     "note": "savoy, shredded"
+    },
+    {
+     "id": "thyme",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "baguette",
+     "qty": 250,
+     "unit": "g",
+     "note": "stale rustic bread, sliced"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "pinch",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the soaked beans in 2 litres of water until very tender.",
+     "timerSec": 4800
+    },
+    {
+     "text": "Mash or blend about half the beans with some of their liquid; keep the rest whole."
+    },
+    {
+     "text": "In a large pot warm the oil over medium heat and cook the onion, carrot and celery until soft.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the garlic, thyme, tomatoes and potato and cook 5 minutes."
+    },
+    {
+     "text": "Add the kale, cabbage, whole and mashed beans and enough bean liquid to cover; season and simmer gently, stirring now and then.",
+     "timerSec": 2700
+    },
+    {
+     "text": "In a deep dish make layers of bread slices and soup, finishing with soup. Leave to soak; ideally chill overnight."
+    },
+    {
+     "text": "To serve, reheat in a pot over medium-low heat, stirring, until thick and steaming - the bread breaks down completely.",
+     "timerSec": 900
+    },
+    {
+     "text": "Serve with a generous pour of olive oil and a pinch of chili."
+    }
+   ],
+   "tips": [
+    "Use a day-old, dense country loaf; soft sandwich bread turns gluey.",
+    "Curly kale works if you can't find cavolo nero."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#5F6B3A",
+     "#B58A5A",
+     "#2F3F24"
+    ]
+   }
+  },
+  {
+   "id": "panzanella",
+   "title": "Panzanella",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "salad",
+   "description": "Tuscan summer salad of stale bread soaked in ripe tomato juices with cucumber, red onion and basil.",
+   "story": "A thrifty Tuscan way to use up stale bread in summer, when tomatoes are at their sweetest. Older versions used only bread, onion and basil; tomato became standard later.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "no-cook",
+    "budget",
+    "healthy"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "baguette",
+     "qty": 300,
+     "unit": "g",
+     "note": "stale rustic bread, torn into chunks"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "very ripe"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "red_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "basil",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 6,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the sliced onion in cold water with 1 tbsp of the vinegar to soften its bite.",
+     "timerSec": 600
+    },
+    {
+     "text": "Chop the tomatoes over a large bowl to catch all the juices; season with salt and leave for 10 minutes."
+    },
+    {
+     "text": "If the bread is very hard, sprinkle with water until just damp, then squeeze it out lightly."
+    },
+    {
+     "text": "Add the bread, cucumber and drained onion to the tomatoes."
+    },
+    {
+     "text": "Dress with the remaining vinegar, olive oil and pepper, tear in the basil and toss well."
+    },
+    {
+     "text": "Leave to stand so the bread soaks up the juices before serving.",
+     "timerSec": 1200
+    }
+   ],
+   "tips": [
+    "The bread should be firm and chewy, not soggy - add the dressing just before resting."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D6452B",
+     "#E9C98D",
+     "#4F8A3A"
+    ]
+   }
+  },
+  {
+   "id": "insalata-caprese",
+   "title": "Insalata Caprese",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "salad",
+   "description": "Ripe tomatoes, milky mozzarella and basil dressed simply with olive oil and salt.",
+   "story": "Named after the island of Capri, this salad shows off the produce of Campania - buffalo mozzarella, sun-ripened tomatoes and basil - and wears the colours of the Italian flag.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "no-cook",
+    "healthy"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "ripe, sliced 1 cm thick"
+    },
+    {
+     "id": "mozzarella",
+     "qty": 250,
+     "unit": "g",
+     "note": "buffalo mozzarella, sliced"
+    },
+    {
+     "id": "basil",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "best extra virgin"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "note": "flaky"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "pinch",
+     "optional": true
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Take the mozzarella out of the fridge 30 minutes ahead so it is not cold."
+    },
+    {
+     "text": "Arrange the tomato and mozzarella slices alternately on a platter, overlapping them."
+    },
+    {
+     "text": "Tuck basil leaves between the slices."
+    },
+    {
+     "text": "Season the tomatoes with salt (and oregano if you like), drizzle with olive oil and serve straight away."
+    }
+   ],
+   "tips": [
+    "Never refrigerate the tomatoes - cold kills their flavour.",
+    "Vinegar or balsamic is not traditional; let the olive oil shine."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D8382A",
+     "#F7F4EC",
+     "#3C8A35"
+    ]
+   }
+  },
+  {
+   "id": "bruschetta-al-pomodoro",
+   "title": "Bruschetta al Pomodoro",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "snack",
+   "description": "Chargrilled bread rubbed with garlic and piled with juicy tomatoes, basil and olive oil.",
+   "story": "The word comes from the Roman dialect 'bruscare', to toast over coals. Grilled bread rubbed with garlic and soaked in olive oil was a way to taste the year's new oil in central Italy; tomato came later.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 5,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "party",
+    "grill"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "baguette",
+     "qty": 8,
+     "unit": "slice",
+     "note": "rustic bread, 1.5 cm thick"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "ripe, diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "basil",
+     "qty": 1,
+     "unit": "handful",
+     "note": "torn"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the diced tomatoes with salt, basil and 2 tbsp olive oil and leave to marinate.",
+     "timerSec": 900
+    },
+    {
+     "text": "Grill or toast the bread over a hot griddle or under a grill until crisp and charred in places, about 2 minutes per side.",
+     "timerSec": 240
+    },
+    {
+     "text": "While still hot, rub one side of each slice firmly with the cut garlic."
+    },
+    {
+     "text": "Drizzle with the remaining oil, spoon the tomatoes on top just before serving so the bread stays crisp."
+    }
+   ],
+   "tips": [
+    "Drain excess tomato juice before topping, or the bread goes soggy."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#CF3B28",
+     "#D9A55A",
+     "#3F8B2E"
+    ]
+   }
+  },
+  {
+   "id": "arancini",
+   "title": "Arancini di Riso",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "snack",
+   "description": "Crisp Sicilian saffron rice balls with a molten heart of mozzarella and peas.",
+   "story": "Sicily's best-loved street snack, named for their resemblance to little oranges. In Palermo they are eaten in huge numbers on 13 December, the feast of Santa Lucia, when bread and pasta are traditionally avoided.",
+   "servings": 8,
+   "prepMin": 40,
+   "cookMin": 45,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "street-food",
+    "fried",
+    "party",
+    "leftover-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "arborio_rice",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "id": "water",
+     "qty": 750,
+     "unit": "ml"
+    },
+    {
+     "id": "saffron",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "soaked in 2 tbsp hot water"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "id": "parmesan",
+     "qty": 40,
+     "unit": "g",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "mozzarella",
+     "qty": 120,
+     "unit": "g",
+     "note": "well drained, diced",
+     "group": "Filling"
+    },
+    {
+     "id": "green_peas",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "cooked",
+     "group": "Filling"
+    },
+    {
+     "id": "maida",
+     "qty": 100,
+     "unit": "g",
+     "group": "Coating"
+    },
+    {
+     "id": "water",
+     "qty": 150,
+     "unit": "ml",
+     "note": "cold",
+     "group": "Coating"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "fine",
+     "group": "Coating"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1000,
+     "unit": "ml",
+     "note": "for deep frying",
+     "group": "Coating"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the water and salt to the boil, add the rice and cook covered over low heat, stirring once or twice, until all the water is absorbed.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Stir in the saffron, butter and Parmesan, spread the rice on a tray and cool completely - it must be firm and sticky."
+    },
+    {
+     "text": "With wet hands take a ball of rice the size of a small orange, flatten it in your palm, make a hollow and add a few cubes of mozzarella and some peas."
+    },
+    {
+     "text": "Close the rice around the filling, pressing firmly into a smooth ball. Repeat with the rest."
+    },
+    {
+     "text": "Whisk the flour and cold water into a smooth batter like thin cream. Dip each ball in batter, then roll in breadcrumbs to coat evenly."
+    },
+    {
+     "text": "Chill the coated balls to firm them.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the oil to 175 C in a deep pan and fry 3-4 at a time, turning, until deep golden all over.",
+     "timerSec": 300
+    },
+    {
+     "text": "Drain on paper and rest 5 minutes before eating so the filling doesn't burn your mouth."
+    }
+   ],
+   "tips": [
+    "Leftover risotto is perfect for arancini - it just needs to be cold.",
+    "The rice must be completely cool, or the balls will not hold their shape."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D48A2A",
+     "#F2C25C",
+     "#7A4A1E"
+    ]
+   }
+  },
+  {
+   "id": "parmigiana-di-melanzane",
+   "title": "Parmigiana di Melanzane",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Layers of fried aubergine, basil tomato sauce, mozzarella and Parmesan baked until bubbling.",
+   "story": "Southern Italy's beloved aubergine bake is claimed by both Campania and Sicily. It is often made a day ahead and eaten warm or at room temperature, when the layers have set.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "comfort",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 3,
+     "unit": "piece",
+     "note": "about 750 g, sliced lengthways 5 mm thick"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 250,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "tomato_puree",
+     "qty": 700,
+     "unit": "ml"
+    },
+    {
+     "id": "basil",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "mozzarella",
+     "qty": 250,
+     "unit": "g",
+     "note": "drained, thinly sliced"
+    },
+    {
+     "id": "parmesan",
+     "qty": 80,
+     "unit": "g",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Salt the aubergine slices lightly, layer in a colander with a weight on top and leave to drain, then pat dry.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Make the sauce: warm the olive oil with the garlic over medium heat, add the passata, a pinch of salt and a few basil leaves, and simmer until slightly thickened.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Heat the frying oil in a wide pan over medium-high heat and fry the aubergine in batches until golden on both sides, about 2 minutes per side. Drain on paper."
+    },
+    {
+     "text": "Heat the oven to 190 C.",
+     "timerSec": 600
+    },
+    {
+     "text": "Spread a little sauce in a 20 x 30 cm baking dish, then add a layer of aubergine, sauce, mozzarella, Parmesan and basil. Repeat, ending with sauce and Parmesan."
+    },
+    {
+     "text": "Bake until bubbling and browned on top.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Rest before cutting so the layers set.",
+     "timerSec": 1800
+    }
+   ],
+   "tips": [
+    "For a lighter version, brush the slices with oil and grill instead of frying."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#B5381E",
+     "#E5B85C",
+     "#5A2E3B"
+    ]
+   }
+  },
+  {
+   "id": "gnocchi-burro-e-salvia",
+   "title": "Gnocchi with Butter and Sage",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Pillowy potato gnocchi tossed in nutty brown butter with crisp sage and Parmesan.",
+   "story": "Potato gnocchi spread through northern Italy once potatoes became a staple. In Rome an old saying fixes the weekly menu: 'giovedì gnocchi, venerdì pesce, sabato trippa' - gnocchi on Thursday, fish on Friday, tripe on Saturday.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "autumn",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 1000,
+     "unit": "g",
+     "note": "floury potatoes, unpeeled, similar size"
+    },
+    {
+     "id": "maida",
+     "qty": 250,
+     "unit": "g",
+     "note": "plus extra for dusting"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "butter",
+     "qty": 80,
+     "unit": "g",
+     "group": "Sauce"
+    },
+    {
+     "id": "sage",
+     "qty": 16,
+     "unit": "piece",
+     "note": "leaves",
+     "group": "Sauce"
+    },
+    {
+     "id": "parmesan",
+     "qty": 50,
+     "unit": "g",
+     "note": "grated",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes whole in their skins until a knife slides in easily.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Peel while hot and press through a ricer or mash until completely smooth onto a floured board. Let the steam escape for a few minutes."
+    },
+    {
+     "text": "Sprinkle over most of the flour, the salt, nutmeg and egg if using, and bring together gently with your hands into a soft dough. Add more flour only if it is very sticky; do not knead."
+    },
+    {
+     "text": "Roll pieces into ropes 2 cm thick and cut into 2 cm pieces. Roll each over a fork or gnocchi board if you like, and lay on a floured tray."
+    },
+    {
+     "text": "Bring a wide pot of salted water to the boil."
+    },
+    {
+     "text": "Melt the butter in a large frying pan over medium heat with the sage leaves and cook until the butter turns hazelnut brown and the sage is crisp, about 3 minutes. Keep warm."
+    },
+    {
+     "text": "Drop the gnocchi into the water in batches; as soon as they float to the surface, cook 30 seconds more and lift out with a slotted spoon.",
+     "timerSec": 120
+    },
+    {
+     "text": "Toss them in the sage butter with a splash of cooking water and serve with Parmesan."
+    }
+   ],
+   "tips": [
+    "The less flour you use, the lighter the gnocchi - test one in boiling water before shaping them all.",
+    "Uncooked gnocchi freeze well on a tray; cook them straight from frozen."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#EEDBA3",
+     "#B07A35",
+     "#5E7A3A"
+    ]
+   }
+  },
+  {
+   "id": "saltimbocca-alla-romana",
+   "title": "Saltimbocca alla Romana",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Thin veal escalopes topped with prosciutto and sage, pan-fried in butter with a quick white wine sauce.",
+   "story": "Saltimbocca means 'jumps into the mouth', a nod to how quickly it is made and eaten. It is one of the signature second courses of Roman trattorias.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "veal",
+     "qty": 500,
+     "unit": "g",
+     "note": "8 thin escalopes, pounded"
+    },
+    {
+     "id": "prosciutto",
+     "qty": 8,
+     "unit": "slice"
+    },
+    {
+     "id": "sage",
+     "qty": 8,
+     "unit": "piece",
+     "note": "large leaves"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for dusting"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "white_wine",
+     "qty": 100,
+     "unit": "ml",
+     "note": "dry"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Lay a slice of prosciutto on each escalope and press a sage leaf on top; secure with a toothpick woven through."
+    },
+    {
+     "text": "Season the veal side lightly with pepper and very little salt, then dust that side only with flour."
+    },
+    {
+     "text": "Heat half the butter with the oil in a large frying pan over medium-high heat until foaming."
+    },
+    {
+     "text": "Fry the saltimbocca veal side down first until golden, about 2 minutes, then turn and cook the ham side for 1 minute.",
+     "timerSec": 180
+    },
+    {
+     "text": "Move to a warm plate and repeat with the rest."
+    },
+    {
+     "text": "Pour the wine into the pan, scraping up the browned bits, and let it bubble until reduced by half; swirl in the remaining butter.",
+     "timerSec": 120
+    },
+    {
+     "text": "Spoon the sauce over the veal, remove the toothpicks and serve at once."
+    }
+   ],
+   "tips": [
+    "Thin chicken breast slices make a good alternative."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98E5A",
+     "#E59B9B",
+     "#5D7A3E"
+    ]
+   }
+  },
+  {
+   "id": "pollo-alla-cacciatora",
+   "title": "Pollo alla Cacciatora",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Hunter's-style chicken braised with red wine, tomatoes, rosemary and black olives.",
+   "story": "'Alla cacciatora' means hunter's style. There are as many versions as Italian regions; this central Italian one with wine, tomato, rosemary and olives is a classic Sunday braise.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 60,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1200,
+     "unit": "g",
+     "note": "bone-in thighs and drumsticks"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "rosemary",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "red_wine",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "canned_tomatoes",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "id": "olives",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "black, pitted"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the chicken dry and season with salt and pepper."
+    },
+    {
+     "text": "Heat the oil in a heavy casserole over medium-high heat and brown the chicken skin side down until deep golden, then turn and brown the other side. Remove.",
+     "timerSec": 600
+    },
+    {
+     "text": "Lower the heat, add the onion and cook until soft, about 6 minutes; add the garlic, rosemary and chili for 1 minute."
+    },
+    {
+     "text": "Return the chicken, pour in the wine and let it bubble until reduced by half."
+    },
+    {
+     "text": "Add the tomatoes and a pinch of salt, cover and simmer gently, turning the pieces once.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Add the olives and simmer uncovered until the sauce is thick and the chicken is tender and falling from the bone.",
+     "timerSec": 600
+    },
+    {
+     "text": "Remove the rosemary stalks and serve with bread or soft polenta."
+    }
+   ],
+   "tips": [
+    "Bone-in chicken gives the sauce much more body than boneless."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#9E3A23",
+     "#3B2A20",
+     "#D9A066"
+    ]
+   }
+  },
+  {
+   "id": "caponata",
+   "title": "Caponata Siciliana",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "side",
+   "description": "Sweet-and-sour Sicilian aubergine stew with celery, olives, capers and a splash of vinegar.",
+   "story": "Caponata is Sicily's famous 'agrodolce' (sweet and sour) dish, and every town has its version. It is served at room temperature as a side or antipasto, and it improves after a day in the fridge.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "make-ahead",
+    "party",
+    "fried"
+   ],
+   "seasons": [
+    "summer",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cut into 2 cm cubes"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 120,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "celery",
+     "qty": 3,
+     "unit": "piece",
+     "note": "inner stalks, sliced"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato_puree",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "id": "olives",
+     "qty": 100,
+     "unit": "g",
+     "note": "green, pitted and halved"
+    },
+    {
+     "id": "capers",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "rinsed"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "pine_nuts",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "raisins",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "basil",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Salt the aubergine cubes and leave in a colander, then pat dry.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat 80 ml oil in a frying pan over medium-high heat and fry the aubergine in batches until golden and soft, about 5 minutes per batch. Drain on paper."
+    },
+    {
+     "text": "Blanch the celery in boiling water for 2 minutes, drain, then fry in the same pan until lightly golden.",
+     "timerSec": 120
+    },
+    {
+     "text": "In a wide pan heat the remaining oil over medium heat and cook the onion until soft and golden.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the passata and simmer for 10 minutes, then add olives, capers, pine nuts and raisins.",
+     "timerSec": 600
+    },
+    {
+     "text": "Dissolve the sugar in the vinegar, pour it into the pan and let the sharp smell cook off for 2 minutes."
+    },
+    {
+     "text": "Fold in the aubergine and celery, simmer gently, then turn off the heat, add the basil and season.",
+     "timerSec": 300
+    },
+    {
+     "text": "Cool to room temperature before serving; better still, leave overnight.",
+     "timerSec": 3600
+    }
+   ],
+   "tips": [
+    "Taste and balance with more sugar or vinegar - it should be distinctly sweet and sour."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#7E2F2B",
+     "#B5582F",
+     "#6F7B3A"
+    ]
+   }
+  },
+  {
+   "id": "frittata-di-zucchine",
+   "title": "Frittata di Zucchine",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Thick, golden Italian omelette packed with sweet sauteed courgette, Parmesan and fresh herbs.",
+   "story": "A frittata is cooked slowly, flipped and served warm or cold in wedges. Romans traditionally pack one for the Easter Monday picnic (Pasquetta) in the countryside.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "lunchbox",
+    "high-protein"
+   ],
+   "seasons": [
+    "spring",
+    "summer",
+    "easter"
+   ],
+   "ingredients": [
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "zucchini",
+     "qty": 2,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small, thinly sliced"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "parmesan",
+     "qty": 40,
+     "unit": "g",
+     "note": "grated"
+    },
+    {
+     "id": "basil",
+     "qty": 6,
+     "unit": "sprig",
+     "note": "or a few mint leaves"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat 2 tbsp oil in a 24 cm non-stick frying pan over medium heat and cook the onion and courgette with a pinch of salt until soft and lightly golden.",
+     "timerSec": 600
+    },
+    {
+     "text": "Beat the eggs with the Parmesan, torn herbs, salt and pepper, then stir in the warm vegetables."
+    },
+    {
+     "text": "Wipe the pan, add the remaining oil and heat over medium-low."
+    },
+    {
+     "text": "Pour in the egg mixture and cook without stirring until the edges are set and the centre is still slightly wobbly.",
+     "timerSec": 600
+    },
+    {
+     "text": "Place a large plate on top, invert the frittata onto it, then slide it back into the pan cooked side up."
+    },
+    {
+     "text": "Cook until just set in the middle.",
+     "timerSec": 180
+    },
+    {
+     "text": "Slide onto a board and cut into wedges; serve warm or at room temperature."
+    }
+   ],
+   "tips": [
+    "If flipping feels risky, finish it under a hot grill for 2-3 minutes instead."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#F0C84A",
+     "#6E9B3A",
+     "#E9D9A0"
+    ]
+   }
+  },
+  {
+   "id": "torta-pasqualina",
+   "title": "Torta Pasqualina",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "main",
+   "description": "Ligurian Easter pie of many thin pastry layers wrapped around greens, ricotta and whole baked eggs.",
+   "story": "The traditional Easter pie of Liguria. Tradition says the most devoted cooks used 33 layers of pastry, one for each year of Christ's life, and the whole eggs nestled in the filling make a striking cross-section.",
+   "servings": 8,
+   "prepMin": 45,
+   "cookMin": 60,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "easter",
+    "spring"
+   ],
+   "ingredients": [
+    {
+     "id": "phyllo_dough",
+     "qty": 12,
+     "unit": "piece",
+     "note": "sheets, thawed"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 80,
+     "unit": "ml",
+     "note": "for brushing and cooking"
+    },
+    {
+     "id": "spinach",
+     "qty": 800,
+     "unit": "g",
+     "note": "or Swiss chard, washed"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "ricotta",
+     "qty": 400,
+     "unit": "g",
+     "note": "drained"
+    },
+    {
+     "id": "parmesan",
+     "qty": 80,
+     "unit": "g",
+     "note": "grated"
+    },
+    {
+     "id": "egg",
+     "qty": 8,
+     "unit": "piece",
+     "note": "2 for the filling, 6 whole"
+    },
+    {
+     "id": "dried_marjoram",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wilt the spinach in a large pot with just the water clinging to it, about 3 minutes. Cool, squeeze very dry and chop.",
+     "timerSec": 180
+    },
+    {
+     "text": "Soften the onion in 1 tbsp oil over medium heat for 6 minutes, then mix with the spinach."
+    },
+    {
+     "text": "Beat the ricotta with the Parmesan, 2 eggs, marjoram, nutmeg, salt and pepper, and fold in the greens."
+    },
+    {
+     "text": "Heat the oven to 180 C.",
+     "timerSec": 600
+    },
+    {
+     "text": "Oil a 24 cm springform tin. Layer in 6 sheets of filo, brushing each with oil and letting the edges hang over."
+    },
+    {
+     "text": "Spread in the filling and make 6 hollows with the back of a spoon. Crack an egg into each and season the yolks."
+    },
+    {
+     "text": "Cover with the remaining filo sheets, oiling each, then fold the overhang in and brush the top. Prick the top in a few places, avoiding the eggs."
+    },
+    {
+     "text": "Bake until deep golden and crisp.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Cool in the tin before slicing; it is traditionally eaten warm or cold.",
+     "timerSec": 1800
+    }
+   ],
+   "tips": [
+    "Squeeze the greens thoroughly - excess water makes the base soggy."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#D9A54C",
+     "#3F6E2C",
+     "#F3EAD0"
+    ]
+   }
+  },
+  {
+   "id": "tiramisu",
+   "title": "Tiramisù",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "dessert",
+   "description": "Layers of coffee-soaked savoiardi and airy mascarpone cream under a dusting of cocoa.",
+   "story": "Tiramisù, 'pick me up', is a fairly modern classic: it became popular in the Veneto in the 1960s and 70s, with Treviso and neighbouring Friuli both claiming it. It quickly spread across the world.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 0,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "no-cook",
+    "make-ahead",
+    "party",
+    "sweet"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "coffee_powder",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "for strong espresso or moka coffee"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "note": "to brew the coffee"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "very fresh, separated"
+    },
+    {
+     "id": "sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "id": "mascarpone",
+     "qty": 500,
+     "unit": "g",
+     "note": "cold"
+    },
+    {
+     "id": "ladyfingers",
+     "qty": 24,
+     "unit": "piece",
+     "note": "savoiardi"
+    },
+    {
+     "id": "cocoa_powder",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "unsweetened"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brew strong coffee, pour into a shallow dish and leave to cool completely."
+    },
+    {
+     "text": "Whisk the egg yolks with the sugar until pale, thick and doubled in volume, about 5 minutes."
+    },
+    {
+     "text": "Beat in the mascarpone until smooth and thick."
+    },
+    {
+     "text": "In a clean bowl whisk the whites with the pinch of salt to firm peaks and fold them into the mascarpone in three additions."
+    },
+    {
+     "text": "Dip each savoiardo quickly in the coffee - one second per side - and lay in a single layer in a 20 x 25 cm dish."
+    },
+    {
+     "text": "Cover with half the cream, then repeat with another layer of dipped biscuits and the rest of the cream; smooth the top."
+    },
+    {
+     "text": "Cover and chill to set.",
+     "timerSec": 21600
+    },
+    {
+     "text": "Just before serving sift cocoa generously over the top."
+    }
+   ],
+   "tips": [
+    "Use pasteurised eggs if serving to anyone vulnerable.",
+    "Don't soak the biscuits - a quick dip is enough or the dessert turns soggy."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#6B4226",
+     "#F2E6CE",
+     "#C9A27A"
+    ]
+   }
+  },
+  {
+   "id": "panna-cotta",
+   "title": "Panna Cotta with Berry Sauce",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "dessert",
+   "description": "Silky vanilla cream set just enough to wobble, served with a bright strawberry sauce.",
+   "story": "Panna cotta, 'cooked cream', is a dessert of Piedmont in north-west Italy, a dairy region. Its fame beyond the region is relatively recent, but it is now on menus all over Italy.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "make-ahead",
+    "party",
+    "sweet"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "heavy_cream",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "milk",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 70,
+     "unit": "g"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "or seeds of 1 vanilla pod"
+    },
+    {
+     "id": "gelatin",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "powdered"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "cold, to bloom the gelatin"
+    },
+    {
+     "id": "strawberry",
+     "qty": 250,
+     "unit": "g",
+     "note": "hulled",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 5,
+     "unit": "ml",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Sprinkle the gelatin over the cold water and leave to swell.",
+     "timerSec": 300
+    },
+    {
+     "text": "Heat the cream, milk and sugar in a saucepan over medium heat, stirring, until steaming and the sugar dissolves. Do not boil."
+    },
+    {
+     "text": "Off the heat stir in the vanilla and the gelatin until completely dissolved."
+    },
+    {
+     "text": "Strain into a jug, cool for 10 minutes, stirring now and then, and pour into 6 small glasses or lightly oiled moulds."
+    },
+    {
+     "text": "Chill until set with a gentle wobble.",
+     "timerSec": 14400
+    },
+    {
+     "text": "For the sauce, simmer the strawberries with sugar and lemon juice over medium heat until soft and syrupy; blend or mash and cool.",
+     "timerSec": 480
+    },
+    {
+     "text": "Turn out the panna cotta (dip moulds briefly in hot water) or serve in the glasses, topped with the sauce."
+    }
+   ],
+   "tips": [
+    "Less gelatin means a softer, silkier set - serve in glasses if you want it very wobbly."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#F6F0E1",
+     "#C8243A",
+     "#E7D9B8"
+    ]
+   }
+  },
+  {
+   "id": "cantucci",
+   "title": "Cantucci (Biscotti di Prato)",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "dessert",
+   "description": "Crunchy twice-baked Tuscan almond biscuits made for dunking.",
+   "story": "These biscuits from Prato near Florence are baked twice, which makes them dry and long-keeping. In Tuscany they are traditionally dipped in a glass of sweet Vin Santo at the end of a meal.",
+   "servings": 30,
+   "prepMin": 20,
+   "cookMin": 45,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "make-ahead",
+    "sweet"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "id": "sugar",
+     "qty": 180,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "plus 1 yolk for glazing"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 1,
+     "unit": "piece",
+     "note": "for glazing"
+    },
+    {
+     "id": "almonds",
+     "qty": 150,
+     "unit": "g",
+     "note": "whole, skin on"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "orange",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180 C and line a tray with baking paper.",
+     "timerSec": 600
+    },
+    {
+     "text": "Mix the flour, sugar, baking powder, salt and orange zest in a bowl."
+    },
+    {
+     "text": "Add the 2 eggs and bring together into a firm, slightly sticky dough; knead in the almonds."
+    },
+    {
+     "text": "Divide in two and roll into logs about 4 cm wide; set apart on the tray and flatten slightly. Brush with the beaten yolk."
+    },
+    {
+     "text": "Bake until golden and firm.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Cool the logs for 10 minutes, then cut diagonally into 1 cm slices with a serrated knife.",
+     "timerSec": 600
+    },
+    {
+     "text": "Lay the slices cut side up and bake again until dry and lightly toasted, turning once.",
+     "timerSec": 900
+    },
+    {
+     "text": "Cool completely on a rack; they crisp up as they cool."
+    }
+   ],
+   "tips": [
+    "Stored in an airtight tin, they keep for weeks."
+   ],
+   "art": {
+    "vessel": "jar",
+    "colors": [
+     "#D9A660",
+     "#F1D9A8",
+     "#8B5A2B"
+    ]
+   }
+  },
+  {
+   "id": "struffoli",
+   "title": "Struffoli",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "dessert",
+   "description": "Neapolitan Christmas mound of tiny fried dough balls glazed in honey and citrus.",
+   "story": "No Neapolitan Christmas table is complete without struffoli. The tiny fried dough balls are bound with warm honey, piled into a wreath or dome and decorated with coloured sprinkles and candied fruit.",
+   "servings": 10,
+   "prepMin": 45,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "festive",
+    "sweet",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g",
+     "note": "soft"
+    },
+    {
+     "id": "orange",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1000,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "honey",
+     "qty": 250,
+     "unit": "g",
+     "group": "Glaze"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Glaze"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, sugar, salt and zests, add the eggs and butter and knead into a smooth, soft dough."
+    },
+    {
+     "text": "Wrap and rest at room temperature.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Roll pieces of dough into ropes as thick as a pencil and cut into 5 mm pieces; toss in a little flour so they don't stick."
+    },
+    {
+     "text": "Heat the oil to 175 C and fry the pieces in small batches, stirring, until puffed and pale golden, about 1-2 minutes. Drain on paper."
+    },
+    {
+     "text": "Warm the honey and sugar in a wide pan over low heat until fluid and just bubbling.",
+     "timerSec": 180
+    },
+    {
+     "text": "Turn off the heat, add all the struffoli and stir gently until every ball is coated."
+    },
+    {
+     "text": "Pile onto a plate in a ring or dome, decorate with sprinkles or candied peel if you like, and leave to set."
+    },
+    {
+     "text": "Rest before serving so the honey firms.",
+     "timerSec": 3600
+    }
+   ],
+   "tips": [
+    "They keep, covered, for several days and are often made ahead for the holidays."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D59A3B",
+     "#E8B85C",
+     "#C8243A"
+    ]
+   }
+  },
+  {
+   "id": "granita-al-limone",
+   "title": "Granita al Limone",
+   "country": "IT",
+   "cuisine": "italian",
+   "course": "dessert",
+   "description": "Icy, refreshing Sicilian lemon granita with soft, spoonable crystals.",
+   "story": "In Sicily granita is a summer institution, and in places such as Catania and Messina it is eaten for breakfast with a soft brioche to dunk.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 5,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "no-cook",
+    "make-ahead",
+    "healthy"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "lemon_juice",
+     "qty": 200,
+     "unit": "ml",
+     "note": "from about 5 lemons"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 150,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the water and sugar in a saucepan over medium heat, stirring, until the sugar dissolves; add the lemon zest and cool.",
+     "timerSec": 300
+    },
+    {
+     "text": "Strain, then stir in the lemon juice."
+    },
+    {
+     "text": "Pour into a shallow metal tray and freeze until ice forms around the edges.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Scrape and stir the crystals into the middle with a fork."
+    },
+    {
+     "text": "Return to the freezer and repeat the scraping every 30 minutes until the whole mixture is fluffy and granular, 3-4 times.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Scrape again just before serving into chilled glasses."
+    }
+   ],
+   "tips": [
+    "For a smoother, more Catanese texture, blend the frozen mixture briefly before serving."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#F7F2C4",
+     "#F4E27A",
+     "#FFFFFF"
+    ]
+   }
+  }
+ ]
+}

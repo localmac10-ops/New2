@@ -1,0 +1,921 @@
+{
+ "cuisine": "cambodian",
+ "recipes": [
+  {
+   "id": "fish-amok",
+   "title": "Fish Amok",
+   "country": "KH",
+   "cuisine": "cambodian",
+   "course": "main",
+   "description": "Silky steamed fish custard rich with coconut and lemongrass kroeung, set in banana-leaf cups.",
+   "story": "Amok trey is widely considered Cambodia's national dish. The fish is mixed with kroeung, the fragrant Khmer herb paste, coconut and egg, then steamed in banana-leaf baskets until just set, traditionally on a bed of noni leaves.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 25,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "steamed",
+    "festive",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "lemongrass",
+     "qty": 3,
+     "unit": "piece",
+     "note": "tender part, sliced",
+     "group": "Kroeung"
+    },
+    {
+     "id": "galangal",
+     "qty": 4,
+     "unit": "piece",
+     "note": "slices",
+     "group": "Kroeung"
+    },
+    {
+     "id": "fresh_turmeric",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm, sliced",
+     "group": "Kroeung"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Kroeung"
+    },
+    {
+     "id": "shallot",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Kroeung"
+    },
+    {
+     "id": "kaffir_lime_leaves",
+     "qty": 4,
+     "unit": "piece",
+     "note": "shredded",
+     "group": "Kroeung"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "soaked, deseeded",
+     "group": "Kroeung"
+    },
+    {
+     "id": "snapper",
+     "qty": 500,
+     "unit": "g",
+     "note": "firm white fillets, 3 cm pieces"
+    },
+    {
+     "id": "coconut_cream",
+     "qty": 300,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "fermented_fish_paste",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "prahok",
+     "optional": true
+    },
+    {
+     "id": "spinach",
+     "qty": 2,
+     "unit": "cup",
+     "note": "or noni leaves, blanched"
+    },
+    {
+     "id": "banana_leaf",
+     "qty": 4,
+     "unit": "piece",
+     "note": "for cups, softened over a flame"
+    },
+    {
+     "id": "kaffir_lime_leaves",
+     "qty": 2,
+     "unit": "piece",
+     "note": "very finely shredded",
+     "group": "To finish"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thin strips",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound or blend all the kroeung ingredients to a smooth, thick paste, adding a splash of the coconut cream if needed."
+    },
+    {
+     "text": "Fold banana-leaf squares into 4 cups about 10 cm across, pinning the corners with toothpicks, or use small heatproof bowls."
+    },
+    {
+     "text": "Whisk the kroeung with 250 ml of the coconut cream, the egg, fish sauce, palm sugar, salt and prahok if using until smooth. Fold in the fish."
+    },
+    {
+     "text": "Line each cup with a layer of greens and spoon in the fish mixture."
+    },
+    {
+     "text": "Steam over simmering water for 15-20 minutes until the custard is just set and the fish is opaque.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Top each cup with a spoonful of the remaining coconut cream, shredded lime leaf and chilli, and steam 1 more minute. Serve with jasmine rice."
+    }
+   ],
+   "tips": [
+    "Do not overcook: amok should be soft and mousse-like, not rubbery.",
+    "Catfish or tilapia also work well."
+   ],
+   "art": {
+    "vessel": "leaf",
+    "colors": [
+     "#F2D06B",
+     "#F7F1DE",
+     "#3E7B2A"
+    ]
+   }
+  },
+  {
+   "id": "beef-lok-lak",
+   "title": "Beef Lok Lak",
+   "country": "KH",
+   "cuisine": "cambodian",
+   "course": "main",
+   "description": "Wok-seared cubes of marinated beef in a peppery glossy sauce, on lettuce and tomato with a lime-and-Kampot-pepper dip.",
+   "story": "Lok lak is a Cambodian favourite of Vietnamese-Chinese origin, its name describing the shaking of the wok. It is always served with tuk meric, a dip of lime juice, salt and the famous black pepper of Kampot province.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "qty": 500,
+     "unit": "g",
+     "note": "sirloin or rump, 2 cm cubes"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "oyster_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 10,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "red_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut into wedges"
+    },
+    {
+     "id": "lettuce",
+     "qty": 1,
+     "unit": "piece",
+     "note": "leaves",
+     "group": "To serve"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "fried",
+     "optional": true,
+     "group": "To serve"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Tuk meric dip"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "freshly cracked",
+     "group": "Tuk meric dip"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tuk meric dip"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the beef with garlic, oyster sauce, soy sauce, fish sauce, sugar, ketchup and pepper. Marinate 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Stir together the lime juice, cracked pepper and salt in small bowls for the dip."
+    },
+    {
+     "text": "Arrange lettuce, tomato and cucumber on plates."
+    },
+    {
+     "text": "Heat the oil in a wok over high heat until smoking. Add the beef in one layer and sear for 1 minute without moving."
+    },
+    {
+     "text": "Add the onion and toss for 2 minutes until the beef is browned outside but still pink inside and the sauce is glossy."
+    },
+    {
+     "text": "Pile the beef on the salad, top with a fried egg if you like, and serve with rice and the pepper-lime dip."
+    }
+   ],
+   "tips": [
+    "Sear in two batches if your wok is small so the beef browns instead of stewing."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6E3B1E",
+     "#3E7B2A",
+     "#C0392B"
+    ]
+   }
+  },
+  {
+   "id": "bai-sach-chrouk",
+   "title": "Bai Sach Chrouk (Pork and Rice)",
+   "country": "KH",
+   "cuisine": "cambodian",
+   "course": "breakfast",
+   "description": "Thin slices of coconut-garlic marinated pork grilled over charcoal, on broken rice with quick pickles.",
+   "story": "Bai sach chrouk is Cambodia's classic breakfast, sold from street stalls at dawn. The pork is grilled slowly over coals and served with rice, pickled vegetables and a small bowl of broth.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "breakfast",
+    "grill",
+    "street-food",
+    "rice"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork",
+     "qty": 600,
+     "unit": "g",
+     "note": "shoulder or loin, very thinly sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "jasmine_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "water",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Pickles"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Pickles"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm, julienned",
+     "group": "Pickles"
+    },
+    {
+     "id": "rice_vinegar",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Pickles"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Pickles"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pickles"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the garlic, coconut milk, palm sugar, soy sauce, fish sauce and pepper. Add the pork and marinate for at least 2 hours or overnight in the fridge.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Stir the vinegar, sugar and salt until dissolved, add the cucumber, carrot and ginger and leave 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Cook the rice with the water, covered, on low heat for 15 minutes, then rest 10 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Grill the pork over medium charcoal or on a grill pan for 2-3 minutes per side, brushing with leftover marinade, until caramelised and cooked through.",
+     "timerSec": 300
+    },
+    {
+     "text": "Serve the pork over rice with the drained pickles and a fried egg or clear broth if you like."
+    }
+   ],
+   "tips": [
+    "Medium heat lets the sugars caramelise without burning."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#9C5A2A",
+     "#F3EEDC",
+     "#E67E22"
+    ]
+   }
+  },
+  {
+   "id": "nom-banh-chok",
+   "title": "Nom Banh Chok (Khmer Noodles)",
+   "country": "KH",
+   "cuisine": "cambodian",
+   "course": "breakfast",
+   "description": "Fresh rice noodles under a green kroeung and fish curry broth, piled with raw vegetables, herbs and banana flower.",
+   "story": "Nom banh chok, often called 'Khmer noodles', is a morning staple sold by women carrying baskets through villages and markets. The fish broth is coloured green-yellow by lemongrass and turmeric kroeung.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "noodles",
+    "breakfast",
+    "soup",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "lemongrass",
+     "qty": 3,
+     "unit": "piece",
+     "note": "tender part, sliced",
+     "group": "Kroeung"
+    },
+    {
+     "id": "galangal",
+     "qty": 4,
+     "unit": "piece",
+     "note": "slices",
+     "group": "Kroeung"
+    },
+    {
+     "id": "fresh_turmeric",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm, sliced",
+     "group": "Kroeung"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Kroeung"
+    },
+    {
+     "id": "shallot",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Kroeung"
+    },
+    {
+     "id": "kaffir_lime_leaves",
+     "qty": 4,
+     "unit": "piece",
+     "note": "shredded",
+     "group": "Kroeung"
+    },
+    {
+     "id": "tilapia",
+     "qty": 600,
+     "unit": "g",
+     "note": "or catfish, whole or fillets"
+    },
+    {
+     "id": "water",
+     "qty": 2000,
+     "unit": "ml"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "fermented_fish_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "prahok",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "rice_vermicelli",
+     "qty": 600,
+     "unit": "g",
+     "note": "cooked"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "julienned",
+     "group": "To serve"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 2,
+     "unit": "cup",
+     "group": "To serve"
+    },
+    {
+     "id": "banana_flower",
+     "qty": 1,
+     "unit": "cup",
+     "note": "thinly sliced, kept in lime water",
+     "group": "To serve"
+    },
+    {
+     "id": "yardlong_beans",
+     "qty": 6,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "thai_basil",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the fish in the water for 10-12 minutes until cooked. Lift out, discard skin and bones and pound or mash the flesh. Keep the broth.",
+     "timerSec": 660
+    },
+    {
+     "text": "Pound or blend the kroeung ingredients to a smooth paste."
+    },
+    {
+     "text": "Heat the oil in a large pot over medium heat and fry the kroeung for 4-5 minutes until fragrant. Add the fish and prahok if using and stir 2 minutes.",
+     "timerSec": 270
+    },
+    {
+     "text": "Strain in the fish broth, add the coconut milk, fish sauce, palm sugar and salt, and simmer gently for 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Taste for a rich, mildly salty-sweet balance."
+    },
+    {
+     "text": "Place noodles in bowls, ladle the hot curry broth over and top generously with the raw vegetables and herbs."
+    }
+   ],
+   "tips": [
+    "Prepare the vegetables first so the bowls can be assembled while the broth is hot."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C9C25A",
+     "#F3EEDC",
+     "#3E7B2A"
+    ]
+   }
+  },
+  {
+   "id": "kuy-teav",
+   "title": "Kuy Teav",
+   "country": "KH",
+   "cuisine": "cambodian",
+   "course": "breakfast",
+   "description": "Clear, delicate pork-bone noodle soup with rice noodles, sliced pork, prawns and plenty of fried garlic.",
+   "story": "Kuy teav is the everyday noodle soup of Cambodia, eaten for breakfast in Phnom Penh street stalls. Its roots lie in the Chinese-Cambodian community, and diners season their bowls with lime, chilli and sauces at the table.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 120,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "noodles",
+    "soup",
+    "breakfast",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_ribs",
+     "qty": 800,
+     "unit": "g",
+     "note": "pork bones or ribs"
+    },
+    {
+     "id": "water",
+     "qty": 3000,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved, charred"
+    },
+    {
+     "id": "radish",
+     "qty": 1,
+     "unit": "piece",
+     "note": "daikon, chunked"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "pork",
+     "qty": 250,
+     "unit": "g",
+     "note": "loin, thinly sliced"
+    },
+    {
+     "id": "prawns",
+     "qty": 8,
+     "unit": "piece",
+     "note": "peeled"
+    },
+    {
+     "id": "rice_noodles",
+     "qty": 400,
+     "unit": "g",
+     "note": "thin dried rice noodles, soaked"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Fried garlic"
+    },
+    {
+     "id": "garlic",
+     "qty": 8,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Fried garlic"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 2,
+     "unit": "cup",
+     "group": "To serve"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "lime",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blanch the bones in boiling water for 5 minutes, drain and rinse.",
+     "timerSec": 300
+    },
+    {
+     "text": "Simmer the bones with the water, charred onion, daikon and dried shrimp on very low heat for 1½-2 hours, skimming, until the broth is clear and sweet.",
+     "timerSec": 6300
+    },
+    {
+     "text": "Strain and season with fish sauce, sugar and salt."
+    },
+    {
+     "text": "Fry the garlic in the oil over medium-low heat for 2-3 minutes until golden; keep with its oil.",
+     "timerSec": 150
+    },
+    {
+     "text": "Poach the pork slices and prawns in the simmering broth for 1-2 minutes until just cooked; lift out.",
+     "timerSec": 90
+    },
+    {
+     "text": "Dip the soaked noodles in boiling water for 30 seconds and divide between bowls with a handful of sprouts."
+    },
+    {
+     "text": "Top with pork and prawns, ladle over the hot broth and finish with fried garlic, spring onion and coriander. Serve with lime and chilli."
+    }
+   ],
+   "tips": [
+    "Never let the broth boil hard, or it turns cloudy."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F3E6C8",
+     "#E8734A",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "sankhya-lapov",
+   "title": "Sankhya Lapov (Pumpkin Custard)",
+   "country": "KH",
+   "cuisine": "cambodian",
+   "course": "dessert",
+   "description": "A whole pumpkin steamed with a coconut-palm sugar custard inside, served in wedges.",
+   "story": "Sankhya lapov is a favourite Khmer sweet, made with small kabocha-type pumpkins and sold in slices at markets. Steaming the custard inside the pumpkin makes both soft and fragrant.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "steamed",
+    "festive"
+   ],
+   "seasons": [
+    "autumn",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pumpkin",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small kabocha, about 1 kg"
+    },
+    {
+     "id": "egg",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "coconut_cream",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 2,
+     "unit": "piece",
+     "note": "or 0.5 tsp vanilla",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut a lid around the stem of the pumpkin, scoop out the seeds and fibres, and rinse. Dry inside."
+    },
+    {
+     "text": "Rub the pandan leaves into the eggs to bruise them, then whisk the eggs, coconut cream, palm sugar and salt until the sugar dissolves. Strain and discard the pandan."
+    },
+    {
+     "text": "Stand the pumpkin in a heatproof bowl in a steamer and fill with the custard, leaving 1 cm at the top. Put the lid alongside."
+    },
+    {
+     "text": "Steam over gently simmering water for 50-60 minutes until the custard is set and a skewer slides easily into the pumpkin flesh.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Cool completely, then chill for 2 hours before cutting into wedges.",
+     "timerSec": 7200
+    }
+   ],
+   "tips": [
+    "Choose a pumpkin that sits flat so the custard does not spill.",
+    "Keep the heat gentle so the custard stays smooth."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E58A1F",
+     "#F2D06B",
+     "#3E7B2A"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,3108 @@
+[
+ {
+  "id": "sub_curd",
+  "for": "curd",
+  "options": [
+   {
+    "text": "Greek yogurt thinned with a splash of water or milk.",
+    "uses": [
+     "greek_yogurt",
+     "milk"
+    ]
+   },
+   {
+    "text": "For marinades: 1 cup milk + 1 tbsp lemon juice, rest 10 minutes.",
+    "uses": [
+     "milk",
+     "lemon_juice"
+    ]
+   },
+   {
+    "text": "Dairy-free: thick coconut milk with a squeeze of lime.",
+    "uses": [
+     "coconut_milk",
+     "lime_juice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_greek_yogurt",
+  "for": "greek_yogurt",
+  "options": [
+   {
+    "text": "Hang plain curd in a muslin cloth for 2-3 hours to drain the whey.",
+    "uses": [
+     "curd"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_ghee",
+  "for": "ghee",
+  "options": [
+   {
+    "text": "Unsalted butter: cook gently until it stops foaming for a nuttier taste.",
+    "uses": [
+     "unsalted_butter"
+    ]
+   },
+   {
+    "text": "Neutral oil works for tempering; flavour will be lighter.",
+    "uses": [
+     "vegetable_oil"
+    ]
+   },
+   {
+    "text": "Vegan: coconut oil, especially in South Indian dishes.",
+    "uses": [
+     "coconut_oil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_butter",
+  "for": "butter",
+  "options": [
+   {
+    "text": "Use 3/4 the amount of ghee.",
+    "uses": [
+     "ghee"
+    ]
+   },
+   {
+    "text": "For sautéing: olive or neutral oil.",
+    "uses": [
+     "olive_oil",
+     "vegetable_oil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_unsalted_butter",
+  "for": "unsalted_butter",
+  "options": [
+   {
+    "text": "Salted butter, then cut the recipe's salt by a pinch per 50 g.",
+    "uses": [
+     "butter"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_fresh_cream",
+  "for": "fresh_cream",
+  "options": [
+   {
+    "text": "Blend 2 tbsp cashews soaked in hot water with 3 tbsp milk per 1/4 cup cream.",
+    "uses": [
+     "cashews",
+     "milk"
+    ]
+   },
+   {
+    "text": "Thick coconut cream for a dairy-free curry.",
+    "uses": [
+     "coconut_cream"
+    ]
+   },
+   {
+    "text": "Whisk 1 tbsp melted butter into 3 tbsp milk (not for whipping).",
+    "uses": [
+     "butter",
+     "milk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_heavy_cream",
+  "for": "heavy_cream",
+  "options": [
+   {
+    "text": "Fresh cream works in cooking; for whipping it needs at least 30% fat.",
+    "uses": [
+     "fresh_cream"
+    ]
+   },
+   {
+    "text": "Blend 1 part melted butter with 3 parts milk for sauces.",
+    "uses": [
+     "butter",
+     "milk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_coconut_milk",
+  "for": "coconut_milk",
+  "options": [
+   {
+    "text": "Blend 1 cup grated coconut with 1 cup warm water and strain.",
+    "uses": [
+     "coconut",
+     "water"
+    ]
+   },
+   {
+    "text": "1 tbsp desiccated coconut blended with 1/2 cup hot water, strained.",
+    "uses": [
+     "desiccated_coconut",
+     "water"
+    ]
+   },
+   {
+    "text": "Not vegan-sensitive: milk with a little cream; flavour changes.",
+    "uses": [
+     "milk",
+     "fresh_cream"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_coconut_cream",
+  "for": "coconut_cream",
+  "options": [
+   {
+    "text": "Chill a can of coconut milk and scoop the thick layer from the top.",
+    "uses": [
+     "coconut_milk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_coconut",
+  "for": "coconut",
+  "options": [
+   {
+    "text": "Desiccated coconut soaked in warm water for 10 minutes.",
+    "uses": [
+     "desiccated_coconut",
+     "water"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_desiccated_coconut",
+  "for": "desiccated_coconut",
+  "options": [
+   {
+    "text": "Fresh grated coconut dried in a dry pan over low heat.",
+    "uses": [
+     "coconut"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_paneer",
+  "for": "paneer",
+  "options": [
+   {
+    "text": "Firm tofu, pressed for 20 minutes (vegan).",
+    "uses": [
+     "tofu"
+    ]
+   },
+   {
+    "text": "Make your own: boil 1 L milk, add 2 tbsp lemon juice, strain and press for 1 hour.",
+    "uses": [
+     "milk",
+     "lemon_juice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_chhena",
+  "for": "chhena",
+  "options": [
+   {
+    "text": "Fresh paneer crumbled and kneaded until smooth.",
+    "uses": [
+     "paneer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_khoya",
+  "for": "khoya",
+  "options": [
+   {
+    "text": "Cook 1 cup milk powder with 1/4 cup milk and 1 tbsp ghee until it forms a dough.",
+    "uses": [
+     "milk",
+     "ghee"
+    ]
+   },
+   {
+    "text": "Reduce condensed milk in a pan until thick (reduce added sugar).",
+    "uses": [
+     "condensed_milk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_condensed_milk",
+  "for": "condensed_milk",
+  "options": [
+   {
+    "text": "Simmer 2 cups milk with 1/2 cup sugar until reduced to about 3/4 cup.",
+    "uses": [
+     "milk",
+     "sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_evaporated_milk",
+  "for": "evaporated_milk",
+  "options": [
+   {
+    "text": "Simmer milk until reduced by about half.",
+    "uses": [
+     "milk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_feta",
+  "for": "feta",
+  "options": [
+   {
+    "text": "Crumbled paneer with a pinch of salt and a squeeze of lemon.",
+    "uses": [
+     "paneer",
+     "lemon_juice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_ricotta",
+  "for": "ricotta",
+  "options": [
+   {
+    "text": "Fresh crumbled paneer or chhena.",
+    "uses": [
+     "paneer",
+     "chhena"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_cream_cheese",
+  "for": "cream_cheese",
+  "options": [
+   {
+    "text": "Hung curd beaten smooth with a pinch of salt.",
+    "uses": [
+     "greek_yogurt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_mozzarella",
+  "for": "mozzarella",
+  "options": [
+   {
+    "text": "Processed cheese melts similarly; flavour is saltier.",
+    "uses": [
+     "processed_cheese"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_egg",
+  "for": "egg",
+  "options": [
+   {
+    "text": "For binding: 1 tbsp ground flaxseed or chickpea flour + 3 tbsp water per egg.",
+    "uses": [
+     "besan",
+     "water"
+    ]
+   },
+   {
+    "text": "For baking: 1/4 cup curd per egg.",
+    "uses": [
+     "curd"
+    ]
+   },
+   {
+    "text": "For sweet bakes: 1/4 cup mashed ripe banana per egg.",
+    "uses": [
+     "banana"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_egg_yolk",
+  "for": "egg_yolk",
+  "options": [
+   {
+    "text": "1 tbsp cornstarch + 1 tbsp fresh cream to thicken custards.",
+    "uses": [
+     "cornstarch",
+     "fresh_cream"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_mayonnaise",
+  "for": "mayonnaise",
+  "options": [
+   {
+    "text": "Thick hung curd with a pinch of salt, mustard and lemon.",
+    "uses": [
+     "greek_yogurt",
+     "lemon_juice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_milk",
+  "for": "milk",
+  "options": [
+   {
+    "text": "Dairy-free: thin coconut milk or soy milk.",
+    "uses": [
+     "coconut_milk"
+    ]
+   },
+   {
+    "text": "Water plus a spoon of cream.",
+    "uses": [
+     "water",
+     "fresh_cream"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_onion",
+  "for": "onion",
+  "options": [
+   {
+    "text": "Shallots, about 3 small per onion; sweeter.",
+    "uses": [
+     "shallot"
+    ]
+   },
+   {
+    "text": "Jain/Vrat: grated cabbage or raw papaya for bulk, a pinch of asafoetida for savour.",
+    "uses": [
+     "cabbage",
+     "asafoetida"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_red_onion",
+  "for": "red_onion",
+  "options": [
+   {
+    "text": "Regular onion soaked in cold water for 10 minutes for salads.",
+    "uses": [
+     "onion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_shallot",
+  "for": "shallot",
+  "options": [
+   {
+    "text": "Onion, about 1 small onion per 3 shallots.",
+    "uses": [
+     "onion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_spring_onion",
+  "for": "spring_onion",
+  "options": [
+   {
+    "text": "Chives for garnish.",
+    "uses": [
+     "chives"
+    ]
+   },
+   {
+    "text": "Finely sliced onion for cooking.",
+    "uses": [
+     "onion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_leek",
+  "for": "leek",
+  "options": [
+   {
+    "text": "Spring onions, white and pale green parts.",
+    "uses": [
+     "spring_onion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_garlic",
+  "for": "garlic",
+  "options": [
+   {
+    "text": "Jain/no-garlic: a pinch of asafoetida bloomed in hot oil.",
+    "uses": [
+     "asafoetida"
+    ]
+   },
+   {
+    "text": "1/8 tsp garlic powder per clove.",
+    "uses": []
+   }
+  ]
+ },
+ {
+  "id": "sub_ginger",
+  "for": "ginger",
+  "options": [
+   {
+    "text": "1/4 tsp dry ginger powder per inch of fresh ginger.",
+    "uses": [
+     "dry_ginger_powder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_ginger_garlic_paste",
+  "for": "ginger_garlic_paste",
+  "options": [
+   {
+    "text": "Grind equal parts ginger and garlic with a little water.",
+    "uses": [
+     "ginger",
+     "garlic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_dry_ginger_powder",
+  "for": "dry_ginger_powder",
+  "options": [
+   {
+    "text": "Finely grated fresh ginger, 1 tsp per 1/4 tsp powder.",
+    "uses": [
+     "ginger"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_galangal",
+  "for": "galangal",
+  "options": [
+   {
+    "text": "Fresh ginger plus a squeeze of lime.",
+    "uses": [
+     "ginger",
+     "lime_juice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_lemongrass",
+  "for": "lemongrass",
+  "options": [
+   {
+    "text": "Lime zest and a little lime juice.",
+    "uses": [
+     "lime",
+     "lime_juice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_kaffir_lime_leaves",
+  "for": "kaffir_lime_leaves",
+  "options": [
+   {
+    "text": "Lime zest, 1/2 tsp per 2 leaves.",
+    "uses": [
+     "lime"
+    ]
+   },
+   {
+    "text": "A bay leaf plus lime zest.",
+    "uses": [
+     "bay_leaf",
+     "lime"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_tomato",
+  "for": "tomato",
+  "options": [
+   {
+    "text": "Tomato paste, 1 tbsp per medium tomato plus a little water.",
+    "uses": [
+     "tomato_paste",
+     "water"
+    ]
+   },
+   {
+    "text": "Tangy base without tomato: curd or tamarind.",
+    "uses": [
+     "curd",
+     "tamarind_paste"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_tomato_paste",
+  "for": "tomato_paste",
+  "options": [
+   {
+    "text": "Cook 3 chopped tomatoes down until thick and dark.",
+    "uses": [
+     "tomato"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_cherry_tomato",
+  "for": "cherry_tomato",
+  "options": [
+   {
+    "text": "Regular tomatoes, cut into wedges.",
+    "uses": [
+     "tomato"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_tomato_ketchup",
+  "for": "tomato_ketchup",
+  "options": [
+   {
+    "text": "Tomato paste with a little sugar and vinegar.",
+    "uses": [
+     "tomato_paste",
+     "sugar",
+     "white_vinegar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_green_chili",
+  "for": "green_chili",
+  "options": [
+   {
+    "text": "1/4 tsp red chili powder per chili.",
+    "uses": [
+     "red_chili_powder"
+    ]
+   },
+   {
+    "text": "Jalapeño, milder and fleshier.",
+    "uses": [
+     "jalapeno"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_bird_eye_chili",
+  "for": "bird_eye_chili",
+  "options": [
+   {
+    "text": "Green chilies; use more for the same heat.",
+    "uses": [
+     "green_chili"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_jalapeno",
+  "for": "jalapeno",
+  "options": [
+   {
+    "text": "Green chilies with seeds removed.",
+    "uses": [
+     "green_chili"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_fresh_red_chili",
+  "for": "fresh_red_chili",
+  "options": [
+   {
+    "text": "Dried red chilies soaked in hot water.",
+    "uses": [
+     "dried_red_chili"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_dried_red_chili",
+  "for": "dried_red_chili",
+  "options": [
+   {
+    "text": "1/4 tsp chili flakes per chili.",
+    "uses": [
+     "chili_flakes"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_kashmiri_chili_powder",
+  "for": "kashmiri_chili_powder",
+  "options": [
+   {
+    "text": "3 parts paprika + 1 part red chili powder for colour without much heat.",
+    "uses": [
+     "paprika",
+     "red_chili_powder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_kashmiri_dried_chili",
+  "for": "kashmiri_dried_chili",
+  "options": [
+   {
+    "text": "Byadgi or any mild dried chili.",
+    "uses": [
+     "dried_red_chili"
+    ]
+   },
+   {
+    "text": "Paprika for colour.",
+    "uses": [
+     "paprika"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_red_chili_powder",
+  "for": "red_chili_powder",
+  "options": [
+   {
+    "text": "Chili flakes ground fine.",
+    "uses": [
+     "chili_flakes"
+    ]
+   },
+   {
+    "text": "Paprika for mild colour.",
+    "uses": [
+     "paprika"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_paprika",
+  "for": "paprika",
+  "options": [
+   {
+    "text": "Kashmiri chili powder.",
+    "uses": [
+     "kashmiri_chili_powder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_aleppo_pepper",
+  "for": "aleppo_pepper",
+  "options": [
+   {
+    "text": "Mix paprika and a pinch of chili flakes.",
+    "uses": [
+     "paprika",
+     "chili_flakes"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_gochugaru",
+  "for": "gochugaru",
+  "options": [
+   {
+    "text": "Kashmiri chili powder with a pinch of chili flakes.",
+    "uses": [
+     "kashmiri_chili_powder",
+     "chili_flakes"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_gochujang",
+  "for": "gochujang",
+  "options": [
+   {
+    "text": "Miso or doenjang mixed with chili powder and a little sugar.",
+    "uses": [
+     "miso",
+     "red_chili_powder",
+     "sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_sriracha",
+  "for": "sriracha",
+  "options": [
+   {
+    "text": "Chili garlic sauce or blended red chilies with garlic, vinegar and sugar.",
+    "uses": [
+     "fresh_red_chili",
+     "garlic",
+     "white_vinegar",
+     "sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_chili_oil",
+  "for": "chili_oil",
+  "options": [
+   {
+    "text": "Heat 1/2 cup oil, pour over 2 tbsp chili flakes and a crushed garlic clove.",
+    "uses": [
+     "vegetable_oil",
+     "chili_flakes",
+     "garlic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_garam_masala",
+  "for": "garam_masala",
+  "options": [
+   {
+    "text": "Grind 1 cinnamon stick, 6 cloves, 6 green cardamom, 1 tsp cumin seeds and 1 tsp black peppercorns.",
+    "uses": [
+     "cinnamon_stick",
+     "cloves",
+     "green_cardamom",
+     "cumin_seeds",
+     "black_peppercorns"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_cumin_powder",
+  "for": "cumin_powder",
+  "options": [
+   {
+    "text": "Dry-roast cumin seeds and grind.",
+    "uses": [
+     "cumin_seeds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_roasted_cumin_powder",
+  "for": "roasted_cumin_powder",
+  "options": [
+   {
+    "text": "Dry-roast cumin seeds until darker, then grind.",
+    "uses": [
+     "cumin_seeds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_coriander_powder",
+  "for": "coriander_powder",
+  "options": [
+   {
+    "text": "Grind coriander seeds.",
+    "uses": [
+     "coriander_seeds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_cardamom_powder",
+  "for": "cardamom_powder",
+  "options": [
+   {
+    "text": "Crush green cardamom seeds with a little sugar.",
+    "uses": [
+     "green_cardamom",
+     "sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_green_cardamom",
+  "for": "green_cardamom",
+  "options": [
+   {
+    "text": "1/4 tsp cardamom powder per 3 pods.",
+    "uses": [
+     "cardamom_powder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_cinnamon_powder",
+  "for": "cinnamon_powder",
+  "options": [
+   {
+    "text": "Grind cinnamon stick.",
+    "uses": [
+     "cinnamon_stick"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_cinnamon_stick",
+  "for": "cinnamon_stick",
+  "options": [
+   {
+    "text": "1/2 tsp cinnamon powder per stick, added later in cooking.",
+    "uses": [
+     "cinnamon_powder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_fennel_powder",
+  "for": "fennel_powder",
+  "options": [
+   {
+    "text": "Grind fennel seeds.",
+    "uses": [
+     "fennel_seeds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_black_pepper",
+  "for": "black_pepper",
+  "options": [
+   {
+    "text": "Crush black peppercorns.",
+    "uses": [
+     "black_peppercorns"
+    ]
+   },
+   {
+    "text": "White pepper, a little less.",
+    "uses": [
+     "white_pepper"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_white_pepper",
+  "for": "white_pepper",
+  "options": [
+   {
+    "text": "Black pepper; specks will show.",
+    "uses": [
+     "black_pepper"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_asafoetida",
+  "for": "asafoetida",
+  "options": [
+   {
+    "text": "Leave it out; add a little more garlic or onion if allowed.",
+    "uses": [
+     "garlic",
+     "onion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_amchur",
+  "for": "amchur",
+  "options": [
+   {
+    "text": "Lemon juice added at the end, 1 tsp per 1/2 tsp amchur.",
+    "uses": [
+     "lemon_juice"
+    ]
+   },
+   {
+    "text": "Tamarind paste, a little.",
+    "uses": [
+     "tamarind_paste"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_anardana",
+  "for": "anardana",
+  "options": [
+   {
+    "text": "Amchur, half the amount.",
+    "uses": [
+     "amchur"
+    ]
+   },
+   {
+    "text": "Pomegranate molasses, a few drops.",
+    "uses": [
+     "pomegranate_molasses"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_chaat_masala",
+  "for": "chaat_masala",
+  "options": [
+   {
+    "text": "Mix amchur, roasted cumin powder, black salt and a pinch of black pepper.",
+    "uses": [
+     "amchur",
+     "roasted_cumin_powder",
+     "black_salt",
+     "black_pepper"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_black_salt",
+  "for": "black_salt",
+  "options": [
+   {
+    "text": "Regular salt; the sulphury note will be missing.",
+    "uses": [
+     "salt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_rock_salt",
+  "for": "rock_salt",
+  "options": [
+   {
+    "text": "Regular salt (but not for vrat fasting).",
+    "uses": [
+     "salt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_kasuri_methi",
+  "for": "kasuri_methi",
+  "options": [
+   {
+    "text": "Fresh fenugreek leaves, a small handful.",
+    "uses": [
+     "fenugreek_leaves"
+    ]
+   },
+   {
+    "text": "A pinch of fenugreek seeds, roasted and crushed.",
+    "uses": [
+     "fenugreek_seeds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_fenugreek_leaves",
+  "for": "fenugreek_leaves",
+  "options": [
+   {
+    "text": "Kasuri methi, 1 tbsp per cup of fresh leaves.",
+    "uses": [
+     "kasuri_methi"
+    ]
+   },
+   {
+    "text": "Spinach with a pinch of fenugreek seeds.",
+    "uses": [
+     "spinach",
+     "fenugreek_seeds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_curry_leaves",
+  "for": "curry_leaves",
+  "options": [
+   {
+    "text": "No true substitute; leave out or add a bay leaf and lime zest.",
+    "uses": [
+     "bay_leaf",
+     "lime"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_coriander_leaves",
+  "for": "coriander_leaves",
+  "options": [
+   {
+    "text": "Parsley for colour.",
+    "uses": [
+     "parsley"
+    ]
+   },
+   {
+    "text": "Mint, less of it.",
+    "uses": [
+     "mint_leaves"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_parsley",
+  "for": "parsley",
+  "options": [
+   {
+    "text": "Coriander leaves.",
+    "uses": [
+     "coriander_leaves"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_mint_leaves",
+  "for": "mint_leaves",
+  "options": [
+   {
+    "text": "Dried mint, 1 tsp per 1/4 cup fresh.",
+    "uses": [
+     "dried_mint"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_dried_mint",
+  "for": "dried_mint",
+  "options": [
+   {
+    "text": "Fresh mint, 3x the amount.",
+    "uses": [
+     "mint_leaves"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_thai_basil",
+  "for": "thai_basil",
+  "options": [
+   {
+    "text": "Mint plus coriander leaves.",
+    "uses": [
+     "mint_leaves",
+     "coriander_leaves"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_dill",
+  "for": "dill",
+  "options": [
+   {
+    "text": "Fennel fronds or a pinch of fennel seeds.",
+    "uses": [
+     "fennel_seeds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_sumac",
+  "for": "sumac",
+  "options": [
+   {
+    "text": "Lemon zest with a pinch of salt.",
+    "uses": [
+     "lemon",
+     "salt"
+    ]
+   },
+   {
+    "text": "Amchur, a little.",
+    "uses": [
+     "amchur"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_zaatar",
+  "for": "zaatar",
+  "options": [
+   {
+    "text": "Mix dried mint, sesame seeds, sumac and salt.",
+    "uses": [
+     "dried_mint",
+     "sesame_seeds",
+     "sumac",
+     "salt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_baharat",
+  "for": "baharat",
+  "options": [
+   {
+    "text": "Mix black pepper, cumin, coriander, cinnamon, cloves and paprika.",
+    "uses": [
+     "black_pepper",
+     "cumin_powder",
+     "coriander_powder",
+     "cinnamon_powder",
+     "cloves",
+     "paprika"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_five_spice_powder",
+  "for": "five_spice_powder",
+  "options": [
+   {
+    "text": "Grind star anise, cloves, cinnamon, fennel seeds and Sichuan or black pepper.",
+    "uses": [
+     "star_anise",
+     "cloves",
+     "cinnamon_stick",
+     "fennel_seeds",
+     "black_peppercorns"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_sichuan_peppercorns",
+  "for": "sichuan_peppercorns",
+  "options": [
+   {
+    "text": "Black peppercorns plus lemon zest; no numbing.",
+    "uses": [
+     "black_peppercorns",
+     "lemon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_saffron",
+  "for": "saffron",
+  "options": [
+   {
+    "text": "A pinch of turmeric for colour (flavour differs).",
+    "uses": [
+     "turmeric_powder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_kewra_water",
+  "for": "kewra_water",
+  "options": [
+   {
+    "text": "Rose water, half the amount.",
+    "uses": [
+     "rose_water"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_rose_water",
+  "for": "rose_water",
+  "options": [
+   {
+    "text": "Kewra water, half the amount.",
+    "uses": [
+     "kewra_water"
+    ]
+   },
+   {
+    "text": "Cardamom powder for aroma.",
+    "uses": [
+     "cardamom_powder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_orange_blossom_water",
+  "for": "orange_blossom_water",
+  "options": [
+   {
+    "text": "Rose water, half the amount.",
+    "uses": [
+     "rose_water"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_vanilla_extract",
+  "for": "vanilla_extract",
+  "options": [
+   {
+    "text": "Cardamom powder, a pinch.",
+    "uses": [
+     "cardamom_powder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_lemon_juice",
+  "for": "lemon_juice",
+  "options": [
+   {
+    "text": "Lime juice.",
+    "uses": [
+     "lime_juice"
+    ]
+   },
+   {
+    "text": "White vinegar, half the amount.",
+    "uses": [
+     "white_vinegar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_lime_juice",
+  "for": "lime_juice",
+  "options": [
+   {
+    "text": "Lemon juice.",
+    "uses": [
+     "lemon_juice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_lemon",
+  "for": "lemon",
+  "options": [
+   {
+    "text": "Lime.",
+    "uses": [
+     "lime"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_lime",
+  "for": "lime",
+  "options": [
+   {
+    "text": "Lemon.",
+    "uses": [
+     "lemon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_tamarind_paste",
+  "for": "tamarind_paste",
+  "options": [
+   {
+    "text": "Soak a lime-sized ball of tamarind in 1/2 cup hot water, squeeze and strain.",
+    "uses": [
+     "tamarind",
+     "water"
+    ]
+   },
+   {
+    "text": "Lemon juice with a pinch of jaggery.",
+    "uses": [
+     "lemon_juice",
+     "jaggery"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_tamarind",
+  "for": "tamarind",
+  "options": [
+   {
+    "text": "Tamarind paste, 1 tbsp per lime-sized ball.",
+    "uses": [
+     "tamarind_paste"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_kokum",
+  "for": "kokum",
+  "options": [
+   {
+    "text": "Tamarind paste, a little.",
+    "uses": [
+     "tamarind_paste"
+    ]
+   },
+   {
+    "text": "Amchur.",
+    "uses": [
+     "amchur"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_kudampuli",
+  "for": "kudampuli",
+  "options": [
+   {
+    "text": "Tamarind paste.",
+    "uses": [
+     "tamarind_paste"
+    ]
+   },
+   {
+    "text": "Kokum.",
+    "uses": [
+     "kokum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_raw_mango",
+  "for": "raw_mango",
+  "options": [
+   {
+    "text": "Amchur plus a little tamarind for tang.",
+    "uses": [
+     "amchur",
+     "tamarind_paste"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_pomegranate_molasses",
+  "for": "pomegranate_molasses",
+  "options": [
+   {
+    "text": "Tamarind paste with a little honey.",
+    "uses": [
+     "tamarind_paste",
+     "honey"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_white_vinegar",
+  "for": "white_vinegar",
+  "options": [
+   {
+    "text": "Rice vinegar.",
+    "uses": [
+     "rice_vinegar"
+    ]
+   },
+   {
+    "text": "Lemon juice.",
+    "uses": [
+     "lemon_juice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_rice_vinegar",
+  "for": "rice_vinegar",
+  "options": [
+   {
+    "text": "White vinegar diluted with a little water and a pinch of sugar.",
+    "uses": [
+     "white_vinegar",
+     "water",
+     "sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_black_vinegar",
+  "for": "black_vinegar",
+  "options": [
+   {
+    "text": "Rice vinegar plus a few drops of soy sauce and a pinch of sugar.",
+    "uses": [
+     "rice_vinegar",
+     "soy_sauce",
+     "sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_mirin",
+  "for": "mirin",
+  "options": [
+   {
+    "text": "Rice vinegar with sugar, 1 tbsp + 1 tsp per tbsp mirin.",
+    "uses": [
+     "rice_vinegar",
+     "sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_sake",
+  "for": "sake",
+  "options": [
+   {
+    "text": "Shaoxing wine or water with a pinch of sugar.",
+    "uses": [
+     "shaoxing_wine",
+     "water",
+     "sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_shaoxing_wine",
+  "for": "shaoxing_wine",
+  "options": [
+   {
+    "text": "Leave it out and add a splash of stock with a pinch of sugar (alcohol-free).",
+    "uses": [
+     "chicken_stock",
+     "sugar"
+    ]
+   },
+   {
+    "text": "Sake.",
+    "uses": [
+     "sake"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_soy_sauce",
+  "for": "soy_sauce",
+  "options": [
+   {
+    "text": "Gluten-free: tamari.",
+    "uses": []
+   },
+   {
+    "text": "Salt with a little dark soy for colour.",
+    "uses": [
+     "salt",
+     "dark_soy_sauce"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_dark_soy_sauce",
+  "for": "dark_soy_sauce",
+  "options": [
+   {
+    "text": "Soy sauce with a little brown sugar.",
+    "uses": [
+     "soy_sauce",
+     "brown_sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_fish_sauce",
+  "for": "fish_sauce",
+  "options": [
+   {
+    "text": "Vegetarian: soy sauce with a pinch of salt.",
+    "uses": [
+     "soy_sauce",
+     "salt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_oyster_sauce",
+  "for": "oyster_sauce",
+  "options": [
+   {
+    "text": "Vegetarian: hoisin or soy sauce with a little sugar.",
+    "uses": [
+     "hoisin_sauce",
+     "soy_sauce",
+     "sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_hoisin_sauce",
+  "for": "hoisin_sauce",
+  "options": [
+   {
+    "text": "Soy sauce, honey, garlic and a little peanut butter.",
+    "uses": [
+     "soy_sauce",
+     "honey",
+     "garlic",
+     "peanut_butter"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_doubanjiang",
+  "for": "doubanjiang",
+  "options": [
+   {
+    "text": "Miso with chili flakes.",
+    "uses": [
+     "miso",
+     "chili_flakes"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_doenjang",
+  "for": "doenjang",
+  "options": [
+   {
+    "text": "Miso.",
+    "uses": [
+     "miso"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_miso",
+  "for": "miso",
+  "options": [
+   {
+    "text": "Doenjang.",
+    "uses": [
+     "doenjang"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_shrimp_paste",
+  "for": "shrimp_paste",
+  "options": [
+   {
+    "text": "Fish sauce, a little.",
+    "uses": [
+     "fish_sauce"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_dashi",
+  "for": "dashi",
+  "options": [
+   {
+    "text": "Steep kombu and bonito flakes in hot water 10 minutes.",
+    "uses": [
+     "kombu",
+     "bonito_flakes",
+     "water"
+    ]
+   },
+   {
+    "text": "Vegetarian: kombu and dried shiitake soaked in water.",
+    "uses": [
+     "kombu",
+     "dried_shiitake",
+     "water"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_chicken_stock",
+  "for": "chicken_stock",
+  "options": [
+   {
+    "text": "Vegetable stock.",
+    "uses": [
+     "vegetable_stock"
+    ]
+   },
+   {
+    "text": "Water with a pinch of salt and sautéed onion.",
+    "uses": [
+     "water",
+     "onion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_vegetable_stock",
+  "for": "vegetable_stock",
+  "options": [
+   {
+    "text": "Simmer onion, carrot, celery and a bay leaf in water for 30 minutes.",
+    "uses": [
+     "onion",
+     "carrot",
+     "celery",
+     "bay_leaf",
+     "water"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_sesame_oil",
+  "for": "sesame_oil",
+  "options": [
+   {
+    "text": "Neutral oil with a little toasted sesame paste.",
+    "uses": [
+     "vegetable_oil",
+     "tahini"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_toasted_sesame_oil",
+  "for": "toasted_sesame_oil",
+  "options": [
+   {
+    "text": "Toast sesame seeds and grind into neutral oil.",
+    "uses": [
+     "sesame_seeds",
+     "vegetable_oil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_mustard_oil",
+  "for": "mustard_oil",
+  "options": [
+   {
+    "text": "Neutral oil with a pinch of mustard powder.",
+    "uses": [
+     "vegetable_oil",
+     "mustard_powder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_coconut_oil",
+  "for": "coconut_oil",
+  "options": [
+   {
+    "text": "Neutral oil; South Indian dishes lose some aroma.",
+    "uses": [
+     "vegetable_oil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_olive_oil",
+  "for": "olive_oil",
+  "options": [
+   {
+    "text": "Neutral oil.",
+    "uses": [
+     "vegetable_oil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_groundnut_oil",
+  "for": "groundnut_oil",
+  "options": [
+   {
+    "text": "Neutral oil.",
+    "uses": [
+     "vegetable_oil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_tahini",
+  "for": "tahini",
+  "options": [
+   {
+    "text": "Grind toasted sesame seeds with a little oil.",
+    "uses": [
+     "sesame_seeds",
+     "vegetable_oil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_peanut_butter",
+  "for": "peanut_butter",
+  "options": [
+   {
+    "text": "Grind roasted peanuts with a pinch of salt.",
+    "uses": [
+     "peanuts",
+     "salt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_jaggery",
+  "for": "jaggery",
+  "options": [
+   {
+    "text": "Brown sugar.",
+    "uses": [
+     "brown_sugar"
+    ]
+   },
+   {
+    "text": "Palm sugar.",
+    "uses": [
+     "palm_sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_palm_sugar",
+  "for": "palm_sugar",
+  "options": [
+   {
+    "text": "Jaggery.",
+    "uses": [
+     "jaggery"
+    ]
+   },
+   {
+    "text": "Brown sugar.",
+    "uses": [
+     "brown_sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_brown_sugar",
+  "for": "brown_sugar",
+  "options": [
+   {
+    "text": "Sugar with a little jaggery.",
+    "uses": [
+     "sugar",
+     "jaggery"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_powdered_sugar",
+  "for": "powdered_sugar",
+  "options": [
+   {
+    "text": "Grind sugar with 1 tsp cornstarch per cup.",
+    "uses": [
+     "sugar",
+     "cornstarch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_honey",
+  "for": "honey",
+  "options": [
+   {
+    "text": "Jaggery syrup: melt jaggery with a little water.",
+    "uses": [
+     "jaggery",
+     "water"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_maida",
+  "for": "maida",
+  "options": [
+   {
+    "text": "Atta, but texture will be denser.",
+    "uses": [
+     "atta"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_atta",
+  "for": "atta",
+  "options": [
+   {
+    "text": "Half maida, half atta.",
+    "uses": [
+     "maida"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_besan",
+  "for": "besan",
+  "options": [
+   {
+    "text": "Grind roasted chana dal finely.",
+    "uses": [
+     "roasted_chana_dal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_rice_flour",
+  "for": "rice_flour",
+  "options": [
+   {
+    "text": "Grind soaked and dried rice finely.",
+    "uses": [
+     "rice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_semolina",
+  "for": "semolina",
+  "options": [
+   {
+    "text": "Broken wheat, ground slightly.",
+    "uses": [
+     "broken_wheat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_cornstarch",
+  "for": "cornstarch",
+  "options": [
+   {
+    "text": "Rice flour or tapioca starch.",
+    "uses": [
+     "rice_flour",
+     "tapioca_starch"
+    ]
+   },
+   {
+    "text": "Maida, twice the amount.",
+    "uses": [
+     "maida"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_tapioca_starch",
+  "for": "tapioca_starch",
+  "options": [
+   {
+    "text": "Cornstarch.",
+    "uses": [
+     "cornstarch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_baking_soda",
+  "for": "baking_soda",
+  "options": [
+   {
+    "text": "Baking powder, three times the amount.",
+    "uses": [
+     "baking_powder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_baking_powder",
+  "for": "baking_powder",
+  "options": [
+   {
+    "text": "1/4 tsp baking soda + 1/2 tsp lemon juice per 1 tsp.",
+    "uses": [
+     "baking_soda",
+     "lemon_juice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_dry_yeast",
+  "for": "dry_yeast",
+  "options": [
+   {
+    "text": "For flatbreads: curd plus a pinch of baking soda.",
+    "uses": [
+     "curd",
+     "baking_soda"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_breadcrumbs",
+  "for": "breadcrumbs",
+  "options": [
+   {
+    "text": "Toast white bread and crumble it.",
+    "uses": [
+     "white_bread"
+    ]
+   },
+   {
+    "text": "Semolina for crust.",
+    "uses": [
+     "semolina"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_basmati_rice",
+  "for": "basmati_rice",
+  "options": [
+   {
+    "text": "Any long-grain rice.",
+    "uses": [
+     "rice"
+    ]
+   },
+   {
+    "text": "Jasmine rice, softer.",
+    "uses": [
+     "jasmine_rice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_jasmine_rice",
+  "for": "jasmine_rice",
+  "options": [
+   {
+    "text": "Basmati rice.",
+    "uses": [
+     "basmati_rice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_sushi_rice",
+  "for": "sushi_rice",
+  "options": [
+   {
+    "text": "Short-grain aromatic rice.",
+    "uses": [
+     "short_grain_aromatic_rice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_sona_masoori_rice",
+  "for": "sona_masoori_rice",
+  "options": [
+   {
+    "text": "Any medium-grain rice.",
+    "uses": [
+     "rice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_idli_rice",
+  "for": "idli_rice",
+  "options": [
+   {
+    "text": "Any parboiled rice.",
+    "uses": [
+     "rice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_rice_noodles",
+  "for": "rice_noodles",
+  "options": [
+   {
+    "text": "Rice vermicelli.",
+    "uses": [
+     "rice_vermicelli"
+    ]
+   },
+   {
+    "text": "Glass noodles.",
+    "uses": [
+     "glass_noodles"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_hakka_noodles",
+  "for": "hakka_noodles",
+  "options": [
+   {
+    "text": "Egg noodles.",
+    "uses": [
+     "egg_noodles"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_egg_noodles",
+  "for": "egg_noodles",
+  "options": [
+   {
+    "text": "Hakka noodles (egg-free).",
+    "uses": [
+     "hakka_noodles"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_toor_dal",
+  "for": "toor_dal",
+  "options": [
+   {
+    "text": "Masoor dal, cooks faster.",
+    "uses": [
+     "masoor_dal"
+    ]
+   },
+   {
+    "text": "Moong dal.",
+    "uses": [
+     "moong_dal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_masoor_dal",
+  "for": "masoor_dal",
+  "options": [
+   {
+    "text": "Toor dal, cooks longer.",
+    "uses": [
+     "toor_dal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_chana_dal",
+  "for": "chana_dal",
+  "options": [
+   {
+    "text": "Yellow split peas.",
+    "uses": [
+     "yellow_split_peas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_chickpeas",
+  "for": "chickpeas",
+  "options": [
+   {
+    "text": "Canned chickpeas, drained.",
+    "uses": [
+     "canned_chickpeas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_canned_chickpeas",
+  "for": "canned_chickpeas",
+  "options": [
+   {
+    "text": "Soak dried chickpeas overnight and pressure cook.",
+    "uses": [
+     "chickpeas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_rajma",
+  "for": "rajma",
+  "options": [
+   {
+    "text": "Black-eyed peas.",
+    "uses": [
+     "black_eyed_peas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_pav",
+  "for": "pav",
+  "options": [
+   {
+    "text": "Burger buns.",
+    "uses": [
+     "burger_buns"
+    ]
+   },
+   {
+    "text": "White bread.",
+    "uses": [
+     "white_bread"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_burger_buns",
+  "for": "burger_buns",
+  "options": [
+   {
+    "text": "Soft pav buns.",
+    "uses": [
+     "pav"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_pita_bread",
+  "for": "pita_bread",
+  "options": [
+   {
+    "text": "Soft rotis.",
+    "uses": [
+     "atta"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_chicken_thigh",
+  "for": "chicken_thigh",
+  "options": [
+   {
+    "text": "Chicken breast; cook a little less.",
+    "uses": [
+     "chicken_breast"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_chicken_breast",
+  "for": "chicken_breast",
+  "options": [
+   {
+    "text": "Chicken thigh; juicier.",
+    "uses": [
+     "chicken_thigh"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_mutton",
+  "for": "mutton",
+  "options": [
+   {
+    "text": "Lamb.",
+    "uses": [
+     "lamb"
+    ]
+   },
+   {
+    "text": "Vegetarian: jackfruit or mushrooms.",
+    "uses": [
+     "mushroom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_lamb",
+  "for": "lamb",
+  "options": [
+   {
+    "text": "Mutton, cook longer.",
+    "uses": [
+     "mutton"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_mutton_mince",
+  "for": "mutton_mince",
+  "options": [
+   {
+    "text": "Lamb mince.",
+    "uses": [
+     "lamb_mince"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_lamb_mince",
+  "for": "lamb_mince",
+  "options": [
+   {
+    "text": "Mutton mince.",
+    "uses": [
+     "mutton_mince"
+    ]
+   },
+   {
+    "text": "Chicken mince.",
+    "uses": [
+     "chicken_mince"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_beef_mince",
+  "for": "beef_mince",
+  "options": [
+   {
+    "text": "Lamb mince.",
+    "uses": [
+     "lamb_mince"
+    ]
+   },
+   {
+    "text": "Chicken mince.",
+    "uses": [
+     "chicken_mince"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_pork_mince",
+  "for": "pork_mince",
+  "options": [
+   {
+    "text": "Chicken mince with a little oil.",
+    "uses": [
+     "chicken_mince",
+     "vegetable_oil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_pork_belly",
+  "for": "pork_belly",
+  "options": [
+   {
+    "text": "Chicken thigh with skin.",
+    "uses": [
+     "chicken_thigh"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_prawns",
+  "for": "prawns",
+  "options": [
+   {
+    "text": "Firm white fish cut into cubes.",
+    "uses": [
+     "cod"
+    ]
+   },
+   {
+    "text": "Vegetarian: paneer or tofu.",
+    "uses": [
+     "paneer",
+     "tofu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_surmai",
+  "for": "surmai",
+  "options": [
+   {
+    "text": "Any firm fish such as mackerel or cod.",
+    "uses": [
+     "mackerel",
+     "cod"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_rohu",
+  "for": "rohu",
+  "options": [
+   {
+    "text": "Catfish or any freshwater fish.",
+    "uses": [
+     "catfish"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_pomfret",
+  "for": "pomfret",
+  "options": [
+   {
+    "text": "Snapper.",
+    "uses": [
+     "snapper"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_hilsa",
+  "for": "hilsa",
+  "options": [
+   {
+    "text": "Mackerel.",
+    "uses": [
+     "mackerel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_tofu",
+  "for": "tofu",
+  "options": [
+   {
+    "text": "Paneer.",
+    "uses": [
+     "paneer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_silken_tofu",
+  "for": "silken_tofu",
+  "options": [
+   {
+    "text": "Regular tofu, blended.",
+    "uses": [
+     "tofu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_eggplant",
+  "for": "eggplant",
+  "options": [
+   {
+    "text": "Zucchini.",
+    "uses": [
+     "zucchini"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_bottle_gourd",
+  "for": "bottle_gourd",
+  "options": [
+   {
+    "text": "Zucchini.",
+    "uses": [
+     "zucchini"
+    ]
+   },
+   {
+    "text": "Ash gourd.",
+    "uses": [
+     "ash_gourd"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_raw_papaya",
+  "for": "raw_papaya",
+  "options": [
+   {
+    "text": "Cabbage or bottle gourd.",
+    "uses": [
+     "cabbage",
+     "bottle_gourd"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_raw_banana",
+  "for": "raw_banana",
+  "options": [
+   {
+    "text": "Potato.",
+    "uses": [
+     "potato"
+    ]
+   },
+   {
+    "text": "Plantain.",
+    "uses": [
+     "plantain"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_plantain",
+  "for": "plantain",
+  "options": [
+   {
+    "text": "Raw banana.",
+    "uses": [
+     "raw_banana"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_sweet_potato",
+  "for": "sweet_potato",
+  "options": [
+   {
+    "text": "Pumpkin.",
+    "uses": [
+     "pumpkin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_spinach",
+  "for": "spinach",
+  "options": [
+   {
+    "text": "Amaranth leaves.",
+    "uses": [
+     "amaranth_leaves"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_gai_lan",
+  "for": "gai_lan",
+  "options": [
+   {
+    "text": "Broccoli stems or bok choy.",
+    "uses": []
+   }
+  ]
+ },
+ {
+  "id": "sub_napa_cabbage",
+  "for": "napa_cabbage",
+  "options": [
+   {
+    "text": "Regular cabbage.",
+    "uses": [
+     "cabbage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_shiitake",
+  "for": "shiitake",
+  "options": [
+   {
+    "text": "Mushrooms.",
+    "uses": [
+     "mushroom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_dried_shiitake",
+  "for": "dried_shiitake",
+  "options": [
+   {
+    "text": "Fresh shiitake.",
+    "uses": [
+     "shiitake"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_bean_sprouts",
+  "for": "bean_sprouts",
+  "options": [
+   {
+    "text": "Sprouted green moong.",
+    "uses": [
+     "green_moong"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_kimchi",
+  "for": "kimchi",
+  "options": [
+   {
+    "text": "Quick pickle: napa cabbage, gochugaru, garlic, salt and vinegar.",
+    "uses": [
+     "napa_cabbage",
+     "gochugaru",
+     "garlic",
+     "salt",
+     "white_vinegar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_bulgur",
+  "for": "bulgur",
+  "options": [
+   {
+    "text": "Broken wheat.",
+    "uses": [
+     "broken_wheat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_broken_wheat",
+  "for": "broken_wheat",
+  "options": [
+   {
+    "text": "Bulgur.",
+    "uses": [
+     "bulgur"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_phyllo_dough",
+  "for": "phyllo_dough",
+  "options": [
+   {
+    "text": "Very thin rolled maida dough.",
+    "uses": [
+     "maida"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_cashews",
+  "for": "cashews",
+  "options": [
+   {
+    "text": "Almonds, soaked and peeled.",
+    "uses": [
+     "almonds"
+    ]
+   },
+   {
+    "text": "Melon seeds.",
+    "uses": [
+     "melon_seeds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_almonds",
+  "for": "almonds",
+  "options": [
+   {
+    "text": "Cashews.",
+    "uses": [
+     "cashews"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_pistachios",
+  "for": "pistachios",
+  "options": [
+   {
+    "text": "Almonds.",
+    "uses": [
+     "almonds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_pine_nuts",
+  "for": "pine_nuts",
+  "options": [
+   {
+    "text": "Chironji or sunflower seeds.",
+    "uses": [
+     "chironji"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_chironji",
+  "for": "chironji",
+  "options": [
+   {
+    "text": "Chopped almonds.",
+    "uses": [
+     "almonds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_poppy_seeds",
+  "for": "poppy_seeds",
+  "options": [
+   {
+    "text": "Melon seeds or cashew paste.",
+    "uses": [
+     "melon_seeds",
+     "cashews"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_melon_seeds",
+  "for": "melon_seeds",
+  "options": [
+   {
+    "text": "Cashews.",
+    "uses": [
+     "cashews"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_walnuts",
+  "for": "walnuts",
+  "options": [
+   {
+    "text": "Pecans or almonds.",
+    "uses": [
+     "almonds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_raisins",
+  "for": "raisins",
+  "options": [
+   {
+    "text": "Chopped dates.",
+    "uses": [
+     "dates"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_dates",
+  "for": "dates",
+  "options": [
+   {
+    "text": "Raisins.",
+    "uses": [
+     "raisins"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_sabudana",
+  "for": "sabudana",
+  "options": [
+   {
+    "text": "No close substitute for vrat; tapioca pearls are the same thing.",
+    "uses": []
+   }
+  ]
+ },
+ {
+  "id": "sub_biryani_masala",
+  "for": "biryani_masala",
+  "options": [
+   {
+    "text": "Garam masala with extra mace and nutmeg.",
+    "uses": [
+     "garam_masala",
+     "mace",
+     "nutmeg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_sambar_powder",
+  "for": "sambar_powder",
+  "options": [
+   {
+    "text": "Roast and grind coriander seeds, chana dal, dried red chili, fenugreek seeds and curry leaves.",
+    "uses": [
+     "coriander_seeds",
+     "chana_dal",
+     "dried_red_chili",
+     "fenugreek_seeds",
+     "curry_leaves"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_rasam_powder",
+  "for": "rasam_powder",
+  "options": [
+   {
+    "text": "Roast and grind coriander seeds, cumin seeds, black peppercorns and dried red chili.",
+    "uses": [
+     "coriander_seeds",
+     "cumin_seeds",
+     "black_peppercorns",
+     "dried_red_chili"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_pav_bhaji_masala",
+  "for": "pav_bhaji_masala",
+  "options": [
+   {
+    "text": "Garam masala with amchur and kashmiri chili powder.",
+    "uses": [
+     "garam_masala",
+     "amchur",
+     "kashmiri_chili_powder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_chole_masala",
+  "for": "chole_masala",
+  "options": [
+   {
+    "text": "Garam masala with amchur and anardana.",
+    "uses": [
+     "garam_masala",
+     "amchur",
+     "anardana"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_curry_powder",
+  "for": "curry_powder",
+  "options": [
+   {
+    "text": "Mix turmeric, coriander, cumin and red chili powders.",
+    "uses": [
+     "turmeric_powder",
+     "coriander_powder",
+     "cumin_powder",
+     "red_chili_powder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_japanese_curry_roux",
+  "for": "japanese_curry_roux",
+  "options": [
+   {
+    "text": "Cook 2 tbsp butter with 2 tbsp maida and 1 tbsp curry powder.",
+    "uses": [
+     "butter",
+     "maida",
+     "curry_powder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_green_curry_paste",
+  "for": "green_curry_paste",
+  "options": [
+   {
+    "text": "Grind green chilies, lemongrass, garlic, shallot, coriander leaves and ginger.",
+    "uses": [
+     "green_chili",
+     "lemongrass",
+     "garlic",
+     "shallot",
+     "coriander_leaves",
+     "ginger"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_red_curry_paste",
+  "for": "red_curry_paste",
+  "options": [
+   {
+    "text": "Grind soaked dried red chilies, lemongrass, garlic, shallot and ginger.",
+    "uses": [
+     "dried_red_chili",
+     "lemongrass",
+     "garlic",
+     "shallot",
+     "ginger"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_panch_phoron",
+  "for": "panch_phoron",
+  "options": [
+   {
+    "text": "Mix equal parts cumin, fennel, mustard, nigella and fenugreek seeds.",
+    "uses": [
+     "cumin_seeds",
+     "fennel_seeds",
+     "mustard_seeds",
+     "nigella_seeds",
+     "fenugreek_seeds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_pandan_leaves",
+  "for": "pandan_leaves",
+  "options": [
+   {
+    "text": "A few drops of vanilla extract.",
+    "uses": [
+     "vanilla_extract"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_banana_leaf",
+  "for": "banana_leaf",
+  "options": [
+   {
+    "text": "Parchment paper or foil for wrapping.",
+    "uses": []
+   }
+  ]
+ },
+ {
+  "id": "sub_bamboo_shoot",
+  "for": "bamboo_shoot",
+  "options": [
+   {
+    "text": "Water chestnut for crunch.",
+    "uses": [
+     "water_chestnut"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_water_chestnut",
+  "for": "water_chestnut",
+  "options": [
+   {
+    "text": "Radish, diced.",
+    "uses": [
+     "radish"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_worcestershire_sauce",
+  "for": "worcestershire_sauce",
+  "options": [
+   {
+    "text": "Soy sauce, tamarind paste and a little sugar.",
+    "uses": [
+     "soy_sauce",
+     "tamarind_paste",
+     "sugar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_agar_agar",
+  "for": "agar_agar",
+  "options": [
+   {
+    "text": "Cornstarch for soft set puddings (not firm).",
+    "uses": [
+     "cornstarch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_sweet_bean_sauce",
+  "for": "sweet_bean_sauce",
+  "options": [
+   {
+    "text": "Hoisin sauce.",
+    "uses": [
+     "hoisin_sauce"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sub_mango_pickle",
+  "for": "mango_pickle",
+  "options": [
+   {
+    "text": "Lemon pickle or any spiced pickle.",
+    "uses": []
+   }
+  ]
+ }
+]

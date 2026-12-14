@@ -37,6 +37,41 @@
   "staple": false
  },
  {
+  "id": "jameed",
+  "name": "Jameed (dried salted yogurt)",
+  "aka": [
+   "jamid",
+   "jameed ball",
+   "liquid jameed (reconstituted)",
+   "kurut"
+  ],
+  "aisle": "international",
+  "tags": [
+   "dairy",
+   "fermented"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "nutrition": {
+   "kcal": 410,
+   "protein": 45,
+   "carbs": 12,
+   "fat": 20,
+   "fiber": 0,
+   "sugar": 4,
+   "sodium_mg": 2000
+  },
+  "gramsPer": {
+   "piece": 150
+  },
+  "price": {
+   "INR": 2500,
+   "USD": 25
+  },
+  "staple": false
+ },
+ {
   "id": "mahlab",
   "name": "Mahlab (ground cherry kernels)",
   "aka": [
@@ -101,6 +136,43 @@
   "price": {
    "INR": 600,
    "USD": 9
+  },
+  "staple": false
+ },
+ {
+  "id": "wheat_berries",
+  "name": "Whole wheat grain (harees wheat)",
+  "aka": [
+   "wheat berries",
+   "harees wheat",
+   "jareesh (coarse)",
+   "peeled wheat",
+   "buğday",
+   "sabut gehun"
+  ],
+  "aisle": "grains",
+  "tags": [
+   "grain",
+   "gluten"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "nutrition": {
+   "kcal": 340,
+   "protein": 13,
+   "carbs": 72,
+   "fat": 2.5,
+   "fiber": 12,
+   "sugar": 0.4,
+   "sodium_mg": 2
+  },
+  "gramsPer": {
+   "cup": 190
+  },
+  "price": {
+   "INR": 120,
+   "USD": 4
   },
   "staple": false
  }

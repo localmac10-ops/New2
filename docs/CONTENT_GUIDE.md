@@ -19,7 +19,7 @@ techniques are facts; wording must be yours. No brand names. No medical claims.
 | `content/cuisines.json` | list of cuisines |
 | `content/recipes/<cuisine-id>.json` | `{ "cuisine": "<id>", "recipes": [ ... ] }` |
 | `content/substitutions.json` | list of substitutions |
-| `content/collections.json` | list of collections |
+| `content/collections.json` | list of collections, generated: run `tools/content/make_collections.py` after adding recipes (lunar festival windows need a yearly shift) |
 | `content/badges.json` | list of badges |
 | `content/l10n/<lang>.json` | translations (partial OK, English fallback) |
 

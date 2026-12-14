@@ -1,0 +1,1790 @@
+{
+ "cuisine": "indonesian",
+ "recipes": [
+  {
+   "id": "nasi-goreng",
+   "title": "Nasi Goreng",
+   "country": "ID",
+   "cuisine": "indonesian",
+   "course": "main",
+   "description": "Smoky, sweet-savoury fried rice with shrimp paste and kecap manis, topped with a crisp fried egg.",
+   "story": "Nasi goreng is often called Indonesia's national dish. It began as a thrifty way to use up leftover rice at breakfast and is now sold everywhere from street carts to hotels.",
+   "servings": 2,
+   "prepMin": 10,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "quick",
+    "rice",
+    "leftover-friendly",
+    "breakfast"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "jasmine_rice",
+     "qty": 1,
+     "unit": "cup",
+     "note": "cooked a day ahead, about 3 cups cooked"
+    },
+    {
+     "id": "shallot",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "shrimp_paste",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "toasted",
+     "group": "Spice paste"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "chicken_thigh",
+     "qty": 1,
+     "unit": "piece",
+     "note": "boneless, diced",
+     "optional": true
+    },
+    {
+     "id": "kecap_manis",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "cucumber",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "fried_onions",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound or blend the shallots, garlic, chili and shrimp paste into a rough paste."
+    },
+    {
+     "text": "Heat 2 tablespoons of oil in a wok over medium heat and fry the paste for 2 minutes until fragrant and darker."
+    },
+    {
+     "text": "Add the chicken and stir-fry 3 minutes until cooked."
+    },
+    {
+     "text": "Turn the heat to high, add the rice and toss, breaking up clumps, for 2 minutes."
+    },
+    {
+     "text": "Add the kecap manis, soy sauce and salt and stir-fry 2-3 minutes more until the rice is evenly coloured and some grains crisp."
+    },
+    {
+     "text": "Fry the eggs in the remaining oil until the edges are lacy and brown and the yolks still runny."
+    },
+    {
+     "text": "Serve the rice topped with an egg and fried shallots, with cucumber and tomato on the side."
+    }
+   ],
+   "tips": [
+    "Use cold, day-old rice so the grains stay separate.",
+    "Toast the shrimp paste in a dry pan first to mellow its smell."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#8A4A20",
+     "#F5C842",
+     "#5E8C33"
+    ]
+   }
+  },
+  {
+   "id": "beef-rendang",
+   "title": "Beef Rendang",
+   "country": "ID",
+   "cuisine": "indonesian",
+   "course": "main",
+   "description": "Beef slow-cooked in spiced coconut milk until the liquid disappears and the meat is dark, tender and caramelised.",
+   "story": "Rendang comes from the Minangkabau people of West Sumatra, who cook it for ceremonies and festivals; the long cooking once helped preserve meat. It is a centrepiece of Eid (Lebaran) feasts across Indonesia and Malaysia.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 210,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "festive",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "eid",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 1000,
+     "unit": "g",
+     "note": "chuck or shin, cut into 5 cm chunks"
+    },
+    {
+     "id": "shallot",
+     "qty": 10,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 15,
+     "unit": "piece",
+     "note": "soaked",
+     "group": "Spice paste"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "ginger",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "galangal",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "fresh_turmeric",
+     "qty": 2,
+     "unit": "piece",
+     "note": "or 1 tsp turmeric powder",
+     "group": "Spice paste"
+    },
+    {
+     "id": "candlenuts",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 800,
+     "unit": "ml"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 3,
+     "unit": "piece",
+     "note": "bruised and knotted"
+    },
+    {
+     "id": "kaffir_lime_leaves",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "star_anise",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "desiccated_coconut",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "for kerisik"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the spice paste ingredients with a splash of water until very smooth."
+    },
+    {
+     "text": "Toast the desiccated coconut in a dry pan over low heat, stirring constantly, for 8-10 minutes until deep golden brown, then pound or grind until oily. This is kerisik."
+    },
+    {
+     "text": "Heat the oil in a heavy pot over medium heat and fry the spice paste for 5-7 minutes until fragrant and the oil starts to separate."
+    },
+    {
+     "text": "Add the beef, lemongrass, lime leaves, cinnamon and star anise and stir to coat. Pour in the coconut milk and bring to a boil."
+    },
+    {
+     "text": "Simmer uncovered over low heat for about 2 hours, stirring every 15 minutes, until the sauce has reduced greatly and the beef is tender.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Stir in the kerisik, tamarind, palm sugar and salt."
+    },
+    {
+     "text": "Keep cooking on low heat for 45-60 minutes, stirring often and scraping the bottom, until the sauce is dark brown, thick and oily and clings to the beef.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Rest for at least 30 minutes before serving with rice; it is even better the next day."
+    }
+   ],
+   "tips": [
+    "Stir often in the final stage; the thick sauce burns easily.",
+    "Kerisik gives rendang its nutty depth and dark colour."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#4A2412",
+     "#7A3E1A",
+     "#C98A3E"
+    ]
+   }
+  },
+  {
+   "id": "sate-ayam",
+   "title": "Sate Ayam with Peanut Sauce",
+   "country": "ID",
+   "cuisine": "indonesian",
+   "course": "snack",
+   "description": "Sweet soy-glazed chicken skewers charred over coals and drenched in rich peanut sauce.",
+   "story": "Satay is sold by street vendors all over Indonesia, often fanning the coals as they grill. Madura island off Java is especially known for its chicken satay with peanut sauce.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "grill",
+    "street-food",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 600,
+     "unit": "g",
+     "note": "boneless, cut into 2 cm pieces"
+    },
+    {
+     "id": "kecap_manis",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Marinade"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "peanuts",
+     "qty": 1,
+     "unit": "cup",
+     "note": "roasted, skinned",
+     "group": "Peanut sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Peanut sauce"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Peanut sauce"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Peanut sauce"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Peanut sauce"
+    },
+    {
+     "id": "kecap_manis",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Peanut sauce"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Peanut sauce"
+    },
+    {
+     "id": "water",
+     "qty": 250,
+     "unit": "ml",
+     "group": "Peanut sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Peanut sauce"
+    },
+    {
+     "id": "kecap_manis",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for basting"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced, to serve"
+    },
+    {
+     "id": "lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the chicken with the marinade ingredients and leave for 30 minutes. Soak bamboo skewers in water."
+    },
+    {
+     "text": "Grind the peanuts coarsely. Blend the garlic, shallots and chili to a paste and fry in a little oil for 2 minutes."
+    },
+    {
+     "text": "Add the peanuts, palm sugar, kecap manis and water and simmer, stirring, for 5-8 minutes until thick and creamy. Season with lime juice and salt.",
+     "timerSec": 420
+    },
+    {
+     "text": "Thread 4-5 pieces of chicken onto each skewer."
+    },
+    {
+     "text": "Grill over hot charcoal or under a hot grill for 8-10 minutes, turning and basting with kecap manis mixed with a little oil, until charred at the edges and cooked through."
+    },
+    {
+     "text": "Serve the satay smothered in peanut sauce with sliced shallots and lime."
+    }
+   ],
+   "tips": [
+    "Thin the peanut sauce with hot water if it thickens on standing."
+   ],
+   "art": {
+    "vessel": "skewer",
+    "colors": [
+     "#7A3A16",
+     "#C98A3E",
+     "#E8C890"
+    ]
+   }
+  },
+  {
+   "id": "gado-gado",
+   "title": "Gado-Gado",
+   "country": "ID",
+   "cuisine": "indonesian",
+   "course": "salad",
+   "description": "Blanched vegetables, tofu, tempeh, potato and egg under a generous spiced peanut dressing.",
+   "story": "Gado-gado, meaning 'mix-mix', is a Jakarta classic sold from street carts where the peanut sauce is ground to order in a stone mortar.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "salad",
+    "healthy",
+    "high-protein",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "boiled and sliced"
+    },
+    {
+     "id": "cabbage",
+     "qty": 2,
+     "unit": "cup",
+     "note": "shredded"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "french_beans",
+     "qty": 1,
+     "unit": "handful",
+     "note": "cut in lengths"
+    },
+    {
+     "id": "water_spinach",
+     "qty": 2,
+     "unit": "cup",
+     "note": "or spinach",
+     "optional": true
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "tofu",
+     "qty": 200,
+     "unit": "g",
+     "note": "firm, cubed and fried"
+    },
+    {
+     "id": "tempeh",
+     "qty": 150,
+     "unit": "g",
+     "note": "sliced and fried"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "hard-boiled, halved"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "peanuts",
+     "qty": 1,
+     "unit": "cup",
+     "note": "fried or roasted",
+     "group": "Peanut dressing"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Peanut dressing"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Peanut dressing"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Peanut dressing"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Peanut dressing"
+    },
+    {
+     "id": "kecap_manis",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Peanut dressing"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Peanut dressing"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Peanut dressing"
+    },
+    {
+     "id": "fried_onions",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blanch the beans for 3 minutes, then the cabbage, sprouts and water spinach for 1 minute each, and drain."
+    },
+    {
+     "text": "Fry the tofu cubes and tempeh slices in the oil over medium-high heat for 5-6 minutes until golden; drain."
+    },
+    {
+     "text": "Pound or blend the garlic and chilies, then add the peanuts and grind to a coarse paste."
+    },
+    {
+     "text": "Mix in the palm sugar, tamarind, kecap manis and salt, then stir in the warm water until the sauce is thick and pourable."
+    },
+    {
+     "text": "Arrange the vegetables, potato, cucumber, tofu, tempeh and egg on a platter."
+    },
+    {
+     "text": "Pour the peanut dressing over and scatter with fried shallots. Serve at room temperature."
+    }
+   ],
+   "tips": [
+    "Street vendors often add a little shrimp paste to the dressing; leave it out for a vegetarian version."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A3E",
+     "#4F8A2E",
+     "#F5C842"
+    ]
+   }
+  },
+  {
+   "id": "soto-ayam",
+   "title": "Soto Ayam",
+   "country": "ID",
+   "cuisine": "indonesian",
+   "course": "soup",
+   "description": "A golden, turmeric and lemongrass chicken broth with glass noodles, egg and crisp shallots.",
+   "story": "Soto is a family of Indonesian soups with countless regional versions; soto ayam, the clear yellow chicken soup, is eaten for breakfast or lunch across Java and beyond.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "soup",
+    "comfort",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1000,
+     "unit": "g",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "water",
+     "qty": 2500,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "shallot",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "candlenuts",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "ginger",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "fresh_turmeric",
+     "qty": 2,
+     "unit": "piece",
+     "note": "or 1½ tsp turmeric powder",
+     "group": "Spice paste"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Spice paste"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Spice paste"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 2,
+     "unit": "piece",
+     "note": "bruised"
+    },
+    {
+     "id": "kaffir_lime_leaves",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "galangal",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "glass_noodles",
+     "qty": 1,
+     "unit": "cup",
+     "note": "soaked",
+     "group": "To serve"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 2,
+     "unit": "cup",
+     "note": "blanched",
+     "group": "To serve"
+    },
+    {
+     "id": "cabbage",
+     "qty": 1,
+     "unit": "cup",
+     "note": "shredded",
+     "group": "To serve"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "hard-boiled, halved",
+     "group": "To serve"
+    },
+    {
+     "id": "fried_onions",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "To serve"
+    },
+    {
+     "id": "celery",
+     "qty": 1,
+     "unit": "piece",
+     "note": "leaves chopped",
+     "optional": true,
+     "group": "To serve"
+    },
+    {
+     "id": "lime",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the chicken in the water with the salt, bring to a boil and skim well."
+    },
+    {
+     "text": "Blend the spice paste ingredients, then fry in the oil with the lemongrass, lime leaves and galangal for 5 minutes until fragrant."
+    },
+    {
+     "text": "Add the fried paste to the pot."
+    },
+    {
+     "text": "Simmer gently for 45 minutes until the chicken is tender.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Lift out the chicken, shred the meat and discard the bones. Taste the broth for salt."
+    },
+    {
+     "text": "Place noodles, bean sprouts, cabbage, shredded chicken and egg in each bowl."
+    },
+    {
+     "text": "Ladle over the hot broth and top with fried shallots, celery leaves and a squeeze of lime."
+    }
+   ],
+   "tips": [
+    "Serve with sambal on the side so everyone can adjust the heat."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E8B630",
+     "#F4EEDF",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "mie-goreng",
+   "title": "Mie Goreng",
+   "country": "ID",
+   "cuisine": "indonesian",
+   "course": "main",
+   "description": "Wok-fried egg noodles in sweet soy with chicken, cabbage and greens.",
+   "story": "Mie goreng reflects the long influence of Chinese-Indonesian cooks; it is a fixture of night-market hawkers, sold alongside nasi goreng from the same carts.",
+   "servings": 2,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "noodles",
+    "quick",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "egg_noodles",
+     "qty": 3,
+     "unit": "cup",
+     "note": "yellow noodles, blanched"
+    },
+    {
+     "id": "chicken_breast",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "prawns",
+     "qty": 8,
+     "unit": "piece",
+     "note": "peeled",
+     "optional": true
+    },
+    {
+     "id": "shallot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "cabbage",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "shredded"
+    },
+    {
+     "id": "bok_choy",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "kecap_manis",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "oyster_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fried_onions",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a wok over high heat and fry the shallots, garlic and chili for 1 minute."
+    },
+    {
+     "text": "Add the chicken and prawns and stir-fry 3 minutes until cooked."
+    },
+    {
+     "text": "Push everything aside, crack in the eggs and scramble until just set."
+    },
+    {
+     "text": "Add the cabbage and bok choy and stir-fry 1 minute."
+    },
+    {
+     "text": "Add the noodles, kecap manis, soy sauce, oyster sauce and pepper and toss over high heat for 2-3 minutes until the noodles are evenly glazed and hot."
+    },
+    {
+     "text": "Serve topped with fried shallots and lime wedges."
+    }
+   ],
+   "tips": [
+    "Have everything prepped before you start; the cooking is very fast."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#8A4A1E",
+     "#E8C27A",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "tempe-orek",
+   "title": "Tempe Orek",
+   "country": "ID",
+   "cuisine": "indonesian",
+   "course": "side",
+   "description": "Crisp strips of tempeh caramelised in sweet soy with chili, galangal and shallots.",
+   "story": "Tempeh, a cake of soybeans fermented with mould, is a Javanese invention and an everyday protein in Indonesia. Tempe orek is a sweet, sticky stir-fry that keeps well and is popular in lunchboxes.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "high-protein",
+    "make-ahead",
+    "lunchbox",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "tempeh",
+     "qty": 300,
+     "unit": "g",
+     "note": "cut into thin matchsticks"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "shallot",
+     "qty": 5,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "galangal",
+     "qty": 1,
+     "unit": "piece",
+     "note": "bruised"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece",
+     "note": "or salam leaves"
+    },
+    {
+     "id": "kecap_manis",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a wok over medium-high heat and fry the tempeh for 6-8 minutes, stirring, until golden and crisp. Drain, leaving 1 tablespoon of oil."
+    },
+    {
+     "text": "Fry the shallots, garlic, chili, galangal and bay leaves for 2 minutes until fragrant."
+    },
+    {
+     "text": "Add the kecap manis, palm sugar, tamarind, salt and water and bubble for 1 minute until syrupy."
+    },
+    {
+     "text": "Return the tempeh and toss for 2-3 minutes over medium heat until the sauce caramelises and coats every piece."
+    },
+    {
+     "text": "Cool slightly before serving with rice; it keeps for several days."
+    }
+   ],
+   "tips": [
+    "Fry the tempeh until really crisp so it stays crunchy under the glaze."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6A3A16",
+     "#C98A3E",
+     "#C2361E"
+    ]
+   }
+  },
+  {
+   "id": "sayur-lodeh",
+   "title": "Sayur Lodeh",
+   "country": "ID",
+   "cuisine": "indonesian",
+   "course": "main",
+   "description": "Mixed vegetables, tofu and tempeh simmered in a gently spiced coconut broth.",
+   "story": "Sayur lodeh is a Javanese vegetable stew in coconut milk, eaten with rice or compressed rice cakes. It is an everyday home dish and also part of festive spreads with ketupat at Lebaran.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "curry",
+    "healthy",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "shallot",
+     "qty": 5,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "candlenuts",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Spice paste"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Spice paste"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "galangal",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 1,
+     "unit": "piece",
+     "note": "bruised"
+    },
+    {
+     "id": "kaffir_lime_leaves",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "chayote",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut into batons"
+    },
+    {
+     "id": "eggplant",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chunks"
+    },
+    {
+     "id": "yardlong_beans",
+     "qty": 8,
+     "unit": "piece",
+     "note": "cut into 4 cm lengths"
+    },
+    {
+     "id": "cabbage",
+     "qty": 2,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "tofu",
+     "qty": 200,
+     "unit": "g",
+     "note": "cubed and fried"
+    },
+    {
+     "id": "tempeh",
+     "qty": 150,
+     "unit": "g",
+     "note": "cubed and fried"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the spice paste ingredients until smooth."
+    },
+    {
+     "text": "Heat the oil in a pot over medium heat and fry the paste with the galangal, lemongrass and lime leaves for 4 minutes until fragrant."
+    },
+    {
+     "text": "Add the water and half the coconut milk and bring to a gentle boil."
+    },
+    {
+     "text": "Add the chayote and beans and simmer 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the eggplant, cabbage, tofu and tempeh and simmer 8 minutes until the vegetables are tender.",
+     "timerSec": 480
+    },
+    {
+     "text": "Stir in the remaining coconut milk, palm sugar and salt and heat through without boiling hard, so the coconut milk does not split."
+    },
+    {
+     "text": "Serve warm with rice."
+    }
+   ],
+   "tips": [
+    "Stir gently and keep the heat low once the coconut milk is in."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2D88A",
+     "#4F8A2E",
+     "#B06A2E"
+    ]
+   }
+  },
+  {
+   "id": "opor-ayam",
+   "title": "Opor Ayam",
+   "country": "ID",
+   "cuisine": "indonesian",
+   "course": "main",
+   "description": "Chicken gently braised in a pale, fragrant coconut sauce with lemongrass and coriander.",
+   "story": "Opor ayam is a Javanese dish essential to the Lebaran (Eid al-Fitr) table, served with ketupat rice cakes and spicy side dishes after the month of Ramadan fasting.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "curry",
+    "festive",
+    "comfort"
+   ],
+   "seasons": [
+    "eid",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1200,
+     "unit": "g",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "shallot",
+     "qty": 8,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "candlenuts",
+     "qty": 5,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "ginger",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "toasted",
+     "group": "Spice paste"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Spice paste"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Spice paste"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 2,
+     "unit": "piece",
+     "note": "bruised"
+    },
+    {
+     "id": "galangal",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "kaffir_lime_leaves",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece",
+     "note": "or salam leaves"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 800,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece",
+     "note": "hard-boiled, peeled",
+     "optional": true
+    },
+    {
+     "id": "fried_onions",
+     "qty": 3,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the spice paste ingredients until smooth."
+    },
+    {
+     "text": "Heat the oil in a wide pot over medium heat and fry the paste with lemongrass, galangal, lime and bay leaves for 5 minutes until fragrant and no longer raw-smelling."
+    },
+    {
+     "text": "Add the chicken and turn to coat for 3 minutes until it firms up."
+    },
+    {
+     "text": "Pour in the coconut milk and water, add the palm sugar and salt and bring slowly to a gentle simmer, stirring so the coconut milk does not curdle."
+    },
+    {
+     "text": "Simmer uncovered over low heat for 35-40 minutes, stirring occasionally, until the chicken is tender and the sauce is creamy.",
+     "timerSec": 2250
+    },
+    {
+     "text": "Add the boiled eggs for the last 10 minutes to soak up the sauce."
+    },
+    {
+     "text": "Sprinkle with fried shallots and serve with rice or ketupat."
+    }
+   ],
+   "tips": [
+    "Opor should stay pale and creamy; it contains no chili."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#F2E2B0",
+     "#C9A46A",
+     "#E07A2E"
+    ]
+   }
+  },
+  {
+   "id": "klepon",
+   "title": "Klepon",
+   "country": "ID",
+   "cuisine": "indonesian",
+   "course": "dessert",
+   "description": "Pandan-green glutinous rice balls that burst with molten palm sugar, rolled in fresh coconut.",
+   "story": "Klepon is a traditional Javanese jajan pasar, a market snack, made by vendors at dawn. The surprise of the syrupy palm sugar centre is part of its charm.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "steamed",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "glutinous_rice_flour",
+     "qty": 1.5,
+     "unit": "cup"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 8,
+     "unit": "piece",
+     "note": "or a few drops pandan extract"
+    },
+    {
+     "id": "water",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "finely chopped"
+    },
+    {
+     "id": "coconut",
+     "qty": 1,
+     "unit": "cup",
+     "note": "freshly grated"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "for the coconut",
+     "group": "Coating"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the pandan leaves with the water and strain through a cloth to get green juice."
+    },
+    {
+     "text": "Mix the rice flour and a pinch of salt, then add the pandan juice gradually, kneading into a soft, smooth dough that does not crack."
+    },
+    {
+     "text": "Steam the grated coconut with ¼ teaspoon salt for 5 minutes and cool.",
+     "timerSec": 300
+    },
+    {
+     "text": "Pinch off a walnut-size piece of dough, flatten it, put ½ teaspoon of palm sugar in the centre and roll into a sealed ball. Repeat."
+    },
+    {
+     "text": "Drop the balls into a pot of boiling water."
+    },
+    {
+     "text": "Cook until they float, then 1 minute more, about 4-5 minutes.",
+     "timerSec": 270
+    },
+    {
+     "text": "Lift out with a slotted spoon and roll immediately in the coconut. Serve at room temperature the same day."
+    }
+   ],
+   "tips": [
+    "Seal the balls well or the palm sugar will leak into the water.",
+    "Eat whole: the syrup bursts out when bitten."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#5FA845",
+     "#F4EEDF",
+     "#7A4A1E"
+    ]
+   }
+  },
+  {
+   "id": "sambal-terasi",
+   "title": "Sambal Terasi",
+   "country": "ID",
+   "cuisine": "indonesian",
+   "course": "condiment",
+   "description": "A fiery, pungent chili relish of toasted shrimp paste, tomato and lime.",
+   "story": "Sambal is a must at nearly every Indonesian meal, and every household has its own version. Sambal terasi, made with fermented shrimp paste, is one of the most common and is traditionally ground in a stone cobek.",
+   "servings": 8,
+   "prepMin": 10,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 3,
+   "tags": [
+    "condiment",
+    "quick",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "fresh_red_chili",
+     "qty": 8,
+     "unit": "piece",
+     "note": "roughly chopped"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "shallot",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "shrimp_paste",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "juiced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wrap the shrimp paste in foil and toast in a dry pan over medium heat for 2 minutes per side until fragrant and crumbly."
+    },
+    {
+     "text": "Fry the chilies, shallots, garlic and tomato in the oil over medium heat for 5 minutes until soft and lightly blistered."
+    },
+    {
+     "text": "Pound or pulse everything with the shrimp paste, palm sugar and salt to a coarse paste."
+    },
+    {
+     "text": "Return to the pan and fry 2 minutes more, stirring, until darker and glossy."
+    },
+    {
+     "text": "Stir in the lime juice and cool. Keeps a week refrigerated."
+    }
+   ],
+   "tips": [
+    "Open a window when toasting shrimp paste; the smell is strong but mellows when cooked."
+   ],
+   "art": {
+    "vessel": "jar",
+    "colors": [
+     "#C2241A",
+     "#8A2414",
+     "#E07A2E"
+    ]
+   }
+  },
+  {
+   "id": "perkedel-jagung",
+   "title": "Perkedel Jagung (Corn Fritters)",
+   "country": "ID",
+   "cuisine": "indonesian",
+   "course": "snack",
+   "description": "Crunchy, lacy fritters packed with sweet corn kernels, spring onion and celery.",
+   "story": "Perkedel jagung, also called bakwan jagung, is a favourite gorengan, fried snack, in Indonesia, sold warm from street carts and served as a side with soups.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "fried",
+    "street-food",
+    "budget",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "sweet_corn",
+     "qty": 2,
+     "unit": "cup",
+     "note": "kernels, fresh or frozen"
+    },
+    {
+     "id": "shallot",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Spice paste"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Spice paste"
+    },
+    {
+     "id": "maida",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "rice_flour",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "celery",
+     "qty": 1,
+     "unit": "piece",
+     "note": "leaves and stalk, chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 250,
+     "unit": "ml",
+     "note": "for shallow frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the shallots, garlic and coriander into a paste."
+    },
+    {
+     "text": "Pound or pulse half the corn lightly to break it up; leave the rest whole."
+    },
+    {
+     "text": "Mix all the corn with the paste, flours, egg, spring onion, celery, salt and pepper into a thick, chunky batter."
+    },
+    {
+     "text": "Heat the oil in a frying pan over medium heat. Drop heaped tablespoons of batter in and flatten slightly."
+    },
+    {
+     "text": "Fry for 2-3 minutes per side until deep golden and crisp at the lacy edges.",
+     "timerSec": 300
+    },
+    {
+     "text": "Drain on paper and serve warm, with sambal or sweet chili sauce."
+    }
+   ],
+   "tips": [
+    "Do not crowd the pan or the fritters will steam instead of crisp."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8B830",
+     "#C9862E",
+     "#5E8C33"
+    ]
+   }
+  }
+ ]
+}
