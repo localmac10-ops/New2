@@ -146,7 +146,7 @@
  {
   "id": "red_wine_vinegar",
   "name": "Red wine vinegar",
-  "aka": ["wine vinegar", "vinaigre de vin", "sherry vinegar"],
+  "aka": ["wine vinegar", "vinaigre de vin"],
   "aisle": "condiments",
   "tags": ["liquid"],
   "allergens": ["sulphite"],
