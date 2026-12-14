@@ -56,6 +56,7 @@
     <string name="filter_any">எதுவும்</string>
     <string name="minutes_short">%1$d நிமி</string>
     <string name="hours_minutes_short">%1$d மணி %2$d நிமி</string>
+    <string name="hours_short">%1$d மணி</string>
 
     <string name="diet_veg">சைவம்</string>
     <string name="diet_eggetarian">சைவம் + முட்டை</string>

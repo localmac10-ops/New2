@@ -56,6 +56,7 @@
     <string name="filter_any">ಯಾವುದಾದರೂ</string>
     <string name="minutes_short">%1$d ನಿಮಿಷ</string>
     <string name="hours_minutes_short">%1$d ಗಂ %2$d ನಿಮಿಷ</string>
+    <string name="hours_short">%1$d ಗಂ</string>
 
     <string name="diet_veg">ಸಸ್ಯಾಹಾರ</string>
     <string name="diet_eggetarian">ಸಸ್ಯಾಹಾರ + ಮೊಟ್ಟೆ</string>

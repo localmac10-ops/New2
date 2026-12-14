@@ -60,6 +60,7 @@
     <string name="filter_any">الكل</string>
     <string name="minutes_short">%1$d د</string>
     <string name="hours_minutes_short">%1$d س %2$d د</string>
+    <string name="hours_short">%1$d س</string>
 
     <string name="diet_veg">نباتي</string>
     <string name="diet_eggetarian">نباتي مع البيض</string>

@@ -56,6 +56,7 @@
     <string name="filter_any">કોઈ પણ</string>
     <string name="minutes_short">%1$d મિનિટ</string>
     <string name="hours_minutes_short">%1$d કલાક %2$d મિનિટ</string>
+    <string name="hours_short">%1$d કલાક</string>
 
     <string name="diet_veg">શાકાહારી</string>
     <string name="diet_eggetarian">ઈંડા-શાકાહારી</string>

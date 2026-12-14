@@ -56,6 +56,7 @@
     <string name="filter_any">ਕੋਈ ਵੀ</string>
     <string name="minutes_short">%1$d ਮਿੰਟ</string>
     <string name="hours_minutes_short">%1$d ਘੰਟੇ %2$d ਮਿੰਟ</string>
+    <string name="hours_short">%1$d ਘੰਟੇ</string>
 
     <string name="diet_veg">ਸ਼ਾਕਾਹਾਰੀ</string>
     <string name="diet_eggetarian">ਆਂਡਾ-ਸ਼ਾਕਾਹਾਰੀ</string>

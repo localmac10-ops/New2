@@ -56,6 +56,7 @@
     <string name="filter_any">ഏതും</string>
     <string name="minutes_short">%1$d മിനിറ്റ്</string>
     <string name="hours_minutes_short">%1$d മണിക്കൂർ %2$d മിനിറ്റ്</string>
+    <string name="hours_short">%1$d മണിക്കൂർ</string>
 
     <string name="diet_veg">വെജിറ്റേറിയൻ</string>
     <string name="diet_eggetarian">വെജ് + മുട്ട</string>

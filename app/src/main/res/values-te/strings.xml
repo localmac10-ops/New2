@@ -56,6 +56,7 @@
     <string name="filter_any">ఏదైనా</string>
     <string name="minutes_short">%1$d నిమి</string>
     <string name="hours_minutes_short">%1$d గం %2$d నిమి</string>
+    <string name="hours_short">%1$d గం</string>
 
     <string name="diet_veg">శాకాహారం</string>
     <string name="diet_eggetarian">శాకాహారం + గుడ్డు</string>

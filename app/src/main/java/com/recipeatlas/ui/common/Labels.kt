@@ -124,6 +124,7 @@ fun rememberAmountFormatter(): AmountFormatter {
 @Composable
 fun formatMinutes(min: Int): String =
     if (min < 60) stringResource(R.string.minutes_short, min)
+    else if (min % 60 == 0) stringResource(R.string.hours_short, min / 60)
     else stringResource(R.string.hours_minutes_short, min / 60, min % 60)
 
 fun formatCost(value: Double, currency: Currency): String {
