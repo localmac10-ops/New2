@@ -293,7 +293,7 @@ def validate_l10n(lang, data, where, ids, errs: Errors) -> None:
 # ---------------------------------------------------------------- loading
 
 def load_l10n(l10n_dir: Path, errs: Errors) -> dict:
-    """Read <lang>.json and/or <lang>/*.json; parts merge per section, an id translated twice is an error."""
+    """Read <lang>.json and/or <lang>/*.json; parts merge per id and field, a field translated twice is an error."""
     out: dict = {}
     for p in sorted(l10n_dir.glob("*.json")) + sorted(l10n_dir.glob("*/*.json")):
         lang = p.stem if p.parent == l10n_dir else p.parent.name
@@ -307,9 +307,11 @@ def load_l10n(l10n_dir: Path, errs: Errors) -> dict:
                 continue
             dst = merged.setdefault(sec, {})
             for k, v in block.items():
-                if k in dst:
-                    errs.add(f"{lang}/{p.name}", f"{sec}[{k}] already translated in another {lang} file")
-                dst[k] = v
+                cur = dst.setdefault(k, {})
+                for field, val in (v.items() if isinstance(v, dict) else []):
+                    if field in cur:
+                        errs.add(f"{lang}/{p.name}", f"{sec}[{k}].{field} already translated in another {lang} file")
+                    cur[field] = val
     return out
 
 

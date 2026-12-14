@@ -80,13 +80,14 @@ class L10nParts(unittest.TestCase):
             (root / "hi").mkdir()
             (root / "hi.json").write_text(json.dumps({"recipes": {"a": {"title": "A"}}}))
             (root / "hi" / "p1.json").write_text(json.dumps({"recipes": {"b": {"title": "B"}}, "ingredients": {"x": {"name": "X"}}}))
-            (root / "hi" / "p2.json").write_text(json.dumps({"recipes": {"b": {"title": "B2"}}}))
+            (root / "hi" / "p2.json").write_text(json.dumps({"recipes": {"b": {"title": "B2", "steps": ["s"]}}}))
             errs = build.Errors()
             out = build.load_l10n(root, errs)
         self.assertEqual(sorted(out["hi"]["recipes"]), ["a", "b"])
+        self.assertEqual(out["hi"]["recipes"]["b"]["steps"], ["s"])  # fields from different parts merge
         self.assertEqual(out["hi"]["ingredients"], {"x": {"name": "X"}})
         self.assertEqual(len(errs.items), 1)
-        self.assertIn("recipes[b] already translated", errs.items[0])
+        self.assertIn("recipes[b].title already translated", errs.items[0])
 
 
 class Publish(unittest.TestCase):
