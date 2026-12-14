@@ -442,6 +442,7 @@
    "aloo-tikki-chaat",
    "gobi-manchurian",
    "quzi",
+   "colcannon",
    "arancini",
    "agedashi-tofu",
    "musakhan",
@@ -459,8 +460,7 @@
    "aloo-gosht",
    "ash-reshteh",
    "caldo-verde",
-   "aloo-gobi",
-   "bajre-ki-raab"
+   "aloo-gobi"
   ],
   "window": {
    "from": "12-01",
@@ -594,6 +594,7 @@
    "anda-bhurji",
    "chilli-paneer",
    "mie-goreng",
+   "irish-soda-bread",
    "bruschetta-al-pomodoro",
    "chicken-teriyaki",
    "galayet-bandora",
@@ -612,8 +613,7 @@
    "akuri",
    "salad-shirazi",
    "acorda-alentejana",
-   "aloo-gobi",
-   "bajre-ki-raab"
+   "aloo-gobi"
   ]
  },
  {
@@ -641,6 +641,7 @@
    "khatti-dal",
    "matar-kulcha",
    "perkedel-jagung",
+   "boxty",
    "cacio-e-pepe",
    "miso-soup-tofu-wakame",
    "galayet-bandora",
@@ -659,8 +660,7 @@
    "bun-kebab",
    "acorda-alentejana",
    "aloo-gobi",
-   "bajre-ki-raab",
-   "suan-la-tu-dou-si"
+   "bajre-ki-raab"
   ]
  },
  {
@@ -732,6 +732,7 @@
    "dal-dhokli",
    "bagara-rice",
    "sayur-lodeh",
+   "dublin-coddle",
    "minestrone",
    "gyudon",
    "galayet-bandora",
@@ -753,8 +754,7 @@
    "shui-zhu-niu-rou",
    "bhuga-chawal",
    "espinacas-con-garbanzos",
-   "kukul-mas-curry",
-   "freekeh-bil-djaj"
+   "kukul-mas-curry"
   ]
  },
  {
@@ -824,6 +824,7 @@
    "fafda",
    "anda-bhurji",
    "nasi-goreng",
+   "boxty",
    "tamagoyaki",
    "noon-chai",
    "mandazi",
@@ -847,8 +848,7 @@
    "moo-ping",
    "chakchouka-tunisian",
    "cilbir",
-   "akki-rotti",
-   "lahoh"
+   "akki-rotti"
   ]
  },
  {
@@ -957,6 +957,7 @@
    "bombay-sandwich",
    "american-chop-suey",
    "perkedel-jagung",
+   "colcannon",
    "gnocchi-burro-e-salvia",
    "chicken-karaage",
    "mandazi",
@@ -983,8 +984,7 @@
    "turon",
    "croque-monsieur",
    "kasespatzle",
-   "khaman-dhokla",
-   "bread-pakora"
+   "khaman-dhokla"
   ]
  },
  {
@@ -1062,6 +1062,7 @@
    "dahi-bhalla",
    "beef-rendang",
    "dolma-iraqi",
+   "barmbrack",
    "cantucci",
    "nikujaga",
    "chok-wangun",
@@ -1077,8 +1078,7 @@
    "haleem-pakistani",
    "lagan-nu-custard",
    "fesenjan",
-   "arroz-doce",
-   "dal-makhani"
+   "arroz-doce"
   ]
  }
 ]

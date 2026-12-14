@@ -1,0 +1,396 @@
+[
+ {
+  "id": "graham_crackers",
+  "name": "Graham crackers",
+  "aka": [
+   "graham cracker crumbs",
+   "digestive biscuits (substitute)",
+   "wholemeal crackers"
+  ],
+  "aisle": "bakery",
+  "tags": [
+   "gluten",
+   "grain",
+   "honey"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "nutrition": {
+   "kcal": 430,
+   "protein": 6.7,
+   "carbs": 77,
+   "fat": 10,
+   "fiber": 3.4,
+   "sugar": 24,
+   "sodium_mg": 450
+  },
+  "gramsPer": {
+   "piece": 14,
+   "cup": 100
+  },
+  "price": {
+   "INR": 900,
+   "USD": 9
+  },
+  "staple": false
+ },
+ {
+  "id": "soda_crackers",
+  "name": "Soda crackers",
+  "aka": [
+   "saltines",
+   "saltine crackers",
+   "galletas de soda",
+   "oyster crackers"
+  ],
+  "aisle": "bakery",
+  "tags": [
+   "gluten",
+   "grain"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "nutrition": {
+   "kcal": 418,
+   "protein": 9.5,
+   "carbs": 74,
+   "fat": 8.6,
+   "fiber": 3,
+   "sugar": 1.3,
+   "sodium_mg": 950
+  },
+  "gramsPer": {
+   "piece": 3,
+   "cup": 60
+  },
+  "price": {
+   "INR": 600,
+   "USD": 7
+  },
+  "staple": false
+ },
+ {
+  "id": "beef_heart",
+  "name": "Beef heart",
+  "aka": [
+   "corazón de res",
+   "ox heart",
+   "anticucho meat"
+  ],
+  "aisle": "meat",
+  "tags": [
+   "meat",
+   "beef"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 112,
+   "protein": 17.7,
+   "carbs": 0.1,
+   "fat": 3.9,
+   "fiber": 0,
+   "sugar": 0,
+   "sodium_mg": 98
+  },
+  "gramsPer": {
+   "piece": 1200,
+   "cup": 150
+  },
+  "price": {
+   "INR": 500,
+   "USD": 9
+  },
+  "staple": false
+ },
+ {
+  "id": "aji_panca_paste",
+  "name": "Ají panca paste",
+  "aka": [
+   "ají panca",
+   "red Peruvian chili paste",
+   "pasta de ají panca"
+  ],
+  "aisle": "international",
+  "tags": [
+   "spice"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 80,
+   "protein": 2,
+   "carbs": 12,
+   "fat": 2.5,
+   "fiber": 5,
+   "sugar": 4,
+   "sodium_mg": 600
+  },
+  "gramsPer": {
+   "tbsp": 16,
+   "tsp": 5.3
+  },
+  "price": {
+   "INR": 1500,
+   "USD": 14
+  },
+  "staple": false
+ },
+ {
+  "id": "purple_corn",
+  "name": "Dried purple corn",
+  "aka": [
+   "maíz morado",
+   "purple maize",
+   "chicha corn"
+  ],
+  "aisle": "international",
+  "tags": [
+   "grain"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 360,
+   "protein": 9,
+   "carbs": 74,
+   "fat": 4,
+   "fiber": 7,
+   "sugar": 2,
+   "sodium_mg": 10
+  },
+  "gramsPer": {
+   "piece": 150,
+   "cup": 150
+  },
+  "price": {
+   "INR": 700,
+   "USD": 10
+  },
+  "staple": false
+ },
+ {
+  "id": "pasilla_chili",
+  "name": "Pasilla chiles (dried)",
+  "aka": [
+   "chile pasilla",
+   "chile negro",
+   "dried chilaca"
+  ],
+  "aisle": "spices",
+  "tags": [
+   "spice",
+   "whole"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 290,
+   "protein": 12,
+   "carbs": 52,
+   "fat": 8,
+   "fiber": 22,
+   "sugar": 6,
+   "sodium_mg": 50
+  },
+  "gramsPer": {
+   "piece": 7
+  },
+  "price": {
+   "INR": 2200,
+   "USD": 32
+  },
+  "staple": false
+ },
+ {
+  "id": "mulato_chili",
+  "name": "Mulato chiles (dried)",
+  "aka": [
+   "chile mulato",
+   "dark dried poblano"
+  ],
+  "aisle": "spices",
+  "tags": [
+   "spice",
+   "whole"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 285,
+   "protein": 12,
+   "carbs": 51,
+   "fat": 8.2,
+   "fiber": 21,
+   "sugar": 6,
+   "sodium_mg": 45
+  },
+  "gramsPer": {
+   "piece": 10
+  },
+  "price": {
+   "INR": 2400,
+   "USD": 34
+  },
+  "staple": false
+ },
+ {
+  "id": "hominy",
+  "name": "Hominy (cooked/canned)",
+  "aka": [
+   "pozole corn",
+   "maíz pozolero",
+   "mote",
+   "maíz blanco pisado"
+  ],
+  "aisle": "canned",
+  "tags": [
+   "grain"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 72,
+   "protein": 1.5,
+   "carbs": 14.3,
+   "fat": 0.9,
+   "fiber": 2.5,
+   "sugar": 0,
+   "sodium_mg": 210
+  },
+  "gramsPer": {
+   "cup": 165
+  },
+  "price": {
+   "INR": 500,
+   "USD": 5
+  },
+  "staple": false
+ },
+ {
+  "id": "corn_husks",
+  "name": "Dried corn husks",
+  "aka": [
+   "hojas de maíz",
+   "totomoxtle",
+   "chala",
+   "tamale husks"
+  ],
+  "aisle": "international",
+  "tags": [],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 0,
+   "protein": 0,
+   "carbs": 0,
+   "fat": 0,
+   "fiber": 0,
+   "sugar": 0,
+   "sodium_mg": 0
+  },
+  "gramsPer": {
+   "piece": 5
+  },
+  "price": {
+   "INR": 800,
+   "USD": 15
+  },
+  "staple": false
+ },
+ {
+  "id": "grits",
+  "name": "Grits (coarse ground hominy corn)",
+  "aka": [
+   "hominy grits",
+   "stone-ground grits",
+   "polenta (substitute)"
+  ],
+  "aisle": "grains",
+  "tags": [
+   "grain"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 371,
+   "protein": 8.8,
+   "carbs": 79.6,
+   "fat": 1.2,
+   "fiber": 1.6,
+   "sugar": 0.6,
+   "sodium_mg": 2
+  },
+  "gramsPer": {
+   "cup": 156,
+   "tbsp": 10
+  },
+  "price": {
+   "INR": 300,
+   "USD": 6
+  },
+  "staple": false
+ },
+ {
+  "id": "cranberries",
+  "name": "Cranberries (fresh or frozen)",
+  "aka": [
+   "cranberry",
+   "craisins (dried, substitute)",
+   "arándanos rojos"
+  ],
+  "aisle": "produce",
+  "tags": [
+   "fruit"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 46,
+   "protein": 0.5,
+   "carbs": 12,
+   "fat": 0.1,
+   "fiber": 3.6,
+   "sugar": 4,
+   "sodium_mg": 2
+  },
+  "gramsPer": {
+   "cup": 100,
+   "handful": 30
+  },
+  "price": {
+   "INR": 1200,
+   "USD": 9
+  },
+  "staple": false
+ },
+ {
+  "id": "blue_cheese",
+  "name": "Blue cheese",
+  "aka": [
+   "gorgonzola",
+   "roquefort",
+   "stilton",
+   "danish blue"
+  ],
+  "aisle": "dairy",
+  "tags": [
+   "dairy",
+   "fermented"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "nutrition": {
+   "kcal": 353,
+   "protein": 21.4,
+   "carbs": 2.3,
+   "fat": 28.7,
+   "fiber": 0,
+   "sugar": 0.5,
+   "sodium_mg": 1395
+  },
+  "gramsPer": {
+   "cup": 135,
+   "tbsp": 8
+  },
+  "price": {
+   "INR": 2800,
+   "USD": 25
+  },
+  "staple": false
+ }
+]
