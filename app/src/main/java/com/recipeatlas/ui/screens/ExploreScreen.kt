@@ -98,13 +98,22 @@ fun ExploreScreen(nav: Nav, settings: AppSettings) {
             item { SectionHeader(stringResource(R.string.dish_of_day)) }
             item { HeroCard(dod, cat) { nav.recipe(dod.id) } }
         }
-        val seasonal = cat.collections.filter { inWindow(it.from, it.to, today) }
-        val seasonTags = currentSeasons(today)
-        val inSeason = (seasonal.flatMap { it.recipeIds } .mapNotNull { cat.byId[it] }.forDiet(settings.diets) +
-            visible.filter { it.seasons.any { s -> s in seasonTags } }).distinctBy { it.id }
-        if (inSeason.isNotEmpty()) {
-            item { SectionHeader(seasonal.firstOrNull()?.title ?: stringResource(R.string.in_season)) }
-            item { RecipeCarousel(inSeason.shuffledStable(today.toEpochDay()).take(15), cat::countryName, favSet, nav::recipe) }
+        // One row per collection whose date window is open (e.g. Christmas, Winter), each under its own title.
+        val visibleById = visible.associateBy { it.id }
+        val seasonalRows = cat.collections.filter { inWindow(it.from, it.to, today) }
+            .map { col -> col to col.recipeIds.mapNotNull { visibleById[it] } }
+            .filter { (_, rs) -> rs.isNotEmpty() }
+        seasonalRows.forEach { (col, rs) ->
+            item { SectionHeader(col.title, action = stringResource(R.string.see_all)) { nav.search(SearchRoute(collection = col.id)) } }
+            item { RecipeCarousel(rs.shuffledStable(today.toEpochDay()).take(15), cat::countryName, favSet, nav::recipe) }
+        }
+        if (seasonalRows.isEmpty()) {
+            val seasonTags = currentSeasons(today)
+            val inSeason = visible.filter { it.seasons.any { s -> s in seasonTags } }
+            if (inSeason.isNotEmpty()) {
+                item { SectionHeader(stringResource(R.string.in_season)) }
+                item { RecipeCarousel(inSeason.shuffledStable(today.toEpochDay()).take(15), cat::countryName, favSet, nav::recipe) }
+            }
         }
         val recent = log.map { it.recipeId }.distinct().mapNotNull { cat.byId[it] }.take(12)
         if (recent.isNotEmpty()) {

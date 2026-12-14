@@ -47,6 +47,8 @@ class ScreenTourTest {
         }
     }
 
+    private fun exists(text: String) = rule.onAllNodes(hasText(text, substring = true)).fetchSemanticsNodes().isNotEmpty()
+
     private fun tap(text: String) {
         waitFor(text)
         rule.onAllNodes(hasText(text)).onFirst().performClick()
@@ -54,10 +56,13 @@ class ScreenTourTest {
 
     @Test
     fun tour() {
-        waitFor("Welcome to Recipe Atlas")
-        shot("01-onboarding")
-        tap("Vegetarian")
-        tap("Let's cook")
+        // DataStore is a process singleton, so another tour in this JVM may already have finished onboarding.
+        rule.waitUntil(60_000) { exists("Welcome to Recipe Atlas") || exists("Explore") }
+        if (exists("Welcome to Recipe Atlas")) {
+            shot("01-onboarding")
+            tap("Vegetarian")
+            tap("Let's cook")
+        }
 
         waitFor("Explore")
         shot("02-explore")

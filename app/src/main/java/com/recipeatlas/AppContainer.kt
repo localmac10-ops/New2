@@ -2,6 +2,7 @@ package com.recipeatlas
 
 import android.app.Application
 import android.content.Context
+import androidx.work.Configuration
 import com.recipeatlas.data.ContentRepository
 import com.recipeatlas.data.UserRepository
 import com.recipeatlas.data.content.PackImporter
@@ -28,9 +29,12 @@ class AppContainer(context: Context) {
     val timers = com.recipeatlas.timers.KitchenTimers(context.applicationContext, appScope)
 }
 
-class RecipeAtlasApp : Application() {
+class RecipeAtlasApp : Application(), Configuration.Provider {
     lateinit var container: AppContainer
         private set
+
+    /** On-demand WorkManager init: safe to call WorkManager.getInstance() from onCreate below. */
+    override val workManagerConfiguration: Configuration get() = Configuration.Builder().build()
 
     override fun onCreate() {
         super.onCreate()
