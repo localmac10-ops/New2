@@ -47,3 +47,10 @@ jobs:
           name: recipe-atlas-debug-apk
           path: app/build/outputs/apk/debug/*.apk
           retention-days: 14
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screen-tour
+          path: app/build/screens/*.png
+          retention-days: 14
