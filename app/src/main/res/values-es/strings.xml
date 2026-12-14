@@ -36,7 +36,7 @@
     <string name="region_americas">América</string>
     <string name="region_oceania">Oceanía</string>
     <string name="collections">Colecciones</string>
-    <string name="recently_cooked">Cocina otra vez</string>
+    <string name="recently_cooked">Volver a cocinar</string>
     <string name="favorites">Favoritos</string>
     <string name="all_recipes">Todas las recetas</string>
     <string name="recipes_count">%1$d recetas</string>
@@ -60,7 +60,7 @@
     <string name="diet_jain">Jainista</string>
     <string name="diet_vrat">Ayuno (vrat)</string>
     <string name="diet_no_pork_alcohol">Sin cerdo ni alcohol</string>
-    <string name="diet_no_beef">Sin res</string>
+    <string name="diet_no_beef">Sin carne de res</string>
     <string name="diet_gluten_free">Sin gluten</string>
     <string name="diet_dairy_free">Sin lácteos</string>
     <string name="diet_nut_free">Sin frutos secos</string>
@@ -69,11 +69,11 @@
     <string name="diet_info_body">Las etiquetas se calculan a partir de cada ingrediente. Vegetariana significa sin carne, pescado ni huevo. Vegetariana con huevo permite huevos. Jainista excluye cebolla, ajo, tubérculos y raíces, hongos, miel y huevos. Ayuno (vrat) incluye solo ingredientes que suelen comerse en los ayunos de Navratri; las costumbres varían en cada familia. Sin cerdo ni alcohol no es una certificación halal. Los ingredientes opcionales no se cuentan. Revisa siempre los productos envasados.</string>
 
     <string name="course_breakfast">Desayuno</string>
-    <string name="course_main">Plato fuerte</string>
+    <string name="course_main">Plato principal</string>
     <string name="course_side">Acompañamiento</string>
     <string name="course_soup">Sopa</string>
     <string name="course_salad">Ensalada</string>
-    <string name="course_snack">Botana</string>
+    <string name="course_snack">Snack</string>
     <string name="course_dessert">Postre</string>
     <string name="course_drink">Bebida</string>
     <string name="course_bread">Pan</string>
@@ -115,12 +115,12 @@
     <string name="allergen_gluten">Gluten</string>
     <string name="allergen_dairy">Leche</string>
     <string name="allergen_egg">Huevo</string>
-    <string name="allergen_peanut">Cacahuate</string>
+    <string name="allergen_peanut">Maní o cacahuate</string>
     <string name="allergen_tree_nut">Frutos secos</string>
     <string name="allergen_soy">Soya</string>
     <string name="allergen_fish">Pescado</string>
     <string name="allergen_shellfish">Crustáceos</string>
-    <string name="allergen_sesame">Ajonjolí</string>
+    <string name="allergen_sesame">Sésamo</string>
     <string name="allergen_mustard">Mostaza</string>
     <string name="allergen_celery">Apio</string>
     <string name="allergen_sulphite">Sulfitos</string>
@@ -137,8 +137,8 @@
     <string name="no_substitutes">No hay sustitutos para este ingrediente.</string>
     <string name="start_cooking">Empezar a cocinar</string>
     <string name="add_to_plan">Agregar al menú</string>
-    <string name="add_to_grocery">Agregar a la lista del súper</string>
-    <string name="added_to_grocery">Se agregaron %1$d artículos a tu lista del súper</string>
+    <string name="add_to_grocery">Agregar a la lista de compras</string>
+    <string name="added_to_grocery">Se agregaron %1$d artículos a tu lista de compras</string>
     <string name="favorite_add">Agregar a favoritos</string>
     <string name="favorite_remove">Quitar de favoritos</string>
     <string name="mark_cooked">Ya lo cociné</string>
@@ -210,16 +210,16 @@
     <string name="slot_breakfast">Desayuno</string>
     <string name="slot_lunch">Almuerzo</string>
     <string name="slot_dinner">Cena</string>
-    <string name="slot_snack">Botana</string>
+    <string name="slot_snack">Snack</string>
     <string name="plan_empty_slot">Agregar un plato</string>
     <string name="plan_pick_day">¿Qué día?</string>
     <string name="plan_pick_slot">¿Qué comida?</string>
-    <string name="plan_week_to_grocery">Crear lista del súper de esta semana</string>
+    <string name="plan_week_to_grocery">Crear la lista de compras de la semana</string>
     <string name="plan_skip_pantry">Omitir lo que ya está en mi despensa</string>
     <string name="this_week">Esta semana</string>
     <string name="next_week">Próxima semana</string>
     <string name="prev_week">Semana anterior</string>
-    <string name="grocery_title">Lista del súper</string>
+    <string name="grocery_title">Lista de compras</string>
     <string name="grocery_empty">Tu lista está vacía. Agrega recetas desde el menú o desde cualquier receta.</string>
     <string name="grocery_add_item_hint">Agregar un artículo</string>
     <string name="grocery_clear_checked">Quitar lo marcado</string>
@@ -287,8 +287,8 @@
     <string name="backup_done">Copia guardada</string>
     <string name="backup_restored">Se restauraron %1$d elementos</string>
     <string name="backup_failed">No se pudo leer el archivo como copia de seguridad de Recipe Atlas.</string>
-    <string name="backup_explain">Tus favoritos, historial, menús, listas del súper, despensa y recetas propias se guardan en el archivo que elijas. No se sube nada.</string>
-    <string name="backup_restore_warning">Al restaurar se reemplazan tus favoritos, historial, menús, listas del súper, despensa y recetas propias actuales.</string>
+    <string name="backup_explain">Tus favoritos, historial, menús, listas de compras, despensa y recetas propias se guardan en el archivo que elijas. No se sube nada.</string>
+    <string name="backup_restore_warning">Al restaurar se reemplazan tus favoritos, historial, menús, listas de compras, despensa y recetas propias actuales.</string>
 
     <!-- Editor -->
     <string name="editor_title">Tu receta</string>
