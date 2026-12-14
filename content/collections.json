@@ -461,6 +461,7 @@
    "poutine",
    "ginger-milk-curd",
    "chicken-chettinad",
+   "cazuela-de-vacuno",
    "ajiaco-santafereno",
    "bitterballen",
    "mahshi-kromb",
@@ -483,8 +484,7 @@
    "agedashi-tofu",
    "musakhan",
    "haak",
-   "baechu-kimchi",
-   "adas-bi-hamod"
+   "baechu-kimchi"
   ],
   "window": {
    "from": "12-01",
@@ -508,6 +508,7 @@
    "shan-tofu-salad",
    "jambalaya",
    "vendakkai-mandi",
+   "pastel-de-choclo",
    "mesakaa",
    "moules-marinieres",
    "ajapsandali",
@@ -534,8 +535,7 @@
    "masor-tenga",
    "di-san-xian",
    "dahi-bara-aloo-dum",
-   "chana-chaat",
-   "kebab-koobideh"
+   "chana-chaat"
   ],
   "window": {
    "from": "04-01",
@@ -611,6 +611,7 @@
    "beef-lok-lak",
    "bannock",
    "beef-chow-fun",
+   "pebre",
    "arepas-de-queso",
    "cuban-sandwich",
    "balaleet",
@@ -636,8 +637,7 @@
    "gyeran-mari",
    "kakdichi-koshimbir",
    "char-kway-teow",
-   "chilaquiles-rojos",
-   "moroccan-carrot-salad"
+   "chilaquiles-rojos"
   ]
  },
  {
@@ -656,6 +656,7 @@
    "bannock",
    "gai-lan-garlic",
    "vendakkai-mandi",
+   "sopaipillas-chilenas",
    "patacones",
    "moros-y-cristianos",
    "boerenkool-stamppot",
@@ -683,8 +684,7 @@
    "cabbage-thoran",
    "kimchi-bokkeumbap",
    "adas-bi-hamod",
-   "kanda-poha",
-   "kangkung-belacan"
+   "kanda-poha"
   ]
  },
  {
@@ -706,6 +706,7 @@
    "bai-sach-chrouk",
    "poutine",
    "beef-chow-fun",
+   "sopaipillas-chilenas",
    "empanadas-colombianas",
    "poffertjes",
    "hawawshi",
@@ -730,8 +731,7 @@
    "churros",
    "seekh-kebab",
    "chatamari",
-   "akara",
-   "sikkimese-veg-momo"
+   "akara"
   ]
  },
  {
@@ -753,6 +753,7 @@
    "kyet-thar-hin",
    "chicken-andouille-gumbo",
    "quebec-split-pea-soup",
+   "cazuela-de-vacuno",
    "ajiaco-santafereno",
    "moros-y-cristianos",
    "boerenkool-stamppot",
@@ -777,8 +778,7 @@
    "githeri",
    "doenjang-jjigae",
    "adas-bi-hamod",
-   "varan-bhaat",
-   "pozole-rojo"
+   "varan-bhaat"
   ]
  },
  {
@@ -888,6 +888,7 @@
    "kuy-teav",
    "quebec-split-pea-soup",
    "wonton-noodle-soup",
+   "cazuela-de-vacuno",
    "ajiaco-santafereno",
    "sinigang-na-baboy",
    "gujarati-kadhi",
@@ -918,8 +919,7 @@
    "kwati",
    "tom-kha-gai",
    "canh-chua-ca",
-   "miyeok-guk",
-   "tom-yum-goong"
+   "miyeok-guk"
   ]
  },
  {
@@ -934,6 +934,7 @@
    "sattu-sharbat",
    "laphet-thoke",
    "nanaimo-bars",
+   "pebre",
    "salade-nicoise",
    "sol-kadhi",
    "horiatiki",
@@ -965,8 +966,7 @@
    "goi-cuon",
    "zhug",
    "tapenade",
-   "tzatziki",
-   "masala-chaas"
+   "tzatziki"
   ]
  },
  {
@@ -1036,6 +1036,7 @@
    "nanaimo-bars",
    "char-siu",
    "kola-urundai",
+   "empanadas-de-pino",
    "bandeja-paisa",
    "lechon-asado",
    "bitterballen",
@@ -1059,8 +1060,7 @@
    "tabak-maaz",
    "nyama-choma",
    "kerala-beef-fry",
-   "bibimbap",
-   "falafel-lebanese"
+   "bibimbap"
   ]
  },
  {
@@ -1085,6 +1085,7 @@
    "nanaimo-bars",
    "char-siu",
    "ennai-kathirikai-kuzhambu",
+   "empanadas-de-pino",
    "flan-cubano",
    "bitterballen",
    "basbousa",
@@ -1106,8 +1107,7 @@
    "jamaican-beef-patties",
    "nikujaga",
    "chok-wangun",
-   "inji-puli",
-   "baechu-kimchi"
+   "inji-puli"
   ]
  }
 ]

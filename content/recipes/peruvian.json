@@ -1007,9 +1007,9 @@
     },
     {
      "id": "pineapple",
-     "qty": 1,
-     "unit": "piece",
-     "note": "peel and core only, plus 1 cup diced flesh"
+     "qty": 2,
+     "unit": "cup",
+     "note": "peel and core from 1 pineapple, plus 1 cup diced flesh"
     },
     {
      "id": "apple",
