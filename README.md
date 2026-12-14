@@ -5,14 +5,14 @@ Cook the world from your kitchen. A free Android cookbook with no ads, no sign-u
 | | |
 |---|---|
 | **Explore** | 1000+ dishes from 92 cuisines in 70 countries, dish of the day, festival and season collections |
-| **13 languages** | English, Hindi, Bengali, Marathi, Tamil, Telugu, Gujarati, Kannada, Malayalam, Punjabi, Spanish, French, Arabic (right-to-left). Pick one in Settings |
+| **13 languages** | English, Hindi, Bengali, Marathi, Tamil, Telugu, Gujarati, Kannada, Malayalam, Punjabi, Spanish, French, Arabic (right-to-left). Pick one in Settings. Recipe text in Hindi now, other languages following |
 | **Pantry mode** | Tick what you have and see what you can cook, with substitutes for what is missing |
 | **Cook mode** | Big step-by-step screen that keeps the phone awake, reads steps aloud, detects timers and runs several at once |
 | **Planner + grocery** | Plan the week, then build one merged shopping list sorted by aisle and share it |
 | **Diet + nutrition** | Vegetarian, vegan, Jain, vrat, gluten-free and more, worked out from the ingredients. Nutrition and cost per serving are estimates |
 | **Atlas Passport** | A world map that fills in as you cook, plus stamps, badges, streaks and a food quiz |
 | **Your recipes** | Write down family recipes, then back up and restore everything to a file |
-| **New content** | New cuisines and recipes arrive as content packs without an app update ([docs/UPDATES.md](docs/UPDATES.md)) |
+| **New content** | New cuisines, recipes and dish pictures arrive as packs without an app update ([docs/UPDATES.md](docs/UPDATES.md)). Every dish has drawn art until its picture arrives |
 
 Screenshots: [docs/screenshots](docs/screenshots).
 

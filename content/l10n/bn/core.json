@@ -1,0 +1,1148 @@
+{
+ "ingredients": {
+  "milk": {
+   "name": "দুধ (ফুল ক্রিম)",
+   "aka": [
+    "dudh",
+    "দুধ"
+   ]
+  },
+  "condensed_milk": {
+   "name": "কনডেন্সড মিল্ক",
+   "aka": [
+    "condensed milk",
+    "মিল্কমেড"
+   ]
+  },
+  "evaporated_milk": {
+   "name": "ইভাপোরেটেড মিল্ক",
+   "aka": [
+    "evaporated milk"
+   ]
+  },
+  "milk_powder": {
+   "name": "গুঁড়ো দুধ",
+   "aka": [
+    "guro dudh",
+    "milk powder"
+   ]
+  },
+  "curd": {
+   "name": "টক দই",
+   "aka": [
+    "doi",
+    "দই",
+    "tok doi"
+   ]
+  },
+  "greek_yogurt": {
+   "name": "ঝোলানো দই (গ্রিক ইয়োগার্ট)",
+   "aka": [
+    "hung curd",
+    "greek yogurt",
+    "চাক্কা"
+   ]
+  },
+  "labneh": {
+   "name": "লাবনে",
+   "aka": [
+    "labneh"
+   ]
+  },
+  "buttermilk": {
+   "name": "ঘোল",
+   "aka": [
+    "ghol",
+    "মাঠা",
+    "ছাঁচ",
+    "buttermilk"
+   ]
+  },
+  "kefir": {
+   "name": "কেফির",
+   "aka": [
+    "kefir"
+   ]
+  },
+  "paneer": {
+   "name": "পনির",
+   "aka": [
+    "ponir",
+    "paneer"
+   ]
+  },
+  "chhena": {
+   "name": "ছানা",
+   "aka": [
+    "chhana",
+    "chhena"
+   ]
+  },
+  "khoya": {
+   "name": "খোয়া ক্ষীর",
+   "aka": [
+    "khoya",
+    "খোয়া",
+    "mawa"
+   ]
+  },
+  "ghee": {
+   "name": "ঘি",
+   "aka": [
+    "ghee",
+    "ghi"
+   ]
+  },
+  "butter": {
+   "name": "মাখন (নোনতা)",
+   "aka": [
+    "makhon",
+    "butter"
+   ]
+  },
+  "unsalted_butter": {
+   "name": "আনসল্টেড মাখন",
+   "aka": [
+    "unsalted butter",
+    "সাদা মাখন"
+   ]
+  },
+  "fresh_cream": {
+   "name": "ফ্রেশ ক্রিম",
+   "aka": [
+    "cream",
+    "মালাই",
+    "সর"
+   ]
+  },
+  "heavy_cream": {
+   "name": "হেভি ক্রিম (হুইপিং ক্রিম)",
+   "aka": [
+    "whipping cream",
+    "heavy cream"
+   ]
+  },
+  "sour_cream": {
+   "name": "সাওয়ার ক্রিম",
+   "aka": [
+    "sour cream"
+   ]
+  },
+  "cream_cheese": {
+   "name": "ক্রিম চিজ",
+   "aka": [
+    "cream cheese"
+   ]
+  },
+  "cheddar": {
+   "name": "চেডার চিজ",
+   "aka": [
+    "cheddar",
+    "চিজ"
+   ]
+  },
+  "processed_cheese": {
+   "name": "প্রসেসড চিজ",
+   "aka": [
+    "cheese slice",
+    "চিজ স্লাইস"
+   ]
+  },
+  "mozzarella": {
+   "name": "মোৎজারেলা চিজ",
+   "aka": [
+    "mozzarella",
+    "পিৎজা চিজ"
+   ]
+  },
+  "parmesan": {
+   "name": "পারমেজান চিজ",
+   "aka": [
+    "parmesan"
+   ]
+  },
+  "pecorino": {
+   "name": "পেকোরিনো রোমানো",
+   "aka": [
+    "pecorino"
+   ]
+  },
+  "feta": {
+   "name": "ফেটা চিজ",
+   "aka": [
+    "feta"
+   ]
+  },
+  "halloumi": {
+   "name": "হালুমি চিজ",
+   "aka": [
+    "halloumi"
+   ]
+  },
+  "queso_fresco": {
+   "name": "কেসো ফ্রেস্কো",
+   "aka": [
+    "queso fresco"
+   ]
+  },
+  "gruyere": {
+   "name": "গ্রুইয়ের চিজ",
+   "aka": [
+    "gruyere"
+   ]
+  },
+  "emmental": {
+   "name": "এমেন্টাল চিজ",
+   "aka": [
+    "emmental",
+    "swiss cheese"
+   ]
+  },
+  "gouda": {
+   "name": "গাউডা চিজ",
+   "aka": [
+    "gouda"
+   ]
+  },
+  "manchego": {
+   "name": "মানচেগো চিজ",
+   "aka": [
+    "manchego"
+   ]
+  },
+  "ricotta": {
+   "name": "রিকোটা চিজ",
+   "aka": [
+    "ricotta"
+   ]
+  },
+  "mascarpone": {
+   "name": "মাসকারপোনে",
+   "aka": [
+    "mascarpone"
+   ]
+  },
+  "cottage_cheese": {
+   "name": "কটেজ চিজ",
+   "aka": [
+    "cottage cheese"
+   ]
+  },
+  "goat_cheese": {
+   "name": "ছাগলের দুধের চিজ",
+   "aka": [
+    "goat cheese"
+   ]
+  },
+  "cheese_curds": {
+   "name": "চিজ কার্ডস",
+   "aka": [
+    "cheese curds"
+   ]
+  },
+  "dulce_de_leche": {
+   "name": "দুলসে দে লেচে",
+   "aka": [
+    "dulce de leche"
+   ]
+  },
+  "vanilla_ice_cream": {
+   "name": "ভ্যানিলা আইসক্রিম",
+   "aka": [
+    "ice cream",
+    "আইসক্রিম"
+   ]
+  },
+  "egg": {
+   "name": "ডিম",
+   "aka": [
+    "dim",
+    "egg"
+   ]
+  },
+  "egg_white": {
+   "name": "ডিমের সাদা অংশ",
+   "aka": [
+    "egg white",
+    "ডিমের সাদা"
+   ]
+  },
+  "egg_yolk": {
+   "name": "ডিমের কুসুম",
+   "aka": [
+    "egg yolk",
+    "kusum"
+   ]
+  },
+  "graham_crackers": {
+   "name": "গ্রাহাম ক্র্যাকার",
+   "aka": [
+    "graham crackers",
+    "ডাইজেস্টিভ বিস্কুট"
+   ]
+  },
+  "soda_crackers": {
+   "name": "সোডা ক্র্যাকার",
+   "aka": [
+    "soda crackers",
+    "নোনতা বিস্কুট"
+   ]
+  },
+  "beef_heart": {
+   "name": "গরুর কলিজা (হৃৎপিণ্ড)",
+   "aka": [
+    "beef heart"
+   ]
+  },
+  "aji_panca_paste": {
+   "name": "আহি পানকা পেস্ট",
+   "aka": [
+    "aji panca"
+   ]
+  },
+  "purple_corn": {
+   "name": "শুকনো বেগুনি ভুট্টা",
+   "aka": [
+    "purple corn",
+    "maiz morado"
+   ]
+  },
+  "pasilla_chili": {
+   "name": "পাসিয়া লঙ্কা (শুকনো)",
+   "aka": [
+    "pasilla chili"
+   ]
+  },
+  "mulato_chili": {
+   "name": "মুলাতো লঙ্কা (শুকনো)",
+   "aka": [
+    "mulato chili"
+   ]
+  },
+  "hominy": {
+   "name": "হোমিনি (সেদ্ধ ভুট্টা দানা)",
+   "aka": [
+    "hominy",
+    "pozole"
+   ]
+  },
+  "corn_husks": {
+   "name": "শুকনো ভুট্টার খোসা",
+   "aka": [
+    "corn husks"
+   ]
+  },
+  "grits": {
+   "name": "গ্রিটস (মোটা ভুট্টার দানা)",
+   "aka": [
+    "grits"
+   ]
+  },
+  "cranberries": {
+   "name": "ক্র্যানবেরি",
+   "aka": [
+    "cranberry"
+   ]
+  },
+  "blue_cheese": {
+   "name": "ব্লু চিজ",
+   "aka": [
+    "blue cheese",
+    "gorgonzola"
+   ]
+  },
+  "preserved_mustard_greens": {
+   "name": "জারানো সর্ষে শাক",
+   "aka": [
+    "preserved mustard greens",
+    "zha cai"
+   ]
+  },
+  "preserved_radish": {
+   "name": "নোনা মুলো",
+   "aka": [
+    "preserved radish",
+    "chai poh"
+   ]
+  },
+  "sweet_bean_sauce": {
+   "name": "সুইট বিন সস",
+   "aka": [
+    "sweet bean sauce",
+    "tianmianjiang"
+   ]
+  },
+  "oysters": {
+   "name": "ঝিনুক (অয়েস্টার)",
+   "aka": [
+    "oysters",
+    "oyster"
+   ]
+  },
+  "plum_sauce": {
+   "name": "প্লাম সস",
+   "aka": [
+    "plum sauce"
+   ]
+  },
+  "pickled_ginger": {
+   "name": "আচারি আদা (সুশি আদা)",
+   "aka": [
+    "pickled ginger",
+    "gari"
+   ]
+  },
+  "fish_cake": {
+   "name": "ফিশ কেক",
+   "aka": [
+    "fish cake",
+    "eomuk"
+   ]
+  },
+  "kashk": {
+   "name": "কাশক (তরল ঘোল)",
+   "aka": [
+    "kashk"
+   ]
+  },
+  "jameed": {
+   "name": "জামিদ (শুকনো নোনা দই)",
+   "aka": [
+    "jameed"
+   ]
+  },
+  "mahlab": {
+   "name": "মাহলাব",
+   "aka": [
+    "mahlab",
+    "mahleb"
+   ]
+  },
+  "pepper_paste": {
+   "name": "লাল ক্যাপসিকাম পেস্ট (বিবের সালচাসি)",
+   "aka": [
+    "pepper paste",
+    "biber salcasi"
+   ]
+  },
+  "pepper_soup_spice": {
+   "name": "পেপার স্যুপ মশলা",
+   "aka": [
+    "pepper soup spice"
+   ]
+  },
+  "anise_seeds": {
+   "name": "আনিস দানা",
+   "aka": [
+    "anise",
+    "aniseed"
+   ]
+  },
+  "wheat_berries": {
+   "name": "গোটা গম (হারিস গম)",
+   "aka": [
+    "wheat berries",
+    "গম"
+   ]
+  },
+  "rye_flour": {
+   "name": "রাই আটা",
+   "aka": [
+    "rye flour"
+   ]
+  },
+  "red_cabbage": {
+   "name": "লাল বাঁধাকপি",
+   "aka": [
+    "red cabbage",
+    "বেগুনি বাঁধাকপি"
+   ]
+  },
+  "horseradish": {
+   "name": "হর্সর‍্যাডিশ",
+   "aka": [
+    "horseradish"
+   ]
+  },
+  "belgian_endive": {
+   "name": "বেলজিয়ান এন্ডিভ",
+   "aka": [
+    "endive",
+    "chicory"
+   ]
+  },
+  "candied_peel": {
+   "name": "মিছরি-মাখা লেবুর খোসা",
+   "aka": [
+    "candied peel",
+    "mixed peel"
+   ]
+  },
+  "prunes": {
+   "name": "শুকনো আলুবোখারা",
+   "aka": [
+    "prunes",
+    "aloo bukhara"
+   ]
+  },
+  "hazelnuts": {
+   "name": "হেজেলনাট",
+   "aka": [
+    "hazelnut"
+   ]
+  },
+  "green_tea_leaves": {
+   "name": "গ্রিন টি পাতা",
+   "aka": [
+    "green tea",
+    "কাহওয়া"
+   ]
+  },
+  "chaat_papdi": {
+   "name": "পাপড়ি (চাটের)",
+   "aka": [
+    "papdi",
+    "papri"
+   ]
+  },
+  "sage": {
+   "name": "সেজ পাতা",
+   "aka": [
+    "sage"
+   ]
+  },
+  "dried_porcini": {
+   "name": "শুকনো পোর্চিনি মাশরুম",
+   "aka": [
+    "porcini"
+   ]
+  },
+  "bomba_rice": {
+   "name": "পায়েয়া চাল (বোম্বা)",
+   "aka": [
+    "paella rice",
+    "bomba"
+   ]
+  },
+  "lard": {
+   "name": "শুয়োরের চর্বি (লার্ড)",
+   "aka": [
+    "lard"
+   ]
+  },
+  "vine_leaves": {
+   "name": "আঙুর পাতা (নোনা জলে)",
+   "aka": [
+    "vine leaves",
+    "grape leaves"
+   ]
+  },
+  "sherry_vinegar": {
+   "name": "শেরি ভিনিগার",
+   "aka": [
+    "sherry vinegar"
+   ]
+  },
+  "ricotta_salata": {
+   "name": "রিকোটা সালাটা",
+   "aka": [
+    "ricotta salata"
+   ]
+  },
+  "rice_ada": {
+   "name": "চালের আদা (পায়েসের জন্য)",
+   "aka": [
+    "ada",
+    "rice ada"
+   ]
+  },
+  "fermented_tea_leaves": {
+   "name": "গাঁজানো চা পাতা",
+   "aka": [
+    "laphet",
+    "fermented tea leaves"
+   ]
+  },
+  "gotu_kola": {
+   "name": "থানকুনি পাতা",
+   "aka": [
+    "thankuni",
+    "gotu kola"
+   ]
+  },
+  "fermented_fish_paste": {
+   "name": "গাঁজানো মাছের পেস্ট",
+   "aka": [
+    "prahok",
+    "fish paste"
+   ]
+  },
+  "massaman_curry_paste": {
+   "name": "মাসামান কারি পেস্ট",
+   "aka": [
+    "massaman curry paste"
+   ]
+  },
+  "gundruk": {
+   "name": "গুন্দ্রুক (গাঁজানো শুকনো শাক)",
+   "aka": [
+    "gundruk"
+   ]
+  },
+  "potato_salli": {
+   "name": "আলুর সল্লি (আলু ঝুরিভাজা)",
+   "aka": [
+    "salli",
+    "আলু ঝুরি",
+    "jhuri bhaja"
+   ]
+  },
+  "king_chili": {
+   "name": "ভূত জলকিয়া",
+   "aka": [
+    "bhut jolokia",
+    "নাগা লঙ্কা",
+    "raja mircha"
+   ]
+  },
+  "basmati_rice": {
+   "name": "বাসমতি চাল",
+   "aka": [
+    "basmati"
+   ]
+  },
+  "rice": {
+   "name": "চাল (সাদা, লম্বা দানা)",
+   "aka": [
+    "chal",
+    "ভাত",
+    "rice"
+   ]
+  },
+  "sona_masoori_rice": {
+   "name": "সোনা মাসুরি চাল",
+   "aka": [
+    "sona masoori"
+   ]
+  },
+  "idli_rice": {
+   "name": "সেদ্ধ চাল (ইডলি চাল)",
+   "aka": [
+    "siddho chal",
+    "idli rice",
+    "boiled rice"
+   ]
+  },
+  "red_rice": {
+   "name": "লাল চাল (কেরালা মাট্টা)",
+   "aka": [
+    "lal chal",
+    "matta rice"
+   ]
+  },
+  "short_grain_aromatic_rice": {
+   "name": "গোবিন্দভোগ চাল (ছোট দানার সুগন্ধি চাল)",
+   "aka": [
+    "gobindobhog",
+    "কালোজিরা চাল",
+    "kalijeera"
+   ]
+  },
+  "jasmine_rice": {
+   "name": "জেসমিন চাল",
+   "aka": [
+    "jasmine rice"
+   ]
+  },
+  "sushi_rice": {
+   "name": "জাপানি ছোট দানার চাল (সুশি চাল)",
+   "aka": [
+    "sushi rice"
+   ]
+  },
+  "arborio_rice": {
+   "name": "আরবোরিও চাল",
+   "aka": [
+    "arborio",
+    "risotto rice"
+   ]
+  },
+  "glutinous_rice": {
+   "name": "বিন্নি চাল (আঠালো চাল)",
+   "aka": [
+    "binni chal",
+    "sticky rice"
+   ]
+  },
+  "brown_rice": {
+   "name": "ব্রাউন রাইস (ঢেঁকিছাঁটা চাল)",
+   "aka": [
+    "brown rice",
+    "লাল চাল"
+   ]
+  },
+  "black_rice": {
+   "name": "কালো চাল",
+   "aka": [
+    "black rice",
+    "chak-hao"
+   ]
+  },
+  "puffed_rice": {
+   "name": "মুড়ি",
+   "aka": [
+    "muri",
+    "puffed rice"
+   ]
+  },
+  "flattened_rice": {
+   "name": "চিঁড়ে",
+   "aka": [
+    "chire",
+    "চিড়া",
+    "poha"
+   ]
+  },
+  "rice_flour": {
+   "name": "চালের গুঁড়ো",
+   "aka": [
+    "chaler guro",
+    "rice flour"
+   ]
+  },
+  "glutinous_rice_flour": {
+   "name": "আঠালো চালের গুঁড়ো",
+   "aka": [
+    "glutinous rice flour",
+    "mochiko"
+   ]
+  },
+  "rice_cakes": {
+   "name": "কোরিয়ান রাইস কেক (তক)",
+   "aka": [
+    "tteok",
+    "rice cakes"
+   ]
+  },
+  "atta": {
+   "name": "আটা (গমের)",
+   "aka": [
+    "ata",
+    "atta"
+   ]
+  },
+  "maida": {
+   "name": "ময়দা",
+   "aka": [
+    "moyda",
+    "maida"
+   ]
+  },
+  "bread_flour": {
+   "name": "ব্রেড ফ্লাওয়ার",
+   "aka": [
+    "bread flour"
+   ]
+  },
+  "semolina": {
+   "name": "সুজি",
+   "aka": [
+    "suji",
+    "rava"
+   ]
+  },
+  "broken_wheat": {
+   "name": "ভাঙা গম (দালিয়া)",
+   "aka": [
+    "dalia",
+    "গমের দানা"
+   ]
+  },
+  "bulgur": {
+   "name": "বুলগুর",
+   "aka": [
+    "bulgur"
+   ]
+  },
+  "freekeh": {
+   "name": "ফ্রিকেহ",
+   "aka": [
+    "freekeh"
+   ]
+  },
+  "couscous": {
+   "name": "কুসকুস",
+   "aka": [
+    "couscous"
+   ]
+  },
+  "pearl_barley": {
+   "name": "যব (পার্ল বার্লি)",
+   "aka": [
+    "job",
+    "barley"
+   ]
+  },
+  "rolled_oats": {
+   "name": "ওটস",
+   "aka": [
+    "oats"
+   ]
+  },
+  "cornmeal": {
+   "name": "ভুট্টার আটা",
+   "aka": [
+    "bhuttar ata",
+    "makki atta",
+    "cornmeal"
+   ]
+  },
+  "masa_harina": {
+   "name": "মাসা হারিনা",
+   "aka": [
+    "masa harina"
+   ]
+  },
+  "masarepa": {
+   "name": "মাসারেপা",
+   "aka": [
+    "masarepa"
+   ]
+  },
+  "ragi_flour": {
+   "name": "রাগি আটা",
+   "aka": [
+    "ragi",
+    "মারুয়া"
+   ]
+  },
+  "jowar_flour": {
+   "name": "জোয়ার আটা",
+   "aka": [
+    "jowar"
+   ]
+  },
+  "bajra_flour": {
+   "name": "বাজরা আটা",
+   "aka": [
+    "bajra"
+   ]
+  },
+  "foxtail_millet": {
+   "name": "কাউন চাল",
+   "aka": [
+    "kaun",
+    "foxtail millet"
+   ]
+  },
+  "teff_flour": {
+   "name": "টেফ আটা",
+   "aka": [
+    "teff"
+   ]
+  },
+  "kuttu_atta": {
+   "name": "কুট্টু আটা (বাকহুইট)",
+   "aka": [
+    "kuttu",
+    "buckwheat flour"
+   ]
+  },
+  "buckwheat_groats": {
+   "name": "বাকহুইট দানা",
+   "aka": [
+    "buckwheat",
+    "kasha"
+   ]
+  },
+  "singhara_atta": {
+   "name": "পানিফলের আটা",
+   "aka": [
+    "paniphal",
+    "singhara"
+   ]
+  },
+  "rajgira_atta": {
+   "name": "রাজগিরা আটা",
+   "aka": [
+    "rajgira",
+    "amaranth flour"
+   ]
+  },
+  "samak_rice": {
+   "name": "শ্যামা চাল (সামক)",
+   "aka": [
+    "samak",
+    "shyama chal"
+   ]
+  },
+  "sabudana": {
+   "name": "সাবু",
+   "aka": [
+    "sabu",
+    "sabudana"
+   ]
+  },
+  "quinoa": {
+   "name": "কিনোয়া",
+   "aka": [
+    "quinoa"
+   ]
+  },
+  "gari": {
+   "name": "গারি (কাসাভা দানা)",
+   "aka": [
+    "gari"
+   ]
+  },
+  "spaghetti": {
+   "name": "স্প্যাগেটি",
+   "aka": [
+    "spaghetti",
+    "পাস্তা"
+   ]
+  },
+  "short_pasta": {
+   "name": "ছোট পাস্তা (পেনে/ম্যাকারনি)",
+   "aka": [
+    "pasta",
+    "macaroni",
+    "penne"
+   ]
+  },
+  "lasagne_sheets": {
+   "name": "লাজানিয়া শিট",
+   "aka": [
+    "lasagne"
+   ]
+  },
+  "egg_noodles": {
+   "name": "এগ নুডলস",
+   "aka": [
+    "egg noodles"
+   ]
+  },
+  "hakka_noodles": {
+   "name": "হাক্কা নুডলস",
+   "aka": [
+    "hakka noodles",
+    "chowmein",
+    "চাউমিন"
+   ]
+  },
+  "ramen_noodles": {
+   "name": "রামেন নুডলস",
+   "aka": [
+    "ramen"
+   ]
+  },
+  "udon": {
+   "name": "উডন নুডলস",
+   "aka": [
+    "udon"
+   ]
+  },
+  "soba": {
+   "name": "সোবা নুডলস",
+   "aka": [
+    "soba"
+   ]
+  },
+  "rice_noodles": {
+   "name": "চ্যাপ্টা রাইস নুডলস",
+   "aka": [
+    "rice noodles",
+    "flat noodles"
+   ]
+  },
+  "rice_vermicelli": {
+   "name": "চালের সেমাই (রাইস ভার্মিসেলি)",
+   "aka": [
+    "rice vermicelli",
+    "bee hoon"
+   ]
+  },
+  "glass_noodles": {
+   "name": "গ্লাস নুডলস",
+   "aka": [
+    "glass noodles"
+   ]
+  },
+  "wheat_vermicelli": {
+   "name": "সেমাই",
+   "aka": [
+    "semai",
+    "vermicelli"
+   ]
+  },
+  "rice_paper": {
+   "name": "রাইস পেপার",
+   "aka": [
+    "rice paper"
+   ]
+  },
+  "dumpling_wrappers": {
+   "name": "মোমো/ডাম্পলিং শিট",
+   "aka": [
+    "momo wrapper",
+    "dumpling wrappers"
+   ]
+  },
+  "spring_roll_wrappers": {
+   "name": "স্প্রিং রোল শিট",
+   "aka": [
+    "spring roll sheet",
+    "সামোসা পাট্টি"
+   ]
+  },
+  "phyllo_dough": {
+   "name": "ফিলো পেস্ট্রি",
+   "aka": [
+    "phyllo",
+    "filo"
+   ]
+  },
+  "puff_pastry": {
+   "name": "পাফ পেস্ট্রি",
+   "aka": [
+    "puff pastry"
+   ]
+  },
+  "white_bread": {
+   "name": "পাউরুটি (সাদা)",
+   "aka": [
+    "pauruti",
+    "bread"
+   ]
+  },
+  "whole_wheat_bread": {
+   "name": "ব্রাউন ব্রেড",
+   "aka": [
+    "brown bread",
+    "আটার পাউরুটি"
+   ]
+  },
+  "pav": {
+   "name": "পাঁউ (নরম বান রুটি)",
+   "aka": [
+    "pav",
+    "pao",
+    "বান রুটি"
+   ]
+  },
+  "burger_buns": {
+   "name": "বার্গার বান",
+   "aka": [
+    "burger bun"
+   ]
+  },
+  "baguette": {
+   "name": "বাগেত",
+   "aka": [
+    "baguette",
+    "french bread"
+   ]
+  },
+  "rye_bread": {
+   "name": "রাই ব্রেড",
+   "aka": [
+    "rye bread"
+   ]
+  },
+  "pita_bread": {
+   "name": "পিটা রুটি",
+   "aka": [
+    "pita"
+   ]
+  },
+  "flour_tortillas": {
+   "name": "ময়দার টর্টিয়া",
+   "aka": [
+    "flour tortilla",
+    "wrap"
+   ]
+  },
+  "corn_tortillas": {
+   "name": "ভুট্টার টর্টিয়া",
+   "aka": [
+    "corn tortilla"
+   ]
+  },
+  "breadcrumbs": {
+   "name": "ব্রেডক্রাম্ব (রুটির গুঁড়ো)",
+   "aka": [
+    "breadcrumbs",
+    "panko"
+   ]
+  },
+  "ladyfingers": {
+   "name": "লেডিফিঙ্গার বিস্কুট",
+   "aka": [
+    "ladyfinger",
+    "savoiardi"
+   ]
+  },
+  "puri_shells": {
+   "name": "ফুচকার পুরি",
+   "aka": [
+    "phuchka",
+    "fuchka",
+    "golgappa",
+    "pani puri"
+   ]
+  },
+  "toor_dal": {
+   "name": "অড়হর ডাল",
+   "aka": [
+    "arhar dal",
+    "toor dal",
+    "তুর ডাল"
+   ]
+  },
+  "moong_dal": {
+   "name": "মুগ ডাল",
+   "aka": [
+    "mug dal",
+    "moong dal"
+   ]
+  },
+  "green_moong": {
+   "name": "গোটা সবুজ মুগ",
+   "aka": [
+    "sobuj mug",
+    "whole moong"
+   ]
+  },
+  "masoor_dal": {
+   "name": "মুসুর ডাল",
+   "aka": [
+    "musur dal",
+    "masoor dal",
+    "red lentils"
+   ]
+  },
+  "brown_lentils": {
+   "name": "গোটা মুসুর",
+   "aka": [
+    "gota musur",
+    "whole masoor"
+   ]
+  },
+  "urad_dal": {
+   "name": "বিউলির ডাল (খোসা ছাড়ানো)",
+   "aka": [
+    "biulir dal",
+    "urad dal",
+    "কলাইয়ের ডাল"
+   ]
+  },
+  "whole_urad": {
+   "name": "গোটা কালো কলাই",
+   "aka": [
+    "kalo kolai",
+    "whole urad",
+    "মাষকলাই"
+   ]
+  }
+ }
+}
