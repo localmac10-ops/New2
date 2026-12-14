@@ -59,7 +59,9 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -99,6 +101,8 @@ fun CookScreen(nav: Nav, id: String, servings: Int, settings: AppSettings) {
         return
     }
     val ctx = LocalContext.current
+    val res = LocalResources.current
+    val locale = LocalConfiguration.current.locales[0]
     val view = LocalView.current
     val fmt = rememberAmountFormatter()
     val pager = rememberPagerState { r.steps.size }
@@ -125,13 +129,12 @@ fun CookScreen(nav: Nav, id: String, servings: Int, settings: AppSettings) {
         ttsHolder[0] = tts
         onDispose { tts.stop(); tts.shutdown() }
     }
-    LaunchedEffect(ttsReady, speaking, pager.currentPage, settings.ttsRate) {
+    LaunchedEffect(ttsReady, speaking, pager.currentPage, settings.ttsRate, locale) {
         val tts = ttsHolder[0] ?: return@LaunchedEffect
         if (!speaking) { tts.stop(); return@LaunchedEffect }
         if (!ttsReady) return@LaunchedEffect
-        val loc = ctx.resources.configuration.locales[0]
-        val res = tts.setLanguage(loc)
-        if (res == TextToSpeech.LANG_MISSING_DATA || res == TextToSpeech.LANG_NOT_SUPPORTED) tts.setLanguage(Locale.ENGLISH)
+        val lang = tts.setLanguage(locale)
+        if (lang == TextToSpeech.LANG_MISSING_DATA || lang == TextToSpeech.LANG_NOT_SUPPORTED) tts.setLanguage(Locale.ENGLISH)
         tts.setSpeechRate(settings.ttsRate)
         tts.speak(r.steps[pager.currentPage].text, TextToSpeech.QUEUE_FLUSH, null, "step${pager.currentPage}")
     }
@@ -196,7 +199,7 @@ fun CookScreen(nav: Nav, id: String, servings: Int, settings: AppSettings) {
             val logId = c.user.logCook(r, cat.countries[r.country]?.region, Diet.toMask(r.diets))
             if (rating != null || note != null) c.user.rateCook(logId, rating, note)
         }
-        Toast.makeText(ctx, ctx.getString(R.string.cooked_stamp, cat.countryName(r.country)), Toast.LENGTH_LONG).show()
+        Toast.makeText(ctx, res.getString(R.string.cooked_stamp, cat.countryName(r.country)), Toast.LENGTH_LONG).show()
         nav.back()
     }
     if (customTimer) CustomTimerDialog(onDismiss = { customTimer = false }) { min ->

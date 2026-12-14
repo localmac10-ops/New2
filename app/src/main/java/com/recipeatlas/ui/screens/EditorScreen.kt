@@ -62,6 +62,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
@@ -97,6 +98,7 @@ private class LineState(val id: String, qty: String, unit: String, note: String)
 fun EditorScreen(nav: Nav, id: String?) {
     val c = rememberContainer()
     val ctx = LocalContext.current
+    val res = LocalResources.current
     val catalog by catalogState()
     val cat = catalog ?: return EmptyState(stringResource(R.string.loading_content))
 
@@ -153,7 +155,7 @@ fun EditorScreen(nav: Nav, id: String?) {
         c.appScope.launch {
             val newId = c.user.saveUserRecipe(draft)
             launch(kotlinx.coroutines.Dispatchers.Main) {
-                Toast.makeText(ctx, ctx.getString(R.string.saved), Toast.LENGTH_SHORT).show()
+                Toast.makeText(ctx, res.getString(R.string.saved), Toast.LENGTH_SHORT).show()
                 nav.back()
                 if (id == null) nav.recipe(newId)
             }
@@ -272,12 +274,12 @@ private fun NumberField(label: String, value: String, modifier: Modifier, onChan
 
 @Composable
 private fun Dropdown(
-    label: String, current: String, options: List<Pair<String, String>>, modifier: Modifier = Modifier.fillMaxWidth(),
+    label: String, current: String, options: List<Pair<String, String>>, modifier: Modifier = Modifier,
     labelOf: @Composable (String) -> String = { k -> options.first { it.first == k }.second },
     onPick: (String) -> Unit,
 ) {
     var open by remember { mutableStateOf(false) }
-    Box(modifier) {
+    Box(modifier.fillMaxWidth()) {
         OutlinedTextField(current, {}, Modifier.fillMaxWidth(), readOnly = true, label = { Text(label) }, singleLine = true,
             trailingIcon = { Icon(Icons.Filled.ArrowDropDown, null) })
         // Transparent layer on top so a tap anywhere opens the menu (a read-only field would swallow it).

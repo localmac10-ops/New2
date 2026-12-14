@@ -28,6 +28,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.recipeatlas.R
@@ -42,6 +43,7 @@ import java.time.LocalDate
 fun BackupScreen(nav: Nav) {
     val c = rememberContainer()
     val ctx = LocalContext.current
+    val res = LocalResources.current
     val scope = rememberCoroutineScope()
     var pending by remember { mutableStateOf<BackupDoc?>(null) }
     fun toast(msg: String) = Toast.makeText(ctx, msg, Toast.LENGTH_LONG).show()
@@ -50,14 +52,14 @@ fun BackupScreen(nav: Nav) {
         if (uri == null) return@rememberLauncherForActivityResult
         scope.launch {
             val ok = runCatching { ctx.contentResolver.openOutputStream(uri, "wt")!!.use { c.backup.export(it) } }.isSuccess
-            toast(ctx.getString(if (ok) R.string.backup_done else R.string.backup_failed))
+            toast(res.getString(if (ok) R.string.backup_done else R.string.backup_failed))
         }
     }
     val importer = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri == null) return@rememberLauncherForActivityResult
         scope.launch {
             val doc = withContext(Dispatchers.IO) { runCatching { c.backup.read(ctx.contentResolver.openInputStream(uri)!!) }.getOrNull() }
-            if (doc == null) toast(ctx.getString(R.string.backup_failed)) else pending = doc
+            if (doc == null) toast(res.getString(R.string.backup_failed)) else pending = doc
         }
     }
 
@@ -82,7 +84,7 @@ fun BackupScreen(nav: Nav) {
                     pending = null
                     scope.launch {
                         val n = runCatching { c.backup.restore(doc) }.getOrNull()
-                        toast(if (n != null) ctx.resources.getQuantityString(R.plurals.backup_restored, n, n) else ctx.getString(R.string.backup_failed))
+                        toast(if (n != null) res.getQuantityString(R.plurals.backup_restored, n, n) else res.getString(R.string.backup_failed))
                     }
                 }) { Text(stringResource(R.string.backup_import)) }
             },

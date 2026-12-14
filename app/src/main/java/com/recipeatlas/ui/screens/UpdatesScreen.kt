@@ -23,6 +23,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.recipeatlas.R
@@ -37,6 +38,7 @@ import java.util.Date
 fun UpdatesScreen(nav: Nav, settings: AppSettings) {
     val c = rememberContainer()
     val ctx = LocalContext.current
+    val res = LocalResources.current
     val scope = rememberCoroutineScope()
     val packs by c.content.packs.collectAsState(initial = emptyList())
     var checking by rememberSaveable { mutableStateOf(false) }
@@ -56,9 +58,9 @@ fun UpdatesScreen(nav: Nav, settings: AppSettings) {
                     message = null
                     scope.launch {
                         message = when (val r = c.updater.check()) {
-                            is UpdateResult.Installed -> r.packs.joinToString("\n") { (t, v) -> ctx.getString(R.string.updates_installed, t, v) }
-                            UpdateResult.UpToDate -> ctx.getString(R.string.updates_up_to_date)
-                            is UpdateResult.Failed -> ctx.getString(R.string.updates_failed)
+                            is UpdateResult.Installed -> r.packs.joinToString("\n") { (t, v) -> res.getString(R.string.updates_installed, t, v) }
+                            UpdateResult.UpToDate -> res.getString(R.string.updates_up_to_date)
+                            is UpdateResult.Failed -> res.getString(R.string.updates_failed)
                         }
                         checking = false
                     }

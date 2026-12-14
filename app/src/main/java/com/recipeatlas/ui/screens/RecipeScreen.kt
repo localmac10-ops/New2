@@ -68,7 +68,9 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -129,6 +131,7 @@ fun RecipeScreen(nav: Nav, id: String, settings: AppSettings) {
     val scope = rememberCoroutineScope()
     val fmt = rememberAmountFormatter()
     val ctx = LocalContext.current
+    val res = LocalResources.current
     val isFav = r.id in favs
     val groceryTitle = stringResource(R.string.grocery_list_title, LocalDate.now().toString())
 
@@ -183,7 +186,7 @@ fun RecipeScreen(nav: Nav, id: String, settings: AppSettings) {
                     FilledTonalButton(onClick = {
                         c.appScope.launch {
                             val n = c.user.addToGrocery(mapOf(r.id to servings), cat.ingredients, groceryskip(cat, pantry, settings), groceryTitle, fmt::format)
-                            snack.showSnackbar(ctx.resources.getQuantityString(R.plurals.added_to_grocery, n, n))
+                            snack.showSnackbar(res.getQuantityString(R.plurals.added_to_grocery, n, n))
                         }
                     }, Modifier.weight(1f)) {
                         Icon(Icons.Filled.ShoppingCart, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.add_to_grocery), maxLines = 1)
@@ -287,7 +290,7 @@ fun RecipeScreen(nav: Nav, id: String, settings: AppSettings) {
             val logId = c.user.logCook(r, cat.countries[r.country]?.region, com.recipeatlas.domain.Diet.toMask(r.diets))
             if (rating != null || !note.isNullOrBlank()) c.user.rateCook(logId, rating, note)
         }
-        scope.launch { snack.showSnackbar(ctx.getString(R.string.cooked_stamp, cat.countryName(r.country))) }
+        scope.launch { snack.showSnackbar(res.getString(R.string.cooked_stamp, cat.countryName(r.country))) }
     }
 }
 
@@ -440,7 +443,7 @@ fun PlanDialog(onDismiss: () -> Unit, onPick: (epochDay: Long, slot: String) -> 
                     (0L..13L).forEach { i ->
                         val d = today.plusDays(i)
                         androidx.compose.material3.FilterChip(selected = day == d.toEpochDay(), onClick = { day = d.toEpochDay() },
-                            label = { Text(d.dayOfWeek.getDisplayName(java.time.format.TextStyle.SHORT, java.util.Locale.getDefault()) + " " + d.dayOfMonth) })
+                            label = { Text(d.dayOfWeek.getDisplayName(java.time.format.TextStyle.SHORT, LocalConfiguration.current.locales[0]) + " " + d.dayOfMonth) })
                     }
                 }
                 Spacer(Modifier.height(8.dp))

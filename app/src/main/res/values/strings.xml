@@ -262,7 +262,7 @@
 
     <!-- Passport -->
     <string name="passport_title">Atlas Passport</string>
-    <string name="passport_stats">%1$d countries · %2$d cuisines · %3$d dishes cooked</string>
+    <string name="passport_stats">Countries: %1$d · Cuisines: %2$d · Dishes cooked: %3$d</string>
     <string name="passport_streak">%1$d-day streak</string>
     <plurals name="passport_best_streak">
         <item quantity="one">Best streak: %1$d day</item>

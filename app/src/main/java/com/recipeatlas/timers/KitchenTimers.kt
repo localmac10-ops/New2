@@ -1,6 +1,7 @@
 package com.recipeatlas.timers
 
 import android.Manifest
+import android.annotation.SuppressLint
 import android.app.AlarmManager
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -135,6 +136,7 @@ class KitchenTimers(private val context: Context, private val scope: CoroutineSc
         postRunning(t)
     }
 
+    @SuppressLint("MissingPermission") // guarded by notificationsAllowed() on the next line
     private fun postRunning(t: KitchenTimer) {
         if (!notificationsAllowed(context)) return
         val n = NotificationCompat.Builder(context, CHANNEL_RUNNING)
@@ -189,6 +191,7 @@ class KitchenTimers(private val context: Context, private val scope: CoroutineSc
 
 /** Fires when a timer ends, even if the app process was killed. */
 class TimerReceiver : BroadcastReceiver() {
+    @SuppressLint("MissingPermission") // guarded by KitchenTimers.notificationsAllowed() below
     override fun onReceive(context: Context, intent: Intent) {
         if (intent.action != KitchenTimers.ACTION_DONE) return
         val id = intent.getIntExtra(KitchenTimers.EXTRA_ID, -1)
