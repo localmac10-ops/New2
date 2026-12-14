@@ -1,0 +1,2067 @@
+{
+ "cuisine": "pakistani",
+ "recipes": [
+  {
+   "id": "chicken-karahi",
+   "title": "Chicken Karahi",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "main",
+   "description": "Bone-in chicken seared in a wok-like karahi with fresh tomatoes, ginger and green chillies until glossy and clinging.",
+   "story": "Karahi takes its name from the deep, round iron pan it is cooked and often served in. Roadside dhabas along the highways of Punjab and Khyber Pakhtunkhwa made it famous, cooking each order to the diner's request in front of them.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "one-pot",
+    "high-protein",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 900,
+     "unit": "g",
+     "note": "small bone-in pieces"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 5,
+     "unit": "piece",
+     "note": "ripe, quartered"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "coarsely crushed"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "toasted and crushed"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "coarsely ground"
+    },
+    {
+     "id": "green_chili",
+     "qty": 4,
+     "unit": "piece",
+     "note": "slit"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm, cut into fine julienne",
+     "group": "To finish"
+    },
+    {
+     "id": "curd",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "whisked",
+     "optional": true
+    },
+    {
+     "id": "garam_masala",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "To finish"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a karahi or wok over high heat until shimmering. Add the chicken and sear, turning, for 6-7 minutes until the pieces turn white and lightly golden.",
+     "timerSec": 420
+    },
+    {
+     "text": "Add the ginger-garlic paste and stir-fry for 1 minute until the raw smell is gone."
+    },
+    {
+     "text": "Lay the tomato quarters on top with the salt, cover and cook on medium heat for 8 minutes until the skins loosen.",
+     "timerSec": 480
+    },
+    {
+     "text": "Pick out the tomato skins with tongs, then mash the tomatoes into the chicken with your spoon while stirring hard over high heat."
+    },
+    {
+     "text": "Add the chilli powder, crushed coriander, cumin and black pepper. Keep stirring and scraping for 8-10 minutes until the sauce thickens and oil separates at the edges.",
+     "timerSec": 540
+    },
+    {
+     "text": "Stir in the green chillies and the yogurt if using, and cook for 3 more minutes until the gravy coats the chicken.",
+     "timerSec": 180
+    },
+    {
+     "text": "Finish with garam masala, ginger julienne and coriander. Serve straight from the pan with hot naan or roti."
+    }
+   ],
+   "tips": [
+    "Do not add water; the tomatoes and chicken juices make the sauce.",
+    "Small pieces cut from a whole bird cook faster and stay juicy."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#B5401F",
+     "#E07A2E",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "nihari-pakistani",
+   "title": "Nihari",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "main",
+   "description": "Beef shank slow-simmered overnight-style in a silky, spice-rich gravy, finished with ginger, chillies and lemon.",
+   "story": "Nihari comes from the Arabic word for morning, nahar, because it was traditionally simmered through the night and eaten after dawn prayers. It travelled from Old Delhi to Karachi and Lahore after 1947 and is now a beloved Pakistani breakfast and weekend dish.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 240,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "comfort",
+    "make-ahead",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 1200,
+     "unit": "g",
+     "note": "shank or shin on the bone, large chunks"
+    },
+    {
+     "id": "ghee",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "kashmiri_chili_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fennel_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "dry_ginger_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "garam_masala",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 2000,
+     "unit": "ml"
+    },
+    {
+     "id": "atta",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "for thickening"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "5 cm, julienned",
+     "group": "To finish"
+    },
+    {
+     "id": "green_chili",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To finish"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To finish"
+    },
+    {
+     "id": "lemon",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the ghee in a large heavy pot over medium heat. Fry the onion for 8 minutes until golden, then lift half of it out and set aside for garnish.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the beef and ginger-garlic paste and sear on medium-high heat for 8 minutes, turning, until browned on all sides.",
+     "timerSec": 480
+    },
+    {
+     "text": "Lower the heat, add all the ground spices, nutmeg and salt with a splash of water and fry for 2 minutes until fragrant and the ghee turns red."
+    },
+    {
+     "text": "Pour in the water, bring to a boil, then cover tightly and simmer on the lowest heat for 3 to 3½ hours, until the meat almost falls from the bone.",
+     "timerSec": 12600
+    },
+    {
+     "text": "Meanwhile dry-roast the atta in a small pan over low heat, stirring, for 5 minutes until nutty and light brown. Cool, then whisk with 1 cup water into a smooth slurry.",
+     "timerSec": 300
+    },
+    {
+     "text": "Pour the slurry slowly into the simmering pot while stirring. Cook uncovered for 20 minutes, stirring now and then, until the gravy is thick and glossy.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Skim off some of the red ghee that rises and spoon it back over each bowl. Serve topped with fried onion, ginger, chillies, coriander and lemon, with naan."
+    }
+   ],
+   "tips": [
+    "A pressure cooker cuts the simmer to about 1 hour, but the slow version gives the silkiest gravy.",
+    "Add a piece of bone marrow (nalli) for the classic richness."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#8E2C14",
+     "#C8611E",
+     "#E9D27A"
+    ]
+   }
+  },
+  {
+   "id": "chapli-kebab",
+   "title": "Chapli Kebab",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "main",
+   "description": "Wide, flat Peshawari beef patties studded with tomato, crushed coriander and pomegranate seed, shallow-fried till crisp-edged.",
+   "story": "Chapli kebab is the signature street food of Peshawar, named from the Pashto word chaprikh, meaning flat. Traditionally they are fried in tallow in huge pans and eaten with naan and green chutney.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "street-food",
+    "fried",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_mince",
+     "qty": 600,
+     "unit": "g",
+     "note": "with some fat"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped, squeezed dry"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped, seeds removed"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "toasted and crushed"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "toasted and crushed"
+    },
+    {
+     "id": "anardana",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "crushed"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cornmeal",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "maize flour, to bind"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml",
+     "note": "for shallow frying"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced into rounds",
+     "group": "To top"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Combine the mince with onion, chopped tomato, chillies, ginger-garlic paste, crushed spices, anardana, chilli flakes, salt and coriander leaves."
+    },
+    {
+     "text": "Add the egg and maize flour and knead with your hand for 2-3 minutes until the mixture is sticky and holds together."
+    },
+    {
+     "text": "Chill the mixture for 20 minutes so it firms up.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Wet your palms and press a lemon-sized ball into a thin round patty about 12 cm across. Press a tomato slice into the centre of each."
+    },
+    {
+     "text": "Heat the oil in a wide frying pan over medium-high heat. Fry 2-3 kebabs at a time for 3-4 minutes per side until deep brown and crisp at the edges.",
+     "timerSec": 420
+    },
+    {
+     "text": "Drain on paper and serve hot with naan, sliced onions and mint chutney."
+    }
+   ],
+   "tips": [
+    "Keep the patties thin; they should be lacy at the edges.",
+    "Squeeze the onion and tomato well or the kebabs will break in the pan."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6E3B1E",
+     "#C0392B",
+     "#7BA23F"
+    ]
+   }
+  },
+  {
+   "id": "bun-kebab",
+   "title": "Bun Kebab",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "snack",
+   "description": "Karachi's street burger: a spiced lentil-and-mince patty dipped in egg, fried and tucked into a soft bun with chutney and onions.",
+   "story": "Bun kebab is sold from carts across Karachi and Lahore, the patty sizzling on a big flat griddle beside a stack of soft buns. Many vendors make an all-lentil version for a cheaper bite.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "street-food",
+    "fried",
+    "lunchbox",
+    "budget"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "chana_dal",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "soaked 1 hour"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "roughly chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 480,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "burger_buns",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "mixed with 2 tbsp water and a pinch of sugar",
+     "group": "To serve"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced into rings",
+     "group": "To serve"
+    },
+    {
+     "id": "cabbage",
+     "qty": 1,
+     "unit": "cup",
+     "note": "shredded",
+     "group": "To serve"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the drained chana dal, mince, onion, garlic, ginger, dried chillies, cumin, salt and water in a pot. Bring to a boil and simmer covered on low heat for 30 minutes until the dal is soft.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Uncover and cook on medium heat, stirring, for 8-10 minutes until completely dry.",
+     "timerSec": 540
+    },
+    {
+     "text": "Cool slightly, then grind to a coarse, firm paste in a food processor or mash with a heavy pestle."
+    },
+    {
+     "text": "Shape into 6 patties the size of the buns, about 1.5 cm thick."
+    },
+    {
+     "text": "Heat 1 tbsp oil on a griddle over medium heat. Dip each patty in beaten egg and fry for 2 minutes per side until the egg coating is golden.",
+     "timerSec": 240
+    },
+    {
+     "text": "Toast the cut buns on the griddle with a little oil. Fill with a patty, a spoon of tamarind chutney, onion rings, cabbage and mint, and serve hot."
+    }
+   ],
+   "tips": [
+    "The mixture must be dry before grinding or the patties will be mushy.",
+    "For the classic 'anda shami' upgrade, fry an extra egg omelette-style around the patty."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C88A3A",
+     "#7A4A24",
+     "#E9C46A"
+    ]
+   }
+  },
+  {
+   "id": "sindhi-biryani-pakistani",
+   "title": "Sindhi Biryani",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "main",
+   "description": "Layered chicken biryani from Sindh, tangy with tomatoes, yogurt and dried plums, with soft potatoes tucked between the rice.",
+   "story": "Sindhi biryani is one of the most popular biryanis in Pakistan, especially in Karachi. Its signature touches are potatoes, dried plums (aloo bukhara) and a generous hand with green chillies and mint.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 60,
+   "difficulty": 3,
+   "spice": 3,
+   "tags": [
+    "rice",
+    "festive",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "eid",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "basmati_rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "rinsed, soaked 30 min"
+    },
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "peeled, halved"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "curd",
+     "qty": 1,
+     "unit": "cup",
+     "note": "whisked"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "biryani_masala",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "plum",
+     "qty": 8,
+     "unit": "piece",
+     "note": "dried plums (aloo bukhara)"
+    },
+    {
+     "id": "green_chili",
+     "qty": 6,
+     "unit": "piece",
+     "note": "slit"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "cloves",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 3000,
+     "unit": "ml",
+     "note": "for boiling the rice"
+    },
+    {
+     "id": "saffron",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "soaked in 3 tbsp warm milk",
+     "group": "To layer"
+    },
+    {
+     "id": "milk",
+     "qty": 45,
+     "unit": "ml",
+     "group": "To layer"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To layer"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a heavy pot over medium heat and fry the onions for 12-15 minutes, stirring, until deep golden. Remove a third for layering.",
+     "timerSec": 840
+    },
+    {
+     "text": "Fry the potatoes in the same oil for 6 minutes until lightly golden at the edges, then lift out.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the chicken and ginger-garlic paste; sear for 5 minutes. Add tomatoes, chilli powder, turmeric, biryani masala and 2 tsp salt and cook for 8 minutes until the tomatoes break down.",
+     "timerSec": 780
+    },
+    {
+     "text": "Stir in the yogurt, potatoes, dried plums and half the green chillies, mint and coriander. Cover and cook on low for 15 minutes until the chicken is tender and the masala is thick and oily.",
+     "timerSec": 900
+    },
+    {
+     "text": "Meanwhile boil the water with the remaining salt, bay leaves, cardamom and cloves. Add the drained rice and boil for 6 minutes until three-quarters cooked: the grain should still snap in the centre. Drain.",
+     "timerSec": 360
+    },
+    {
+     "text": "Spread half the rice over the chicken, scatter the remaining herbs, chillies, fried onions and lemon slices, then cover with the rest of the rice. Drizzle with the saffron milk."
+    },
+    {
+     "text": "Seal the pot with foil and a tight lid and cook on the lowest heat for 20 minutes (dum). Rest 5 minutes before gently mixing the layers as you serve.",
+     "timerSec": 1200
+    }
+   ],
+   "tips": [
+    "Use a flat griddle under the pot during dum so the bottom does not scorch.",
+    "Dried apricots can stand in for dried plums."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#E9D8A6",
+     "#D9822B",
+     "#6A994E"
+    ]
+   }
+  },
+  {
+   "id": "daal-mash",
+   "title": "Daal Mash",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "main",
+   "description": "Lahore-style dry-fried white urad dal, each grain separate, finished with a sizzling ghee tarka of garlic and chillies.",
+   "story": "Daal mash is a staple of Lahore's food streets and home kitchens alike, cooked until the lentils are just tender but still whole. It is eaten with roti and sliced onions, often alongside a meat curry.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "healthy",
+    "budget",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "urad_dal",
+     "qty": 1,
+     "unit": "cup",
+     "note": "rinsed, soaked 1 hour"
+    },
+    {
+     "id": "water",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm, julienned"
+    },
+    {
+     "id": "ghee",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Tarka"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tarka"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Tarka"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Tarka"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tarka"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "slit"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the drained dal in a pan with the water, turmeric, salt and half the ginger. Bring to a boil and skim the foam."
+    },
+    {
+     "text": "Simmer uncovered on medium-low heat for 20-25 minutes until the water is absorbed and the dal is tender but grains stay whole.",
+     "timerSec": 1380
+    },
+    {
+     "text": "Stir gently once or twice only; if it dries before the dal is soft, add a splash of hot water."
+    },
+    {
+     "text": "For the tarka, heat ghee in a small pan over medium heat. Add cumin and, when it crackles, the garlic. Fry until pale gold, about 1 minute."
+    },
+    {
+     "text": "Add the dried chillies and chilli powder, then immediately pour the sizzling tarka over the dal."
+    },
+    {
+     "text": "Top with remaining ginger, green chillies and coriander and serve with lemon and roti."
+    }
+   ],
+   "tips": [
+    "Soaking for an hour keeps the cooking time short and the grains intact.",
+    "Use oil instead of ghee for a vegan version."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#EFE3C2",
+     "#C97C2A",
+     "#5C8A3A"
+    ]
+   }
+  },
+  {
+   "id": "chana-chaat",
+   "title": "Chana Chaat",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "snack",
+   "description": "A tangy chickpea salad with potato, onion, tomato and tamarind, a fixture of every Pakistani iftar table.",
+   "story": "During Ramadan, chana chaat appears on almost every iftar spread in Pakistan next to pakoras and dates. Each family has its own balance of sour, sweet and spicy.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "no-cook",
+    "quick",
+    "healthy",
+    "street-food"
+   ],
+   "seasons": [
+    "ramadan",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "canned_chickpeas",
+     "qty": 2,
+     "unit": "cup",
+     "note": "drained"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "boiled, peeled and cubed"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "chaat_masala",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "roasted_cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse and drain the chickpeas well and put them in a large bowl with the potato cubes."
+    },
+    {
+     "text": "Whisk the tamarind paste with the sugar and 2 tbsp water until smooth."
+    },
+    {
+     "text": "Add onion, tomato, cucumber and green chillies to the bowl."
+    },
+    {
+     "text": "Sprinkle over the chaat masala, roasted cumin, chilli powder and salt, then pour on the tamarind and lemon juice."
+    },
+    {
+     "text": "Toss gently, fold in the coriander and mint, taste for salt and sourness, and serve within 30 minutes."
+    }
+   ],
+   "tips": [
+    "Add the tomatoes and salt only just before serving so the chaat does not turn watery.",
+    "A spoon of yogurt on top makes it dahi chana chaat."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9B26F",
+     "#C0392B",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "lahori-chanay",
+   "title": "Lahori Chanay",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "breakfast",
+   "description": "Slow-cooked, thick chickpea curry from Lahore's breakfast stalls, meant for scooping with puri or kulcha.",
+   "story": "Weekend breakfast in Lahore often means halwa puri: crisp puris, semolina halwa and a pot of spicy chickpeas. The chanay are cooked soft and slightly mashed so the gravy turns creamy.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 70,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "breakfast",
+    "curry",
+    "budget",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "chickpeas",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 1400,
+     "unit": "ml"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "pureed"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "garam_masala",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "anardana",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "ground"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "julienned",
+     "group": "To finish"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To finish"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the soaked chickpeas and simmer them with fresh water, baking soda and 1 tsp salt for 50-60 minutes until very soft (or pressure-cook 20 minutes).",
+     "timerSec": 3300
+    },
+    {
+     "text": "Meanwhile heat the oil in a heavy pan over medium heat and fry the onions for 10 minutes until golden brown.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the ginger-garlic paste and fry 1 minute, then the tomato puree, chilli, turmeric, coriander, cumin and remaining salt. Cook for 8-10 minutes until the oil separates.",
+     "timerSec": 540
+    },
+    {
+     "text": "Add the chickpeas with their cooking liquid and simmer for 15 minutes, mashing about a quarter of the chickpeas against the pot to thicken the gravy.",
+     "timerSec": 900
+    },
+    {
+     "text": "Stir in garam masala and anardana and cook 2 more minutes."
+    },
+    {
+     "text": "Serve hot topped with ginger, chillies and coriander, with puri, kulcha or naan."
+    }
+   ],
+   "tips": [
+    "The baking soda softens the chickpeas faster; do not use more or they taste soapy.",
+    "Chanay taste even better reheated the next morning."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#B8692E",
+     "#D9A441",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "sheer-khurma",
+   "title": "Sheer Khurma",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "dessert",
+   "description": "Creamy milk pudding with toasted vermicelli, dates and nuts, served on the morning of Eid.",
+   "story": "Sheer khurma means 'milk with dates' in Persian. On Eid ul-Fitr, Pakistani families serve it to every visitor after the morning prayer, and pots are passed between neighbours.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "festive",
+    "comfort"
+   ],
+   "seasons": [
+    "eid",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "ghee",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "wheat_vermicelli",
+     "qty": 1,
+     "unit": "cup",
+     "note": "broken into 3 cm pieces"
+    },
+    {
+     "id": "milk",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "dates",
+     "qty": 10,
+     "unit": "piece",
+     "note": "pitted and sliced"
+    },
+    {
+     "id": "almonds",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "slivered"
+    },
+    {
+     "id": "pistachios",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "slivered"
+    },
+    {
+     "id": "cashews",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "raisins",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 5,
+     "unit": "piece",
+     "note": "lightly crushed"
+    },
+    {
+     "id": "condensed_milk",
+     "qty": 60,
+     "unit": "ml",
+     "optional": true
+    },
+    {
+     "id": "rose_water",
+     "qty": 5,
+     "unit": "ml",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the milk to a boil in a heavy pot with the cardamom, then simmer on low for 15 minutes, stirring often, until slightly reduced.",
+     "timerSec": 900
+    },
+    {
+     "text": "Meanwhile heat the ghee in a frying pan over medium-low heat. Fry the almonds, pistachios and cashews for 2 minutes until lightly golden, then add the raisins until they puff. Lift out."
+    },
+    {
+     "text": "In the same ghee, fry the vermicelli for 3-4 minutes, stirring, until evenly golden brown.",
+     "timerSec": 240
+    },
+    {
+     "text": "Add the vermicelli and dates to the milk and simmer for 8 minutes until the vermicelli is soft.",
+     "timerSec": 480
+    },
+    {
+     "text": "Stir in the sugar and condensed milk if using, and cook 3 more minutes. Remove from heat and add most of the nuts and the rose water.",
+     "timerSec": 180
+    },
+    {
+     "text": "Serve warm or chilled, topped with the remaining nuts. It thickens as it cools, so loosen with a little milk if needed."
+    }
+   ],
+   "tips": [
+    "Soak the dates in warm milk for 30 minutes beforehand for a deeper flavour.",
+    "Make it the night before Eid; it keeps 2 days in the fridge."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F3E7CF",
+     "#B07A3E",
+     "#7BA23F"
+    ]
+   }
+  },
+  {
+   "id": "iftar-pakoray",
+   "title": "Iftar Pakoray",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "snack",
+   "description": "Crisp gram-flour fritters packed with potato, onion and spinach, the crunchy heart of a Ramadan iftar.",
+   "story": "Hot pakoras are so tied to breaking the fast in Pakistan that many homes fry a batch every evening of Ramadan. They are eaten with tamarind or mint chutney and sweet tea.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "fried",
+    "street-food",
+    "party",
+    "budget"
+   ],
+   "seasons": [
+    "ramadan",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "besan",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "rice_flour",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cut into thin matchsticks"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "spinach",
+     "qty": 1,
+     "unit": "cup",
+     "note": "shredded"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "crushed"
+    },
+    {
+     "id": "anardana",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "crushed"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "ajwain",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "note": "approximately"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for deep frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the onion, potato, spinach and salt in a bowl and leave 10 minutes so the vegetables release moisture.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add besan, rice flour, all the spices, chillies, coriander and baking soda. Sprinkle in water a little at a time, mixing, until the batter just coats the vegetables thickly."
+    },
+    {
+     "text": "Heat the oil in a karahi over medium heat to about 175°C; a drop of batter should rise slowly with steady bubbles."
+    },
+    {
+     "text": "Drop small, rough spoonfuls into the oil without crowding. Fry for 4-5 minutes, turning, until deep golden and crisp.",
+     "timerSec": 300
+    },
+    {
+     "text": "Drain on a rack or paper and serve hot with chutney."
+    }
+   ],
+   "tips": [
+    "Keep the batter thick; the vegetables should do most of the binding.",
+    "If the oil is too hot, the outside browns before the potato cooks."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#C98A2B",
+     "#8E5A1E",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "aloo-gosht",
+   "title": "Aloo Gosht",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "main",
+   "description": "Everyday mutton and potato curry in a thin, peppery tomato-onion gravy made for soaking into roti.",
+   "story": "Aloo gosht is the Sunday curry of countless Pakistani homes, stretching a modest amount of meat with potatoes. Its gravy is kept looser than a karahi so it can be mopped up with chapati or rice.",
+   "servings": 5,
+   "prepMin": 15,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "comfort",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "mutton",
+     "qty": 750,
+     "unit": "g",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 1.5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "curd",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "potato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "peeled, halved"
+    },
+    {
+     "id": "water",
+     "qty": 900,
+     "unit": "ml"
+    },
+    {
+     "id": "garam_masala",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To finish"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "slit",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a pressure cooker or heavy pot over medium heat. Add the bay leaf and onions and fry for 10 minutes until golden brown.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the mutton and ginger-garlic paste and sear on high heat for 5 minutes, stirring.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add tomatoes, yogurt, chilli, turmeric, coriander and salt. Fry (bhuna) for 10-12 minutes, adding splashes of water, until the oil separates and the meat is coated in a thick masala.",
+     "timerSec": 660
+    },
+    {
+     "text": "Add 600 ml water, cover and simmer for 45 minutes (or pressure-cook for 20 minutes) until the meat is nearly tender.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Add the potatoes and the remaining water and cook for 15-20 minutes until the potatoes are soft and the gravy is the consistency you like.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Sprinkle garam masala, coriander and green chillies and serve with roti or plain rice."
+    }
+   ],
+   "tips": [
+    "Cut the potatoes large so they hold their shape.",
+    "Lamb or beef work the same way with adjusted cooking time."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#A0461E",
+     "#E0B04B",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "doodh-patti",
+   "title": "Doodh Patti Chai",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "drink",
+   "description": "Strong tea brewed directly in milk until deep caramel-coloured, sweet and creamy, Pakistan's everyday cup.",
+   "story": "Doodh patti means 'milk and leaves': unlike chai made with water, the tea is boiled in milk alone. It is served at roadside dhabas and offices all day long.",
+   "servings": 2,
+   "prepMin": 2,
+   "cookMin": 8,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "winter",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "milk",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "tea_leaves",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "strong loose black tea"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tsp",
+     "note": "or to taste"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pour the milk into a small saucepan with the cardamom, if using, and bring it to a boil over medium heat."
+    },
+    {
+     "text": "Add the tea leaves and sugar and lower the heat so it simmers without boiling over."
+    },
+    {
+     "text": "Simmer for 4-5 minutes, lifting the pan off the heat whenever it rises, until the tea is a deep tan colour.",
+     "timerSec": 270
+    },
+    {
+     "text": "Pour from a little height through a strainer into cups to make it frothy, and serve hot."
+    }
+   ],
+   "tips": [
+    "Pulling the tea back and forth between two pots makes the creamy froth dhabas are known for."
+   ],
+   "art": {
+    "vessel": "cup",
+    "colors": [
+     "#C49A6C",
+     "#8B5A2B",
+     "#F2E3CC"
+    ]
+   }
+  },
+  {
+   "id": "haleem-pakistani",
+   "title": "Haleem",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "main",
+   "description": "Wheat, barley and lentils slow-cooked with beef and spices, then beaten into a thick, stretchy porridge topped with fried onions.",
+   "story": "Haleem traces back to the Arab dish harees and became a Muharram and Ramadan tradition in South Asia. In Pakistan, families gather to take turns stirring and beating the huge pots, called 'ghotna'.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 240,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "comfort",
+    "high-protein",
+    "make-ahead",
+    "festive"
+   ],
+   "seasons": [
+    "ramadan",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "broken_wheat",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "pearl_barley",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "chana_dal",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "soaked 2 hours"
+    },
+    {
+     "id": "masoor_dal",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "moong_dal",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "rice",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "beef",
+     "qty": 900,
+     "unit": "g",
+     "note": "boneless chunks"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "thinly sliced, divided"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garam_masala",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 3000,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "julienned",
+     "group": "To finish"
+    },
+    {
+     "id": "green_chili",
+     "qty": 4,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "To finish"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To finish"
+    },
+    {
+     "id": "lemon",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To finish"
+    },
+    {
+     "id": "chaat_masala",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true,
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the drained wheat, barley, all the dals and rice with 1.5 litres of water and 1 tsp of the salt for 1½ hours on low heat until completely soft (or pressure-cook 40 minutes). Blend or whisk to a coarse paste.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Meanwhile heat the oil in a large heavy pot over medium heat and fry three of the onions for 15 minutes until deep brown and crisp. Remove half for garnish.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the beef and ginger-garlic paste to the pot and sear for 8 minutes. Add chilli, turmeric, coriander and the remaining salt and fry for 5 minutes until fragrant.",
+     "timerSec": 780
+    },
+    {
+     "text": "Add 1.5 litres of water, cover and simmer for 2 hours until the meat shreds easily (or pressure-cook 45 minutes).",
+     "timerSec": 7200
+    },
+    {
+     "text": "Shred the meat in the pot with a wooden masher or whisk. Add the grain paste and cook on low heat for 30-40 minutes, stirring and beating hard every few minutes, until thick and stringy.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Stir in garam masala. Fry the last onion in a little oil until golden and pour it over the pot as a tarka."
+    },
+    {
+     "text": "Serve in bowls topped with fried onions, ginger, chillies, mint, lemon and chaat masala, with naan."
+    }
+   ],
+   "tips": [
+    "Stir from the bottom; haleem catches easily once the grains are added.",
+    "Freezes well in portions for Ramadan."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#8A5A35",
+     "#C79A57",
+     "#5E8C31"
+    ]
+   }
+  },
+  {
+   "id": "zarda-pakistani",
+   "title": "Zarda",
+   "country": "PK",
+   "cuisine": "pakistani",
+   "course": "dessert",
+   "description": "Fragrant sweet yellow rice studded with nuts, raisins and cardamom, the classic wedding and Eid dessert.",
+   "story": "Zarda takes its name from the Persian word zard, meaning yellow. It is served at Pakistani weddings, Eid lunches and religious gatherings, often with colourful candied fruit on top.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "festive",
+    "rice",
+    "party"
+   ],
+   "seasons": [
+    "eid",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "basmati_rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "rinsed, soaked 30 min"
+    },
+    {
+     "id": "water",
+     "qty": 2000,
+     "unit": "ml"
+    },
+    {
+     "id": "saffron",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "soaked in 2 tbsp warm milk"
+    },
+    {
+     "id": "milk",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "ghee",
+     "qty": 75,
+     "unit": "ml"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "cloves",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "almonds",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "slivered"
+    },
+    {
+     "id": "pistachios",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "slivered"
+    },
+    {
+     "id": "raisins",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "desiccated_coconut",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "flaked"
+    },
+    {
+     "id": "kewra_water",
+     "qty": 5,
+     "unit": "ml",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the water to a rolling boil. Add the drained rice and a pinch of the saffron and boil for 6-7 minutes until three-quarters cooked. Drain.",
+     "timerSec": 390
+    },
+    {
+     "text": "Heat the ghee in a heavy pot over medium-low heat. Add the cardamom and cloves and let them sizzle for 30 seconds."
+    },
+    {
+     "text": "Add the almonds, pistachios, coconut and raisins and fry for 1-2 minutes until the almonds are pale gold."
+    },
+    {
+     "text": "Add the sugar with 120 ml water and stir until it dissolves into a light syrup, about 2 minutes."
+    },
+    {
+     "text": "Gently fold in the rice so it is coated in the syrup. Drizzle the saffron milk and kewra water over the top."
+    },
+    {
+     "text": "Cover tightly and cook on the lowest heat for 15-20 minutes until the syrup is absorbed and the grains are glossy and separate.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Rest 10 minutes, then fluff gently and serve warm.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Use aged basmati so the grains stay long and separate in the syrup.",
+    "Do not stir after adding the rice or the grains will break."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2B705",
+     "#F7E3A1",
+     "#7BA23F"
+    ]
+   }
+  }
+ ]
+}
