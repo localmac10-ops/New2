@@ -1,0 +1,374 @@
+{"cuisine": "kashmiri", "recipes": [
+{
+  "id": "rogan-josh", "title": "Rogan Josh", "country": "IN", "cuisine": "kashmiri", "course": "main",
+  "description": "Lamb braised in ghee with Kashmiri chilies, fennel and dry ginger into a deep red, aromatic curry.",
+  "story": "Rogan josh is one of the pillars of the Kashmiri wazwan feast. In the Kashmiri Pandit style it is made without onion or garlic, its colour coming from Kashmiri chilies and its fragrance from fennel and dry ginger.",
+  "servings": 6, "prepMin": 15, "cookMin": 90, "difficulty": 2, "spice": 2,
+  "tags": ["curry", "festive", "high-protein"], "seasons": ["winter", "eid", "diwali"],
+  "ingredients": [
+    {"id": "lamb", "qty": 1, "unit": "kg", "note": "bone-in shoulder pieces"},
+    {"id": "mustard_oil", "qty": 4, "unit": "tbsp"},
+    {"id": "ghee", "qty": 2, "unit": "tbsp"},
+    {"id": "asafoetida", "qty": 0.25, "unit": "tsp", "note": "dissolved in 2 tbsp water"},
+    {"id": "black_cardamom", "qty": 2, "unit": "piece"},
+    {"id": "green_cardamom", "qty": 5, "unit": "piece"},
+    {"id": "cloves", "qty": 5, "unit": "piece"},
+    {"id": "cinnamon_stick", "qty": 2, "unit": "piece"},
+    {"id": "bay_leaf", "qty": 2, "unit": "piece"},
+    {"id": "curd", "qty": 1, "unit": "cup", "note": "whisked smooth"},
+    {"id": "kashmiri_chili_powder", "qty": 3, "unit": "tbsp", "note": "mixed with 0.5 cup water"},
+    {"id": "fennel_powder", "qty": 2, "unit": "tsp"},
+    {"id": "dry_ginger_powder", "qty": 1.5, "unit": "tsp"},
+    {"id": "salt", "qty": 2, "unit": "tsp"},
+    {"id": "water", "qty": 2.5, "unit": "cup", "note": "hot"},
+    {"id": "garam_masala", "qty": 0.5, "unit": "tsp"}
+  ],
+  "steps": [
+    {"text": "Heat mustard oil in a heavy pot until it smokes, then lower the heat and add the ghee and the whole spices."},
+    {"text": "Add the lamb and asafoetida water and sear on high heat for 10 minutes, stirring, until the pieces are browned and the liquid has evaporated.", "timerSec": 600},
+    {"text": "Lower the heat and add the curd a little at a time, stirring constantly, until it is absorbed, about 5 minutes.", "timerSec": 300},
+    {"text": "Add the chili water and cook 3-4 minutes until the oil turns red and rises.", "timerSec": 210},
+    {"text": "Stir in fennel powder, dry ginger and salt, then the hot water; cover and simmer on low heat for 60-70 minutes until the lamb is tender.", "timerSec": 3900},
+    {"text": "Uncover and reduce for a few minutes until the gravy is thick and a layer of red oil floats on top; sprinkle garam masala and serve with steamed rice.", "timerSec": 300}
+  ],
+  "tips": ["Mixing the chili powder with water first keeps it from burning and gives a vivid red colour."],
+  "art": {"vessel": "pot", "colors": ["#9E1B14", "#C9381E", "#F0D9B5"]}
+},
+{
+  "id": "kashmiri-yakhni", "title": "Kashmiri Mutton Yakhni", "country": "IN", "cuisine": "kashmiri", "course": "main",
+  "description": "Tender mutton in a delicate yogurt gravy perfumed with fennel, cardamom and dried mint.",
+  "story": "Yakhni is the gentle, pale counterpart to rogan josh in Kashmiri cooking, simmered in yogurt with no chili, and is served at both everyday meals and the wazwan.",
+  "servings": 6, "prepMin": 15, "cookMin": 80, "difficulty": 2, "spice": 0,
+  "tags": ["curry", "comfort", "festive"], "seasons": ["winter", "eid"],
+  "ingredients": [
+    {"id": "mutton", "qty": 1, "unit": "kg", "note": "bone-in pieces"},
+    {"id": "water", "qty": 4, "unit": "cup"},
+    {"id": "black_cardamom", "qty": 2, "unit": "piece"},
+    {"id": "green_cardamom", "qty": 4, "unit": "piece"},
+    {"id": "cloves", "qty": 4, "unit": "piece"},
+    {"id": "cinnamon_stick", "qty": 1, "unit": "piece"},
+    {"id": "bay_leaf", "qty": 2, "unit": "piece"},
+    {"id": "salt", "qty": 2, "unit": "tsp"},
+    {"id": "curd", "qty": 2, "unit": "cup", "note": "full-fat"},
+    {"id": "fennel_powder", "qty": 2, "unit": "tsp"},
+    {"id": "dry_ginger_powder", "qty": 1, "unit": "tsp"},
+    {"id": "mustard_oil", "qty": 3, "unit": "tbsp"},
+    {"id": "asafoetida", "qty": 0.25, "unit": "tsp"},
+    {"id": "dried_mint", "qty": 1, "unit": "tsp"},
+    {"id": "cardamom_powder", "qty": 0.25, "unit": "tsp"}
+  ],
+  "steps": [
+    {"text": "Simmer the mutton with water, whole spices and salt, covered, for 50-60 minutes until tender; keep the stock.", "timerSec": 3300},
+    {"text": "Whisk the curd with fennel and dry ginger powder in a heavy pot until smooth."},
+    {"text": "Place the pot on low-medium heat and stir constantly in one direction until the curd comes to a boil and thickens, 8-10 minutes; this stops it splitting.", "timerSec": 540},
+    {"text": "Add the mutton and about 1.5 cups of its stock and simmer 10 minutes until the gravy is creamy.", "timerSec": 600},
+    {"text": "Heat mustard oil until it smokes, cool for a moment, add asafoetida and pour over the yakhni."},
+    {"text": "Crush the dried mint over the top, sprinkle cardamom and serve with steamed rice."}
+  ],
+  "tips": ["Use thick, fresh curd; sour curd makes yakhni sharp."],
+  "art": {"vessel": "bowl", "colors": ["#F4ECDA", "#D8C7A4", "#7A9A5C"]}
+},
+{
+  "id": "tabak-maaz", "title": "Tabak Maaz", "country": "IN", "cuisine": "kashmiri", "course": "snack",
+  "description": "Lamb ribs simmered in milk and spices, then fried in ghee until crisp outside and meltingly tender within.",
+  "story": "Tabak maaz is a celebrated starter of the Kashmiri wazwan, the ribs first cooked soft in spiced milk and then fried until crackling.",
+  "servings": 4, "prepMin": 10, "cookMin": 60, "difficulty": 2, "spice": 1,
+  "tags": ["fried", "festive", "party"], "seasons": ["winter", "eid"],
+  "ingredients": [
+    {"id": "lamb_chops", "qty": 8, "unit": "piece", "note": "rib cut in two-bone pieces"},
+    {"id": "milk", "qty": 500, "unit": "ml"},
+    {"id": "water", "qty": 1, "unit": "cup"},
+    {"id": "fennel_powder", "qty": 1, "unit": "tsp"},
+    {"id": "dry_ginger_powder", "qty": 1, "unit": "tsp"},
+    {"id": "turmeric_powder", "qty": 0.25, "unit": "tsp"},
+    {"id": "black_cardamom", "qty": 1, "unit": "piece"},
+    {"id": "green_cardamom", "qty": 3, "unit": "piece"},
+    {"id": "cloves", "qty": 3, "unit": "piece"},
+    {"id": "cinnamon_stick", "qty": 1, "unit": "piece"},
+    {"id": "bay_leaf", "qty": 1, "unit": "piece"},
+    {"id": "salt", "qty": 1, "unit": "tsp"},
+    {"id": "ghee", "qty": 4, "unit": "tbsp", "note": "for frying"},
+    {"id": "kashmiri_chili_powder", "qty": 0.5, "unit": "tsp", "optional": true}
+  ],
+  "steps": [
+    {"text": "Put the ribs, milk, water, ground and whole spices and salt in a wide pan and bring to a boil."},
+    {"text": "Simmer on low heat, partly covered, for 45-50 minutes until the meat is very tender and nearly all the liquid has evaporated.", "timerSec": 2850},
+    {"text": "Lift out the ribs carefully so they do not fall apart and let them dry for a few minutes."},
+    {"text": "Heat the ghee in a heavy pan over medium-high heat and fry the ribs 3-4 minutes per side until deep golden and crisp.", "timerSec": 420},
+    {"text": "Dust lightly with Kashmiri chili if you like and serve hot."}
+  ],
+  "tips": ["Choose ribs with a good fat layer; that is what turns crisp in the ghee."],
+  "art": {"vessel": "plate", "colors": ["#8B4513", "#C67B3E", "#F2D7A6"]}
+},
+{
+  "id": "kashmiri-dum-aloo", "title": "Kashmiri Dum Aloo", "country": "IN", "cuisine": "kashmiri", "course": "main",
+  "description": "Fried baby potatoes slow-cooked in a vivid red yogurt gravy fragrant with fennel and dry ginger.",
+  "story": "Dum aloo of the Kashmiri Pandit kitchen uses no onion, garlic or tomato; the potatoes are pricked, fried and cooked slowly on dum in yogurt and Kashmiri chili.",
+  "servings": 4, "prepMin": 20, "cookMin": 40, "difficulty": 2, "spice": 2,
+  "tags": ["curry", "festive"], "seasons": ["everyday", "diwali"],
+  "ingredients": [
+    {"id": "baby_potato", "qty": 600, "unit": "g", "note": "boiled 8 min, peeled, pricked all over"},
+    {"id": "mustard_oil", "qty": 5, "unit": "tbsp"},
+    {"id": "asafoetida", "qty": 0.25, "unit": "tsp"},
+    {"id": "cloves", "qty": 3, "unit": "piece"},
+    {"id": "black_cardamom", "qty": 1, "unit": "piece"},
+    {"id": "green_cardamom", "qty": 3, "unit": "piece"},
+    {"id": "cinnamon_stick", "qty": 1, "unit": "piece"},
+    {"id": "kashmiri_chili_powder", "qty": 2, "unit": "tbsp", "note": "mixed with 0.25 cup water"},
+    {"id": "curd", "qty": 1, "unit": "cup", "note": "whisked"},
+    {"id": "fennel_powder", "qty": 2, "unit": "tsp"},
+    {"id": "dry_ginger_powder", "qty": 1, "unit": "tsp"},
+    {"id": "salt", "qty": 1.25, "unit": "tsp"},
+    {"id": "water", "qty": 1, "unit": "cup"},
+    {"id": "garam_masala", "qty": 0.5, "unit": "tsp"}
+  ],
+  "steps": [
+    {"text": "Heat the mustard oil until it smokes, lower the heat, and fry the potatoes 8-10 minutes, turning, until golden and crisp-skinned; lift out.", "timerSec": 540},
+    {"text": "In the same oil add asafoetida and whole spices, then take the pan off the heat and stir in the chili water.", "timerSec": 30},
+    {"text": "Return to low heat and add the curd gradually, stirring constantly, then fennel, dry ginger and salt; cook 5 minutes until the oil separates.", "timerSec": 300},
+    {"text": "Add the potatoes and water, cover tightly and cook on the lowest heat for 15-20 minutes so the potatoes absorb the gravy.", "timerSec": 1080},
+    {"text": "Sprinkle garam masala and serve with rice or puri."}
+  ],
+  "tips": ["Pricking the potatoes lets the gravy soak right into the centre."],
+  "art": {"vessel": "bowl", "colors": ["#B3261E", "#E07B39", "#F3E0B5"]}
+},
+{
+  "id": "nadru-yakhni", "title": "Nadru Yakhni", "country": "IN", "cuisine": "kashmiri", "course": "main",
+  "description": "Crunchy lotus stem slices simmered in a pale, fennel-scented yogurt gravy with dried mint.",
+  "story": "Lotus stem, called nadru, grows in the lakes of Kashmir such as the Dal and is a much-loved vegetable there; nadru yakhni is a classic Pandit dish for festivals.",
+  "servings": 4, "prepMin": 15, "cookMin": 35, "difficulty": 2, "spice": 0,
+  "tags": ["curry", "festive"], "seasons": ["winter", "everyday"],
+  "ingredients": [
+    {"id": "lotus_stem", "qty": 2, "unit": "piece", "note": "peeled, cut on the diagonal into 4 cm pieces"},
+    {"id": "water", "qty": 3, "unit": "cup"},
+    {"id": "salt", "qty": 1.25, "unit": "tsp"},
+    {"id": "curd", "qty": 1.5, "unit": "cup", "note": "full-fat"},
+    {"id": "fennel_powder", "qty": 2, "unit": "tsp"},
+    {"id": "dry_ginger_powder", "qty": 1, "unit": "tsp"},
+    {"id": "mustard_oil", "qty": 3, "unit": "tbsp"},
+    {"id": "asafoetida", "qty": 0.25, "unit": "tsp"},
+    {"id": "cloves", "qty": 3, "unit": "piece"},
+    {"id": "black_cardamom", "qty": 1, "unit": "piece"},
+    {"id": "green_cardamom", "qty": 3, "unit": "piece"},
+    {"id": "bay_leaf", "qty": 1, "unit": "piece"},
+    {"id": "dried_mint", "qty": 1, "unit": "tsp"}
+  ],
+  "steps": [
+    {"text": "Wash the lotus stem pieces well, rinsing out any mud from the holes. Boil in water with a little salt for 15 minutes until tender but still crunchy; drain, keeping the water.", "timerSec": 900},
+    {"text": "Whisk the curd with fennel and dry ginger until smooth."},
+    {"text": "Heat mustard oil until it smokes, lower the heat, add asafoetida and the whole spices."},
+    {"text": "Pour in the curd and stir constantly over low-medium heat until it boils and thickens, about 8 minutes.", "timerSec": 480},
+    {"text": "Add the lotus stem, remaining salt and about a cup of the cooking water; simmer 8-10 minutes until creamy.", "timerSec": 540},
+    {"text": "Crush the dried mint over the top and serve with steamed rice."}
+  ],
+  "tips": ["Choose lotus stems that are closed at both ends; they will be cleaner inside."],
+  "art": {"vessel": "bowl", "colors": ["#F3EBDD", "#C8B58F", "#7C9E5A"]}
+},
+{
+  "id": "haak", "title": "Haak", "country": "IN", "cuisine": "kashmiri", "course": "side",
+  "description": "Whole collard greens simmered simply in mustard oil with asafoetida and a dried red chili.",
+  "story": "Haak, a type of collard green, is eaten almost daily in Kashmir with rice. The leaves are cooked whole with very little spice so their own flavour comes through.",
+  "servings": 4, "prepMin": 10, "cookMin": 25, "difficulty": 1, "spice": 1,
+  "tags": ["healthy", "budget", "quick", "one-pot"], "seasons": ["everyday", "winter"],
+  "ingredients": [
+    {"id": "collard_greens", "qty": 8, "unit": "cup", "note": "about 500 g, whole leaves, tough stems trimmed"},
+    {"id": "mustard_oil", "qty": 3, "unit": "tbsp"},
+    {"id": "asafoetida", "qty": 0.25, "unit": "tsp"},
+    {"id": "kashmiri_dried_chili", "qty": 2, "unit": "piece"},
+    {"id": "salt", "qty": 1, "unit": "tsp"},
+    {"id": "water", "qty": 2, "unit": "cup"}
+  ],
+  "steps": [
+    {"text": "Wash the collard leaves thoroughly and leave whole or halve the larger ones."},
+    {"text": "Heat mustard oil in a pot until it smokes, then lower the heat and add asafoetida and the dried chilies.", "timerSec": 30},
+    {"text": "Add water and salt and bring to a boil, then add the greens.", "timerSec": 120},
+    {"text": "Cover and cook on medium heat for 15-20 minutes until the leaves are tender and silky but still bright, with a little broth left.", "timerSec": 1080},
+    {"text": "Serve with steamed rice and the broth spooned over."}
+  ],
+  "tips": ["Do not chop the leaves finely; Kashmiris cook haak whole for its texture."],
+  "art": {"vessel": "bowl", "colors": ["#2F5D2F", "#4E7F3A", "#B3261E"]}
+},
+{
+  "id": "chok-wangun", "title": "Chok Wangun", "country": "IN", "cuisine": "kashmiri", "course": "side",
+  "description": "Sour, spicy eggplant fried in mustard oil and simmered with tamarind, fennel and Kashmiri chili.",
+  "story": "Chok wangun, sour brinjal, is a Kashmiri Pandit classic. Tamarind gives the tang, and like most Pandit dishes it is flavoured with fennel and dry ginger instead of onion and garlic.",
+  "servings": 4, "prepMin": 10, "cookMin": 30, "difficulty": 1, "spice": 2,
+  "tags": ["make-ahead", "budget"], "seasons": ["summer", "everyday"],
+  "ingredients": [
+    {"id": "small_eggplant", "qty": 8, "unit": "piece", "note": "quartered lengthwise, stems on"},
+    {"id": "mustard_oil", "qty": 5, "unit": "tbsp"},
+    {"id": "asafoetida", "qty": 0.25, "unit": "tsp"},
+    {"id": "kashmiri_chili_powder", "qty": 1.5, "unit": "tbsp"},
+    {"id": "turmeric_powder", "qty": 0.25, "unit": "tsp"},
+    {"id": "fennel_powder", "qty": 1.5, "unit": "tsp"},
+    {"id": "dry_ginger_powder", "qty": 1, "unit": "tsp"},
+    {"id": "tamarind_paste", "qty": 1.5, "unit": "tbsp"},
+    {"id": "salt", "qty": 1, "unit": "tsp"},
+    {"id": "water", "qty": 1, "unit": "cup"}
+  ],
+  "steps": [
+    {"text": "Heat mustard oil until it smokes, then fry the eggplants on medium heat for 6-8 minutes until browned and partly soft; lift out.", "timerSec": 420},
+    {"text": "Lower the heat, add asafoetida, then take the pan off the heat and stir in chili powder and turmeric with a splash of water."},
+    {"text": "Return to the heat, add water, tamarind, fennel, dry ginger and salt and bring to a boil.", "timerSec": 120},
+    {"text": "Add the eggplants and simmer, uncovered, 10-12 minutes until tender and the gravy has thickened to a glossy red coating.", "timerSec": 660},
+    {"text": "Serve warm or at room temperature with rice."}
+  ],
+  "tips": ["It tastes even better the next day as the eggplant absorbs the tamarind."],
+  "art": {"vessel": "bowl", "colors": ["#5C2A3C", "#B3261E", "#E07B39"]}
+},
+{
+  "id": "chaman-kaliya", "title": "Chaman Kaliya", "country": "IN", "cuisine": "kashmiri", "course": "main",
+  "description": "Fried paneer simmered in a golden turmeric and milk gravy with fennel and dry ginger.",
+  "story": "Chaman kaliya is a Kashmiri Pandit paneer dish whose yellow colour comes from turmeric. It contains no onion, garlic or tomato and is a festive favourite.",
+  "servings": 4, "prepMin": 10, "cookMin": 25, "difficulty": 1, "spice": 1,
+  "tags": ["curry", "high-protein", "quick", "festive"], "seasons": ["everyday", "diwali"],
+  "ingredients": [
+    {"id": "paneer", "qty": 400, "unit": "g", "note": "cut into thick 5 cm squares"},
+    {"id": "mustard_oil", "qty": 3, "unit": "tbsp"},
+    {"id": "asafoetida", "qty": 0.25, "unit": "tsp"},
+    {"id": "cloves", "qty": 3, "unit": "piece"},
+    {"id": "green_cardamom", "qty": 4, "unit": "piece"},
+    {"id": "black_cardamom", "qty": 1, "unit": "piece"},
+    {"id": "cinnamon_stick", "qty": 1, "unit": "piece"},
+    {"id": "bay_leaf", "qty": 1, "unit": "piece"},
+    {"id": "turmeric_powder", "qty": 1, "unit": "tsp"},
+    {"id": "fennel_powder", "qty": 1.5, "unit": "tsp"},
+    {"id": "dry_ginger_powder", "qty": 1, "unit": "tsp"},
+    {"id": "water", "qty": 1, "unit": "cup"},
+    {"id": "milk", "qty": 240, "unit": "ml"},
+    {"id": "salt", "qty": 1, "unit": "tsp"},
+    {"id": "cardamom_powder", "qty": 0.25, "unit": "tsp"},
+    {"id": "green_chili", "qty": 2, "unit": "piece", "note": "slit", "optional": true}
+  ],
+  "steps": [
+    {"text": "Heat the mustard oil until it smokes, then lower the heat and fry the paneer 2 minutes per side until lightly golden; lift out and drop into warm water to stay soft.", "timerSec": 240},
+    {"text": "In the same oil add asafoetida and the whole spices for 30 seconds."},
+    {"text": "Add turmeric, fennel and dry ginger with the water and simmer 5 minutes.", "timerSec": 300},
+    {"text": "Pour in the milk and salt and simmer gently 5 minutes, stirring.", "timerSec": 300},
+    {"text": "Add the drained paneer and green chilies and simmer 5 minutes until the gravy is slightly thickened; finish with cardamom powder and serve with rice.", "timerSec": 300}
+  ],
+  "tips": ["Keep the heat gentle after adding milk so it does not catch or split."],
+  "art": {"vessel": "bowl", "colors": ["#E8B923", "#F7E3A1", "#FFF8E1"]}
+},
+{
+  "id": "modur-pulao", "title": "Modur Pulao", "country": "IN", "cuisine": "kashmiri", "course": "main",
+  "description": "Sweet saffron rice cooked with milk, ghee, whole spices and plenty of dried fruit and nuts.",
+  "story": "Modur pulao, sweet pulao, is served at Kashmiri weddings and celebrations. It reflects the region's love of saffron, which is grown at Pampore.",
+  "servings": 6, "prepMin": 30, "cookMin": 35, "difficulty": 2, "spice": 0,
+  "tags": ["rice", "sweet", "festive"], "seasons": ["eid", "diwali", "winter"],
+  "ingredients": [
+    {"id": "basmati_rice", "qty": 2, "unit": "cup", "note": "soaked 30 min"},
+    {"id": "ghee", "qty": 5, "unit": "tbsp"},
+    {"id": "cloves", "qty": 5, "unit": "piece"},
+    {"id": "green_cardamom", "qty": 6, "unit": "piece"},
+    {"id": "cinnamon_stick", "qty": 2, "unit": "piece"},
+    {"id": "bay_leaf", "qty": 2, "unit": "piece"},
+    {"id": "milk", "qty": 240, "unit": "ml"},
+    {"id": "water", "qty": 2.5, "unit": "cup"},
+    {"id": "sugar", "qty": 0.66, "unit": "cup"},
+    {"id": "saffron", "qty": 0.25, "unit": "tsp", "note": "soaked in 3 tbsp warm milk"},
+    {"id": "salt", "qty": 0.25, "unit": "tsp"},
+    {"id": "almonds", "qty": 3, "unit": "tbsp", "note": "halved"},
+    {"id": "cashews", "qty": 3, "unit": "tbsp"},
+    {"id": "walnuts", "qty": 2, "unit": "tbsp", "note": "broken"},
+    {"id": "raisins", "qty": 3, "unit": "tbsp"},
+    {"id": "dried_apricots", "qty": 6, "unit": "piece", "note": "halved", "optional": true}
+  ],
+  "steps": [
+    {"text": "Fry the nuts, raisins and apricots in 2 tbsp ghee over low heat for 2 minutes until golden; set aside.", "timerSec": 120},
+    {"text": "Add the remaining ghee and the whole spices to the pot and fry 30 seconds."},
+    {"text": "Add the drained rice and stir gently 2 minutes until the grains turn opaque.", "timerSec": 120},
+    {"text": "Pour in milk, water and salt, bring to a boil, then cover and cook on low heat 10 minutes until the liquid is almost absorbed.", "timerSec": 600},
+    {"text": "Sprinkle the sugar and saffron milk over the rice and scatter half the fried fruit and nuts; do not stir."},
+    {"text": "Cover tightly and cook on the lowest heat for 12-15 minutes until the sugar melts in and the rice is tender.", "timerSec": 840},
+    {"text": "Fold gently, top with the remaining nuts and fruit and serve warm."}
+  ],
+  "tips": ["Add sugar only after the rice is mostly cooked, otherwise the grains stay hard."],
+  "art": {"vessel": "plate", "colors": ["#F2B01E", "#FCE9B2", "#8B4A23"]}
+},
+{
+  "id": "kahwa", "title": "Kashmiri Kahwa", "country": "IN", "cuisine": "kashmiri", "course": "drink",
+  "description": "Golden green tea brewed with saffron, cardamom and cinnamon, served with slivered almonds.",
+  "story": "Kahwa is traditionally brewed in a brass samovar in Kashmir and offered to guests and after rich meals. Saffron and crushed almonds float in every cup.",
+  "servings": 4, "prepMin": 5, "cookMin": 10, "difficulty": 1, "spice": 0,
+  "tags": ["quick", "comfort"], "seasons": ["winter"],
+  "ingredients": [
+    {"id": "water", "qty": 4, "unit": "cup"},
+    {"id": "green_cardamom", "qty": 4, "unit": "piece", "note": "lightly crushed"},
+    {"id": "cinnamon_stick", "qty": 1, "unit": "piece"},
+    {"id": "cloves", "qty": 2, "unit": "piece", "optional": true},
+    {"id": "saffron", "qty": 0.1, "unit": "tsp"},
+    {"id": "green_tea_leaves", "qty": 2, "unit": "tsp"},
+    {"id": "sugar", "qty": 2, "unit": "tbsp", "note": "or to taste"},
+    {"id": "almonds", "qty": 10, "unit": "piece", "note": "thinly slivered"}
+  ],
+  "steps": [
+    {"text": "Bring the water to a boil with cardamom, cinnamon, cloves and saffron, then simmer 5 minutes.", "timerSec": 300},
+    {"text": "Turn off the heat, add the green tea leaves and sugar, cover and steep 2 minutes.", "timerSec": 120},
+    {"text": "Strain into cups."},
+    {"text": "Add slivered almonds to each cup and serve hot."}
+  ],
+  "tips": ["Never boil the green tea leaves; they turn bitter."],
+  "art": {"vessel": "cup", "colors": ["#D9A441", "#F2CD7A", "#F7EBD0"]}
+},
+{
+  "id": "noon-chai", "title": "Noon Chai (Kashmiri Pink Tea)", "country": "IN", "cuisine": "kashmiri", "course": "drink",
+  "description": "Salty, creamy pink tea made by long-boiling green tea with a pinch of baking soda, then adding milk.",
+  "story": "Noon chai, noon meaning salt in Kashmiri, is drunk morning and evening across Kashmir with breads like girda and kulcha. The baking soda and vigorous aeration turn it its characteristic pink.",
+  "servings": 4, "prepMin": 5, "cookMin": 35, "difficulty": 2, "spice": 0,
+  "tags": ["comfort", "breakfast"], "seasons": ["winter"],
+  "ingredients": [
+    {"id": "green_tea_leaves", "qty": 1.5, "unit": "tbsp"},
+    {"id": "water", "qty": 3, "unit": "cup"},
+    {"id": "baking_soda", "qty": 0.25, "unit": "tsp"},
+    {"id": "star_anise", "qty": 1, "unit": "piece", "optional": true},
+    {"id": "green_cardamom", "qty": 3, "unit": "piece", "note": "crushed"},
+    {"id": "ice", "qty": 4, "unit": "piece"},
+    {"id": "milk", "qty": 500, "unit": "ml"},
+    {"id": "salt", "qty": 0.5, "unit": "tsp"},
+    {"id": "pistachios", "qty": 1, "unit": "tbsp", "note": "crushed", "optional": true}
+  ],
+  "steps": [
+    {"text": "Boil the tea leaves with 2 cups water and the baking soda over medium heat for 20-25 minutes until reduced by about half and deep red-brown.", "timerSec": 1350},
+    {"text": "Add the cardamom and star anise, then pour in the remaining water with the ice to shock the tea. Using a ladle, aerate vigorously by lifting and pouring the tea back into the pot for 3-4 minutes.", "timerSec": 210},
+    {"text": "Simmer 5 minutes more until the colour deepens to burgundy.", "timerSec": 300},
+    {"text": "Strain, return to the heat, add the milk and salt and bring to a boil; the tea will turn pink.", "timerSec": 300},
+    {"text": "Serve hot in cups, topped with crushed pistachios."}
+  ],
+  "tips": ["The concentrated tea base can be made ahead and kept in the fridge for a few days."],
+  "art": {"vessel": "cup", "colors": ["#D99AA5", "#F2C6CC", "#8DB255"]}
+},
+{
+  "id": "rajma-gogji", "title": "Rajma Gogji", "country": "IN", "cuisine": "kashmiri", "course": "main",
+  "description": "Small red kidney beans and turnips slow-cooked with Kashmiri chili, fennel and dry ginger.",
+  "story": "Kashmiri homes cook their small, sweet local rajma with gogji, the turnip, in winter, using the fennel and dry ginger typical of the valley rather than an onion-tomato base.",
+  "servings": 4, "prepMin": 15, "cookMin": 60, "difficulty": 1, "spice": 2,
+  "tags": ["curry", "high-protein", "comfort"], "seasons": ["winter"],
+  "ingredients": [
+    {"id": "rajma", "qty": 1, "unit": "cup", "note": "soaked overnight"},
+    {"id": "water", "qty": 4, "unit": "cup"},
+    {"id": "turnip", "qty": 3, "unit": "piece", "note": "peeled, quartered"},
+    {"id": "mustard_oil", "qty": 4, "unit": "tbsp"},
+    {"id": "asafoetida", "qty": 0.25, "unit": "tsp"},
+    {"id": "cloves", "qty": 3, "unit": "piece"},
+    {"id": "black_cardamom", "qty": 1, "unit": "piece"},
+    {"id": "cumin_seeds", "qty": 0.5, "unit": "tsp"},
+    {"id": "kashmiri_chili_powder", "qty": 1.5, "unit": "tbsp"},
+    {"id": "turmeric_powder", "qty": 0.5, "unit": "tsp"},
+    {"id": "fennel_powder", "qty": 2, "unit": "tsp"},
+    {"id": "dry_ginger_powder", "qty": 1, "unit": "tsp"},
+    {"id": "salt", "qty": 1.5, "unit": "tsp"},
+    {"id": "garam_masala", "qty": 0.5, "unit": "tsp"}
+  ],
+  "steps": [
+    {"text": "Pressure-cook the rajma with water for 6-7 whistles until soft; keep the liquid.", "timerSec": 1500},
+    {"text": "Heat mustard oil until it smokes, lower the heat and fry the turnip pieces 5-6 minutes until browned at the edges; lift out.", "timerSec": 330},
+    {"text": "Add asafoetida, cloves, black cardamom and cumin to the oil, then take off the heat and stir in chili powder and turmeric with a splash of water."},
+    {"text": "Return to the heat, add the rajma with its liquid, the turnips, fennel, dry ginger and salt.", "timerSec": 60},
+    {"text": "Simmer uncovered on low heat for 20-25 minutes until the turnips are tender and the gravy thickens.", "timerSec": 1380},
+    {"text": "Sprinkle garam masala and serve with steamed rice."}
+  ],
+  "tips": ["Small Kashmiri rajma cooks faster and is creamier, but any red kidney bean works."],
+  "art": {"vessel": "bowl", "colors": ["#7A2318", "#C4471E", "#F3E7D3"]}
+}
+]}

@@ -20,7 +20,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CONTENT = ROOT / "content"
-CORE_OUT = ROOT / "app" / "src" / "main" / "assets" / "content" / "core.json.gz"
+# gzip JSON. Not named *.gz: AGP silently decompresses and renames .gz assets, breaking the app at runtime.
+CORE_OUT = ROOT / "app" / "src" / "main" / "assets" / "content" / "core.pack"
 CORE_VERSION_OUT = CORE_OUT.with_name("core.version")
 
 SCHEMA = 1

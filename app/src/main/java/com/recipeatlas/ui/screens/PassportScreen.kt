@@ -3,8 +3,6 @@ package com.recipeatlas.ui.screens
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -89,11 +87,11 @@ import com.recipeatlas.ui.passport.MapPin
 import com.recipeatlas.ui.passport.WorldMap
 import java.time.LocalDate
 
+private const val BADGES_PER_ROW = 4
 private val RegionOrder = listOf("Asia", "Middle East", "Europe", "Africa", "Americas", "Oceania")
 
 fun CookLogEntity.toEvent() = CookEvent(recipeId, country, cuisine, region, LocalDate.ofEpochDay(epochDay), dietMask, course)
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun PassportScreen(nav: Nav) {
     val c = rememberContainer()
@@ -157,8 +155,13 @@ fun PassportScreen(nav: Nav) {
         }
         item {
             SectionHeader(stringResource(R.string.badges) + " · ${badges.count { it.earned }}/${badges.size}")
-            FlowRow(Modifier.padding(horizontal = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp), maxItemsInEachRow = 4) {
-                badges.forEach { b -> BadgeTile(b, Modifier.weight(1f)) { openBadge = b } }
+            Column(Modifier.padding(horizontal = 12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                badges.chunked(BADGES_PER_ROW).forEach { row ->
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        row.forEach { b -> BadgeTile(b, Modifier.weight(1f)) { openBadge = b } }
+                        repeat(BADGES_PER_ROW - row.size) { Spacer(Modifier.weight(1f)) }
+                    }
+                }
             }
         }
         item { SectionHeader(stringResource(R.string.stamps)) }

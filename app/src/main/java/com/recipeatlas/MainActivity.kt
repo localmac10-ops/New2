@@ -59,7 +59,7 @@ class MainActivity : AppCompatActivity() {
             val settings by boot.settings.collectAsStateWithLifecycle()
             val state by boot.state.collectAsStateWithLifecycle()
             RecipeAtlasTheme(settings?.theme ?: com.recipeatlas.data.prefs.ThemeMode.SYSTEM) {
-                AppRoot(state, settings ?: AppSettings(), onRetry = boot::boot)
+                AppRoot(state, settings, onRetry = boot::boot)
             }
         }
     }

@@ -85,21 +85,23 @@ class Nav(private val go: (Any) -> Unit, val back: () -> Unit) {
 }
 
 @Composable
-fun AppRoot(boot: Boot, settings: AppSettings, onRetry: () -> Unit) {
-    when (boot) {
-        Boot.Loading -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+fun AppRoot(boot: Boot, settings: AppSettings?, onRetry: () -> Unit) {
+    when {
+        boot is Boot.Loading || (boot is Boot.Ready && settings == null) -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
             Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(16.dp)) {
                 CircularProgressIndicator()
                 Text(stringResource(R.string.loading_content), style = MaterialTheme.typography.bodyLarge)
             }
         }
-        is Boot.Failed -> Box(Modifier.fillMaxSize().padding(32.dp), contentAlignment = Alignment.Center) {
+        boot is Boot.Failed -> Box(Modifier.fillMaxSize().padding(32.dp), contentAlignment = Alignment.Center) {
             Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(16.dp)) {
                 Text(stringResource(R.string.loading_failed), style = MaterialTheme.typography.bodyLarge)
                 Button(onClick = onRetry) { Text(stringResource(R.string.retry)) }
             }
         }
-        Boot.Ready -> MainScaffold(settings)
+        settings == null -> Unit
+        !settings.onboarded -> com.recipeatlas.ui.screens.OnboardingScreen()
+        else -> MainScaffold(settings)
     }
 }
 

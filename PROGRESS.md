@@ -24,7 +24,7 @@ Branch: `claude/tender-davinci-ox8jya`. Build: `./gradlew testDebugUnitTest asse
 - [ ] Phase 12: AI image packs
 - [ ] Phase 13: Audit, critic, reality check (Roborazzi screenshots), release
 
-## Recipe batches (resume with the prompt in docs/CONTENT_GUIDE.md + the batch lists below)
+## Recipe batches (writer prompt: docs/RECIPE_WRITER_PROMPT.md, replace BATCH; scratch dir may differ)
 north_india: punjabi 30, mughlai 15, awadhi 12, rajasthani 16, kashmiri 12, sindhi 10, indian-street 25
 west_east_india: gujarati 20, maharashtrian 18, goan 10, parsi 8, bengali 18, odia 8, bihari 8, northeast-indian 10, indo-chinese 10
 south_india: hyderabadi 14, andhra 14, tamil 24, chettinad 10, kerala 22, udupi 14

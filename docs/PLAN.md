@@ -21,7 +21,7 @@ auto-updating content packs, 13 UI languages. Free, no ads, no tracking, no AI a
 ```
 content/ (JSON, human-edited, in git)
    └─ tools/content/build.py  (validate + compile, Python stdlib only)
-        ├─ app/src/main/assets/content/core.json.gz   (bundled base pack, ships in APK)
+        ├─ app/src/main/assets/content/core.pack   (bundled base pack, ships in APK)
         └─ packs/  manifest.json + <pack>-<ver>.zip   (update packs, served statically)
 
 App

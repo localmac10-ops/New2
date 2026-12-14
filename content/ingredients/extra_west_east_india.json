@@ -1,0 +1,12 @@
+[
+ {"id": "potato_salli", "name": "Potato salli (crisp potato straws)", "aka": ["salli", "sali", "potato sticks", "potato straws", "aloo lachha"],
+  "aisle": "other", "tags": ["vegetable", "root"], "allergens": [],
+  "nutrition": {"kcal": 522, "protein": 6.5, "carbs": 52, "fat": 32, "fiber": 4.5, "sugar": 0.5, "sodium_mg": 500},
+  "gramsPer": {"cup": 35, "handful": 20},
+  "price": {"INR": 500, "USD": 12}, "staple": false},
+ {"id": "king_chili", "name": "King chilli (bhut jolokia)", "aka": ["bhut jolokia", "raja mircha", "naga mircha", "ghost pepper", "u-morok"],
+  "aisle": "produce", "tags": ["vegetable"], "allergens": [],
+  "nutrition": {"kcal": 40, "protein": 1.9, "carbs": 8.8, "fat": 0.4, "fiber": 1.5, "sugar": 5.3, "sodium_mg": 9},
+  "gramsPer": {"piece": 8},
+  "price": {"INR": 1200, "USD": 40}, "staple": false}
+]

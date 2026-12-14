@@ -209,7 +209,7 @@ class ContentRepository(
             val bundled = context.assets.open("content/core.version").bufferedReader().use { it.readText().trim().toInt() }
             val installed = dao.pack(PackImporter.CORE_PACK)?.version ?: 0
             if (bundled > installed) {
-                val pack = context.assets.open("content/core.json.gz").use { importer.parseGz(it) }
+                val pack = context.assets.open("content/core.pack").use { importer.parseGz(it) }
                 importer.import(pack, packDir = null)
             }
             refreshSearchIndex()

@@ -1,0 +1,2977 @@
+{
+ "cuisine": "tamil",
+ "recipes": [
+  {
+   "id": "idli",
+   "title": "Idli",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "breakfast",
+   "description": "Pillowy steamed cakes of fermented rice and urad dal, soft enough to melt into sambar.",
+   "story": "Idli is the everyday breakfast of Tamil Nadu and one of South India's best-known foods. Parboiled rice and urad dal are soaked, ground and naturally fermented overnight, which makes the cakes light and easy to digest.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "steamed",
+    "breakfast",
+    "healthy",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "idli_rice",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "whole skinned urad if available"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml",
+     "note": "cold, for grinding"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "to grease the moulds"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the rice and soak it for 5 hours. Separately soak the urad dal with the fenugreek seeds for 5 hours."
+    },
+    {
+     "text": "Grind the urad dal and fenugreek with cold water added a little at a time for 15 to 20 minutes until the batter is very smooth, white and fluffy, almost like whipped cream.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Grind the rice to a slightly coarse batter, like fine semolina. Combine both batters with the salt, mixing with your hand for a minute."
+    },
+    {
+     "text": "Cover and leave in a warm place for 8 to 12 hours until the batter has doubled, smells pleasantly sour and is full of bubbles."
+    },
+    {
+     "text": "Gently stir the batter once without deflating it. Bring 2 cm of water to a boil in an idli steamer. Grease the moulds and fill each three-quarters full."
+    },
+    {
+     "text": "Steam on medium-high heat for 10 to 12 minutes, until a toothpick inserted in the centre comes out clean.",
+     "timerSec": 660
+    },
+    {
+     "text": "Rest 2 minutes, then scoop the idlis out with a wet spoon. Serve hot with sambar and coconut chutney.",
+     "timerSec": 120
+    }
+   ],
+   "tips": [
+    "In cold weather, ferment the batter in an oven with only the light switched on.",
+    "Cold water while grinding keeps the urad from heating up and helps it fluff."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F7F3EA",
+     "#E3DCCB",
+     "#4F7A28"
+    ]
+   }
+  },
+  {
+   "id": "dosa",
+   "title": "Dosa (Crisp Plain Dosa)",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "breakfast",
+   "description": "A paper-thin, golden, crackling crepe made from fermented rice and lentil batter.",
+   "story": "Dosai, as it is called in Tamil, has been eaten in South India for many centuries and is mentioned in old Tamil literature. Tiffin halls across Tamil Nadu serve it with sambar and chutneys at every hour of the day.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "breakfast",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "raw rice"
+    },
+    {
+     "id": "idli_rice",
+     "qty": 1.5,
+     "unit": "cup"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "chana_dal",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 700,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "sesame_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "for cooking"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak both rices together for 5 hours. Soak the urad dal, chana dal and fenugreek together for 5 hours."
+    },
+    {
+     "text": "Grind the dals until fluffy and smooth, then grind the rice fairly smooth. Mix both with the salt and enough water to make a thick batter."
+    },
+    {
+     "text": "Ferment covered in a warm place for 8 to 12 hours until bubbly and risen. Stir and thin with water until it flows like pouring cream."
+    },
+    {
+     "text": "Heat a cast-iron tawa on medium-high heat until very hot, then wipe it with a cut onion or an oiled cloth and sprinkle a little water; it should sizzle off at once."
+    },
+    {
+     "text": "Pour a ladle of batter in the centre and, with the base of the ladle, spread it quickly in outward spirals into a large thin circle."
+    },
+    {
+     "text": "Drizzle half a teaspoon of oil around the edge and over the top. Cook 1.5 to 2 minutes until the underside is deep golden and the edges lift away from the pan.",
+     "timerSec": 105
+    },
+    {
+     "text": "Fold in half or roll and serve immediately with sambar and chutney. Lower the heat slightly before each new dosa, then raise it again."
+    }
+   ],
+   "tips": [
+    "Raw rice gives crispness and parboiled rice gives body; using both balances the two.",
+    "If the batter sticks, the pan is not hot enough or not seasoned well."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D99A3E",
+     "#F3E2BF",
+     "#8A5A2B"
+    ]
+   }
+  },
+  {
+   "id": "sambar",
+   "title": "Sambar (Drumstick & Shallot)",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "main",
+   "description": "Tangy toor dal and tamarind stew with drumsticks and shallots in a freshly roasted coconut-spice paste.",
+   "story": "Sambar is the anchor of the Tamil meal, poured over the first helping of rice. This arachuvitta style, meaning 'ground and added', uses a freshly roasted spice and coconut paste instead of a stored powder.",
+   "servings": 5,
+   "prepMin": 20,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "comfort",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "toor_dal",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "id": "tamarind",
+     "qty": 1,
+     "unit": "piece",
+     "note": "lime-sized, soaked in 1 cup warm water"
+    },
+    {
+     "id": "drumstick",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cut into 7 cm pieces"
+    },
+    {
+     "id": "shallot",
+     "qty": 12,
+     "unit": "piece",
+     "note": "peeled"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "jaggery",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Roasted paste"
+    },
+    {
+     "id": "chana_dal",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Roasted paste"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Roasted paste"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Roasted paste"
+    },
+    {
+     "id": "coconut",
+     "qty": 0.33,
+     "unit": "cup",
+     "group": "Roasted paste"
+    },
+    {
+     "id": "sesame_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 2,
+     "unit": "sprig",
+     "group": "Tempering"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pressure-cook the toor dal with 2 cups water and the turmeric for 4 whistles until very soft, then mash smooth.",
+     "timerSec": 900
+    },
+    {
+     "text": "In a few drops of oil, roast the coriander seeds, chana dal, fenugreek and chilies on low heat for 3 minutes until the dal is golden. Add the coconut and roast 1 minute more. Grind to a smooth paste with water.",
+     "timerSec": 240
+    },
+    {
+     "text": "Heat 1 tbsp of the oil in a pot and sauté the shallots for 3 minutes. Add the drumsticks, tomato, the strained tamarind water and salt. Simmer covered for 10 to 12 minutes until the drumsticks are tender.",
+     "timerSec": 690
+    },
+    {
+     "text": "Stir in the ground paste and the mashed dal with the remaining water and the jaggery. Simmer 8 to 10 minutes until it is frothy and the raw spice smell is gone. Do not let it boil hard.",
+     "timerSec": 540
+    },
+    {
+     "text": "Heat the remaining oil, pop the mustard seeds, add asafoetida and curry leaves and pour over the sambar. Finish with coriander and serve with rice, idli or dosa."
+    }
+   ],
+   "tips": [
+    "To eat drumsticks, scrape the soft flesh and seeds out of the fibrous skin with your teeth.",
+    "Pumpkin, brinjal or okra are all classic vegetables for sambar."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#C8722B",
+     "#7A8C2E",
+     "#E6B866"
+    ]
+   }
+  },
+  {
+   "id": "thakkali-rasam",
+   "title": "Thakkali Rasam (Tomato Pepper Rasam)",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "soup",
+   "description": "A thin, peppery, tamarind-tomato broth scented with cumin, curry leaves and ghee.",
+   "story": "Rasam is served after sambar in a traditional Tamil meal, mixed with rice or sipped from a tumbler. Its pepper and cumin made it the home remedy for colds long before it became a restaurant soup.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "soup",
+    "quick",
+    "comfort",
+    "budget"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "ripe, crushed by hand"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "toor_dal",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "cooked soft, with its water"
+    },
+    {
+     "id": "water",
+     "qty": 750,
+     "unit": "ml"
+    },
+    {
+     "id": "rasam_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "coarsely crushed"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "coarsely crushed"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "jaggery",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "group": "Tempering"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "In a pot, combine the tomatoes, tamarind, turmeric, asafoetida, rasam powder, salt and 2 cups water. Boil for 8 minutes until the tomatoes are soft and the raw tamarind smell is gone.",
+     "timerSec": 480
+    },
+    {
+     "text": "Mash the cooked dal into the remaining water and add it to the pot with the jaggery."
+    },
+    {
+     "text": "Add the crushed pepper and cumin and heat on medium until the rasam rises in a foamy layer. Turn off the heat as soon as it froths; do not let it boil again."
+    },
+    {
+     "text": "Heat the ghee, pop the mustard seeds, add the chili and curry leaves and pour over the rasam. Add coriander, cover and rest 5 minutes before serving.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Boiling rasam after the froth rises makes it bitter and dulls the aroma."
+   ],
+   "art": {
+    "vessel": "cup",
+    "colors": [
+     "#C2461E",
+     "#E68A3A",
+     "#3E6B2A"
+    ]
+   }
+  },
+  {
+   "id": "ven-pongal",
+   "title": "Ven Pongal",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "breakfast",
+   "description": "Creamy rice and moong dal cooked soft and seasoned with ghee, black pepper, cumin and cashews.",
+   "story": "Ven pongal, 'white pongal', is cooked on the morning of Thai Pongal, the Tamil harvest festival, and is also a favourite everyday temple and tiffin breakfast. The word pongal means 'to boil over', a sign of abundance.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "breakfast",
+    "comfort",
+    "one-pot"
+   ],
+   "seasons": [
+    "pongal",
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 1,
+     "unit": "cup",
+     "note": "raw rice"
+    },
+    {
+     "id": "moong_dal",
+     "qty": 0.33,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 1.1,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 1.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "lightly crushed"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "finely chopped"
+    },
+    {
+     "id": "cashews",
+     "qty": 12,
+     "unit": "piece"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dry-roast the moong dal in a pan on low heat for 3 minutes until fragrant and barely golden.",
+     "timerSec": 180
+    },
+    {
+     "text": "Rinse the rice and dal together and pressure-cook with 4 cups water for 5 whistles (or simmer covered 30 minutes) until soft and mushy.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Add the salt and the remaining water and mash with a ladle, cooking on low heat for 2 to 3 minutes into a soft, porridge-like consistency."
+    },
+    {
+     "text": "Heat the ghee in a small pan on medium-low heat. Fry the cashews golden, then add pepper, cumin, ginger, curry leaves and asafoetida and sizzle for 30 seconds."
+    },
+    {
+     "text": "Pour the ghee over the pongal and mix well. Serve hot with coconut chutney and sambar."
+    }
+   ],
+   "tips": [
+    "Pongal thickens as it cools; loosen with hot water or milk before serving."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2E7C9",
+     "#C9A15A",
+     "#3E2A1A"
+    ]
+   }
+  },
+  {
+   "id": "sakkarai-pongal",
+   "title": "Sakkarai Pongal",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "dessert",
+   "description": "Rice and moong dal slow-cooked with jaggery and ghee, studded with cardamom, cashews and raisins.",
+   "story": "Sakkarai pongal is the sweet pongal cooked in a new clay pot over a fire on the first day of Thai, the Tamil harvest festival, and offered to the sun god. When the pot boils over, families call out 'Pongalo pongal!'",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "festive"
+   ],
+   "seasons": [
+    "pongal"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "raw rice"
+    },
+    {
+     "id": "moong_dal",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "milk",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 480,
+     "unit": "ml"
+    },
+    {
+     "id": "jaggery",
+     "qty": 1,
+     "unit": "cup",
+     "note": "grated"
+    },
+    {
+     "id": "ghee",
+     "qty": 5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "cashews",
+     "qty": 15,
+     "unit": "piece"
+    },
+    {
+     "id": "raisins",
+     "qty": 1,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Roast the moong dal in a dry pan on low heat for 3 minutes until aromatic. Rinse with the rice.",
+     "timerSec": 180
+    },
+    {
+     "text": "Cook the rice and dal with the milk and water in a pressure cooker for 5 whistles, or in a pot for 30 minutes, until very soft. Mash well.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Melt the jaggery with 3 tbsp water over low heat, then strain to remove any grit."
+    },
+    {
+     "text": "Pour the jaggery syrup into the cooked rice and stir on low heat for 5 to 7 minutes until it thickens and turns glossy.",
+     "timerSec": 360
+    },
+    {
+     "text": "Stir in 3 tbsp ghee, the cardamom and nutmeg."
+    },
+    {
+     "text": "Fry the cashews and raisins in the remaining ghee until golden and puffed, pour over the pongal and serve warm."
+    }
+   ],
+   "tips": [
+    "Add jaggery only after the rice is fully cooked; it stops rice from softening further."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#8A5A2B",
+     "#C98A3B",
+     "#F0D9A8"
+    ]
+   }
+  },
+  {
+   "id": "poricha-kootu",
+   "title": "Poricha Kootu",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "side",
+   "description": "Snake gourd and moong dal in a mild, peppery coconut gravy with fried urad dal.",
+   "story": "Kootu means 'combination', a vegetable cooked together with lentils. Poricha kootu gets its name from the urad dal and pepper fried in oil (porichu) before being ground with coconut; it is a gentle, everyday dish of Tamil Brahmin homes.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "healthy",
+    "comfort",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "snake_gourd",
+     "qty": 2,
+     "unit": "cup",
+     "note": "or chow chow, diced"
+    },
+    {
+     "id": "moong_dal",
+     "qty": 0.33,
+     "unit": "cup"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Ground paste"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Ground paste"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Ground paste"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Ground paste"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Ground paste"
+    },
+    {
+     "id": "coconut",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Ground paste"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the moong dal with 1.5 cups water and turmeric until soft but holding shape, about 15 minutes in a pot or 2 whistles in a cooker.",
+     "timerSec": 900
+    },
+    {
+     "text": "Meanwhile simmer the snake gourd with the remaining water and salt for 6 to 8 minutes until just tender.",
+     "timerSec": 420
+    },
+    {
+     "text": "Heat 1 tbsp coconut oil and fry the urad dal, pepper, cumin and chilies on low heat until the dal is golden. Grind with the coconut and a little water to a smooth paste."
+    },
+    {
+     "text": "Add the paste and the dal to the vegetables and simmer 5 minutes, stirring, until thick and creamy.",
+     "timerSec": 300
+    },
+    {
+     "text": "Temper with mustard seeds, urad dal and curry leaves in coconut oil and pour over. Serve with rice and rasam."
+    }
+   ],
+   "tips": [
+    "Kootu should be thick enough to sit on the plate, between a dal and a dry vegetable."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9D0A3",
+     "#8AA64A",
+     "#F4EFE1"
+    ]
+   }
+  },
+  {
+   "id": "beans-poriyal",
+   "title": "Beans Poriyal",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "side",
+   "description": "Finely chopped green beans stir-fried with mustard seeds and urad dal and tossed with fresh coconut.",
+   "story": "Poriyal is the dry vegetable side of the Tamil meal, almost always finished with grated coconut. It is served alongside sambar, rasam and kootu on everyday and festive banana-leaf meals alike.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "healthy",
+    "lunchbox",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "french_beans",
+     "qty": 3,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "broken"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "coconut",
+     "qty": 0.33,
+     "unit": "cup",
+     "note": "freshly grated"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the coconut oil in a pan over medium heat. Pop the mustard seeds, then fry the urad dal until golden."
+    },
+    {
+     "text": "Add the chilies, curry leaves, asafoetida and turmeric and stir for a few seconds."
+    },
+    {
+     "text": "Add the beans, salt and water, cover and cook on medium-low for 6 to 8 minutes until tender but still bright green.",
+     "timerSec": 420
+    },
+    {
+     "text": "Uncover and stir-fry 1 to 2 minutes to dry off any water. Turn off the heat, mix in the coconut and serve."
+    }
+   ],
+   "tips": [
+    "Cabbage, carrot or broad beans work the same way."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#4E8A3A",
+     "#F4F0E2",
+     "#A33A1C"
+    ]
+   }
+  },
+  {
+   "id": "coconut-chutney",
+   "title": "Thengai Chutney (Coconut Chutney)",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "condiment",
+   "description": "Fresh coconut ground with roasted gram and green chili, finished with a mustard-curry leaf tempering.",
+   "story": "Coconut chutney is the inseparable companion of idli and dosa across Tamil Nadu. Roasted gram (pottukadalai) gives it body and a gentle nuttiness.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 3,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "no-cook"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "coconut",
+     "qty": 1,
+     "unit": "cup",
+     "note": "freshly grated"
+    },
+    {
+     "id": "roasted_chana_dal",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the coconut, roasted gram, green chilies, ginger (if using) and salt in a blender jar."
+    },
+    {
+     "text": "Add the water and grind to a smooth, thick chutney, scraping down once. Thin with a little more water if serving with dosa, and transfer to a bowl."
+    },
+    {
+     "text": "Heat the coconut oil in a small pan over medium heat, pop the mustard seeds and fry the urad dal until golden."
+    },
+    {
+     "text": "Add the dried chili and curry leaves, let them crackle for a few seconds, and pour the tempering over the chutney. Serve the same day."
+    }
+   ],
+   "tips": [
+    "Frozen grated coconut works well; thaw it fully first.",
+    "Leave out the ginger for a Jain version."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F7F3E8",
+     "#3E6B2A",
+     "#2B2B2B"
+    ]
+   }
+  },
+  {
+   "id": "poorna-kozhukattai",
+   "title": "Poorna Kozhukattai (Sweet Modak)",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "dessert",
+   "description": "Delicate steamed rice-flour dumplings filled with a cardamom-scented coconut and jaggery filling.",
+   "story": "Kozhukattai are made in Tamil homes for Vinayaka Chaturthi, as they are believed to be Lord Ganesha's favourite sweet. The pleated shape is the same as the Maharashtrian modak.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 25,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "festive",
+    "steamed"
+   ],
+   "seasons": [
+    "ganesh-chaturthi"
+   ],
+   "ingredients": [
+    {
+     "id": "coconut",
+     "qty": 1,
+     "unit": "cup",
+     "note": "freshly grated",
+     "group": "Filling"
+    },
+    {
+     "id": "jaggery",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "grated",
+     "group": "Filling"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "rice_flour",
+     "qty": 1,
+     "unit": "cup",
+     "note": "fine",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Dough"
+    },
+    {
+     "id": "sesame_oil",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the jaggery with 2 tbsp water, strain, and return to the pan. Add the coconut and cook on medium-low, stirring, for 8 to 10 minutes until thick and the mixture leaves the sides of the pan. Stir in cardamom and ghee and cool.",
+     "timerSec": 540
+    },
+    {
+     "text": "Bring the water to a boil with the salt and oil. Lower the heat, add the rice flour and stir quickly into a lump. Cover and leave 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "While still warm, knead with oiled hands into a smooth, soft dough with no cracks. Keep it covered with a damp cloth."
+    },
+    {
+     "text": "Take a lime-sized ball, press into a thin cup with your fingers, place a spoonful of filling inside and pleat the edges together into a point; or simply fold into a half-moon and seal."
+    },
+    {
+     "text": "Arrange on a greased idli plate or steamer and steam for 10 to 12 minutes until the dough turns glossy and no longer sticks to the finger.",
+     "timerSec": 660
+    },
+    {
+     "text": "Cool for a few minutes before serving, as they are fragile when hot."
+    }
+   ],
+   "tips": [
+    "If the dough cracks when shaping, knead in a few drops of hot water.",
+    "Grease your fingers with oil to make pleating easier."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F6F1E6",
+     "#8A5A2B",
+     "#4F7A28"
+    ]
+   }
+  },
+  {
+   "id": "filter-coffee",
+   "title": "Filter Coffee (Kaapi)",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "drink",
+   "description": "Thick, dark coffee decoction from a metal filter, mixed with frothy hot milk and poured between tumbler and davara.",
+   "story": "South Indian filter coffee is brewed slowly in a two-tiered metal filter and is a daily morning ritual in Tamil homes. It is served in a steel tumbler set in a small bowl called a davara and pulled back and forth to cool and froth.",
+   "servings": 4,
+   "prepMin": 5,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "coffee_powder",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "filter coffee blend, finely ground"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml",
+     "note": "boiling"
+    },
+    {
+     "id": "milk",
+     "qty": 480,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 4,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the coffee powder in the upper chamber of the filter and press the umbrella disc gently on top."
+    },
+    {
+     "text": "Pour in the boiling water, close the lid and leave it to drip for 15 to 20 minutes to collect a thick decoction in the lower chamber.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Bring the milk to a boil."
+    },
+    {
+     "text": "For each serving, put 1 tsp sugar in a tumbler, add 3 to 4 tbsp decoction and top with about 120 ml hot milk."
+    },
+    {
+     "text": "Pour the coffee between the tumbler and davara from a height several times until frothy, and serve right away."
+    }
+   ],
+   "tips": [
+    "Blends with some chicory give the classic thick body and slight bitterness.",
+    "The first, strongest decoction is best; a second pour gives a weaker one."
+   ],
+   "art": {
+    "vessel": "cup",
+    "colors": [
+     "#B98A5E",
+     "#5A3A22",
+     "#EBDDC8"
+    ]
+   }
+  },
+  {
+   "id": "javvarisi-payasam",
+   "title": "Javvarisi Payasam (Sago Kheer)",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "dessert",
+   "description": "Translucent sago pearls simmered in sweet cardamom milk with ghee-fried cashews and raisins.",
+   "story": "Payasam is the sweet that closes a Tamil festive meal, and javvarisi (sago) payasam is one of the quickest and most loved. Because sago is permitted on fast days, it is also prepared during fasting periods.",
+   "servings": 4,
+   "prepMin": 5,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "festive",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "navratri",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sabudana",
+     "qty": 0.33,
+     "unit": "cup",
+     "note": "small pearls, rinsed"
+    },
+    {
+     "id": "water",
+     "qty": 360,
+     "unit": "ml"
+    },
+    {
+     "id": "milk",
+     "qty": 720,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "cashews",
+     "qty": 10,
+     "unit": "piece"
+    },
+    {
+     "id": "raisins",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the water, add the rinsed sago and simmer on medium-low, stirring often, for 10 to 12 minutes until the pearls turn completely translucent.",
+     "timerSec": 660
+    },
+    {
+     "text": "Add the milk and simmer for 12 to 15 minutes on low, stirring and scraping the bottom, until slightly thickened.",
+     "timerSec": 810
+    },
+    {
+     "text": "Stir in the sugar, cardamom and saffron and simmer 2 more minutes until the sugar dissolves."
+    },
+    {
+     "text": "Fry the cashews and raisins in the ghee until golden and puffed and add to the payasam. Serve warm or chilled."
+    }
+   ],
+   "tips": [
+    "Cooking sago fully in water first prevents it from staying chalky in the centre.",
+    "It contains no grains or pulses, so it is a popular sweet on fasting days."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F5EEDC",
+     "#E8C77A",
+     "#A8743C"
+    ]
+   }
+  },
+  {
+   "id": "medu-vada",
+   "title": "Medu Vada",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "snack",
+   "description": "Crisp golden urad dal doughnuts with a fluffy, peppery interior.",
+   "story": "Medu vada, 'soft vada', is the essential partner of idli in Tamil breakfasts and a standard offering at temple festivals and weddings. The airy batter is beaten by hand to trap air.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "fried",
+    "breakfast",
+    "festive"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "urad_dal",
+     "qty": 1,
+     "unit": "cup",
+     "note": "soaked 3 hours"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "ice-cold, as needed"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "crushed"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "finely chopped"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "note": "chopped"
+    },
+    {
+     "id": "coconut",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "small bits",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for deep frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the dal thoroughly and grind it with just a few tablespoons of ice-cold water to a very smooth, thick, fluffy batter, scraping down often."
+    },
+    {
+     "text": "Beat the batter with your hand for 2 to 3 minutes. A small blob dropped in water should float; if it sinks, beat more."
+    },
+    {
+     "text": "Fold in salt, pepper, chilies, ginger, curry leaves and coconut."
+    },
+    {
+     "text": "Heat the oil to medium-hot. Wet your hands, place a lemon-sized blob of batter on your palm, flatten slightly and poke a hole in the centre with your thumb."
+    },
+    {
+     "text": "Slide it gently into the oil. Fry 3 or 4 at a time for 4 to 5 minutes, turning, until deep golden and crisp.",
+     "timerSec": 270
+    },
+    {
+     "text": "Drain on paper and serve hot with coconut chutney and sambar."
+    }
+   ],
+   "tips": [
+    "Too much water in the batter makes the vadas flat and oily; add a spoonful of rice flour to rescue a thin batter.",
+    "Shaping on a wet banana leaf or plastic sheet is easier for beginners."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C8862E",
+     "#F1DDB0",
+     "#3E6B2A"
+    ]
+   }
+  },
+  {
+   "id": "adai",
+   "title": "Adai",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "breakfast",
+   "description": "A thick, crisp-edged pancake of rice and mixed lentils spiced with red chili, ginger and curry leaves.",
+   "story": "Adai is a protein-rich Tamil breakfast and dinner made from a coarse, unfermented batter of rice and several dals. It is traditionally eaten with avial or jaggery and white butter.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "breakfast",
+    "high-protein",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 1,
+     "unit": "cup",
+     "note": "or half parboiled rice"
+    },
+    {
+     "id": "toor_dal",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "chana_dal",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "moong_dal",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "1-inch piece"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 2,
+     "unit": "sprig",
+     "note": "chopped"
+    },
+    {
+     "id": "shallot",
+     "qty": 6,
+     "unit": "piece",
+     "note": "finely chopped",
+     "optional": true
+    },
+    {
+     "id": "coconut",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "small bits",
+     "optional": true
+    },
+    {
+     "id": "sesame_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "for cooking"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the rice and all the dals together with the chilies for 3 to 4 hours."
+    },
+    {
+     "text": "Drain and grind with the ginger, asafoetida, salt and water to a coarse, thick batter, like fine semolina. Stir in the curry leaves, shallots and coconut."
+    },
+    {
+     "text": "Heat a cast-iron tawa on medium heat and grease it. Pour a ladle of batter and spread into a thick round about 15 cm across. Make a small hole in the centre."
+    },
+    {
+     "text": "Drizzle a teaspoon of oil around the edge and into the hole. Cook for 3 minutes on medium until the base is crisp and brown.",
+     "timerSec": 180
+    },
+    {
+     "text": "Flip and cook 2 more minutes until crisp spots form on the second side. Serve hot with avial, chutney or jaggery and butter.",
+     "timerSec": 120
+    }
+   ],
+   "tips": [
+    "Adai is cooked more slowly than dosa so the thick centre cooks through.",
+    "No fermentation is needed; the batter can be used right away."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C27A33",
+     "#E9C48A",
+     "#3E6B2A"
+    ]
+   }
+  },
+  {
+   "id": "kuzhi-paniyaram",
+   "title": "Kara Kuzhi Paniyaram",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "breakfast",
+   "description": "Golden, crisp-shelled dumplings of fermented batter with onion, chili and curry leaves, cooked in a dimpled pan.",
+   "story": "Kuzhi paniyaram is a speciality of the Chettinad and Madurai regions, made in a cast-iron pan with round hollows ('kuzhi'). It is a clever way to use up idli or dosa batter.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "breakfast",
+    "kid-friendly",
+    "lunchbox"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "idli_rice",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "rice",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "raw rice"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 350,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sesame_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "for tempering and cooking"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Tempering"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Tempering"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "note": "chopped",
+     "group": "Tempering"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the rices and the urad dal with fenugreek for 5 hours. Grind to a smooth, thick batter, mix in salt and ferment 8 hours until bubbly."
+    },
+    {
+     "text": "Heat 1 tbsp oil in a pan, pop the mustard seeds, fry the urad dal golden, then sauté the onion, chilies, ginger and curry leaves for 3 minutes until soft. Stir into the batter with the coriander.",
+     "timerSec": 180
+    },
+    {
+     "text": "Heat the paniyaram pan on medium heat and add a few drops of oil to each hollow."
+    },
+    {
+     "text": "Fill each hollow about three-quarters with batter. Cover and cook 2 to 3 minutes until the base is golden and the top is set.",
+     "timerSec": 150
+    },
+    {
+     "text": "Turn each one over with a skewer, add a drop of oil and cook 2 minutes more until evenly golden. Serve hot with chutney.",
+     "timerSec": 120
+    }
+   ],
+   "tips": [
+    "The batter should be a little thicker than for dosa so the paniyarams hold a round shape."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A3B",
+     "#F2E4C4",
+     "#3E6B2A"
+    ]
+   }
+  },
+  {
+   "id": "lemon-rice",
+   "title": "Lemon Rice (Elumichai Sadam)",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "main",
+   "description": "Bright yellow rice with a crunchy tempering of peanuts, lentils, chilies and curry leaves, sharpened with lemon.",
+   "story": "Elumichai sadam is one of the 'variety rices' of Tamil cooking, made to travel well for lunchboxes, train journeys and temple festivals. It is often served with potato fry or appalam.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "quick",
+    "lunchbox",
+    "budget"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "sona_masoori_rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "cooked and cooled, grains separate"
+    },
+    {
+     "id": "sesame_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "chana_dal",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "peanuts",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "slit"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a wide pan over medium heat. Pop the mustard seeds, then add the chana dal, urad dal and peanuts and fry 2 to 3 minutes until golden and crunchy.",
+     "timerSec": 150
+    },
+    {
+     "text": "Add the green and red chilies, curry leaves and asafoetida and stir for 20 seconds. Turn off the heat and stir in the turmeric and salt."
+    },
+    {
+     "text": "Let the tempering cool for a minute, then stir in the lemon juice (adding it off the heat keeps it from turning bitter)."
+    },
+    {
+     "text": "Add the rice and fold gently until every grain is yellow. Finish with coriander and rest 10 minutes before serving.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Cool the rice before mixing so the grains don't break or turn mushy."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2C230",
+     "#B07A3A",
+     "#3E6B2A"
+    ]
+   }
+  },
+  {
+   "id": "puliyodharai",
+   "title": "Puliyodharai (Tamarind Rice)",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "main",
+   "description": "Rice coated in a dark, glossy tamarind paste cooked in sesame oil with lentils, peanuts and a roasted spice powder.",
+   "story": "Puliyodharai is famous as the prasadam of Vaishnavite temples in Tamil Nadu, and the thick tamarind paste (pulikaachal) keeps for weeks. It is the classic food for long journeys.",
+   "servings": 5,
+   "prepMin": 15,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "rice",
+    "make-ahead",
+    "lunchbox",
+    "festive"
+   ],
+   "seasons": [
+    "everyday",
+    "navratri"
+   ],
+   "ingredients": [
+    {
+     "id": "sona_masoori_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cooked, cooled",
+     "group": "Rice"
+    },
+    {
+     "id": "sesame_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Rice"
+    },
+    {
+     "id": "tamarind",
+     "qty": 3,
+     "unit": "piece",
+     "note": "lime-sized, soaked in 1.5 cups hot water",
+     "group": "Tamarind paste"
+    },
+    {
+     "id": "sesame_oil",
+     "qty": 5,
+     "unit": "tbsp",
+     "group": "Tamarind paste"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tamarind paste"
+    },
+    {
+     "id": "chana_dal",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tamarind paste"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tamarind paste"
+    },
+    {
+     "id": "peanuts",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Tamarind paste"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Tamarind paste"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 3,
+     "unit": "sprig",
+     "group": "Tamarind paste"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tamarind paste"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tamarind paste"
+    },
+    {
+     "id": "jaggery",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tamarind paste"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Tamarind paste"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Spice powder"
+    },
+    {
+     "id": "chana_dal",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Spice powder"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Spice powder"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Spice powder"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Spice powder"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Spice powder"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dry-roast all the spice powder ingredients on low heat for 4 minutes until the sesame pops and the fenugreek turns reddish. Cool and grind to a fine powder.",
+     "timerSec": 240
+    },
+    {
+     "text": "Squeeze the tamarind thoroughly and strain to get a thick extract."
+    },
+    {
+     "text": "Heat the 5 tbsp sesame oil in a heavy pan. Pop the mustard seeds, then fry the chana dal, urad dal and peanuts until golden. Add chilies, curry leaves, asafoetida and turmeric."
+    },
+    {
+     "text": "Pour in the tamarind extract with the salt and jaggery. Simmer on medium-low, stirring now and then, for 15 to 20 minutes until it reduces to a thick, dark paste with oil separating at the edges.",
+     "timerSec": 1050
+    },
+    {
+     "text": "Stir in half the spice powder and cook 2 minutes more. This is pulikaachal; it keeps refrigerated for 3 weeks.",
+     "timerSec": 120
+    },
+    {
+     "text": "Spread the rice on a plate, drizzle with 1 tbsp oil and fold in the tamarind paste a few spoonfuls at a time with the remaining powder until evenly coated. Rest 30 minutes before serving.",
+     "timerSec": 1800
+    }
+   ],
+   "tips": [
+    "Be generous with sesame oil; it preserves the paste and gives the authentic flavour.",
+    "The rice tastes best a few hours after mixing."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A4A1F",
+     "#B07A3A",
+     "#3E6B2A"
+    ]
+   }
+  },
+  {
+   "id": "thayir-sadam",
+   "title": "Thayir Sadam (Curd Rice)",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "main",
+   "description": "Soft rice mashed with cool yogurt and milk, tempered with mustard, ginger and chili.",
+   "story": "Curd rice is the soothing last course of nearly every Tamil meal, eaten to cool the palate after spicy dishes. It is often served with a spoon of pickle on the side.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "comfort",
+    "lunchbox",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 1,
+     "unit": "cup",
+     "note": "cooked very soft with 3.5 cups water"
+    },
+    {
+     "id": "curd",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "fresh, not sour"
+    },
+    {
+     "id": "milk",
+     "qty": 120,
+     "unit": "ml",
+     "note": "boiled and cooled"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "finely chopped",
+     "group": "Tempering"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "group": "Tempering"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Tempering"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "pomegranate",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "seeds",
+     "optional": true,
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mash the warm, soft-cooked rice well with a ladle and let it cool to room temperature."
+    },
+    {
+     "text": "Mix in the curd, milk and salt until creamy. Adding milk keeps the rice from turning sour if made ahead."
+    },
+    {
+     "text": "Heat the oil, pop the mustard seeds and fry the urad dal golden. Add the ginger, chilies, curry leaves and asafoetida and stir for 20 seconds."
+    },
+    {
+     "text": "Pour the tempering over the rice and mix. Garnish with coriander and pomegranate and serve at room temperature or slightly chilled."
+    }
+   ],
+   "tips": [
+    "Stir in a little more milk before serving if the rice has thickened."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F8F5EC",
+     "#C8382E",
+     "#3E6B2A"
+    ]
+   }
+  },
+  {
+   "id": "poondu-kuzhambu",
+   "title": "Poondu Kuzhambu (Garlic Tamarind Curry)",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "main",
+   "description": "Whole garlic cloves and shallots simmered in a thick, tangy, sesame-oil-rich tamarind gravy.",
+   "story": "Kuzhambu is the tamarind-based gravy at the heart of Tamil home cooking. Poondu kuzhambu, generous with whole garlic, is a homely favourite often made for new mothers and during the monsoon.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "comfort",
+    "make-ahead"
+   ],
+   "seasons": [
+    "monsoon",
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "garlic",
+     "qty": 20,
+     "unit": "piece",
+     "note": "peeled"
+    },
+    {
+     "id": "shallot",
+     "qty": 10,
+     "unit": "piece",
+     "note": "peeled"
+    },
+    {
+     "id": "tamarind",
+     "qty": 2,
+     "unit": "piece",
+     "note": "lime-sized, soaked in 2 cups warm water"
+    },
+    {
+     "id": "sesame_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "chana_dal",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "sambar_powder",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "jaggery",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Squeeze the tamarind and strain the extract."
+    },
+    {
+     "text": "Heat the sesame oil in a heavy pan or clay pot on medium heat. Add the mustard seeds, fenugreek and chana dal and fry until the dal is golden and the fenugreek darkens slightly."
+    },
+    {
+     "text": "Add the curry leaves, asafoetida, garlic and shallots and sauté for 5 minutes until the garlic is lightly golden.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the tomato and cook until mushy, then stir in the sambar powder and turmeric for 30 seconds on low heat."
+    },
+    {
+     "text": "Pour in the tamarind extract, water, salt and jaggery. Simmer uncovered on medium-low for 15 to 18 minutes until the garlic is soft, the gravy is thick and oil floats on top.",
+     "timerSec": 1000
+    },
+    {
+     "text": "Serve hot over rice with a spoon of sesame oil, alongside a poriyal or appalam."
+    }
+   ],
+   "tips": [
+    "Small, native garlic cloves are traditional and turn creamy when cooked.",
+    "Kuzhambu keeps 3 to 4 days in the fridge and tastes better on day two."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#6E2E14",
+     "#E9D9B8",
+     "#3E6B2A"
+    ]
+   }
+  },
+  {
+   "id": "mor-kuzhambu",
+   "title": "Mor Kuzhambu",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "main",
+   "description": "Ash gourd simmered in a warm, gently spiced yogurt and coconut gravy.",
+   "story": "Mor kuzhambu, 'buttermilk curry', is a cooling Tamil dish often made when there is slightly sour curd in the house. It is gently heated but never boiled so the yogurt stays smooth.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "curry",
+    "comfort"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "curd",
+     "qty": 2,
+     "unit": "cup",
+     "note": "slightly sour, whisked with 1/2 cup water"
+    },
+    {
+     "id": "ash_gourd",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "peeled, cubed"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coconut",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Ground paste"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Ground paste"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Ground paste"
+    },
+    {
+     "id": "toor_dal",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "soaked 30 min",
+     "group": "Ground paste"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "soaked 30 min",
+     "group": "Ground paste"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "group": "Tempering"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grind the coconut, green chilies, cumin, soaked toor dal and coriander seeds to a smooth paste with a little water."
+    },
+    {
+     "text": "Cook the ash gourd with the water, turmeric and salt for 8 minutes until translucent and tender.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the ground paste and simmer 3 to 4 minutes until the raw smell goes.",
+     "timerSec": 210
+    },
+    {
+     "text": "Turn the heat to the lowest setting and stir in the whisked curd. Heat, stirring, just until it is hot and the first bubbles appear at the edge, then remove from the heat at once."
+    },
+    {
+     "text": "Temper the mustard, fenugreek, chilies, curry leaves and asafoetida in coconut oil and pour over. Serve with rice and a crisp poriyal."
+    }
+   ],
+   "tips": [
+    "Never let mor kuzhambu boil after the curd goes in, or it will split.",
+    "Okra, chow chow or fried vadas are other classic additions."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2E6A8",
+     "#E8D9B8",
+     "#3E6B2A"
+    ]
+   }
+  },
+  {
+   "id": "keerai-masiyal",
+   "title": "Keerai Masiyal",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "side",
+   "description": "Tender amaranth leaves cooked and mashed with moong dal, cumin and a coconut-oil tempering.",
+   "story": "Masiyal means 'mashed', and keerai (greens) masiyal is a homely Tamil dish traditionally mashed in a stone or clay pot with a wooden masher. Greens are part of the daily Tamil meal.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "healthy",
+    "budget",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "amaranth_leaves",
+     "qty": 4,
+     "unit": "cup",
+     "note": "washed, chopped"
+    },
+    {
+     "id": "moong_dal",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "id": "shallot",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the moong dal in 1 cup water until soft, about 15 minutes, or 2 whistles in a pressure cooker.",
+     "timerSec": 900
+    },
+    {
+     "text": "In a pot, combine the greens, shallots, garlic, chilies, cumin, turmeric and remaining water. Cover and cook on medium for 6 to 8 minutes until the leaves wilt and soften.",
+     "timerSec": 420
+    },
+    {
+     "text": "Add the cooked dal and salt and mash everything with a wooden masher or pulse briefly to a coarse purée."
+    },
+    {
+     "text": "Heat the coconut oil, pop the mustard seeds, fry the urad dal and chili until golden and pour over. Serve with rice and a drizzle of ghee."
+    }
+   ],
+   "tips": [
+    "Spinach, moringa leaves or a mix of greens can replace amaranth.",
+    "Don't overcook the greens; they should stay deep green."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#2F5A1E",
+     "#6E8E3A",
+     "#E6C46A"
+    ]
+   }
+  },
+  {
+   "id": "kondakadalai-sundal",
+   "title": "Kondakadalai Sundal (Chickpea Sundal)",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "snack",
+   "description": "Boiled chickpeas tossed with a mustard and curry leaf tempering and fresh grated coconut.",
+   "story": "During Navaratri, Tamil households set up a display of dolls called golu and offer a different sundal each evening to visiting guests. Sundal is also the classic snack sold on Chennai's Marina beach.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "healthy",
+    "high-protein",
+    "festive",
+    "budget"
+   ],
+   "seasons": [
+    "navratri"
+   ],
+   "ingredients": [
+    {
+     "id": "chickpeas",
+     "qty": 1,
+     "unit": "cup",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "water",
+     "qty": 750,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "coconut",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "freshly grated"
+    },
+    {
+     "id": "raw_mango",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "finely chopped",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pressure-cook the soaked chickpeas in the water with half the salt for 5 to 6 whistles until soft but holding their shape. Drain.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Heat the coconut oil in a pan, pop the mustard seeds and fry the urad dal golden."
+    },
+    {
+     "text": "Add the dried and green chilies, curry leaves and asafoetida, then the chickpeas and remaining salt. Toss for 2 minutes over medium heat.",
+     "timerSec": 120
+    },
+    {
+     "text": "Turn off the heat, mix in the grated coconut and raw mango if using, and serve warm."
+    }
+   ],
+   "tips": [
+    "Make a different sundal each Navaratri evening with black chickpeas, peanuts or green gram."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9B56A",
+     "#F6F1E4",
+     "#3E6B2A"
+    ]
+   }
+  },
+  {
+   "id": "murukku",
+   "title": "Murukku",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "snack",
+   "description": "Crunchy spirals of rice and urad flour dough piped straight into hot oil, flecked with cumin.",
+   "story": "Murukku, from the Tamil word for 'twisted', is made in large batches before Deepavali and offered to friends and neighbours. Manapparai, a town near Tiruchirappalli, is especially famous for it.",
+   "servings": 10,
+   "prepMin": 30,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "festive",
+    "make-ahead",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "diwali"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_flour",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "dry-roasted golden and ground to a fine powder"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "soft"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "note": "as needed"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for deep frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Sift the rice flour and urad powder together. Rub in the butter until it feels like breadcrumbs, then add cumin, sesame, asafoetida and salt."
+    },
+    {
+     "text": "Add water little by little and knead into a soft, smooth, non-sticky dough that pipes easily without breaking."
+    },
+    {
+     "text": "Heat the oil on medium. Fill a murukku press fitted with the star plate and pipe spirals of dough onto the back of a greased ladle or a sheet of parchment."
+    },
+    {
+     "text": "Slide the spirals into the oil, 3 or 4 at a time. Fry for 3 to 4 minutes, turning once, until the bubbling almost stops and they turn light golden and crisp.",
+     "timerSec": 210
+    },
+    {
+     "text": "Drain on paper, cool completely and store in an airtight tin for up to 2 weeks."
+    }
+   ],
+   "tips": [
+    "If the dough breaks while pressing, add a spoon of water; if the murukku absorb oil or break up in the pan, the dough is too soft.",
+    "Make the dough in small batches so it doesn't dry out."
+   ],
+   "art": {
+    "vessel": "jar",
+    "colors": [
+     "#D9A85A",
+     "#F1DDB0",
+     "#7A5A2E"
+    ]
+   }
+  },
+  {
+   "id": "meen-kuzhambu",
+   "title": "Meen Kuzhambu (Tamil Fish Curry)",
+   "country": "IN",
+   "cuisine": "tamil",
+   "course": "main",
+   "description": "Fish simmered in a hot, sour tamarind gravy with shallots, garlic and a touch of coconut.",
+   "story": "Meen kuzhambu is the Sunday-lunch fish curry of coastal Tamil Nadu, traditionally cooked in a clay pot (mann chatti), which many say improves the flavour. Like many tamarind curries, it is said to taste best the next day.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 3,
+   "tags": [
+    "curry",
+    "high-protein",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "mackerel",
+     "qty": 4,
+     "unit": "piece",
+     "note": "cleaned, cut into thick pieces; or seer fish"
+    },
+    {
+     "id": "tamarind",
+     "qty": 2,
+     "unit": "piece",
+     "note": "lime-sized, soaked in 2 cups warm water"
+    },
+    {
+     "id": "sesame_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "fennel_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "shallot",
+     "qty": 12,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "garlic",
+     "qty": 8,
+     "unit": "piece"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1.5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coconut",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "ground to a paste with a little water"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Squeeze and strain the tamarind. Mix the extract with the chili powder, coriander powder, turmeric and salt."
+    },
+    {
+     "text": "Heat the sesame oil in a clay pot or heavy pan on medium heat. Add mustard seeds, fenugreek and fennel; when they crackle add the curry leaves."
+    },
+    {
+     "text": "Add the shallots and garlic and sauté 5 minutes until soft and golden, then add the tomatoes and cook until they collapse.",
+     "timerSec": 300
+    },
+    {
+     "text": "Pour in the spiced tamarind water and simmer on medium-low for 10 to 12 minutes until it thickens and oil starts to float.",
+     "timerSec": 660
+    },
+    {
+     "text": "Stir in the coconut paste and simmer 2 minutes, then gently slide in the fish. Cook on low for 6 to 8 minutes without stirring, swirling the pot, until the fish is cooked through.",
+     "timerSec": 420
+    },
+    {
+     "text": "Turn off the heat and rest at least 30 minutes before serving with rice.",
+     "timerSec": 1800
+    }
+   ],
+   "tips": [
+    "Oily fish like mackerel and sardines are the classic choice; they stand up to the bold tamarind."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#8E2E14",
+     "#C8622A",
+     "#5C7A3A"
+    ]
+   }
+  }
+ ]
+}
