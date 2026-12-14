@@ -245,6 +245,7 @@
    "christstollen",
    "groundnut-soup",
    "bebinca",
+   "baklava-greek",
    "spaghetti-alle-vongole",
    "nyama-choma",
    "appam",
@@ -259,6 +260,7 @@
    "gratin-dauphinois",
    "rinderrouladen",
    "chicken-cafreal",
+   "melomakarona",
    "struffoli",
    "pilau-kenyan",
    "fish-molee",
@@ -275,9 +277,7 @@
    "pancit-bihon",
    "sauerbraten",
    "pork-vindaloo",
-   "kerala-beef-fry",
-   "zobo",
-   "melktert"
+   "kerala-beef-fry"
   ],
   "window": {
    "from": "12-01",
@@ -394,15 +394,18 @@
   "description": "Spring bakes and festive dishes.",
   "recipes": [
    "atakilt-wat",
+   "arni-me-patates-sto-fourno",
    "frittata-di-zucchine",
    "appam",
    "espinacas-con-garbanzos",
    "maamoul",
    "doro-wat",
+   "baklava-greek",
    "torta-pasqualina",
    "kerala-beef-fry",
    "torrijas",
    "gomen",
+   "dolmades",
    "kerala-vegetable-stew",
    "kik-alicha",
    "misir-wat",
@@ -433,6 +436,7 @@
    "boeuf-bourguignon",
    "christstollen",
    "pork-vindaloo",
+   "avgolemono-soup",
    "bajra-no-rotlo",
    "haleem",
    "aloo-tikki-chaat",
@@ -456,8 +460,7 @@
    "ash-reshteh",
    "caldo-verde",
    "aloo-gobi",
-   "bajre-ki-raab",
-   "mafe"
+   "bajre-ki-raab"
   ],
   "window": {
    "from": "12-01",
@@ -481,6 +484,7 @@
    "moules-marinieres",
    "schwabischer-kartoffelsalat",
    "sol-kadhi",
+   "briam",
    "aamras",
    "dahi-bhalla",
    "masgouf",
@@ -507,8 +511,7 @@
    "chakalaka",
    "gazpacho-andaluz",
    "gotu-kola-sambol",
-   "muhammara",
-   "brown-sugar-bubble-tea"
+   "muhammara"
   ],
   "window": {
    "from": "04-01",
@@ -585,6 +588,7 @@
    "currywurst",
    "kelewele",
    "rava-fried-fish",
+   "horiatiki",
    "aamras",
    "bagara-rice",
    "anda-bhurji",
@@ -609,8 +613,7 @@
    "salad-shirazi",
    "acorda-alentejana",
    "aloo-gobi",
-   "bajre-ki-raab",
-   "dan-dan-noodles"
+   "bajre-ki-raab"
   ]
  },
  {
@@ -633,6 +636,7 @@
    "linseneintopf",
    "red-red",
    "alsande-tonak",
+   "fasolada",
    "dal-dhokli",
    "khatti-dal",
    "matar-kulcha",
@@ -656,8 +660,7 @@
    "acorda-alentejana",
    "aloo-gobi",
    "bajre-ki-raab",
-   "suan-la-tu-dou-si",
-   "bhuga-chawal"
+   "suan-la-tu-dou-si"
   ]
  },
  {
@@ -679,6 +682,7 @@
    "pissaladiere",
    "currywurst",
    "kelewele",
+   "souvlaki",
    "fafda",
    "aloo-tikki-chaat",
    "chilli-chicken",
@@ -703,8 +707,7 @@
    "pastels",
    "dan-dan-noodles",
    "chai-tow-kway",
-   "bunny-chow",
-   "patatas-bravas"
+   "bunny-chow"
   ]
  },
  {
@@ -725,6 +728,7 @@
    "boeuf-bourguignon",
    "linseneintopf",
    "khatkhate",
+   "avgolemono-soup",
    "dal-dhokli",
    "bagara-rice",
    "sayur-lodeh",
@@ -750,8 +754,7 @@
    "bhuga-chawal",
    "espinacas-con-garbanzos",
    "kukul-mas-curry",
-   "freekeh-bil-djaj",
-   "lu-rou-fan"
+   "freekeh-bil-djaj"
   ]
  },
  {
@@ -766,6 +769,7 @@
    "cornish-pasty",
    "quiche-lorraine",
    "schwabischer-kartoffelsalat",
+   "spanakopita",
    "dudhi-muthia",
    "bombay-sandwich",
    "tempe-orek",
@@ -797,8 +801,7 @@
    "lemon-rice",
    "methi-thepla",
    "salmon-onigiri",
-   "matar-paneer",
-   "puliyodharai"
+   "matar-paneer"
   ]
  },
  {
@@ -902,6 +905,7 @@
    "laphet-thoke",
    "salade-nicoise",
    "sol-kadhi",
+   "horiatiki",
    "aamras",
    "bhel-puri",
    "granita-al-limone",
@@ -925,6 +929,7 @@
    "goi-cuon",
    "zhug",
    "tapenade",
+   "tzatziki",
    "masala-chaas",
    "pani-puri",
    "insalata-caprese",
@@ -932,9 +937,7 @@
    "yu-sheng",
    "pan-con-tomate",
    "pol-sambol",
-   "shrikhand",
-   "sev-puri",
-   "panzanella"
+   "shrikhand"
   ]
  },
  {
@@ -1003,6 +1006,7 @@
    "buche-de-noel",
    "currywurst",
    "chicken-cafreal",
+   "arni-me-patates-sto-fourno",
    "khaman-dhokla",
    "biryani-hyderabadi",
    "aloo-tikki-chaat",
@@ -1027,8 +1031,7 @@
    "chapli-kebab",
    "patra-ni-machhi",
    "kashk-e-bademjan",
-   "arroz-de-marisco",
-   "amritsari-fish"
+   "arroz-de-marisco"
   ]
  },
  {
@@ -1053,6 +1056,7 @@
    "christstollen",
    "shito",
    "bebinca",
+   "baklava-greek",
    "dudhi-muthia",
    "haleem",
    "dahi-bhalla",
@@ -1074,8 +1078,7 @@
    "lagan-nu-custard",
    "fesenjan",
    "arroz-doce",
-   "dal-makhani",
-   "kalakand"
+   "dal-makhani"
   ]
  }
 ]
