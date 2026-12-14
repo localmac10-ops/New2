@@ -32,6 +32,9 @@ jobs:
             python3 -m unittest discover -s tools/content -p "test_*.py"
           fi
 
+      - name: UI translations (keys, placeholders, plurals)
+        run: python3 tools/i18n/check_strings.py
+
       - uses: android-actions/setup-android@v3
         with:
           # default also installs the retired "tools" package, which no longer exists
