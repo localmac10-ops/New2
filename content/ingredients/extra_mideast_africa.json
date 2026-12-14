@@ -1,0 +1,107 @@
+[
+ {
+  "id": "kashk",
+  "name": "Kashk (liquid whey)",
+  "aka": [
+   "kashk",
+   "kashke",
+   "qurut (liquid)",
+   "Persian whey"
+  ],
+  "aisle": "international",
+  "tags": [
+   "dairy",
+   "fermented"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "nutrition": {
+   "kcal": 105,
+   "protein": 10,
+   "carbs": 6,
+   "fat": 4.5,
+   "fiber": 0,
+   "sugar": 4,
+   "sodium_mg": 1000
+  },
+  "gramsPer": {
+   "ml": 1.1,
+   "tbsp": 17,
+   "cup": 260
+  },
+  "price": {
+   "INR": 1200,
+   "USD": 12
+  },
+  "staple": false
+ },
+ {
+  "id": "mahlab",
+  "name": "Mahlab (ground cherry kernels)",
+  "aka": [
+   "mahleb",
+   "mahlepi",
+   "mahlep",
+   "St Lucie cherry kernels"
+  ],
+  "aisle": "spices",
+  "tags": [
+   "spice",
+   "seed"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 460,
+   "protein": 20,
+   "carbs": 40,
+   "fat": 25,
+   "fiber": 15,
+   "sugar": 2,
+   "sodium_mg": 10
+  },
+  "gramsPer": {
+   "tsp": 2.5,
+   "tbsp": 7.5
+  },
+  "price": {
+   "INR": 4000,
+   "USD": 60
+  },
+  "staple": false
+ },
+ {
+  "id": "pepper_paste",
+  "name": "Red pepper paste (biber salçası)",
+  "aka": [
+   "biber salçası",
+   "Turkish pepper paste",
+   "red pepper paste",
+   "tatlı biber salçası",
+   "acı biber salçası"
+  ],
+  "aisle": "international",
+  "tags": [
+   "vegetable"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 66,
+   "protein": 2.5,
+   "carbs": 12,
+   "fat": 0.8,
+   "fiber": 4,
+   "sugar": 8,
+   "sodium_mg": 2000
+  },
+  "gramsPer": {
+   "tbsp": 17,
+   "tsp": 6
+  },
+  "price": {
+   "INR": 600,
+   "USD": 9
+  },
+  "staple": false
+ }
+]

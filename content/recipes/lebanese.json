@@ -1,0 +1,1587 @@
+{
+ "cuisine": "lebanese",
+ "recipes": [
+  {
+   "id": "hummus-bi-tahini",
+   "title": "Hummus bi Tahini",
+   "country": "LB",
+   "cuisine": "lebanese",
+   "course": "side",
+   "description": "Silky chickpea and sesame dip, pooled with olive oil and dusted with paprika.",
+   "story": "Hummus bi tahini is the cornerstone of the Lebanese mezze table, eaten with warm flatbread at almost every family gathering. Lebanon and its neighbours all claim it, and each household guards its own lemon-to-tahini balance.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 75,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "make-ahead",
+    "healthy",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chickpeas",
+     "qty": 1,
+     "unit": "cup",
+     "note": "soaked overnight in plenty of water"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "tahini",
+     "qty": 5,
+     "unit": "tbsp",
+     "note": "well stirred"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "ice-cold"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.25,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "To finish"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "To finish"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped",
+     "optional": true,
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the soaked chickpeas, put them in a pot with 1/2 tsp baking soda and cover by 5 cm with fresh water."
+    },
+    {
+     "text": "Bring to a boil over high heat, skim the foam, then simmer on low until the chickpeas crush to a paste between your fingers, about 60 minutes.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Drain, keeping a few whole chickpeas for garnish. While still warm, blend the chickpeas with the garlic, lemon juice and salt for 2 minutes."
+    },
+    {
+     "text": "Add the tahini and blend again, drizzling in the ice-cold water until the hummus turns pale and fluffy, 2-3 minutes more."
+    },
+    {
+     "text": "Taste and adjust with more lemon or salt, adding the cumin if you like."
+    },
+    {
+     "text": "Spread in a shallow plate with the back of a spoon to make a well, fill with olive oil and finish with paprika, parsley and the reserved chickpeas."
+    }
+   ],
+   "tips": [
+    "Blending the chickpeas while warm gives the smoothest texture.",
+    "Ice water makes the hummus whip up lighter and paler."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8D9B5",
+     "#B5651D",
+     "#6B8E23"
+    ]
+   }
+  },
+  {
+   "id": "tabbouleh",
+   "title": "Tabbouleh",
+   "country": "LB",
+   "cuisine": "lebanese",
+   "course": "salad",
+   "description": "A bright, lemony parsley salad flecked with mint, tomato and a little bulgur.",
+   "story": "Lebanese tabbouleh is a herb salad first and a grain salad second: the bulgur is only a sprinkle among finely cut parsley. It is a fixture of the mezze spread and of mountain village gatherings.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "no-cook",
+    "healthy",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "bulgur",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "fine (#1) bulgur"
+    },
+    {
+     "id": "parsley",
+     "qty": 3,
+     "unit": "cup",
+     "note": "flat-leaf, very finely chopped (about 3 bunches)"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "firm, finely diced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "allspice",
+     "qty": 1,
+     "unit": "pinch",
+     "optional": true
+    },
+    {
+     "id": "romaine",
+     "qty": 1,
+     "unit": "piece",
+     "note": "inner leaves, for scooping",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the bulgur, drain and place it in a bowl with the diced tomatoes and their juice; leave 15 minutes to soften.",
+     "timerSec": 900
+    },
+    {
+     "text": "Wash the parsley and mint and dry them completely, then chop them very finely with a sharp knife so they do not bruise."
+    },
+    {
+     "text": "Add the herbs and spring onions to the bulgur and tomatoes."
+    },
+    {
+     "text": "Season with salt and allspice, pour over the lemon juice and olive oil and toss gently."
+    },
+    {
+     "text": "Taste for a sharp, lemony balance and serve straight away with lettuce leaves for scooping."
+    }
+   ],
+   "tips": [
+    "Herbs must be bone-dry before chopping or the salad turns soggy.",
+    "Dress just before serving so the parsley stays bright green."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#3E7B27",
+     "#C9302C",
+     "#E8D9A0"
+    ]
+   }
+  },
+  {
+   "id": "fattoush",
+   "title": "Fattoush",
+   "country": "LB",
+   "cuisine": "lebanese",
+   "course": "salad",
+   "description": "Crunchy village salad with toasted pita, sumac and a tangy pomegranate dressing.",
+   "story": "Fattoush was born as a thrifty way to use day-old bread. It is one of the most common dishes on Lebanese iftar tables during Ramadan, alongside lentil soup.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "pita_bread",
+     "qty": 2,
+     "unit": "piece",
+     "note": "torn into bite-size pieces"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for the bread"
+    },
+    {
+     "id": "romaine",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "cut in chunks"
+    },
+    {
+     "id": "cucumber",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "radish",
+     "qty": 6,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "cup",
+     "note": "roughly chopped"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "sumac",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Dressing"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Dressing"
+    },
+    {
+     "id": "pomegranate_molasses",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Dressing"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 80,
+     "unit": "ml",
+     "group": "Dressing"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dressing"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200°C. Toss the pita pieces with 2 tbsp olive oil and bake until golden and crisp, 8-10 minutes.",
+     "timerSec": 540
+    },
+    {
+     "text": "Whisk the garlic, lemon juice, pomegranate molasses, sumac and salt, then whisk in the olive oil."
+    },
+    {
+     "text": "Combine the lettuce, tomatoes, cucumbers, radishes, spring onions, pepper, parsley and mint in a large bowl."
+    },
+    {
+     "text": "Pour over the dressing and toss well."
+    },
+    {
+     "text": "Fold in the toasted bread at the last moment and dust with a little more sumac."
+    }
+   ],
+   "tips": [
+    "Add the bread just before serving so some pieces stay crunchy.",
+    "Purslane is the traditional extra green if you can find it."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#5A9E3A",
+     "#D7322B",
+     "#C8A165"
+    ]
+   }
+  },
+  {
+   "id": "moutabal",
+   "title": "Moutabal",
+   "country": "LB",
+   "cuisine": "lebanese",
+   "course": "side",
+   "description": "Smoky charred aubergine whipped with tahini, yogurt, lemon and garlic.",
+   "story": "Moutabal, often called baba ghanoush outside the Levant, relies on aubergines charred over an open flame until the flesh tastes of smoke. In Lebanon it sits beside hummus on nearly every mezze table.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 2,
+     "unit": "piece",
+     "note": "large"
+    },
+    {
+     "id": "tahini",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "curd",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "plain yogurt"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "To finish"
+    },
+    {
+     "id": "pomegranate",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "arils",
+     "optional": true,
+     "group": "To finish"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Prick the aubergines and roast them directly over a gas flame or under a very hot grill, turning, until the skin is blackened and the flesh collapses, 20-25 minutes.",
+     "timerSec": 1320
+    },
+    {
+     "text": "Place in a bowl, cover and leave 10 minutes to steam, which loosens the skin.",
+     "timerSec": 600
+    },
+    {
+     "text": "Peel away the charred skin, drain the flesh in a sieve for 5 minutes and chop it finely with a knife.",
+     "timerSec": 300
+    },
+    {
+     "text": "Stir in the tahini, yogurt, lemon juice, garlic and salt until creamy."
+    },
+    {
+     "text": "Spread on a plate, drizzle with olive oil and scatter with parsley and pomegranate."
+    }
+   ],
+   "tips": [
+    "Draining the aubergine stops the dip from going watery.",
+    "Real flame charring gives the deepest smoky taste."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C8B79A",
+     "#6B4E31",
+     "#B22234"
+    ]
+   }
+  },
+  {
+   "id": "falafel-lebanese",
+   "title": "Falafel",
+   "country": "LB",
+   "cuisine": "lebanese",
+   "course": "snack",
+   "description": "Crisp herb-green chickpea fritters with a lemony tahini sauce.",
+   "story": "Falafel is a beloved street food across Lebanon, tucked into flatbread with tahini sauce, pickles and tomatoes. The mix is made from soaked, uncooked chickpeas, which is what keeps the inside light and green.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "street-food",
+    "fried",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "chickpeas",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "soaked 18-24 hours, NOT cooked"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "roughly chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "cup",
+     "note": "leaves and tender stems"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "optional": true
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for deep frying"
+    },
+    {
+     "id": "tahini",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Tahini sauce"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Tahini sauce"
+    },
+    {
+     "id": "water",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Tahini sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Tahini sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Tahini sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the soaked chickpeas well and pat dry."
+    },
+    {
+     "text": "Pulse the chickpeas, onion, garlic, herbs and chili in a food processor until finely ground like coarse sand, scraping down often; do not make a paste."
+    },
+    {
+     "text": "Mix in the cumin, coriander and salt, cover and chill for 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Meanwhile whisk the tahini with lemon juice, garlic and salt, then add water a little at a time until pourable."
+    },
+    {
+     "text": "Just before frying, stir the baking soda into the falafel mixture and shape into small patties or balls; sprinkle with sesame if using."
+    },
+    {
+     "text": "Heat the oil to 180°C and fry in batches until deep brown and crisp, about 3-4 minutes.",
+     "timerSec": 210
+    },
+    {
+     "text": "Drain on paper and serve hot with the tahini sauce, flatbread, tomatoes and pickles."
+    }
+   ],
+   "tips": [
+    "Canned chickpeas will not work: the fritters fall apart.",
+    "If a test falafel breaks up, pulse the mix a little finer."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6B4423",
+     "#5E8C31",
+     "#E8DCC0"
+    ]
+   }
+  },
+  {
+   "id": "kibbeh-bil-sanieh",
+   "title": "Kibbeh bil Sanieh",
+   "country": "LB",
+   "cuisine": "lebanese",
+   "course": "main",
+   "description": "Baked tray kibbeh: a spiced bulgur-and-lamb crust around a pine-nut and onion filling.",
+   "story": "Kibbeh, a paste of fine bulgur and lean meat, is often called Lebanon's national dish. Baking it in a tray is the home cook's way of enjoying it without shaping individual torpedoes.",
+   "servings": 6,
+   "prepMin": 45,
+   "cookMin": 40,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "high-protein",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "bulgur",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "fine (#1)",
+     "group": "Shell"
+    },
+    {
+     "id": "lamb_mince",
+     "qty": 500,
+     "unit": "g",
+     "note": "very lean, minced twice",
+     "group": "Shell"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Shell"
+    },
+    {
+     "id": "baharat",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Shell"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Shell"
+    },
+    {
+     "id": "ice",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Shell"
+    },
+    {
+     "id": "lamb_mince",
+     "qty": 250,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "pine_nuts",
+     "qty": 0.33,
+     "unit": "cup",
+     "group": "Filling"
+    },
+    {
+     "id": "baharat",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml",
+     "note": "for the tray and top"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the bulgur, squeeze out excess water and leave it to swell for 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "For the filling, fry the pine nuts in olive oil over medium heat until golden, lift out, then cook the onions until soft, 8 minutes; add the lamb, baharat and salt and fry until browned and dry, 8 minutes more. Stir the pine nuts back in.",
+     "timerSec": 960
+    },
+    {
+     "text": "For the shell, pulse the bulgur, lean lamb, grated onion, baharat and salt in a food processor, adding ice a cube at a time, until a smooth, pliable paste forms."
+    },
+    {
+     "text": "Heat the oven to 190°C. Oil a 25 cm round tray and press half the shell paste evenly over the base with wet hands."
+    },
+    {
+     "text": "Spread the filling on top, then cover with the remaining shell paste, patting small flattened pieces into place and smoothing with wet hands."
+    },
+    {
+     "text": "Score a diamond pattern through the top layer, run a knife around the edge and pour the remaining olive oil over."
+    },
+    {
+     "text": "Bake until deep golden and crisp at the edges, 35-40 minutes.",
+     "timerSec": 2250
+    },
+    {
+     "text": "Rest 10 minutes, cut along the score lines and serve with yogurt and salad.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Keep your hands wet when pressing the shell so it smooths without cracks.",
+    "The meat for the shell should be very lean; fat makes it greasy and crumbly."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#7A4B2A",
+     "#B98551",
+     "#E6D3A3"
+    ]
+   }
+  },
+  {
+   "id": "shish-taouk",
+   "title": "Shish Taouk with Toum",
+   "country": "LB",
+   "cuisine": "lebanese",
+   "course": "main",
+   "description": "Garlicky yogurt-marinated chicken skewers, charred and served with fluffy garlic sauce.",
+   "story": "Shish taouk takes its name from Ottoman Turkish words for skewer and chicken, and it became a staple of Lebanese grill houses. It is almost always eaten with toum, the snow-white garlic emulsion.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "grill",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "qty": 700,
+     "unit": "g",
+     "note": "cut in 3 cm cubes"
+    },
+    {
+     "id": "curd",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "allspice",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "peeled, germ removed",
+     "group": "Toum"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Toum"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 150,
+     "unit": "ml",
+     "note": "neutral oil",
+     "group": "Toum"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Toum"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "ice-cold",
+     "group": "Toum"
+    },
+    {
+     "id": "pita_bread",
+     "qty": 4,
+     "unit": "piece",
+     "note": "to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the yogurt, lemon juice, garlic, tomato paste, spices, olive oil and salt, add the chicken and coat well. Marinate in the fridge for at least 2 hours.",
+     "timerSec": 7200
+    },
+    {
+     "text": "For the toum, blend the garlic and salt to a paste in a small food processor."
+    },
+    {
+     "text": "With the motor running, add the oil in a very thin stream, alternating with the lemon juice and ice water, until the sauce is thick, white and fluffy like mayonnaise."
+    },
+    {
+     "text": "Thread the chicken onto skewers, leaving small gaps between pieces."
+    },
+    {
+     "text": "Grill over hot charcoal or a very hot grill pan, turning every 2-3 minutes, until charred at the edges and cooked through, 10-12 minutes.",
+     "timerSec": 660
+    },
+    {
+     "text": "Serve with toum, warm flatbread, pickles and fried potatoes."
+    }
+   ],
+   "tips": [
+    "Add the oil to the toum slowly; if it splits, start again with a fresh clove and whisk the split sauce in.",
+    "Soak wooden skewers for 30 minutes so they do not burn."
+   ],
+   "art": {
+    "vessel": "skewer",
+    "colors": [
+     "#D98E3F",
+     "#F4F1E8",
+     "#8B3A1A"
+    ]
+   }
+  },
+  {
+   "id": "manakish-zaatar",
+   "title": "Manakish Za'atar",
+   "country": "LB",
+   "cuisine": "lebanese",
+   "course": "breakfast",
+   "description": "Soft flatbreads baked with a fragrant za'atar and olive oil topping.",
+   "story": "Manakish are Lebanon's favourite breakfast, traditionally baked at the neighbourhood oven early in the morning. The za'atar blend of wild thyme, sumac and sesame is spread thickly with olive oil before baking.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "bread",
+    "breakfast",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for the dough"
+    },
+    {
+     "id": "zaatar",
+     "qty": 6,
+     "unit": "tbsp",
+     "group": "Topping"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 80,
+     "unit": "ml",
+     "group": "Topping"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced, to serve",
+     "optional": true
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix flour, yeast, sugar and salt, add the water and olive oil and knead for 8 minutes into a soft, smooth dough.",
+     "timerSec": 480
+    },
+    {
+     "text": "Cover and let rise in a warm place until doubled, about 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Heat the oven to its highest setting (250°C) with a baking tray or stone inside. Stir the za'atar and olive oil into a loose paste."
+    },
+    {
+     "text": "Divide the dough into 6 balls and roll each into an 18 cm round, about 5 mm thick."
+    },
+    {
+     "text": "Press dimples all over with your fingertips and spread 2 tablespoons of za'atar paste on each, leaving a thin border."
+    },
+    {
+     "text": "Bake two at a time on the hot tray until the edges are golden and the base is crisp, 6-8 minutes.",
+     "timerSec": 420
+    },
+    {
+     "text": "Serve warm, folded around tomato slices and fresh mint."
+    }
+   ],
+   "tips": [
+    "The dimples hold the oil so the topping does not slide off.",
+    "Add a handful of grated mozzarella to half the breads for a za'atar-and-cheese version."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#6B6B2A",
+     "#D9B77E",
+     "#3F4A1E"
+    ]
+   }
+  },
+  {
+   "id": "mujaddara",
+   "title": "Mujaddara",
+   "country": "LB",
+   "cuisine": "lebanese",
+   "course": "main",
+   "description": "Humble lentils and rice crowned with sweet, deeply browned onions.",
+   "story": "Mujaddara is one of the oldest Levantine dishes, eaten by rich and poor alike and especially on meatless days during Lent. A Lebanese saying holds that a household with mujaddara will never go hungry.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 50,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "budget",
+    "comfort",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "brown_lentils",
+     "qty": 1,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "rice",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "medium or long grain, rinsed"
+    },
+    {
+     "id": "onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "large, halved and thinly sliced"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 900,
+     "unit": "ml",
+     "note": "divided"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cover the lentils with 600 ml water, bring to a boil and simmer on medium-low until just tender but holding their shape, about 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Meanwhile heat the olive oil in a wide pan over medium-high heat and fry the onions, stirring often, until deep brown and crisp at the edges, 25-30 minutes.",
+     "timerSec": 1680
+    },
+    {
+     "text": "Lift out half the onions with a slotted spoon and drain on paper for the garnish."
+    },
+    {
+     "text": "Add the rice, cumin, salt and pepper to the lentils with the remaining 300 ml water and the soft onions from the pan with their oil."
+    },
+    {
+     "text": "Bring to a boil, cover and cook on the lowest heat until the rice is tender and the liquid absorbed, 18-20 minutes.",
+     "timerSec": 1140
+    },
+    {
+     "text": "Rest covered 5 minutes, fluff and serve topped with the crisp onions.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Take the onions properly dark brown; they give the dish its flavour.",
+    "Serve with a cabbage salad or a bowl of yogurt and cucumber."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A5A3A",
+     "#4A2E17",
+     "#D9C7A3"
+    ]
+   }
+  },
+  {
+   "id": "warak-enab-bil-zeit",
+   "title": "Warak Enab bil Zeit",
+   "country": "LB",
+   "cuisine": "lebanese",
+   "course": "side",
+   "description": "Tangy vine leaves rolled around herby rice and slow-cooked in lemon and olive oil.",
+   "story": "Vegetarian stuffed vine leaves cooked in olive oil are served cold as part of a Lebanese mezze and were traditionally made in large batches by groups of women rolling together.",
+   "servings": 6,
+   "prepMin": 60,
+   "cookMin": 75,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "make-ahead",
+    "party",
+    "healthy"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "vine_leaves",
+     "qty": 50,
+     "unit": "piece",
+     "note": "rinsed, stems trimmed"
+    },
+    {
+     "id": "sushi_rice",
+     "qty": 1,
+     "unit": "cup",
+     "note": "short or medium grain (Egyptian or calrose), rinsed"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "very finely diced"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "dried_mint",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "allspice",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 120,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 120,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "pomegranate_molasses",
+     "qty": 15,
+     "unit": "ml",
+     "optional": true
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced, to line the pot"
+    },
+    {
+     "id": "water",
+     "qty": 480,
+     "unit": "ml",
+     "note": "hot"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blanch the vine leaves in boiling water for 1 minute to soften, then drain.",
+     "timerSec": 60
+    },
+    {
+     "text": "Mix the rice, tomatoes, herbs, spring onions, dried mint, allspice, salt, half the olive oil and half the lemon juice."
+    },
+    {
+     "text": "Lay a leaf shiny side down, put a teaspoon of filling near the stem, fold in the sides and roll up firmly into a finger-thick cigar. Repeat."
+    },
+    {
+     "text": "Line a heavy pot with the potato slices and any torn leaves, then pack the rolls in tight layers, seam side down."
+    },
+    {
+     "text": "Pour over the remaining oil and lemon juice, the pomegranate molasses and hot water to just cover. Weigh down with an inverted plate."
+    },
+    {
+     "text": "Bring to a gentle boil, then cover and simmer on low until the rice is tender and most liquid absorbed, 60-70 minutes.",
+     "timerSec": 3900
+    },
+    {
+     "text": "Cool in the pot, then arrange on a plate and serve at room temperature with lemon wedges."
+    }
+   ],
+   "tips": [
+    "Do not overfill the leaves; the rice swells as it cooks.",
+    "The rolls taste even better the next day."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#4F6B2A",
+     "#C9B458",
+     "#E8E2C5"
+    ]
+   }
+  },
+  {
+   "id": "knafeh-lebanese",
+   "title": "Knafeh bil Jibn",
+   "country": "LB",
+   "cuisine": "lebanese",
+   "course": "dessert",
+   "description": "Golden buttery semolina crust over stretchy melted cheese, soaked in orange-blossom syrup.",
+   "story": "Knafeh with cheese is a famous sweet of Tripoli in north Lebanon, eaten warm for breakfast tucked into a sesame bread. It is a centrepiece at Ramadan evenings and Eid gatherings.",
+   "servings": 8,
+   "prepMin": 25,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "festive",
+    "baked",
+    "party"
+   ],
+   "seasons": [
+    "ramadan",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "semolina",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "fine"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 120,
+     "unit": "g",
+     "note": "melted"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "milk",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "mozzarella",
+     "qty": 300,
+     "unit": "g",
+     "note": "low-moisture, grated"
+    },
+    {
+     "id": "ricotta",
+     "qty": 200,
+     "unit": "g",
+     "note": "drained"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Syrup"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Syrup"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 5,
+     "unit": "ml",
+     "group": "Syrup"
+    },
+    {
+     "id": "orange_blossom_water",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Syrup"
+    },
+    {
+     "id": "rose_water",
+     "qty": 5,
+     "unit": "ml",
+     "group": "Syrup"
+    },
+    {
+     "id": "pistachios",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "finely chopped",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Make the syrup: boil sugar and water for 8 minutes until slightly thickened, add the lemon juice, orange blossom and rose water, then let cool.",
+     "timerSec": 480
+    },
+    {
+     "text": "Heat the oven to 200°C. Rub the semolina with the melted butter, 2 tbsp sugar and milk until it looks like damp sand."
+    },
+    {
+     "text": "Press the semolina mixture firmly over the base of a buttered 25 cm round pan."
+    },
+    {
+     "text": "Mix the mozzarella and ricotta and spread evenly over the crust, leaving a 1 cm border."
+    },
+    {
+     "text": "Bake until the cheese is fully melted and the base is deep golden underneath, 25-30 minutes.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Run a knife around the edge, invert onto a serving plate so the golden crust is on top, and pour over half the cooled syrup."
+    },
+    {
+     "text": "Sprinkle with pistachios and serve at once, with extra syrup on the side."
+    }
+   ],
+   "tips": [
+    "Hot knafeh with cold syrup keeps the crust crisp.",
+    "If you find salty akkawi or nabulsi cheese, soak slices in water for a few hours to remove the salt and use instead of mozzarella and ricotta."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E58B2A",
+     "#F6EFD9",
+     "#6E9B3A"
+    ]
+   }
+  },
+  {
+   "id": "adas-bi-hamod",
+   "title": "Adas bi Hamod",
+   "country": "LB",
+   "cuisine": "lebanese",
+   "course": "soup",
+   "description": "Lemony lentil soup with greens, potato, garlic and coriander.",
+   "story": "Adas bi hamod, lentils with lemon, is a thick village soup made during Lent and the cold months in Lebanon. The garlic and coriander fried in olive oil at the end gives it its punch.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 45,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "healthy",
+    "budget",
+    "comfort"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "brown_lentils",
+     "qty": 1,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "water",
+     "qty": 1.2,
+     "unit": "l"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "spinach",
+     "qty": 4,
+     "unit": "cup",
+     "note": "chopped (or Swiss chard)"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the lentils in the water over medium heat for 20 minutes until starting to soften.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Add the potatoes and salt and simmer until the potatoes are tender, 12 minutes.",
+     "timerSec": 720
+    },
+    {
+     "text": "Meanwhile heat the olive oil in a pan and fry the onion until golden, 7 minutes, then add the garlic and coriander and fry 1 minute until fragrant.",
+     "timerSec": 480
+    },
+    {
+     "text": "Stir the greens into the soup and cook until wilted, 3 minutes.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add the garlic-coriander oil, cumin and lemon juice, simmer 2 minutes and adjust salt and lemon. Serve warm or at room temperature with bread.",
+     "timerSec": 120
+    }
+   ],
+   "tips": [
+    "The soup should taste clearly sour; add lemon gradually until it does.",
+    "Swiss chard is traditional; spinach cooks faster."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#5D6B2A",
+     "#A47A3E",
+     "#E8D9A0"
+    ]
+   }
+  }
+ ]
+}

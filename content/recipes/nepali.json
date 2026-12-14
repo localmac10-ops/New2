@@ -1,0 +1,1445 @@
+{
+ "cuisine": "nepali",
+ "recipes": [
+  {
+   "id": "jhol-momo",
+   "title": "Jhol Momo",
+   "country": "NP",
+   "cuisine": "nepali",
+   "course": "main",
+   "description": "Juicy chicken dumplings with a hint of timur pepper, served swimming in a warm, tangy tomato-sesame soup.",
+   "story": "Momo arrived in the Kathmandu Valley with Newar traders who travelled to Tibet, and they are now Nepal's favourite snack. Jhol momo, served in a thin, spicy tomato and sesame broth, became a Kathmandu craze in the 2000s.",
+   "servings": 4,
+   "prepMin": 60,
+   "cookMin": 30,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "steamed",
+    "street-food",
+    "comfort",
+    "party"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 160,
+     "unit": "ml",
+     "note": "approximately",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "chicken_mince",
+     "qty": 2,
+     "unit": "cup",
+     "note": "about 450 g, preferably thigh",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Filling"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm, grated",
+     "group": "Filling"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "timur, toasted and ground",
+     "group": "Filling"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Jhol"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Jhol"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Jhol"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Jhol"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Jhol"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Jhol"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml",
+     "group": "Jhol"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Jhol"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Jhol"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Jhol"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the maida and salt with enough water to make a firm, smooth dough. Knead 5 minutes, cover and rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Mix all the filling ingredients well with your hand until sticky; chill while the dough rests."
+    },
+    {
+     "text": "For the jhol, char the tomatoes over a flame or in a dry pan until blistered. Dry-roast the sesame seeds and chillies for 2 minutes until the sesame is golden. Blend everything with the garlic, timur, turmeric, salt, coriander and water until smooth, then simmer 10 minutes and add the lime juice.",
+     "timerSec": 600
+    },
+    {
+     "text": "Roll the dough into a log, cut into 30 small pieces and roll each into a thin 8 cm circle, thinner at the edges."
+    },
+    {
+     "text": "Place a heaped teaspoon of filling in the centre and pleat the edges together into a round purse, twisting the top to seal."
+    },
+    {
+     "text": "Arrange on an oiled steamer tray, leaving space between them, and steam over boiling water for 10-12 minutes until the wrappers look slightly translucent and the filling is firm.",
+     "timerSec": 660
+    },
+    {
+     "text": "Place the momos in bowls, ladle hot jhol over them and serve at once."
+    }
+   ],
+   "tips": [
+    "A spoon of oil or melted butter in the filling makes the momo juicy inside.",
+    "Uncooked momos freeze well on a tray; steam them straight from frozen for 15 minutes."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E9E2D0",
+     "#D9532B",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "dal-bhat",
+   "title": "Dal Bhat",
+   "country": "NP",
+   "cuisine": "nepali",
+   "course": "main",
+   "description": "Nepal's daily meal: soft yellow lentils tempered with cumin and garlic in ghee, served over plain steamed rice.",
+   "story": "Dal bhat is eaten twice a day in much of Nepal, so much that people joke about 'dal bhat power, 24 hour'. A full thali adds a vegetable tarkari, pickle and greens, with refills of dal and rice offered freely.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "healthy",
+    "budget",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "water",
+     "qty": 720,
+     "unit": "ml",
+     "note": "for the rice"
+    },
+    {
+     "id": "masoor_dal",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "moong_dal",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "water",
+     "qty": 1000,
+     "unit": "ml",
+     "note": "for the dal",
+     "group": "Dal"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dal"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "2 cm, grated",
+     "group": "Dal"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Dal"
+    },
+    {
+     "id": "ghee",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tarka"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tarka"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Tarka"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Tarka"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Tarka"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the rice and its water in a pot, bring to a boil, cover and cook on low heat for 15 minutes. Rest covered for 5 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Meanwhile, put both dals in a pot with the water, turmeric, ginger and salt. Bring to a boil and skim the foam."
+    },
+    {
+     "text": "Simmer partly covered for 25 minutes, stirring now and then, until the lentils have broken down into a smooth, pourable soup. Whisk to make it creamy.",
+     "timerSec": 1500
+    },
+    {
+     "text": "For the tarka, heat the ghee in a small pan over medium heat. Add the cumin and asafoetida, then the garlic and chillies, and fry until the garlic is golden."
+    },
+    {
+     "text": "Pour the tarka into the dal (cover quickly, it splutters), stir in the coriander and serve over rice with a vegetable curry and pickle."
+    }
+   ],
+   "tips": [
+    "Nepali dal is kept thin, almost soupy, to pour over a mound of rice.",
+    "Use oil instead of ghee for a vegan dal."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2C14E",
+     "#F7F3E8",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "aloo-tama",
+   "title": "Aloo Tama",
+   "country": "NP",
+   "cuisine": "nepali",
+   "course": "soup",
+   "description": "A sour, savoury stew of fermented bamboo shoots, potatoes and black-eyed peas.",
+   "story": "Tama, fermented bamboo shoot, gives this curry its distinctive tang. Aloo tama bodi is a classic dish of the Newar community and is widely cooked across Nepal, especially in the cooler months.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "healthy",
+    "budget",
+    "comfort"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "bamboo_shoot",
+     "qty": 1,
+     "unit": "cup",
+     "note": "fermented (tama), rinsed and sliced"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "peeled, cubed"
+    },
+    {
+     "id": "black_eyed_peas",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm, minced"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 900,
+     "unit": "ml"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the soaked black-eyed peas in fresh water for 25 minutes until just tender (or pressure-cook 8 minutes). Drain.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Heat the mustard oil in a pot until it smokes lightly, then lower the heat to medium. Add the fenugreek seeds and fry until dark brown."
+    },
+    {
+     "text": "Add the onion, garlic and ginger and fry for 5 minutes until golden.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the potatoes and bamboo shoots and fry for 5 minutes, then stir in the tomatoes and all the spices and salt. Cook 5 minutes until the tomatoes soften.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the beans and water, bring to a boil and simmer for 15-20 minutes until the potatoes are soft and the broth is slightly thickened.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Garnish with coriander and serve with rice."
+    }
+   ],
+   "tips": [
+    "If your bamboo shoots are not fermented, add 1 tbsp lime juice at the end for sourness.",
+    "Rinse very pungent tama once or twice before using."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C99A3C",
+     "#E8D7A0",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "sel-roti",
+   "title": "Sel Roti",
+   "country": "NP",
+   "cuisine": "nepali",
+   "course": "snack",
+   "description": "Sweet, ring-shaped rice bread fried golden, crisp outside and soft and chewy within.",
+   "story": "Sel roti is made in huge batches for Tihar and Dashain, Nepal's biggest festivals, and shared with relatives and neighbours. The batter of ground soaked rice is poured freehand into hot oil in a single circle.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 40,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "fried",
+    "festive"
+   ],
+   "seasons": [
+    "diwali",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "soaked 6 hours or overnight"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "banana",
+     "qty": 1,
+     "unit": "piece",
+     "note": "ripe, mashed"
+    },
+    {
+     "id": "ghee",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "melted"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml",
+     "note": "approximately"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1000,
+     "unit": "ml",
+     "note": "for deep frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the rice well and grind it with the sugar and banana, adding water a little at a time, to a thick, slightly grainy batter that flows like thick pancake batter."
+    },
+    {
+     "text": "Stir in the melted ghee and cardamom. Cover and rest for 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the oil in a deep pan over medium heat to about 170°C; a drop of batter should rise to the surface with steady bubbles."
+    },
+    {
+     "text": "Fill a piping bag (or a cone of plastic with a cut corner) with batter and pipe a ring about 10 cm across into the oil in one steady motion."
+    },
+    {
+     "text": "As it rises, use a chopstick or skewer to keep the ring round. Fry for 1½-2 minutes per side until reddish golden.",
+     "timerSec": 210
+    },
+    {
+     "text": "Lift out on the skewer, drain on a rack and repeat. Serve warm or at room temperature with tea or aloo ko achar."
+    }
+   ],
+   "tips": [
+    "If the rings break, the batter is too thin; add a spoon of rice flour.",
+    "If they stay pale and oily, the oil is not hot enough."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#B5651D",
+     "#E8B76A",
+     "#7A4A24"
+    ]
+   }
+  },
+  {
+   "id": "gundruk-ko-jhol",
+   "title": "Gundruk ko Jhol",
+   "country": "NP",
+   "cuisine": "nepali",
+   "course": "soup",
+   "description": "A tangy, warming soup of fermented dried greens with tomato, garlic and roasted soybeans.",
+   "story": "Gundruk is made by fermenting mustard, radish or cauliflower leaves and sun-drying them, a way of preserving winter greens in the hills of Nepal. Its sour soup is drunk with dal bhat and is a source of pride in Nepali cooking.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "soup",
+    "healthy",
+    "budget",
+    "quick"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "gundruk",
+     "qty": 1,
+     "unit": "cup",
+     "note": "soaked in warm water 10 min, squeezed"
+    },
+    {
+     "id": "soybeans",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "dry-roasted until crisp",
+     "optional": true
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "2 cm, minced"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 800,
+     "unit": "ml"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the mustard oil in a pot until lightly smoking, then lower to medium. Fry the dried chillies for 20 seconds."
+    },
+    {
+     "text": "Add the onion, garlic and ginger and fry for 3 minutes until soft.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add the squeezed gundruk and fry for 2 minutes, then the tomatoes, turmeric and salt, and cook 4 minutes until the tomatoes break down.",
+     "timerSec": 360
+    },
+    {
+     "text": "Pour in the water, add the roasted soybeans if using, and simmer for 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Taste for salt and sourness, sprinkle with coriander and serve hot with rice."
+    }
+   ],
+   "tips": [
+    "Roasted soybeans (bhatmas) add a nutty crunch; add them just before serving if you like them crisp."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#6B5A2E",
+     "#C0392B",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "kwati",
+   "title": "Kwati",
+   "country": "NP",
+   "cuisine": "nepali",
+   "course": "soup",
+   "description": "A hearty soup of nine kinds of sprouted beans, spiced with ajwain, cumin and timur.",
+   "story": "Kwati is eaten on Janai Purnima, the August full moon when the sacred thread is changed, which falls on the same day as Raksha Bandhan. The sprouted beans are said to restore strength after the monsoon planting season.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "soup",
+    "healthy",
+    "high-protein",
+    "make-ahead"
+   ],
+   "seasons": [
+    "monsoon",
+    "raksha-bandhan"
+   ],
+   "ingredients": [
+    {
+     "id": "black_eyed_peas",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "green_moong",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "rajma",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "chickpeas",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "soybeans",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "whole_urad",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "dried_white_peas",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "kala_chana",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "moth_beans",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "ajwain",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "4 cm, minced"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "timur, ground"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 2000,
+     "unit": "ml"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Three days ahead, soak all the beans together in plenty of water overnight. Drain, wrap in a damp cloth and keep in a warm place for 2 days, rinsing once a day, until small sprouts appear.",
+     "timerSec": 172800
+    },
+    {
+     "text": "Rinse the sprouted beans and pressure-cook with 1.5 litres of water for 15 minutes, or simmer covered for 1 hour, until the largest beans are tender.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat the mustard oil in a large pot until lightly smoking, then lower to medium. Add the ajwain, cumin seeds and bay leaves and let them sizzle for 20 seconds."
+    },
+    {
+     "text": "Add the onion, garlic and ginger and fry for 5 minutes until golden.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the tomatoes, ground spices, timur and salt and cook for 5 minutes until thick.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the beans with their cooking water and the remaining water. Simmer for 15-20 minutes until the soup is slightly thick, mashing a few beans against the pot.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Finish with coriander and serve hot in bowls or over rice."
+    }
+   ],
+   "tips": [
+    "Any mix of 5-9 whole beans works; keep the kidney beans and chickpeas, which take longest, well soaked."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#8B5A2B",
+     "#C49A6C",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "chatamari",
+   "title": "Chatamari",
+   "country": "NP",
+   "cuisine": "nepali",
+   "course": "snack",
+   "description": "A thin Newari rice-flour crepe topped with spiced minced chicken, egg, tomato and onion, cooked under a lid.",
+   "story": "Chatamari is often called the Newari pizza, though it is centuries older than that comparison. It is a festival and feast snack in the Kathmandu Valley, cooked on a flat iron pan and topped to order.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "street-food",
+    "quick",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_flour",
+     "qty": 1.5,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "note": "approximately"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "chicken_mince",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Topping"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Topping"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Topping"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "timur, ground",
+     "group": "Topping"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Topping"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Topping"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Topping"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Topping"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Topping"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Topping"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the rice flour, salt and water into a smooth batter like thin cream. Rest 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Fry the chicken mince in 1 tbsp oil over medium-high heat with the ginger-garlic paste, cumin, timur, chilli and salt for 5-6 minutes until cooked and dry.",
+     "timerSec": 330
+    },
+    {
+     "text": "Heat a non-stick pan over medium heat and wipe with a few drops of oil. Pour in a ladle of batter and swirl to a thin 20 cm round."
+    },
+    {
+     "text": "When the edges begin to set, scatter a quarter of the mince, onion, tomato and chilli over the top, then crack an egg in the centre and spread it gently with a spoon."
+    },
+    {
+     "text": "Drizzle a little oil around the edge, cover and cook for 4-5 minutes until the egg is set and the base is crisp and lightly golden.",
+     "timerSec": 270
+    },
+    {
+     "text": "Slide onto a plate, sprinkle with coriander, cut into wedges and serve hot."
+    }
+   ],
+   "tips": [
+    "Do not flip it; the lid steams the topping while the base crisps.",
+    "Leave out the chicken for an egg-and-vegetable chatamari."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3E6C8",
+     "#F2B705",
+     "#C0392B"
+    ]
+   }
+  },
+  {
+   "id": "yomari",
+   "title": "Yomari",
+   "country": "NP",
+   "cuisine": "nepali",
+   "course": "dessert",
+   "description": "Fish-shaped steamed rice dumplings filled with molten molasses and toasted sesame.",
+   "story": "Yomari are made by the Newar community for Yomari Punhi, the full-moon festival in December that celebrates the rice harvest. Their pointed shape is said to resemble a fig or fish, and they are offered to the gods before being eaten.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 20,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "steamed",
+    "festive"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_flour",
+     "qty": 2,
+     "unit": "cup",
+     "note": "fine"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml",
+     "note": "boiling, approximately"
+    },
+    {
+     "id": "jaggery",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "dark, grated (chaku)"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "white or black, toasted and coarsely ground"
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "desiccated_coconut",
+     "qty": 2,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "for greasing"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the jaggery with 2 tbsp water and the ghee in a small pan over low heat, then simmer 3-4 minutes until a drop forms a soft ball in cold water. Stir in the sesame and coconut and cool until thick.",
+     "timerSec": 210
+    },
+    {
+     "text": "Pour the boiling water into the rice flour gradually, mixing with a spoon, then knead while hot (use oiled hands) into a smooth, soft dough. Keep covered."
+    },
+    {
+     "text": "Take a lime-sized ball of dough and shape it into a cone with thin walls, pinching one end into a long point."
+    },
+    {
+     "text": "Fill the hollow with a spoonful of filling, then pinch the open end closed and draw it out into a tapering tail."
+    },
+    {
+     "text": "Place on an oiled steamer tray and steam over boiling water for 12-15 minutes until the dough turns slightly translucent and shiny.",
+     "timerSec": 840
+    },
+    {
+     "text": "Serve warm; the filling is very hot inside, so let them cool for a few minutes first."
+    }
+   ],
+   "tips": [
+    "Keep the dough covered with a damp cloth so it does not crack while you shape.",
+    "A savoury version is filled with sweetened khuwa (milk solids)."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F4EEE1",
+     "#5A3A1E",
+     "#C49A6C"
+    ]
+   }
+  },
+  {
+   "id": "aloo-ko-achar",
+   "title": "Aloo ko Achar",
+   "country": "NP",
+   "cuisine": "nepali",
+   "course": "side",
+   "description": "A tangy, nutty potato salad dressed with ground roasted sesame, lime, green chilli and a fenugreek-mustard-oil tempering.",
+   "story": "Aloo ko achar is a staple at Nepali picnics, festivals and snack plates, served with sel roti, beaten rice or as a side with dal bhat. Ground sesame gives it a creamy, nutty dressing.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "salad",
+    "make-ahead",
+    "budget",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "diwali"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "boiled, peeled, cubed"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "toasted and ground"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut into sticks",
+     "optional": true
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "slit"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "timur, ground"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the potatoes, cucumber if using and green chillies in a bowl."
+    },
+    {
+     "text": "Mix the ground sesame with lime juice, chilli powder, timur, salt and water into a smooth dressing and pour over the potatoes."
+    },
+    {
+     "text": "Heat the mustard oil in a small pan until it smokes lightly. Add the fenugreek seeds and fry until dark brown, then take off the heat and stir in the turmeric."
+    },
+    {
+     "text": "Pour the hot oil over the potatoes and toss gently to coat everything evenly."
+    },
+    {
+     "text": "Rest for 15 minutes for the flavours to soak in, then garnish with coriander and serve.",
+     "timerSec": 900
+    }
+   ],
+   "tips": [
+    "It keeps for a day in the fridge and tastes even better.",
+    "Fry the fenugreek until dark but not black, or it turns bitter."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E8C35A",
+     "#C8A26B",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "chicken-choila",
+   "title": "Chicken Choila",
+   "country": "NP",
+   "cuisine": "nepali",
+   "course": "snack",
+   "description": "Smoky charred chicken tossed with mustard oil, garlic, ginger, chilli and timur, a fiery Newari favourite.",
+   "story": "Choila is a Newari dish traditionally made with buffalo meat grilled over straw fire and dressed with mustard oil and spices. It is served with beaten rice (chiura) at feasts and as a snack with drinks.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 3,
+   "tags": [
+    "grill",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 600,
+     "unit": "g",
+     "note": "boneless"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "4 cm, minced"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "timur, ground"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 20,
+     "unit": "ml"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "flattened_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the chicken with salt and turmeric. Grill over charcoal or a very hot grill pan for 6-7 minutes per side until cooked through and charred in places.",
+     "timerSec": 780
+    },
+    {
+     "text": "Rest 5 minutes, then cut into bite-sized pieces.",
+     "timerSec": 300
+    },
+    {
+     "text": "Toss the chicken in a bowl with garlic, ginger, chilli powder, cumin, timur, green chillies, spring onion and lime juice."
+    },
+    {
+     "text": "Heat the mustard oil in a small pan until smoking. Add the fenugreek seeds and dried chillies and fry until dark, about 20 seconds."
+    },
+    {
+     "text": "Pour the sizzling oil over the chicken, mix well and let it sit 10 minutes. Serve with beaten rice and pickles.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Charring is essential; a few blackened edges carry the smoky flavour.",
+    "Lamb or buffalo cut into thin slabs can be used the same way."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#8C3B1E",
+     "#C0392B",
+     "#4C8C2B"
+    ]
+   }
+  }
+ ]
+}

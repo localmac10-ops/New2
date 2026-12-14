@@ -1,0 +1,1765 @@
+{
+ "cuisine": "turkish",
+ "recipes": [
+  {
+   "id": "menemen",
+   "title": "Menemen",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "breakfast",
+   "description": "Soft-scrambled eggs cooked into sweet tomatoes and green peppers.",
+   "story": "Menemen is a Turkish breakfast classic, cooked in a small two-handled pan and eaten straight from it with torn bread. Whether it should contain onion is a famous, friendly national argument.",
+   "servings": 2,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "breakfast",
+    "one-pot",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "bhavnagri_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "long mild green peppers (sivri), sliced"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "ripe, grated or finely chopped"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "aleppo_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "finely chopped",
+     "optional": true
+    },
+    {
+     "id": "feta",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "crumbled",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil and butter in a small pan over medium heat and soften the peppers (and onion if using) for 4 minutes.",
+     "timerSec": 240
+    },
+    {
+     "text": "Add the tomatoes and salt and cook, stirring, until the juices reduce and thicken, 6-7 minutes.",
+     "timerSec": 390
+    },
+    {
+     "text": "Crack in the eggs and let them set for 30 seconds, then stir gently a few times so they cook in soft streaks.",
+     "timerSec": 30
+    },
+    {
+     "text": "Take off the heat while the eggs are still slightly runny, sprinkle with pul biber, black pepper and feta and serve in the pan with bread."
+    }
+   ],
+   "tips": [
+    "Pull the pan off the heat early; the eggs keep cooking.",
+    "Very ripe summer tomatoes give the best menemen."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#D8432E",
+     "#F3C44B",
+     "#5B8C2A"
+    ]
+   }
+  },
+  {
+   "id": "cilbir",
+   "title": "Çılbır",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "breakfast",
+   "description": "Poached eggs on cool garlic yogurt with sizzling chili butter.",
+   "story": "Çılbır was eaten in Ottoman palace kitchens and is now a favourite weekend breakfast. The contrast of warm eggs, cold yogurt and red pepper butter is the whole point.",
+   "servings": 2,
+   "prepMin": 10,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "breakfast",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "greek_yogurt",
+     "qty": 1,
+     "unit": "cup",
+     "note": "at room temperature"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "very fresh"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "aleppo_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "dill",
+     "qty": 1,
+     "unit": "sprig",
+     "note": "chopped",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the yogurt with the garlic and a pinch of salt and spread on two plates."
+    },
+    {
+     "text": "Bring a wide pan of water to a bare simmer and add the vinegar. Crack each egg into a cup and slide it in."
+    },
+    {
+     "text": "Poach until the whites are set and the yolks still soft, about 3 minutes, then lift out with a slotted spoon and drain.",
+     "timerSec": 180
+    },
+    {
+     "text": "Melt the butter in a small pan until foaming, take off the heat and stir in the pul biber."
+    },
+    {
+     "text": "Set two eggs on each plate of yogurt, spoon over the red butter and scatter with dill. Serve with bread."
+    }
+   ],
+   "tips": [
+    "Room-temperature yogurt stops the eggs from cooling too fast.",
+    "Very fresh eggs keep their shape best when poached."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F4EFE4",
+     "#C9411E",
+     "#F2B83A"
+    ]
+   }
+  },
+  {
+   "id": "mercimek-corbasi",
+   "title": "Mercimek Çorbası",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "soup",
+   "description": "Velvety red lentil soup finished with a swirl of paprika butter and lemon.",
+   "story": "Red lentil soup is served in every Turkish lokanta and is the most common way to break the fast at iftar during Ramadan. A squeeze of lemon at the table is essential.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "budget",
+    "healthy",
+    "one-pot"
+   ],
+   "seasons": [
+    "ramadan",
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "masoor_dal",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small, chopped"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l",
+     "note": "or vegetable stock"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "To finish"
+    },
+    {
+     "id": "aleppo_pepper",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "To finish"
+    },
+    {
+     "id": "dried_mint",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "To finish"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "in wedges",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter in a large pot over medium heat and soften the onion for 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the carrot, potato and tomato paste and stir for 2 minutes.",
+     "timerSec": 120
+    },
+    {
+     "text": "Add the lentils, cumin and water, bring to a boil and simmer partly covered until everything is very soft, 25 minutes.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Blend until smooth, season with salt and thin with hot water if needed."
+    },
+    {
+     "text": "Melt the remaining butter, stir in pul biber and dried mint until it sizzles, and drizzle over each bowl. Serve with lemon wedges."
+    }
+   ],
+   "tips": [
+    "The small potato makes the soup creamy without any flour.",
+    "Serve with toasted bread cubes for crunch."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E59A3B",
+     "#B8331E",
+     "#F7D774"
+    ]
+   }
+  },
+  {
+   "id": "lahmacun",
+   "title": "Lahmacun",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "main",
+   "description": "Paper-thin flatbreads baked with a spiced minced-meat, pepper and tomato topping.",
+   "story": "Lahmacun, from the Arabic for 'meat with dough', is a speciality of south-eastern Turkey, especially Gaziantep and Urfa. It is rolled up around parsley, onion and lemon and eaten by hand.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "street-food",
+    "baked",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml",
+     "note": "lukewarm",
+     "group": "Dough"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Dough"
+    },
+    {
+     "id": "lamb_mince",
+     "qty": 300,
+     "unit": "g",
+     "note": "or beef mince, not too lean",
+     "group": "Topping"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "very finely chopped",
+     "group": "Topping"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "very finely chopped",
+     "group": "Topping"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "very finely chopped",
+     "group": "Topping"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Topping"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "finely chopped",
+     "group": "Topping"
+    },
+    {
+     "id": "pepper_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Topping"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Topping"
+    },
+    {
+     "id": "aleppo_pepper",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Topping"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Topping"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Topping"
+    },
+    {
+     "id": "lemon",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "red_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the dough ingredients for 8 minutes until smooth, cover and rise for 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Mix all the topping ingredients with your hands until they form a soft, spreadable paste."
+    },
+    {
+     "text": "Heat the oven to 250°C with a heavy tray or pizza stone inside for at least 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Divide the dough into 8 balls and roll each as thin as possible into an oval about 25 cm long."
+    },
+    {
+     "text": "Spread a thin, even layer of topping right to the edges, pressing it into the dough."
+    },
+    {
+     "text": "Bake one or two at a time on the hot tray until the edges are crisp and the meat is cooked, 6-8 minutes.",
+     "timerSec": 420
+    },
+    {
+     "text": "Stack them as they come out to keep them soft. Serve with lemon, parsley and sliced onion to roll inside."
+    }
+   ],
+   "tips": [
+    "Chop the vegetables very finely or the topping will be wet.",
+    "Stacking the hot breads keeps them pliable enough to roll."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#B5472E",
+     "#E8C796",
+     "#4C7A2B"
+    ]
+   }
+  },
+  {
+   "id": "adana-kebab",
+   "title": "Adana Kebab",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "main",
+   "description": "Hand-pressed lamb kebabs with red pepper, grilled over charcoal.",
+   "story": "Adana kebab is named after the southern city of Adana, where it is made from hand-minced lamb and tail fat kneaded with chili. Its protected recipe calls for broad flat iron skewers and charcoal.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "grill",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb_mince",
+     "qty": 700,
+     "unit": "g",
+     "note": "about 20% fat"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "very finely chopped and squeezed dry"
+    },
+    {
+     "id": "aleppo_pepper",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Sumac onions"
+    },
+    {
+     "id": "sumac",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sumac onions"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Sumac onions"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "for grilling",
+     "group": "To serve"
+    },
+    {
+     "id": "bhavnagri_chili",
+     "qty": 4,
+     "unit": "piece",
+     "note": "for grilling",
+     "group": "To serve"
+    },
+    {
+     "id": "pita_bread",
+     "qty": 4,
+     "unit": "piece",
+     "note": "thin lavash or flatbread",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the lamb with the red pepper, pul biber, paprika and salt for 5 minutes until sticky and well bound.",
+     "timerSec": 300
+    },
+    {
+     "text": "Chill the mixture for 30 minutes so it firms up.",
+     "timerSec": 1800
+    },
+    {
+     "text": "With wet hands, mould the meat along wide flat skewers into long kebabs about 3 cm thick, pinching ridges along the length."
+    },
+    {
+     "text": "Toss the sliced onions with sumac, parsley and a pinch of salt."
+    },
+    {
+     "text": "Grill the kebabs over hot charcoal, turning every 2 minutes, until browned and just cooked through, 8-10 minutes; grill the tomatoes and peppers alongside.",
+     "timerSec": 540
+    },
+    {
+     "text": "Slide the kebabs onto flatbread, which soaks up the juices, and serve with the grilled vegetables and sumac onions."
+    }
+   ],
+   "tips": [
+    "The fat is essential; lean mince falls off the skewer.",
+    "Squeeze the chopped pepper hard so the meat stays firm."
+   ],
+   "art": {
+    "vessel": "skewer",
+    "colors": [
+     "#8C3A1E",
+     "#C9302C",
+     "#6E8B3D"
+    ]
+   }
+  },
+  {
+   "id": "karniyarik",
+   "title": "Karnıyarık",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "main",
+   "description": "Fried aubergines split open and stuffed with spiced beef, tomato and peppers, then baked.",
+   "story": "The name means 'split belly', describing the way each aubergine is slit and filled. It is a much-loved summer home dish in Turkey, served with rice pilaf and yogurt.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "baked",
+    "comfort"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 4,
+     "unit": "piece",
+     "note": "medium, long"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "bhavnagri_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml",
+     "note": "hot"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Topping"
+    },
+    {
+     "id": "bhavnagri_chili",
+     "qty": 4,
+     "unit": "piece",
+     "note": "small whole",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel the aubergines in stripes, salt them and leave 20 minutes, then pat dry.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Fry them whole in hot oil over medium-high heat, turning, until golden and soft all over, about 10 minutes. Drain on paper.",
+     "timerSec": 600
+    },
+    {
+     "text": "In 1 tbsp oil, cook the onion until soft, add the mince and brown for 6 minutes, then add garlic, peppers, chopped tomato, half the tomato paste, salt and pepper and cook 5 minutes; stir in the parsley.",
+     "timerSec": 660
+    },
+    {
+     "text": "Heat the oven to 190°C. Lay the aubergines in a baking dish and slit each lengthways, opening the flesh to make a pocket."
+    },
+    {
+     "text": "Fill each with the meat mixture and top with a tomato slice and a whole pepper."
+    },
+    {
+     "text": "Mix the remaining tomato paste with the hot water and pour around the aubergines."
+    },
+    {
+     "text": "Bake until the topping is soft and the sauce has reduced, 25-30 minutes.",
+     "timerSec": 1650
+    }
+   ],
+   "tips": [
+    "Salting the aubergines helps them absorb less oil.",
+    "For a vegetarian version see imam bayıldı, its meatless cousin."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#3B2A3F",
+     "#A33A22",
+     "#5C8A2C"
+    ]
+   }
+  },
+  {
+   "id": "imam-bayildi",
+   "title": "İmam Bayıldı",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "main",
+   "description": "Silky aubergines stuffed with sweet onions, garlic and tomato, braised in olive oil and served cool.",
+   "story": "The name means 'the imam fainted', said to be at the deliciousness (or the cost of the olive oil). It belongs to the Turkish family of zeytinyağlı dishes, vegetables cooked in olive oil and eaten at room temperature.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "make-ahead",
+    "healthy",
+    "baked"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 4,
+     "unit": "piece",
+     "note": "medium, long"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 150,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "halved and thinly sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "peeled and chopped"
+    },
+    {
+     "id": "bhavnagri_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml",
+     "note": "hot"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel the aubergines in stripes, salt them and leave 20 minutes, then pat dry.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Fry the aubergines in 80 ml olive oil over medium heat, turning, until golden and soft, 10-12 minutes. Set aside.",
+     "timerSec": 660
+    },
+    {
+     "text": "In the remaining oil, cook the onions gently until soft and sweet, 12 minutes, then add the garlic and peppers for 2 minutes.",
+     "timerSec": 840
+    },
+    {
+     "text": "Add the tomatoes, sugar and salt and cook until thick, 6 minutes; stir in the parsley.",
+     "timerSec": 360
+    },
+    {
+     "text": "Heat the oven to 180°C. Slit each aubergine lengthways, open it out and pile in the onion filling."
+    },
+    {
+     "text": "Pour the hot water and lemon juice around them, cover with foil and bake for 30 minutes, then uncover for 10 more.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Cool to room temperature in the dish and serve with bread."
+    }
+   ],
+   "tips": [
+    "It tastes best the day after, served at room temperature.",
+    "Do not skimp on the olive oil; it carries the flavour."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#3E2A3B",
+     "#D06A2A",
+     "#5E8B32"
+    ]
+   }
+  },
+  {
+   "id": "kuru-fasulye",
+   "title": "Kuru Fasulye",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "main",
+   "description": "Tender white beans stewed in a rich tomato and red pepper sauce.",
+   "story": "White bean stew with rice pilaf is often called Turkey's national dish, a fixture of workers' canteens and home tables. This meatless olive-oil version is common at home and especially in winter.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 90,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "budget",
+    "one-pot",
+    "healthy"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "white_beans",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "bhavnagri_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "pepper_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "water",
+     "qty": 900,
+     "unit": "ml",
+     "note": "hot"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "aleppo_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the beans, cover with fresh water, boil for 10 minutes, then drain again.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the olive oil in a heavy pot and soften the onion and pepper over medium heat for 6 minutes.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the garlic, tomato paste and pepper paste and fry for 2 minutes until the oil turns red.",
+     "timerSec": 120
+    },
+    {
+     "text": "Add the grated tomato, beans and hot water, bring to a boil, then cover and simmer on low until the beans are creamy-soft, 60-75 minutes.",
+     "timerSec": 4200
+    },
+    {
+     "text": "Season with salt and pul biber in the last 10 minutes and let the sauce thicken. Serve with rice pilaf and pickles.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Salt the beans only at the end so they soften fully.",
+    "Many cooks add cubes of lamb or slices of spicy sucuk sausage with the onions."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#E6D6B8",
+     "#B5401F",
+     "#6E8B3D"
+    ]
+   }
+  },
+  {
+   "id": "sehriyeli-pilav",
+   "title": "Şehriyeli Pilav",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "side",
+   "description": "Buttery rice pilaf with toasted vermicelli, every grain separate.",
+   "story": "Rice pilaf with browned şehriye vermicelli is the everyday Turkish side dish, served beside stews like kuru fasulye. A good cook is judged by whether each grain stands apart.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "rice",
+    "kid-friendly",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "medium grain (baldo) or long grain"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "wheat_vermicelli",
+     "qty": 0.33,
+     "unit": "cup",
+     "note": "short şehriye or broken vermicelli"
+    },
+    {
+     "id": "water",
+     "qty": 2.25,
+     "unit": "cup",
+     "note": "hot, or chicken stock"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the rice in warm salted water for 20 minutes, then rinse until the water runs clear and drain.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Melt the butter with the oil in a pot over medium heat and toast the vermicelli, stirring, until deep golden, 2-3 minutes.",
+     "timerSec": 150
+    },
+    {
+     "text": "Add the rice and stir for 2 minutes until glossy.",
+     "timerSec": 120
+    },
+    {
+     "text": "Pour in the hot water and salt, bring to a boil, then cover and cook on the lowest heat for 15 minutes until the water is absorbed.",
+     "timerSec": 900
+    },
+    {
+     "text": "Lay a clean tea towel under the lid and rest off the heat for 10 minutes, then fluff gently.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "The towel under the lid absorbs steam so the rice stays fluffy.",
+    "Watch the vermicelli closely; it burns in seconds."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2E9D8",
+     "#B5803A"
+    ]
+   }
+  },
+  {
+   "id": "kisir",
+   "title": "Kısır",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "salad",
+   "description": "Zesty bulgur salad tinted red with pepper paste and loaded with herbs.",
+   "story": "Kısır is the bulgur salad of southern Turkey and a fixture of women's afternoon gatherings. It is often scooped into lettuce leaves.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "no-cook",
+    "healthy",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "bulgur",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "fine"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "note": "boiling"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "pepper_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 5,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "pomegranate_molasses",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "aleppo_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "romaine",
+     "qty": 1,
+     "unit": "piece",
+     "note": "leaves, to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pour the boiling water over the bulgur, cover and leave 15 minutes until absorbed and tender.",
+     "timerSec": 900
+    },
+    {
+     "text": "While still warm, rub the tomato and pepper pastes and olive oil into the bulgur with your hands until evenly red."
+    },
+    {
+     "text": "Let it cool completely, then add the spring onions, tomatoes, cucumber, parsley and mint."
+    },
+    {
+     "text": "Season with lemon juice, pomegranate molasses, pul biber, cumin and salt and mix well."
+    },
+    {
+     "text": "Rest 15 minutes for the flavours to settle and serve with lettuce leaves.",
+     "timerSec": 900
+    }
+   ],
+   "tips": [
+    "Kneading the pastes into warm bulgur gives the deep even colour.",
+    "It keeps well for a day in the fridge."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C2552D",
+     "#4F8A2C",
+     "#E8C37A"
+    ]
+   }
+  },
+  {
+   "id": "manti",
+   "title": "Mantı",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "main",
+   "description": "Tiny lamb dumplings under garlic yogurt and sizzling red pepper butter.",
+   "story": "Mantı travelled west with Turkic peoples from Central Asia and Kayseri is now its Turkish capital. A skilled cook makes them so small that forty fit on a spoon.",
+   "servings": 4,
+   "prepMin": 75,
+   "cookMin": 20,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2.5,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "lamb_mince",
+     "qty": 250,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated and squeezed",
+     "group": "Filling"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "very finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "greek_yogurt",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Sauce"
+    },
+    {
+     "id": "butter",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "aleppo_pepper",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "dried_mint",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 2.5,
+     "unit": "l",
+     "note": "for boiling",
+     "group": "Cooking"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the flour, egg, water and salt into a firm, smooth dough, about 8 minutes. Cover and rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Mix the lamb, onion, parsley, salt and pepper."
+    },
+    {
+     "text": "Roll the dough very thin (1 mm) on a floured surface and cut into 3 cm squares."
+    },
+    {
+     "text": "Put a chickpea-size piece of filling in the centre of each square, bring the four corners up and pinch the seams to make little purses."
+    },
+    {
+     "text": "Mix the yogurt with the garlic and a pinch of salt and leave at room temperature."
+    },
+    {
+     "text": "Boil the mantı in salted water until the dough is tender, 8-10 minutes.",
+     "timerSec": 540
+    },
+    {
+     "text": "Meanwhile melt the butter, stir in tomato paste and pul biber and sizzle for 1 minute.",
+     "timerSec": 60
+    },
+    {
+     "text": "Drain the mantı, spoon into bowls, top with garlic yogurt and red butter and sprinkle with dried mint."
+    }
+   ],
+   "tips": [
+    "Lay shaped mantı on a floured tray; they freeze well uncooked.",
+    "Keep unrolled dough covered so it does not dry out."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F4EEDF",
+     "#C2401E",
+     "#D8B47A"
+    ]
+   }
+  },
+  {
+   "id": "sigara-boregi",
+   "title": "Sigara Böreği",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "snack",
+   "description": "Crisp cigar-shaped pastries filled with feta and parsley.",
+   "story": "These 'cigarette' börek are a staple of Turkish tea time and breakfast spreads. Thin yufka pastry is rolled around white cheese and fried until shatteringly crisp.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "party",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "phyllo_dough",
+     "qty": 6,
+     "unit": "piece",
+     "note": "yufka or large phyllo sheets"
+    },
+    {
+     "id": "feta",
+     "qty": 200,
+     "unit": "g",
+     "note": "crumbled"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten (optional binder)",
+     "optional": true
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for sealing"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the feta and parsley (and egg if using) into a crumbly filling."
+    },
+    {
+     "text": "Cut each pastry sheet into long triangles or 10 cm wide strips; keep the rest covered with a damp cloth."
+    },
+    {
+     "text": "Place a finger of filling at the wide end, fold in the sides and roll up tightly into a cigar; seal the tip with a dab of water."
+    },
+    {
+     "text": "Heat the oil to 175°C and fry the rolls in batches, turning, until golden and crisp, 2-3 minutes.",
+     "timerSec": 150
+    },
+    {
+     "text": "Drain on paper and serve hot with tea."
+    }
+   ],
+   "tips": [
+    "Roll tightly so oil cannot seep inside.",
+    "They can be shaped ahead and frozen, then fried from frozen."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A441",
+     "#F5EFE0",
+     "#4E8A2B"
+    ]
+   }
+  },
+  {
+   "id": "baklava",
+   "title": "Baklava",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "dessert",
+   "description": "Crisp layers of buttery pastry and pistachios soaked in lemon syrup.",
+   "story": "Baklava was refined in the kitchens of Topkapı Palace and Gaziantep is famous for its pistachio version. Trays of baklava are bought or baked for the Ramadan Bayram that ends the fasting month.",
+   "servings": 20,
+   "prepMin": 45,
+   "cookMin": 50,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "festive",
+    "baked",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "eid",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "phyllo_dough",
+     "qty": 450,
+     "unit": "g",
+     "note": "about 24 sheets, thawed"
+    },
+    {
+     "id": "ghee",
+     "qty": 220,
+     "unit": "g",
+     "note": "melted clarified butter"
+    },
+    {
+     "id": "pistachios",
+     "qty": 2.5,
+     "unit": "cup",
+     "note": "unsalted, coarsely ground (or walnuts)"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for the nuts"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "cup",
+     "group": "Syrup"
+    },
+    {
+     "id": "water",
+     "qty": 360,
+     "unit": "ml",
+     "group": "Syrup"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Syrup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Make the syrup: boil sugar and water for 10 minutes, add the lemon juice and cool completely.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the oven to 170°C and brush a 23 x 33 cm tin with ghee. Mix the nuts with 2 tbsp sugar."
+    },
+    {
+     "text": "Lay 12 sheets of pastry in the tin, brushing each one generously with ghee."
+    },
+    {
+     "text": "Spread the nuts evenly, then layer the remaining sheets, brushing each with ghee."
+    },
+    {
+     "text": "With a sharp knife, cut all the way through into diamonds or squares, then pour over the remaining ghee."
+    },
+    {
+     "text": "Bake until deep golden and crisp, 45-50 minutes.",
+     "timerSec": 2850
+    },
+    {
+     "text": "Pour the cold syrup evenly over the hot baklava; it will sizzle."
+    },
+    {
+     "text": "Leave uncovered for at least 4 hours to absorb the syrup before serving.",
+     "timerSec": 14400
+    }
+   ],
+   "tips": [
+    "Hot pastry with cold syrup is the rule for crisp baklava.",
+    "Keep the phyllo under a damp towel while you work."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C8892E",
+     "#6F9A2F",
+     "#F1D48A"
+    ]
+   }
+  },
+  {
+   "id": "sutlac",
+   "title": "Fırın Sütlaç",
+   "country": "TR",
+   "cuisine": "turkish",
+   "course": "dessert",
+   "description": "Creamy oven-browned rice pudding with a caramelised top.",
+   "story": "Sütlaç is the classic Turkish milk pudding, sold in pudding shops called muhallebici. The oven version is finished under high heat until the top blisters brown.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 50,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "comfort",
+    "kid-friendly",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "short or medium grain"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "milk",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.67,
+     "unit": "cup"
+    },
+    {
+     "id": "rice_flour",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the rice in the water until it is absorbed and the grains are soft, 12 minutes.",
+     "timerSec": 720
+    },
+    {
+     "text": "Add 900 ml of the milk and simmer gently, stirring often, for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Whisk the rice flour into the remaining cold milk, stir it into the pot with the sugar and cook, stirring, until thickened, 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add vanilla, pour into ovenproof bowls and set them in a tray of cold water."
+    },
+    {
+     "text": "Bake under the hottest grill or at 250°C on the top shelf until the surfaces are spotted dark brown, 10-15 minutes.",
+     "timerSec": 720
+    },
+    {
+     "text": "Cool, then chill for at least 2 hours. Serve cold, dusted with cinnamon if you like.",
+     "timerSec": 7200
+    }
+   ],
+   "tips": [
+    "The water bath keeps the pudding creamy while the top browns.",
+    "Stir constantly once the rice flour goes in to prevent lumps."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F5ECD7",
+     "#9C5A26"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,2158 @@
+{
+ "cuisine": "vietnamese",
+ "recipes": [
+  {
+   "id": "pho-bo",
+   "title": "Pho Bo (Beef Noodle Soup)",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "soup",
+   "description": "A clear, deeply aromatic beef broth with charred onion, ginger and star anise, poured over rice noodles and thin slices of beef.",
+   "story": "Pho emerged in northern Vietnam in the early twentieth century, around Hanoi and Nam Dinh, and spread south after 1954. Northerners keep it simple with herbs and chilli; in the south it comes with a plate of basil, sprouts and sauces.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 300,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "noodles",
+    "soup",
+    "comfort",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "oxtail",
+     "qty": 1500,
+     "unit": "g",
+     "note": "or beef marrow bones"
+    },
+    {
+     "id": "beef_brisket",
+     "qty": 500,
+     "unit": "g",
+     "note": "in one piece"
+    },
+    {
+     "id": "water",
+     "qty": 4500,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "unpeeled, halved"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "10 cm, halved lengthwise"
+    },
+    {
+     "id": "star_anise",
+     "qty": 5,
+     "unit": "piece",
+     "group": "Spice bag"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Spice bag"
+    },
+    {
+     "id": "cloves",
+     "qty": 5,
+     "unit": "piece",
+     "group": "Spice bag"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Spice bag"
+    },
+    {
+     "id": "black_cardamom",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Spice bag"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 75,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "rock sugar if possible"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "rice_noodles",
+     "qty": 600,
+     "unit": "g",
+     "note": "flat pho noodles (banh pho)"
+    },
+    {
+     "id": "beef_steak",
+     "qty": 300,
+     "unit": "g",
+     "note": "sirloin, sliced paper-thin"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 2,
+     "unit": "cup",
+     "group": "To serve"
+    },
+    {
+     "id": "thai_basil",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "lime",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "hoisin_sauce",
+     "qty": 60,
+     "unit": "ml",
+     "optional": true,
+     "group": "To serve"
+    },
+    {
+     "id": "sriracha",
+     "qty": 30,
+     "unit": "ml",
+     "optional": true,
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the oxtail in a large pot, cover with cold water and boil hard for 8 minutes. Drain, rinse the bones and scrub the pot clean; this keeps the broth clear.",
+     "timerSec": 480
+    },
+    {
+     "text": "Char the onion and ginger directly over a gas flame or under a grill for 8-10 minutes until blackened in spots. Toast the spices in a dry pan for 2 minutes until fragrant and tie them in a muslin bag.",
+     "timerSec": 540
+    },
+    {
+     "text": "Return the bones to the pot with the brisket, onion, ginger and the 4.5 litres of water. Bring just to a boil, then lower to a bare simmer and skim off any scum.",
+     "timerSec": 900
+    },
+    {
+     "text": "Simmer uncovered at a gentle shiver for 1½ hours, then lift out the brisket, plunge it into cold water and refrigerate.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Add the spice bag and keep simmering the bones for another 2½-3 hours, skimming occasionally. Remove the spice bag after 1 hour so it does not overpower.",
+     "timerSec": 9900
+    },
+    {
+     "text": "Strain the broth, skim off the fat and season with fish sauce, sugar and salt. Keep it at a rolling simmer."
+    },
+    {
+     "text": "Cook the noodles as packet directs until just tender, drain and divide between deep bowls. Top with sliced brisket and the raw sirloin slices."
+    },
+    {
+     "text": "Ladle the boiling broth over the beef so it cooks instantly. Scatter with spring onion and coriander and serve with sprouts, basil, lime, chilli and sauces."
+    }
+   ],
+   "tips": [
+    "Never boil the broth hard: a lazy simmer keeps it clear.",
+    "Freeze the sirloin for 30 minutes to make slicing it paper-thin easy."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C99A5B",
+     "#F3E6C8",
+     "#3E7B2A"
+    ]
+   }
+  },
+  {
+   "id": "banh-mi-thit-nuong",
+   "title": "Banh Mi Thit Nuong",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "snack",
+   "description": "A crackly baguette stuffed with lemongrass grilled pork, pickled carrot and daikon, cucumber, chilli and coriander.",
+   "story": "The baguette arrived in Vietnam during French colonial rule, and in mid-twentieth-century Saigon cooks made it their own with lighter, airier loaves and Vietnamese fillings. Banh mi is now sold from carts on almost every corner.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "street-food",
+    "lunchbox",
+    "grill"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork",
+     "qty": 500,
+     "unit": "g",
+     "note": "shoulder, thinly sliced"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely minced"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "julienned",
+     "group": "Do chua pickle"
+    },
+    {
+     "id": "radish",
+     "qty": 1,
+     "unit": "piece",
+     "note": "daikon, julienned, about 200 g",
+     "group": "Do chua pickle"
+    },
+    {
+     "id": "rice_vinegar",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Do chua pickle"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Do chua pickle"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Do chua pickle"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Do chua pickle"
+    },
+    {
+     "id": "baguette",
+     "qty": 4,
+     "unit": "piece",
+     "note": "short, light Vietnamese-style rolls"
+    },
+    {
+     "id": "mayonnaise",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut into long strips"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "sprigs"
+    },
+    {
+     "id": "jalapeno",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dissolve the pickle sugar and salt in the warm water and vinegar. Add the carrot and daikon and leave at least 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Mix the pork with lemongrass, garlic, shallot, fish sauce, sugar, pepper and oil; marinate 30 minutes or overnight.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Grill the pork on a very hot grill pan or over charcoal for 2-3 minutes per side until cooked and charred at the edges.",
+     "timerSec": 300
+    },
+    {
+     "text": "Warm the baguettes in a hot oven for 3-4 minutes until the crust crackles.",
+     "timerSec": 210
+    },
+    {
+     "text": "Split the rolls, spread with mayonnaise and a few drops of soy sauce."
+    },
+    {
+     "text": "Fill with the pork, drained pickles, cucumber, coriander and jalapeno, and eat straight away."
+    }
+   ],
+   "tips": [
+    "Pull out a little of the soft crumb so there is more room for filling.",
+    "Pickles keep for a week in the fridge."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#D9A75B",
+     "#E67E22",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "goi-cuon",
+   "title": "Goi Cuon (Fresh Spring Rolls)",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "snack",
+   "description": "Soft rice-paper rolls packed with prawns, pork, rice noodles and fresh herbs, dipped in a hoisin-peanut sauce.",
+   "story": "Goi cuon, often called summer rolls, are a southern Vietnamese favourite. They are assembled raw at the table or sold ready-made in markets, and their freshness relies on plenty of herbs.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "no-cook",
+    "healthy",
+    "party",
+    "lunchbox"
+   ],
+   "seasons": [
+    "summer",
+    "lunar-new-year"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_belly",
+     "qty": 250,
+     "unit": "g",
+     "note": "in one piece"
+    },
+    {
+     "id": "prawns",
+     "qty": 12,
+     "unit": "piece",
+     "note": "medium, shell-on"
+    },
+    {
+     "id": "rice_vermicelli",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "id": "rice_paper",
+     "qty": 12,
+     "unit": "piece",
+     "note": "22 cm rounds"
+    },
+    {
+     "id": "lettuce",
+     "qty": 1,
+     "unit": "piece",
+     "note": "soft leaves"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "thai_basil",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "chives",
+     "qty": 12,
+     "unit": "sprig",
+     "note": "garlic chives"
+    },
+    {
+     "id": "hoisin_sauce",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Dipping sauce"
+    },
+    {
+     "id": "peanut_butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dipping sauce"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Dipping sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Dipping sauce"
+    },
+    {
+     "id": "peanuts",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "crushed",
+     "group": "Dipping sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the pork belly in salted water for 25 minutes until cooked through. Cool and slice very thinly.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Cook the prawns in boiling water for 2 minutes until pink. Peel and halve lengthwise.",
+     "timerSec": 120
+    },
+    {
+     "text": "Cook the vermicelli for 4-5 minutes until soft, rinse in cold water and drain well.",
+     "timerSec": 270
+    },
+    {
+     "text": "For the sauce, fry the garlic in a few drops of oil, add hoisin, peanut butter and water and simmer 1 minute until smooth. Top with crushed peanuts."
+    },
+    {
+     "text": "Dip a rice paper in warm water for 2-3 seconds and lay it on a damp board; it will soften as you work."
+    },
+    {
+     "text": "Place lettuce, noodles, herbs and pork across the lower third. Roll once tightly, lay 3 prawn halves cut-side up above, fold in the sides and roll up, tucking a chive in so it pokes out."
+    },
+    {
+     "text": "Serve within an hour with the dipping sauce."
+    }
+   ],
+   "tips": [
+    "Do not over-soak the rice paper; it should still feel a little stiff when you lay it down.",
+    "Cover finished rolls with a damp cloth so they do not dry out."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3EEDC",
+     "#E8734A",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "bun-cha",
+   "title": "Bun Cha",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "main",
+   "description": "Hanoi's smoky grilled pork patties and pork belly in a warm, sweet-sour fish sauce broth, with rice noodles and herbs.",
+   "story": "Bun cha is a Hanoi lunchtime institution: from late morning, the smoke of charcoal-grilled pork drifts over the city's streets. Diners dip cold rice noodles and herbs into a bowl of the warm dipping broth with the pork.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "grill",
+    "noodles",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_mince",
+     "qty": 400,
+     "unit": "g",
+     "note": "with some fat"
+    },
+    {
+     "id": "pork_belly",
+     "qty": 300,
+     "unit": "g",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "shallot",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "raw_papaya",
+     "qty": 1,
+     "unit": "cup",
+     "note": "thinly sliced",
+     "optional": true,
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "rice_vermicelli",
+     "qty": 400,
+     "unit": "g",
+     "note": "cooked, cooled",
+     "group": "To serve"
+    },
+    {
+     "id": "lettuce",
+     "qty": 1,
+     "unit": "piece",
+     "group": "To serve"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the shallot, garlic, fish sauce, sugar, pepper and oil. Divide between the mince and the pork belly and mix well. Marinate 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Shape the mince into 12 small flat patties."
+    },
+    {
+     "text": "Make the dipping broth: stir the fish sauce, sugar, lime juice and warm water until the sugar dissolves, then add garlic, chilli, carrot and papaya. Leave 15 minutes for the vegetables to lightly pickle.",
+     "timerSec": 900
+    },
+    {
+     "text": "Grill the patties and belly slices over hot charcoal or on a grill pan for 3-4 minutes per side until cooked and charred at the edges.",
+     "timerSec": 420
+    },
+    {
+     "text": "Drop the hot pork into bowls of the dipping broth."
+    },
+    {
+     "text": "Serve with platters of noodles, lettuce and herbs; diners dip noodles and herbs into the broth as they eat."
+    }
+   ],
+   "tips": [
+    "Thin the dipping sauce more than for nuoc cham; it should be sippable, like a light soup."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#8C4A2B",
+     "#E8B46A",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "bun-bo-hue",
+   "title": "Bun Bo Hue",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "soup",
+   "description": "Central Vietnam's spicy lemongrass beef noodle soup, with a red chilli oil sheen and a savoury hint of shrimp paste.",
+   "story": "Bun bo Hue comes from Hue, the former imperial capital of Vietnam, whose cooking is known for being spicier and more elaborate than the rest of the country. It uses thick, round rice noodles and a broth flavoured with lemongrass and fermented shrimp paste.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 180,
+   "difficulty": 3,
+   "spice": 3,
+   "tags": [
+    "noodles",
+    "soup",
+    "comfort"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 800,
+     "unit": "g",
+     "note": "shank, in one piece"
+    },
+    {
+     "id": "pork",
+     "qty": 600,
+     "unit": "g",
+     "note": "pork hock or shoulder on the bone"
+    },
+    {
+     "id": "water",
+     "qty": 4000,
+     "unit": "ml"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 6,
+     "unit": "piece",
+     "note": "4 bruised, 2 finely minced"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "shrimp_paste",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "dissolved in 120 ml water"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Chilli-lemongrass oil"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Chilli-lemongrass oil"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Chilli-lemongrass oil"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Chilli-lemongrass oil"
+    },
+    {
+     "id": "annatto_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true,
+     "group": "Chilli-lemongrass oil"
+    },
+    {
+     "id": "rice_vermicelli",
+     "qty": 700,
+     "unit": "g",
+     "note": "thick round rice noodles"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "very thinly sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 2,
+     "unit": "cup",
+     "group": "To serve"
+    },
+    {
+     "id": "thai_basil",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "lime",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blanch the beef and pork in boiling water for 5 minutes, then drain and rinse.",
+     "timerSec": 300
+    },
+    {
+     "text": "Put the meats in a clean pot with the water, bruised lemongrass and halved onion. Simmer gently for 2½ hours, skimming, until the beef is tender. Lift out the meats.",
+     "timerSec": 9000
+    },
+    {
+     "text": "Let the shrimp paste water settle, then pour only the clear liquid into the broth, leaving the sediment behind. Season with fish sauce, sugar and salt."
+    },
+    {
+     "text": "For the chilli oil, heat the oil over medium-low heat with the annatto seeds for 2 minutes until red, then discard the seeds. Fry the minced lemongrass, garlic and shallot for 3 minutes until golden, then take off the heat and stir in the chilli flakes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Stir half the chilli oil into the broth and simmer 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Cook the noodles until tender, drain and divide between bowls. Slice the beef and pork and arrange on top."
+    },
+    {
+     "text": "Ladle over the boiling broth, add sliced onion and spring onion, and serve with sprouts, basil, lime and the remaining chilli oil."
+    }
+   ],
+   "tips": [
+    "Shrimp paste is pungent but mellows in the broth; start with less if you are unsure.",
+    "Traditional bowls also include cubes of pork blood cake and crab cakes."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C0392B",
+     "#E8B04B",
+     "#3E7B2A"
+    ]
+   }
+  },
+  {
+   "id": "com-tam-suon-nuong",
+   "title": "Com Tam Suon Nuong",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "main",
+   "description": "Saigon broken rice with a caramelised lemongrass grilled pork chop, fried egg, spring onion oil and nuoc cham.",
+   "story": "Broken rice grains were once the cheap leftovers of milling, eaten by farmers. In Saigon they became the base of com tam, now a beloved all-day dish of grilled pork chop, pickles and a fried egg.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "grill",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "broken rice if available, rinsed"
+    },
+    {
+     "id": "water",
+     "qty": 480,
+     "unit": "ml"
+    },
+    {
+     "id": "pork_chops",
+     "qty": 4,
+     "unit": "piece",
+     "note": "thin, bone-in"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely minced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Spring onion oil"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Nuoc cham"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Marinate the pork chops with lemongrass, garlic, shallot, fish sauce, sugar, soy sauce, pepper and 1 tbsp oil for at least 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Cook the rice with the water, covered, on low heat for 15 minutes, then rest 10 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Mix the nuoc cham ingredients until the sugar dissolves."
+    },
+    {
+     "text": "Grill the chops over charcoal or in a hot grill pan for 4-5 minutes per side until cooked and caramelised.",
+     "timerSec": 540
+    },
+    {
+     "text": "Heat 2 tbsp oil until hot, pour over the spring onion in a heatproof bowl and stir to make spring onion oil."
+    },
+    {
+     "text": "Fry the eggs in the remaining oil until the whites are set and the edges crisp."
+    },
+    {
+     "text": "Serve rice topped with spring onion oil, a pork chop and an egg, with cucumber, tomato and nuoc cham to pour over."
+    }
+   ],
+   "tips": [
+    "A little extra sugar in the marinade gives the chop its deep caramelised colour."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3EEDC",
+     "#8C4A2B",
+     "#F2B705"
+    ]
+   }
+  },
+  {
+   "id": "ca-kho-to",
+   "title": "Ca Kho To (Caramelised Clay Pot Fish)",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "main",
+   "description": "Catfish braised in a clay pot with dark caramel, fish sauce, coconut water and black pepper until sticky and glossy.",
+   "story": "Kho dishes, braised in caramel and fish sauce, are central to southern Vietnamese home cooking, especially in the Mekong Delta where catfish is plentiful. The clay pot keeps the heat gentle and even.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday",
+    "lunar-new-year"
+   ],
+   "ingredients": [
+    {
+     "id": "catfish",
+     "qty": 600,
+     "unit": "g",
+     "note": "steaks, 2 cm thick"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "shallot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "coconut_water",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "freshly cracked"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Marinate the fish with the fish sauce, 1 tbsp sugar, half the shallots and garlic for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "In a clay pot or small heavy pan, heat the remaining sugar with the oil over medium heat, without stirring, for 3-4 minutes until it turns a deep amber caramel.",
+     "timerSec": 210
+    },
+    {
+     "text": "Add the remaining shallot and garlic and stir 30 seconds, then lay the fish in a single layer with its marinade."
+    },
+    {
+     "text": "Pour in the coconut water and add the chillies. Bring to a boil, then simmer uncovered on low heat for 30-35 minutes, spooning the sauce over the fish now and then, until the sauce is dark, thick and sticky.",
+     "timerSec": 1950
+    },
+    {
+     "text": "Sprinkle generously with black pepper and spring onion and serve in the pot with plain rice and a simple soup."
+    }
+   ],
+   "tips": [
+    "Take the caramel to dark amber but not black, or it will taste bitter."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#5A2E14",
+     "#A65A2A",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "canh-chua-ca",
+   "title": "Canh Chua Ca (Sweet and Sour Fish Soup)",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "soup",
+   "description": "A light Mekong Delta soup soured with tamarind and pineapple, with fish, tomato, okra and bean sprouts.",
+   "story": "Canh chua is an everyday soup of southern Vietnam, eaten alongside rice and a braised dish such as ca kho. Its sweet-sour flavour comes from tamarind and pineapple, and it is finished with fried garlic and fresh herbs.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "soup",
+    "healthy",
+    "quick"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "snapper",
+     "qty": 450,
+     "unit": "g",
+     "note": "or catfish steaks"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 45,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "water",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "pineapple",
+     "qty": 1,
+     "unit": "cup",
+     "note": "bite-sized pieces"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges"
+    },
+    {
+     "id": "okra",
+     "qty": 6,
+     "unit": "piece",
+     "note": "sliced diagonally"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 1.5,
+     "unit": "cup"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "thai_basil",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the fish with 1 tbsp fish sauce and set aside."
+    },
+    {
+     "text": "Fry the garlic in the oil over medium-low heat for 2 minutes until golden; set aside with its oil."
+    },
+    {
+     "text": "Bring the water to a boil and stir in the tamarind and sugar. Add the pineapple and simmer 3 minutes.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add the fish and simmer gently for 5-6 minutes until it flakes. Skim the surface.",
+     "timerSec": 330
+    },
+    {
+     "text": "Add the tomato and okra and cook 2 minutes, then season with the remaining fish sauce. The soup should taste sour, sweet and salty.",
+     "timerSec": 120
+    },
+    {
+     "text": "Turn off the heat, add the bean sprouts and chilli, and serve topped with the fried garlic oil and herbs."
+    }
+   ],
+   "tips": [
+    "Add the bean sprouts right at the end so they stay crisp."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E8A33D",
+     "#E8734A",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "banh-xeo",
+   "title": "Banh Xeo (Sizzling Crepes)",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "main",
+   "description": "Crisp, golden turmeric-coconut rice crepes folded around pork, prawns and bean sprouts, wrapped in lettuce and herbs.",
+   "story": "Banh xeo is named for the sizzling sound ('xeo') the batter makes as it hits the hot pan. Southern versions are large and thin, while central Vietnam makes small, thicker ones.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "street-food",
+    "fried",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_flour",
+     "qty": 1.5,
+     "unit": "cup"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "pork_belly",
+     "qty": 250,
+     "unit": "g",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "prawns",
+     "qty": 16,
+     "unit": "piece",
+     "note": "small, peeled"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 6,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "lettuce",
+     "qty": 1,
+     "unit": "piece",
+     "group": "To serve"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "thai_basil",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Nuoc cham"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the rice flour, turmeric, salt, coconut milk and water into a thin batter; stir in the spring onion and rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Mix the nuoc cham ingredients until the sugar dissolves."
+    },
+    {
+     "text": "Heat 1 tbsp oil in a 25 cm frying pan over medium-high heat. Add a few slices of pork, a little onion and 4 prawns and fry 2 minutes until the pork is cooked."
+    },
+    {
+     "text": "Stir the batter and pour in a ladle, swirling the pan quickly to coat the base thinly; it should sizzle loudly."
+    },
+    {
+     "text": "Scatter a handful of bean sprouts over one half, cover and cook 2 minutes.",
+     "timerSec": 120
+    },
+    {
+     "text": "Uncover and cook another 2-3 minutes, drizzling a little oil round the edge, until the crepe is crisp and golden underneath. Fold in half and slide out.",
+     "timerSec": 150
+    },
+    {
+     "text": "Serve hot: tear off pieces, wrap in lettuce with herbs and dip in nuoc cham."
+    }
+   ],
+   "tips": [
+    "Re-stir the batter before each crepe as the flour settles.",
+    "A thin layer and a hot pan are the secrets to a crisp crepe."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2B705",
+     "#D98A3A",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "ca-phe-sua-da",
+   "title": "Ca Phe Sua Da (Vietnamese Iced Coffee)",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "drink",
+   "description": "Strong, slow-dripped dark coffee stirred into sweetened condensed milk and poured over ice.",
+   "story": "Coffee came to Vietnam with the French in the nineteenth century, and the country is now one of the world's largest coffee producers. Because fresh milk was scarce, condensed milk became the standard, dripped through a small metal phin filter.",
+   "servings": 1,
+   "prepMin": 2,
+   "cookMin": 6,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "coffee_powder",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "dark roast, medium-coarse grind"
+    },
+    {
+     "id": "water",
+     "qty": 100,
+     "unit": "ml",
+     "note": "just off the boil"
+    },
+    {
+     "id": "condensed_milk",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "ice",
+     "qty": 1,
+     "unit": "cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the condensed milk in a glass. Add the coffee to a phin filter, shake level and place the press on top. Set the phin on the glass."
+    },
+    {
+     "text": "Pour in 2 tbsp of the hot water and wait 30 seconds for the coffee to bloom.",
+     "timerSec": 30
+    },
+    {
+     "text": "Fill the phin with the remaining water, cover and let it drip slowly for 4-5 minutes.",
+     "timerSec": 270
+    },
+    {
+     "text": "Stir the coffee into the condensed milk, then pour over a glass full of ice."
+    }
+   ],
+   "tips": [
+    "If the water drips through in under 3 minutes, tighten the press or use a finer grind.",
+    "Without a phin, use a very strong pour-over or moka-pot coffee."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#5A3A1E",
+     "#C49A6C",
+     "#F2E3CC"
+    ]
+   }
+  },
+  {
+   "id": "che-ba-mau",
+   "title": "Che Ba Mau (Three-Colour Dessert)",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "dessert",
+   "description": "Layers of sweet red beans, golden mung bean paste and green pandan jelly under crushed ice and coconut cream.",
+   "story": "Che is the Vietnamese name for a huge family of sweet soups and puddings sold from market stalls. Che ba mau, with its three coloured layers, is one of the most popular in the hot southern summers.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "make-ahead"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "adzuki_beans",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "soaked overnight",
+     "group": "Red beans"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.25,
+     "unit": "cup",
+     "group": "Red beans"
+    },
+    {
+     "id": "water",
+     "qty": 1000,
+     "unit": "ml",
+     "group": "Red beans"
+    },
+    {
+     "id": "moong_dal",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "split, hulled, soaked 2 hours",
+     "group": "Mung bean"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.25,
+     "unit": "cup",
+     "group": "Mung bean"
+    },
+    {
+     "id": "water",
+     "qty": 360,
+     "unit": "ml",
+     "group": "Mung bean"
+    },
+    {
+     "id": "agar_agar",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Pandan jelly"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 6,
+     "unit": "piece",
+     "note": "blended with water and strained",
+     "group": "Pandan jelly"
+    },
+    {
+     "id": "water",
+     "qty": 600,
+     "unit": "ml",
+     "group": "Pandan jelly"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Pandan jelly"
+    },
+    {
+     "id": "coconut_cream",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Coconut sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Coconut sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Coconut sauce"
+    },
+    {
+     "id": "ice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "crushed",
+     "group": "Coconut sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the drained adzuki beans in their water for 60-75 minutes until soft but whole. Add the sugar and simmer 10 minutes more; cool.",
+     "timerSec": 4200
+    },
+    {
+     "text": "Steam or simmer the drained mung beans with their water for 20 minutes until soft and dry, then mash with the sugar to a smooth paste.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Bring the pandan water to a boil with the agar and sugar, stirring for 2 minutes until dissolved. Pour into a dish, set for 1 hour and cut into thin strips.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Warm the coconut cream with the sugar and salt until dissolved, then cool."
+    },
+    {
+     "text": "In tall glasses, layer red beans, mung bean paste and pandan jelly. Top with crushed ice and pour over the coconut sauce. Stir everything together to eat."
+    }
+   ],
+   "tips": [
+    "All the layers can be made a day ahead and kept in the fridge."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#8B2E2E",
+     "#F2C14E",
+     "#6FB04A"
+    ]
+   }
+  },
+  {
+   "id": "cha-gio",
+   "title": "Cha Gio (Fried Spring Rolls)",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "snack",
+   "description": "Shatteringly crisp rice-paper rolls filled with pork, glass noodles, wood ear mushroom and carrot, eaten wrapped in lettuce.",
+   "story": "Cha gio (called nem ran in the north) are a must for Tet, the Lunar New Year, and for family celebrations. Families gather to roll dozens at once.",
+   "servings": 6,
+   "prepMin": 45,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "party",
+    "festive"
+   ],
+   "seasons": [
+    "lunar-new-year"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_mince",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "id": "prawns",
+     "qty": 150,
+     "unit": "g",
+     "note": "peeled, chopped"
+    },
+    {
+     "id": "glass_noodles",
+     "qty": 40,
+     "unit": "g",
+     "note": "soaked and cut short"
+    },
+    {
+     "id": "wood_ear_mushroom",
+     "qty": 1,
+     "unit": "handful",
+     "note": "soaked and finely chopped"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely grated"
+    },
+    {
+     "id": "shallot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "rice_paper",
+     "qty": 24,
+     "unit": "piece",
+     "note": "small rounds"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1000,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "lettuce",
+     "qty": 1,
+     "unit": "piece",
+     "group": "To serve"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Nuoc cham"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Nuoc cham"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the pork, prawns, noodles, wood ear, carrot, shallot, garlic, egg, fish sauce, sugar and pepper well."
+    },
+    {
+     "text": "Briefly dip each rice paper in water and lay flat. Place a tablespoon of filling in a log near the bottom edge, fold up, fold in the sides and roll tightly."
+    },
+    {
+     "text": "Lay the rolls on a tray, not touching, and let the wrappers dry for 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Put the rolls in a wok with cold oil to cover and heat over medium heat. Fry for 15-20 minutes, turning occasionally, until deep golden and blistered.",
+     "timerSec": 1050
+    },
+    {
+     "text": "Drain on a rack. Mix the nuoc cham."
+    },
+    {
+     "text": "Serve wrapped in lettuce and mint, dipped in nuoc cham."
+    }
+   ],
+   "tips": [
+    "Starting in cold oil keeps rice paper from bursting and gives a bubbly, crisp skin.",
+    "Fry them twice if you want them extra crunchy."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A2B",
+     "#E8C67A",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "dau-hu-sot-ca-chua",
+   "title": "Dau Hu Sot Ca Chua (Tofu in Tomato Sauce)",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "main",
+   "description": "Golden fried tofu simmered in a quick, garlicky fresh-tomato sauce with spring onion, a Vietnamese home staple.",
+   "story": "This simple dish is a regular on Vietnamese family tables and a favourite on Buddhist vegetarian days, when many households avoid meat. Fish sauce is used in everyday versions; soy sauce keeps it fully vegetarian.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "budget",
+    "healthy",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "tofu",
+     "qty": 2,
+     "unit": "cup",
+     "note": "firm, about 400 g, 2 cm cubes"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "ripe, chopped"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 20,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "cut in 3 cm lengths"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 10,
+     "unit": "ml",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the tofu dry. Heat the oil in a frying pan over medium-high heat and fry the tofu for 8 minutes, turning, until golden on all sides. Lift out.",
+     "timerSec": 480
+    },
+    {
+     "text": "Pour off all but 1 tbsp oil. Fry the shallot and garlic for 1 minute until fragrant."
+    },
+    {
+     "text": "Add the tomatoes and cook for 5 minutes, pressing them down, until they collapse into a sauce.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the soy sauce, fish sauce if using, sugar, salt and water and simmer 2 minutes."
+    },
+    {
+     "text": "Return the tofu and simmer for 5 minutes, spooning sauce over it, until it soaks up the flavour.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the spring onion and pepper, toss once and serve with rice."
+    }
+   ],
+   "tips": [
+    "Add a pinch of salt to the tomatoes to help them break down faster."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9442B",
+     "#F2C14E",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "thit-kho-trung",
+   "title": "Thit Kho Trung (Caramelised Pork and Eggs)",
+   "country": "VN",
+   "cuisine": "vietnamese",
+   "course": "main",
+   "description": "Pork belly and boiled eggs braised slowly in coconut water, fish sauce and caramel until meltingly tender.",
+   "story": "Thit kho is cooked in a large pot before Tet, the Lunar New Year, so families can eat it over several days of celebration. The round eggs and the rich, golden pork are associated with abundance.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 120,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "make-ahead",
+    "festive",
+    "one-pot"
+   ],
+   "seasons": [
+    "lunar-new-year",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_belly",
+     "qty": 1000,
+     "unit": "g",
+     "note": "skin-on, 4 cm cubes"
+    },
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece",
+     "note": "hard-boiled and peeled"
+    },
+    {
+     "id": "shallot",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "coconut_water",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blanch the pork in boiling water for 3 minutes, drain and rinse.",
+     "timerSec": 180
+    },
+    {
+     "text": "Marinate the pork with shallot, garlic, fish sauce, 1 tbsp sugar and pepper for 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the oil and remaining sugar in a heavy pot over medium heat for 3-4 minutes until a dark amber caramel forms.",
+     "timerSec": 210
+    },
+    {
+     "text": "Add the pork and stir for 5 minutes to coat and colour in the caramel.",
+     "timerSec": 300
+    },
+    {
+     "text": "Pour in the coconut water, bring to a boil and skim. Simmer uncovered on low heat for 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Add the eggs and simmer another 45-60 minutes, turning the eggs occasionally, until the pork is very tender and the sauce is amber and slightly reduced.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Skim the fat, scatter with spring onion and serve with rice and pickled mustard greens."
+    }
+   ],
+   "tips": [
+    "The braise tastes better the next day; chill it and lift off the fat before reheating."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#A0601E",
+     "#F2C14E",
+     "#4C8C2B"
+    ]
+   }
+  }
+ ]
+}

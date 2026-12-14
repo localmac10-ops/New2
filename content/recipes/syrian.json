@@ -1,0 +1,806 @@
+{
+ "cuisine": "syrian",
+ "recipes": [
+  {
+   "id": "muhammara",
+   "title": "Muhammara",
+   "country": "SY",
+   "cuisine": "syrian",
+   "course": "side",
+   "description": "Smoky roasted red pepper and walnut dip, sweet-sour with pomegranate molasses.",
+   "story": "Muhammara, meaning 'reddened', is a pride of Aleppo, where it is made with the city's famous mild chili pepper. It is served as mezze with flatbread or alongside grilled meats.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "party",
+    "make-ahead",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "red_bell_pepper",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "walnuts",
+     "qty": 1,
+     "unit": "cup",
+     "note": "lightly toasted"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 0.33,
+     "unit": "cup",
+     "note": "dry, unseasoned"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "aleppo_pepper",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "pomegranate_molasses",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml",
+     "note": "plus extra to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Roast the peppers under a hot grill or over a flame, turning, until blackened all over, about 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Seal them in a bowl for 10 minutes, then peel, seed and pat dry.",
+     "timerSec": 600
+    },
+    {
+     "text": "Pulse the walnuts and garlic in a food processor until coarsely ground."
+    },
+    {
+     "text": "Add the peppers, breadcrumbs, Aleppo pepper, molasses, lemon juice, cumin and salt and pulse to a thick, slightly textured paste, drizzling in the olive oil."
+    },
+    {
+     "text": "Taste for a balance of sweet, sour and heat, spread on a plate and finish with olive oil and a few walnut pieces."
+    }
+   ],
+   "tips": [
+    "Leave it a little coarse; it should not be a smooth puree.",
+    "The flavour improves after an hour in the fridge."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#B23A26",
+     "#7A3B1E",
+     "#D98A4A"
+    ]
+   }
+  },
+  {
+   "id": "fatteh-hummus",
+   "title": "Fatteh Hummus",
+   "country": "SY",
+   "cuisine": "syrian",
+   "course": "breakfast",
+   "description": "Layers of crisp bread, warm chickpeas and garlicky yogurt-tahini sauce topped with buttery pine nuts.",
+   "story": "Fatteh, from the Arabic for 'crumbs', is a Damascus breakfast favourite and a common Ramadan dish. Each layer contrasts hot, cold, soft and crunchy.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "breakfast",
+    "high-protein"
+   ],
+   "seasons": [
+    "ramadan",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pita_bread",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cut in squares"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "canned_chickpeas",
+     "qty": 2,
+     "unit": "cup",
+     "note": "drained, liquid reserved"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "curd",
+     "qty": 2,
+     "unit": "cup",
+     "note": "plain yogurt",
+     "group": "Sauce"
+    },
+    {
+     "id": "tahini",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Sauce"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "ghee",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Topping"
+    },
+    {
+     "id": "pine_nuts",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Topping"
+    },
+    {
+     "id": "paprika",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Topping"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the bread with olive oil and bake at 200°C or fry until golden and crisp, 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Warm the chickpeas with 120 ml of their liquid, the cumin and salt for 8 minutes until hot.",
+     "timerSec": 480
+    },
+    {
+     "text": "Whisk the yogurt, tahini, garlic, lemon juice and salt into a smooth sauce."
+    },
+    {
+     "text": "Fry the pine nuts in the ghee over medium-low heat until golden, 2 minutes.",
+     "timerSec": 120
+    },
+    {
+     "text": "Layer the crisp bread in a dish, spoon over the chickpeas with some of their liquid, then cover with the yogurt sauce."
+    },
+    {
+     "text": "Pour over the sizzling ghee and pine nuts, dust with paprika and parsley and serve at once."
+    }
+   ],
+   "tips": [
+    "Assemble just before eating so the bread keeps some crunch.",
+    "Keep a few whole chickpeas aside to decorate the top."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2EBDD",
+     "#C9A35A",
+     "#B5651D"
+    ]
+   }
+  },
+  {
+   "id": "shish-barak",
+   "title": "Shish Barak",
+   "country": "SY",
+   "cuisine": "syrian",
+   "course": "main",
+   "description": "Little lamb dumplings simmered in a warm, garlicky yogurt sauce.",
+   "story": "Shish barak are small meat-filled dumplings cooked in yogurt, a dish of Aleppo and Damascus. Families make them together and freeze trays for later.",
+   "servings": 4,
+   "prepMin": 60,
+   "cookMin": 35,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "festive"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 160,
+     "unit": "ml",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Dough"
+    },
+    {
+     "id": "lamb_mince",
+     "qty": 250,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "pine_nuts",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "baharat",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "curd",
+     "qty": 4,
+     "unit": "cup",
+     "note": "plain yogurt",
+     "group": "Yogurt sauce"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1.5,
+     "unit": "tbsp",
+     "group": "Yogurt sauce"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Yogurt sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Yogurt sauce"
+    },
+    {
+     "id": "ghee",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "To finish"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "To finish"
+    },
+    {
+     "id": "dried_mint",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the dough ingredients into a smooth, soft dough, cover and rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Fry the onion and pine nuts in a little oil until golden, add the lamb, baharat and salt and cook until browned, 8 minutes. Cool.",
+     "timerSec": 480
+    },
+    {
+     "text": "Roll the dough thin and cut 6 cm circles. Place a teaspoon of filling on each, fold into a half-moon and seal, then pinch the two corners together to make a ring."
+    },
+    {
+     "text": "Bake the dumplings on an oiled tray at 200°C until lightly golden, 12 minutes.",
+     "timerSec": 720
+    },
+    {
+     "text": "Whisk the yogurt, cornstarch, water and salt in a pot until smooth. Heat over medium, stirring constantly in one direction, until it comes to a gentle boil, about 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the dumplings and simmer gently, stirring carefully, until the dough is cooked, 8-10 minutes.",
+     "timerSec": 540
+    },
+    {
+     "text": "Fry the garlic in ghee for 30 seconds, add the dried mint and pour over the pot. Serve with plain rice."
+    }
+   ],
+   "tips": [
+    "Always stir yogurt in one direction while it heats so it does not split.",
+    "Freeze the baked dumplings on trays for a quick future meal."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F4EFE3",
+     "#C9A35A",
+     "#4F6B2A"
+    ]
+   }
+  },
+  {
+   "id": "freekeh-bil-djaj",
+   "title": "Freekeh bil Djaj",
+   "country": "SY",
+   "cuisine": "syrian",
+   "course": "main",
+   "description": "Smoky green-wheat pilaf cooked in chicken broth and topped with roast chicken and toasted nuts.",
+   "story": "Freekeh is young wheat harvested green and roasted in the fields, giving it a smoky taste. Syrian and other Levantine families serve it under chicken or lamb for special occasions.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "high-protein",
+    "one-pot"
+   ],
+   "seasons": [
+    "winter",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_whole",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 1.3 kg, cut in 4"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "freekeh",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cracked, rinsed and drained"
+    },
+    {
+     "id": "butter",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Pilaf"
+    },
+    {
+     "id": "baharat",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Pilaf"
+    },
+    {
+     "id": "almonds",
+     "qty": 0.33,
+     "unit": "cup",
+     "note": "blanched, halved",
+     "group": "To finish"
+    },
+    {
+     "id": "pine_nuts",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "To finish"
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the chicken, quartered onion, whole spices, salt and water in a pot, bring to a boil, skim and simmer until tender, 45 minutes. Reserve 1 litre of the broth.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Melt 2 tbsp butter and soften the chopped onion for 6 minutes, then add the freekeh and baharat and stir for 2 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the reserved hot broth, bring to a boil, cover and simmer on low until the freekeh is tender and the liquid absorbed, 25-30 minutes.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Meanwhile brush the chicken with the remaining butter and roast at 220°C until the skin is golden, 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Fry the almonds and pine nuts in ghee until golden."
+    },
+    {
+     "text": "Spread the freekeh on a platter, top with the chicken and nuts and serve with yogurt."
+    }
+   ],
+   "tips": [
+    "Pick over freekeh for small stones before rinsing.",
+    "Whole freekeh takes longer; add 15 minutes and more broth."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6B5A2A",
+     "#C68A3E",
+     "#E8D4A6"
+    ]
+   }
+  },
+  {
+   "id": "maamoul",
+   "title": "Ma'amoul",
+   "country": "SY",
+   "cuisine": "syrian",
+   "course": "dessert",
+   "description": "Buttery semolina shortbread filled with dates and pressed in carved moulds.",
+   "story": "Ma'amoul are baked in Syrian homes for Eid al-Fitr and also for Easter, often by the whole family over several days. The carved wooden moulds mark which filling is inside.",
+   "servings": 30,
+   "prepMin": 60,
+   "cookMin": 20,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "festive",
+    "baked",
+    "make-ahead"
+   ],
+   "seasons": [
+    "eid",
+    "easter"
+   ],
+   "ingredients": [
+    {
+     "id": "semolina",
+     "qty": 2,
+     "unit": "cup",
+     "note": "fine"
+    },
+    {
+     "id": "maida",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "ghee",
+     "qty": 200,
+     "unit": "g",
+     "note": "melted, warm"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mahlab",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "orange_blossom_water",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "rose_water",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "milk",
+     "qty": 60,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "dates",
+     "qty": 300,
+     "unit": "g",
+     "note": "pitted, soft",
+     "group": "Filling"
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "to dust"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the warm ghee into the semolina and flour until every grain is coated; cover and leave at least 6 hours or overnight.",
+     "timerSec": 21600
+    },
+    {
+     "text": "Knead the dates with 1 tbsp ghee and the cinnamon into a smooth paste and roll into 30 small balls."
+    },
+    {
+     "text": "Add the sugar, mahlab, yeast, orange blossom water, rose water and warm milk to the semolina and mix gently into a soft dough; rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the oven to 200°C. Flatten a walnut-size piece of dough in your palm, place a date ball inside and close it up."
+    },
+    {
+     "text": "Press into a ma'amoul mould, tap out onto a tray (or shape by hand and decorate with tweezers or a fork)."
+    },
+    {
+     "text": "Bake until the bases are golden and the tops still pale, 15-18 minutes.",
+     "timerSec": 990
+    },
+    {
+     "text": "Cool completely, then dust with powdered sugar. Store in an airtight tin."
+    }
+   ],
+   "tips": [
+    "Resting the semolina with the ghee overnight gives the melting texture.",
+    "Do not let the tops brown; ma'amoul should stay pale."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E9D3A8",
+     "#6B3E1E",
+     "#FFFFFF"
+    ]
+   }
+  },
+  {
+   "id": "makdous",
+   "title": "Makdous",
+   "country": "SY",
+   "cuisine": "syrian",
+   "course": "condiment",
+   "description": "Tiny cured aubergines stuffed with walnuts, red pepper and garlic and preserved in olive oil.",
+   "story": "Makdous are prepared in late summer when small aubergines are plentiful and stored in jars of olive oil for the winter. They are a classic of the Syrian breakfast and mezze table.",
+   "servings": 12,
+   "prepMin": 60,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "make-ahead",
+    "healthy"
+   ],
+   "seasons": [
+    "autumn",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "small_eggplant",
+     "qty": 1,
+     "unit": "kg",
+     "note": "very small, about 5-7 cm long"
+    },
+    {
+     "id": "salt",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "walnuts",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "coarsely chopped"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 2,
+     "unit": "piece",
+     "note": "very finely chopped"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 10,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "aleppo_pepper",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "to cover"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Remove the aubergine caps and boil in salted water until tender but holding their shape, 10-15 minutes.",
+     "timerSec": 750
+    },
+    {
+     "text": "Drain, cut a slit in each and rub a little salt inside. Lay them slit side down in a colander, weigh down with a plate and leave to drain overnight.",
+     "timerSec": 43200
+    },
+    {
+     "text": "Squeeze the red peppers dry and mix with the walnuts, chili, garlic, Aleppo pepper and 1 tsp salt."
+    },
+    {
+     "text": "Stuff each aubergine generously through the slit."
+    },
+    {
+     "text": "Pack tightly into sterilised jars, upside down for a day to drain any last liquid, then turn upright and cover completely with olive oil.",
+     "timerSec": 86400
+    },
+    {
+     "text": "Seal and store in a cool, dark place for at least 1 week before eating. Serve with bread for breakfast."
+    }
+   ],
+   "tips": [
+    "Every bit of water must be pressed out or the jars can spoil.",
+    "Always keep the aubergines fully under oil, topping up as needed."
+   ],
+   "art": {
+    "vessel": "jar",
+    "colors": [
+     "#3E2240",
+     "#B23A26",
+     "#6B6B2A"
+    ]
+   }
+  }
+ ]
+}
