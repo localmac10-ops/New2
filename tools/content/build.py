@@ -11,6 +11,7 @@ Python stdlib only.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import gzip
 import io
 import json
@@ -21,6 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 CONTENT = ROOT / "content"
 # gzip JSON. Not named *.gz: AGP silently decompresses and renames .gz assets, breaking the app at runtime.
+PACKS_DIR = ROOT / "packs"
 CORE_OUT = ROOT / "app" / "src" / "main" / "assets" / "content" / "core.pack"
 CORE_VERSION_OUT = CORE_OUT.with_name("core.version")
 
@@ -468,6 +470,7 @@ def main(argv=None) -> int:
     ap.add_argument("--check", action="store_true", help="fail if bundled pack is out of date")
     ap.add_argument("--validate", action="store_true", help="validate only")
     ap.add_argument("--stats", action="store_true")
+    ap.add_argument("--publish", action="store_true", help="also write packs/core-v<N>.pack + packs/manifest.json for over-the-air updates")
     args = ap.parse_args(argv)
 
     errs = Errors()
@@ -496,7 +499,27 @@ def main(argv=None) -> int:
     CORE_OUT.write_bytes(out)
     CORE_VERSION_OUT.write_text(str(data["meta"]["version"]) + "\n")
     print(f"wrote {CORE_OUT.relative_to(ROOT)} ({len(out) / 1024:.1f} KiB)")
+    if args.publish:
+        publish(data["meta"], out)
     return 0
+
+
+def publish(meta: dict, out: bytes) -> None:
+    """Writes the update pack and its manifest entry. Apps download packs whose version beats what they have."""
+    PACKS_DIR.mkdir(exist_ok=True)
+    name = f"{meta['id']}-v{meta['version']}.pack"
+    (PACKS_DIR / name).write_bytes(out)
+    manifest_path = PACKS_DIR / "manifest.json"
+    manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {"schema": SCHEMA, "packs": []}
+    entry = {
+        "id": meta["id"], "version": meta["version"], "file": name,
+        "sha256": hashlib.sha256(out).hexdigest(), "size": len(out),
+        "minApp": meta.get("minApp", 1), "title": meta.get("title", ""), "notes": meta.get("notes", ""),
+    }
+    manifest["packs"] = [p for p in manifest["packs"] if p["id"] != meta["id"]] + [entry]
+    manifest["packs"].sort(key=lambda p: p["id"])
+    manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
+    print(f"published {name} -> {manifest_path.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

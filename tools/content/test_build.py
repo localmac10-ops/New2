@@ -72,5 +72,25 @@ class RealContent(unittest.TestCase):
         self.assertEqual(json.loads(gzip.decompress(a)), json.loads(json.dumps(pack)))
 
 
+class Publish(unittest.TestCase):
+    def test_manifest_entry_matches_pack_bytes(self):
+        import hashlib
+        import tempfile
+        old = build.PACKS_DIR
+        with tempfile.TemporaryDirectory() as d:
+            build.PACKS_DIR = Path(d)
+            try:
+                meta = {"id": "core", "version": 7, "title": "T", "notes": "N"}
+                build.publish(meta, b"abc")
+                build.publish(dict(meta, version=8), b"abcd")
+                m = json.loads((Path(d) / "manifest.json").read_text())
+            finally:
+                build.PACKS_DIR = old
+        self.assertEqual(len(m["packs"]), 1)
+        e = m["packs"][0]
+        self.assertEqual((e["version"], e["file"], e["size"]), (8, "core-v8.pack", 4))
+        self.assertEqual(e["sha256"], hashlib.sha256(b"abcd").hexdigest())
+
+
 if __name__ == "__main__":
     unittest.main()
