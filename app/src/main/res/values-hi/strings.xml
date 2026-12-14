@@ -29,7 +29,6 @@
     <string name="in_season">अभी सीज़न में</string>
     <string name="quick_meals">30 मिनट में तैयार</string>
     <string name="cuisines">खान-पान</string>
-    <string name="regions">क्षेत्र</string>
     <string name="region_asia">एशिया</string>
     <string name="region_middle_east">मध्य पूर्व</string>
     <string name="region_europe">यूरोप</string>
@@ -37,7 +36,6 @@
     <string name="region_americas">अमेरिका महाद्वीप</string>
     <string name="region_oceania">ओशिनिया</string>
     <string name="collections">कलेक्शन</string>
-    <string name="your_diet">आपकी डाइट के हिसाब से</string>
     <string name="recently_cooked">फिर से बनाएं</string>
     <string name="favorites">पसंदीदा</string>
     <string name="all_recipes">सभी रेसिपी</string>
@@ -55,7 +53,6 @@
     <string name="filter_any">कोई भी</string>
     <string name="minutes_short">%1$d मिनट</string>
     <string name="hours_minutes_short">%1$d घं %2$d मिनट</string>
-    <string name="sort_by">क्रम</string>
 
     <string name="diet_veg">शाकाहारी</string>
     <string name="diet_eggetarian">अंडा-शाकाहारी</string>
@@ -95,15 +92,12 @@
     <string name="servings_n">%1$d सर्विंग</string>
     <string name="prep">तैयारी</string>
     <string name="cook">पकाना</string>
-    <string name="total">कुल</string>
     <string name="ingredients">सामग्री</string>
     <string name="method">विधि</string>
     <string name="tips">टिप्स</string>
     <string name="story">इसकी कहानी</string>
     <string name="nutrition">प्रति सर्विंग पोषण</string>
     <string name="nutrition_note">अनुमानित, ऊपर दी गई मात्रा के लिए मानक फ़ूड टेबल से निकाला गया। वैकल्पिक और \"स्वादानुसार\" चीज़ें शामिल नहीं हैं।</string>
-    <string name="nutrition_unknown">%1$d सामग्री नापी नहीं जा सकी, इसलिए शामिल नहीं है।</string>
-    <string name="kcal">कैलोरी</string>
     <string name="kcal_value">%1$d कैलोरी</string>
     <string name="protein">प्रोटीन</string>
     <string name="carbs">कार्ब्स</string>
@@ -133,7 +127,6 @@
     <string name="allergen_lupin">ल्यूपिन</string>
     <string name="allergen_mollusc">मोलस्क</string>
     <string name="no_allergens">कोई आम एलर्जेन नहीं मिला</string>
-    <string name="units">नाप</string>
     <string name="units_original">मूल</string>
     <string name="units_metric">मीट्रिक</string>
     <string name="units_us">अमेरिकी</string>
@@ -151,8 +144,6 @@
     <string name="mark_cooked">मैंने यह बनाया</string>
     <string name="cooked_stamp">%1$s का स्टाम्प मिल गया!</string>
     <string name="recipe_missing">यह रेसिपी अब उपलब्ध नहीं है।</string>
-    <string name="from_country">%1$s से</string>
-    <string name="cuisine_of">%1$s खाना</string>
     <string name="your_recipe">आपकी रेसिपी</string>
 
     <!-- Units display -->
@@ -163,7 +154,6 @@
     <string name="unit_tsp">छोटा चम्मच</string>
     <string name="unit_tbsp">बड़ा चम्मच</string>
     <string name="unit_cup">कप</string>
-    <string name="unit_piece"></string>
     <string name="unit_pinch">चुटकी</string>
     <string name="unit_sprig">टहनी</string>
     <string name="unit_slice">स्लाइस</string>
@@ -172,7 +162,6 @@
     <string name="unit_lb">पाउंड</string>
 
     <!-- Cook mode -->
-    <string name="cook_mode">कुकिंग मोड</string>
     <string name="step_x_of_y">स्टेप %1$d / %2$d</string>
     <string name="next">आगे</string>
     <string name="previous">पीछे</string>
@@ -184,7 +173,6 @@
     <string name="timers">टाइमर</string>
     <string name="timer_done">%1$s पूरा हुआ!</string>
     <string name="timer_finished">हो गया!</string>
-    <string name="timer_running">%1$s: %2$s बाकी</string>
     <string name="timer_label_step">स्टेप %1$d</string>
     <string name="cancel_timer">टाइमर बंद करें</string>
     <string name="add_minute">+1 मिनट</string>
@@ -196,9 +184,6 @@
     <string name="tts_unavailable">इस फ़ोन पर पढ़कर सुनाने की सुविधा नहीं है।</string>
     <string name="notif_channel_timers">कुकिंग टाइमर</string>
     <string name="notif_channel_timers_desc">कुकिंग टाइमर पूरा होने पर अलर्ट</string>
-    <string name="notif_channel_updates">रेसिपी अपडेट</string>
-    <string name="notif_channel_updates_desc">नए खान-पान और रेसिपी पैक</string>
-    <string name="notif_permission_why">नोटिफ़िकेशन की अनुमति दें, ताकि ऐप बैकग्राउंड में हो तब भी टाइमर आपको बता सके।</string>
 
     <!-- Pantry -->
     <string name="pantry_title">जो है, उसी से बनाएं</string>
@@ -207,7 +192,6 @@
     <string name="pantry_you_have">आपके पास %1$d सामग्री हैं</string>
     <string name="pantry_assume_staples">रोज़ की चीज़ें मान लें (नमक, तेल, पानी, आम मसाले)</string>
     <string name="pantry_cook_now">अभी बनाएं</string>
-    <string name="pantry_missing_n">%1$d कम</string>
     <string name="pantry_missing_list">कम है: %1$s</string>
     <string name="pantry_swap_list">बदल सकते हैं: %1$s</string>
     <string name="pantry_empty">कुछ सामग्री जोड़ें, फिर देखें क्या बन सकता है।</string>
@@ -230,7 +214,6 @@
     <string name="plan_empty_slot">डिश जोड़ें</string>
     <string name="plan_pick_day">कौन सा दिन?</string>
     <string name="plan_pick_slot">किस वक़्त का खाना?</string>
-    <string name="plan_added">%1$s में जोड़ा गया</string>
     <string name="plan_week_to_grocery">इस हफ़्ते की सामान की लिस्ट बनाएं</string>
     <string name="plan_skip_pantry">जो पेंट्री में है, उसे छोड़ दें</string>
     <string name="this_week">इस हफ़्ते</string>
@@ -242,7 +225,6 @@
     <string name="grocery_clear_checked">टिक की हुई चीज़ें हटाएं</string>
     <string name="grocery_archive">ख़रीदारी पूरी (लिस्ट आर्काइव करें)</string>
     <string name="grocery_archived">पुरानी लिस्टें</string>
-    <string name="grocery_share_title">सामान की लिस्ट</string>
     <string name="grocery_list_title">ख़रीदारी %1$s</string>
     <string name="aisle_produce">फल &amp; सब्ज़ी</string>
     <string name="aisle_herbs">हरी पत्तियां</string>
@@ -273,7 +255,6 @@
     <string name="badges">बैज</string>
     <string name="badge_earned">मिल गया</string>
     <string name="badge_progress">%1$d / %2$d</string>
-    <string name="map_hint">किसी देश पर टैप करके उसका खाना देखें</string>
     <string name="country_no_recipes">यहां की कोई रेसिपी अभी नहीं है। अपडेट में आ सकती हैं!</string>
     <string name="stamp_collected">स्टाम्प मिल गया</string>
     <string name="stamp_missing">यह स्टाम्प पाने के लिए कोई डिश बनाएं</string>
@@ -288,7 +269,6 @@
     <string name="quiz_finished">क्विज़ पूरा!</string>
     <string name="quiz_play_again">फिर से खेलें</string>
     <string name="quiz_lifetime">अब तक %1$d सही जवाब</string>
-    <string name="region_progress">%2$d में से %1$d देश</string>
 
     <!-- Me -->
     <string name="me_title">मेरी रसोई</string>
@@ -355,13 +335,11 @@
     <string name="updates_up_to_date">आपके पास सबसे नई रेसिपी हैं।</string>
     <string name="updates_installed">%1$s इंस्टॉल हुआ (वर्ज़न %2$d)</string>
     <string name="updates_failed">अपडेट सर्वर से कनेक्ट नहीं हो सका। आपकी रेसिपी ऑफ़लाइन चलती रहेंगी।</string>
-    <string name="updates_whats_new">नया क्या है</string>
     <string name="updates_packs">इंस्टॉल किया कंटेंट</string>
     <string name="updates_last_check">पिछली बार देखा: %1$s</string>
     <string name="updates_never">कभी नहीं</string>
     <string name="updates_explain">Recipe Atlas पूरी तरह ऑफ़लाइन चलता है। इंटरनेट होने पर यह एक पब्लिक कंटेंट सर्वर से नए खान-पान, सीज़न के कलेक्शन और सुधार डाउनलोड कर सकता है। कोई निजी जानकारी नहीं भेजी जाती।</string>
     <string name="pack_version">वर्ज़न %1$d</string>
-    <string name="new_content_banner">नई रेसिपी आ गईं: %1$s</string>
 
     <!-- About -->
     <string name="about_body">Recipe Atlas मुफ़्त है: न विज्ञापन, न अकाउंट, न ट्रैकिंग। आपका डेटा इसी फ़ोन पर रहता है। इंटरनेट सिर्फ़ नए रेसिपी पैक देखने के लिए इस्तेमाल होता है, और वह भी आपकी मर्ज़ी से।\n\nपोषण, खर्च और डाइट लेबल सिर्फ़ अंदाज़े हैं, मेडिकल या डाइट सलाह नहीं।\n\nदुनिया का नक्शा: Natural Earth (पब्लिक डोमेन)। रेसिपी और टेक्स्ट: Recipe Atlas के लिए लिखा गया मूल कंटेंट।</string>
