@@ -239,11 +239,14 @@
   "description": "Roasts, cakes and festive bakes.",
   "recipes": [
    "chocolate-chip-cookies",
+   "alfajores-de-maicena",
    "vanillekipferl",
    "speculoos",
+   "brigadeiro",
    "mince-pies",
    "chicken-andouille-gumbo",
    "butter-tarts",
+   "bunuelos-colombianos",
    "flan-cubano",
    "beef-tibs",
    "kare-kare",
@@ -268,16 +271,13 @@
    "polvorones",
    "kutia",
    "cranberry-sauce",
+   "farofa",
    "sticky-toffee-pudding",
    "nanaimo-bars",
    "lechon-asado",
    "doro-wat",
    "leche-flan",
-   "gratin-dauphinois",
-   "rinderrouladen",
-   "chicken-cafreal",
-   "melomakarona",
-   "struffoli"
+   "gratin-dauphinois"
   ],
   "window": {
    "from": "12-01",
@@ -448,17 +448,20 @@
    "afghan-shorwa",
    "baked-mac-and-cheese",
    "ariselu",
+   "locro",
    "apfelstrudel",
    "baqarkhani",
    "beef-kala-bhuna",
    "carbonade-flamande",
    "kosha-mangsho",
    "champaran-mutton",
+   "feijoada",
    "apple-crumble",
    "chicken-andouille-gumbo",
    "poutine",
    "ginger-milk-curd",
    "chicken-chettinad",
+   "ajiaco-santafereno",
    "bitterballen",
    "mahshi-kromb",
    "thereed",
@@ -481,10 +484,7 @@
    "musakhan",
    "haak",
    "baechu-kimchi",
-   "adas-bi-hamod",
-   "bharli-vangi",
-   "curry-laksa",
-   "churros"
+   "adas-bi-hamod"
   ],
   "window": {
    "from": "12-01",
@@ -499,9 +499,11 @@
    "borani-banjan",
    "classic-cheeseburger",
    "avakaya",
+   "asado-de-tira",
    "panta-ilish",
    "aloo-posto",
    "sattu-sharbat",
+   "moqueca-baiana",
    "fish-and-chips",
    "shan-tofu-salad",
    "jambalaya",
@@ -533,9 +535,7 @@
    "di-san-xian",
    "dahi-bara-aloo-dum",
    "chana-chaat",
-   "kebab-koobideh",
-   "causa-limena",
-   "mizeria"
+   "kebab-koobideh"
   ],
   "window": {
    "from": "04-01",
@@ -600,15 +600,18 @@
   "recipes": [
    "buttermilk-pancakes",
    "mamidikaya-pulihora",
+   "chimichurri",
    "aloo-bhorta",
    "begun-bhaja",
    "sattu-sharbat",
+   "couve-a-mineira",
    "mushy-peas",
    "shan-khao-swe",
    "maque-choux",
    "beef-lok-lak",
    "bannock",
    "beef-chow-fun",
+   "arepas-de-queso",
    "cuban-sandwich",
    "balaleet",
    "beef-tibs",
@@ -634,10 +637,7 @@
    "kakdichi-koshimbir",
    "char-kway-teow",
    "chilaquiles-rojos",
-   "moroccan-carrot-salad",
-   "chatamari",
-   "lohikeitto",
-   "aloo-pitika"
+   "moroccan-carrot-salad"
   ]
  },
  {
@@ -650,11 +650,13 @@
    "aloo-bhorta",
    "aloo-posto",
    "sattu-sharbat",
+   "couve-a-mineira",
    "apple-crumble",
    "red-beans-and-rice",
    "bannock",
    "gai-lan-garlic",
    "vendakkai-mandi",
+   "patacones",
    "moros-y-cristianos",
    "boerenkool-stamppot",
    "ful-medames",
@@ -682,9 +684,7 @@
    "kimchi-bokkeumbap",
    "adas-bi-hamod",
    "kanda-poha",
-   "kangkung-belacan",
-   "arroz-rojo",
-   "bessara"
+   "kangkung-belacan"
   ]
  },
  {
@@ -694,16 +694,19 @@
   "recipes": [
    "bolani",
    "punugulu",
+   "choripan",
    "chotpoti",
    "gaufres-de-liege",
    "jhalmuri",
    "litti-chokha",
+   "acaraje",
    "fish-and-chips",
    "mohinga",
    "beignets",
    "bai-sach-chrouk",
    "poutine",
    "beef-chow-fun",
+   "empanadas-colombianas",
    "poffertjes",
    "hawawshi",
    "turon",
@@ -728,10 +731,7 @@
    "seekh-kebab",
    "chatamari",
    "akara",
-   "sikkimese-veg-momo",
-   "cong-you-bing",
-   "dahi-bara-aloo-dum",
-   "bun-kebab"
+   "sikkimese-veg-momo"
   ]
  },
  {
@@ -741,16 +741,19 @@
   "recipes": [
    "afghan-shorwa",
    "beef-chili",
+   "locro",
    "tafelspitz",
    "lucknowi-mutton-biryani",
    "bhuna-khichuri",
    "carbonade-flamande",
    "bhoger-khichuri",
    "champaran-mutton",
+   "feijoada",
    "cullen-skink",
    "kyet-thar-hin",
    "chicken-andouille-gumbo",
    "quebec-split-pea-soup",
+   "ajiaco-santafereno",
    "moros-y-cristianos",
    "boerenkool-stamppot",
    "chicken-machboos",
@@ -775,10 +778,7 @@
    "doenjang-jjigae",
    "adas-bi-hamod",
    "varan-bhaat",
-   "pozole-rojo",
-   "bessara",
-   "jollof-rice",
-   "artsoppa-med-pannkakor"
+   "pozole-rojo"
   ]
  },
  {
@@ -842,6 +842,7 @@
    "bai-sach-chrouk",
    "sliced-fish-congee",
    "vellai-paniyaram",
+   "arepas-de-queso",
    "ful-medames",
    "balaleet",
    "arroz-caldo",
@@ -871,8 +872,7 @@
    "blini",
    "dal-pakwan",
    "chai-tow-kway",
-   "biscuits-and-sausage-gravy",
-   "hoppers"
+   "biscuits-and-sausage-gravy"
   ]
  },
  {
@@ -883,10 +883,12 @@
    "afghan-shorwa",
    "new-england-clam-chowder",
    "ulava-charu",
+   "locro",
    "mohinga",
    "kuy-teav",
    "quebec-split-pea-soup",
    "wonton-noodle-soup",
+   "ajiaco-santafereno",
    "sinigang-na-baboy",
    "gujarati-kadhi",
    "gulyas",
@@ -917,9 +919,7 @@
    "tom-kha-gai",
    "canh-chua-ca",
    "miyeok-guk",
-   "tom-yum-goong",
-   "pho-bo",
-   "sundubu-jjigae"
+   "tom-yum-goong"
   ]
  },
  {
@@ -928,6 +928,7 @@
   "description": "Salads, drinks and dishes with no stove.",
   "recipes": [
    "avakaya",
+   "chimichurri",
    "nimish",
    "jhalmuri",
    "sattu-sharbat",
@@ -965,8 +966,7 @@
    "zhug",
    "tapenade",
    "tzatziki",
-   "masala-chaas",
-   "pani-puri"
+   "masala-chaas"
   ]
  },
  {
@@ -976,10 +976,13 @@
   "recipes": [
    "firni-afghan",
    "baked-mac-and-cheese",
+   "alfajores-de-maicena",
    "griessnockerlsuppe",
    "gaufres-de-liege",
+   "brigadeiro",
    "apple-crumble",
    "sweet-and-sour-pork-cantonese",
+   "arepas-de-queso",
    "poffertjes",
    "balaleet",
    "kik-alicha",
@@ -1010,10 +1013,7 @@
    "chicha-morada",
    "kotlet-schabowy",
    "boondi-raita",
-   "blini",
-   "aloo-tuk",
-   "kaya-toast",
-   "vetkoek"
+   "blini"
   ]
  },
  {
@@ -1024,16 +1024,19 @@
    "ashak",
    "buffalo-wings",
    "punugulu",
+   "alfajores-de-maicena",
    "sachertorte",
    "dahi-ke-kebab",
    "dhakai-kacchi-biryani",
    "chingri-malai-curry",
+   "brigadeiro",
    "mince-pies",
    "laphet-thoke",
    "beignets",
    "nanaimo-bars",
    "char-siu",
    "kola-urundai",
+   "bandeja-paisa",
    "lechon-asado",
    "bitterballen",
    "luqaimat",
@@ -1057,10 +1060,7 @@
    "nyama-choma",
    "kerala-beef-fry",
    "bibimbap",
-   "falafel-lebanese",
-   "chakli",
-   "birria-de-res",
-   "chicken-pastilla"
+   "falafel-lebanese"
   ]
  },
  {
@@ -1071,12 +1071,14 @@
    "borani-banjan",
    "beef-chili",
    "avakaya",
+   "chimichurri",
    "vanillekipferl",
    "shami-kebab",
    "beef-kala-bhuna",
    "carbonade-flamande",
    "mishti-doi",
    "thekua",
+   "brigadeiro",
    "mince-pies",
    "sanwin-makin",
    "chicken-andouille-gumbo",
@@ -1105,9 +1107,7 @@
    "nikujaga",
    "chok-wangun",
    "inji-puli",
-   "baechu-kimchi",
-   "hummus-bi-tahini",
-   "basundi"
+   "baechu-kimchi"
   ]
  }
 ]

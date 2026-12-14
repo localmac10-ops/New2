@@ -1,0 +1,938 @@
+{
+ "cuisine": "argentine",
+ "recipes": [
+  {
+   "id": "asado-de-tira",
+   "title": "Asado de Tira",
+   "country": "AR",
+   "cuisine": "argentine",
+   "course": "main",
+   "description": "Cross-cut beef short ribs grilled slowly over embers with nothing but salt, served with chimichurri.",
+   "story": "The asado, a long Sunday barbecue around the parrilla, is Argentina's central social ritual, rooted in the beef-and-fire cooking of the gauchos of the pampas.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "grill",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_short_ribs",
+     "qty": 2,
+     "unit": "kg",
+     "note": "cross-cut strips (flanken), 2–3 cm thick"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "coarse"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml",
+     "note": "warm, for salmuera"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed",
+     "optional": true
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Light a wood or charcoal fire and let it burn down to glowing embers; you should be able to hold your hand above the grill for 8–10 seconds (medium heat)."
+    },
+    {
+     "text": "Dissolve 1 tbsp of the coarse salt in the warm water with the garlic, oregano and chili flakes to make a salmuera (brine). Pour into a bottle with holes in the cap."
+    },
+    {
+     "text": "Sprinkle the ribs lightly with the remaining coarse salt and lay them bone side down on the grill."
+    },
+    {
+     "text": "Cook slowly 30–35 minutes without moving them, sprinkling with salmuera occasionally, until the bones are well browned and fat starts to drip.",
+     "timerSec": 1950
+    },
+    {
+     "text": "Turn once and grill the meat side 15–20 minutes more until browned and crisp at the edges.",
+     "timerSec": 1050
+    },
+    {
+     "text": "Cut between the bones or serve the strips whole with chimichurri, salad and lemon wedges."
+    }
+   ],
+   "tips": [
+    "Patience is key: Argentine grilling uses moderate embers and a long, slow cook.",
+    "Rake fresh embers under the grill from a side fire to keep the heat steady."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#7A3E1E",
+     "#B5662B",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "chimichurri",
+   "title": "Chimichurri",
+   "country": "AR",
+   "cuisine": "argentine",
+   "course": "condiment",
+   "description": "A sharp, garlicky sauce of parsley, oregano, chile flakes, vinegar and oil for grilled meats.",
+   "story": "Chimichurri is the essential sauce of the Argentine parrilla, spooned over beef, sausages and bread; its name's origin is debated.",
+   "servings": 8,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "no-cook",
+    "quick",
+    "make-ahead",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 30,
+     "unit": "ml",
+     "note": "hot"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dissolve the salt in the hot water in a jar."
+    },
+    {
+     "text": "Add the garlic, oregano, chili flakes and paprika and let them soften 5 minutes in the warm brine."
+    },
+    {
+     "text": "Stir in the vinegar, then the parsley and pepper."
+    },
+    {
+     "text": "Pour in the oil and stir; it should be loose and spoonable, not a purée."
+    },
+    {
+     "text": "Rest at least 30 minutes before serving so the flavours blend.",
+     "timerSec": 1800
+    }
+   ],
+   "tips": [
+    "Chop by hand; blending makes it bitter and pasty.",
+    "It keeps a week in the fridge; bring to room temperature before serving."
+   ],
+   "art": {
+    "vessel": "jar",
+    "colors": [
+     "#3E6B2A",
+     "#6E9E3A",
+     "#C2452D"
+    ]
+   }
+  },
+  {
+   "id": "empanadas-argentinas",
+   "title": "Argentine Beef Empanadas",
+   "country": "AR",
+   "cuisine": "argentine",
+   "course": "snack",
+   "description": "Hand-pleated baked pastries filled with juicy knife-cut beef, onion, egg and olives.",
+   "story": "Each Argentine province has its own empanada style; the juicy beef empanadas of Salta and Tucumán are among the most celebrated, and they are a staple of family gatherings.",
+   "servings": 12,
+   "prepMin": 60,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "baked",
+    "party",
+    "street-food",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "lard",
+     "qty": 0.33,
+     "unit": "cup",
+     "note": "melted, or butter",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Dough"
+    },
+    {
+     "id": "beef_steak",
+     "qty": 600,
+     "unit": "g",
+     "note": "rump, finely diced by hand",
+     "group": "Filling"
+    },
+    {
+     "id": "lard",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "or oil",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small dice, boiled",
+     "optional": true,
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "hard-boiled, chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "olives",
+     "qty": 12,
+     "unit": "piece",
+     "note": "green, chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten",
+     "group": "Glaze"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour and salt, add the melted lard and warm water and knead 5 minutes to a smooth, soft dough. Cover and rest 30 minutes."
+    },
+    {
+     "text": "Heat the lard in a pan over medium heat and cook the onion and pepper 8 minutes until soft.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the beef and cook 3–4 minutes, just until it loses its pink colour. Stir in the paprika, cumin, chili flakes and salt.",
+     "timerSec": 210
+    },
+    {
+     "text": "Off the heat, add the spring onion and potato. Spread on a tray and chill until cold and set, at least 1 hour; this keeps the filling juicy."
+    },
+    {
+     "text": "Heat the oven to 220°C. Roll the dough thin and cut 12 cm circles."
+    },
+    {
+     "text": "Place a spoonful of filling on each, add some egg and olive, fold into a half-moon and seal with the twisted rope pleat called a repulgue."
+    },
+    {
+     "text": "Brush with egg and bake 15–18 minutes until golden.",
+     "timerSec": 1020
+    },
+    {
+     "text": "Rest 5 minutes and eat hot, ideally with your hands."
+    }
+   ],
+   "tips": [
+    "Knife-cut beef gives the authentic juicy texture; mince works but is drier.",
+    "For a crimp-free seal, press the edges with a fork."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#D9A55B",
+     "#8B4A2B",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "milanesa-a-la-napolitana",
+   "title": "Milanesa a la Napolitana",
+   "country": "AR",
+   "cuisine": "argentine",
+   "course": "main",
+   "description": "A crisp breaded beef cutlet topped with tomato sauce, ham and melted mozzarella.",
+   "story": "Milanesas came to Argentina with Italian immigrants and are an everyday favourite; the napolitana topping is credited to a Buenos Aires restaurant called Nápoli.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "kid-friendly",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "qty": 4,
+     "unit": "piece",
+     "note": "thin round or rump, pounded to 5 mm"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 300,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "tomato_puree",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Topping"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Topping"
+    },
+    {
+     "id": "ham",
+     "qty": 4,
+     "unit": "slice",
+     "group": "Topping"
+    },
+    {
+     "id": "mozzarella",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "grated or sliced",
+     "group": "Topping"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "optional": true,
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the eggs with garlic, parsley and salt. Dip each cutlet in the egg, then press firmly into the breadcrumbs on both sides."
+    },
+    {
+     "text": "Rest the breaded cutlets 10 minutes so the coating adheres.",
+     "timerSec": 600
+    },
+    {
+     "text": "Simmer the tomato purée with the oregano and a pinch of salt 8 minutes until thick.",
+     "timerSec": 480
+    },
+    {
+     "text": "Heat 1 cm oil in a wide pan to 175°C and fry the milanesas 2–3 minutes per side until golden. Drain on a rack.",
+     "timerSec": 300
+    },
+    {
+     "text": "Heat the oven grill. Lay the milanesas on a tray, spread with tomato sauce, then add ham, tomato slices and cheese."
+    },
+    {
+     "text": "Grill 4–5 minutes until the cheese is melted and bubbling.",
+     "timerSec": 270
+    },
+    {
+     "text": "Serve with fries or mashed potatoes and a wedge of lemon."
+    }
+   ],
+   "tips": [
+    "Pound the meat evenly so it cooks quickly and stays tender.",
+    "Chicken breast makes an equally popular milanesa."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A55B",
+     "#C2452D",
+     "#F3EEDC"
+    ]
+   }
+  },
+  {
+   "id": "locro",
+   "title": "Locro",
+   "country": "AR",
+   "cuisine": "argentine",
+   "course": "soup",
+   "description": "A thick, warming stew of white hominy, beans, squash, pork and chorizo, with a red paprika oil.",
+   "story": "Locro is a pre-Hispanic Andean stew that became Argentina's patriotic dish, cooked in huge pots for the national holidays of 25 May and 9 July.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 210,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "festive",
+    "make-ahead",
+    "soup"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "hominy",
+     "qty": 4,
+     "unit": "cup",
+     "note": "white corn, cooked"
+    },
+    {
+     "id": "white_beans",
+     "qty": 1,
+     "unit": "cup",
+     "note": "dried, soaked overnight"
+    },
+    {
+     "id": "beef",
+     "qty": 500,
+     "unit": "g",
+     "note": "stewing cut, cubed"
+    },
+    {
+     "id": "pork_belly",
+     "qty": 300,
+     "unit": "g",
+     "note": "cubed"
+    },
+    {
+     "id": "chorizo",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "bacon",
+     "qty": 150,
+     "unit": "g",
+     "note": "diced"
+    },
+    {
+     "id": "butternut_squash",
+     "qty": 800,
+     "unit": "g",
+     "note": "peeled, cubed"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "l"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 80,
+     "unit": "ml",
+     "group": "Quiquirimichi (red oil)"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Quiquirimichi (red oil)"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Quiquirimichi (red oil)"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Quiquirimichi (red oil)"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the beans in the water for 45 minutes.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Brown the bacon, pork belly and beef in a large pot over medium-high heat 10 minutes. Add the onion and cook 5 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the beans with their water, the hominy, bay leaves, cumin, paprika and half the squash."
+    },
+    {
+     "text": "Simmer gently, partly covered, about 2 hours, stirring often so it doesn't catch, until the squash dissolves into the broth.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Add the chorizo and remaining squash and cook 40 minutes more until thick and creamy. Season with salt.",
+     "timerSec": 2400
+    },
+    {
+     "text": "For the quiquirimichi, warm the oil gently, take off the heat and stir in paprika, chili flakes and spring onion.",
+     "timerSec": 60
+    },
+    {
+     "text": "Serve the locro in deep bowls with a spoonful of red oil on top."
+    }
+   ],
+   "tips": [
+    "Stir often; locro thickens a lot and can stick to the pot.",
+    "Like most stews, it is better the next day."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#E8B24A",
+     "#C2452D",
+     "#F3EEDC"
+    ]
+   }
+  },
+  {
+   "id": "alfajores-de-maicena",
+   "title": "Alfajores de Maicena",
+   "country": "AR",
+   "cuisine": "argentine",
+   "course": "dessert",
+   "description": "Melt-in-the-mouth cornstarch cookies sandwiched with dulce de leche and rolled in coconut.",
+   "story": "Alfajores came to South America from Spain, which inherited them from Moorish Andalusia; the soft cornstarch version filled with dulce de leche is an Argentine classic.",
+   "servings": 15,
+   "prepMin": 30,
+   "cookMin": 12,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "party",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "cornstarch",
+     "qty": 1.25,
+     "unit": "cup"
+    },
+    {
+     "id": "maida",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 7,
+     "unit": "tbsp",
+     "note": "softened"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only"
+    },
+    {
+     "id": "dulce_de_leche",
+     "qty": 1,
+     "unit": "cup",
+     "note": "thick"
+    },
+    {
+     "id": "desiccated_coconut",
+     "qty": 0.5,
+     "unit": "cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Sift the cornstarch, flour, baking powder and baking soda together."
+    },
+    {
+     "text": "Beat the butter and sugar 2 minutes until creamy, then beat in the yolks, vanilla and zest.",
+     "timerSec": 120
+    },
+    {
+     "text": "Add the dry ingredients and mix gently just until a soft dough forms. Wrap and chill 30 minutes."
+    },
+    {
+     "text": "Heat the oven to 170°C. Roll the dough 5 mm thick on a floured surface and cut 5 cm rounds."
+    },
+    {
+     "text": "Bake 10–12 minutes until set but still pale; they should not brown.",
+     "timerSec": 660
+    },
+    {
+     "text": "Cool completely on the tray; they are fragile when warm."
+    },
+    {
+     "text": "Spread dulce de leche on half the cookies, top with the others and roll the edges in coconut."
+    }
+   ],
+   "tips": [
+    "Handle the cookies gently; their crumbly texture is the point.",
+    "They taste even better the next day, when the filling softens the cookies."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F6EBD2",
+     "#A0632A",
+     "#FFFFFF"
+    ]
+   }
+  },
+  {
+   "id": "choripan",
+   "title": "Choripán",
+   "country": "AR",
+   "cuisine": "argentine",
+   "course": "snack",
+   "description": "Grilled chorizo split and tucked into crusty bread with chimichurri.",
+   "story": "Choripán is the classic starter of the Argentine asado and a favourite at football matches and roadside stalls.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "grill",
+    "street-food",
+    "quick"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chorizo",
+     "qty": 4,
+     "unit": "piece",
+     "note": "fresh Argentine-style pork sausages"
+    },
+    {
+     "id": "baguette",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crusty rolls"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "finely chopped, for quick chimichurri"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced, for salsa criolla",
+     "optional": true
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "diced",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the parsley, oregano, garlic, chili flakes, vinegar, oil and salt together for a quick chimichurri and let it stand."
+    },
+    {
+     "text": "Heat a grill or griddle to medium; sausages cook best over moderate heat so they don't burst."
+    },
+    {
+     "text": "Grill the chorizos 15–20 minutes, turning every few minutes, until browned all over and cooked through.",
+     "timerSec": 1050
+    },
+    {
+     "text": "Split them lengthwise almost all the way (mariposa style) and grill cut side down 1 minute."
+    },
+    {
+     "text": "Toast the halved rolls on the grill for 1 minute."
+    },
+    {
+     "text": "Put a chorizo in each roll, spoon over chimichurri and the tomato and onion salsa, and serve hot."
+    }
+   ],
+   "tips": [
+    "Don't prick the sausages; they lose their juices.",
+    "Use a full batch of chimichurri from the separate recipe if you have it."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#8B2E1A",
+     "#D9A55B",
+     "#3E6B2A"
+    ]
+   }
+  }
+ ]
+}
