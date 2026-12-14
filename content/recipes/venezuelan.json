@@ -1,0 +1,797 @@
+{
+ "cuisine": "venezuelan",
+ "recipes": [
+  {
+   "id": "arepa-reina-pepiada",
+   "title": "Arepa Reina Pepiada",
+   "country": "VE",
+   "cuisine": "venezuelan",
+   "course": "main",
+   "description": "Crisp griddled corn arepas split and stuffed with a creamy chicken and avocado salad.",
+   "story": "The reina pepiada filling is said to have been named in the 1950s in honour of a Venezuelan Miss World; the arepa itself is the country's daily bread.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "lunchbox",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "masarepa",
+     "qty": 2,
+     "unit": "cup",
+     "note": "white pre-cooked corn flour",
+     "group": "Arepas"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Arepas"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Arepas"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Arepas"
+    },
+    {
+     "id": "chicken_breast",
+     "qty": 2,
+     "unit": "piece",
+     "note": "poached and finely shredded",
+     "group": "Filling"
+    },
+    {
+     "id": "avocado",
+     "qty": 2,
+     "unit": "piece",
+     "note": "ripe",
+     "group": "Filling"
+    },
+    {
+     "id": "mayonnaise",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Filling"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Filling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mash the avocados with the mayonnaise, lime juice, onion, garlic and cilantro, then fold in the chicken and season. Chill."
+    },
+    {
+     "text": "Stir the salt into the warm water, then add the masarepa gradually, mixing with your hand to a soft dough. Rest 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Divide into 8 balls and flatten into discs 1.5 cm thick, smoothing any cracks at the edges with wet fingers."
+    },
+    {
+     "text": "Cook on a lightly oiled griddle over medium heat 6–7 minutes per side until a firm crust forms with golden spots.",
+     "timerSec": 780
+    },
+    {
+     "text": "For extra crispness, finish in a 200°C oven for 10 minutes; they are done when they sound hollow when tapped.",
+     "timerSec": 600
+    },
+    {
+     "text": "Split each hot arepa almost through with a knife and stuff generously with the reina pepiada."
+    }
+   ],
+   "tips": [
+    "The dough should feel like soft play-dough; add water if the edges crack.",
+    "Arepas are also delicious simply buttered and filled with grated cheese."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F6E3A1",
+     "#7DAA4A",
+     "#E8D6A0"
+    ]
+   }
+  },
+  {
+   "id": "pabellon-criollo",
+   "title": "Pabellón Criollo",
+   "country": "VE",
+   "cuisine": "venezuelan",
+   "course": "main",
+   "description": "Venezuela's national plate: shredded braised beef, black beans, white rice and sweet fried plantains.",
+   "story": "Pabellón criollo is considered Venezuela's national dish; the colourful arrangement is often compared to the country's diverse heritage.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 180,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "high-protein",
+    "rice"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "qty": 1,
+     "unit": "kg",
+     "note": "flank",
+     "group": "Carne mechada"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l",
+     "group": "Carne mechada"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Carne mechada"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Carne mechada"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Carne mechada"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Carne mechada"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Carne mechada"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Carne mechada"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Carne mechada"
+    },
+    {
+     "id": "worcestershire_sauce",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Carne mechada"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Carne mechada"
+    },
+    {
+     "id": "black_beans",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "dried, soaked overnight",
+     "group": "Black beans"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Black beans"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Black beans"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Black beans"
+    },
+    {
+     "id": "jaggery",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "or panela",
+     "group": "Black beans"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Black beans"
+    },
+    {
+     "id": "rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cooked",
+     "group": "To serve"
+    },
+    {
+     "id": "plantain",
+     "qty": 3,
+     "unit": "piece",
+     "note": "very ripe, sliced on the diagonal",
+     "group": "To serve"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 80,
+     "unit": "ml",
+     "note": "for frying",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the beef with the bay leaf in the water 1½–2 hours until tender. Cool and shred finely; keep 360 ml of the broth.",
+     "timerSec": 6300
+    },
+    {
+     "text": "Cook the beans in plenty of water 1½ hours until soft. Fry the onion, garlic and cumin in a little oil, add to the beans with the panela and salt and simmer 20 minutes until thick and creamy.",
+     "timerSec": 6600
+    },
+    {
+     "text": "For the beef, fry the onion, pepper and garlic in oil 6 minutes, add tomatoes and cumin and cook 5 minutes.",
+     "timerSec": 660
+    },
+    {
+     "text": "Add the shredded beef, Worcestershire, salt and reserved broth and simmer 15 minutes until juicy but not soupy.",
+     "timerSec": 900
+    },
+    {
+     "text": "Fry the plantain slices in hot oil 2–3 minutes per side until caramelised and dark golden. Drain.",
+     "timerSec": 300
+    },
+    {
+     "text": "Arrange rice, beef, beans and plantains side by side on each plate."
+    }
+   ],
+   "tips": [
+    "The plantains should be almost black-skinned for the sweetest tajadas.",
+    "Add a fried egg on top to make it 'a caballo'."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#8B4A2B",
+     "#2B2B2B",
+     "#E8B24A"
+    ]
+   }
+  },
+  {
+   "id": "cachapas",
+   "title": "Cachapas",
+   "country": "VE",
+   "cuisine": "venezuelan",
+   "course": "breakfast",
+   "description": "Sweet fresh-corn pancakes cooked on a griddle and folded over soft melting cheese.",
+   "story": "Cachapas are a beloved Venezuelan street and roadside food, made from fresh young corn and traditionally served with queso de mano, a soft hand-stretched cheese.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "breakfast",
+    "quick",
+    "street-food",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "sweet_corn",
+     "qty": 4,
+     "unit": "cup",
+     "note": "fresh kernels"
+    },
+    {
+     "id": "masarepa",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "or flour, as needed"
+    },
+    {
+     "id": "milk",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "for the pan and to serve"
+    },
+    {
+     "id": "mozzarella",
+     "qty": 250,
+     "unit": "g",
+     "note": "fresh, sliced, in place of queso de mano"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the corn kernels with the milk, sugar and salt to a thick, slightly coarse batter."
+    },
+    {
+     "text": "Stir in the masarepa a tablespoon at a time until the batter is like thick pancake batter."
+    },
+    {
+     "text": "Heat a griddle or non-stick pan over medium heat and brush with butter."
+    },
+    {
+     "text": "Pour ½ cup batter per cachapa, spreading to 15 cm. Cook 3–4 minutes until the edges are set and the underside is golden.",
+     "timerSec": 210
+    },
+    {
+     "text": "Flip carefully and cook 2–3 minutes more.",
+     "timerSec": 150
+    },
+    {
+     "text": "Slide onto a plate, brush with butter, lay cheese slices over half and fold over. Serve hot."
+    }
+   ],
+   "tips": [
+    "Young, milky corn gives the best flavour; add more sugar if using mature corn.",
+    "Fried pork (chicharrón) is a classic accompaniment."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2C94C",
+     "#E3A84A",
+     "#F6EBD2"
+    ]
+   }
+  },
+  {
+   "id": "tequenos",
+   "title": "Tequeños",
+   "country": "VE",
+   "cuisine": "venezuelan",
+   "course": "snack",
+   "description": "Crisp fried sticks of thin dough wrapped around firm, salty white cheese.",
+   "story": "Tequeños are said to come from the town of Los Teques and are a must at every Venezuelan party, from birthdays to weddings.",
+   "servings": 24,
+   "prepMin": 40,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "party",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "cold, cubed"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 80,
+     "unit": "ml",
+     "note": "cold, as needed"
+    },
+    {
+     "id": "halloumi",
+     "qty": 400,
+     "unit": "g",
+     "note": "or firm queso blanco, in 1 × 1 × 7 cm sticks"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, sugar and salt, rub in the butter, then add the egg and enough water to make a firm, smooth dough."
+    },
+    {
+     "text": "Knead 5 minutes, wrap and rest 20 minutes.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Roll the dough very thin (about 2 mm) and cut into 1.5 cm-wide strips."
+    },
+    {
+     "text": "Wrap each cheese stick in a spiral, overlapping the strip slightly and covering the ends completely so no cheese leaks."
+    },
+    {
+     "text": "Heat the oil to 175°C and fry in batches 2–3 minutes, turning, until golden and crisp.",
+     "timerSec": 150
+    },
+    {
+     "text": "Drain on paper towels and serve hot, plain or with a garlic or guava dipping sauce."
+    }
+   ],
+   "tips": [
+    "Any gap in the dough lets the cheese leak and splatter, so seal carefully.",
+    "Freeze shaped tequeños on a tray and fry from frozen."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E3B24A",
+     "#F6EBD2",
+     "#C68B4E"
+    ]
+   }
+  },
+  {
+   "id": "hallacas",
+   "title": "Hallacas",
+   "country": "VE",
+   "cuisine": "venezuelan",
+   "course": "main",
+   "description": "Banana-leaf parcels of annatto-tinted corn dough filled with a rich stew of pork, chicken and beef with olives, raisins and capers.",
+   "story": "Hallacas are the heart of the Venezuelan Christmas: families gather in December to prepare them together in large batches, and they are eaten on Christmas Eve and New Year's Eve.",
+   "servings": 12,
+   "prepMin": 180,
+   "cookMin": 240,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "festive",
+    "party",
+    "make-ahead",
+    "steamed"
+   ],
+   "seasons": [
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "pork",
+     "qty": 500,
+     "unit": "g",
+     "note": "shoulder, small dice",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "chicken_breast",
+     "qty": 2,
+     "unit": "piece",
+     "note": "small dice",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "beef",
+     "qty": 500,
+     "unit": "g",
+     "note": "stewing, small dice",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 6,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "red_wine",
+     "qty": 120,
+     "unit": "ml",
+     "optional": true,
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "jaggery",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "or panela",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "worcestershire_sauce",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "to thicken",
+     "group": "Guiso (stew)"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Dough"
+    },
+    {
+     "id": "annatto_seeds",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dough"
+    },
+    {
+     "id": "masarepa",
+     "qty": 4,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 1,
+     "unit": "l",
+     "note": "warm",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "banana_leaf",
+     "qty": 12,
+     "unit": "piece",
+     "note": "large, cleaned and softened over a flame",
+     "group": "Assembly"
+    },
+    {
+     "id": "olives",
+     "qty": 24,
+     "unit": "piece",
+     "note": "green",
+     "group": "Assembly"
+    },
+    {
+     "id": "raisins",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Assembly"
+    },
+    {
+     "id": "capers",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Assembly"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "roasted, in strips",
+     "group": "Assembly"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced into rings",
+     "group": "Assembly"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the meats in oil in a large pot. Add onion, spring onion, pepper and garlic and cook 8 minutes, then the tomatoes, wine, panela, Worcestershire, mustard, cumin, salt and pepper.",
+     "timerSec": 900
+    },
+    {
+     "text": "Simmer covered 1½ hours until tender, then stir in the flour and cook 5 minutes until thick. Cool and refrigerate overnight.",
+     "timerSec": 5700
+    },
+    {
+     "text": "Warm the oil with the annatto seeds over low heat 5 minutes until deep orange; strain and discard the seeds.",
+     "timerSec": 300
+    },
+    {
+     "text": "Mix the masarepa and salt with the warm stock and two-thirds of the annatto oil, kneading to a soft, smooth dough."
+    },
+    {
+     "text": "Wipe each banana leaf and brush with annatto oil. Place a ball of dough in the centre and press it into a very thin 20 × 15 cm rectangle."
+    },
+    {
+     "text": "Spoon 3 tbsp of cold guiso in the middle and top with 2 olives, a few raisins and capers, a strip of pepper and an onion ring."
+    },
+    {
+     "text": "Fold the leaf so the dough edges meet and enclose the filling, fold in the ends to make a neat rectangular parcel, then wrap in a second leaf piece and tie with string like a gift."
+    },
+    {
+     "text": "Simmer the hallacas in a large pot of salted boiling water for 1 hour, turning halfway.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Drain and rest 10 minutes before unwrapping. Serve with ham bread and chicken salad, as at the Christmas table.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Make the guiso a day ahead: it is easier to handle cold and tastes better.",
+    "Cooked hallacas keep a week in the fridge and freeze for months; reheat in simmering water for 20 minutes."
+   ],
+   "art": {
+    "vessel": "leaf",
+    "colors": [
+     "#E8742B",
+     "#3E7A2A",
+     "#8B4A2B"
+    ]
+   }
+  }
+ ]
+}
