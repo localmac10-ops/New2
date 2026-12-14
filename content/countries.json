@@ -534,5 +534,29 @@
     "lat": -17.7,
     "lon": 178.1,
     "story": "Fijian cooking draws on island traditions and Indian influences. Kokoda, raw fish marinated in citrus and coconut milk, is a signature dish. Root crops like taro and cassava, along with curries and roti, are everyday staples."
+  },
+  {
+    "code": "NO",
+    "name": "Norway",
+    "region": "Europe",
+    "lat": 61.0,
+    "lon": 8.0,
+    "story": "Norwegian home cooking grew from fjords, farms and long winters: salted and dried fish, lamb, root vegetables and dairy. Fårikål, a slow pot of mutton and cabbage, is so loved it is called the national dish."
+  },
+  {
+    "code": "FI",
+    "name": "Finland",
+    "region": "Europe",
+    "lat": 64.0,
+    "lon": 26.0,
+    "story": "Finnish food is simple and seasonal, built on rye, potatoes, berries, mushrooms and lake fish. Karelian rye pies and creamy salmon soup are everyday favourites, and foraging in the forest is a national pastime."
+  },
+  {
+    "code": "DK",
+    "name": "Denmark",
+    "region": "Europe",
+    "lat": 56.0,
+    "lon": 10.0,
+    "story": "Danish cooking is known for open rye sandwiches, pork roasts and rich pastries. At Christmas, families finish dinner with risalamande, a cold rice pudding hiding one whole almond that wins a prize."
   }
 ]

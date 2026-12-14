@@ -1,0 +1,2812 @@
+{
+ "cuisine": "mexican",
+ "recipes": [
+  {
+   "id": "tacos-al-pastor",
+   "title": "Tacos al Pastor",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "main",
+   "description": "Chile-and-achiote marinated pork, seared until crisp-edged, tucked into warm tortillas with pineapple, onion and cilantro.",
+   "story": "Tacos al pastor grew out of the shawarma brought to Mexico by Lebanese immigrants; Mexico City cooks swapped lamb for pork, added dried chiles and pineapple, and kept the vertical spit, called a trompo.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "street-food",
+    "grill",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "guajillo_chili",
+     "qty": 4,
+     "unit": "piece",
+     "note": "stemmed, seeded",
+     "group": "Marinade"
+    },
+    {
+     "id": "ancho_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "stemmed, seeded",
+     "group": "Marinade"
+    },
+    {
+     "id": "annatto_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "ground, or 2 tbsp achiote paste",
+     "group": "Marinade"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Marinade"
+    },
+    {
+     "id": "onion",
+     "qty": 0.25,
+     "unit": "piece",
+     "group": "Marinade"
+    },
+    {
+     "id": "pineapple",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Marinade"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Marinade"
+    },
+    {
+     "id": "orange_juice",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Marinade"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "cloves",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Marinade"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "pork",
+     "qty": 1,
+     "unit": "kg",
+     "note": "shoulder, sliced 5 mm thick",
+     "group": "Tacos"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Tacos"
+    },
+    {
+     "id": "pineapple",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "small cubes",
+     "group": "Tacos"
+    },
+    {
+     "id": "corn_tortillas",
+     "qty": 18,
+     "unit": "piece",
+     "note": "small",
+     "group": "Tacos"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Tacos"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Tacos"
+    },
+    {
+     "id": "lime",
+     "qty": 3,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "Tacos"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the guajillo and ancho chiles in a dry pan over medium heat 20–30 seconds per side until fragrant, then soak in hot water for 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Drain the chiles and blend with all the other marinade ingredients until completely smooth."
+    },
+    {
+     "text": "Coat the pork slices in the marinade, cover and refrigerate at least 4 hours or overnight.",
+     "timerSec": 14400
+    },
+    {
+     "text": "Heat a large cast-iron pan or griddle over high heat with a little oil. Sear the pork in batches 3–4 minutes per side until cooked through and charred at the edges.",
+     "timerSec": 420
+    },
+    {
+     "text": "Chop the cooked pork into small pieces on a board. Sear the pineapple cubes in the same pan for 3 minutes until caramelised."
+    },
+    {
+     "text": "Warm the tortillas on a dry griddle until soft and spotty, stacking them in a cloth."
+    },
+    {
+     "text": "Fill each tortilla with pork and pineapple, top with onion and cilantro, and serve with lime and salsa."
+    }
+   ],
+   "tips": [
+    "Stacking marinated slices on a skewer and roasting upright at 220°C imitates the trompo; slice off the outer crust as it browns.",
+    "Partially freezing the pork for 30 minutes makes thin slicing easier."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C2452D",
+     "#F2C14E",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "cochinita-pibil",
+   "title": "Cochinita Pibil",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "main",
+   "description": "Yucatán-style pork marinated in achiote and citrus, slow-cooked in banana leaves until it falls apart.",
+   "story": "Cochinita pibil comes from the Yucatán Peninsula, where Maya cooks traditionally roasted meat in a pib, an underground pit oven; it is served with pickled red onions.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 240,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "make-ahead",
+    "party",
+    "baked"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "annatto_seeds",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Recado"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Recado"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Recado"
+    },
+    {
+     "id": "allspice",
+     "qty": 4,
+     "unit": "piece",
+     "note": "berries",
+     "group": "Recado"
+    },
+    {
+     "id": "cloves",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Recado"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Recado"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Recado"
+    },
+    {
+     "id": "orange_juice",
+     "qty": 180,
+     "unit": "ml",
+     "group": "Recado"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Recado"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Recado"
+    },
+    {
+     "id": "salt",
+     "qty": 2.5,
+     "unit": "tsp",
+     "group": "Recado"
+    },
+    {
+     "id": "pork",
+     "qty": 2,
+     "unit": "kg",
+     "note": "shoulder, in 5 cm chunks",
+     "group": "Pork"
+    },
+    {
+     "id": "banana_leaf",
+     "qty": 3,
+     "unit": "piece",
+     "note": "large, softened over a flame",
+     "group": "Pork"
+    },
+    {
+     "id": "red_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Pickled onions"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Pickled onions"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Pickled onions"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 1,
+     "unit": "piece",
+     "note": "habanero, thinly sliced",
+     "optional": true,
+     "group": "Pickled onions"
+    },
+    {
+     "id": "corn_tortillas",
+     "qty": 24,
+     "unit": "piece",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grind the annatto seeds, cumin, peppercorns, allspice and cloves to a fine powder in a spice grinder."
+    },
+    {
+     "text": "Blend the spice powder with oregano, garlic, orange juice, lime juice, vinegar and salt to a smooth, brick-red paste."
+    },
+    {
+     "text": "Toss the pork in the paste, cover and refrigerate at least 4 hours or overnight.",
+     "timerSec": 14400
+    },
+    {
+     "text": "For the onions, pour boiling water over the sliced onion, drain after 1 minute, then toss with lime juice, salt and habanero. Refrigerate."
+    },
+    {
+     "text": "Heat the oven to 160°C. Line a baking dish with banana leaves, add the pork and marinade, and fold the leaves over to enclose. Cover tightly with foil."
+    },
+    {
+     "text": "Bake 3½–4 hours until the pork is meltingly tender.",
+     "timerSec": 13500
+    },
+    {
+     "text": "Shred the pork with two forks in its juices. Serve on warm tortillas topped with the pickled onions."
+    }
+   ],
+   "tips": [
+    "Bitter Seville orange juice is traditional; the orange and lime mix approximates it.",
+    "Leftovers make excellent tortas (sandwiches)."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C44A1C",
+     "#E0662F",
+     "#B03A6E"
+    ]
+   }
+  },
+  {
+   "id": "mole-poblano",
+   "title": "Mole Poblano with Chicken",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "main",
+   "description": "Chicken in a dark, silky sauce of dried chiles, nuts, seeds, spices and a little chocolate.",
+   "story": "Mole poblano is the celebrated festive sauce of Puebla, served at weddings, baptisms and holidays; legend credits nuns of a Puebla convent, but its roots blend Indigenous chile sauces with Spanish spices.",
+   "servings": 8,
+   "prepMin": 60,
+   "cookMin": 120,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "festive",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1.5,
+     "unit": "kg",
+     "note": "bone-in pieces",
+     "group": "Chicken"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "group": "Chicken"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Chicken"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Chicken"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l",
+     "group": "Chicken"
+    },
+    {
+     "id": "mulato_chili",
+     "qty": 4,
+     "unit": "piece",
+     "note": "stemmed, seeded",
+     "group": "Mole"
+    },
+    {
+     "id": "ancho_chili",
+     "qty": 4,
+     "unit": "piece",
+     "note": "stemmed, seeded",
+     "group": "Mole"
+    },
+    {
+     "id": "pasilla_chili",
+     "qty": 4,
+     "unit": "piece",
+     "note": "stemmed, seeded",
+     "group": "Mole"
+    },
+    {
+     "id": "chipotle_in_adobo",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Mole"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 90,
+     "unit": "ml",
+     "note": "divided",
+     "group": "Mole"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Mole"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Mole"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Mole"
+    },
+    {
+     "id": "tomatillo",
+     "qty": 2,
+     "unit": "piece",
+     "note": "husked",
+     "group": "Mole"
+    },
+    {
+     "id": "almonds",
+     "qty": 0.25,
+     "unit": "cup",
+     "group": "Mole"
+    },
+    {
+     "id": "peanuts",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Mole"
+    },
+    {
+     "id": "pumpkin_seeds",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Mole"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "plus extra to garnish",
+     "group": "Mole"
+    },
+    {
+     "id": "raisins",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Mole"
+    },
+    {
+     "id": "plantain",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "ripe, sliced",
+     "group": "Mole"
+    },
+    {
+     "id": "corn_tortillas",
+     "qty": 1,
+     "unit": "piece",
+     "note": "stale",
+     "group": "Mole"
+    },
+    {
+     "id": "white_bread",
+     "qty": 1,
+     "unit": "slice",
+     "group": "Mole"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small",
+     "group": "Mole"
+    },
+    {
+     "id": "cloves",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Mole"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Mole"
+    },
+    {
+     "id": "anise_seeds",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Mole"
+    },
+    {
+     "id": "dark_chocolate",
+     "qty": 50,
+     "unit": "g",
+     "group": "Mole"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Mole"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Mole"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the chicken with onion, garlic, salt and water for 35 minutes until cooked. Strain and keep the broth.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Toast the chiles in a dry pan for 15–20 seconds per side until fragrant but not burnt, then soak in hot broth for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Char the tomatoes, tomatillos, onion and garlic in a dry pan 8 minutes until blackened in spots.",
+     "timerSec": 480
+    },
+    {
+     "text": "In 2 tbsp oil, fry in turn the almonds, peanuts, pumpkin seeds, sesame, raisins, plantain, tortilla, bread and whole spices, each just until golden or puffed."
+    },
+    {
+     "text": "Blend the chiles with some soaking broth, then blend the charred vegetables and fried ingredients with more broth until very smooth. Strain everything through a sieve."
+    },
+    {
+     "text": "Heat the remaining oil in a heavy pot over medium-high heat, pour in the purée (it will spatter) and fry, stirring, 10 minutes until it darkens and thickens.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the chocolate, sugar and about 1 litre broth and simmer gently 40 minutes, stirring often, until it coats a spoon and oil glistens on top. Season with salt.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Add the chicken and simmer 10 minutes to heat through.",
+     "timerSec": 600
+    },
+    {
+     "text": "Serve sprinkled with toasted sesame, with rice and warm tortillas."
+    }
+   ],
+   "tips": [
+    "Burnt chiles make the mole bitter; toast them only until they smell fragrant.",
+    "Mole improves after a day and freezes well."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#3B1E14",
+     "#5A2A1A",
+     "#E8D6B0"
+    ]
+   }
+  },
+  {
+   "id": "pozole-rojo",
+   "title": "Pozole Rojo",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "soup",
+   "description": "Hearty pork and hominy soup in a red chile broth, piled with crunchy fresh toppings.",
+   "story": "Pozole has pre-Hispanic roots in Indigenous corn cooking. Today the red version from Jalisco and Guerrero is a celebratory dish, especially around Independence Day in September and at Christmas and New Year.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 180,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "one-pot",
+    "festive",
+    "comfort",
+    "party",
+    "soup"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "pork",
+     "qty": 1,
+     "unit": "kg",
+     "note": "shoulder, in large chunks"
+    },
+    {
+     "id": "pork_ribs",
+     "qty": 500,
+     "unit": "g",
+     "note": "or neck bones"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "divided"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 3.5,
+     "unit": "l"
+    },
+    {
+     "id": "guajillo_chili",
+     "qty": 6,
+     "unit": "piece",
+     "note": "stemmed, seeded"
+    },
+    {
+     "id": "ancho_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "stemmed, seeded"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "plus extra to serve"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "hominy",
+     "qty": 5,
+     "unit": "cup",
+     "note": "cooked, drained and rinsed"
+    },
+    {
+     "id": "cabbage",
+     "qty": 3,
+     "unit": "cup",
+     "note": "finely shredded",
+     "group": "Toppings"
+    },
+    {
+     "id": "radish",
+     "qty": 8,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Toppings"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Toppings"
+    },
+    {
+     "id": "lime",
+     "qty": 4,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "Toppings"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Toppings"
+    },
+    {
+     "id": "corn_tortillas",
+     "qty": 8,
+     "unit": "piece",
+     "note": "fried crisp as tostadas",
+     "group": "Toppings"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the pork, ribs, halved onion, 3 garlic cloves, bay leaves and salt in a large pot with the water. Bring to a boil, skim, then simmer partly covered 2 hours until tender.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Meanwhile toast the chiles 20 seconds per side in a dry pan, then soak in hot water for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Blend the chiles with the remaining garlic, oregano, cumin and 480 ml of the pork broth until smooth, then strain."
+    },
+    {
+     "text": "Lift out the pork, discard bones and onion, and shred the meat into large pieces."
+    },
+    {
+     "text": "Stir the chile purée and hominy into the broth, return the meat and simmer 30 minutes until the hominy is tender and the broth is brick red. Adjust the salt.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Serve in deep bowls and let everyone add cabbage, radish, onion, oregano, chili flakes and a squeeze of lime, with tostadas on the side."
+    }
+   ],
+   "tips": [
+    "Using dried hominy (nixtamal) gives the best texture; cook it until the kernels burst open like flowers.",
+    "Toppings are not optional: they bring the crunch and freshness."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#B5321F",
+     "#F2E6C7",
+     "#6BA34A"
+    ]
+   }
+  },
+  {
+   "id": "tamales-rojos",
+   "title": "Pork Tamales in Red Chile",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "main",
+   "description": "Fluffy steamed corn-masa parcels filled with tender pork in a guajillo chile sauce.",
+   "story": "Tamales date back thousands of years in Mesoamerica. Making dozens together, a tamalada, is a Christmas and New Year tradition in Mexican families, and they are also eaten on Candlemas, 2 February.",
+   "servings": 12,
+   "prepMin": 90,
+   "cookMin": 180,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "festive",
+    "steamed",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "pork",
+     "qty": 1,
+     "unit": "kg",
+     "note": "shoulder",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "group": "Filling"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "note": "divided",
+     "group": "Filling"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l",
+     "group": "Filling"
+    },
+    {
+     "id": "guajillo_chili",
+     "qty": 8,
+     "unit": "piece",
+     "note": "stemmed, seeded",
+     "group": "Filling"
+    },
+    {
+     "id": "ancho_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "stemmed, seeded",
+     "group": "Filling"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "corn_husks",
+     "qty": 30,
+     "unit": "piece",
+     "note": "soaked",
+     "group": "Masa"
+    },
+    {
+     "id": "masa_harina",
+     "qty": 4,
+     "unit": "cup",
+     "group": "Masa"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Masa"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Masa"
+    },
+    {
+     "id": "lard",
+     "qty": 1,
+     "unit": "cup",
+     "note": "soft",
+     "group": "Masa"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 720,
+     "unit": "ml",
+     "note": "or pork broth, warm",
+     "group": "Masa"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the pork with onion, 2 garlic cloves, bay leaf and salt in the water for 2 hours until tender. Shred the meat and keep the broth.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Soak the corn husks in hot water for 1 hour until pliable.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Toast the chiles 20 seconds per side, soak in hot water 15 minutes, then blend with the remaining garlic, cumin, oregano and 240 ml broth. Strain.",
+     "timerSec": 900
+    },
+    {
+     "text": "Fry the sauce in the oil 5 minutes, add the shredded pork and simmer 10 minutes until thick.",
+     "timerSec": 900
+    },
+    {
+     "text": "Beat the lard 3 minutes until fluffy. Mix masa harina, baking powder and salt, then beat into the lard alternately with the warm broth until the dough is soft like thick hummus; a small ball should float in cold water.",
+     "timerSec": 300
+    },
+    {
+     "text": "Spread 3 tbsp masa in a thin layer over the wide part of each drained husk, add a spoonful of pork, then fold in the sides and fold up the narrow end."
+    },
+    {
+     "text": "Stand the tamales upright, open end up, in a steamer basket lined with extra husks. Cover and steam over simmering water for 1–1¼ hours, topping up the water as needed.",
+     "timerSec": 4200
+    },
+    {
+     "text": "Test one: the masa should pull away cleanly from the husk. Rest 15 minutes before serving.",
+     "timerSec": 900
+    }
+   ],
+   "tips": [
+    "The float test tells you the masa has enough air to be fluffy.",
+    "Tamales freeze well; re-steam them from frozen for 25 minutes."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#E8D39A",
+     "#B5321F",
+     "#C9A86A"
+    ]
+   }
+  },
+  {
+   "id": "chiles-rellenos",
+   "title": "Chiles Rellenos",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "main",
+   "description": "Roasted poblano peppers stuffed with melting cheese, fried in a light egg batter and served in tomato broth.",
+   "story": "Chiles rellenos are associated with Puebla, home of the poblano pepper, and are a much-loved dish in Mexican homes and fondas.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 30,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "fried",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "poblano",
+     "qty": 6,
+     "unit": "piece",
+     "note": "large, straight"
+    },
+    {
+     "id": "mozzarella",
+     "qty": 250,
+     "unit": "g",
+     "note": "or Oaxaca cheese, in sticks"
+    },
+    {
+     "id": "maida",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "for dusting"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "separated"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "tomato",
+     "qty": 5,
+     "unit": "piece",
+     "group": "Caldillo"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "group": "Caldillo"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Caldillo"
+    },
+    {
+     "id": "vegetable_stock",
+     "qty": 360,
+     "unit": "ml",
+     "group": "Caldillo"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Caldillo"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Caldillo"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Caldillo"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Caldillo"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Char the poblanos directly over a gas flame or under a hot grill, turning, 8–10 minutes until blistered black all over. Seal in a bag for 10 minutes.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Rub off the skins, cut a slit down one side of each pepper and carefully remove the seeds, keeping the stem on."
+    },
+    {
+     "text": "For the caldillo, blend the tomatoes, onion and garlic, then fry in the oil 5 minutes. Add stock, oregano and bay and simmer 15 minutes; season.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Stuff each pepper with cheese and close with a toothpick. Dust with flour."
+    },
+    {
+     "text": "Beat the egg whites with salt to stiff peaks, then fold in the yolks one at a time."
+    },
+    {
+     "text": "Heat the oil 2 cm deep to 180°C. Dip each pepper in the batter to coat completely."
+    },
+    {
+     "text": "Fry the peppers 2–3 minutes per side until puffed and golden, then drain on paper towels.",
+     "timerSec": 300
+    },
+    {
+     "text": "Remove the toothpicks and serve the peppers in shallow bowls of hot tomato caldillo, with rice."
+    }
+   ],
+   "tips": [
+    "Leave a few seeds in if you like more heat.",
+    "Picadillo of minced meat, raisins and almonds is the other classic stuffing."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9A441",
+     "#2F5D2A",
+     "#C2452D"
+    ]
+   }
+  },
+  {
+   "id": "enchiladas-verdes",
+   "title": "Enchiladas Verdes",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "main",
+   "description": "Soft corn tortillas rolled around shredded chicken and bathed in tangy tomatillo sauce with cream and cheese.",
+   "story": "Enchiladas, tortillas 'dressed in chile', were described in the colonial era and are found across Mexico; the green version uses tart tomatillos and fresh chiles.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "comfort",
+    "baked"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "tomatillo",
+     "qty": 8,
+     "unit": "piece",
+     "note": "husked",
+     "group": "Salsa verde"
+    },
+    {
+     "id": "jalapeno",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Salsa verde"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "group": "Salsa verde"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Salsa verde"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Salsa verde"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Salsa verde"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Salsa verde"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Salsa verde"
+    },
+    {
+     "id": "chicken_breast",
+     "qty": 2,
+     "unit": "piece",
+     "note": "poached and shredded",
+     "group": "Enchiladas"
+    },
+    {
+     "id": "corn_tortillas",
+     "qty": 12,
+     "unit": "piece",
+     "group": "Enchiladas"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml",
+     "note": "for softening",
+     "group": "Enchiladas"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "or Mexican crema",
+     "group": "Enchiladas"
+    },
+    {
+     "id": "queso_fresco",
+     "qty": 1,
+     "unit": "cup",
+     "note": "crumbled",
+     "group": "Enchiladas"
+    },
+    {
+     "id": "red_onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "sliced into rings",
+     "group": "Enchiladas"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the tomatillos, jalapeños, onion and garlic in water for 10 minutes until the tomatillos turn olive green.",
+     "timerSec": 600
+    },
+    {
+     "text": "Drain and blend with the cilantro and stock until smooth."
+    },
+    {
+     "text": "Heat 1 tbsp oil in a pan, pour in the salsa (it will splutter) and simmer 8 minutes until slightly thickened. Season with salt.",
+     "timerSec": 480
+    },
+    {
+     "text": "Heat the oil in a small pan and dip each tortilla in for 5 seconds per side to soften; drain on paper towels."
+    },
+    {
+     "text": "Dip each tortilla in the warm salsa, fill with chicken, roll up and place seam side down on a platter or baking dish."
+    },
+    {
+     "text": "Pour the remaining salsa over the top, drizzle with cream and scatter with cheese and onion rings. Serve immediately."
+    }
+   ],
+   "tips": [
+    "Softening the tortillas in oil keeps them from cracking and turning soggy.",
+    "For a baked version, bake at 190°C for 15 minutes before adding cream and cheese."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6E9E3A",
+     "#F3EEDC",
+     "#B8D07A"
+    ]
+   }
+  },
+  {
+   "id": "chilaquiles-rojos",
+   "title": "Chilaquiles Rojos",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "breakfast",
+   "description": "Crisp tortilla chips simmered briefly in red salsa, topped with cream, cheese, onion and a fried egg.",
+   "story": "Chilaquiles were created to use up day-old tortillas and are one of Mexico's most popular breakfasts, often eaten as a hearty late-morning meal.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "breakfast",
+    "budget",
+    "leftover-friendly",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "corn_tortillas",
+     "qty": 12,
+     "unit": "piece",
+     "note": "day-old, cut into triangles"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 240,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Salsa roja"
+    },
+    {
+     "id": "guajillo_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "stemmed, seeded",
+     "group": "Salsa roja"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Salsa roja"
+    },
+    {
+     "id": "onion",
+     "qty": 0.25,
+     "unit": "piece",
+     "group": "Salsa roja"
+    },
+    {
+     "id": "vegetable_stock",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Salsa roja"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Salsa roja"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Toppings"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "or crema",
+     "group": "Toppings"
+    },
+    {
+     "id": "queso_fresco",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "crumbled",
+     "group": "Toppings"
+    },
+    {
+     "id": "red_onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Toppings"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "group": "Toppings"
+    },
+    {
+     "id": "avocado",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "optional": true,
+     "group": "Toppings"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the tortilla triangles in hot oil in batches 2 minutes until golden and crisp. Drain and salt lightly.",
+     "timerSec": 120
+    },
+    {
+     "text": "Boil the tomatoes and toasted guajillos 8 minutes, then blend with garlic, onion and stock until smooth.",
+     "timerSec": 480
+    },
+    {
+     "text": "Heat 1 tbsp of the frying oil in a wide pan, add the salsa and simmer 5 minutes. Season with salt.",
+     "timerSec": 300
+    },
+    {
+     "text": "Fry the eggs to your liking in a separate pan."
+    },
+    {
+     "text": "Add the chips to the simmering salsa and toss for 1 minute, just until coated but still slightly crunchy.",
+     "timerSec": 60
+    },
+    {
+     "text": "Divide among plates and top with a fried egg, cream, cheese, onion, cilantro and avocado. Serve at once."
+    }
+   ],
+   "tips": [
+    "Serve immediately; chilaquiles turn soggy if they stand.",
+    "Salsa verde makes chilaquiles verdes, equally popular."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C2452D",
+     "#F2E6C7",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "huevos-rancheros",
+   "title": "Huevos Rancheros",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "breakfast",
+   "description": "Fried eggs on crisp-edged tortillas smothered in a warm, chunky ranchera tomato sauce.",
+   "story": "Huevos rancheros, 'ranch-style eggs', began as a hearty mid-morning meal on rural Mexican farms.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "breakfast",
+    "quick",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "vegetable_oil",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "corn_tortillas",
+     "qty": 8,
+     "unit": "piece"
+    },
+    {
+     "id": "egg",
+     "qty": 8,
+     "unit": "piece"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "charred",
+     "group": "Salsa ranchera"
+    },
+    {
+     "id": "jalapeno",
+     "qty": 2,
+     "unit": "piece",
+     "note": "charred",
+     "group": "Salsa ranchera"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "group": "Salsa ranchera"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Salsa ranchera"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Salsa ranchera"
+    },
+    {
+     "id": "black_beans",
+     "qty": 1,
+     "unit": "cup",
+     "note": "cooked, refried or whole",
+     "optional": true,
+     "group": "To serve"
+    },
+    {
+     "id": "queso_fresco",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "crumbled",
+     "group": "To serve"
+    },
+    {
+     "id": "avocado",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Char the tomatoes and jalapeños in a dry pan over high heat 8 minutes, turning, until blistered.",
+     "timerSec": 480
+    },
+    {
+     "text": "Pulse them with the onion, garlic and salt into a chunky sauce."
+    },
+    {
+     "text": "Heat 1 tbsp oil, add the sauce and simmer 6 minutes until thickened. Keep warm.",
+     "timerSec": 360
+    },
+    {
+     "text": "Fry the tortillas in a little hot oil 30 seconds per side until softened and lightly crisp at the edges. Drain.",
+     "timerSec": 60
+    },
+    {
+     "text": "Fry the eggs in the same pan 3 minutes until the whites are set and the yolks runny.",
+     "timerSec": 180
+    },
+    {
+     "text": "Put two overlapping tortillas on each plate, top with two eggs, spoon over the salsa and finish with beans, cheese, avocado and cilantro."
+    }
+   ],
+   "tips": [
+    "Warm refried beans spread on the tortillas make the dish more filling.",
+    "Serrano chiles give a sharper heat than jalapeños."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D64933",
+     "#F6D55C",
+     "#F3EEDC"
+    ]
+   }
+  },
+  {
+   "id": "guacamole",
+   "title": "Guacamole",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "condiment",
+   "description": "Chunky mashed avocado with lime, onion, chile and fresh cilantro.",
+   "story": "Guacamole descends from an Aztec avocado sauce called ahuacamolli; it is traditionally mashed in a volcanic stone molcajete.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "no-cook",
+    "quick",
+    "healthy",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "avocado",
+     "qty": 3,
+     "unit": "piece",
+     "note": "ripe"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "onion",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "white, finely chopped"
+    },
+    {
+     "id": "jalapeno",
+     "qty": 1,
+     "unit": "piece",
+     "note": "or serrano, finely chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "seeded, diced",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "In a molcajete or bowl, crush the onion, chile, half the cilantro and the salt into a rough paste."
+    },
+    {
+     "text": "Halve the avocados, remove the stones and scoop the flesh into the bowl."
+    },
+    {
+     "text": "Mash with a fork or pestle, leaving it chunky."
+    },
+    {
+     "text": "Stir in the lime juice, remaining cilantro and tomato if using. Taste and add more salt or lime."
+    },
+    {
+     "text": "Serve straight away with tortilla chips or alongside tacos."
+    }
+   ],
+   "tips": [
+    "Ripe avocados yield to gentle pressure but are not mushy.",
+    "Press plastic wrap directly onto the surface to slow browning."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#6BA34A",
+     "#A6C86B",
+     "#D64933"
+    ]
+   }
+  },
+  {
+   "id": "pico-de-gallo",
+   "title": "Pico de Gallo",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "condiment",
+   "description": "A bright, crunchy fresh salsa of tomato, onion, chile, cilantro and lime.",
+   "story": "Pico de gallo, also called salsa mexicana because its red, white and green echo the national flag, is the everyday fresh salsa of Mexican tables.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "no-cook",
+    "quick",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "firm, ripe, diced"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "white, finely diced"
+    },
+    {
+     "id": "jalapeno",
+     "qty": 1,
+     "unit": "piece",
+     "note": "or 2 serranos, minced"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dice the tomatoes into small, even cubes and let them drain in a sieve for 5 minutes."
+    },
+    {
+     "text": "Rinse the chopped onion in a sieve under cold water to soften its bite, then shake dry."
+    },
+    {
+     "text": "Combine the tomatoes, onion, chile and cilantro in a bowl."
+    },
+    {
+     "text": "Season with lime juice and salt, toss and let stand 10 minutes for the flavours to meld.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Make it no more than an hour or two ahead; it gets watery on standing.",
+    "Use serranos for a sharper, more traditional heat."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D64933",
+     "#F3EEDC",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "salsa-verde-cocida",
+   "title": "Salsa Verde",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "condiment",
+   "description": "A tangy cooked tomatillo and green chile salsa with garlic and cilantro.",
+   "story": "Tomatillos were domesticated in Mexico long before the Spanish arrived, and this simple green salsa is found on almost every Mexican table.",
+   "servings": 8,
+   "prepMin": 10,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "quick",
+    "healthy",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "tomatillo",
+     "qty": 8,
+     "unit": "piece",
+     "note": "husked and rinsed"
+    },
+    {
+     "id": "jalapeno",
+     "qty": 2,
+     "unit": "piece",
+     "note": "or 3 serranos"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "onion",
+     "qty": 0.25,
+     "unit": "piece"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the tomatillos and chiles in a pan, cover with water and bring to a boil. Simmer 8–10 minutes until the tomatillos turn olive green and soften.",
+     "timerSec": 540
+    },
+    {
+     "text": "Drain, keeping a little of the cooking water."
+    },
+    {
+     "text": "Blend the tomatillos and chiles with the garlic, onion, cilantro, salt and 60 ml cooking water until fairly smooth."
+    },
+    {
+     "text": "Taste and adjust the salt. Serve warm or cold with tacos, eggs or chips."
+    }
+   ],
+   "tips": [
+    "For a smoky version, char the tomatillos and chiles in a dry pan instead of boiling.",
+    "Keeps 5 days in the fridge."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#6E9E3A",
+     "#9DBE5A",
+     "#F3EEDC"
+    ]
+   }
+  },
+  {
+   "id": "frijoles-refritos",
+   "title": "Frijoles Refritos",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "side",
+   "description": "Creamy, well-fried mashed pinto beans with onion and a little garlic.",
+   "story": "Despite the name, refried beans are fried only once: 'refritos' means well fried. They are an everyday side served with almost any Mexican meal.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 130,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "budget",
+    "comfort",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pinto_beans",
+     "qty": 2,
+     "unit": "cup",
+     "note": "dried, soaked overnight"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "half whole, half finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "queso_fresco",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "crumbled, to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the soaked beans with the half onion and garlic in the water, partly covered, 1½–2 hours until very soft. Add salt for the last 30 minutes.",
+     "timerSec": 6300
+    },
+    {
+     "text": "Drain the beans, keeping 360 ml of the cooking liquid. Discard the onion."
+    },
+    {
+     "text": "Heat the oil in a wide pan over medium heat and fry the chopped onion 5 minutes until golden.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the beans and a splash of liquid and mash with a potato masher, adding more liquid until creamy."
+    },
+    {
+     "text": "Keep frying and stirring 8–10 minutes until the beans thicken and pull away from the pan.",
+     "timerSec": 540
+    },
+    {
+     "text": "Serve hot, sprinkled with cheese if you like."
+    }
+   ],
+   "tips": [
+    "Lard is the traditional fat and gives a richer flavour.",
+    "A sprig of epazote in the cooking water is a classic addition."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#8B5A3B",
+     "#C49A6C",
+     "#F3EEDC"
+    ]
+   }
+  },
+  {
+   "id": "arroz-rojo",
+   "title": "Arroz Rojo",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "side",
+   "description": "Fluffy Mexican-style rice toasted golden and simmered in a tomato and garlic broth.",
+   "story": "Red rice is the everyday rice of central Mexico, served beside mole, stews and grilled meats; the grains are fried before simmering, a technique inherited from Spain.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "rice",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "long-grain, rinsed and dried"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "onion",
+     "qty": 0.25,
+     "unit": "piece"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "vegetable_stock",
+     "qty": 480,
+     "unit": "ml",
+     "note": "or chicken stock"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small dice",
+     "optional": true
+    },
+    {
+     "id": "green_peas",
+     "qty": 0.5,
+     "unit": "cup",
+     "optional": true
+    },
+    {
+     "id": "jalapeno",
+     "qty": 1,
+     "unit": "piece",
+     "note": "whole",
+     "optional": true
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "sprig"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the tomatoes, onion and garlic until smooth; you need about 240 ml purée."
+    },
+    {
+     "text": "Heat the oil in a pan over medium heat and fry the rice, stirring, 6–8 minutes until golden and it sounds sandy.",
+     "timerSec": 420
+    },
+    {
+     "text": "Pour in the tomato purée and stir 2 minutes until it is mostly absorbed.",
+     "timerSec": 120
+    },
+    {
+     "text": "Add the stock, salt, carrot, peas, whole chile and cilantro and bring to a boil."
+    },
+    {
+     "text": "Cover, reduce the heat to low and cook 18–20 minutes until the liquid is absorbed.",
+     "timerSec": 1140
+    },
+    {
+     "text": "Rest covered off the heat for 5 minutes, then fluff with a fork.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Rinse and dry the rice well so it fries evenly instead of clumping.",
+    "Do not stir once covered."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E07A4A",
+     "#F2C14E",
+     "#6BA34A"
+    ]
+   }
+  },
+  {
+   "id": "elote",
+   "title": "Elote (Mexican Street Corn)",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "snack",
+   "description": "Charred corn on the cob slathered in creamy mayonnaise, dusted with cheese, chile and lime.",
+   "story": "Elote vendors with steaming or grilling carts are a familiar sight in Mexican plazas, especially in the evenings.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "street-food",
+    "grill",
+    "quick",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sweet_corn",
+     "qty": 4,
+     "unit": "piece",
+     "note": "ears, husked"
+    },
+    {
+     "id": "mayonnaise",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "or crema"
+    },
+    {
+     "id": "queso_fresco",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "finely crumbled, or cotija"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "or chile piquín"
+    },
+    {
+     "id": "lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut in wedges"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grill the corn over high heat or on a hot griddle 10–12 minutes, turning, until charred in spots and tender.",
+     "timerSec": 660
+    },
+    {
+     "text": "Mix the mayonnaise and cream."
+    },
+    {
+     "text": "While the corn is hot, brush it all over with the creamy mixture."
+    },
+    {
+     "text": "Roll or sprinkle with the crumbled cheese, dust with chile powder and a little salt."
+    },
+    {
+     "text": "Serve with lime wedges to squeeze over."
+    }
+   ],
+   "tips": [
+    "Cut the kernels off and serve in cups with the same toppings for esquites.",
+    "Insert sticks in the ends for easy eating."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2C94C",
+     "#F3EEDC",
+     "#C2452D"
+    ]
+   }
+  },
+  {
+   "id": "sopa-de-tortilla",
+   "title": "Sopa de Tortilla",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "soup",
+   "description": "A smoky tomato and chile broth poured over crisp tortilla strips, avocado, cheese and cream.",
+   "story": "Tortilla soup, also called sopa azteca, comes from central Mexico and is a clever way to use leftover tortillas.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "soup"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "corn_tortillas",
+     "qty": 8,
+     "unit": "piece",
+     "note": "cut into thin strips"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "ancho_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "stemmed, seeded"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 1.2,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "avocado",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced",
+     "group": "To serve"
+    },
+    {
+     "id": "queso_fresco",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "cubed",
+     "group": "To serve"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "To serve"
+    },
+    {
+     "id": "lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the tortilla strips in hot oil in batches 1–2 minutes until golden and crisp. Drain on paper towels.",
+     "timerSec": 120
+    },
+    {
+     "text": "Toast the ancho 20 seconds in the oil, then char the tomatoes, onion and garlic in a dry pan 8 minutes.",
+     "timerSec": 500
+    },
+    {
+     "text": "Blend the tomatoes, onion, garlic and half the ancho with 240 ml stock until smooth."
+    },
+    {
+     "text": "Heat 1 tbsp of the frying oil in a pot, add the purée and fry 5 minutes until darker.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the remaining stock, oregano and salt and simmer 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Put tortilla strips, avocado and cheese in each bowl, ladle over the hot broth and top with cream, crumbled fried ancho, cilantro and lime."
+    }
+   ],
+   "tips": [
+    "Add the tortilla strips just before serving so they stay crunchy.",
+    "Shredded chicken makes it a full meal."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#B5321F",
+     "#E3A857",
+     "#6BA34A"
+    ]
+   }
+  },
+  {
+   "id": "horchata",
+   "title": "Horchata",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "drink",
+   "description": "A cool, creamy rice and cinnamon drink, lightly sweet and refreshing.",
+   "story": "Horchata came to Mexico from Spain, where it is made with tiger nuts; Mexicans adapted it with rice and cinnamon, and it is one of the classic aguas frescas.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "no-cook",
+    "make-ahead",
+    "sweet",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 1,
+     "unit": "cup",
+     "note": "long-grain"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 2,
+     "unit": "piece",
+     "note": "Mexican canela if possible"
+    },
+    {
+     "id": "almonds",
+     "qty": 0.25,
+     "unit": "cup",
+     "optional": true
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l",
+     "note": "divided"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.66,
+     "unit": "cup"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "milk",
+     "qty": 240,
+     "unit": "ml",
+     "optional": true
+    },
+    {
+     "id": "ice",
+     "qty": 2,
+     "unit": "cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the rice, then soak it with the broken cinnamon and almonds in 720 ml hot water for at least 6 hours or overnight.",
+     "timerSec": 21600
+    },
+    {
+     "text": "Blend everything, including the soaking water, on high for 2–3 minutes until very smooth.",
+     "timerSec": 150
+    },
+    {
+     "text": "Strain through a fine sieve lined with cheesecloth, squeezing to extract all the liquid."
+    },
+    {
+     "text": "Stir in the remaining water, sugar, vanilla and milk if using until the sugar dissolves."
+    },
+    {
+     "text": "Chill well and stir before serving over ice."
+    }
+   ],
+   "tips": [
+    "Strain twice for an extra-silky drink.",
+    "Leaving out the milk makes it dairy-free, as many vendors serve it."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#F4EEE2",
+     "#D8C3A5",
+     "#A0522D"
+    ]
+   }
+  },
+  {
+   "id": "agua-de-jamaica",
+   "title": "Agua de Jamaica",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "drink",
+   "description": "A tart, ruby-red chilled hibiscus drink, lightly sweetened.",
+   "story": "Agua de jamaica is one of Mexico's favourite aguas frescas, sold from big glass jars at markets and taquerías.",
+   "servings": 8,
+   "prepMin": 5,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "make-ahead",
+    "healthy",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "dried_hibiscus",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l",
+     "note": "divided"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.66,
+     "unit": "cup",
+     "note": "or to taste"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 15,
+     "unit": "ml",
+     "optional": true
+    },
+    {
+     "id": "ice",
+     "qty": 2,
+     "unit": "cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the hibiscus flowers in a sieve."
+    },
+    {
+     "text": "Bring 720 ml water to a boil, add the flowers, simmer 5 minutes, then turn off the heat.",
+     "timerSec": 300
+    },
+    {
+     "text": "Steep 30 minutes until deep red.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Strain into a jug, pressing on the flowers, and stir in the sugar until dissolved."
+    },
+    {
+     "text": "Add the remaining cold water and lime juice, chill and serve over ice."
+    }
+   ],
+   "tips": [
+    "Taste after adding the cold water; the concentrate is very tart before dilution.",
+    "Steep the flowers a second time for a lighter batch."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#8B0A2E",
+     "#C21E56",
+     "#F2B5C4"
+    ]
+   }
+  },
+  {
+   "id": "churros",
+   "title": "Churros",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "dessert",
+   "description": "Crisp, ridged fried dough sticks rolled in cinnamon sugar, with thick hot chocolate for dipping.",
+   "story": "Churros arrived from Spain and became a favourite Mexican street sweet, often eaten with hot chocolate in churrerías.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "sweet",
+    "street-food",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "l",
+     "note": "for frying"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Coating"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Coating"
+    },
+    {
+     "id": "dark_chocolate",
+     "qty": 120,
+     "unit": "g",
+     "note": "chopped",
+     "group": "Chocolate"
+    },
+    {
+     "id": "milk",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Chocolate"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Chocolate"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the water, butter, sugar and salt to a boil in a saucepan."
+    },
+    {
+     "text": "Take off the heat, add the flour all at once and stir hard until a smooth ball forms. Return to low heat and stir 1 minute to dry it slightly.",
+     "timerSec": 60
+    },
+    {
+     "text": "Cool 5 minutes, then beat in the egg and vanilla until glossy and pipeable.",
+     "timerSec": 300
+    },
+    {
+     "text": "Spoon the dough into a piping bag fitted with a large open-star nozzle. Mix the sugar and cinnamon on a plate."
+    },
+    {
+     "text": "Heat the oil to 180°C. Pipe 12 cm lengths directly into the oil, snipping with scissors."
+    },
+    {
+     "text": "Fry 2–3 minutes, turning, until deep golden and crisp. Drain briefly, then roll in cinnamon sugar.",
+     "timerSec": 150
+    },
+    {
+     "text": "Heat the milk until steaming, whisk in the chocolate and cinnamon and simmer 2 minutes until thick. Serve with the warm churros.",
+     "timerSec": 120
+    }
+   ],
+   "tips": [
+    "A star nozzle is essential; the ridges stop the churros bursting as they fry.",
+    "Oil that is too cool makes greasy churros."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C68B4E",
+     "#3B2416",
+     "#E8C48A"
+    ]
+   }
+  },
+  {
+   "id": "birria-de-res",
+   "title": "Birria de Res",
+   "country": "MX",
+   "cuisine": "mexican",
+   "course": "main",
+   "description": "Beef slow-braised in a rich adobo of dried chiles and spices, served with its consomé for dipping.",
+   "story": "Birria comes from Jalisco, where it is traditionally made with goat for weddings and celebrations; beef birria, often served as crisp dipped tacos, spread from Tijuana.",
+   "servings": 8,
+   "prepMin": 40,
+   "cookMin": 240,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "party",
+    "comfort",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 1.5,
+     "unit": "kg",
+     "note": "chuck, in large chunks"
+    },
+    {
+     "id": "beef_short_ribs",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "guajillo_chili",
+     "qty": 8,
+     "unit": "piece",
+     "note": "stemmed, seeded",
+     "group": "Adobo"
+    },
+    {
+     "id": "ancho_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "stemmed, seeded",
+     "group": "Adobo"
+    },
+    {
+     "id": "chipotle_in_adobo",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Adobo"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Adobo"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "group": "Adobo"
+    },
+    {
+     "id": "garlic",
+     "qty": 8,
+     "unit": "piece",
+     "group": "Adobo"
+    },
+    {
+     "id": "apple_cider_vinegar",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Adobo"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Adobo"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Adobo"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small",
+     "group": "Adobo"
+    },
+    {
+     "id": "cloves",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Adobo"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Adobo"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Adobo"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l",
+     "group": "Adobo"
+    },
+    {
+     "id": "corn_tortillas",
+     "qty": 24,
+     "unit": "piece",
+     "group": "To serve"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "To serve"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "To serve"
+    },
+    {
+     "id": "lime",
+     "qty": 4,
+     "unit": "piece",
+     "group": "To serve"
+    },
+    {
+     "id": "mozzarella",
+     "qty": 2,
+     "unit": "cup",
+     "note": "grated, for quesatacos",
+     "optional": true,
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Season the meat with salt and leave while you make the adobo."
+    },
+    {
+     "text": "Toast the guajillo and ancho chiles 20 seconds per side, then simmer with the tomatoes, onion and garlic in water for 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Toast the cumin, cinnamon, cloves and peppercorns in a dry pan until fragrant, then blend with the drained chiles and vegetables, chipotles, vinegar, oregano and 240 ml fresh water until smooth. Strain."
+    },
+    {
+     "text": "Put the meat in a heavy pot, pour over the adobo, add the bay leaves and the remaining water."
+    },
+    {
+     "text": "Cover and simmer very gently for 3½–4 hours (or bake at 160°C) until the beef shreds easily.",
+     "timerSec": 13500
+    },
+    {
+     "text": "Lift out the meat and shred it. Skim the red fat from the broth into a bowl and season the broth (the consomé) with salt."
+    },
+    {
+     "text": "Dip tortillas in the red fat, fill with meat (and cheese if using), fold and crisp on a hot griddle 2 minutes per side."
+    },
+    {
+     "text": "Serve the tacos with cups of hot consomé topped with onion, cilantro and lime for dipping."
+    }
+   ],
+   "tips": [
+    "Goat or lamb shoulder make the traditional Jalisco version.",
+    "The consomé freezes well and makes a superb soup base."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#8B1E14",
+     "#C2452D",
+     "#4F8F3A"
+    ]
+   }
+  }
+ ]
+}

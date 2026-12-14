@@ -671,7 +671,7 @@
   {
    "id": "farikal",
    "title": "Fårikål (Lamb and Cabbage)",
-   "country": "SE",
+   "country": "NO",
    "cuisine": "nordic",
    "course": "main",
    "description": "Lamb and cabbage layered with whole black peppercorns and slowly stewed until meltingly tender.",
@@ -770,7 +770,7 @@
   {
    "id": "karjalanpiirakka",
    "title": "Karelian Pies",
-   "country": "SE",
+   "country": "FI",
    "cuisine": "nordic",
    "course": "snack",
    "description": "Thin rye-crusted pastries filled with creamy rice porridge and topped with egg butter.",
@@ -904,7 +904,7 @@
   {
    "id": "risalamande",
    "title": "Risalamande with Cherry Sauce",
-   "country": "SE",
+   "country": "DK",
    "cuisine": "nordic",
    "course": "dessert",
    "description": "Cold vanilla rice pudding folded with whipped cream and almonds under hot cherry sauce.",
@@ -1018,7 +1018,7 @@
   {
    "id": "lohikeitto",
    "title": "Lohikeitto (Finnish Salmon Soup)",
-   "country": "SE",
+   "country": "FI",
    "cuisine": "nordic",
    "course": "soup",
    "description": "A gentle, creamy soup of salmon, potatoes and leek, scattered with lots of dill.",

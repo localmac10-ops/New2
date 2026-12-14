@@ -1,0 +1,656 @@
+{
+ "cuisine": "swiss",
+ "recipes": [
+  {
+   "id": "cheese-fondue",
+   "title": "Swiss Cheese Fondue",
+   "country": "CH",
+   "cuisine": "swiss",
+   "course": "main",
+   "description": "Gruyère and Emmental melted with white wine and garlic into a silky pot for dunking bread.",
+   "story": "Fondue comes from the French-speaking Alpine regions of Switzerland and was promoted as a national dish in the twentieth century. The crust of toasted cheese left at the bottom of the pot, la religieuse, is a prized treat.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "party",
+    "comfort",
+    "one-pot"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "gruyere",
+     "qty": 400,
+     "unit": "g",
+     "note": "coarsely grated"
+    },
+    {
+     "id": "emmental",
+     "qty": 400,
+     "unit": "g",
+     "note": "coarsely grated"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "white_wine",
+     "qty": 300,
+     "unit": "ml",
+     "note": "dry"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "baguette",
+     "qty": 1,
+     "unit": "piece",
+     "note": "day-old, in 3 cm cubes with crust"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the grated cheeses with the cornstarch."
+    },
+    {
+     "text": "Rub the inside of a fondue pot or heavy saucepan with the cut garlic, then leave the garlic in."
+    },
+    {
+     "text": "Add the wine and lemon juice and heat over medium heat until steaming but not boiling."
+    },
+    {
+     "text": "Add the cheese a handful at a time, stirring in a figure-eight with a wooden spoon, letting each addition melt before adding the next.",
+     "timerSec": 600
+    },
+    {
+     "text": "Keep stirring until smooth, creamy and just bubbling, then season with nutmeg and pepper."
+    },
+    {
+     "text": "Set the pot over a burner at the table on low heat. Spear bread cubes on long forks and swirl them through the cheese, stirring the pot as you go."
+    }
+   ],
+   "tips": [
+    "Traditionally a small glass of kirsch is stirred in at the end.",
+    "If the fondue separates, stir in a little cornstarch mixed with wine or lemon juice over the heat."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#F2D27A",
+     "#D9B04A",
+     "#C98A3A"
+    ]
+   }
+  },
+  {
+   "id": "rosti",
+   "title": "Rösti",
+   "country": "CH",
+   "cuisine": "swiss",
+   "course": "side",
+   "description": "A golden, crisp-edged cake of grated potato fried in butter.",
+   "story": "Rösti began as a farmers' breakfast in the canton of Bern and is now eaten across Switzerland. The so-called Röstigraben, or rösti ditch, is a playful name for the cultural divide between German- and French-speaking Switzerland.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "budget",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 900,
+     "unit": "g",
+     "note": "waxy, boiled in their skins the day before and chilled"
+    },
+    {
+     "id": "butter",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel the cold boiled potatoes and grate them coarsely. Toss gently with salt and pepper."
+    },
+    {
+     "text": "Melt half the butter in a 24 cm non-stick or cast-iron frying pan over medium heat."
+    },
+    {
+     "text": "Add the potatoes and press lightly into a flat, even cake with a spatula."
+    },
+    {
+     "text": "Cook, shaking the pan occasionally, until a deep golden crust forms underneath.",
+     "timerSec": 720
+    },
+    {
+     "text": "Slide the rösti onto a plate, invert the pan over it and flip it back into the pan. Add the remaining butter around the edge."
+    },
+    {
+     "text": "Cook the second side until golden and crisp.",
+     "timerSec": 600
+    },
+    {
+     "text": "Slide onto a board, cut into wedges and serve."
+    }
+   ],
+   "tips": [
+    "Potatoes boiled the day before grate cleanly and do not turn gluey.",
+    "Top with a fried egg, or with melted cheese and bacon, for a meal."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#D99A3A",
+     "#F2DCA0",
+     "#8A5A2B"
+    ]
+   }
+  },
+  {
+   "id": "bircher-muesli",
+   "title": "Bircher Muesli",
+   "country": "CH",
+   "cuisine": "swiss",
+   "course": "breakfast",
+   "description": "Oats soaked overnight and mixed with lots of grated apple, lemon, nuts and a little sweet cream.",
+   "story": "Bircher muesli was developed around 1900 by the Swiss physician Maximilian Bircher-Benner for patients at his Zurich clinic. His original version was mostly fresh apple with just a spoonful of soaked oats.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "breakfast",
+    "no-cook",
+    "make-ahead",
+    "healthy",
+    "quick"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "rolled_oats",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "condensed_milk",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "or 150 g plain yogurt with honey"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "apple",
+     "qty": 3,
+     "unit": "piece",
+     "note": "unpeeled, coarsely grated"
+    },
+    {
+     "id": "hazelnuts",
+     "qty": 50,
+     "unit": "g",
+     "note": "toasted and chopped"
+    },
+    {
+     "id": "strawberry",
+     "qty": 8,
+     "unit": "piece",
+     "note": "or other berries",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the oats in the water overnight in the fridge, or for at least 1 hour."
+    },
+    {
+     "text": "Stir the condensed milk and lemon juice into the soaked oats."
+    },
+    {
+     "text": "Grate the apples straight into the bowl and mix immediately so the lemon keeps them from browning."
+    },
+    {
+     "text": "Divide between bowls and top with hazelnuts and berries."
+    }
+   ],
+   "tips": [
+    "Grate the apple just before eating for the freshest flavour."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#EFE3C8",
+     "#B3D16A",
+     "#8A5A2B"
+    ]
+   }
+  },
+  {
+   "id": "zurcher-geschnetzeltes",
+   "title": "Zürcher Geschnetzeltes",
+   "country": "CH",
+   "cuisine": "swiss",
+   "course": "main",
+   "description": "Thin strips of veal and mushrooms in a creamy white wine sauce, the Zurich classic.",
+   "story": "Zürcher Geschnetzeltes is the signature dish of Zurich, made by quickly searing thin strips of veal and finishing them in a cream sauce. It is traditionally served with rösti.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "high-protein",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "veal",
+     "qty": 600,
+     "unit": "g",
+     "note": "escalopes, cut into thin strips"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "mushroom",
+     "qty": 250,
+     "unit": "g",
+     "note": "sliced"
+    },
+    {
+     "id": "white_wine",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 150,
+     "unit": "ml",
+     "note": "or veal stock"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the veal strips with the flour and season."
+    },
+    {
+     "text": "Heat the oil and half the butter in a large pan over high heat and sear the veal in two batches for about 1 minute until just coloured. Lift out.",
+     "timerSec": 60
+    },
+    {
+     "text": "Lower the heat, add the remaining butter and shallots and cook until soft, then add the mushrooms and fry until golden.",
+     "timerSec": 360
+    },
+    {
+     "text": "Pour in the wine and boil until reduced by half, then add the stock and cream and simmer until slightly thickened.",
+     "timerSec": 360
+    },
+    {
+     "text": "Return the veal with its juices and heat through for 1 minute without boiling."
+    },
+    {
+     "text": "Season with lemon juice, salt and white pepper, sprinkle with parsley and serve with rösti."
+    }
+   ],
+   "tips": [
+    "Searing the veal fast and briefly keeps it tender."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#EFE4CF",
+     "#B98A5A",
+     "#4E8A3C"
+    ]
+   }
+  },
+  {
+   "id": "alplermagronen",
+   "title": "Älplermagronen",
+   "country": "CH",
+   "cuisine": "swiss",
+   "course": "main",
+   "description": "Alpine macaroni and potatoes baked with cheese and cream, topped with fried onions and served with applesauce.",
+   "story": "Älplermagronen, alpine herdsmen's macaroni, was made in mountain huts from the few staples herders had: pasta, potatoes, cheese and cream. Applesauce on the side is the traditional partner.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "winter",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "short_pasta",
+     "qty": 300,
+     "unit": "g",
+     "note": "macaroni"
+    },
+    {
+     "id": "potato",
+     "qty": 300,
+     "unit": "g",
+     "note": "waxy, peeled and diced"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "milk",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "id": "gruyere",
+     "qty": 200,
+     "unit": "g",
+     "note": "grated, or an alpine cheese such as Appenzeller"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced into rings"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "apple",
+     "qty": 4,
+     "unit": "piece",
+     "note": "peeled and chopped",
+     "group": "Applesauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Applesauce"
+    },
+    {
+     "id": "water",
+     "qty": 100,
+     "unit": "ml",
+     "group": "Applesauce"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Applesauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the apples with the sugar, water and cinnamon until soft, then mash roughly and cool.",
+     "timerSec": 900
+    },
+    {
+     "text": "Fry the onions in the butter over medium heat until deep golden and sweet.",
+     "timerSec": 900
+    },
+    {
+     "text": "Boil the potatoes in salted water for 5 minutes, then add the macaroni and cook together until both are tender. Drain.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the cream and milk with nutmeg, salt and pepper in the same pot."
+    },
+    {
+     "text": "Return the pasta and potatoes, add the cheese and stir over low heat until melted and creamy, about 3 minutes.",
+     "timerSec": 180
+    },
+    {
+     "text": "Spoon into bowls, top with the fried onions and serve with the applesauce."
+    }
+   ],
+   "tips": [
+    "Diced bacon fried with the onions is a common addition."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#F2D88A",
+     "#B8782E",
+     "#E9D9A6"
+    ]
+   }
+  },
+  {
+   "id": "zopf",
+   "title": "Zopf (Swiss Butter Braid)",
+   "country": "CH",
+   "cuisine": "swiss",
+   "course": "bread",
+   "description": "A soft, shiny braided butter loaf, the Swiss Sunday breakfast bread.",
+   "story": "Zopf, meaning braid, is the bread Swiss families eat on Sunday mornings with butter and jam. Its golden, glossy crust comes from an egg wash.",
+   "servings": 10,
+   "prepMin": 30,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "bread",
+    "breakfast"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "id": "milk",
+     "qty": 300,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "butter",
+     "qty": 60,
+     "unit": "g",
+     "note": "soft"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten with 1 tbsp milk, for glazing"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the yeast and sugar into the warm milk and leave 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Knead with the flour, butter and salt into a smooth, soft, elastic dough, about 10 minutes."
+    },
+    {
+     "text": "Cover and rise until doubled.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Divide in two and roll each into a rope about 60 cm long, thicker in the middle."
+    },
+    {
+     "text": "Lay the ropes in a cross and braid by repeatedly crossing the ends over each other to make a plump four-strand braid, tucking the ends under."
+    },
+    {
+     "text": "Set on a lined tray, brush with yolk, and leave to rise 30 minutes. Heat the oven to 200 C.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Brush again with yolk and bake until deep golden and the loaf sounds hollow underneath.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Cool on a rack before slicing."
+    }
+   ],
+   "tips": [
+    "A second egg wash just before baking gives the classic deep shine."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#C98A2E",
+     "#F3E3BE",
+     "#8A5A2B"
+    ]
+   }
+  }
+ ]
+}
