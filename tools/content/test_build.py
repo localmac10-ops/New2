@@ -72,6 +72,23 @@ class RealContent(unittest.TestCase):
         self.assertEqual(json.loads(gzip.decompress(a)), json.loads(json.dumps(pack)))
 
 
+class L10nParts(unittest.TestCase):
+    def test_parts_merge_and_duplicates_are_errors(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "hi").mkdir()
+            (root / "hi.json").write_text(json.dumps({"recipes": {"a": {"title": "A"}}}))
+            (root / "hi" / "p1.json").write_text(json.dumps({"recipes": {"b": {"title": "B"}}, "ingredients": {"x": {"name": "X"}}}))
+            (root / "hi" / "p2.json").write_text(json.dumps({"recipes": {"b": {"title": "B2"}}}))
+            errs = build.Errors()
+            out = build.load_l10n(root, errs)
+        self.assertEqual(sorted(out["hi"]["recipes"]), ["a", "b"])
+        self.assertEqual(out["hi"]["ingredients"], {"x": {"name": "X"}})
+        self.assertEqual(len(errs.items), 1)
+        self.assertIn("recipes[b] already translated", errs.items[0])
+
+
 class Publish(unittest.TestCase):
     def test_manifest_entry_matches_pack_bytes(self):
         import hashlib

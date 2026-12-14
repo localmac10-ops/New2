@@ -292,6 +292,27 @@ def validate_l10n(lang, data, where, ids, errs: Errors) -> None:
 
 # ---------------------------------------------------------------- loading
 
+def load_l10n(l10n_dir: Path, errs: Errors) -> dict:
+    """Read <lang>.json and/or <lang>/*.json; parts merge per section, an id translated twice is an error."""
+    out: dict = {}
+    for p in sorted(l10n_dir.glob("*.json")) + sorted(l10n_dir.glob("*/*.json")):
+        lang = p.stem if p.parent == l10n_dir else p.parent.name
+        doc = load_json(p, errs)
+        if doc is None:
+            continue
+        merged = out.setdefault(lang, {})
+        for sec, block in doc.items():
+            if not isinstance(block, dict):
+                errs.add(p.name, f"{sec} must be an object")
+                continue
+            dst = merged.setdefault(sec, {})
+            for k, v in block.items():
+                if k in dst:
+                    errs.add(f"{lang}/{p.name}", f"{sec}[{k}] already translated in another {lang} file")
+                dst[k] = v
+    return out
+
+
 def load_all(errs: Errors) -> dict:
     data: dict = {"ingredients": {}, "countries": {}, "cuisines": {}, "recipes": {}, "substitutions": {},
                   "collections": {}, "badges": {}, "l10n": {}}
@@ -326,10 +347,7 @@ def load_all(errs: Errors) -> dict:
         collect("collections", [CONTENT / "collections.json"])
     if (CONTENT / "badges.json").exists():
         collect("badges", [CONTENT / "badges.json"])
-    for p in sorted((CONTENT / "l10n").glob("*.json")):
-        doc = load_json(p, errs)
-        if doc is not None:
-            data["l10n"][p.stem] = doc
+    data["l10n"] = load_l10n(CONTENT / "l10n", errs)
     return data
 
 
