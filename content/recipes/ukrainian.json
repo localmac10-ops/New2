@@ -1,0 +1,886 @@
+{
+ "cuisine": "ukrainian",
+ "recipes": [
+  {
+   "id": "ukrainian-borscht",
+   "title": "Ukrainian Borscht",
+   "country": "UA",
+   "cuisine": "ukrainian",
+   "course": "soup",
+   "description": "A deep crimson beetroot soup with beef, cabbage and potatoes, finished with sour cream and dill.",
+   "story": "Borscht is Ukraine's national dish, and in 2022 the culture of Ukrainian borscht cooking was added to UNESCO's list of intangible heritage in need of urgent safeguarding. Every family has its own version, and it is traditionally served with garlic buns called pampushky.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 150,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "autumn",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 700,
+     "unit": "g",
+     "note": "on the bone, such as shin or brisket"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "l"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "beetroot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "peeled, cut into thin strips"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "in strips"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "cabbage",
+     "qty": 400,
+     "unit": "g",
+     "note": "finely shredded"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "dill",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 150,
+     "unit": "g",
+     "note": "to serve"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cover the beef with the cold water, bring to a boil, skim well, add the bay leaves and simmer gently for 1.5 hours.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Lift out the beef, cut the meat into pieces and return it to the broth; discard the bones."
+    },
+    {
+     "text": "Meanwhile fry the beetroot in half the oil over medium heat for 5 minutes, add the vinegar, sugar and a ladle of broth, cover and stew until tender. The vinegar keeps it red.",
+     "timerSec": 1200
+    },
+    {
+     "text": "In another pan fry the onion, carrot and pepper in the remaining oil until soft, then stir in the tomato paste for 2 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the potatoes to the broth and simmer 10 minutes, then add the cabbage and simmer 5 minutes more.",
+     "timerSec": 900
+    },
+    {
+     "text": "Stir in the beetroot and the fried vegetables, bring just to a simmer and cook 5 minutes; do not boil hard or the colour fades.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the garlic and dill, season, cover and leave to rest for 20 minutes off the heat.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Serve with a spoonful of sour cream, more dill and garlic pampushky or rye bread."
+    }
+   ],
+   "tips": [
+    "Borscht is even better the day after it is made.",
+    "For Christmas Eve, Ukrainians make a meatless version with mushroom and bean broth."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#9B1B30",
+     "#F3E6D8",
+     "#5E8A3A"
+    ]
+   }
+  },
+  {
+   "id": "varenyky-z-kartopleyu",
+   "title": "Varenyky with Potato",
+   "country": "UA",
+   "cuisine": "ukrainian",
+   "course": "main",
+   "description": "Tender dumplings filled with mashed potato and golden fried onion.",
+   "story": "Varenyky are among the most beloved Ukrainian dishes, with fillings from potato and cabbage to sour cherries and cheese. Potato varenyky are one of the meatless dishes served at Sviata Vecheria, the Christmas Eve supper.",
+   "servings": 4,
+   "prepMin": 60,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "make-ahead",
+    "budget"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 400,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Dough"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "potato",
+     "qty": 600,
+     "unit": "g",
+     "note": "floury, peeled",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 150,
+     "unit": "g",
+     "optional": true,
+     "group": "To serve"
+    },
+    {
+     "id": "dill",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes in salted water until soft, drain, mash and cool.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Fry the onions in the oil over medium heat until golden, about 12 minutes. Mix half into the potato with salt and pepper; keep the rest for topping.",
+     "timerSec": 720
+    },
+    {
+     "text": "Knead the flour, warm water, oil and salt into a smooth, soft dough. Cover and rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Roll the dough thinly and cut into 7 cm rounds."
+    },
+    {
+     "text": "Fill each with a teaspoon of potato, fold into a half-moon and pinch the edges firmly closed, crimping if you like."
+    },
+    {
+     "text": "Boil in batches in salted water; once they float, cook 2 to 3 minutes more.",
+     "timerSec": 150
+    },
+    {
+     "text": "Lift out, toss with the reserved onions and serve with dill and sour cream."
+    }
+   ],
+   "tips": [
+    "Varenyky freeze very well uncooked; boil straight from the freezer."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3E9CF",
+     "#D69A3A",
+     "#5E8A3A"
+    ]
+   }
+  },
+  {
+   "id": "syrnyky",
+   "title": "Syrnyky (Cottage Cheese Pancakes)",
+   "country": "UA",
+   "cuisine": "ukrainian",
+   "course": "breakfast",
+   "description": "Golden little pancakes made mostly of farmer's cheese, served with sour cream and jam.",
+   "story": "Syrnyky are a favourite Ukrainian breakfast made from tvoroh, a soft fresh cheese. The name comes from syr, the word for cheese.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "breakfast",
+    "kid-friendly",
+    "high-protein",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "cottage_cheese",
+     "qty": 500,
+     "unit": "g",
+     "note": "dry farmer's cheese, pressed through a sieve"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "maida",
+     "qty": 80,
+     "unit": "g",
+     "note": "plus extra for coating"
+    },
+    {
+     "id": "raisins",
+     "qty": 50,
+     "unit": "g",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 150,
+     "unit": "g",
+     "group": "To serve"
+    },
+    {
+     "id": "fruit_jam",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "If the cheese is wet, drain it in a cloth for 30 minutes, then push it through a sieve for a smooth texture."
+    },
+    {
+     "text": "Mix the cheese with the eggs, sugar, salt and vanilla, then stir in the flour and raisins to make a soft dough."
+    },
+    {
+     "text": "With floured hands shape into 12 patties about 1.5 cm thick and coat lightly in flour."
+    },
+    {
+     "text": "Heat the oil in a frying pan over medium-low heat and fry the syrnyky until deep golden, about 4 minutes per side, so they cook through.",
+     "timerSec": 480
+    },
+    {
+     "text": "Drain briefly on paper and serve warm with sour cream and jam."
+    }
+   ],
+   "tips": [
+    "The drier the cheese, the less flour you need and the more tender the syrnyky."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E0A85A",
+     "#FFF6E5",
+     "#B3261E"
+    ]
+   }
+  },
+  {
+   "id": "deruny",
+   "title": "Deruny (Potato Pancakes)",
+   "country": "UA",
+   "cuisine": "ukrainian",
+   "course": "main",
+   "description": "Crisp, lacy grated potato pancakes served hot with cold sour cream.",
+   "story": "Deruny are a staple of Ukrainian home cooking, especially in the north, where potatoes are an everyday crop. The name comes from the verb meaning to grate.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "budget",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "kg",
+     "note": "floury, peeled"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 100,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 200,
+     "unit": "g",
+     "note": "to serve"
+    },
+    {
+     "id": "dill",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Finely grate the potatoes and onion into a bowl; the onion helps stop the potato turning grey."
+    },
+    {
+     "text": "Tip into a sieve and press out excess liquid, then return to the bowl."
+    },
+    {
+     "text": "Mix in the egg, flour, salt and pepper."
+    },
+    {
+     "text": "Heat a good layer of oil in a frying pan over medium-high heat. Drop in heaped spoonfuls and flatten to about 1 cm."
+    },
+    {
+     "text": "Fry until deep golden and crisp, about 3 minutes per side.",
+     "timerSec": 360
+    },
+    {
+     "text": "Drain on paper and serve immediately with sour cream and dill."
+    }
+   ],
+   "tips": [
+    "Fry a test pancake first and adjust the salt."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A3A",
+     "#F7F1E3",
+     "#5E8A3A"
+    ]
+   }
+  },
+  {
+   "id": "kutia",
+   "title": "Kutia",
+   "country": "UA",
+   "cuisine": "ukrainian",
+   "course": "dessert",
+   "description": "Ceremonial sweet wheat berries with poppy seeds, honey, walnuts and dried fruit.",
+   "story": "Kutia is the first and most important of the twelve dishes served at Ukrainian Christmas Eve supper. Made from wheat, poppy seeds and honey, it symbolises plenty and remembrance of ancestors.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 90,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "sweet",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "wheat_berries",
+     "qty": 250,
+     "unit": "g",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "id": "poppy_seeds",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "id": "honey",
+     "qty": 5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "walnuts",
+     "qty": 80,
+     "unit": "g",
+     "note": "toasted, chopped"
+    },
+    {
+     "id": "raisins",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "id": "dried_apricots",
+     "qty": 6,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the soaked wheat, cover with the fresh water and simmer gently until tender but still chewy.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Meanwhile pour boiling water over the poppy seeds, leave 30 minutes, drain and grind or pound until milky.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Pour boiling water over the raisins and apricots for 10 minutes, then drain.",
+     "timerSec": 600
+    },
+    {
+     "text": "Dissolve the honey in 100 ml warm boiled water."
+    },
+    {
+     "text": "Drain the wheat and mix with the poppy seeds, honey water, walnuts, dried fruit and salt."
+    },
+    {
+     "text": "Chill for a few hours so the flavours meld and serve in small bowls."
+    }
+   ],
+   "tips": [
+    "Kutia should be loose and moist; add a little more honey water if it seems dry."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#7A5A3A",
+     "#3A3436",
+     "#D9A441"
+    ]
+   }
+  },
+  {
+   "id": "chicken-kyiv",
+   "title": "Chicken Kyiv",
+   "country": "UA",
+   "cuisine": "ukrainian",
+   "course": "main",
+   "description": "Crisp crumbed chicken breasts that release a rush of melted herb and garlic butter when cut.",
+   "story": "Chicken Kyiv became famous in restaurants in the twentieth century and is now strongly associated with Ukraine's capital. Its hidden core of herb butter is the dish's signature surprise.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 25,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "high-protein",
+    "festive"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "qty": 4,
+     "unit": "piece",
+     "note": "skinless"
+    },
+    {
+     "id": "butter",
+     "qty": 100,
+     "unit": "g",
+     "note": "soft"
+    },
+    {
+     "id": "dill",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "finely chopped"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "maida",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mash the butter with the herbs, garlic, lemon juice and a pinch of salt, shape into a log, wrap and freeze until firm.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Butterfly each chicken breast and pound between cling film to an even 5 mm thickness, without tearing. Season."
+    },
+    {
+     "text": "Place a quarter of the frozen butter at one end of each breast, fold in the sides and roll up tightly to enclose it completely."
+    },
+    {
+     "text": "Roll in flour, dip in egg, roll in breadcrumbs, then dip in egg and breadcrumbs again for a sealed double coat. Chill 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Heat the oil in a deep pan to 170 C and heat the oven to 180 C."
+    },
+    {
+     "text": "Fry the rolls two at a time, turning, until deep golden, about 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Transfer to a tray and finish in the oven until cooked through.",
+     "timerSec": 720
+    },
+    {
+     "text": "Rest 3 minutes, then serve with mashed potatoes, warning diners of the hot butter."
+    }
+   ],
+   "tips": [
+    "The double coating and frozen butter are what stop the butter leaking out."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D99A3A",
+     "#F6E7B0",
+     "#5E8A3A"
+    ]
+   }
+  },
+  {
+   "id": "pampushky",
+   "title": "Pampushky (Garlic Buns)",
+   "country": "UA",
+   "cuisine": "ukrainian",
+   "course": "bread",
+   "description": "Soft pull-apart yeast buns glazed with a punchy garlic and herb oil.",
+   "story": "Pampushky are small baked buns traditionally served alongside borscht. The garlic dressing, brushed on while the buns are hot, is what makes them unmistakable.",
+   "servings": 12,
+   "prepMin": 30,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "bread",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "bread_flour",
+     "qty": 450,
+     "unit": "g"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "id": "water",
+     "qty": 270,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Garlic dressing"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Garlic dressing"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Garlic dressing"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Garlic dressing"
+    },
+    {
+     "id": "dill",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Garlic dressing"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Garlic dressing"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the yeast and sugar into the warm water and leave 10 minutes until foamy.",
+     "timerSec": 600
+    },
+    {
+     "text": "Knead with the flour, oil and salt to a soft, smooth dough, about 8 minutes. Cover and rise until doubled.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Divide into 12 balls and set them close together in an oiled 24 cm round tin. Cover and rise until they touch and puff up.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the oven to 200 C and bake until golden on top.",
+     "timerSec": 1320
+    },
+    {
+     "text": "Meanwhile pound the garlic with the salt, then stir in the oil, water and herbs."
+    },
+    {
+     "text": "Brush the dressing generously over the hot buns and leave a few minutes to soak in before pulling apart."
+    }
+   ],
+   "tips": [
+    "Brush the buns with water before baking for a thinner, softer crust."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#D9A45B",
+     "#F5E7C6",
+     "#4E8A3C"
+    ]
+   }
+  }
+ ]
+}

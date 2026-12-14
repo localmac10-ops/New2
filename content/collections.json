@@ -238,6 +238,7 @@
   "title": "Christmas Table",
   "description": "Roasts, cakes and festive bakes.",
   "recipes": [
+   "chocolate-chip-cookies",
    "mince-pies",
    "beef-tibs",
    "kare-kare",
@@ -251,9 +252,14 @@
    "appam",
    "murgh-musallam",
    "jollof-rice",
+   "barszcz-wigilijny",
    "arroz-doce",
+   "olivier-salad",
    "bobotie",
+   "pecan-pie",
    "polvorones",
+   "kutia",
+   "cranberry-sauce",
    "roast-beef-yorkshire-pudding",
    "doro-wat",
    "leche-flan",
@@ -265,19 +271,13 @@
    "pilau-kenyan",
    "fish-molee",
    "moi-moi",
+   "bigos",
    "bolo-rei",
+   "seledka-pod-shuboy",
    "koeksisters",
-   "sticky-toffee-pudding",
-   "lumpia-shanghai",
-   "rotkohl",
-   "chicken-xacuti",
-   "idiyappam",
-   "puff-puff",
-   "malva-pudding",
-   "pancit-bihon",
-   "sauerbraten",
-   "pork-vindaloo",
-   "kerala-beef-fry"
+   "varenyky-z-kartopleyu",
+   "eggnog",
+   "sticky-toffee-pudding"
   ],
   "window": {
    "from": "12-01",
@@ -397,12 +397,14 @@
    "arni-me-patates-sto-fourno",
    "frittata-di-zucchine",
    "appam",
+   "makowiec",
    "espinacas-con-garbanzos",
    "maamoul",
    "doro-wat",
    "baklava-greek",
    "torta-pasqualina",
    "kerala-beef-fry",
+   "zurek",
    "torrijas",
    "gomen",
    "dolmades",
@@ -417,11 +419,32 @@
   }
  },
  {
+  "id": "thanksgiving",
+  "title": "Thanksgiving",
+  "description": "Comforting dishes for a shared table.",
+  "recipes": [
+   "apple-pie",
+   "pecan-pie",
+   "baked-mac-and-cheese",
+   "skillet-cornbread",
+   "cranberry-sauce",
+   "southern-collard-greens",
+   "green-bean-casserole",
+   "pumpkin-pie",
+   "roast-turkey-with-gravy"
+  ],
+  "window": {
+   "from": "11-10",
+   "to": "11-30"
+  }
+ },
+ {
   "id": "winter",
   "title": "Winter Warmers",
   "description": "Hearty, warming dishes for cold days.",
   "recipes": [
    "afghan-shorwa",
+   "baked-mac-and-cheese",
    "ariselu",
    "baqarkhani",
    "beef-kala-bhuna",
@@ -459,8 +482,7 @@
    "hot-and-sour-soup",
    "manda-pitha",
    "aloo-gosht",
-   "ash-reshteh",
-   "caldo-verde"
+   "ash-reshteh"
   ],
   "window": {
    "from": "12-01",
@@ -473,6 +495,7 @@
   "description": "Light, cooling dishes for hot days.",
   "recipes": [
    "borani-banjan",
+   "classic-cheeseburger",
    "avakaya",
    "panta-ilish",
    "aloo-posto",
@@ -504,14 +527,13 @@
    "dahi-bara-aloo-dum",
    "chana-chaat",
    "kebab-koobideh",
+   "mizeria",
    "arroz-de-marisco",
    "boondi-raita",
    "ker-sangri",
    "dry-fried-green-beans",
    "rojak-singapore",
-   "chakalaka",
-   "gazpacho-andaluz",
-   "gotu-kola-sambol"
+   "chakalaka"
   ],
   "window": {
    "from": "04-01",
@@ -574,6 +596,7 @@
   "title": "Quick Weeknight",
   "description": "On the table in 30 minutes or less.",
   "recipes": [
+   "buttermilk-pancakes",
    "mamidikaya-pulihora",
    "aloo-bhorta",
    "begun-bhaja",
@@ -612,8 +635,7 @@
    "santula",
    "chana-chaat",
    "akuri",
-   "salad-shirazi",
-   "acorda-alentejana"
+   "salad-shirazi"
   ]
  },
  {
@@ -716,6 +738,7 @@
   "description": "Fewer dishes to wash.",
   "recipes": [
    "afghan-shorwa",
+   "beef-chili",
    "lucknowi-mutton-biryani",
    "bhuna-khichuri",
    "bhoger-khichuri",
@@ -749,12 +772,11 @@
    "aloo-gosht",
    "dhansak",
    "ash-reshteh",
+   "bigos",
    "arroz-de-marisco",
    "keema-matar",
-   "mafe",
-   "shui-zhu-niu-rou",
-   "bhuga-chawal",
-   "espinacas-con-garbanzos"
+   "grechka-s-gribami",
+   "mafe"
   ]
  },
  {
@@ -763,6 +785,7 @@
   "description": "Packs well and tastes good at room temperature.",
   "recipes": [
    "bolani",
+   "chocolate-chip-cookies",
    "dondakaya-vepudu",
    "tehri",
    "sattu-paratha",
@@ -781,6 +804,7 @@
    "kuku-sabzi",
    "aloo-gobi",
    "ker-sangri",
+   "pirozhki-s-kapustoy",
    "sindhi-koki",
    "tortilla-espanola",
    "cha-ye-dan",
@@ -799,9 +823,7 @@
    "dorayaki",
    "gobhi-paratha",
    "lemon-rice",
-   "methi-thepla",
-   "salmon-onigiri",
-   "matar-paneer"
+   "methi-thepla"
   ]
  },
  {
@@ -809,6 +831,7 @@
   "title": "Breakfasts of the World",
   "description": "How the world starts its day.",
   "recipes": [
+   "buttermilk-pancakes",
    "pesarattu",
    "luchi",
    "sattu-paratha",
@@ -840,15 +863,14 @@
    "akuri",
    "aloo-paratha",
    "pyaaz-kachori",
+   "blini",
    "dal-pakwan",
    "chai-tow-kway",
+   "biscuits-and-sausage-gravy",
    "hoppers",
    "fatteh-hummus",
    "adai",
-   "moo-ping",
-   "chakchouka-tunisian",
-   "cilbir",
-   "akki-rotti"
+   "moo-ping"
   ]
  },
  {
@@ -857,6 +879,7 @@
   "description": "Bowls of comfort from every corner.",
   "recipes": [
    "afghan-shorwa",
+   "new-england-clam-chowder",
    "ulava-charu",
    "mohinga",
    "kuy-teav",
@@ -873,6 +896,7 @@
    "gundruk-ko-jhol",
    "sikkimese-thukpa",
    "hot-and-sour-soup",
+   "barszcz-wigilijny",
    "bak-kut-teh",
    "niu-rou-mian",
    "thakkali-rasam",
@@ -917,6 +941,7 @@
    "pakhala-bhata",
    "chana-chaat",
    "salad-shirazi",
+   "mizeria",
    "boondi-raita",
    "thiakry",
    "pai-huang-gua",
@@ -937,8 +962,7 @@
    "punjabi-lassi",
    "yu-sheng",
    "pan-con-tomate",
-   "pol-sambol",
-   "shrikhand"
+   "pol-sambol"
   ]
  },
  {
@@ -947,6 +971,7 @@
   "description": "Mild, fun dishes children enjoy.",
   "recipes": [
    "firni-afghan",
+   "baked-mac-and-cheese",
    "apple-crumble",
    "sweet-and-sour-pork-cantonese",
    "balaleet",
@@ -973,7 +998,9 @@
    "tomato-egg-stir-fry",
    "ravo",
    "chelow-tahdig",
+   "kotlet-schabowy",
    "boondi-raita",
+   "blini",
    "aloo-tuk",
    "kaya-toast",
    "vetkoek",
@@ -982,10 +1009,7 @@
    "cha-yen",
    "sehriyeli-pilav",
    "mangalore-buns",
-   "fish-and-chips",
-   "turon",
-   "croque-monsieur",
-   "kasespatzle"
+   "syrnyky"
   ]
  },
  {
@@ -994,6 +1018,7 @@
   "description": "Dishes made for sharing with a crowd.",
   "recipes": [
    "ashak",
+   "buffalo-wings",
    "punugulu",
    "dahi-ke-kebab",
    "dhakai-kacchi-biryani",
@@ -1031,8 +1056,7 @@
    "jiaozi-pork-cabbage",
    "dahi-bara-aloo-dum",
    "chapli-kebab",
-   "patra-ni-machhi",
-   "kashk-e-bademjan"
+   "patra-ni-machhi"
   ]
  },
  {
@@ -1041,6 +1065,7 @@
   "description": "Cook once, eat well later.",
   "recipes": [
    "borani-banjan",
+   "beef-chili",
    "avakaya",
    "shami-kebab",
    "beef-kala-bhuna",
@@ -1078,8 +1103,7 @@
    "jiaozi-pork-cabbage",
    "haleem-pakistani",
    "lagan-nu-custard",
-   "fesenjan",
-   "arroz-doce"
+   "fesenjan"
   ]
  }
 ]

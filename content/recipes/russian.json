@@ -1,0 +1,1126 @@
+{
+ "cuisine": "russian",
+ "recipes": [
+  {
+   "id": "beef-stroganoff",
+   "title": "Beef Stroganoff",
+   "country": "RU",
+   "cuisine": "russian",
+   "course": "main",
+   "description": "Strips of tender beef and mushrooms in a quick, tangy sour cream and mustard sauce.",
+   "story": "Beef Stroganoff is named after the aristocratic Stroganov family and appeared in Russian cookbooks in the nineteenth century. The original was simply beef in a mustard and sour cream sauce; mushrooms became a popular addition later.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "qty": 600,
+     "unit": "g",
+     "note": "sirloin or tenderloin, cut into thin strips"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "mushroom",
+     "qty": 250,
+     "unit": "g",
+     "note": "sliced"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "dill",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the beef dry and season with salt and pepper."
+    },
+    {
+     "text": "Heat the oil in a large frying pan over high heat and sear the beef in two batches for about 1 minute per batch, just until browned outside. Lift out.",
+     "timerSec": 60
+    },
+    {
+     "text": "Lower the heat to medium, add the butter and cook the onion until soft, then add the mushrooms and fry until their liquid evaporates and they colour.",
+     "timerSec": 480
+    },
+    {
+     "text": "Sprinkle in the flour and stir for 1 minute, then whisk in the stock and mustard and simmer until slightly thickened.",
+     "timerSec": 180
+    },
+    {
+     "text": "Lower the heat, stir in the sour cream and return the beef with its juices. Heat through for 1 to 2 minutes without boiling."
+    },
+    {
+     "text": "Scatter with dill and serve with fried potatoes, buckwheat or noodles."
+    }
+   ],
+   "tips": [
+    "Searing in small batches keeps the beef tender instead of stewed."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C9A27A",
+     "#6B3E26",
+     "#F3E6D0"
+    ]
+   }
+  },
+  {
+   "id": "pelmeni",
+   "title": "Pelmeni",
+   "country": "RU",
+   "cuisine": "russian",
+   "course": "main",
+   "description": "Small, plump meat dumplings boiled in broth and served with sour cream and dill.",
+   "story": "Pelmeni are thought to come from Siberia and the Urals, where families made them by the hundreds in winter and stored them frozen outdoors. They are still a favourite convenience food made ahead and frozen.",
+   "servings": 6,
+   "prepMin": 75,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "make-ahead",
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 450,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "note": "cold",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 250,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "pork_mince",
+     "qty": 250,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Filling"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "iced",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece",
+     "group": "To serve"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g",
+     "group": "To serve"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 150,
+     "unit": "g",
+     "group": "To serve"
+    },
+    {
+     "id": "dill",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, egg, water and salt and knead into a smooth, firm dough, about 8 minutes. Wrap and rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Mix the meats with the grated onion, iced water, salt and pepper until the filling is juicy and sticky."
+    },
+    {
+     "text": "Roll a quarter of the dough very thinly and cut out 5 cm rounds."
+    },
+    {
+     "text": "Put a small teaspoon of filling on each, fold into a half-moon, pinch closed, then bring the two corners together and press to make a little round dumpling."
+    },
+    {
+     "text": "Lay on a floured tray; freeze any you are not cooking now."
+    },
+    {
+     "text": "Bring a large pot of salted water to a boil with the bay leaves, add the pelmeni and stir gently. Once they float, cook 3 to 4 minutes more.",
+     "timerSec": 240
+    },
+    {
+     "text": "Drain, toss with butter and serve with sour cream and dill, or in a bowl with some of the broth."
+    }
+   ],
+   "tips": [
+    "Freeze pelmeni on a tray before bagging so they do not stick together; cook from frozen."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F3EBDA",
+     "#E2D3B0",
+     "#5A8A3A"
+    ]
+   }
+  },
+  {
+   "id": "blini",
+   "title": "Blini",
+   "country": "RU",
+   "cuisine": "russian",
+   "course": "breakfast",
+   "description": "Thin golden Russian pancakes, rolled with butter, sour cream, jam or smoked fish.",
+   "story": "Blini are the centrepiece of Maslenitsa, the week-long festival before Lent that bids farewell to winter; the round golden pancakes are often said to represent the sun. They are eaten with butter, sour cream, jam or caviar.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 40,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "breakfast",
+    "kid-friendly",
+    "festive"
+   ],
+   "seasons": [
+    "spring",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "id": "milk",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "plus extra for the pan"
+    },
+    {
+     "id": "butter",
+     "qty": 50,
+     "unit": "g",
+     "note": "melted, for brushing"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 150,
+     "unit": "g",
+     "group": "To serve"
+    },
+    {
+     "id": "fruit_jam",
+     "qty": 6,
+     "unit": "tbsp",
+     "optional": true,
+     "group": "To serve"
+    },
+    {
+     "id": "smoked_salmon",
+     "qty": 6,
+     "unit": "slice",
+     "optional": true,
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the eggs, sugar and salt, then add half the milk."
+    },
+    {
+     "text": "Whisk in the flour until completely smooth, then gradually whisk in the remaining milk and the oil. The batter should be thin like cream. Rest 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Heat a 24 cm pan over medium-high heat and grease lightly."
+    },
+    {
+     "text": "Pour in a small ladle of batter, tilting the pan quickly to coat the base thinly."
+    },
+    {
+     "text": "Cook until the edges are lacy and golden underneath, about 1 minute, flip and cook 30 seconds more.",
+     "timerSec": 90
+    },
+    {
+     "text": "Stack on a plate, brushing each blin with melted butter. Serve folded into triangles with your chosen toppings."
+    }
+   ],
+   "tips": [
+    "The first blin is often a flop; Russians have a proverb for exactly that."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E9B85B",
+     "#F7F0DE",
+     "#C2452A"
+    ]
+   }
+  },
+  {
+   "id": "shchi",
+   "title": "Shchi (Cabbage Soup)",
+   "country": "RU",
+   "cuisine": "russian",
+   "course": "soup",
+   "description": "A homely beef and cabbage soup with potatoes, served with sour cream and dill.",
+   "story": "Shchi has been eaten in Russia for centuries, and an old saying pairs it with kasha as the foundation of Russian food. It is made from fresh cabbage in summer and sauerkraut in winter.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 120,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "budget",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 600,
+     "unit": "g",
+     "note": "on the bone, such as shin"
+    },
+    {
+     "id": "water",
+     "qty": 2500,
+     "unit": "ml"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "cabbage",
+     "qty": 600,
+     "unit": "g",
+     "note": "shredded"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "dill",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 150,
+     "unit": "g",
+     "note": "to serve"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cover the beef with the cold water, bring to a boil and skim. Add the bay and peppercorns and simmer gently, partly covered, for 1.5 hours.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Lift out the beef, cut the meat from the bone into bite-sized pieces and return it to the broth."
+    },
+    {
+     "text": "Add the cabbage and potatoes and simmer 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Meanwhile fry the onion and carrot in the oil over medium heat until soft, then stir in the tomato paste for 2 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the fried vegetables to the soup and simmer until the cabbage is tender.",
+     "timerSec": 600
+    },
+    {
+     "text": "Stir in the garlic and half the dill, season with salt and rest covered for 15 minutes."
+    },
+    {
+     "text": "Serve with a spoonful of sour cream, the rest of the dill and rye bread."
+    }
+   ],
+   "tips": [
+    "Shchi tastes best the next day, once the flavours have settled."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#D9C88A",
+     "#C2582E",
+     "#5E8A3A"
+    ]
+   }
+  },
+  {
+   "id": "olivier-salad",
+   "title": "Olivier Salad",
+   "country": "RU",
+   "cuisine": "russian",
+   "course": "salad",
+   "description": "Diced potato, carrot, egg, pickles, peas and ham folded together in mayonnaise.",
+   "story": "The salad is named after Lucien Olivier, a chef in nineteenth-century Moscow, though the home version is much simpler than his original. It is an essential dish on the Russian New Year's Eve table.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "party",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "waxy, unpeeled"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "unpeeled"
+    },
+    {
+     "id": "egg",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "ham",
+     "qty": 300,
+     "unit": "g",
+     "note": "diced"
+    },
+    {
+     "id": "dill_pickles",
+     "qty": 4,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "green_peas",
+     "qty": 200,
+     "unit": "g",
+     "note": "frozen, cooked and cooled"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "finely sliced"
+    },
+    {
+     "id": "mayonnaise",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "dill",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes and carrots in their skins until just tender, about 25 minutes. Cool completely, then peel.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Hard-boil the eggs for 10 minutes, cool in cold water and peel.",
+     "timerSec": 600
+    },
+    {
+     "text": "Cut the potatoes, carrots, eggs, ham and pickles into small, even dice about the size of the peas."
+    },
+    {
+     "text": "Combine in a large bowl with the peas, spring onion and dill."
+    },
+    {
+     "text": "Fold in the mayonnaise, season with salt and pepper and chill for at least 1 hour before serving.",
+     "timerSec": 3600
+    }
+   ],
+   "tips": [
+    "Cutting everything to the same small size is the secret of a good Olivier."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2E7C4",
+     "#E58A3A",
+     "#7AA33A"
+    ]
+   }
+  },
+  {
+   "id": "vinegret",
+   "title": "Vinegret (Beetroot Salad)",
+   "country": "RU",
+   "cuisine": "russian",
+   "course": "salad",
+   "description": "A jewel-coloured salad of beetroot, potato, carrot, pickles and sauerkraut in sunflower oil.",
+   "story": "Vinegret takes its name from the French vinaigrette, though the Russian version is dressed simply with oil. It is a staple of winter tables and of the zakuski spread.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 45,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "make-ahead",
+    "party",
+    "budget"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beetroot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "medium"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "unpeeled"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "unpeeled"
+    },
+    {
+     "id": "dill_pickles",
+     "qty": 3,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "sauerkraut",
+     "qty": 150,
+     "unit": "g",
+     "note": "squeezed"
+    },
+    {
+     "id": "green_peas",
+     "qty": 100,
+     "unit": "g",
+     "note": "cooked"
+    },
+    {
+     "id": "red_onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "unrefined sunflower oil if possible"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil or bake the beetroot until tender, about 45 minutes; boil the potatoes and carrots separately until tender, about 25 minutes. Cool and peel.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Dice all the vegetables into small cubes."
+    },
+    {
+     "text": "Toss the beetroot with a tablespoon of the oil first, so it does not stain everything else."
+    },
+    {
+     "text": "Add the potatoes, carrots, pickles, sauerkraut, peas and onion."
+    },
+    {
+     "text": "Dress with the remaining oil, season with salt and chill before serving."
+    }
+   ],
+   "tips": [
+    "Unrefined, aromatic sunflower oil gives vinegret its classic flavour."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#8E1B3A",
+     "#E58A3A",
+     "#7AA33A"
+    ]
+   }
+  },
+  {
+   "id": "grechka-s-gribami",
+   "title": "Buckwheat with Mushrooms",
+   "country": "RU",
+   "cuisine": "russian",
+   "course": "main",
+   "description": "Fluffy toasted buckwheat tossed with buttery fried mushrooms and onion.",
+   "story": "Buckwheat kasha is one of the most traditional everyday foods in Russia, eaten for breakfast, as a side or as a meal. Cooked with forest mushrooms it is a classic dish for fasting days.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "budget",
+    "one-pot"
+   ],
+   "seasons": [
+    "autumn",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "buckwheat_groats",
+     "qty": 250,
+     "unit": "g",
+     "note": "rinsed"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "mushroom",
+     "qty": 300,
+     "unit": "g",
+     "note": "sliced"
+    },
+    {
+     "id": "dill",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the buckwheat in a dry pot over medium heat, stirring, until it smells nutty, about 4 minutes.",
+     "timerSec": 240
+    },
+    {
+     "text": "Add the water and salt, bring to a boil, cover and cook on the lowest heat until the water is absorbed.",
+     "timerSec": 900
+    },
+    {
+     "text": "Take off the heat and leave covered for 10 minutes to steam.",
+     "timerSec": 600
+    },
+    {
+     "text": "Meanwhile melt the butter in a frying pan over medium-high heat and fry the onion until soft, then add the mushrooms and cook until golden and their liquid has evaporated.",
+     "timerSec": 600
+    },
+    {
+     "text": "Fork the mushrooms into the buckwheat, season with pepper and serve sprinkled with dill."
+    }
+   ],
+   "tips": [
+    "Use sunflower oil instead of butter to make it vegan for fasting days."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#7A5232",
+     "#B98A5A",
+     "#5E8A3A"
+    ]
+   }
+  },
+  {
+   "id": "pirozhki-s-kapustoy",
+   "title": "Pirozhki with Cabbage and Egg",
+   "country": "RU",
+   "cuisine": "russian",
+   "course": "snack",
+   "description": "Soft baked yeast buns stuffed with sweet sautéed cabbage, egg and dill.",
+   "story": "Pirozhki are small filled buns baked or fried throughout Russia, with fillings ranging from meat to potato to jam. They are a favourite of grandmothers' kitchens and railway station kiosks.",
+   "servings": 12,
+   "prepMin": 60,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "lunchbox",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 500,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 7,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "milk",
+     "qty": 250,
+     "unit": "ml",
+     "note": "lukewarm",
+     "group": "Dough"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dough"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Dough"
+    },
+    {
+     "id": "butter",
+     "qty": 60,
+     "unit": "g",
+     "note": "melted",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "cabbage",
+     "qty": 700,
+     "unit": "g",
+     "note": "finely shredded",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "hard-boiled and chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "dill",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Filling"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten with 1 tbsp milk",
+     "group": "Glaze"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the yeast and sugar into the warm milk and rest 10 minutes. Knead with the flour, egg, melted butter and salt to a soft dough. Cover and rise until doubled.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Fry the onion in the oil over medium heat, add the cabbage and a splash of water, cover and cook until soft and lightly golden, stirring often.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Cool the cabbage, then mix in the chopped eggs and dill and season well."
+    },
+    {
+     "text": "Divide the dough into 12 balls, flatten each into a 10 cm round and put a spoonful of filling in the centre."
+    },
+    {
+     "text": "Pinch the edges together over the filling to make an oval bun and place seam side down on a lined tray. Rise 20 minutes. Heat the oven to 190 C.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Brush with the yolk glaze and bake until golden brown.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Cover with a towel for a few minutes so the crust softens. Serve warm or cold."
+    }
+   ],
+   "tips": [
+    "Make sure the filling is completely cool before shaping, or the dough will tear."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#D99A45",
+     "#F2E3BE",
+     "#7E9F4B"
+    ]
+   }
+  },
+  {
+   "id": "seledka-pod-shuboy",
+   "title": "Herring Under a Fur Coat",
+   "country": "RU",
+   "cuisine": "russian",
+   "course": "salad",
+   "description": "Layers of salted herring, potato, carrot, egg and vivid beetroot under mayonnaise.",
+   "story": "Seledka pod shuboy is a layered salad from the Soviet era that became a must for New Year's Eve tables across Russia and its neighbours. The beetroot layer is the colourful fur coat over the herring.",
+   "servings": 8,
+   "prepMin": 40,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "party",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "herring",
+     "qty": 300,
+     "unit": "g",
+     "note": "salted herring fillets, diced"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "boiled in skins"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "boiled in skins"
+    },
+    {
+     "id": "beetroot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "boiled or baked"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "hard-boiled"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "very finely chopped"
+    },
+    {
+     "id": "mayonnaise",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "id": "dill",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the potatoes, carrots and beetroot until tender and cool completely; hard-boil the eggs. Peel everything.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Grate the potatoes, carrots, beetroot and eggs coarsely into separate bowls."
+    },
+    {
+     "text": "Spread the potatoes in a dish and top with the herring and onion, then a thin layer of mayonnaise."
+    },
+    {
+     "text": "Add the carrots and a little mayonnaise, then the eggs and more mayonnaise."
+    },
+    {
+     "text": "Finish with the beetroot and spread the remaining mayonnaise over it, sealing it to the edges."
+    },
+    {
+     "text": "Cover and chill for at least 6 hours so the layers meld. Garnish with dill and slice to serve.",
+     "timerSec": 21600
+    }
+   ],
+   "tips": [
+    "If your herring is very salty, soak it in milk for 30 minutes first."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#8E1B4A",
+     "#F3EAD6",
+     "#E58A3A"
+    ]
+   }
+  }
+ ]
+}
