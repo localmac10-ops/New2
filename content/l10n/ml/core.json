@@ -1,0 +1,1062 @@
+{
+ "ingredients": {
+  "milk": {
+   "name": "പാൽ (കൊഴുപ്പുള്ളത്)",
+   "aka": [
+    "paal",
+    "milk"
+   ]
+  },
+  "condensed_milk": {
+   "name": "കണ്ടൻസ്ഡ് മിൽക്ക്",
+   "aka": [
+    "condensed milk",
+    "milkmaid"
+   ]
+  },
+  "evaporated_milk": {
+   "name": "ഇവാപ്പറേറ്റഡ് മിൽക്ക്",
+   "aka": [
+    "evaporated milk"
+   ]
+  },
+  "milk_powder": {
+   "name": "പാൽപ്പൊടി",
+   "aka": [
+    "milk powder"
+   ]
+  },
+  "curd": {
+   "name": "തൈര്",
+   "aka": [
+    "thairu",
+    "curd",
+    "yogurt"
+   ]
+  },
+  "greek_yogurt": {
+   "name": "കട്ടത്തൈര് (ഹങ് കർഡ്)",
+   "aka": [
+    "hung curd",
+    "greek yogurt"
+   ]
+  },
+  "labneh": {
+   "name": "ലബ്നെ",
+   "aka": [
+    "labneh"
+   ]
+  },
+  "buttermilk": {
+   "name": "മോര്",
+   "aka": [
+    "moru",
+    "buttermilk",
+    "sambharam"
+   ]
+  },
+  "kefir": {
+   "name": "കെഫീർ",
+   "aka": [
+    "kefir"
+   ]
+  },
+  "paneer": {
+   "name": "പനീർ",
+   "aka": [
+    "paneer"
+   ]
+  },
+  "chhena": {
+   "name": "ഛെന (പുതിയ പനീർ)",
+   "aka": [
+    "chhena",
+    "chenna"
+   ]
+  },
+  "khoya": {
+   "name": "ഖോയ (മാവ)",
+   "aka": [
+    "khoya",
+    "mawa"
+   ]
+  },
+  "ghee": {
+   "name": "നെയ്യ്",
+   "aka": [
+    "neyyu",
+    "ghee"
+   ]
+  },
+  "butter": {
+   "name": "വെണ്ണ (ഉപ്പുള്ള ബട്ടർ)",
+   "aka": [
+    "venna",
+    "butter"
+   ]
+  },
+  "unsalted_butter": {
+   "name": "ഉപ്പില്ലാത്ത വെണ്ണ",
+   "aka": [
+    "unsalted butter",
+    "white butter"
+   ]
+  },
+  "fresh_cream": {
+   "name": "ഫ്രഷ് ക്രീം",
+   "aka": [
+    "fresh cream",
+    "malai"
+   ]
+  },
+  "heavy_cream": {
+   "name": "ഹെവി ക്രീം (വിപ്പിങ് ക്രീം)",
+   "aka": [
+    "heavy cream",
+    "whipping cream"
+   ]
+  },
+  "sour_cream": {
+   "name": "സോർ ക്രീം",
+   "aka": [
+    "sour cream"
+   ]
+  },
+  "cream_cheese": {
+   "name": "ക്രീം ചീസ്",
+   "aka": [
+    "cream cheese"
+   ]
+  },
+  "cheddar": {
+   "name": "ചെഡാർ ചീസ്",
+   "aka": [
+    "cheddar",
+    "cheese"
+   ]
+  },
+  "processed_cheese": {
+   "name": "പ്രോസസ്ഡ് ചീസ് (ചീസ് സ്ലൈസ്)",
+   "aka": [
+    "cheese slices",
+    "processed cheese"
+   ]
+  },
+  "mozzarella": {
+   "name": "മൊസറെല്ല ചീസ്",
+   "aka": [
+    "mozzarella",
+    "pizza cheese"
+   ]
+  },
+  "parmesan": {
+   "name": "പാർമസാൻ ചീസ്",
+   "aka": [
+    "parmesan"
+   ]
+  },
+  "pecorino": {
+   "name": "പെക്കോറിനോ ചീസ്",
+   "aka": [
+    "pecorino"
+   ]
+  },
+  "feta": {
+   "name": "ഫെറ്റ ചീസ്",
+   "aka": [
+    "feta"
+   ]
+  },
+  "halloumi": {
+   "name": "ഹലൂമി ചീസ്",
+   "aka": [
+    "halloumi"
+   ]
+  },
+  "queso_fresco": {
+   "name": "കേസോ ഫ്രെസ്കോ (വെള്ള ചീസ്)",
+   "aka": [
+    "queso fresco"
+   ]
+  },
+  "gruyere": {
+   "name": "ഗ്രൂയേർ ചീസ്",
+   "aka": [
+    "gruyere"
+   ]
+  },
+  "emmental": {
+   "name": "എമെന്റൽ ചീസ് (സ്വിസ് ചീസ്)",
+   "aka": [
+    "emmental",
+    "swiss cheese"
+   ]
+  },
+  "gouda": {
+   "name": "ഗൗഡ ചീസ്",
+   "aka": [
+    "gouda"
+   ]
+  },
+  "manchego": {
+   "name": "മാഞ്ചെഗോ ചീസ്",
+   "aka": [
+    "manchego"
+   ]
+  },
+  "ricotta": {
+   "name": "റിക്കോട്ട ചീസ്",
+   "aka": [
+    "ricotta"
+   ]
+  },
+  "mascarpone": {
+   "name": "മസ്കാർപോൺ ചീസ്",
+   "aka": [
+    "mascarpone"
+   ]
+  },
+  "cottage_cheese": {
+   "name": "കോട്ടേജ് ചീസ്",
+   "aka": [
+    "cottage cheese"
+   ]
+  },
+  "goat_cheese": {
+   "name": "ആട്ടിൻപാൽ ചീസ്",
+   "aka": [
+    "goat cheese"
+   ]
+  },
+  "cheese_curds": {
+   "name": "ചീസ് കർഡ്സ്",
+   "aka": [
+    "cheese curds"
+   ]
+  },
+  "dulce_de_leche": {
+   "name": "ദുൽസെ ദെ ലെചെ",
+   "aka": [
+    "dulce de leche"
+   ]
+  },
+  "vanilla_ice_cream": {
+   "name": "വാനില ഐസ്ക്രീം",
+   "aka": [
+    "vanilla ice cream"
+   ]
+  },
+  "egg": {
+   "name": "മുട്ട",
+   "aka": [
+    "mutta",
+    "egg"
+   ]
+  },
+  "egg_white": {
+   "name": "മുട്ടയുടെ വെള്ള",
+   "aka": [
+    "egg white"
+   ]
+  },
+  "egg_yolk": {
+   "name": "മുട്ടയുടെ മഞ്ഞക്കരു",
+   "aka": [
+    "egg yolk"
+   ]
+  },
+  "graham_crackers": {
+   "name": "ഗ്രഹാം ക്രാക്കേഴ്സ്",
+   "aka": [
+    "graham crackers",
+    "digestive biscuits"
+   ]
+  },
+  "soda_crackers": {
+   "name": "സോഡ ക്രാക്കേഴ്സ്",
+   "aka": [
+    "soda crackers"
+   ]
+  },
+  "beef_heart": {
+   "name": "ബീഫ് ഹൃദയം",
+   "aka": [
+    "beef heart"
+   ]
+  },
+  "aji_panca_paste": {
+   "name": "ആഹി പാങ്ക പേസ്റ്റ് (പെറു ചുവന്ന മുളക്)",
+   "aka": [
+    "aji panca"
+   ]
+  },
+  "purple_corn": {
+   "name": "ഉണങ്ങിയ പർപ്പിൾ ചോളം",
+   "aka": [
+    "purple corn"
+   ]
+  },
+  "pasilla_chili": {
+   "name": "പസിയ മുളക് (ഉണക്കിയത്)",
+   "aka": [
+    "pasilla"
+   ]
+  },
+  "mulato_chili": {
+   "name": "മുലാറ്റോ മുളക് (ഉണക്കിയത്)",
+   "aka": [
+    "mulato"
+   ]
+  },
+  "hominy": {
+   "name": "ഹോമിനി (വേവിച്ച ചോളം)",
+   "aka": [
+    "hominy"
+   ]
+  },
+  "corn_husks": {
+   "name": "ഉണങ്ങിയ ചോളത്തോൽ",
+   "aka": [
+    "corn husks"
+   ]
+  },
+  "grits": {
+   "name": "ഗ്രിറ്റ്സ് (തരിയുള്ള ചോളം)",
+   "aka": [
+    "grits"
+   ]
+  },
+  "cranberries": {
+   "name": "ക്രാൻബെറി",
+   "aka": [
+    "cranberries"
+   ]
+  },
+  "blue_cheese": {
+   "name": "ബ്ലൂ ചീസ്",
+   "aka": [
+    "blue cheese"
+   ]
+  },
+  "preserved_mustard_greens": {
+   "name": "ഉപ്പിലിട്ട കടുകിലച്ചീര (ചൈനീസ്)",
+   "aka": [
+    "preserved mustard greens",
+    "ya cai"
+   ]
+  },
+  "preserved_radish": {
+   "name": "ഉപ്പിലിട്ട റാഡിഷ് (ചൈനീസ്)",
+   "aka": [
+    "preserved radish",
+    "chai poh"
+   ]
+  },
+  "sweet_bean_sauce": {
+   "name": "സ്വീറ്റ് ബീൻ സോസ്",
+   "aka": [
+    "sweet bean sauce"
+   ]
+  },
+  "oysters": {
+   "name": "മുരിങ്ങ (ഓയിസ്റ്റർ)",
+   "aka": [
+    "oysters",
+    "muringa"
+   ]
+  },
+  "plum_sauce": {
+   "name": "പ്ലം സോസ്",
+   "aka": [
+    "plum sauce"
+   ]
+  },
+  "pickled_ginger": {
+   "name": "ഇഞ്ചി അച്ചാർ (സുഷി ഇഞ്ചി)",
+   "aka": [
+    "pickled ginger",
+    "gari"
+   ]
+  },
+  "fish_cake": {
+   "name": "ഫിഷ് കേക്ക്",
+   "aka": [
+    "fish cake"
+   ]
+  },
+  "kashk": {
+   "name": "കഷ്ക് (ഇറാനിയൻ മോര്)",
+   "aka": [
+    "kashk"
+   ]
+  },
+  "jameed": {
+   "name": "ജമീദ് (ഉണക്കിയ ഉപ്പുതൈര്)",
+   "aka": [
+    "jameed"
+   ]
+  },
+  "mahlab": {
+   "name": "മഹ്ലബ്",
+   "aka": [
+    "mahlab"
+   ]
+  },
+  "pepper_paste": {
+   "name": "ചുവന്ന കാപ്സിക്കം പേസ്റ്റ് (ടർക്കിഷ്)",
+   "aka": [
+    "pepper paste",
+    "biber salcasi"
+   ]
+  },
+  "pepper_soup_spice": {
+   "name": "പെപ്പർ സൂപ്പ് മസാല",
+   "aka": [
+    "pepper soup spice"
+   ]
+  },
+  "anise_seeds": {
+   "name": "അനിസീഡ് (സീമപ്പെരുംജീരകം)",
+   "aka": [
+    "anise",
+    "aniseed"
+   ]
+  },
+  "wheat_berries": {
+   "name": "മുഴു ഗോതമ്പ്",
+   "aka": [
+    "whole wheat",
+    "wheat berries",
+    "harees"
+   ]
+  },
+  "rye_flour": {
+   "name": "റൈ മാവ്",
+   "aka": [
+    "rye flour"
+   ]
+  },
+  "red_cabbage": {
+   "name": "ചുവന്ന കാബേജ്",
+   "aka": [
+    "red cabbage"
+   ]
+  },
+  "horseradish": {
+   "name": "ഹോഴ്സ്റാഡിഷ്",
+   "aka": [
+    "horseradish"
+   ]
+  },
+  "belgian_endive": {
+   "name": "ബെൽജിയൻ എൻഡീവ്",
+   "aka": [
+    "endive",
+    "chicory"
+   ]
+  },
+  "candied_peel": {
+   "name": "പഞ്ചസാരയിലിട്ട ഓറഞ്ച് തൊലി",
+   "aka": [
+    "candied peel"
+   ]
+  },
+  "prunes": {
+   "name": "ഉണക്ക പ്ലം (പ്രൂൺസ്)",
+   "aka": [
+    "prunes"
+   ]
+  },
+  "hazelnuts": {
+   "name": "ഹേസൽനട്ട്",
+   "aka": [
+    "hazelnuts"
+   ]
+  },
+  "green_tea_leaves": {
+   "name": "ഗ്രീൻ ടീ (ഇല)",
+   "aka": [
+    "green tea"
+   ]
+  },
+  "chaat_papdi": {
+   "name": "പാപ്ഡി (ചാട്ട് പൂരി)",
+   "aka": [
+    "papdi",
+    "papri"
+   ]
+  },
+  "sage": {
+   "name": "സേജ് (പച്ച ഇല)",
+   "aka": [
+    "sage"
+   ]
+  },
+  "dried_porcini": {
+   "name": "ഉണക്കിയ പോർച്ചിനി കൂൺ",
+   "aka": [
+    "porcini"
+   ]
+  },
+  "bomba_rice": {
+   "name": "പായെല്ല അരി (ബോംബ)",
+   "aka": [
+    "bomba",
+    "paella rice"
+   ]
+  },
+  "lard": {
+   "name": "പന്നിക്കൊഴുപ്പ് (ലാർഡ്)",
+   "aka": [
+    "lard"
+   ]
+  },
+  "vine_leaves": {
+   "name": "മുന്തിരി ഇല (ഉപ്പുവെള്ളത്തിൽ)",
+   "aka": [
+    "vine leaves",
+    "grape leaves"
+   ]
+  },
+  "sherry_vinegar": {
+   "name": "ഷെറി വിനാഗിരി",
+   "aka": [
+    "sherry vinegar"
+   ]
+  },
+  "ricotta_salata": {
+   "name": "റിക്കോട്ട സലാറ്റ (ഉപ്പിട്ട ഉണക്ക റിക്കോട്ട)",
+   "aka": [
+    "ricotta salata"
+   ]
+  },
+  "rice_ada": {
+   "name": "അരി അട (പായസത്തിന്)",
+   "aka": [
+    "ada",
+    "ari ada",
+    "palada"
+   ]
+  },
+  "fermented_tea_leaves": {
+   "name": "പുളിപ്പിച്ച തേയില (ലഫെ)",
+   "aka": [
+    "laphet",
+    "fermented tea leaves"
+   ]
+  },
+  "gotu_kola": {
+   "name": "കുടങ്ങൽ (മുത്തിൾ)",
+   "aka": [
+    "kudangal",
+    "muthil",
+    "gotu kola",
+    "brahmi"
+   ]
+  },
+  "fermented_fish_paste": {
+   "name": "പുളിപ്പിച്ച മീൻ പേസ്റ്റ്",
+   "aka": [
+    "fermented fish paste",
+    "prahok"
+   ]
+  },
+  "massaman_curry_paste": {
+   "name": "മസ്സമൻ കറി പേസ്റ്റ്",
+   "aka": [
+    "massaman curry paste"
+   ]
+  },
+  "gundruk": {
+   "name": "ഗുൻദ്രുക് (പുളിപ്പിച്ച ഉണക്കച്ചീര)",
+   "aka": [
+    "gundruk"
+   ]
+  },
+  "potato_salli": {
+   "name": "ഉരുളക്കിഴങ്ങ് സല്ലി (നേർത്ത ചിപ്സ്)",
+   "aka": [
+    "salli",
+    "potato sticks"
+   ]
+  },
+  "king_chili": {
+   "name": "ഭൂത് ജൊലോക്കിയ (രാജാ മുളക്)",
+   "aka": [
+    "bhut jolokia",
+    "ghost pepper",
+    "king chilli"
+   ]
+  },
+  "basmati_rice": {
+   "name": "ബസ്മതി അരി",
+   "aka": [
+    "basmati"
+   ]
+  },
+  "rice": {
+   "name": "അരി (വെള്ള, നീളമുള്ളത്)",
+   "aka": [
+    "ari",
+    "rice"
+   ]
+  },
+  "sona_masoori_rice": {
+   "name": "സോന മസൂരി അരി",
+   "aka": [
+    "sona masoori",
+    "ponni"
+   ]
+  },
+  "idli_rice": {
+   "name": "പുഴുങ്ങലരി (ഇഡ്ഡലി അരി)",
+   "aka": [
+    "puzhungalari",
+    "idli rice",
+    "boiled rice"
+   ]
+  },
+  "red_rice": {
+   "name": "മട്ട അരി (കേരള ചുവന്ന അരി)",
+   "aka": [
+    "matta",
+    "kuthari",
+    "red rice"
+   ]
+  },
+  "short_grain_aromatic_rice": {
+   "name": "ജീരകശാല / കൈമ അരി",
+   "aka": [
+    "jeerakasala",
+    "kaima",
+    "gobindobhog"
+   ]
+  },
+  "jasmine_rice": {
+   "name": "ജാസ്മിൻ അരി",
+   "aka": [
+    "jasmine rice"
+   ]
+  },
+  "sushi_rice": {
+   "name": "ജപ്പാനീസ് കുറിയ അരി (സുഷി അരി)",
+   "aka": [
+    "sushi rice"
+   ]
+  },
+  "arborio_rice": {
+   "name": "ആർബോറിയോ അരി (റിസോട്ടോ അരി)",
+   "aka": [
+    "arborio",
+    "risotto rice"
+   ]
+  },
+  "glutinous_rice": {
+   "name": "പശയുള്ള അരി (സ്റ്റിക്കി റൈസ്)",
+   "aka": [
+    "sticky rice",
+    "glutinous rice"
+   ]
+  },
+  "brown_rice": {
+   "name": "ബ്രൗൺ റൈസ് (തവിടുള്ള അരി)",
+   "aka": [
+    "brown rice"
+   ]
+  },
+  "black_rice": {
+   "name": "കറുത്ത അരി",
+   "aka": [
+    "black rice",
+    "kavuni"
+   ]
+  },
+  "puffed_rice": {
+   "name": "മലര് (അരിപ്പൊരി)",
+   "aka": [
+    "malar",
+    "pori",
+    "puffed rice",
+    "murmura"
+   ]
+  },
+  "flattened_rice": {
+   "name": "അവൽ",
+   "aka": [
+    "aval",
+    "poha"
+   ]
+  },
+  "rice_flour": {
+   "name": "അരിപ്പൊടി",
+   "aka": [
+    "aripodi",
+    "rice flour"
+   ]
+  },
+  "glutinous_rice_flour": {
+   "name": "പശയുള്ള അരിപ്പൊടി",
+   "aka": [
+    "glutinous rice flour",
+    "mochiko"
+   ]
+  },
+  "rice_cakes": {
+   "name": "കൊറിയൻ റൈസ് കേക്ക് (ടെക്ക്)",
+   "aka": [
+    "tteok",
+    "rice cakes"
+   ]
+  },
+  "atta": {
+   "name": "ഗോതമ്പുപൊടി (ആട്ട)",
+   "aka": [
+    "gothambu podi",
+    "atta",
+    "wheat flour"
+   ]
+  },
+  "maida": {
+   "name": "മൈദ",
+   "aka": [
+    "maida",
+    "all purpose flour"
+   ]
+  },
+  "bread_flour": {
+   "name": "ബ്രെഡ് മാവ്",
+   "aka": [
+    "bread flour"
+   ]
+  },
+  "semolina": {
+   "name": "റവ",
+   "aka": [
+    "rava",
+    "sooji",
+    "semolina"
+   ]
+  },
+  "broken_wheat": {
+   "name": "നുറുക്ക് ഗോതമ്പ്",
+   "aka": [
+    "nurukku gothambu",
+    "dalia",
+    "broken wheat"
+   ]
+  },
+  "bulgur": {
+   "name": "ബൾഗർ",
+   "aka": [
+    "bulgur"
+   ]
+  },
+  "freekeh": {
+   "name": "ഫ്രീക്കെ (പച്ച ഗോതമ്പ്)",
+   "aka": [
+    "freekeh"
+   ]
+  },
+  "couscous": {
+   "name": "കസ്കസ്",
+   "aka": [
+    "couscous"
+   ]
+  },
+  "pearl_barley": {
+   "name": "ബാർലി",
+   "aka": [
+    "barley"
+   ]
+  },
+  "rolled_oats": {
+   "name": "ഓട്സ്",
+   "aka": [
+    "oats"
+   ]
+  },
+  "cornmeal": {
+   "name": "ചോളപ്പൊടി",
+   "aka": [
+    "cholam podi",
+    "cornmeal",
+    "makki atta"
+   ]
+  },
+  "masa_harina": {
+   "name": "മാസ ഹരീന (ചോളമാവ്)",
+   "aka": [
+    "masa harina"
+   ]
+  },
+  "masarepa": {
+   "name": "മാസറേപ്പ (വേവിച്ച ചോളമാവ്)",
+   "aka": [
+    "masarepa"
+   ]
+  },
+  "ragi_flour": {
+   "name": "റാഗിപ്പൊടി (മുത്താറി)",
+   "aka": [
+    "ragi",
+    "muthari",
+    "panjappullu",
+    "finger millet"
+   ]
+  },
+  "jowar_flour": {
+   "name": "മണിച്ചോളപ്പൊടി (ജോവർ)",
+   "aka": [
+    "jowar",
+    "sorghum"
+   ]
+  },
+  "bajra_flour": {
+   "name": "കമ്പ് മാവ് (ബജ്‌റ)",
+   "aka": [
+    "bajra",
+    "pearl millet",
+    "kambu"
+   ]
+  },
+  "foxtail_millet": {
+   "name": "തിന",
+   "aka": [
+    "thina",
+    "foxtail millet"
+   ]
+  },
+  "teff_flour": {
+   "name": "ടെഫ് മാവ്",
+   "aka": [
+    "teff"
+   ]
+  },
+  "kuttu_atta": {
+   "name": "ബക്ക് വീറ്റ് മാവ് (കുട്ടു)",
+   "aka": [
+    "kuttu",
+    "buckwheat flour"
+   ]
+  },
+  "buckwheat_groats": {
+   "name": "മുഴു ബക്ക് വീറ്റ്",
+   "aka": [
+    "buckwheat",
+    "kasha"
+   ]
+  },
+  "singhara_atta": {
+   "name": "സിംഘാര മാവ് (വാട്ടർ ചെസ്റ്റ്നട്ട് മാവ്)",
+   "aka": [
+    "singhara atta"
+   ]
+  },
+  "rajgira_atta": {
+   "name": "രാജ്ഗിര മാവ് (ചീരവിത്ത് മാവ്)",
+   "aka": [
+    "rajgira",
+    "amaranth flour"
+   ]
+  },
+  "samak_rice": {
+   "name": "കുതിരവാലി (സാമക് അരി)",
+   "aka": [
+    "kuthiravali",
+    "samak",
+    "barnyard millet"
+   ]
+  },
+  "sabudana": {
+   "name": "ചൗവ്വരി",
+   "aka": [
+    "chowari",
+    "sago",
+    "sabudana"
+   ]
+  },
+  "quinoa": {
+   "name": "കിനോവ",
+   "aka": [
+    "quinoa"
+   ]
+  },
+  "gari": {
+   "name": "ഗാരി (കപ്പത്തരി)",
+   "aka": [
+    "gari",
+    "cassava"
+   ]
+  },
+  "spaghetti": {
+   "name": "സ്പഗെറ്റി",
+   "aka": [
+    "spaghetti",
+    "pasta"
+   ]
+  },
+  "short_pasta": {
+   "name": "പാസ്ത (പെന്നെ/മക്രോണി)",
+   "aka": [
+    "pasta",
+    "macaroni",
+    "penne"
+   ]
+  },
+  "lasagne_sheets": {
+   "name": "ലസാനിയ ഷീറ്റ്",
+   "aka": [
+    "lasagne"
+   ]
+  },
+  "egg_noodles": {
+   "name": "എഗ്ഗ് നൂഡിൽസ്",
+   "aka": [
+    "egg noodles"
+   ]
+  },
+  "hakka_noodles": {
+   "name": "ഹക്ക നൂഡിൽസ്",
+   "aka": [
+    "hakka noodles",
+    "noodles"
+   ]
+  },
+  "ramen_noodles": {
+   "name": "റാമെൻ നൂഡിൽസ്",
+   "aka": [
+    "ramen"
+   ]
+  },
+  "udon": {
+   "name": "ഉഡോൺ നൂഡിൽസ്",
+   "aka": [
+    "udon"
+   ]
+  },
+  "soba": {
+   "name": "സോബ നൂഡിൽസ്",
+   "aka": [
+    "soba"
+   ]
+  },
+  "rice_noodles": {
+   "name": "പരന്ന റൈസ് നൂഡിൽസ്",
+   "aka": [
+    "rice noodles"
+   ]
+  },
+  "rice_vermicelli": {
+   "name": "അരി സേമിയ",
+   "aka": [
+    "ari semiya",
+    "rice vermicelli",
+    "idiyappam"
+   ]
+  },
+  "glass_noodles": {
+   "name": "ഗ്ലാസ് നൂഡിൽസ്",
+   "aka": [
+    "glass noodles"
+   ]
+  },
+  "wheat_vermicelli": {
+   "name": "സേമിയ",
+   "aka": [
+    "semiya",
+    "vermicelli"
+   ]
+  },
+  "rice_paper": {
+   "name": "റൈസ് പേപ്പർ (റാപ്പർ)",
+   "aka": [
+    "rice paper"
+   ]
+  },
+  "dumpling_wrappers": {
+   "name": "മോമോ റാപ്പർ (ഡംപ്ലിങ് ഷീറ്റ്)",
+   "aka": [
+    "momo wrappers",
+    "dumpling wrappers"
+   ]
+  },
+  "spring_roll_wrappers": {
+   "name": "സ്പ്രിങ് റോൾ ഷീറ്റ് (സമൂസ പട്ടി)",
+   "aka": [
+    "spring roll sheets",
+    "samosa patti"
+   ]
+  },
+  "phyllo_dough": {
+   "name": "ഫിലോ പേസ്ട്രി",
+   "aka": [
+    "phyllo",
+    "filo"
+   ]
+  },
+  "puff_pastry": {
+   "name": "പഫ് പേസ്ട്രി",
+   "aka": [
+    "puff pastry"
+   ]
+  },
+  "white_bread": {
+   "name": "ബ്രെഡ് (വെള്ള)",
+   "aka": [
+    "bread",
+    "white bread"
+   ]
+  },
+  "whole_wheat_bread": {
+   "name": "ബ്രൗൺ ബ്രെഡ് (ഗോതമ്പ് ബ്രെഡ്)",
+   "aka": [
+    "brown bread"
+   ]
+  },
+  "pav": {
+   "name": "പാവ് (മൃദുവായ ബൺ)",
+   "aka": [
+    "pav",
+    "bun"
+   ]
+  },
+  "burger_buns": {
+   "name": "ബർഗർ ബൺ",
+   "aka": [
+    "burger buns"
+   ]
+  },
+  "baguette": {
+   "name": "ബാഗെറ്റ് (ഫ്രഞ്ച് ബ്രെഡ്)",
+   "aka": [
+    "baguette"
+   ]
+  },
+  "rye_bread": {
+   "name": "റൈ ബ്രെഡ്",
+   "aka": [
+    "rye bread"
+   ]
+  },
+  "pita_bread": {
+   "name": "പിറ്റ ബ്രെഡ് (ഖുബ്ബൂസ്)",
+   "aka": [
+    "pita",
+    "khubz",
+    "kubboos"
+   ]
+  },
+  "flour_tortillas": {
+   "name": "മൈദ ടോർട്ടിയ",
+   "aka": [
+    "flour tortillas"
+   ]
+  },
+  "corn_tortillas": {
+   "name": "ചോള ടോർട്ടിയ",
+   "aka": [
+    "corn tortillas"
+   ]
+  }
+ }
+}
