@@ -240,9 +240,13 @@
   "recipes": [
    "chocolate-chip-cookies",
    "mince-pies",
+   "chicken-andouille-gumbo",
+   "butter-tarts",
+   "flan-cubano",
    "beef-tibs",
    "kare-kare",
    "buche-de-noel",
+   "satsivi",
    "christstollen",
    "groundnut-soup",
    "bebinca",
@@ -252,6 +256,7 @@
    "appam",
    "murgh-musallam",
    "jollof-rice",
+   "gravlax",
    "barszcz-wigilijny",
    "arroz-doce",
    "olivier-salad",
@@ -261,6 +266,8 @@
    "kutia",
    "cranberry-sauce",
    "roast-beef-yorkshire-pudding",
+   "nanaimo-bars",
+   "lechon-asado",
    "doro-wat",
    "leche-flan",
    "gratin-dauphinois",
@@ -270,14 +277,7 @@
    "struffoli",
    "pilau-kenyan",
    "fish-molee",
-   "moi-moi",
-   "bigos",
-   "bolo-rei",
-   "seledka-pod-shuboy",
-   "koeksisters",
-   "varenyky-z-kartopleyu",
-   "eggnog",
-   "sticky-toffee-pudding"
+   "moi-moi"
   ],
   "window": {
    "from": "12-01",
@@ -424,6 +424,7 @@
   "description": "Comforting dishes for a shared table.",
   "recipes": [
    "apple-pie",
+   "maque-choux",
    "pecan-pie",
    "baked-mac-and-cheese",
    "skillet-cornbread",
@@ -451,12 +452,15 @@
    "kosha-mangsho",
    "champaran-mutton",
    "apple-crumble",
+   "chicken-andouille-gumbo",
+   "poutine",
    "ginger-milk-curd",
    "chicken-chettinad",
    "mahshi-kromb",
    "thereed",
    "arroz-caldo",
    "boeuf-bourguignon",
+   "khinkali",
    "christstollen",
    "pork-vindaloo",
    "avgolemono-soup",
@@ -478,11 +482,8 @@
    "bessara",
    "badam-halwa",
    "aloo-tama",
-   "chak-hao-kheer",
-   "hot-and-sour-soup",
-   "manda-pitha",
-   "aloo-gosht",
-   "ash-reshteh"
+   "artsoppa-med-pannkakor",
+   "chak-hao-kheer"
   ],
   "window": {
    "from": "12-01",
@@ -502,9 +503,11 @@
    "sattu-sharbat",
    "fish-and-chips",
    "shan-tofu-salad",
+   "jambalaya",
    "vendakkai-mandi",
    "mesakaa",
    "moules-marinieres",
+   "ajapsandali",
    "schwabischer-kartoffelsalat",
    "sol-kadhi",
    "briam",
@@ -522,6 +525,7 @@
    "zaalouk",
    "malai-kulfi",
    "zobo",
+   "gravlax",
    "masor-tenga",
    "di-san-xian",
    "dahi-bara-aloo-dum",
@@ -530,10 +534,7 @@
    "mizeria",
    "arroz-de-marisco",
    "boondi-raita",
-   "ker-sangri",
-   "dry-fried-green-beans",
-   "rojak-singapore",
-   "chakalaka"
+   "ker-sangri"
   ],
   "window": {
    "from": "04-01",
@@ -603,8 +604,11 @@
    "sattu-sharbat",
    "mushy-peas",
    "shan-khao-swe",
+   "maque-choux",
    "beef-lok-lak",
+   "bannock",
    "beef-chow-fun",
+   "cuban-sandwich",
    "balaleet",
    "beef-tibs",
    "croque-monsieur",
@@ -630,12 +634,9 @@
    "char-kway-teow",
    "moroccan-carrot-salad",
    "chatamari",
+   "lohikeitto",
    "aloo-pitika",
-   "hot-and-sour-soup",
-   "santula",
-   "chana-chaat",
-   "akuri",
-   "salad-shirazi"
+   "hot-and-sour-soup"
   ]
  },
  {
@@ -649,12 +650,16 @@
    "aloo-posto",
    "sattu-sharbat",
    "apple-crumble",
+   "red-beans-and-rice",
+   "bannock",
    "gai-lan-garlic",
    "vendakkai-mandi",
+   "moros-y-cristianos",
    "ful-medames",
    "atakilt-wat",
    "ginataang-kalabasa",
    "salade-de-lentilles-du-puy",
+   "ajapsandali",
    "linseneintopf",
    "red-red",
    "alsande-tonak",
@@ -677,12 +682,8 @@
    "kangkung-belacan",
    "bessara",
    "aloo-ko-achar",
-   "aloo-pitika",
-   "cong-you-bing",
-   "pakhala-bhata",
-   "bun-kebab",
-   "acorda-alentejana",
-   "aloo-gobi"
+   "artsoppa-med-pannkakor",
+   "aloo-pitika"
   ]
  },
  {
@@ -697,7 +698,9 @@
    "litti-chokha",
    "fish-and-chips",
    "mohinga",
+   "beignets",
    "bai-sach-chrouk",
+   "poutine",
    "beef-chow-fun",
    "hawawshi",
    "turon",
@@ -727,9 +730,7 @@
    "bifana",
    "amritsari-fish",
    "mirchi-vada",
-   "pastels",
-   "dan-dan-noodles",
-   "chai-tow-kway"
+   "pastels"
   ]
  },
  {
@@ -745,10 +746,14 @@
    "champaran-mutton",
    "cullen-skink",
    "kyet-thar-hin",
+   "chicken-andouille-gumbo",
+   "quebec-split-pea-soup",
+   "moros-y-cristianos",
    "chicken-machboos",
    "atakilt-wat",
    "arroz-caldo",
    "boeuf-bourguignon",
+   "ajapsandali",
    "linseneintopf",
    "khatkhate",
    "avgolemono-soup",
@@ -767,16 +772,12 @@
    "varan-bhaat",
    "bessara",
    "jollof-rice",
+   "artsoppa-med-pannkakor",
    "jadoh",
    "dalma",
    "aloo-gosht",
    "dhansak",
-   "ash-reshteh",
-   "bigos",
-   "arroz-de-marisco",
-   "keema-matar",
-   "grechka-s-gribami",
-   "mafe"
+   "ash-reshteh"
   ]
  },
  {
@@ -790,6 +791,7 @@
    "tehri",
    "sattu-paratha",
    "cornish-pasty",
+   "cuban-sandwich",
    "quiche-lorraine",
    "schwabischer-kartoffelsalat",
    "spanakopita",
@@ -822,8 +824,7 @@
    "khaman-dhokla",
    "dorayaki",
    "gobhi-paratha",
-   "lemon-rice",
-   "methi-thepla"
+   "lemon-rice"
   ]
  },
  {
@@ -858,6 +859,7 @@
    "nasi-lemak",
    "msemen",
    "akara",
+   "karjalanpiirakka",
    "cong-you-bing",
    "lahori-chanay",
    "akuri",
@@ -869,8 +871,7 @@
    "biscuits-and-sausage-gravy",
    "hoppers",
    "fatteh-hummus",
-   "adai",
-   "moo-ping"
+   "adai"
   ]
  },
  {
@@ -883,6 +884,7 @@
    "ulava-charu",
    "mohinga",
    "kuy-teav",
+   "quebec-split-pea-soup",
    "wonton-noodle-soup",
    "sinigang-na-baboy",
    "gujarati-kadhi",
@@ -928,6 +930,7 @@
    "jhalmuri",
    "sattu-sharbat",
    "laphet-thoke",
+   "nanaimo-bars",
    "salade-nicoise",
    "sol-kadhi",
    "horiatiki",
@@ -937,6 +940,7 @@
    "sambharam",
    "tabbouleh",
    "kakdichi-koshimbir",
+   "gravlax",
    "singju",
    "pakhala-bhata",
    "chana-chaat",
@@ -960,9 +964,7 @@
    "pani-puri",
    "insalata-caprese",
    "punjabi-lassi",
-   "yu-sheng",
-   "pan-con-tomate",
-   "pol-sambol"
+   "yu-sheng"
   ]
  },
  {
@@ -995,6 +997,7 @@
    "apam-balik",
    "malai-kulfi",
    "puff-puff",
+   "kottbullar",
    "tomato-egg-stir-fry",
    "ravo",
    "chelow-tahdig",
@@ -1008,8 +1011,7 @@
    "dosa",
    "cha-yen",
    "sehriyeli-pilav",
-   "mangalore-buns",
-   "syrnyky"
+   "mangalore-buns"
   ]
  },
  {
@@ -1025,11 +1027,15 @@
    "chingri-malai-curry",
    "mince-pies",
    "laphet-thoke",
+   "beignets",
+   "nanaimo-bars",
    "char-siu",
    "kola-urundai",
+   "lechon-asado",
    "luqaimat",
    "kare-kare",
    "buche-de-noel",
+   "badrijani-nigvzit",
    "currywurst",
    "chicken-cafreal",
    "arni-me-patates-sto-fourno",
@@ -1052,11 +1058,7 @@
    "chicken-changezi",
    "aloo-ko-achar",
    "jollof-rice",
-   "sikkimese-veg-momo",
-   "jiaozi-pork-cabbage",
-   "dahi-bara-aloo-dum",
-   "chapli-kebab",
-   "patra-ni-machhi"
+   "gravlax"
   ]
  },
  {
@@ -1073,12 +1075,16 @@
    "thekua",
    "mince-pies",
    "sanwin-makin",
+   "chicken-andouille-gumbo",
+   "nanaimo-bars",
    "char-siu",
    "ennai-kathirikai-kuzhambu",
+   "flan-cubano",
    "basbousa",
    "injera",
    "chicken-adobo",
    "boeuf-bourguignon",
+   "badrijani-nigvzit",
    "christstollen",
    "shito",
    "bebinca",
@@ -1099,11 +1105,7 @@
    "chebakia",
    "malai-kulfi",
    "aloo-ko-achar",
-   "zobo",
-   "jiaozi-pork-cabbage",
-   "haleem-pakistani",
-   "lagan-nu-custard",
-   "fesenjan"
+   "zobo"
   ]
  }
 ]

@@ -1,0 +1,1259 @@
+{
+ "cuisine": "nordic",
+ "recipes": [
+  {
+   "id": "gravlax",
+   "title": "Gravlax with Mustard-Dill Sauce",
+   "country": "SE",
+   "cuisine": "nordic",
+   "course": "snack",
+   "description": "Silky salmon cured with sugar, salt and dill, sliced thin with a sweet mustard sauce.",
+   "story": "Gravlax means buried salmon: medieval Scandinavian fishermen preserved salmon by salting it and burying it in the sand. Today it is cured in the fridge and is a centrepiece of the Swedish Christmas table and Midsummer spreads.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "no-cook",
+    "make-ahead",
+    "party",
+    "festive",
+    "high-protein"
+   ],
+   "seasons": [
+    "christmas",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "salmon",
+     "qty": 800,
+     "unit": "g",
+     "note": "very fresh, skin-on centre fillet, previously frozen for safety"
+    },
+    {
+     "id": "sugar",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "id": "salt",
+     "qty": 50,
+     "unit": "g",
+     "note": "coarse"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "crushed"
+    },
+    {
+     "id": "dill",
+     "qty": 1,
+     "unit": "handful",
+     "note": "roughly chopped, with stalks"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "sweet or Dijon",
+     "group": "Mustard sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Mustard sauce"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Mustard sauce"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Mustard sauce"
+    },
+    {
+     "id": "dill",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "finely chopped",
+     "group": "Mustard sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Remove any pin bones from the salmon and pat dry."
+    },
+    {
+     "text": "Mix the sugar, salt and crushed pepper."
+    },
+    {
+     "text": "Cut the fillet in half crosswise. Rub the cure over the flesh, scatter thickly with dill and sandwich the halves flesh to flesh, skin outward."
+    },
+    {
+     "text": "Wrap tightly in cling film, set in a dish with a light weight on top and refrigerate for 48 hours, turning every 12 hours.",
+     "timerSec": 172800
+    },
+    {
+     "text": "Unwrap, scrape off the dill and cure and pat dry."
+    },
+    {
+     "text": "For the sauce, whisk the mustard, sugar and vinegar, then slowly whisk in the oil until thick and stir in the dill."
+    },
+    {
+     "text": "Slice the salmon very thinly at an angle away from the skin and serve with the sauce, rye bread and boiled potatoes."
+    }
+   ],
+   "tips": [
+    "Freezing the salmon for at least 24 hours before curing is a recommended safety step for raw fish."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#F08A5D",
+     "#4E8A3C",
+     "#E8C547"
+    ]
+   }
+  },
+  {
+   "id": "kottbullar",
+   "title": "Köttbullar (Swedish Meatballs)",
+   "country": "SE",
+   "cuisine": "nordic",
+   "course": "main",
+   "description": "Small, tender meatballs in a creamy brown gravy with lingonberry jam and mashed potato.",
+   "story": "Köttbullar are Swedish everyday food and a fixture of the Christmas smörgåsbord. They are traditionally served with cream sauce, lingonberry jam, pickled cucumber and mashed or boiled potatoes.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "kid-friendly",
+    "festive"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_mince",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "id": "pork_mince",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "milk",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "very finely chopped"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "allspice",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "ground"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Gravy"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 400,
+     "unit": "ml",
+     "group": "Gravy"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 150,
+     "unit": "ml",
+     "group": "Gravy"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Gravy"
+    },
+    {
+     "id": "fruit_jam",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "lingonberry",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the breadcrumbs in the milk for 5 minutes. Soften the onion in a little of the butter without browning and cool."
+    },
+    {
+     "text": "Mix the meat, soaked crumbs, onion, egg, allspice, salt and pepper until smooth and slightly sticky."
+    },
+    {
+     "text": "With wet hands roll into balls about 3 cm across."
+    },
+    {
+     "text": "Melt the remaining butter in a large frying pan over medium heat and fry the meatballs in batches, shaking the pan, until browned all over and cooked through.",
+     "timerSec": 600
+    },
+    {
+     "text": "Lift out the meatballs. Stir the flour into the pan fat for 1 minute, then whisk in the stock and cream and simmer until smooth and thickened.",
+     "timerSec": 300
+    },
+    {
+     "text": "Season the gravy with soy sauce, salt and pepper, return the meatballs and warm through."
+    },
+    {
+     "text": "Serve with mashed potatoes, lingonberry jam and quick-pickled cucumber."
+    }
+   ],
+   "tips": [
+    "A splash of soy sauce is a common Swedish trick for colour and savouriness in the gravy."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A4A2A",
+     "#E9D9B8",
+     "#B3263A"
+    ]
+   }
+  },
+  {
+   "id": "kanelbullar",
+   "title": "Kanelbullar (Cinnamon Buns)",
+   "country": "SE",
+   "cuisine": "nordic",
+   "course": "snack",
+   "description": "Soft cardamom-scented buns twisted with cinnamon butter and topped with pearl sugar.",
+   "story": "Cinnamon buns are central to fika, the Swedish coffee break, and 4 October is celebrated in Sweden as Cinnamon Bun Day. Cardamom in the dough gives them their Nordic character.",
+   "servings": 20,
+   "prepMin": 45,
+   "cookMin": 12,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 500,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 7,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "milk",
+     "qty": 250,
+     "unit": "ml",
+     "note": "lukewarm",
+     "group": "Dough"
+    },
+    {
+     "id": "sugar",
+     "qty": 70,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "butter",
+     "qty": 75,
+     "unit": "g",
+     "note": "soft",
+     "group": "Dough"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "butter",
+     "qty": 100,
+     "unit": "g",
+     "note": "very soft",
+     "group": "Filling"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 80,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten",
+     "group": "Topping"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "coarse or crushed sugar cubes",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the yeast into the warm milk with a pinch of the sugar and leave 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Knead with the flour, sugar, butter, cardamom and salt into a soft, glossy dough, about 10 minutes. Cover and rise until doubled.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Beat the filling ingredients to a smooth paste."
+    },
+    {
+     "text": "Roll the dough into a 30 x 50 cm rectangle, spread with the filling and roll up from the long side."
+    },
+    {
+     "text": "Cut into 20 slices and set them cut side up in paper cases or on lined trays. Cover and rise until puffy.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Heat the oven to 220 C. Brush the buns with egg and sprinkle with coarse sugar."
+    },
+    {
+     "text": "Bake until golden brown.",
+     "timerSec": 600
+    },
+    {
+     "text": "Cool under a clean towel to keep them soft."
+    }
+   ],
+   "tips": [
+    "Freshly ground cardamom seeds give a much stronger flavour than pre-ground."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#C98A3A",
+     "#F3E3C3",
+     "#7A4A2A"
+    ]
+   }
+  },
+  {
+   "id": "janssons-frestelse",
+   "title": "Jansson's Temptation",
+   "country": "SE",
+   "cuisine": "nordic",
+   "course": "side",
+   "description": "Creamy baked potato gratin layered with onions and sweet Swedish sprats.",
+   "story": "Jansson's Temptation is one of the classic dishes of the Swedish Christmas julbord. The fish used in Sweden is ansjovis, sprats cured in a sweet spiced brine, which are quite different from Mediterranean anchovies.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 50,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "comfort"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "kg",
+     "note": "peeled, cut into thin matchsticks"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "id": "anchovy_fillets",
+     "qty": 12,
+     "unit": "piece",
+     "note": "Swedish-style spiced sprats, with 2 tbsp of their brine"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "id": "milk",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200 C and butter a baking dish."
+    },
+    {
+     "text": "Soften the onions in half the butter over medium-low heat until translucent, about 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Spread a third of the potatoes in the dish, top with half the onions and half the fish, then repeat and finish with the rest of the potatoes."
+    },
+    {
+     "text": "Mix the cream, milk, fish brine and white pepper and pour about two-thirds over the potatoes."
+    },
+    {
+     "text": "Scatter with breadcrumbs, dot with the remaining butter and bake 25 minutes.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Pour over the rest of the cream and bake until the potatoes are tender and the top is golden.",
+     "timerSec": 1200
+    }
+   ],
+   "tips": [
+    "Taste the fish first; little extra salt is usually needed."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E9CD8A",
+     "#F7F0DE",
+     "#B07A3C"
+    ]
+   }
+  },
+  {
+   "id": "artsoppa-med-pannkakor",
+   "title": "Ärtsoppa with Pancakes",
+   "country": "SE",
+   "cuisine": "nordic",
+   "course": "soup",
+   "description": "Thick yellow pea soup with mustard, followed by thin pancakes with jam.",
+   "story": "Pea soup followed by pancakes is the traditional Thursday dinner in Sweden, a custom that goes back centuries. In Finland the same soup, hernekeitto, is also eaten on Thursdays.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 110,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "budget",
+    "comfort"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "yellow_split_peas",
+     "qty": 500,
+     "unit": "g",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "ham",
+     "qty": 400,
+     "unit": "g",
+     "note": "smoked ham hock or gammon piece"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "dried_marjoram",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_thyme",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 6,
+     "unit": "tsp",
+     "note": "to serve"
+    },
+    {
+     "id": "maida",
+     "qty": 150,
+     "unit": "g",
+     "group": "Pancakes"
+    },
+    {
+     "id": "milk",
+     "qty": 450,
+     "unit": "ml",
+     "group": "Pancakes"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Pancakes"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g",
+     "note": "melted",
+     "group": "Pancakes"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Pancakes"
+    },
+    {
+     "id": "fruit_jam",
+     "qty": 6,
+     "unit": "tbsp",
+     "note": "strawberry or lingonberry",
+     "group": "Pancakes"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 150,
+     "unit": "ml",
+     "note": "whipped",
+     "optional": true,
+     "group": "Pancakes"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the peas and put them in a large pot with the water, ham, onion and carrot. Bring to a boil and skim off the foam."
+    },
+    {
+     "text": "Simmer partly covered, stirring now and then, until the peas collapse into a thick soup.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Lift out the ham, cut it into pieces and return to the pot. Season with marjoram, thyme and salt."
+    },
+    {
+     "text": "For the pancakes, whisk the flour with half the milk until smooth, then whisk in the rest of the milk, the eggs, melted butter and salt. Rest 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Fry thin pancakes in a hot buttered pan, about 1 minute per side, stacking them as you go.",
+     "timerSec": 90
+    },
+    {
+     "text": "Serve the soup with mustard on the side, followed by the pancakes with jam and cream."
+    }
+   ],
+   "tips": [
+    "Leave out the ham and use vegetable stock for a vegan soup."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9B840",
+     "#C98A3A",
+     "#B3263A"
+    ]
+   }
+  },
+  {
+   "id": "farikal",
+   "title": "Fårikål (Lamb and Cabbage)",
+   "country": "SE",
+   "cuisine": "nordic",
+   "course": "main",
+   "description": "Lamb and cabbage layered with whole black peppercorns and slowly stewed until meltingly tender.",
+   "story": "Fårikål, literally sheep in cabbage, has been voted Norway's national dish. It is made in autumn when the lambs come down from mountain pastures, and the last Thursday of September is celebrated as Fårikål Day.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 150,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "budget",
+    "high-protein"
+   ],
+   "seasons": [
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb",
+     "qty": 1500,
+     "unit": "g",
+     "note": "shoulder or neck on the bone, in chunks"
+    },
+    {
+     "id": "cabbage",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 1.5 kg, cut into wedges"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "whole"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "kg",
+     "note": "boiled, to serve"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put a layer of lamb, fatty side down, in a large heavy pot, then a layer of cabbage wedges."
+    },
+    {
+     "text": "Sprinkle each layer with salt, peppercorns and a little flour, and repeat until everything is used, ending with cabbage."
+    },
+    {
+     "text": "Pour in the water, bring to a boil, then cover tightly and simmer on very low heat until the lamb falls from the bone.",
+     "timerSec": 9000
+    },
+    {
+     "text": "Shake the pot occasionally rather than stirring so the layers stay intact; add a little water if it runs dry."
+    },
+    {
+     "text": "Serve straight from the pot with boiled potatoes and parsley, warning diners about the whole peppercorns."
+    }
+   ],
+   "tips": [
+    "Fårikål tastes even better reheated the next day."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#D9D2B8",
+     "#7A8C4A",
+     "#8A5A3A"
+    ]
+   }
+  },
+  {
+   "id": "karjalanpiirakka",
+   "title": "Karelian Pies",
+   "country": "SE",
+   "cuisine": "nordic",
+   "course": "snack",
+   "description": "Thin rye-crusted pastries filled with creamy rice porridge and topped with egg butter.",
+   "story": "Karjalanpiirakka come from the Karelia region on the border of Finland and Russia and are now eaten all over Finland. They are traditionally served warm with munavoi, butter mashed with chopped egg.",
+   "servings": 16,
+   "prepMin": 60,
+   "cookMin": 70,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "breakfast",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 200,
+     "unit": "g",
+     "note": "short-grain",
+     "group": "Rice porridge"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "group": "Rice porridge"
+    },
+    {
+     "id": "milk",
+     "qty": 1,
+     "unit": "l",
+     "group": "Rice porridge"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Rice porridge"
+    },
+    {
+     "id": "rye_flour",
+     "qty": 200,
+     "unit": "g",
+     "group": "Rye crust"
+    },
+    {
+     "id": "maida",
+     "qty": 60,
+     "unit": "g",
+     "group": "Rye crust"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "note": "cold",
+     "group": "Rye crust"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Rye crust"
+    },
+    {
+     "id": "butter",
+     "qty": 150,
+     "unit": "g",
+     "note": "50 g melted for brushing, 100 g soft for the egg butter",
+     "group": "To finish"
+    },
+    {
+     "id": "milk",
+     "qty": 100,
+     "unit": "ml",
+     "note": "for brushing",
+     "group": "To finish"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "hard-boiled, finely chopped",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the rice in the water until absorbed, then add the milk and cook on low heat, stirring often, until thick and creamy. Season and cool.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Mix the rye flour, plain flour, water and salt into a firm dough, then roll into a log and cut 16 pieces."
+    },
+    {
+     "text": "Roll each piece very thinly into a 15 cm oval on a floured surface."
+    },
+    {
+     "text": "Heat the oven to 275 C or as hot as it goes."
+    },
+    {
+     "text": "Spread 2 tablespoons of porridge along each oval, leaving a border, then fold the edges up over the filling and pinch them into a crimped rim, leaving the centre open."
+    },
+    {
+     "text": "Bake on a lined tray until the crust is crisp and the filling has brown spots.",
+     "timerSec": 900
+    },
+    {
+     "text": "Mix the melted butter with the milk, brush it over the hot pies and stack them under a towel to soften."
+    },
+    {
+     "text": "Mash the soft butter with the chopped eggs and salt and spread on the warm pies."
+    }
+   ],
+   "tips": [
+    "A very hot oven is key; the pies should bake quickly so the crust stays pliable after brushing."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#8C6239",
+     "#F2E6C8",
+     "#E9C46A"
+    ]
+   }
+  },
+  {
+   "id": "risalamande",
+   "title": "Risalamande with Cherry Sauce",
+   "country": "SE",
+   "cuisine": "nordic",
+   "course": "dessert",
+   "description": "Cold vanilla rice pudding folded with whipped cream and almonds under hot cherry sauce.",
+   "story": "Risalamande is the traditional Danish Christmas Eve dessert. One whole almond is hidden in the bowl, and whoever finds it wins a small gift, often a marzipan pig.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 40,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "sweet",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 150,
+     "unit": "g",
+     "note": "short-grain pudding rice"
+    },
+    {
+     "id": "water",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "milk",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "almonds",
+     "qty": 75,
+     "unit": "g",
+     "note": "blanched, chopped, plus 1 whole"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 300,
+     "unit": "ml",
+     "note": "whipped to soft peaks"
+    },
+    {
+     "id": "cherries",
+     "qty": 400,
+     "unit": "g",
+     "note": "pitted, jarred with their juice",
+     "group": "Cherry sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Cherry sauce"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Cherry sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the rice in the water for 2 minutes, then add the milk and bring to a simmer."
+    },
+    {
+     "text": "Cook covered on the lowest heat, stirring often, until thick and creamy.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Stir in the vanilla and cool completely; this can be done the day before."
+    },
+    {
+     "text": "Fold the sugar, chopped almonds and whipped cream into the cold rice, then hide the whole almond in it."
+    },
+    {
+     "text": "For the sauce, heat the cherries and juice with the sugar, thicken with the cornstarch mixed with a little water and simmer 1 minute."
+    },
+    {
+     "text": "Serve the cold pudding with the hot cherry sauce poured over."
+    }
+   ],
+   "tips": [
+    "Make the rice porridge the day before; it must be completely cold before the cream goes in."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F7F2E6",
+     "#8E1B2E",
+     "#E8D9B5"
+    ]
+   }
+  },
+  {
+   "id": "lohikeitto",
+   "title": "Lohikeitto (Finnish Salmon Soup)",
+   "country": "SE",
+   "cuisine": "nordic",
+   "course": "soup",
+   "description": "A gentle, creamy soup of salmon, potatoes and leek, scattered with lots of dill.",
+   "story": "Lohikeitto is one of Finland's best-loved everyday soups, eaten year-round. Allspice and dill give it its characteristic Nordic flavour.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "quick",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "salmon",
+     "qty": 500,
+     "unit": "g",
+     "note": "skinless, in chunks"
+    },
+    {
+     "id": "potato",
+     "qty": 500,
+     "unit": "g",
+     "note": "waxy, cubed"
+    },
+    {
+     "id": "leek",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "butter",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "id": "allspice",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "dill",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter in a pot over medium heat and soften the leek for 4 minutes without browning.",
+     "timerSec": 240
+    },
+    {
+     "text": "Add the water, potatoes, carrot, allspice, bay and salt and simmer until the potatoes are just tender.",
+     "timerSec": 900
+    },
+    {
+     "text": "Pour in the cream and bring back to a gentle simmer."
+    },
+    {
+     "text": "Add the salmon and poach on low heat until it just turns opaque, 4 to 5 minutes; do not stir too much or it will break up.",
+     "timerSec": 300
+    },
+    {
+     "text": "Season, stir in most of the dill and serve with the rest on top and rye bread on the side."
+    }
+   ],
+   "tips": [
+    "Do not let the soup boil once the salmon is in, or the fish turns dry."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2E6D0",
+     "#F08A5D",
+     "#4E8A3C"
+    ]
+   }
+  },
+  {
+   "id": "lussekatter",
+   "title": "Lussekatter (Saffron Buns)",
+   "country": "SE",
+   "cuisine": "nordic",
+   "course": "bread",
+   "description": "Golden saffron buns curled into S-shapes and studded with raisins.",
+   "story": "Lussekatter are baked for Saint Lucia's Day on 13 December, when children in white gowns sing in candlelit processions across Sweden. They are eaten all through Advent and Christmas.",
+   "servings": 20,
+   "prepMin": 45,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "sweet"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "saffron",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "threads, about 0.5 g"
+    },
+    {
+     "id": "sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "id": "milk",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "id": "butter",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "id": "curd",
+     "qty": 100,
+     "unit": "g",
+     "note": "plain yogurt or quark"
+    },
+    {
+     "id": "maida",
+     "qty": 520,
+     "unit": "g"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten, for glazing"
+    },
+    {
+     "id": "raisins",
+     "qty": 40,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grind the saffron with a teaspoon of the sugar to a fine powder."
+    },
+    {
+     "text": "Warm the milk and butter until the butter melts, then cool to lukewarm and stir in the saffron and yeast."
+    },
+    {
+     "text": "Knead with the remaining sugar, yogurt, flour and salt into a soft, smooth golden dough, about 10 minutes. Cover and rise until doubled.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Divide into 20 pieces, roll each into a 20 cm rope and curl both ends in opposite directions into an S shape."
+    },
+    {
+     "text": "Set on lined trays, cover and rise until puffy.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the oven to 225 C. Brush with egg and press a raisin into the centre of each curl."
+    },
+    {
+     "text": "Bake until golden.",
+     "timerSec": 540
+    },
+    {
+     "text": "Cool under a towel so they stay soft."
+    }
+   ],
+   "tips": [
+    "Grinding the saffron with sugar spreads its colour and flavour evenly through the dough."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#F2B230",
+     "#E9C46A",
+     "#3A2A20"
+    ]
+   }
+  }
+ ]
+}
