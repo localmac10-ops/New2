@@ -1,0 +1,1547 @@
+{
+ "cuisine": "british",
+ "recipes": [
+  {
+   "id": "fish-and-chips",
+   "title": "Fish and Chips",
+   "country": "GB",
+   "cuisine": "british",
+   "course": "main",
+   "description": "Flaky white fish in a crisp beer batter with thick-cut chips, salt and malt vinegar.",
+   "story": "Fried fish and chips came together in Britain in the nineteenth century and the chip shop became a fixture of every town and seaside resort. It is still eaten wrapped in paper with salt and malt vinegar.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "comfort",
+    "kid-friendly",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "cod",
+     "qty": 4,
+     "unit": "piece",
+     "note": "thick skinless fillets, about 170 g each"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "kg",
+     "note": "floury, cut into thick chips"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "l",
+     "note": "for deep frying"
+    },
+    {
+     "id": "maida",
+     "qty": 200,
+     "unit": "g",
+     "note": "plus extra for dusting",
+     "group": "Batter"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Batter"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Batter"
+    },
+    {
+     "id": "beer",
+     "qty": 300,
+     "unit": "ml",
+     "note": "ice-cold lager or ale",
+     "group": "Batter"
+    },
+    {
+     "id": "malt_vinegar",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "To serve"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "in wedges",
+     "group": "To serve"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the cut chips in cold water, then simmer them in salted water until just tender at the edges. Drain and steam-dry on a tray for 10 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Heat the oil in a deep pan to 140 C and fry the chips in batches until pale and soft, about 6 minutes. Drain on paper.",
+     "timerSec": 360
+    },
+    {
+     "text": "Whisk the flour, baking powder and salt with the cold beer to a smooth batter like thick cream. Use it straight away."
+    },
+    {
+     "text": "Raise the oil to 180 C. Pat the fish dry, season, dust with flour and dip into the batter, letting the excess drip off."
+    },
+    {
+     "text": "Lower the fish away from you into the oil and fry until the batter is deep golden and crisp and the fish flakes, 6 to 8 minutes. Drain on a rack.",
+     "timerSec": 420
+    },
+    {
+     "text": "Fry the chips again at 180 C until crisp and golden.",
+     "timerSec": 180
+    },
+    {
+     "text": "Salt the chips immediately and serve with the fish, lemon wedges and malt vinegar."
+    }
+   ],
+   "tips": [
+    "Keep the batter cold; the temperature shock with the hot oil makes it crisp.",
+    "Serve with mushy peas and tartare sauce for the full chip-shop experience."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A441",
+     "#F3E2B3",
+     "#7A9A3A"
+    ]
+   }
+  },
+  {
+   "id": "mushy-peas",
+   "title": "Minted Mushy Peas",
+   "country": "GB",
+   "cuisine": "british",
+   "course": "side",
+   "description": "Soft, crushed green peas with butter and fresh mint, the chip-shop sidekick.",
+   "story": "Mushy peas are traditionally made from dried marrowfat peas soaked overnight and are a classic partner to fish and chips, especially in northern England. Crushing frozen peas with mint is a quicker home version.",
+   "servings": 4,
+   "prepMin": 5,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "budget",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "green_peas",
+     "qty": 400,
+     "unit": "g",
+     "note": "frozen"
+    },
+    {
+     "id": "butter",
+     "qty": 25,
+     "unit": "g"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 3,
+     "unit": "sprig",
+     "note": "plus a few leaves to finish"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring a pan of salted water to a boil with the mint sprigs."
+    },
+    {
+     "text": "Add the peas and simmer until very tender.",
+     "timerSec": 300
+    },
+    {
+     "text": "Drain, keeping a few tablespoons of the water, and discard the mint."
+    },
+    {
+     "text": "Return to the pan with the butter and crush with a potato masher or pulse briefly, adding cooking water until thick and rough-textured."
+    },
+    {
+     "text": "Stir in the lemon juice, season and finish with a little chopped fresh mint."
+    }
+   ],
+   "tips": [
+    "For the traditional version soak dried marrowfat peas overnight with a pinch of bicarbonate of soda and simmer until they collapse."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#6FA03A",
+     "#9CC45A",
+     "#F5E9B8"
+    ]
+   }
+  },
+  {
+   "id": "shepherds-pie",
+   "title": "Shepherd's Pie",
+   "country": "GB",
+   "cuisine": "british",
+   "course": "main",
+   "description": "Savoury minced lamb in rich gravy under a fluffy, golden-crusted mashed potato lid.",
+   "story": "Shepherd's pie grew out of the thrifty habit of using up the Sunday roast, with minced lamb under a potato crust. When made with beef the same dish is called cottage pie.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 70,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "baked",
+    "make-ahead",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "winter",
+    "autumn",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb_mince",
+     "qty": 750,
+     "unit": "g"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "celery",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "worcestershire_sauce",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "thyme",
+     "qty": 3,
+     "unit": "sprig",
+     "note": "leaves picked"
+    },
+    {
+     "id": "green_peas",
+     "qty": 100,
+     "unit": "g",
+     "note": "frozen"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "potato",
+     "qty": 1200,
+     "unit": "g",
+     "note": "floury, peeled and chunked",
+     "group": "Mash"
+    },
+    {
+     "id": "butter",
+     "qty": 60,
+     "unit": "g",
+     "group": "Mash"
+    },
+    {
+     "id": "milk",
+     "qty": 150,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Mash"
+    },
+    {
+     "id": "cheddar",
+     "qty": 50,
+     "unit": "g",
+     "note": "grated",
+     "optional": true,
+     "group": "Mash"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a large pan over high heat and brown the lamb well, breaking it up, until no pink remains and it starts to crisp. Spoon off excess fat.",
+     "timerSec": 480
+    },
+    {
+     "text": "Lower the heat, add the onion, carrot and celery and cook until soft, about 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Stir in the flour and tomato paste for 1 minute, then add the Worcestershire, stock and thyme."
+    },
+    {
+     "text": "Simmer uncovered, stirring now and then, until the gravy is thick and rich. Stir in the peas and season.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Meanwhile boil the potatoes in salted water until tender, drain well and mash with the butter and warm milk until smooth. Season.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Heat the oven to 200 C. Spread the lamb in a baking dish, spoon over the mash and rough up the top with a fork. Scatter with cheese if using."
+    },
+    {
+     "text": "Bake until bubbling at the edges and golden on top.",
+     "timerSec": 1500
+    }
+   ],
+   "tips": [
+    "Let the filling cool slightly before topping so the mash sits on top rather than sinking."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#D9B26A",
+     "#6B3E26",
+     "#F2E2B5"
+    ]
+   }
+  },
+  {
+   "id": "roast-beef-yorkshire-pudding",
+   "title": "Roast Beef with Yorkshire Puddings",
+   "country": "GB",
+   "cuisine": "british",
+   "course": "main",
+   "description": "A pink-centred roast of beef with towering crisp Yorkshire puddings and a quick pan gravy.",
+   "story": "Roast beef is at the heart of the traditional British Sunday lunch, and Yorkshire puddings were first cooked under the roasting meat to catch the dripping. Today they are served alongside roast potatoes, vegetables and gravy.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "baked",
+    "high-protein",
+    "comfort"
+   ],
+   "seasons": [
+    "winter",
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 1800,
+     "unit": "g",
+     "note": "rib or topside roasting joint, tied"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "English mustard"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "maida",
+     "qty": 140,
+     "unit": "g",
+     "group": "Yorkshire puddings"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Yorkshire puddings"
+    },
+    {
+     "id": "milk",
+     "qty": 200,
+     "unit": "ml",
+     "group": "Yorkshire puddings"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 6,
+     "unit": "tbsp",
+     "group": "Yorkshire puddings"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Gravy"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 500,
+     "unit": "ml",
+     "group": "Gravy"
+    },
+    {
+     "id": "red_wine",
+     "qty": 100,
+     "unit": "ml",
+     "optional": true,
+     "group": "Gravy"
+    },
+    {
+     "id": "horseradish",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "grated into a little cream, to serve",
+     "optional": true,
+     "group": "Gravy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Take the beef out of the fridge 1 hour before cooking. Heat the oven to 230 C."
+    },
+    {
+     "text": "Rub the beef with oil, mustard, salt and pepper, set in a roasting tin and roast for 20 minutes to brown.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Lower the oven to 180 C and roast about 15 minutes per 500 g for medium-rare, or until the centre reads 52 C.",
+     "timerSec": 3000
+    },
+    {
+     "text": "Meanwhile whisk the flour, eggs and milk with a pinch of salt to a smooth batter and rest it."
+    },
+    {
+     "text": "Lift the beef onto a board, cover loosely with foil and rest at least 30 minutes. Turn the oven up to 230 C."
+    },
+    {
+     "text": "Put 1 tbsp oil in each hole of a 6-hole muffin or Yorkshire tin and heat in the oven until smoking hot, about 10 minutes. Pour in the batter quickly and bake without opening the door until tall and deep golden.",
+     "timerSec": 1500
+    },
+    {
+     "text": "For gravy, set the roasting tin over medium heat, stir the flour into the juices for 1 minute, add the wine if using and the stock and simmer, scraping, until thickened.",
+     "timerSec": 300
+    },
+    {
+     "text": "Carve the beef thinly and serve with the puddings, gravy and horseradish."
+    }
+   ],
+   "tips": [
+    "The fat must be smoking hot when the batter goes in, or the puddings will not rise."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#8C3B2E",
+     "#D9A441",
+     "#5A3A22"
+    ]
+   }
+  },
+  {
+   "id": "scones",
+   "title": "Scones with Jam and Cream",
+   "country": "GB",
+   "cuisine": "british",
+   "course": "snack",
+   "description": "Tall, tender buttermilk-soft scones, split warm and piled with jam and thick cream.",
+   "story": "Scones are the heart of the British afternoon tea. In Devon the cream goes on first and then the jam, while in Cornwall it is jam first, a friendly rivalry that is still argued over.",
+   "servings": 8,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "quick",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 350,
+     "unit": "g"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 4,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 85,
+     "unit": "g",
+     "note": "cold, cubed"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "milk",
+     "qty": 175,
+     "unit": "ml"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten, for glazing"
+    },
+    {
+     "id": "fruit_jam",
+     "qty": 8,
+     "unit": "tbsp",
+     "note": "strawberry",
+     "group": "To serve"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 200,
+     "unit": "ml",
+     "note": "clotted or very softly whipped",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 220 C and put a baking tray inside to heat."
+    },
+    {
+     "text": "Rub the butter into the flour, baking powder and salt with your fingertips until it looks like fine crumbs, then stir in the sugar."
+    },
+    {
+     "text": "Warm the milk slightly, add the vanilla and lemon juice, and pour it into the flour. Mix quickly with a knife into a soft, slightly sticky dough."
+    },
+    {
+     "text": "Tip onto a floured surface, fold over a few times until just smooth and pat to 4 cm thick."
+    },
+    {
+     "text": "Stamp out rounds with a floured cutter, pushing straight down without twisting. Press the trimmings together for more."
+    },
+    {
+     "text": "Brush the tops with egg, set on the hot tray and bake until well risen and golden.",
+     "timerSec": 720
+    },
+    {
+     "text": "Cool a few minutes wrapped in a tea towel, then split and serve with jam and cream."
+    }
+   ],
+   "tips": [
+    "Handle the dough as little as possible for a light rise.",
+    "Not twisting the cutter keeps the sides straight so the scones rise evenly."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E6C27A",
+     "#B3261E",
+     "#FFF8E7"
+    ]
+   }
+  },
+  {
+   "id": "full-english-breakfast",
+   "title": "Full English Breakfast",
+   "country": "GB",
+   "cuisine": "british",
+   "course": "breakfast",
+   "description": "Sausages, bacon, eggs, beans, mushrooms, tomatoes and toast on one generous plate.",
+   "story": "The cooked breakfast became a British institution in Victorian country houses and later in cafés across the country. Regional versions add black pudding, potato scones or oatcakes.",
+   "servings": 2,
+   "prepMin": 10,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "breakfast",
+    "high-protein",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_sausage",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "bacon",
+     "qty": 4,
+     "unit": "slice",
+     "note": "back bacon"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "mushroom",
+     "qty": 6,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "baked_beans",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "white_bread",
+     "qty": 2,
+     "unit": "slice"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "butter",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat a little oil in a large frying pan over medium heat and fry the sausages slowly, turning, until browned and cooked through. Move to a low oven to keep warm.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the bacon to the pan and fry until the fat crisps, about 4 minutes, then keep warm."
+    },
+    {
+     "text": "Fry the tomatoes cut side down and the mushrooms with the butter until softened and browned. Season.",
+     "timerSec": 300
+    },
+    {
+     "text": "Meanwhile warm the beans gently in a small pan."
+    },
+    {
+     "text": "Wipe the pan, add a little oil and fry the eggs over medium-low heat, spooning hot fat over the yolks until the whites are set.",
+     "timerSec": 180
+    },
+    {
+     "text": "Toast or fry the bread and arrange everything on warm plates."
+    }
+   ],
+   "tips": [
+    "Cook the sausages slowly; the rest of the plate comes together while they brown."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C2502E",
+     "#F6D55C",
+     "#8A4B2A"
+    ]
+   }
+  },
+  {
+   "id": "sticky-toffee-pudding",
+   "title": "Sticky Toffee Pudding",
+   "country": "GB",
+   "cuisine": "british",
+   "course": "dessert",
+   "description": "A moist date sponge soaked in warm butterscotch sauce.",
+   "story": "Sticky toffee pudding became famous in the Lake District in the second half of the twentieth century and quickly turned into a pub and restaurant classic across Britain.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "comfort",
+    "festive"
+   ],
+   "seasons": [
+    "winter",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "dates",
+     "qty": 200,
+     "unit": "g",
+     "note": "pitted, chopped"
+    },
+    {
+     "id": "water",
+     "qty": 250,
+     "unit": "ml",
+     "note": "boiling"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 75,
+     "unit": "g",
+     "note": "soft"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "maida",
+     "qty": 175,
+     "unit": "g"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 100,
+     "unit": "g",
+     "group": "Toffee sauce"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 150,
+     "unit": "g",
+     "group": "Toffee sauce"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 250,
+     "unit": "ml",
+     "group": "Toffee sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Toffee sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180 C and butter a 20 x 25 cm baking dish."
+    },
+    {
+     "text": "Pour the boiling water over the dates, stir in the baking soda and leave to soften for 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Beat the butter and sugar until pale, then beat in the eggs one at a time with the vanilla."
+    },
+    {
+     "text": "Fold in the flour and baking powder, then the dates and their liquid. The batter will be runny."
+    },
+    {
+     "text": "Pour into the dish and bake until risen and a skewer comes out clean.",
+     "timerSec": 1800
+    },
+    {
+     "text": "For the sauce, melt the butter and sugar in a saucepan over medium heat, stir in the cream and salt and simmer until glossy and slightly thickened.",
+     "timerSec": 300
+    },
+    {
+     "text": "Prick the warm pudding all over, pour over a third of the sauce and leave 5 minutes to soak. Serve in squares with the rest of the sauce."
+    }
+   ],
+   "tips": [
+    "Serve with vanilla ice cream or custard.",
+    "The pudding can be baked ahead and reheated with the sauce."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#5A3018",
+     "#B9722E",
+     "#F3E3C3"
+    ]
+   }
+  },
+  {
+   "id": "cornish-pasty",
+   "title": "Cornish Pasty",
+   "country": "GB",
+   "cuisine": "british",
+   "course": "main",
+   "description": "Crimped shortcrust parcels packed with beef, potato, swede and onion, peppered and baked golden.",
+   "story": "The pasty is the emblem of Cornwall, once carried down tin mines as a hand-held lunch. A traditional Cornish pasty contains only beef, potato, swede and onion seasoned with salt and pepper, and is crimped along the side.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 55,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "lunchbox",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 450,
+     "unit": "g",
+     "group": "Pastry"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pastry"
+    },
+    {
+     "id": "butter",
+     "qty": 220,
+     "unit": "g",
+     "note": "cold, cubed",
+     "group": "Pastry"
+    },
+    {
+     "id": "water",
+     "qty": 150,
+     "unit": "ml",
+     "note": "iced",
+     "group": "Pastry"
+    },
+    {
+     "id": "beef",
+     "qty": 400,
+     "unit": "g",
+     "note": "skirt steak, cut into small pieces",
+     "group": "Filling"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "peeled, thinly sliced",
+     "group": "Filling"
+    },
+    {
+     "id": "turnip",
+     "qty": 200,
+     "unit": "g",
+     "note": "swede preferred, thinly sliced",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "generous",
+     "group": "Filling"
+    },
+    {
+     "id": "butter",
+     "qty": 20,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten, for glazing",
+     "group": "Filling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the butter into the flour and salt until it looks like coarse crumbs, then mix in the cold water to form a firm dough. Wrap and chill for 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Heat the oven to 200 C. Divide the pastry into 4 and roll each into a circle about 22 cm across."
+    },
+    {
+     "text": "Layer the filling on one half of each circle: swede and potato, then onion and beef, seasoning each layer well with salt and pepper. Top with a knob of butter."
+    },
+    {
+     "text": "Brush the edge with egg, fold the pastry over and press to seal. Crimp the edge by folding and twisting it over itself all along."
+    },
+    {
+     "text": "Brush with egg, cut a small steam hole and bake for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Lower the oven to 165 C and bake until deep golden and the filling is tender.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Rest 10 minutes before eating."
+    }
+   ],
+   "tips": [
+    "The raw filling cooks in its own juices inside the pastry, so cut it small and season generously."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#D9A45B",
+     "#B07A3C",
+     "#F5E2B8"
+    ]
+   }
+  },
+  {
+   "id": "mince-pies",
+   "title": "Mince Pies",
+   "country": "GB",
+   "cuisine": "british",
+   "course": "dessert",
+   "description": "Little crumbly pastry tarts filled with spiced apple, dried fruit and citrus mincemeat.",
+   "story": "Mince pies have been a British Christmas tradition for centuries; early versions contained real meat, which is where the name mincemeat comes from. Today the filling is fruit, spice and fat, and the pies are eaten all through December.",
+   "servings": 24,
+   "prepMin": 40,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "sweet",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "apple",
+     "qty": 2,
+     "unit": "piece",
+     "note": "tart, peeled and finely chopped",
+     "group": "Mincemeat"
+    },
+    {
+     "id": "raisins",
+     "qty": 250,
+     "unit": "g",
+     "note": "mix of raisins and currants",
+     "group": "Mincemeat"
+    },
+    {
+     "id": "candied_peel",
+     "qty": 60,
+     "unit": "g",
+     "group": "Mincemeat"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 120,
+     "unit": "g",
+     "group": "Mincemeat"
+    },
+    {
+     "id": "butter",
+     "qty": 60,
+     "unit": "g",
+     "note": "grated cold",
+     "group": "Mincemeat"
+    },
+    {
+     "id": "orange",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest and juice",
+     "group": "Mincemeat"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest and juice",
+     "group": "Mincemeat"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Mincemeat"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "grated",
+     "group": "Mincemeat"
+    },
+    {
+     "id": "allspice",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Mincemeat"
+    },
+    {
+     "id": "almonds",
+     "qty": 30,
+     "unit": "g",
+     "note": "chopped",
+     "group": "Mincemeat"
+    },
+    {
+     "id": "maida",
+     "qty": 350,
+     "unit": "g",
+     "group": "Pastry"
+    },
+    {
+     "id": "butter",
+     "qty": 225,
+     "unit": "g",
+     "note": "cold, cubed",
+     "group": "Pastry"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 100,
+     "unit": "g",
+     "note": "plus extra to dust",
+     "group": "Pastry"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Pastry"
+    },
+    {
+     "id": "milk",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for glazing",
+     "group": "Pastry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix all the mincemeat ingredients in an ovenproof dish, cover and leave overnight."
+    },
+    {
+     "text": "Bake the mincemeat covered at 120 C for 2 hours so the butter melts and coats the fruit, stirring once. Cool, stirring occasionally.",
+     "timerSec": 7200
+    },
+    {
+     "text": "For the pastry, rub the butter into the flour, stir in the sugar, then mix in the egg to make a soft dough. Wrap and chill 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the oven to 200 C. Roll the pastry 3 mm thick, cut 24 larger rounds to line a bun tin and 24 smaller rounds or stars for lids."
+    },
+    {
+     "text": "Fill each case with a heaped teaspoon of mincemeat, cover with a lid and brush lightly with milk."
+    },
+    {
+     "text": "Bake until pale golden.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Cool in the tin for 5 minutes, lift out and dust with powdered sugar. Serve warm."
+    }
+   ],
+   "tips": [
+    "Traditional mincemeat uses suet; butter gives a similar result.",
+    "Stored in sterilised jars, the mincemeat keeps for months."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E3B66C",
+     "#6B2E1B",
+     "#FFFFFF"
+    ]
+   }
+  },
+  {
+   "id": "welsh-rarebit",
+   "title": "Welsh Rarebit",
+   "country": "GB",
+   "cuisine": "british",
+   "course": "snack",
+   "description": "Toast smothered in a tangy cheddar, ale and mustard sauce, grilled until bubbling.",
+   "story": "Welsh rarebit, sometimes called Welsh rabbit, has been a British tavern and supper dish since the eighteenth century. The cheese is melted with ale and mustard to make a savoury spread for toast.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "cheddar",
+     "qty": 200,
+     "unit": "g",
+     "note": "mature, grated"
+    },
+    {
+     "id": "butter",
+     "qty": 25,
+     "unit": "g"
+    },
+    {
+     "id": "maida",
+     "qty": 25,
+     "unit": "g"
+    },
+    {
+     "id": "beer",
+     "qty": 100,
+     "unit": "ml",
+     "note": "ale or stout"
+    },
+    {
+     "id": "mustard_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "worcestershire_sauce",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "whole_wheat_bread",
+     "qty": 4,
+     "unit": "slice",
+     "note": "thick"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter in a saucepan over medium heat, stir in the flour and cook for 1 minute."
+    },
+    {
+     "text": "Gradually stir in the ale and cook until thick and smooth."
+    },
+    {
+     "text": "Take off the heat and stir in the cheese, mustard powder, Worcestershire and pepper until melted into a thick paste. Cool a few minutes, then beat in the yolk."
+    },
+    {
+     "text": "Heat the grill to high and toast the bread on both sides."
+    },
+    {
+     "text": "Spread the cheese mixture thickly to the edges of the toast."
+    },
+    {
+     "text": "Grill until bubbling and spotted with brown.",
+     "timerSec": 180
+    }
+   ],
+   "tips": [
+    "Make the cheese mixture ahead; it keeps in the fridge for several days."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A62E",
+     "#8A5A2B",
+     "#F2D58A"
+    ]
+   }
+  },
+  {
+   "id": "apple-crumble",
+   "title": "Apple Crumble",
+   "country": "GB",
+   "cuisine": "british",
+   "course": "dessert",
+   "description": "Soft cinnamon apples under a buttery, golden crumble topping.",
+   "story": "Crumbles became popular in Britain during the Second World War rationing era, when they were an economical alternative to pies. Served with hot custard they are a favourite family pudding.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 40,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "comfort",
+    "kid-friendly",
+    "budget"
+   ],
+   "seasons": [
+    "autumn",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "apple",
+     "qty": 1,
+     "unit": "kg",
+     "note": "cooking or tart apples, peeled and chunked"
+    },
+    {
+     "id": "sugar",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "maida",
+     "qty": 175,
+     "unit": "g",
+     "group": "Crumble"
+    },
+    {
+     "id": "butter",
+     "qty": 110,
+     "unit": "g",
+     "note": "cold, cubed",
+     "group": "Crumble"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 80,
+     "unit": "g",
+     "group": "Crumble"
+    },
+    {
+     "id": "rolled_oats",
+     "qty": 40,
+     "unit": "g",
+     "group": "Crumble"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 190 C."
+    },
+    {
+     "text": "Toss the apples with the sugar, cinnamon and lemon juice and spread in a baking dish."
+    },
+    {
+     "text": "Rub the butter into the flour until it looks like breadcrumbs with a few larger clumps, then stir in the brown sugar and oats."
+    },
+    {
+     "text": "Scatter the crumble evenly over the fruit without pressing it down."
+    },
+    {
+     "text": "Bake until the top is golden and the fruit bubbles up at the edges.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Rest 10 minutes and serve warm with custard, cream or ice cream."
+    }
+   ],
+   "tips": [
+    "Swap half the apples for blackberries or rhubarb in season."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#D9A45B",
+     "#F3E1B0",
+     "#8C5A2B"
+    ]
+   }
+  },
+  {
+   "id": "cullen-skink",
+   "title": "Cullen Skink",
+   "country": "GB",
+   "cuisine": "british",
+   "course": "soup",
+   "description": "A creamy Scottish soup of smoked haddock, potato and onion.",
+   "story": "Cullen skink is named after the fishing village of Cullen on Scotland's Moray coast. It is made with smoked haddock, which gives the milky soup its gentle smoky flavour.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "cod",
+     "qty": 400,
+     "unit": "g",
+     "note": "undyed smoked haddock fillet"
+    },
+    {
+     "id": "milk",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "leek",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "potato",
+     "qty": 400,
+     "unit": "g",
+     "note": "floury, diced"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 50,
+     "unit": "ml",
+     "optional": true
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the haddock in a wide pan with the milk and bay leaf, bring just to a simmer and poach gently until it flakes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Lift out the fish, strain and keep the milk. Flake the fish into large pieces, discarding skin and bones."
+    },
+    {
+     "text": "Melt the butter in a pot over medium-low heat and cook the onion and leek until soft but not coloured.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the potatoes and water, cover and simmer until the potatoes are falling apart.",
+     "timerSec": 900
+    },
+    {
+     "text": "Pour in the poaching milk and lightly mash some of the potatoes into the soup to thicken it."
+    },
+    {
+     "text": "Add the flaked fish and cream if using and heat through without boiling. Season with pepper; it rarely needs salt."
+    },
+    {
+     "text": "Serve sprinkled with parsley, with crusty bread or oatcakes."
+    }
+   ],
+   "tips": [
+    "Use undyed smoked haddock for the best flavour."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2E8D0",
+     "#D9C48A",
+     "#5E8A3A"
+    ]
+   }
+  }
+ ]
+}
