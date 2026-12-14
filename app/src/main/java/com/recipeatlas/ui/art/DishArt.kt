@@ -77,7 +77,7 @@ fun DishArt(
             "leaf" -> drawLeaf(palette, rnd)
             "basket" -> drawBasket(palette, rnd)
             "jar" -> drawJar(palette, rnd)
-            else -> drawPlate(palette, rnd)
+            else -> drawPlate(palette, rnd, course)
         }
     }
 }
@@ -146,14 +146,52 @@ private fun DrawScope.garnishes(c: Offset, r: Float, p: List<Color>, rnd: Random
 
 private fun ceramic(rnd: Random) = Ceramics[rnd.nextInt(Ceramics.size)]
 
-private fun DrawScope.drawPlate(p: List<Color>, rnd: Random) {
+private fun DrawScope.drawPlate(p: List<Color>, rnd: Random, course: String) {
     val r = size.minDimension * 0.42f
     shadow(center, r)
     val plate = ceramic(rnd).let { if (it.luminance() < 0.3f) Color(0xFFFAF7F2) else it }
     drawCircle(plate, r, center)
     drawCircle(lerp(plate, Color.Black, 0.08f), r * 0.78f, center, style = Stroke(r * 0.02f))
     drawCircle(lerp(plate, Color.Black, 0.12f), r, center, style = Stroke(r * 0.015f))
-    food(center, r * 0.6f, p, rnd)
+    when (course) {
+        "bread" -> flatbreads(center, r * 0.62f, p, rnd)
+        "snack", "dessert" -> pieces(center, r * 0.72f, p, rnd)
+        else -> food(center, r * 0.6f, p, rnd)
+    }
+}
+
+/** Two or three overlapping flatbreads with char spots. */
+private fun DrawScope.flatbreads(c: Offset, r: Float, p: List<Color>, rnd: Random) {
+    val n = 2 + rnd.nextInt(2)
+    repeat(n) { i ->
+        val o = c + Offset((i - (n - 1) / 2f) * r * 0.22f, (i - (n - 1) / 2f) * r * 0.12f)
+        val br = r * (0.9f - i * 0.04f)
+        drawPath(blob(o, br, rnd, points = 12, wobble = 0.08f),
+            Brush.radialGradient(listOf(lerp(p[0], Color.White, 0.22f), p[0], lerp(p[0], Color.Black, 0.12f)), center = o, radius = br * 1.1f))
+        drawCircle(lerp(p[0], Color.Black, 0.2f).copy(alpha = 0.5f), br * 0.97f, o, style = Stroke(br * 0.03f))
+        repeat(10 + rnd.nextInt(8)) {
+            val a = rnd.nextFloat() * 2 * PI.toFloat(); val d = rnd.nextFloat() * br * 0.85f
+            drawCircle(Color(0xFF4A2A14).copy(alpha = 0.25f + rnd.nextFloat() * 0.3f), br * (0.025f + rnd.nextFloat() * 0.045f),
+                Offset(o.x + cos(a) * d, o.y + sin(a) * d))
+        }
+    }
+    garnishes(c, r * 0.6f, p, rnd)
+}
+
+/** A few bite-size pieces (pakoras, laddoos, cookies...). */
+private fun DrawScope.pieces(c: Offset, r: Float, p: List<Color>, rnd: Random) {
+    val n = 3 + rnd.nextInt(3)
+    val start = rnd.nextFloat() * 2 * PI.toFloat()
+    val positions = List(n) { i ->
+        val a = start + 2 * PI.toFloat() * i / n
+        Offset(c.x + cos(a) * r * 0.55f, c.y + sin(a) * r * 0.55f)
+    } + c
+    positions.forEach { o ->
+        val pr = r * (0.34f + rnd.nextFloat() * 0.06f)
+        drawCircle(Color.Black.copy(alpha = 0.12f), pr, o + Offset(pr * 0.08f, pr * 0.14f))
+        food(o, pr, p, rnd, garnish = false)
+    }
+    garnishes(c, r * 0.9f, p, rnd)
 }
 
 private fun DrawScope.drawBowl(p: List<Color>, rnd: Random) {
