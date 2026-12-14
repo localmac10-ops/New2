@@ -519,7 +519,7 @@ def publish(meta: dict, out: bytes) -> None:
     manifest["packs"] = [p for p in manifest["packs"] if p["id"] != meta["id"]] + [entry]
     manifest["packs"].sort(key=lambda p: p["id"])
     manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
-    print(f"published {name} -> {manifest_path.relative_to(ROOT)}")
+    print(f"published {name} -> {manifest_path}")
 
 
 if __name__ == "__main__":
