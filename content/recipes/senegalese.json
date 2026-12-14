@@ -1,0 +1,735 @@
+{
+ "cuisine": "senegalese",
+ "recipes": [
+  {
+   "id": "thieboudienne",
+   "title": "Thieboudienne",
+   "country": "SN",
+   "cuisine": "senegalese",
+   "course": "main",
+   "description": "Senegal's national dish: herb-stuffed fish and vegetables simmered in tomato broth, then rice cooked in the same broth.",
+   "story": "Thieboudienne, 'rice and fish' in Wolof, is credited to the city of Saint-Louis and was added to UNESCO's intangible heritage list in 2021. The crispy rice at the bottom, xooñ, is prized.",
+   "servings": 6,
+   "prepMin": 45,
+   "cookMin": 90,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "festive",
+    "rice",
+    "high-protein",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "snapper",
+     "qty": 1.2,
+     "unit": "kg",
+     "note": "thiof or grouper, cut in thick steaks"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Rof (stuffing)"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Rof (stuffing)"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Rof (stuffing)"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Rof (stuffing)"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Rof (stuffing)"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "dried_fish",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "guedj, rinsed",
+     "optional": true
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "stock_cube",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 1,
+     "unit": "piece",
+     "note": "whole"
+    },
+    {
+     "id": "carrot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "cassava",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peeled, in chunks"
+    },
+    {
+     "id": "cabbage",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "wedge"
+    },
+    {
+     "id": "eggplant",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small, quartered"
+    },
+    {
+     "id": "sweet_potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "in chunks"
+    },
+    {
+     "id": "okra",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "broken rice or jasmine, rinsed"
+    },
+    {
+     "id": "lime",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges, to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the parsley, garlic, chili, spring onions and salt into a paste (rof). Cut two pockets in each fish steak and stuff with the rof."
+    },
+    {
+     "text": "Heat the oil in a large heavy pot and fry the fish briefly on both sides until golden, 2 minutes per side; set aside.",
+     "timerSec": 240
+    },
+    {
+     "text": "Fry the onions in the same oil for 8 minutes, add the tomato paste with a splash of water and fry until dark red, 10 minutes.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Add the water, dried fish, tamarind, stock cubes, scotch bonnet and the harder vegetables (carrot, cassava, cabbage, sweet potato) and simmer 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Add the eggplant, okra and fish and simmer until everything is tender, 20 minutes. Lift the fish and vegetables onto a plate, cover to keep warm.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Strain the broth, measure about 5 cups back into the pot and add the rice. Bring to a boil, cover and cook on low until tender, 25-30 minutes, letting the bottom crisp.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Spread the rice on a large platter, arrange the fish and vegetables on top and serve with lime wedges and the crust (xooñ) on the side."
+    }
+   ],
+   "tips": [
+    "Frying the tomato paste well gives the rice its deep red colour.",
+    "Broken rice is traditional and soaks up more flavour."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C2401E",
+     "#E5771E",
+     "#4C7A2B"
+    ]
+   }
+  },
+  {
+   "id": "chicken-yassa",
+   "title": "Chicken Yassa",
+   "country": "SN",
+   "cuisine": "senegalese",
+   "course": "main",
+   "description": "Grilled chicken in a tangy, mellow sauce of lemon-marinated onions and mustard.",
+   "story": "Yassa comes from the Casamance region of southern Senegal and is now popular across West Africa. Mountains of onions cooked down with lemon give it its sweet-sour flavour.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "grill",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1.5,
+     "unit": "kg",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "onion",
+     "qty": 6,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "Dijon"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 1,
+     "unit": "piece",
+     "note": "pierced"
+    },
+    {
+     "id": "stock_cube",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "olives",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "green, to finish",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the onions, lemon juice, mustard, garlic, pepper, salt and half the oil; add the chicken and marinate at least 4 hours or overnight.",
+     "timerSec": 14400
+    },
+    {
+     "text": "Lift the chicken out and grill or broil until browned on both sides, 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat the remaining oil in a large pot, add the onions from the marinade (keep the liquid) and cook over medium heat until soft and golden, 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Add the reserved marinade, water, stock cube, bay leaves and scotch bonnet, then the chicken."
+    },
+    {
+     "text": "Cover and simmer until the chicken is tender and the sauce thick, 25-30 minutes. Add olives for the last 5 minutes.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Serve over white rice."
+    }
+   ],
+   "tips": [
+    "The longer the marinade, the more tender and flavourful the chicken.",
+    "Remove the scotch bonnet before serving for less heat."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E3B25A",
+     "#8C5A2B",
+     "#F4E3B8"
+    ]
+   }
+  },
+  {
+   "id": "mafe",
+   "title": "Mafé",
+   "country": "SN",
+   "cuisine": "senegalese",
+   "course": "main",
+   "description": "Beef simmered in a creamy peanut and tomato sauce with root vegetables.",
+   "story": "Mafé, a groundnut stew, originated among the Mandinka and Bambara peoples of Mali and is a beloved family dish in Senegal, where peanuts are a major crop.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 105,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 900,
+     "unit": "g",
+     "note": "stewing cut, cubed"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "peanut_butter",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "natural"
+    },
+    {
+     "id": "water",
+     "qty": 1.2,
+     "unit": "l"
+    },
+    {
+     "id": "stock_cube",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 1,
+     "unit": "piece",
+     "note": "whole"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chunks"
+    },
+    {
+     "id": "sweet_potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chunks"
+    },
+    {
+     "id": "cabbage",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "wedges"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the beef in the oil in batches over high heat, 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the onions and garlic and cook 5 minutes, then the tomato paste and tomatoes for 5 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Whisk the peanut butter with 480 ml warm water until smooth and add to the pot with the remaining water, stock cube, scotch bonnet and salt."
+    },
+    {
+     "text": "Simmer, partly covered, stirring now and then, for 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Add the vegetables and simmer until tender and the sauce thick, 25-30 minutes.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Serve over rice."
+    }
+   ],
+   "tips": [
+    "Stir regularly: peanut sauces catch on the bottom.",
+    "Chicken or lamb make equally good mafé."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#9C5A2E",
+     "#E5771E",
+     "#4C7A2B"
+    ]
+   }
+  },
+  {
+   "id": "pastels",
+   "title": "Pastels",
+   "country": "SN",
+   "cuisine": "senegalese",
+   "course": "snack",
+   "description": "Little fried turnovers filled with spiced fish, served with a tomato-onion sauce.",
+   "story": "Pastels show Senegal's Portuguese and French influences and are a favourite at baptisms, weddings and Ramadan evenings.",
+   "servings": 6,
+   "prepMin": 60,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "fried",
+    "party",
+    "street-food"
+   ],
+   "seasons": [
+    "ramadan",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2.5,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 180,
+     "unit": "ml",
+     "group": "Dough"
+    },
+    {
+     "id": "canned_tuna",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "or cooked white fish, flaked",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Filling"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 180,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, baking powder and salt, rub in the oil and add the water to make a firm dough. Knead 5 minutes and rest 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Fry the onion and garlic in a little oil until soft, add the fish, parsley, chili, lemon and salt and cook 5 minutes. Cool.",
+     "timerSec": 300
+    },
+    {
+     "text": "For the sauce, fry the sliced onion until soft, add tomato paste and water and simmer 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Roll the dough thin and cut 8 cm circles. Put a teaspoon of filling on each, fold into half-moons and seal with a fork."
+    },
+    {
+     "text": "Fry at 175°C until golden and puffed, 3-4 minutes per batch.",
+     "timerSec": 210
+    },
+    {
+     "text": "Drain and serve hot with the tomato sauce for dipping."
+    }
+   ],
+   "tips": [
+    "Seal the edges well so the filling stays inside while frying.",
+    "They freeze well shaped but uncooked."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A441",
+     "#C2401E"
+    ]
+   }
+  },
+  {
+   "id": "thiakry",
+   "title": "Thiakry",
+   "country": "SN",
+   "cuisine": "senegalese",
+   "course": "dessert",
+   "description": "Sweet, creamy yogurt pudding with tender grains, nutmeg and raisins.",
+   "story": "Thiakry, or dégué, is made in Senegal with araw, small rolled millet grains, mixed into sweetened yogurt. It is served at Tabaski and other celebrations; fine couscous is a common substitute.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "make-ahead",
+    "no-cook"
+   ],
+   "seasons": [
+    "eid",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "couscous",
+     "qty": 1,
+     "unit": "cup",
+     "note": "fine (or millet araw)"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml",
+     "note": "boiling"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "curd",
+     "qty": 2,
+     "unit": "cup",
+     "note": "plain yogurt"
+    },
+    {
+     "id": "condensed_milk",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "raisins",
+     "qty": 0.33,
+     "unit": "cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pour the boiling water over the couscous with the butter, cover and leave 10 minutes; fluff with a fork and cool.",
+     "timerSec": 600
+    },
+    {
+     "text": "Whisk the yogurt, condensed milk, sugar, vanilla and nutmeg until smooth."
+    },
+    {
+     "text": "Fold in the cooled couscous and raisins."
+    },
+    {
+     "text": "Chill for at least 1 hour and serve cold.",
+     "timerSec": 3600
+    }
+   ],
+   "tips": [
+    "Break up any couscous lumps well before mixing.",
+    "Thin with a little milk if it thickens too much in the fridge."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2EBD6",
+     "#C9A35A",
+     "#5A2E17"
+    ]
+   }
+  }
+ ]
+}

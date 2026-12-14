@@ -1,0 +1,1353 @@
+{
+ "cuisine": "portuguese",
+ "recipes": [
+  {
+   "id": "bacalhau-a-bras",
+   "title": "Bacalhau à Brás",
+   "country": "PT",
+   "cuisine": "portuguese",
+   "course": "main",
+   "description": "Lisbon's comfort dish of flaked salt cod, crisp matchstick potatoes and onions bound with softly set eggs.",
+   "story": "Portugal is said to have a different bacalhau recipe for every day of the year. This one comes from Lisbon's Bairro Alto and is popularly credited to a tavern keeper named Brás.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "salt_cod",
+     "qty": 400,
+     "unit": "g",
+     "note": "soaked 24-48 hours in several changes of cold water"
+    },
+    {
+     "id": "potato",
+     "qty": 500,
+     "unit": "g",
+     "note": "peeled, cut into fine matchsticks"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "olives",
+     "qty": 12,
+     "unit": "piece",
+     "note": "black"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Poach the soaked cod in simmering water until it flakes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Drain, remove skin and bones and shred the fish finely with your fingers."
+    },
+    {
+     "text": "Rinse the potato matchsticks and dry them very well in a towel."
+    },
+    {
+     "text": "Heat the frying oil to 180 C and fry the potatoes in batches until crisp and pale gold. Drain on paper.",
+     "timerSec": 600
+    },
+    {
+     "text": "In a large frying pan warm the olive oil over medium heat and cook the onions with the bay leaf until soft and translucent, then add the garlic for 1 minute.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the cod and stir for 3 minutes so it absorbs the oil, then fold in the potatoes.",
+     "timerSec": 180
+    },
+    {
+     "text": "Lower the heat, pour in the eggs and stir gently until they are just set and creamy - not dry. Season with pepper and salt only if needed."
+    },
+    {
+     "text": "Serve at once scattered with parsley and black olives."
+    }
+   ],
+   "tips": [
+    "Taste the soaked cod before cooking: it should be pleasantly salty, not harsh. Soak longer if needed.",
+    "Take it off the heat while the eggs still look a little wet."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2D36B",
+     "#E8C27A",
+     "#3E7B2A"
+    ]
+   }
+  },
+  {
+   "id": "caldo-verde",
+   "title": "Caldo Verde",
+   "country": "PT",
+   "cuisine": "portuguese",
+   "course": "soup",
+   "description": "Silky potato soup with ribbons of dark green cabbage, a slice of smoky chouriço and a drizzle of olive oil.",
+   "story": "Caldo verde comes from the Minho in northern Portugal and is now a national favourite, served at weddings, late-night parties and the June saints' festivals. The greens are cut into hair-thin ribbons.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "budget",
+    "one-pot"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 600,
+     "unit": "g",
+     "note": "floury, peeled and chopped"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "plus extra to serve"
+    },
+    {
+     "id": "collard_greens",
+     "qty": 250,
+     "unit": "g",
+     "note": "Portuguese couve or kale, stems removed"
+    },
+    {
+     "id": "chorizo",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chouriço, sliced",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the potatoes, onion and garlic in the salted water until very soft.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Blend until completely smooth, add the olive oil and return to the heat."
+    },
+    {
+     "text": "Roll the greens tightly into a cigar and slice into the thinnest possible ribbons."
+    },
+    {
+     "text": "Stir the greens into the simmering soup and cook until bright green and just tender - don't overcook.",
+     "timerSec": 300
+    },
+    {
+     "text": "Meanwhile brown the chouriço slices in a dry pan for a couple of minutes.",
+     "timerSec": 120
+    },
+    {
+     "text": "Ladle into bowls, top each with a few slices of chouriço and a thread of olive oil."
+    }
+   ],
+   "tips": [
+    "Leave out the chouriço for a vegan soup - it is still delicious with good olive oil."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E9E2C3",
+     "#2F5F2A",
+     "#B03A2E"
+    ]
+   }
+  },
+  {
+   "id": "pasteis-de-nata",
+   "title": "Pastéis de Nata",
+   "country": "PT",
+   "cuisine": "portuguese",
+   "course": "dessert",
+   "description": "Crisp, flaky custard tarts with blistered, caramelised tops, dusted with cinnamon.",
+   "story": "These custard tarts were made by monks at the Jerónimos Monastery in Belém, Lisbon, who sold them after the religious orders were dissolved in the 1830s. Today they are eaten all day across Portugal, with a coffee.",
+   "servings": 12,
+   "prepMin": 30,
+   "cookMin": 20,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "puff_pastry",
+     "qty": 1,
+     "unit": "piece",
+     "note": "all-butter, about 250 g"
+    },
+    {
+     "id": "milk",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "id": "maida",
+     "qty": 25,
+     "unit": "g"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peel in a strip"
+    },
+    {
+     "id": "sugar",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "id": "water",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "to serve"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven as hot as it goes, ideally 280 C, with a shelf near the top.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Roll the pastry into a tight log, cut into 12 discs and put one cut side up in each hole of a 12-hole muffin tin. With wet thumbs press each disc up the sides until thin and slightly above the rim. Chill."
+    },
+    {
+     "text": "Whisk the flour with a little of the milk to a paste. Heat the rest of the milk with the cinnamon and lemon peel, then whisk in the paste and cook, whisking, until thickened."
+    },
+    {
+     "text": "Boil the sugar and water without stirring until it reaches a light syrup (about 105 C).",
+     "timerSec": 240
+    },
+    {
+     "text": "Whisk the hot syrup into the milk mixture, remove the cinnamon and lemon, and cool to warm. Whisk in the egg yolks and strain."
+    },
+    {
+     "text": "Fill the pastry cases three-quarters full."
+    },
+    {
+     "text": "Bake until the pastry is crisp and the custard is set with dark, scorched spots.",
+     "timerSec": 900
+    },
+    {
+     "text": "Cool in the tin for 5 minutes, then lift out. Serve warm, dusted with cinnamon and powdered sugar."
+    }
+   ],
+   "tips": [
+    "A very hot oven is the secret to the blistered tops and flaky shells."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3C85A",
+     "#6B3A1E",
+     "#E8A33A"
+    ]
+   }
+  },
+  {
+   "id": "frango-piri-piri",
+   "title": "Frango Piri-Piri",
+   "country": "PT",
+   "cuisine": "portuguese",
+   "course": "main",
+   "description": "Spatchcocked chicken marinated in fiery bird's-eye chili, garlic and lemon, grilled until charred.",
+   "story": "Piri-piri chilies came to Portugal from its former African territories, and grilled chicken basted with chili oil became a speciality of the Algarve, especially the village of Guia.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 3,
+   "tags": [
+    "grill",
+    "high-protein"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_whole",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 1.3 kg, spatchcocked"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 8,
+     "unit": "piece",
+     "note": "fresh piri-piri or bird's-eye"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece",
+     "note": "crumbled"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the chilies, garlic, lemon juice, olive oil, vinegar, paprika, bay leaf and salt to a smooth sauce. Set aside a third for basting and serving."
+    },
+    {
+     "text": "Slash the chicken legs and breast a few times and rub the rest of the sauce all over."
+    },
+    {
+     "text": "Marinate in the fridge, ideally overnight.",
+     "timerSec": 14400
+    },
+    {
+     "text": "Heat a grill or barbecue to medium, or the oven to 220 C.",
+     "timerSec": 900
+    },
+    {
+     "text": "Cook the chicken skin side down first, then turn, basting with the reserved sauce, until charred in places and the juices run clear from the thigh.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Rest before cutting into pieces.",
+     "timerSec": 600
+    },
+    {
+     "text": "Serve with chips, rice or salad and the remaining sauce on the side."
+    }
+   ],
+   "tips": [
+    "Wear gloves when handling a lot of fresh chilies.",
+    "Reduce the chilies for a milder version - the lemon and garlic still shine."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#B5371F",
+     "#D98A3B",
+     "#F2D07A"
+    ]
+   }
+  },
+  {
+   "id": "carne-de-porco-a-alentejana",
+   "title": "Carne de Porco à Alentejana",
+   "country": "PT",
+   "cuisine": "portuguese",
+   "course": "main",
+   "description": "Wine-marinated pork cubes and clams cooked together, served with crisp fried potatoes and coriander.",
+   "story": "Despite its name, many believe this land-and-sea combination was born in the Algarve, using pork from the neighbouring Alentejo. It is one of Portugal's best-known dishes.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork",
+     "qty": 800,
+     "unit": "g",
+     "note": "shoulder, cut into 3 cm cubes"
+    },
+    {
+     "id": "white_wine",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "or 2 tbsp red pepper paste"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "clams",
+     "qty": 1000,
+     "unit": "g",
+     "note": "soaked to remove sand"
+    },
+    {
+     "id": "lard",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "potato",
+     "qty": 600,
+     "unit": "g",
+     "note": "cut into 2 cm cubes"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the pork with the wine, garlic, paprika, bay leaves and salt and marinate in the fridge.",
+     "timerSec": 14400
+    },
+    {
+     "text": "Soak the clams in salted cold water so they spit out their sand.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Lift the pork from the marinade (keep the liquid) and brown it in the lard and olive oil in a wide pan over high heat.",
+     "timerSec": 600
+    },
+    {
+     "text": "Pour in the marinade, cover and simmer over low heat until the pork is tender.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Meanwhile fry the potato cubes in oil at 180 C until golden and crisp; drain and salt.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the drained clams to the pork, cover and cook over high heat until they open.",
+     "timerSec": 300
+    },
+    {
+     "text": "Discard any closed clams, stir in the fried potatoes and coriander, and serve with lemon wedges."
+    }
+   ],
+   "tips": [
+    "Add the potatoes at the last moment so they stay crisp."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#B9783F",
+     "#E2C27A",
+     "#4E8A2E"
+    ]
+   }
+  },
+  {
+   "id": "arroz-de-marisco",
+   "title": "Arroz de Marisco",
+   "country": "PT",
+   "cuisine": "portuguese",
+   "course": "main",
+   "description": "Soupy Portuguese seafood rice brimming with prawns, clams and mussels in a tomato and coriander broth.",
+   "story": "Unlike the drier Spanish paella, Portuguese seafood rice is 'malandrinho' - loose and brothy - and must be eaten the moment it reaches the table. It is a coastal restaurant favourite from the Minho to the Algarve.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "one-pot",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "prawns",
+     "qty": 400,
+     "unit": "g",
+     "note": "raw, shell on"
+    },
+    {
+     "id": "clams",
+     "qty": 500,
+     "unit": "g",
+     "note": "soaked"
+    },
+    {
+     "id": "mussels",
+     "qty": 500,
+     "unit": "g",
+     "note": "cleaned"
+    },
+    {
+     "id": "water",
+     "qty": 1200,
+     "unit": "ml"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "ripe, peeled and chopped"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "white_wine",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "id": "rice",
+     "qty": 300,
+     "unit": "g",
+     "note": "medium-grain (carolino)"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel the prawns, keeping them aside. Simmer the shells and heads in the water for 15 minutes to make a stock, then strain."
+    },
+    {
+     "text": "Bring the stock to the boil, add the mussels and clams, cover and cook until they open. Lift them out and keep the stock hot.",
+     "timerSec": 240
+    },
+    {
+     "text": "Heat the oil in a wide pot over medium heat and cook the onion and pepper until soft; add garlic, bay leaf and tomatoes and cook to a thick sauce.",
+     "timerSec": 900
+    },
+    {
+     "text": "Pour in the wine and let it bubble for 1 minute, then add the rice and stir to coat."
+    },
+    {
+     "text": "Add the hot stock (it should be about three times the volume of rice), season and simmer, stirring occasionally.",
+     "timerSec": 840
+    },
+    {
+     "text": "Add the prawns and chili and cook until the prawns are pink and the rice is tender but still very soupy.",
+     "timerSec": 240
+    },
+    {
+     "text": "Stir in the clams, mussels and coriander, check the salt and serve immediately straight from the pot."
+    }
+   ],
+   "tips": [
+    "Have everyone at the table before it is ready - the rice keeps absorbing broth as it sits."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#D2652E",
+     "#F0A36B",
+     "#2F5F2A"
+    ]
+   }
+  },
+  {
+   "id": "sardinhas-assadas",
+   "title": "Sardinhas Assadas",
+   "country": "PT",
+   "cuisine": "portuguese",
+   "course": "main",
+   "description": "Whole sardines grilled over charcoal with coarse salt, served on bread with a tomato and pepper salad.",
+   "story": "Grilled sardines are the smell of Lisbon in June, when the city celebrates Santo António with street parties and charcoal grills on every corner. The sardines are traditionally eaten on a slice of bread that soaks up their juices.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "grill",
+    "healthy",
+    "quick",
+    "street-food"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "sardines",
+     "qty": 12,
+     "unit": "piece",
+     "note": "whole, fresh, not scaled or gutted"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "coarse sea salt"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 2,
+     "unit": "piece",
+     "note": "green or red",
+     "group": "Salad"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Salad"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Salad"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Salad"
+    },
+    {
+     "id": "baguette",
+     "qty": 4,
+     "unit": "slice",
+     "note": "rustic bread or corn broa"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Salad"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the sardines, toss with the coarse salt and leave in the fridge.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Grill the peppers over the coals or under a hot grill until blackened, then cover and steam; peel and slice.",
+     "timerSec": 900
+    },
+    {
+     "text": "Toss the peppers with sliced tomatoes, onion, vinegar, 2 tbsp olive oil and a pinch of salt."
+    },
+    {
+     "text": "Prepare a hot charcoal grill and oil the grate well."
+    },
+    {
+     "text": "Grill the sardines until the skin is crisp and blistered and the flesh comes away from the bone, turning once.",
+     "timerSec": 360
+    },
+    {
+     "text": "Serve each sardine on a slice of bread with the salad and a drizzle of olive oil."
+    }
+   ],
+   "tips": [
+    "Leaving the scales and guts in keeps the fish moist on the grill; just eat around them."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7F8C99",
+     "#C9452C",
+     "#D9B07A"
+    ]
+   }
+  },
+  {
+   "id": "bifana",
+   "title": "Bifana",
+   "country": "PT",
+   "cuisine": "portuguese",
+   "course": "snack",
+   "description": "Lisbon's garlicky pork steak sandwich, simmered in white wine and stuffed into a crusty roll with mustard.",
+   "story": "The bifana is a classic Portuguese snack served in cafés, stadiums and festival stalls. Thin pork steaks are marinated and then simmered in their garlicky juices, and the roll is often dipped in the pan to soak up the sauce.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "street-food",
+    "quick",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork",
+     "qty": 500,
+     "unit": "g",
+     "note": "loin, cut into thin steaks and pounded"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "white_wine",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "lard",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "or olive oil"
+    },
+    {
+     "id": "burger_buns",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crusty white rolls (papo-secos)"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 4,
+     "unit": "tsp"
+    },
+    {
+     "id": "hot_sauce",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "piri-piri, to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Marinate the pork with the garlic, wine, paprika, bay leaf and salt.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Heat the lard in a large frying pan over high heat. Lift the steaks from the marinade and sear them quickly on both sides."
+    },
+    {
+     "text": "Pour in the marinade, lower the heat and simmer, turning the meat, until tender and the sauce has reduced slightly.",
+     "timerSec": 900
+    },
+    {
+     "text": "Split the rolls and dip the cut sides briefly into the pan juices."
+    },
+    {
+     "text": "Fill each roll with pork, spoon over a little more sauce and serve with mustard and piri-piri sauce."
+    }
+   ],
+   "tips": [
+    "Pounding the steaks thin keeps them tender and quick to cook."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A4A",
+     "#E8C27A",
+     "#7A4A21"
+    ]
+   }
+  },
+  {
+   "id": "acorda-alentejana",
+   "title": "Açorda Alentejana",
+   "country": "PT",
+   "cuisine": "portuguese",
+   "course": "soup",
+   "description": "Rustic Alentejo bread soup of garlic and coriander pounded with olive oil, topped with poached eggs.",
+   "story": "The Alentejo's famous bread soup is peasant food at its most ingenious: stale bread, a mortar of garlic and coriander, olive oil and boiling water. A poached egg on top makes it a meal.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "budget",
+    "comfort",
+    "leftover-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "cup",
+     "note": "with tender stems, plus extra to serve"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "coarse"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 6,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "baguette",
+     "qty": 300,
+     "unit": "g",
+     "note": "stale dense country bread, sliced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the garlic, coriander and coarse salt in a mortar to a rough green paste. Stir in the olive oil and divide among 4 deep bowls."
+    },
+    {
+     "text": "Bring the water to the boil in a wide pan, lower to a gentle simmer and poach the eggs.",
+     "timerSec": 210
+    },
+    {
+     "text": "Lift out the eggs with a slotted spoon."
+    },
+    {
+     "text": "Lay slices of bread over the paste in each bowl and ladle the hot poaching water over to soak the bread."
+    },
+    {
+     "text": "Top each bowl with a poached egg and a few coriander leaves; serve at once."
+    }
+   ],
+   "tips": [
+    "Taste the water for salt before pouring it over the bread."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#4E8A2E",
+     "#E8D9A8",
+     "#F2C84A"
+    ]
+   }
+  },
+  {
+   "id": "bolo-rei",
+   "title": "Bolo-Rei",
+   "country": "PT",
+   "cuisine": "portuguese",
+   "course": "dessert",
+   "description": "Portugal's Christmas 'king cake': a fragrant citrus brioche ring studded with nuts and dried fruit.",
+   "story": "Bolo-rei is eaten from Christmas until Epiphany on 6 January, when the three kings are remembered. Traditionally a dried broad bean was hidden inside, and whoever found it was expected to buy next year's cake.",
+   "servings": 12,
+   "prepMin": 40,
+   "cookMin": 35,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "sweet",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "bread_flour",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "milk",
+     "qty": 150,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "plus 1 for glazing"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 1,
+     "unit": "piece",
+     "note": "for glazing"
+    },
+    {
+     "id": "butter",
+     "qty": 100,
+     "unit": "g",
+     "note": "soft"
+    },
+    {
+     "id": "orange",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "raisins",
+     "qty": 80,
+     "unit": "g",
+     "note": "soaked in orange juice",
+     "group": "Fruit and nuts"
+    },
+    {
+     "id": "walnuts",
+     "qty": 60,
+     "unit": "g",
+     "note": "chopped",
+     "group": "Fruit and nuts"
+    },
+    {
+     "id": "pine_nuts",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Fruit and nuts"
+    },
+    {
+     "id": "dried_figs",
+     "qty": 4,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Fruit and nuts"
+    },
+    {
+     "id": "dried_apricots",
+     "qty": 6,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Fruit and nuts"
+    },
+    {
+     "id": "fruit_jam",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "apricot, warmed, for glazing",
+     "group": "To finish"
+    },
+    {
+     "id": "almonds",
+     "qty": 10,
+     "unit": "piece",
+     "note": "whole, for decorating",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the yeast with the milk and a spoon of the sugar until foamy. Add the flour, remaining sugar, eggs, zests and salt and knead for 8 minutes."
+    },
+    {
+     "text": "Add the butter a piece at a time, kneading until the dough is smooth, glossy and elastic, about 10 minutes more."
+    },
+    {
+     "text": "Knead in the drained raisins, walnuts, pine nuts, figs and apricots."
+    },
+    {
+     "text": "Cover and leave to rise until doubled.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Shape into a ball, poke a hole in the centre and stretch it into a ring about 25 cm across on a lined tray, with a 10 cm hole. Put a small greased ramekin in the hole to keep it open."
+    },
+    {
+     "text": "Cover and rise again until puffy.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Heat the oven to 180 C. Brush the ring with the beaten yolk, press almonds on top and bake until deep golden and hollow-sounding underneath.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Brush with warm jam while hot for a shiny glaze; decorate with candied fruit if you have it. Cool on a rack."
+    }
+   ],
+   "tips": [
+    "Traditional bolo-rei is crowned with glossy candied fruit and a sprinkling of sugar; use it if you can find it."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A04A",
+     "#B5371F",
+     "#4E8A2E"
+    ]
+   }
+  },
+  {
+   "id": "arroz-doce",
+   "title": "Arroz Doce",
+   "country": "PT",
+   "cuisine": "portuguese",
+   "course": "dessert",
+   "description": "Creamy Portuguese rice pudding scented with lemon and cinnamon, finished with a cinnamon lattice.",
+   "story": "Arroz doce is served at Christmas, weddings and village festivals across Portugal. It is traditionally decorated with ground cinnamon dusted in lattices, initials or little designs.",
+   "servings": 8,
+   "prepMin": 10,
+   "cookMin": 50,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "make-ahead",
+    "comfort"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 150,
+     "unit": "g",
+     "note": "short or medium grain (carolino)"
+    },
+    {
+     "id": "water",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peel in strips"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "milk",
+     "qty": 1000,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "sugar",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "to decorate"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the rice in the water with the lemon peel, cinnamon and salt until the water is absorbed.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the warm milk a ladle at a time, stirring often over low heat, until the rice is very soft and creamy.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Stir in the sugar and cook a few minutes more.",
+     "timerSec": 300
+    },
+    {
+     "text": "Remove the lemon and cinnamon. Beat the yolks with a ladle of the rice, then stir back into the pot off the heat."
+    },
+    {
+     "text": "Return to very low heat for 1-2 minutes, stirring, without boiling.",
+     "timerSec": 90
+    },
+    {
+     "text": "Pour onto a serving platter or into small dishes and leave to cool."
+    },
+    {
+     "text": "Decorate with cinnamon in a lattice or pattern, using a fine sieve and a stencil or your fingers."
+    }
+   ],
+   "tips": [
+    "It thickens a lot as it cools, so stop cooking while it is still loose."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3E6C2",
+     "#8B5A2B",
+     "#F7D98A"
+    ]
+   }
+  }
+ ]
+}

@@ -213,9 +213,9 @@
    "ingredients": [
     {
      "id": "fava_beans",
-     "qty": 2,
+     "qty": 1,
      "unit": "cup",
-     "note": "cooked small fava beans (or canned ful), with liquid"
+     "note": "dried small fava beans, cooked until creamy (about 2.5 cups cooked, or 2 cans ful), with liquid"
     },
     {
      "id": "garlic",
