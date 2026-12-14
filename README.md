@@ -4,7 +4,8 @@ Cook the world from your kitchen. A free Android cookbook with no ads, no sign-u
 
 | | |
 |---|---|
-| **Explore** | Dishes from 90+ cuisines, dish of the day, in-season picks, search in many languages |
+| **Explore** | 1000+ dishes from 92 cuisines in 70 countries, dish of the day, festival and season collections |
+| **13 languages** | English, Hindi, Bengali, Marathi, Tamil, Telugu, Gujarati, Kannada, Malayalam, Punjabi, Spanish, French, Arabic (right-to-left). Pick one in Settings |
 | **Pantry mode** | Tick what you have and see what you can cook, with substitutes for what is missing |
 | **Cook mode** | Big step-by-step screen that keeps the phone awake, reads steps aloud, detects timers and runs several at once |
 | **Planner + grocery** | Plan the week, then build one merged shopping list sorted by aisle and share it |
