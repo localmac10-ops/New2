@@ -3,6 +3,7 @@ package com.recipeatlas.data.db
 import androidx.room.Entity
 import androidx.room.Index
 import androidx.room.PrimaryKey
+import kotlinx.serialization.Serializable
 
 // ---------------------------------------------------------------- content (replaced by pack imports)
 
@@ -62,6 +63,7 @@ data class CuisineEntity(
 )
 
 @Entity(tableName = "recipe", indices = [Index("packId"), Index("country"), Index("cuisine")])
+@Serializable
 data class RecipeEntity(
     @PrimaryKey val id: String,
     /** "user" for the user's own recipes. */
@@ -149,9 +151,11 @@ data class L10nEntity(
 // ---------------------------------------------------------------- user data (never touched by imports)
 
 @Entity(tableName = "favorite")
+@Serializable
 data class FavoriteEntity(@PrimaryKey val recipeId: String, val createdAt: Long)
 
 @Entity(tableName = "cook_log", indices = [Index("recipeId"), Index("epochDay")])
+@Serializable
 data class CookLogEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
     val recipeId: String,
@@ -169,6 +173,7 @@ data class CookLogEntity(
 )
 
 @Entity(tableName = "plan_entry", indices = [Index("epochDay")])
+@Serializable
 data class PlanEntryEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
     val epochDay: Long,
@@ -179,6 +184,7 @@ data class PlanEntryEntity(
 )
 
 @Entity(tableName = "grocery_list")
+@Serializable
 data class GroceryListEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
     val title: String,
@@ -187,6 +193,7 @@ data class GroceryListEntity(
 )
 
 @Entity(tableName = "grocery_item", indices = [Index("listId")])
+@Serializable
 data class GroceryItemEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
     val listId: Long,
@@ -201,9 +208,11 @@ data class GroceryItemEntity(
 )
 
 @Entity(tableName = "pantry_item")
+@Serializable
 data class PantryItemEntity(@PrimaryKey val ingredientId: String, val addedAt: Long)
 
 @Entity(tableName = "quiz_stat")
+@Serializable
 data class QuizStatEntity(
     @PrimaryKey val id: Int = 1,
     val answered: Int,

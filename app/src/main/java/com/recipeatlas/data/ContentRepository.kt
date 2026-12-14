@@ -102,6 +102,9 @@ class ContentRepository(
     scope: CoroutineScope,
 ) {
     private val dao = db.content()
+
+    /** Installed content packs (core + any downloaded). */
+    val packs = dao.packs()
     private val importLock = Mutex()
 
     /** Content language (2-letter). Set by the UI from the active app locale. */
