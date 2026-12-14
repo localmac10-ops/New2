@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation -->
+    <string name="nav_explore">எக்ஸ்ப்ளோர்</string>
+    <string name="nav_pantry">பேண்ட்ரி</string>
+    <string name="nav_planner">பிளானர்</string>
+    <string name="nav_passport">பாஸ்போர்ட்</string>
+    <string name="nav_me">நான்</string>
+    <string name="back">பின்செல்</string>
+    <string name="close">மூடு</string>
+    <string name="cancel">ரத்துசெய்</string>
+    <string name="save">சேமி</string>
+    <string name="delete">நீக்கு</string>
+    <string name="done">முடிந்தது</string>
+    <string name="add">சேர்</string>
+    <string name="edit">திருத்து</string>
+    <string name="share">பகிர்</string>
+    <string name="see_all">எல்லாம் பார்</string>
+    <string name="clear">அழி</string>
+    <string name="apply">பயன்படுத்து</string>
+    <string name="retry">மீண்டும் முயல்</string>
+    <string name="loading_content">உங்கள் சமையலறை தயாராகிறது…</string>
+    <string name="loading_failed">ரெசிபிகளை லோட் செய்ய முடியவில்லை. ஆப்பை மறுபடி திறக்கவும்.</string>
+
+    <!-- Explore -->
+    <string name="explore_greeting">இன்று என்ன சமைக்கலாம்?</string>
+    <string name="search_hint">உணவு, பொருட்கள், நாடுகளைத் தேடுங்கள்</string>
+    <string name="dish_of_day">இன்றைய ஸ்பெஷல்</string>
+    <string name="in_season">இந்த சீசனில்</string>
+    <string name="quick_meals">30 நிமிடத்தில் தயார்</string>
+    <string name="cuisines">சமையல் வகைகள்</string>
+    <string name="region_asia">ஆசியா</string>
+    <string name="region_middle_east">மத்திய கிழக்கு</string>
+    <string name="region_europe">ஐரோப்பா</string>
+    <string name="region_africa">ஆப்பிரிக்கா</string>
+    <string name="region_americas">அமெரிக்கா</string>
+    <string name="region_oceania">ஓசியானியா</string>
+    <string name="collections">தொகுப்புகள்</string>
+    <string name="recently_cooked">மீண்டும் சமைக்க</string>
+    <string name="favorites">பிடித்தவை</string>
+    <string name="all_recipes">எல்லா ரெசிபிகளும்</string>
+    <string name="recipes_count">%1$d ரெசிபிகள்</string>
+    <string name="no_results">பொருந்தும் ரெசிபி இல்லை. ஃபில்டர்களைக் குறைத்துப் பாருங்கள்.</string>
+    <string name="diet_filter_active">டயட் ஃபில்டர் ஆன்: %1$s</string>
+
+    <!-- Filters -->
+    <string name="filters">ஃபில்டர்கள்</string>
+    <string name="filter_diet">டயட்</string>
+    <string name="filter_course">உணவு வகை</string>
+    <string name="filter_time">அதிகபட்ச நேரம்</string>
+    <string name="filter_difficulty">சிரம நிலை</string>
+    <string name="filter_spice">அதிகபட்ச காரம்</string>
+    <string name="filter_any">எதுவும்</string>
+    <string name="minutes_short">%1$d நிமி</string>
+    <string name="hours_minutes_short">%1$d மணி %2$d நிமி</string>
+
+    <string name="diet_veg">சைவம்</string>
+    <string name="diet_eggetarian">சைவம் + முட்டை</string>
+    <string name="diet_vegan">வீகன்</string>
+    <string name="diet_jain">ஜெயின்</string>
+    <string name="diet_vrat">விரதம் / உபவாசம்</string>
+    <string name="diet_no_pork_alcohol">பன்றிக்கறி / மது இல்லை</string>
+    <string name="diet_no_beef">மாட்டுக்கறி இல்லை</string>
+    <string name="diet_gluten_free">குளூட்டன் இல்லாத</string>
+    <string name="diet_dairy_free">பால் பொருள் இல்லாத</string>
+    <string name="diet_nut_free">நட்ஸ் இல்லாத</string>
+    <string name="diet_egg_free">முட்டை இல்லாத</string>
+    <string name="diet_info_title">டயட் லேபிள்கள் எப்படி வேலை செய்கின்றன</string>
+    <string name="diet_info_body">ஒவ்வொரு பொருளையும் வைத்து லேபிள்கள் கணக்கிடப்படுகின்றன. சைவம் என்றால் இறைச்சி, மீன், முட்டை இல்லை. \"சைவம் + முட்டை\" என்பதில் முட்டை உண்டு. ஜெயின் உணவில் வெங்காயம், பூண்டு, கிழங்கு வகைகள், காளான், தேன், முட்டை கிடையாது. விரதம் பட்டியலில் நவராத்திரி விரதத்தில் பொதுவாகச் சாப்பிடும் பொருட்கள் மட்டுமே உள்ளன; குடும்பத்துக்குக் குடும்பம் வழக்கம் மாறும். \"பன்றிக்கறி / மது இல்லை\" என்பது ஹலால் சான்றிதழ் அல்ல. விருப்பப் பொருட்கள் கணக்கில் சேராது. பாக்கெட் பொருட்களின் லேபிளை எப்போதும் சரிபாருங்கள்.</string>
+
+    <string name="course_breakfast">காலை உணவு</string>
+    <string name="course_main">முக்கிய உணவு</string>
+    <string name="course_side">சைட் டிஷ்</string>
+    <string name="course_soup">சூப்</string>
+    <string name="course_salad">சாலட்</string>
+    <string name="course_snack">ஸ்நாக்ஸ்</string>
+    <string name="course_dessert">இனிப்பு</string>
+    <string name="course_drink">பானம்</string>
+    <string name="course_bread">ரொட்டி</string>
+    <string name="course_condiment">சட்னி / சாஸ்</string>
+
+    <string name="difficulty_1">எளிது</string>
+    <string name="difficulty_2">நடுத்தரம்</string>
+    <string name="difficulty_3">கடினம்</string>
+    <string name="spice_0">லேசான</string>
+    <string name="spice_1">கொஞ்சம் காரம்</string>
+    <string name="spice_2">காரம்</string>
+    <string name="spice_3">ரொம்ப காரம்</string>
+
+    <!-- Recipe -->
+    <string name="servings">எத்தனை பேருக்கு</string>
+    <string name="servings_n">%1$d பேருக்கு</string>
+    <string name="prep">தயாரிப்பு</string>
+    <string name="cook">சமையல்</string>
+    <string name="ingredients">தேவையான பொருட்கள்</string>
+    <string name="method">செய்முறை</string>
+    <string name="tips">டிப்ஸ்</string>
+    <string name="story">இதன் கதை</string>
+    <string name="nutrition">ஒருவருக்கான ஊட்டச்சத்து</string>
+    <string name="nutrition_note">தோராயமானது; மேலே உள்ள அளவுகளுக்கு நிலையான உணவு அட்டவணைகளிலிருந்து கணக்கிடப்பட்டது. விருப்பப் பொருட்களும் \"சுவைக்கேற்ப\" பொருட்களும் சேர்க்கப்படவில்லை.</string>
+    <string name="kcal_value">%1$d கலோரி</string>
+    <string name="protein">புரதம்</string>
+    <string name="carbs">கார்ப்ஸ்</string>
+    <string name="fat">கொழுப்பு</string>
+    <string name="fiber">நார்ச்சத்து</string>
+    <string name="sugar">சர்க்கரை</string>
+    <string name="sodium">சோடியம்</string>
+    <string name="grams_value">%1$s கிராம்</string>
+    <string name="mg_value">%1$d மி.கி</string>
+    <string name="cost_per_serving">ஒருவருக்கான செலவு</string>
+    <string name="cost_note">சராசரி சில்லறை விலைகளிலிருந்து தோராயமான கணக்கு; உங்கள் ஊர் விலை மாறலாம்.</string>
+    <string name="allergens">இதில் உள்ளவை</string>
+    <string name="allergens_optional">விருப்பப் பொருட்களில் இருக்கலாம்: %1$s</string>
+    <string name="allergen_note">ஒவ்வாமைத் தகவல் பொருட்களிலிருந்து எடுக்கப்பட்டது; பாக்கெட் லேபிளை எப்போதும் சரிபாருங்கள்.</string>
+    <string name="allergen_gluten">குளூட்டன்</string>
+    <string name="allergen_dairy">பால்</string>
+    <string name="allergen_egg">முட்டை</string>
+    <string name="allergen_peanut">வேர்க்கடலை</string>
+    <string name="allergen_tree_nut">முந்திரி, பாதாம் போன்றவை</string>
+    <string name="allergen_soy">சோயா</string>
+    <string name="allergen_fish">மீன்</string>
+    <string name="allergen_shellfish">இறால், நண்டு</string>
+    <string name="allergen_sesame">எள்</string>
+    <string name="allergen_mustard">கடுகு</string>
+    <string name="allergen_celery">செலரி</string>
+    <string name="allergen_sulphite">சல்பைட்</string>
+    <string name="allergen_lupin">லூபின்</string>
+    <string name="allergen_mollusc">சிப்பி, கணவாய்</string>
+    <string name="no_allergens">பொதுவான ஒவ்வாமைப் பொருட்கள் எதுவும் இல்லை</string>
+    <string name="units_original">அசல்</string>
+    <string name="units_metric">மெட்ரிக்</string>
+    <string name="units_us">US</string>
+    <string name="optional">விருப்பப்பட்டால்</string>
+    <string name="to_taste">சுவைக்கேற்ப</string>
+    <string name="as_needed">தேவையான அளவு</string>
+    <string name="substitutes">மாற்றுப் பொருட்கள்</string>
+    <string name="no_substitutes">இந்தப் பொருளுக்கு மாற்று எதுவும் இல்லை.</string>
+    <string name="start_cooking">சமைக்கத் தொடங்கு</string>
+    <string name="add_to_plan">பிளானில் சேர்</string>
+    <string name="add_to_grocery">மளிகை லிஸ்டில் சேர்</string>
+    <string name="added_to_grocery">%1$d பொருட்கள் மளிகை லிஸ்டில் சேர்க்கப்பட்டன</string>
+    <string name="favorite_add">பிடித்தவையில் சேர்</string>
+    <string name="favorite_remove">பிடித்தவையிலிருந்து நீக்கு</string>
+    <string name="mark_cooked">இதைச் சமைத்தேன்</string>
+    <string name="cooked_stamp">%1$s ஸ்டாம்ப் கிடைத்தது!</string>
+    <string name="recipe_missing">இந்த ரெசிபி இப்போது கிடைக்கவில்லை.</string>
+    <string name="your_recipe">உங்கள் ரெசிபி</string>
+
+    <!-- Units display -->
+    <string name="unit_g">கி</string>
+    <string name="unit_kg">கிலோ</string>
+    <string name="unit_ml">மி.லி</string>
+    <string name="unit_l">லி</string>
+    <string name="unit_tsp">டீஸ்பூன்</string>
+    <string name="unit_tbsp">டேபிள்ஸ்பூன்</string>
+    <string name="unit_cup">கப்</string>
+    <string name="unit_pinch">சிட்டிகை</string>
+    <string name="unit_sprig">கொத்து</string>
+    <string name="unit_slice">துண்டு</string>
+    <string name="unit_handful">கைப்பிடி</string>
+    <string name="unit_oz">அவுன்ஸ்</string>
+    <string name="unit_lb">பவுண்ட்</string>
+
+    <!-- Cook mode -->
+    <string name="step_x_of_y">படி %1$d / %2$d</string>
+    <string name="next">அடுத்து</string>
+    <string name="previous">முந்தையது</string>
+    <string name="finish">முடி</string>
+    <string name="read_aloud">சத்தமாகப் படி</string>
+    <string name="stop_reading">படிப்பதை நிறுத்து</string>
+    <string name="for_this_step">இந்தப் படிக்கு</string>
+    <string name="start_timer">%1$s டைமர் தொடங்கு</string>
+    <string name="timers">டைமர்கள்</string>
+    <string name="timer_done">%1$s முடிந்தது!</string>
+    <string name="timer_finished">முடிந்தது!</string>
+    <string name="timer_label_step">படி %1$d</string>
+    <string name="cancel_timer">டைமரை ரத்துசெய்</string>
+    <string name="add_minute">+1 நிமி</string>
+    <string name="custom_timer">சொந்த டைமர்</string>
+    <string name="timer_minutes">நிமிடங்கள்</string>
+    <string name="cooked_question">சமைத்து விட்டீர்களா? ஸ்டாம்பை வாங்குங்கள்!</string>
+    <string name="rate_dish">எப்படி இருந்தது?</string>
+    <string name="notes_hint">அடுத்த முறைக்கான குறிப்புகள் (விருப்பப்பட்டால்)</string>
+    <string name="tts_unavailable">இந்த போனில் சத்தமாகப் படிக்கும் வசதி இல்லை.</string>
+    <string name="notif_channel_timers">சமையல் டைமர்கள்</string>
+    <string name="notif_channel_timers_desc">சமையல் டைமர் முடிந்ததும் அலர்ட்</string>
+
+    <!-- Pantry -->
+    <string name="pantry_title">இருப்பதை வைத்துச் சமையுங்கள்</string>
+    <string name="pantry_subtitle">சமையலறையில் இருப்பதை டிக் செய்யுங்கள். எது குறைகிறது என்பதைப் பொறுத்து உணவுகளை வரிசைப்படுத்துவோம்.</string>
+    <string name="pantry_search_hint">பொருளைத் தேடுங்கள்</string>
+    <string name="pantry_you_have">உங்களிடம் %1$d பொருட்கள் உள்ளன</string>
+    <string name="pantry_assume_staples">அடிப்படைப் பொருட்கள் இருப்பதாக எடுத்துக்கொள் (உப்பு, எண்ணெய், தண்ணீர், பொதுவான மசாலா)</string>
+    <string name="pantry_cook_now">இப்போதே சமைக்கலாம்</string>
+    <string name="pantry_missing_list">இல்லாதவை: %1$s</string>
+    <string name="pantry_swap_list">மாற்றலாம்: %1$s</string>
+    <string name="pantry_empty">என்ன சமைக்கலாம் என்று பார்க்க சில பொருட்களைச் சேருங்கள்.</string>
+    <string name="pantry_no_match">இன்னும் பொருத்தமானது எதுவும் இல்லை. மேலும் பொருட்களைச் சேருங்கள் அல்லது அதிகக் குறைவுகளை அனுமதியுங்கள்.</string>
+    <string name="pantry_leftover">மீதியில் புது உணவு</string>
+    <string name="pantry_leftover_hint">மீதமான ஒன்றைத் தேர்ந்தெடுங்கள்; எல்லா உணவிலும் அது இருக்கும்.</string>
+    <string name="pantry_max_missing">%1$d வரை குறைந்தாலும் பரவாயில்லை</string>
+    <string name="pantry_clear">பேண்ட்ரியைக் காலி செய்</string>
+    <string name="pantry_matches">உணவுகள்</string>
+    <string name="pantry_my_items">என் பேண்ட்ரி</string>
+    <string name="substitution_guide">மாற்றுப் பொருள் வழிகாட்டி</string>
+    <string name="substitution_search_hint">எது தீர்ந்துவிட்டது?</string>
+
+    <!-- Planner / grocery -->
+    <string name="planner_title">உணவு பிளானர்</string>
+    <string name="slot_breakfast">காலை உணவு</string>
+    <string name="slot_lunch">மதிய உணவு</string>
+    <string name="slot_dinner">இரவு உணவு</string>
+    <string name="slot_snack">ஸ்நாக்ஸ்</string>
+    <string name="plan_empty_slot">உணவைச் சேர்</string>
+    <string name="plan_pick_day">எந்த நாள்?</string>
+    <string name="plan_pick_slot">எந்த வேளை?</string>
+    <string name="plan_week_to_grocery">இந்த வாரத்துக்கான மளிகை லிஸ்ட் தயார் செய்</string>
+    <string name="plan_skip_pantry">பேண்ட்ரியில் உள்ளவற்றைத் தவிர்</string>
+    <string name="this_week">இந்த வாரம்</string>
+    <string name="next_week">அடுத்த வாரம்</string>
+    <string name="prev_week">முந்தைய வாரம்</string>
+    <string name="grocery_title">மளிகை லிஸ்ட்</string>
+    <string name="grocery_empty">லிஸ்ட் காலியாக உள்ளது. பிளானர் அல்லது எந்த ரெசிபி பக்கத்திலிருந்தும் ரெசிபிகளைச் சேருங்கள்.</string>
+    <string name="grocery_add_item_hint">பொருளைச் சேர்</string>
+    <string name="grocery_clear_checked">டிக் செய்தவற்றை நீக்கு</string>
+    <string name="grocery_archive">ஷாப்பிங் முடிந்தது (லிஸ்டை ஆர்கைவ் செய்)</string>
+    <string name="grocery_archived">பழைய லிஸ்ட்கள்</string>
+    <string name="grocery_list_title">ஷாப்பிங் %1$s</string>
+    <string name="aisle_produce">பழம் &amp; காய்கறி</string>
+    <string name="aisle_herbs">இலை வகைகள்</string>
+    <string name="aisle_dairy">பால் பொருட்கள்</string>
+    <string name="aisle_eggs">முட்டை</string>
+    <string name="aisle_meat">இறைச்சி</string>
+    <string name="aisle_seafood">மீன் &amp; கடல் உணவு</string>
+    <string name="aisle_bakery">பேக்கரி</string>
+    <string name="aisle_grains">தானியம், மாவு &amp; பாஸ்தா</string>
+    <string name="aisle_pulses">பருப்பு &amp; பயறு</string>
+    <string name="aisle_spices">மசாலா</string>
+    <string name="aisle_oils">எண்ணெய் &amp; நெய்</string>
+    <string name="aisle_condiments">சாஸ் &amp; சட்னி</string>
+    <string name="aisle_baking">பேக்கிங்</string>
+    <string name="aisle_nuts">நட்ஸ், விதைகள் &amp; உலர் பழம்</string>
+    <string name="aisle_frozen">ஃப்ரோசன்</string>
+    <string name="aisle_canned">டின் &amp; ஜாடி</string>
+    <string name="aisle_beverages">பானங்கள்</string>
+    <string name="aisle_international">வெளிநாட்டு உணவு</string>
+    <string name="aisle_other">மற்றவை</string>
+
+    <!-- Passport -->
+    <string name="passport_title">அட்லஸ் பாஸ்போர்ட்</string>
+    <string name="passport_stats">%1$d நாடுகள் · %2$d சமையல் வகைகள் · %3$d உணவுகள் சமைத்தது</string>
+    <string name="passport_streak">தொடர்ந்து %1$d நாள்</string>
+    <string name="passport_best_streak">சிறந்த தொடர்: %1$d நாட்கள்</string>
+    <string name="stamps">ஸ்டாம்ப்கள்</string>
+    <string name="badges">பேட்ஜ்கள்</string>
+    <string name="badge_earned">கிடைத்தது</string>
+    <string name="badge_progress">%1$d / %2$d</string>
+    <string name="country_no_recipes">இங்கிருந்து இன்னும் ரெசிபிகள் இல்லை. அப்டேட்களில் வரலாம்!</string>
+    <string name="stamp_collected">ஸ்டாம்ப் கிடைத்தது</string>
+    <string name="stamp_missing">இந்த ஸ்டாம்பைப் பெற ஒரு உணவைச் சமையுங்கள்</string>
+    <string name="quiz_title">உணவு க்விஸ்</string>
+    <string name="quiz_start">க்விஸ் விளையாடு</string>
+    <string name="quiz_q_dish_country">%1$s எந்த நாட்டு உணவு?</string>
+    <string name="quiz_q_country_dish">%1$s நாட்டின் உணவு எது?</string>
+    <string name="quiz_q_dish_cuisine">%1$s எந்த சமையல் வகையைச் சேர்ந்தது?</string>
+    <string name="quiz_correct">சரி!</string>
+    <string name="quiz_wrong">இல்லை. சரியான பதில்: %1$s.</string>
+    <string name="quiz_score">ஸ்கோர்: %1$d / %2$d</string>
+    <string name="quiz_finished">க்விஸ் முடிந்தது!</string>
+    <string name="quiz_play_again">மீண்டும் விளையாடு</string>
+    <string name="quiz_lifetime">இதுவரை %1$d சரியான பதில்கள்</string>
+
+    <!-- Me -->
+    <string name="me_title">என் சமையலறை</string>
+    <string name="history">சமையல் வரலாறு</string>
+    <string name="history_empty">நீங்கள் சமைக்கும் உணவுகள் இங்கே தெரியும்.</string>
+    <string name="favorites_empty">எந்த ரெசிபியிலும் இதயக் குறியைத் தட்டி இங்கே சேமியுங்கள்.</string>
+    <string name="my_recipes">என் ரெசிபிகள்</string>
+    <string name="my_recipes_empty">வீட்டு ரெசிபிகளை எழுதி வையுங்கள்; ஆப் முழுவதும் அவை வேலை செய்யும்.</string>
+    <string name="new_recipe">புதிய ரெசிபி</string>
+    <string name="settings">செட்டிங்ஸ்</string>
+    <string name="updates">அப்டேட் &amp; புதிய உள்ளடக்கம்</string>
+    <string name="about">ஆப் பற்றி &amp; பிரைவசி</string>
+    <string name="backup">பேக்கப் &amp; ரீஸ்டோர்</string>
+    <string name="backup_export">பேக்கப் ஃபைலை எக்ஸ்போர்ட் செய்</string>
+    <string name="backup_import">பேக்கப் ஃபைலிலிருந்து ரீஸ்டோர் செய்</string>
+    <string name="backup_done">பேக்கப் சேமிக்கப்பட்டது</string>
+    <string name="backup_restored">%1$d பொருட்கள் ரீஸ்டோர் செய்யப்பட்டன</string>
+    <string name="backup_failed">இந்த ஃபைலை Recipe Atlas பேக்கப்பாகப் படிக்க முடியவில்லை.</string>
+    <string name="backup_explain">உங்கள் பிடித்தவை, வரலாறு, பிளான்கள், மளிகை லிஸ்ட்கள், பேண்ட்ரி, சொந்த ரெசிபிகள் எல்லாம் நீங்கள் தேர்ந்தெடுக்கும் ஃபைலில் சேமிக்கப்படும். எதுவும் அப்லோட் ஆகாது.</string>
+    <string name="backup_restore_warning">ரீஸ்டோர் செய்தால் இப்போதுள்ள பிடித்தவை, வரலாறு, பிளான்கள், மளிகை லிஸ்ட்கள், பேண்ட்ரி, சொந்த ரெசிபிகள் மாற்றப்படும்.</string>
+
+    <!-- Editor -->
+    <string name="editor_title">உங்கள் ரெசிபி</string>
+    <string name="editor_name">உணவின் பெயர்</string>
+    <string name="editor_description">சிறு விளக்கம்</string>
+    <string name="editor_country">நாடு</string>
+    <string name="editor_cuisine">சமையல் வகை</string>
+    <string name="editor_ingredients">தேவையான பொருட்கள்</string>
+    <string name="editor_add_ingredient">பொருளைச் சேர்</string>
+    <string name="editor_qty">அளவு</string>
+    <string name="editor_unit">அலகு</string>
+    <string name="editor_note">குறிப்பு</string>
+    <string name="editor_steps">படிகள்</string>
+    <string name="editor_add_step">படியைச் சேர்</string>
+    <string name="editor_step_hint">படி %1$d</string>
+    <string name="editor_tips">டிப்ஸ் (வரிக்கு ஒன்று)</string>
+    <string name="editor_prep_min">தயாரிப்பு (நிமி)</string>
+    <string name="editor_cook_min">சமையல் (நிமி)</string>
+    <string name="editor_missing_name">உணவுக்கு ஒரு பெயர் கொடுங்கள்</string>
+    <string name="editor_missing_ingredients">குறைந்தது ஒரு பொருளைச் சேருங்கள்</string>
+    <string name="editor_missing_steps">குறைந்தது ஒரு படியைச் சேருங்கள்</string>
+    <string name="editor_delete_confirm">இந்த ரெசிபியை நீக்கவா?</string>
+    <string name="editor_pick_ingredient">பொருளைத் தேர்ந்தெடு</string>
+    <string name="editor_look">பரிமாறும் ஸ்டைல்</string>
+
+    <!-- Settings -->
+    <string name="settings_language">மொழி</string>
+    <string name="settings_language_system">போன் மொழி</string>
+    <string name="settings_diet">என் டயட் (இயல்பு ஃபில்டர்)</string>
+    <string name="settings_units">அளவை முறை</string>
+    <string name="settings_currency">செலவுக் கணக்குக்கான நாணயம்</string>
+    <string name="settings_theme">தீம்</string>
+    <string name="theme_system">சிஸ்டம்</string>
+    <string name="theme_light">லைட்</string>
+    <string name="theme_dark">டார்க்</string>
+    <string name="settings_keep_screen_on">சமையல் மோடில் ஸ்கிரீனை ஆனில் வை</string>
+    <string name="settings_tts_rate">சத்தமாகப் படிக்கும் வேகம்</string>
+    <string name="settings_auto_update">புதிய ரெசிபிகளைத் தானாக டவுன்லோட் செய்</string>
+    <string name="settings_wifi_only">Wi-Fi-ல் மட்டும்</string>
+
+    <!-- Updates -->
+    <string name="updates_check">அப்டேட் உள்ளதா பார்</string>
+    <string name="updates_checking">பார்க்கிறது…</string>
+    <string name="updates_up_to_date">உங்களிடம் சமீபத்திய ரெசிபிகள் உள்ளன.</string>
+    <string name="updates_installed">%1$s இன்ஸ்டால் ஆனது (பதிப்பு %2$d)</string>
+    <string name="updates_failed">அப்டேட் சர்வரை அடைய முடியவில்லை. உங்கள் ரெசிபிகள் ஆஃப்லைனிலும் வேலை செய்யும்.</string>
+    <string name="updates_packs">இன்ஸ்டால் ஆன உள்ளடக்கம்</string>
+    <string name="updates_last_check">கடைசியாகப் பார்த்தது: %1$s</string>
+    <string name="updates_never">இதுவரை இல்லை</string>
+    <string name="updates_explain">Recipe Atlas முழுவதும் ஆஃப்லைனில் வேலை செய்யும். ஆன்லைனில் இருக்கும்போது, ஒரு பொது உள்ளடக்க சர்வரிலிருந்து புதிய சமையல் வகைகள், சீசன் தொகுப்புகள், திருத்தங்களை டவுன்லோட் செய்யும். தனிப்பட்ட தகவல் எதுவும் அனுப்பப்படாது.</string>
+    <string name="pack_version">பதிப்பு %1$d</string>
+
+    <!-- About -->
+    <string name="about_body">Recipe Atlas இலவசம்; விளம்பரம் இல்லை, அக்கவுண்ட் இல்லை, டிராக்கிங் இல்லை. உங்கள் தகவல் இந்த போனிலேயே இருக்கும். புதிய ரெசிபி பேக்குகள் உள்ளதா என்று பார்ப்பது மட்டுமே ஒரே நெட்வொர்க் கோரிக்கை, அதுவும் விருப்பத்துக்குரியது.\n\nஊட்டச்சத்து, செலவு, டயட் லேபிள்கள் வழிகாட்டலுக்கான தோராய மதிப்புகள் மட்டுமே; மருத்துவ அல்லது உணவுமுறை ஆலோசனை அல்ல.\n\nஉலக வரைபடம்: Natural Earth (பொது டொமைன்). ரெசிபிகளும் உரையும்: Recipe Atlas-க்காக எழுதப்பட்ட சொந்த உள்ளடக்கம்.</string>
+    <string name="version_x">பதிப்பு %1$s</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_title">Recipe Atlas-க்கு வரவேற்கிறோம்</string>
+    <string name="onboard_body">உங்கள் சமையலறையிலிருந்தே உலக உணவுகளைச் சமையுங்கள். ஆஃப்லைனில் வேலை செய்யும், விளம்பரம் இல்லை, சைன்-அப் இல்லை.</string>
+    <string name="onboard_diet">ஏதாவது டயட் பின்பற்றுகிறீர்களா?</string>
+    <string name="onboard_start">சமைக்கலாம்!</string>
+    <string name="onboard_skip">தவிர்</string>
+    <string name="ok">சரி</string>
+    <string name="all">எல்லாம்</string>
+    <string name="map_has_recipes">ரெசிபிகள் உள்ளன</string>
+    <string name="passport_regions">சுற்றிய பகுதிகள்</string>
+    <string name="quiz_not_enough">க்விஸுக்கு இன்னும் போதுமான உணவுகள் இல்லை. அடுத்த உள்ளடக்க அப்டேட்டுக்குப் பிறகு பாருங்கள்.</string>
+    <plurals name="cooked_times">
+        <item quantity="one">%1$d முறை சமைத்தது</item>
+        <item quantity="other">%1$d முறை சமைத்தது</item>
+    </plurals>
+    <string name="history_delete_confirm">%1$s உணவை வரலாற்றிலிருந்து நீக்கவா? அது ஒரே ஒரு முறை சமைத்தது என்றால், அதன் ஸ்டாம்பும் போய்விடும்.</string>
+    <string name="about_licenses">ஓப்பன்-சோர்ஸ் கூறுகள்: AndroidX, Jetpack Compose, Kotlin, kotlinx லைப்ரரிகள் (Apache License 2.0). உலக வரைபட எல்லைகள்: Natural Earth, பொது டொமைன்.</string>
+    <string name="saved">சேமிக்கப்பட்டது</string>
+</resources>

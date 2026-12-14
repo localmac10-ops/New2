@@ -1,0 +1,464 @@
+{
+ "cuisine": "fijian",
+ "recipes": [
+  {
+   "id": "kokoda",
+   "title": "Kokoda",
+   "country": "FJ",
+   "cuisine": "fijian",
+   "course": "main",
+   "description": "Fresh fish cured in lime juice and dressed in coconut cream with chilli, onion, tomato and cucumber.",
+   "story": "Kokoda is Fiji's version of the lime-cured raw fish found across the Pacific; it is often served in a half coconut shell.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "no-cook",
+    "healthy",
+    "high-protein"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "snapper",
+     "qty": 500,
+     "unit": "g",
+     "note": "very fresh, skinless, or mahi-mahi, 1.5 cm cubes"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 180,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coconut_cream",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "red_onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "seeded, diced"
+    },
+    {
+     "id": "cucumber",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "seeded, diced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the fish cubes in a cold glass bowl, sprinkle with salt and pour over the lime juice so the fish is covered."
+    },
+    {
+     "text": "Refrigerate 1–2 hours, stirring once, until the fish is opaque all the way through.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Drain off and discard most of the lime juice."
+    },
+    {
+     "text": "Stir in the coconut cream, onion, tomato, cucumber, pepper and chilli."
+    },
+    {
+     "text": "Taste for salt and serve cold, scattered with cilantro, ideally in coconut shells."
+    }
+   ],
+   "tips": [
+    "Freshly squeezed coconut cream is traditional and much sweeter than canned.",
+    "Use only fish that is fresh enough to eat raw."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F6F1E6",
+     "#D64933",
+     "#6BA34A"
+    ]
+   }
+  },
+  {
+   "id": "rourou",
+   "title": "Rourou",
+   "country": "FJ",
+   "cuisine": "fijian",
+   "course": "side",
+   "description": "Taro leaves slowly simmered in coconut milk with onion until silky and rich.",
+   "story": "Rourou, taro leaves cooked in coconut milk, is an everyday Fijian dish served with root crops such as taro and cassava, and is also cooked in the lovo earth oven.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 40,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "budget",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "colocasia_leaves",
+     "qty": 20,
+     "unit": "piece",
+     "note": "young taro leaves, stems removed"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wash the taro leaves, strip off the thick stems and veins, and roughly shred the leaves."
+    },
+    {
+     "text": "Put the leaves in a pot with the onion, garlic, salt and chilli, and pour over the coconut milk."
+    },
+    {
+     "text": "Bring to a gentle simmer, cover and cook on low 30–40 minutes, stirring occasionally, until the leaves collapse into a smooth, thick, dark green mixture.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Taste: there should be no scratchy feeling in the throat. If there is, cook longer."
+    },
+    {
+     "text": "Serve with boiled taro, cassava or rice."
+    }
+   ],
+   "tips": [
+    "Taro leaves must always be cooked thoroughly; raw or undercooked leaves irritate the mouth and throat.",
+    "Avoid stirring vigorously at first; let the leaves soften before mixing."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#2F5D2A",
+     "#4C7A34",
+     "#F3EEDC"
+    ]
+   }
+  },
+  {
+   "id": "indo-fijian-chicken-curry",
+   "title": "Indo-Fijian Chicken Curry",
+   "country": "FJ",
+   "cuisine": "fijian",
+   "course": "main",
+   "description": "A homestyle chicken and potato curry with Fijian masala, curry leaves and tomato, served with roti.",
+   "story": "Indian indentured labourers brought to Fiji from 1879 to work the sugar plantations created a distinct Indo-Fijian cuisine, and curry with roti is now eaten throughout Fiji.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 50,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "comfort",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday",
+    "diwali"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1.2,
+     "unit": "kg",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm, grated"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "Fijian-style masala"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "peeled, quartered"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "garam_masala",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a heavy pot over medium heat and add the mustard seeds, cumin and fenugreek; when they splutter, add the curry leaves for a few seconds.",
+     "timerSec": 30
+    },
+    {
+     "text": "Add the onions and cook 8–10 minutes until golden brown.",
+     "timerSec": 540
+    },
+    {
+     "text": "Add the garlic and ginger for 1 minute, then the curry powder, turmeric and chilli mixed with 3 tbsp water. Fry 2–3 minutes until the oil separates.",
+     "timerSec": 240
+    },
+    {
+     "text": "Add the chicken and salt and stir well to coat, cooking 8 minutes until it firms up.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the tomatoes and potatoes and the water, bring to a boil, then cover and simmer 30 minutes until the chicken and potatoes are tender.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Stir in the garam masala, simmer 2 minutes more and finish with cilantro. Serve with roti or rice."
+    }
+   ],
+   "tips": [
+    "Frying the masala paste until the oil separates is the key to a deep flavour.",
+    "Goat or fish can be cooked the same way."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#B5662B",
+     "#E3A84A",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "vakalavalava",
+   "title": "Vakalavalava",
+   "country": "FJ",
+   "cuisine": "fijian",
+   "course": "dessert",
+   "description": "A sticky, sweet cassava and coconut pudding baked in banana leaves.",
+   "story": "Vakalavalava, also known as cassava pudding, is a traditional Fijian sweet often prepared for feasts and baked in the lovo earth oven.",
+   "servings": 8,
+   "prepMin": 25,
+   "cookMin": 60,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "cassava",
+     "qty": 1,
+     "unit": "kg",
+     "note": "peeled, finely grated"
+    },
+    {
+     "id": "coconut_cream",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "banana",
+     "qty": 2,
+     "unit": "piece",
+     "note": "ripe, mashed",
+     "optional": true
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "banana_leaf",
+     "qty": 2,
+     "unit": "piece",
+     "note": "softened, for lining"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180°C. Line a 20 × 30 cm baking dish with softened banana leaves, letting them overhang."
+    },
+    {
+     "text": "Squeeze excess juice from the grated cassava through a cloth."
+    },
+    {
+     "text": "Mix the cassava with the coconut cream, sugar, mashed banana, vanilla and salt."
+    },
+    {
+     "text": "Spread in the lined dish and fold the leaves over the top, or cover with a second leaf."
+    },
+    {
+     "text": "Bake 50–60 minutes until firm, glossy and golden at the edges.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Cool at least 30 minutes, then cut into squares to serve.",
+     "timerSec": 1800
+    }
+   ],
+   "tips": [
+    "Cassava must be fully cooked before eating; it should look translucent and feel firm when done.",
+    "Frozen grated cassava is a convenient substitute."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#F2E6C7",
+     "#E3B24A",
+     "#3E7A2A"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,610 @@
+{
+ "cuisine": "new-zealand",
+ "recipes": [
+  {
+   "id": "pavlova",
+   "title": "Pavlova",
+   "country": "NZ",
+   "cuisine": "new-zealand",
+   "course": "dessert",
+   "description": "A crisp-shelled, marshmallow-centred meringue piled with whipped cream and fresh kiwifruit, berries and passionfruit.",
+   "story": "Named after the Russian ballerina Anna Pavlova, who toured both countries in the 1920s, the pavlova is claimed by both New Zealand and Australia and is the classic Christmas dessert of the southern summer.",
+   "servings": 8,
+   "prepMin": 25,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "festive",
+    "party"
+   ],
+   "seasons": [
+    "christmas",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "egg_white",
+     "qty": 4,
+     "unit": "piece",
+     "note": "room temperature"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "cup",
+     "note": "caster (superfine)"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 300,
+     "unit": "ml",
+     "group": "Topping"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Topping"
+    },
+    {
+     "id": "kiwi",
+     "qty": 3,
+     "unit": "piece",
+     "note": "peeled, sliced",
+     "group": "Topping"
+    },
+    {
+     "id": "strawberry",
+     "qty": 1,
+     "unit": "cup",
+     "note": "halved",
+     "group": "Topping"
+    },
+    {
+     "id": "passion_fruit",
+     "qty": 3,
+     "unit": "piece",
+     "note": "pulp",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 150°C. Draw a 20 cm circle on baking paper, turn it over and place on a tray."
+    },
+    {
+     "text": "Whisk the egg whites with the salt in a spotlessly clean bowl until soft peaks form, about 2 minutes.",
+     "timerSec": 120
+    },
+    {
+     "text": "Add the sugar a spoonful at a time, whisking well after each, then whisk 5–8 minutes more until very thick and glossy and the sugar has dissolved (rub a little between your fingers: it should not feel gritty).",
+     "timerSec": 420
+    },
+    {
+     "text": "Sprinkle over the cornstarch, vinegar and vanilla and fold in gently."
+    },
+    {
+     "text": "Spoon onto the circle, building up the sides slightly higher than the middle."
+    },
+    {
+     "text": "Reduce the oven to 120°C and bake 1¼ hours until the outside is crisp and dry and lifts easily from the paper.",
+     "timerSec": 4500
+    },
+    {
+     "text": "Turn off the oven and leave the pavlova inside with the door ajar until completely cool, at least 2 hours.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Just before serving, whip the cream with the powdered sugar to soft peaks, pile onto the pavlova and top with kiwifruit, strawberries and passionfruit."
+    }
+   ],
+   "tips": [
+    "Any trace of yolk or grease stops the whites whipping, so use a very clean bowl.",
+    "Cracks are normal and get hidden by the cream; top it only at the last minute."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#FFFFFF",
+     "#7DAA2A",
+     "#D7263D"
+    ]
+   }
+  },
+  {
+   "id": "nz-roast-lamb",
+   "title": "Roast Lamb with Rosemary and Garlic",
+   "country": "NZ",
+   "cuisine": "new-zealand",
+   "course": "main",
+   "description": "A leg of lamb studded with garlic and rosemary, roasted over potatoes and kūmara, with mint sauce.",
+   "story": "Sheep farming shaped New Zealand's rural economy, and a Sunday roast of lamb with roast vegetables and mint sauce remains a classic Kiwi family meal.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 110,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "high-protein",
+    "comfort"
+   ],
+   "seasons": [
+    "easter",
+    "winter",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb",
+     "qty": 2,
+     "unit": "kg",
+     "note": "bone-in leg"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "halved lengthways"
+    },
+    {
+     "id": "rosemary",
+     "qty": 4,
+     "unit": "sprig"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "potato",
+     "qty": 6,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "sweet_potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "kūmara, in chunks"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 240,
+     "unit": "ml",
+     "note": "for the gravy"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "cup",
+     "note": "finely chopped",
+     "group": "Mint sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Mint sauce"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "boiling",
+     "group": "Mint sauce"
+    },
+    {
+     "id": "malt_vinegar",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Mint sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Take the lamb out of the fridge 1 hour before cooking. Heat the oven to 200°C.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Make 12 small deep cuts all over the lamb and push a piece of garlic and a small sprig of rosemary into each. Rub with half the oil, the salt and pepper."
+    },
+    {
+     "text": "Toss the potatoes, kūmara and onion with the remaining oil and a pinch of salt and spread in a roasting tin. Set the lamb on top."
+    },
+    {
+     "text": "Roast 1½ hours for medium (about 60°C inside), turning the vegetables once.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Rest the lamb loosely covered 15–20 minutes; keep the vegetables warm and crisp in the oven.",
+     "timerSec": 1050
+    },
+    {
+     "text": "For the mint sauce, dissolve the sugar in the boiling water, add the mint and vinegar and stand 10 minutes."
+    },
+    {
+     "text": "Pour off most of the fat from the tin, stir the flour into the juices over medium heat, whisk in the stock and simmer 3 minutes to a light gravy.",
+     "timerSec": 180
+    },
+    {
+     "text": "Carve the lamb and serve with the roast vegetables, gravy and mint sauce."
+    }
+   ],
+   "tips": [
+    "Allow about 20 minutes per 500 g for medium, a little less for pink.",
+    "Kūmara is the sweet potato Māori brought to Aotearoa; orange sweet potatoes work well."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#8B4A2B",
+     "#E3A84A",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "bacon-and-egg-pie",
+   "title": "Bacon and Egg Pie",
+   "country": "NZ",
+   "cuisine": "new-zealand",
+   "course": "main",
+   "description": "Whole eggs and smoky bacon baked in a crisp puff pastry case, good hot or cold.",
+   "story": "Bacon and egg pie is a Kiwi picnic and lunchbox favourite, a staple of family gatherings, bakeries and summer days at the beach.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 50,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "make-ahead",
+    "lunchbox",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "puff_pastry",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sheets, about 25 cm square, thawed"
+    },
+    {
+     "id": "bacon",
+     "qty": 8,
+     "unit": "slice",
+     "note": "chopped"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "finely chopped",
+     "optional": true
+    },
+    {
+     "id": "green_peas",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "frozen",
+     "optional": true
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "optional": true
+    },
+    {
+     "id": "egg",
+     "qty": 9,
+     "unit": "piece",
+     "note": "divided"
+    },
+    {
+     "id": "milk",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200°C with a tray inside. Line a 23 cm pie dish with one pastry sheet, letting it overhang."
+    },
+    {
+     "text": "Scatter the bacon, onion, peas and parsley over the base."
+    },
+    {
+     "text": "Whisk 1 egg with the milk, salt and pepper and pour it over the filling."
+    },
+    {
+     "text": "Crack 7 eggs evenly on top, keeping the yolks whole, and lay tomato slices between them."
+    },
+    {
+     "text": "Cover with the second pastry sheet, trim and press the edges to seal. Beat the last egg and brush over the top. Cut a small steam hole."
+    },
+    {
+     "text": "Bake on the hot tray 15 minutes, then reduce to 180°C and bake 30–35 minutes more until the pastry is puffed and deep golden and the filling is set.",
+     "timerSec": 2850
+    },
+    {
+     "text": "Cool at least 15 minutes before slicing so the eggs firm up.",
+     "timerSec": 900
+    }
+   ],
+   "tips": [
+    "Baking on a preheated tray crisps the base pastry.",
+    "Serve with tomato sauce, Kiwi style."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E3B24A",
+     "#F6EBD2",
+     "#C2452D"
+    ]
+   }
+  },
+  {
+   "id": "hokey-pokey",
+   "title": "Hokey Pokey Honeycomb",
+   "country": "NZ",
+   "cuisine": "new-zealand",
+   "course": "dessert",
+   "description": "Crunchy golden honeycomb toffee made in minutes from sugar, golden syrup and baking soda.",
+   "story": "Hokey pokey is New Zealand's name for honeycomb toffee; studded through vanilla ice cream, it makes the country's favourite ice cream flavour.",
+   "servings": 12,
+   "prepMin": 5,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "quick",
+    "kid-friendly",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sugar",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "golden_syrup",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 1.5,
+     "unit": "tsp",
+     "note": "sifted"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 5,
+     "unit": "ml",
+     "note": "for the tin"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Lightly oil a 20 cm square tin and line it with baking paper. Have the sifted baking soda and a whisk ready."
+    },
+    {
+     "text": "Put the sugar and golden syrup in a deep, heavy saucepan over low heat and stir until the sugar dissolves."
+    },
+    {
+     "text": "Raise the heat to medium and boil without stirring 3–5 minutes until it turns a deep golden amber (about 150°C).",
+     "timerSec": 240
+    },
+    {
+     "text": "Take off the heat, quickly whisk in the baking soda for a few seconds only; it will foam up dramatically."
+    },
+    {
+     "text": "Immediately pour into the tin without spreading, so you keep the bubbles."
+    },
+    {
+     "text": "Leave to set completely for 1 hour, then break into chunks.",
+     "timerSec": 3600
+    }
+   ],
+   "tips": [
+    "Use a deep pan: the mixture can triple in volume.",
+    "Store airtight; honeycomb turns sticky in humid air."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8A33B",
+     "#F2C94C",
+     "#C47A2C"
+    ]
+   }
+  },
+  {
+   "id": "pikelets",
+   "title": "Pikelets",
+   "country": "NZ",
+   "cuisine": "new-zealand",
+   "course": "snack",
+   "description": "Small, thick, sweet pancakes for morning or afternoon tea, served with butter and jam.",
+   "story": "Pikelets are a long-standing favourite of New Zealand and Australian home baking, often the first thing children learn to cook.",
+   "servings": 20,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "sweet",
+    "kid-friendly",
+    "lunchbox"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "milk",
+     "qty": 180,
+     "unit": "ml"
+    },
+    {
+     "id": "golden_syrup",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "melted, plus extra for the pan"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "To serve"
+    },
+    {
+     "id": "fruit_jam",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour, baking powder, salt and sugar in a bowl."
+    },
+    {
+     "text": "Whisk the egg, milk, golden syrup and melted butter, then stir into the dry ingredients until just smooth; the batter should be thick."
+    },
+    {
+     "text": "Heat a frying pan over medium heat and brush with butter."
+    },
+    {
+     "text": "Drop dessertspoons of batter into the pan and cook 1–2 minutes until bubbles appear on the surface.",
+     "timerSec": 90
+    },
+    {
+     "text": "Flip and cook 1 minute more until golden.",
+     "timerSec": 60
+    },
+    {
+     "text": "Cool on a clean tea towel and serve with butter and jam, or jam and whipped cream."
+    }
+   ],
+   "tips": [
+    "Covering cooked pikelets with a tea towel keeps them soft.",
+    "If the first batch browns too fast, lower the heat slightly."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E3A857",
+     "#F5DFA8",
+     "#B22234"
+    ]
+   }
+  }
+ ]
+}
