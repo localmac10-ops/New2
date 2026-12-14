@@ -119,7 +119,7 @@ Regions: Africa, Americas, Asia, Europe, Middle East, Oceania.
   festive, comfort, healthy, high-protein, no-cook, make-ahead, grill, baked, fried, steamed, curry, rice, noodles,
   bread, soup, salad, sweet, breakfast, lunchbox, party, budget, leftover-friendly.
 - `seasons` (kebab-case): everyday, summer, monsoon, winter, spring, autumn, diwali, holi, navratri, eid, ramadan,
-  christmas, lunar-new-year, onam, pongal, durga-puja, ganesh-chaturthi, easter, thanksgiving, nowruz, raksha-bandhan.
+  christmas, lunar-new-year, onam, pongal, durga-puja, ganesh-chaturthi, easter, thanksgiving, nowruz, raksha-bandhan, chhath.
 - `art.vessel`: plate bowl glass cup pot pan tray board skewer leaf basket jar. `colors`: 2-3 hex of the dish's
   real colours, dominant first.
 - Every ingredient id must exist in `content/ingredients/*.json`. If missing, add it to

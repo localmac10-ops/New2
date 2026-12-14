@@ -1,0 +1,252 @@
+[
+ {
+  "id": "preserved_mustard_greens",
+  "name": "Preserved mustard greens",
+  "aka": [
+   "ya cai",
+   "yacai",
+   "zha cai",
+   "suan cai",
+   "Sichuan preserved vegetable",
+   "mui choy"
+  ],
+  "aisle": "international",
+  "tags": [
+   "vegetable",
+   "fermented"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 30,
+   "protein": 2.2,
+   "carbs": 4.5,
+   "fat": 0.3,
+   "fiber": 2.1,
+   "sugar": 1.5,
+   "sodium_mg": 4250
+  },
+  "gramsPer": {
+   "tbsp": 10,
+   "cup": 150
+  },
+  "price": {
+   "INR": 400,
+   "USD": 12
+  },
+  "staple": false
+ },
+ {
+  "id": "preserved_radish",
+  "name": "Preserved radish",
+  "aka": [
+   "chai poh",
+   "cai po",
+   "cai bo",
+   "salted radish",
+   "dried pickled radish"
+  ],
+  "aisle": "international",
+  "tags": [
+   "vegetable",
+   "root"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 45,
+   "protein": 1.5,
+   "carbs": 9,
+   "fat": 0.3,
+   "fiber": 3,
+   "sugar": 6,
+   "sodium_mg": 4000
+  },
+  "gramsPer": {
+   "tbsp": 9,
+   "cup": 140
+  },
+  "price": {
+   "INR": 500,
+   "USD": 10
+  },
+  "staple": false
+ },
+ {
+  "id": "sweet_bean_sauce",
+  "name": "Sweet bean sauce",
+  "aka": [
+   "tianmianjiang",
+   "tian mian jiang",
+   "sweet flour sauce",
+   "Beijing sweet bean paste"
+  ],
+  "aisle": "international",
+  "tags": [
+   "soy",
+   "fermented",
+   "sweetener"
+  ],
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "nutrition": {
+   "kcal": 215,
+   "protein": 6,
+   "carbs": 40,
+   "fat": 3.5,
+   "fiber": 2,
+   "sugar": 25,
+   "sodium_mg": 3500
+  },
+  "gramsPer": {
+   "tbsp": 18,
+   "tsp": 6
+  },
+  "price": {
+   "INR": 500,
+   "USD": 10
+  },
+  "staple": false
+ },
+ {
+  "id": "oysters",
+  "name": "Oysters",
+  "aka": [
+   "fresh oysters",
+   "shucked oysters",
+   "o-a",
+   "ho",
+   "talaba",
+   "gul"
+  ],
+  "aisle": "seafood",
+  "tags": [
+   "seafood"
+  ],
+  "allergens": [
+   "mollusc"
+  ],
+  "nutrition": {
+   "kcal": 81,
+   "protein": 9.5,
+   "carbs": 5,
+   "fat": 2.3,
+   "fiber": 0,
+   "sugar": 0,
+   "sodium_mg": 106
+  },
+  "gramsPer": {
+   "piece": 20,
+   "cup": 248
+  },
+  "price": {
+   "INR": 1500,
+   "USD": 25
+  },
+  "staple": false
+ },
+ {
+  "id": "plum_sauce",
+  "name": "Plum sauce",
+  "aka": [
+   "Chinese plum sauce",
+   "suan mei jiang",
+   "duck sauce"
+  ],
+  "aisle": "international",
+  "tags": [
+   "fruit",
+   "sweetener"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 184,
+   "protein": 0.9,
+   "carbs": 43,
+   "fat": 1,
+   "fiber": 0.7,
+   "sugar": 30,
+   "sodium_mg": 540
+  },
+  "gramsPer": {
+   "tbsp": 19,
+   "tsp": 6.3
+  },
+  "price": {
+   "INR": 450,
+   "USD": 8
+  },
+  "staple": false
+ },
+ {
+  "id": "pickled_ginger",
+  "name": "Pickled ginger",
+  "aka": [
+   "gari",
+   "beni shoga",
+   "sushi ginger",
+   "pink pickled ginger"
+  ],
+  "aisle": "international",
+  "tags": [
+   "vegetable",
+   "root"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 30,
+   "protein": 0.3,
+   "carbs": 7,
+   "fat": 0.1,
+   "fiber": 1,
+   "sugar": 5,
+   "sodium_mg": 800
+  },
+  "gramsPer": {
+   "tbsp": 10,
+   "cup": 150
+  },
+  "price": {
+   "INR": 600,
+   "USD": 12
+  },
+  "staple": false
+ },
+ {
+  "id": "fish_cake",
+  "name": "Fish cake",
+  "aka": [
+   "eomuk",
+   "odeng",
+   "fish tofu",
+   "fried fish cake",
+   "satsuma-age"
+  ],
+  "aisle": "frozen",
+  "tags": [
+   "fish"
+  ],
+  "allergens": [
+   "fish",
+   "gluten"
+  ],
+  "nutrition": {
+   "kcal": 140,
+   "protein": 11,
+   "carbs": 14,
+   "fat": 4.5,
+   "fiber": 0.3,
+   "sugar": 4,
+   "sodium_mg": 800
+  },
+  "gramsPer": {
+   "piece": 30,
+   "cup": 120
+  },
+  "price": {
+   "INR": 800,
+   "USD": 10
+  },
+  "staple": false
+ }
+]
