@@ -438,6 +438,7 @@
    "pork-vindaloo",
    "avgolemono-soup",
    "bajra-no-rotlo",
+   "csirkepaprikas-nokedli",
    "haleem",
    "aloo-tikki-chaat",
    "gobi-manchurian",
@@ -459,8 +460,7 @@
    "manda-pitha",
    "aloo-gosht",
    "ash-reshteh",
-   "caldo-verde",
-   "aloo-gobi"
+   "caldo-verde"
   ],
   "window": {
    "from": "12-01",
@@ -486,6 +486,7 @@
    "sol-kadhi",
    "briam",
    "aamras",
+   "langos",
    "dahi-bhalla",
    "masgouf",
    "bruschetta-al-pomodoro",
@@ -510,8 +511,7 @@
    "rojak-singapore",
    "chakalaka",
    "gazpacho-andaluz",
-   "gotu-kola-sambol",
-   "muhammara"
+   "gotu-kola-sambol"
   ],
   "window": {
    "from": "04-01",
@@ -590,6 +590,7 @@
    "rava-fried-fish",
    "horiatiki",
    "aamras",
+   "palacsinta",
    "bagara-rice",
    "anda-bhurji",
    "chilli-paneer",
@@ -612,8 +613,7 @@
    "chana-chaat",
    "akuri",
    "salad-shirazi",
-   "acorda-alentejana",
-   "aloo-gobi"
+   "acorda-alentejana"
   ]
  },
  {
@@ -638,6 +638,7 @@
    "alsande-tonak",
    "fasolada",
    "dal-dhokli",
+   "lecso",
    "khatti-dal",
    "matar-kulcha",
    "perkedel-jagung",
@@ -659,8 +660,7 @@
    "pakhala-bhata",
    "bun-kebab",
    "acorda-alentejana",
-   "aloo-gobi",
-   "bajre-ki-raab"
+   "aloo-gobi"
   ]
  },
  {
@@ -684,6 +684,7 @@
    "kelewele",
    "souvlaki",
    "fafda",
+   "langos",
    "aloo-tikki-chaat",
    "chilli-chicken",
    "gado-gado",
@@ -706,8 +707,7 @@
    "mirchi-vada",
    "pastels",
    "dan-dan-noodles",
-   "chai-tow-kway",
-   "bunny-chow"
+   "chai-tow-kway"
   ]
  },
  {
@@ -730,6 +730,7 @@
    "khatkhate",
    "avgolemono-soup",
    "dal-dhokli",
+   "csirkepaprikas-nokedli",
    "bagara-rice",
    "sayur-lodeh",
    "dublin-coddle",
@@ -753,8 +754,7 @@
    "mafe",
    "shui-zhu-niu-rou",
    "bhuga-chawal",
-   "espinacas-con-garbanzos",
-   "kukul-mas-curry"
+   "espinacas-con-garbanzos"
   ]
  },
  {
@@ -863,6 +863,7 @@
    "wonton-noodle-soup",
    "sinigang-na-baboy",
    "gujarati-kadhi",
+   "gulyas",
    "marag",
    "veg-manchow-soup",
    "soto-ayam",
@@ -954,6 +955,7 @@
    "crepes",
    "currywurst",
    "aamras",
+   "csirkepaprikas-nokedli",
    "bombay-sandwich",
    "american-chop-suey",
    "perkedel-jagung",
@@ -983,8 +985,7 @@
    "fish-and-chips",
    "turon",
    "croque-monsieur",
-   "kasespatzle",
-   "khaman-dhokla"
+   "kasespatzle"
   ]
  },
  {
@@ -1008,6 +1009,7 @@
    "chicken-cafreal",
    "arni-me-patates-sto-fourno",
    "khaman-dhokla",
+   "langos",
    "biryani-hyderabadi",
    "aloo-tikki-chaat",
    "american-chop-suey",
@@ -1030,8 +1032,7 @@
    "dahi-bara-aloo-dum",
    "chapli-kebab",
    "patra-ni-machhi",
-   "kashk-e-bademjan",
-   "arroz-de-marisco"
+   "kashk-e-bademjan"
   ]
  },
  {
