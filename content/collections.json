@@ -241,11 +241,13 @@
    "beef-tibs",
    "kare-kare",
    "buche-de-noel",
+   "groundnut-soup",
    "bebinca",
    "spaghetti-alle-vongole",
    "appam",
    "murgh-musallam",
    "jollof-rice",
+   "polvorones",
    "doro-wat",
    "leche-flan",
    "gratin-dauphinois",
@@ -383,10 +385,12 @@
    "atakilt-wat",
    "frittata-di-zucchine",
    "appam",
+   "espinacas-con-garbanzos",
    "maamoul",
    "doro-wat",
    "torta-pasqualina",
    "kerala-beef-fry",
+   "torrijas",
    "gomen",
    "kerala-vegetable-stew",
    "kik-alicha",
@@ -442,7 +446,7 @@
    "dan-dan-noodles",
    "sai-bhaji",
    "bak-kut-teh",
-   "freekeh-bil-djaj"
+   "churros-con-chocolate"
   ],
   "window": {
    "from": "12-01",
@@ -486,14 +490,14 @@
    "ker-sangri",
    "dry-fried-green-beans",
    "rojak-singapore",
+   "gazpacho-andaluz",
    "gotu-kola-sambol",
    "muhammara",
    "brown-sugar-bubble-tea",
    "lemon-rice",
    "cha-yen",
    "kousksi-bil-hout",
-   "adana-kebab",
-   "ananas-menaskai"
+   "adana-kebab"
   ],
   "window": {
    "from": "04-01",
@@ -512,6 +516,7 @@
    "ohn-no-khao-swe",
    "nandu-masala",
    "arroz-caldo",
+   "kontomire-stew",
    "alsande-tonak",
    "dal-dhokli",
    "irani-chai-hyderabadi",
@@ -543,8 +548,7 @@
    "misal-pav",
    "sikkimese-veg-momo",
    "iftar-pakoray",
-   "mirchi-vada",
-   "seyal-machhi"
+   "mirchi-vada"
   ],
   "window": {
    "from": "06-15",
@@ -566,6 +570,7 @@
    "balaleet",
    "beef-tibs",
    "croque-monsieur",
+   "kelewele",
    "rava-fried-fish",
    "aamras",
    "bagara-rice",
@@ -592,10 +597,9 @@
    "bajre-ki-raab",
    "dan-dan-noodles",
    "seyal-maani",
+   "gambas-al-ajillo",
    "gotu-kola-sambol",
-   "oyster-omelette-taiwanese",
-   "beans-poriyal",
-   "cha-yen"
+   "oyster-omelette-taiwanese"
   ]
  },
  {
@@ -614,6 +618,7 @@
    "atakilt-wat",
    "ginataang-kalabasa",
    "salade-de-lentilles-du-puy",
+   "red-red",
    "alsande-tonak",
    "dal-dhokli",
    "khatti-dal",
@@ -638,11 +643,10 @@
    "bajre-ki-raab",
    "suan-la-tu-dou-si",
    "bhuga-chawal",
+   "espinacas-con-garbanzos",
    "parippu",
    "cha-ye-dan",
-   "beans-poriyal",
-   "kai-jeow",
-   "lablabi"
+   "beans-poriyal"
   ]
  },
  {
@@ -661,6 +665,7 @@
    "hawawshi",
    "turon",
    "pissaladiere",
+   "kelewele",
    "fafda",
    "aloo-tikki-chaat",
    "chilli-chicken",
@@ -683,13 +688,12 @@
    "mirchi-vada",
    "dan-dan-noodles",
    "chai-tow-kway",
+   "patatas-bravas",
    "hoppers",
    "oyster-omelette-taiwanese",
    "moo-ping",
    "brik-a-loeuf",
-   "lahmacun",
-   "goli-baje",
-   "banh-mi-thit-nuong"
+   "lahmacun"
   ]
  },
  {
@@ -728,6 +732,7 @@
    "keema-matar",
    "shui-zhu-niu-rou",
    "bhuga-chawal",
+   "espinacas-con-garbanzos",
    "kukul-mas-curry",
    "freekeh-bil-djaj",
    "lu-rou-fan",
@@ -735,8 +740,7 @@
    "gaeng-keow-wan-gai",
    "chakchouka-tunisian",
    "kuru-fasulye",
-   "bisi-bele-bath",
-   "ca-kho-to"
+   "bisi-bele-bath"
   ]
  },
  {
@@ -761,6 +765,7 @@
    "aloo-gobi",
    "ker-sangri",
    "sindhi-koki",
+   "tortilla-espanola",
    "cha-ye-dan",
    "beans-poriyal",
    "banh-mi-thit-nuong",
@@ -782,8 +787,7 @@
    "matar-paneer",
    "puliyodharai",
    "tamagoyaki",
-   "missi-roti",
-   "thayir-sadam"
+   "missi-roti"
   ]
  },
  {
@@ -900,6 +904,7 @@
    "boondi-raita",
    "pai-huang-gua",
    "rojak-singapore",
+   "gazpacho-andaluz",
    "gotu-kola-sambol",
    "coconut-chutney",
    "som-tam",
@@ -913,12 +918,12 @@
    "insalata-caprese",
    "punjabi-lassi",
    "yu-sheng",
+   "pan-con-tomate",
    "pol-sambol",
    "shrikhand",
    "sev-puri",
    "panzanella",
-   "shikanji",
-   "tiramisu"
+   "salmorejo"
   ]
  },
  {
@@ -951,6 +956,7 @@
    "boondi-raita",
    "aloo-tuk",
    "kaya-toast",
+   "churros-con-chocolate",
    "dosa",
    "cha-yen",
    "sehriyeli-pilav",
@@ -964,8 +970,7 @@
    "chicken-teriyaki",
    "parippu-curry",
    "gyeran-mari",
-   "varan-bhaat",
-   "murgh-malai-tikka"
+   "varan-bhaat"
   ]
  },
  {
@@ -1033,6 +1038,7 @@
    "injera",
    "chicken-adobo",
    "boeuf-bourguignon",
+   "shito",
    "bebinca",
    "dudhi-muthia",
    "haleem",
@@ -1058,8 +1064,7 @@
    "kalakand",
    "kou-shui-ji",
    "mitho-lolo",
-   "fish-ambul-thiyal",
-   "maamoul"
+   "crema-catalana"
   ]
  }
 ]

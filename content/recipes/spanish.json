@@ -1,0 +1,1748 @@
+{
+ "cuisine": "spanish",
+ "recipes": [
+  {
+   "id": "paella-valenciana",
+   "title": "Paella Valenciana",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "main",
+   "description": "The original Valencian paella of chicken, green beans and white beans in saffron rice with a crisp socarrat base.",
+   "story": "Paella was born in the rice fields around Valencia's Albufera lagoon and takes its name from the wide, shallow pan. The traditional Valencian version uses chicken and rabbit, flat green beans and large white beans - no chorizo and no seafood.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 60,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "rice",
+    "one-pot",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "olive_oil",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1000,
+     "unit": "g",
+     "note": "bone-in, small pieces (or half chicken, half rabbit)"
+    },
+    {
+     "id": "flat_beans",
+     "qty": 200,
+     "unit": "g",
+     "note": "flat green beans, cut into 4 cm pieces"
+    },
+    {
+     "id": "white_beans",
+     "qty": 100,
+     "unit": "g",
+     "note": "large white beans (garrofó), soaked and cooked"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "grated, skins discarded"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "sweet pimentón"
+    },
+    {
+     "id": "saffron",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "threads, crushed"
+    },
+    {
+     "id": "water",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "bomba_rice",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "id": "rosemary",
+     "qty": 1,
+     "unit": "sprig"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a 40 cm paella pan over medium-high heat. Season the meat with salt and brown it slowly on all sides until deep golden."
+    },
+    {
+     "text": "Keep frying, turning now and then, until well browned - this builds the flavour.",
+     "timerSec": 900
+    },
+    {
+     "text": "Push the meat to the edges, add the green beans to the centre and fry for 3 minutes, then add the grated tomato and cook until it darkens and thickens.",
+     "timerSec": 480
+    },
+    {
+     "text": "Stir in the paprika for a few seconds (don't let it burn), then pour in the water and add the white beans and saffron."
+    },
+    {
+     "text": "Bring to the boil and simmer to make a tasty broth; taste and adjust salt - it should be slightly salty.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Scatter the rice evenly across the pan in a cross shape, then spread it out with a spoon. From now on do not stir."
+    },
+    {
+     "text": "Cook over high heat for 10 minutes, then lower to medium-low until the rice has absorbed the liquid and is just tender. Lay the rosemary on top for the last few minutes.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Turn the heat up for the last 1-2 minutes until you hear the base crackle - this is the socarrat.",
+     "timerSec": 90
+    },
+    {
+     "text": "Take off the heat, cover with a cloth and rest before serving from the pan.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Never stir paella once the rice is in - it should be dry and separate, not creamy.",
+    "If your hob is smaller than the pan, rotate the pan regularly so it cooks evenly."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#E8B13A",
+     "#C47A2C",
+     "#5F8A3A"
+    ]
+   }
+  },
+  {
+   "id": "tortilla-espanola",
+   "title": "Tortilla Española",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "main",
+   "description": "Thick, golden Spanish potato omelette with soft onions and a just-set, juicy centre.",
+   "story": "The potato omelette is found in every Spanish bar and home, eaten warm or cold, in wedges or cubes on toothpicks. Whether to add onion is one of Spain's great friendly arguments.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "lunchbox",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 700,
+     "unit": "g",
+     "note": "waxy, peeled and thinly sliced"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 250,
+     "unit": "ml",
+     "note": "for slow-frying; most is drained off"
+    },
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a 24 cm frying pan over medium heat, add the potatoes and onion with half the salt and cook gently, turning now and then, until completely tender but barely coloured.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Drain in a colander set over a bowl, saving the oil."
+    },
+    {
+     "text": "Beat the eggs with the remaining salt in a large bowl, add the hot potatoes and onion and press them under."
+    },
+    {
+     "text": "Leave to soak so the potatoes absorb the egg.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat 2 tbsp of the saved oil in the pan over medium-high heat, pour in the mixture and shake the pan; lower the heat to medium."
+    },
+    {
+     "text": "Cook until the edges are set and the base golden, running a spatula around the edge.",
+     "timerSec": 240
+    },
+    {
+     "text": "Put a large flat plate over the pan, invert the tortilla onto it, then slide it back into the pan uncooked side down."
+    },
+    {
+     "text": "Cook 1-3 minutes more, depending on whether you like it juicy or firm, then slide onto a plate.",
+     "timerSec": 120
+    }
+   ],
+   "tips": [
+    "Use the leftover potato oil for frying - it is full of flavour."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F1C64E",
+     "#D99B3A",
+     "#F7E5A8"
+    ]
+   }
+  },
+  {
+   "id": "gazpacho-andaluz",
+   "title": "Gazpacho Andaluz",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "soup",
+   "description": "Chilled Andalusian soup of ripe tomatoes, cucumber, pepper, garlic and olive oil, blended silky smooth.",
+   "story": "Gazpacho comes from Andalusia, where it began as a field-workers' meal of bread, oil, vinegar and garlic; tomatoes and peppers from the Americas were added later. In summer it is drunk from a glass as often as eaten with a spoon.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "no-cook",
+    "healthy",
+    "make-ahead"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "tomato",
+     "qty": 1000,
+     "unit": "g",
+     "note": "very ripe, roughly chopped"
+    },
+    {
+     "id": "cucumber",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "peeled"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "green, seeded"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "baguette",
+     "qty": 50,
+     "unit": "g",
+     "note": "stale bread, soaked in water",
+     "optional": true
+    },
+    {
+     "id": "olive_oil",
+     "qty": 80,
+     "unit": "ml",
+     "note": "extra virgin"
+    },
+    {
+     "id": "sherry_vinegar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 100,
+     "unit": "ml",
+     "note": "ice-cold"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the tomatoes, cucumber, pepper, garlic, squeezed bread and salt in a blender."
+    },
+    {
+     "text": "Blend on high until completely smooth.",
+     "timerSec": 120
+    },
+    {
+     "text": "With the motor running, drizzle in the olive oil, then the vinegar, so the soup turns creamy and pale orange."
+    },
+    {
+     "text": "Pass through a sieve for a silkier result, adding cold water to reach a drinkable consistency."
+    },
+    {
+     "text": "Taste for salt and vinegar and chill thoroughly.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Serve very cold, garnished with finely diced cucumber, pepper and croutons if you like."
+    }
+   ],
+   "tips": [
+    "Only make gazpacho with truly ripe tomatoes; out of season it tastes flat."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#D9452C",
+     "#F08A4B",
+     "#6E9B3A"
+    ]
+   }
+  },
+  {
+   "id": "salmorejo",
+   "title": "Salmorejo Cordobés",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "soup",
+   "description": "Thick, velvety cold tomato and bread cream from Córdoba, topped with egg and cured ham.",
+   "story": "Salmorejo is the pride of Córdoba: thicker and simpler than gazpacho, made only from tomato, bread, garlic, olive oil and salt. It is traditionally finished with chopped hard-boiled egg and slivers of jamón.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "no-cook",
+    "make-ahead"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "tomato",
+     "qty": 1000,
+     "unit": "g",
+     "note": "ripe, chopped"
+    },
+    {
+     "id": "baguette",
+     "qty": 200,
+     "unit": "g",
+     "note": "day-old dense white bread, crust removed"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small, germ removed"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 150,
+     "unit": "ml",
+     "note": "extra virgin"
+    },
+    {
+     "id": "sherry_vinegar",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Topping"
+    },
+    {
+     "id": "prosciutto",
+     "qty": 4,
+     "unit": "slice",
+     "note": "jamón serrano, cut into slivers",
+     "optional": true,
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the tomatoes with the salt until liquid, then pour over the torn bread in a bowl and leave to soak.",
+     "timerSec": 600
+    },
+    {
+     "text": "Return everything to the blender with the garlic and blend until smooth."
+    },
+    {
+     "text": "With the motor running, add the oil in a thin stream until the mixture becomes thick, glossy and pale orange. Add vinegar if using and adjust the salt."
+    },
+    {
+     "text": "Chill well.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Hard-boil the eggs for 10 minutes, cool in cold water, peel and chop.",
+     "timerSec": 600
+    },
+    {
+     "text": "Serve in bowls topped with chopped egg, ham and a thread of olive oil."
+    }
+   ],
+   "tips": [
+    "For a vegetarian version skip the ham and add a few cubes of cucumber or a drizzle of extra oil."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E26A3B",
+     "#F3D9A2",
+     "#B44A3A"
+    ]
+   }
+  },
+  {
+   "id": "patatas-bravas",
+   "title": "Patatas Bravas",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "snack",
+   "description": "Crisp fried potato chunks with a smoky, spicy paprika sauce - Spain's favourite bar tapa.",
+   "story": "Patatas bravas are a tapa born in Madrid's bars. 'Bravas' means fierce, for the spicy sauce; recipes vary across Spain, and in Catalonia they are often served with garlic allioli as well.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "fried",
+    "party",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 800,
+     "unit": "g",
+     "note": "peeled, cut into 3 cm chunks"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 600,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Brava sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Brava sauce"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Brava sauce"
+    },
+    {
+     "id": "smoked_paprika",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "sweet pimentón",
+     "group": "Brava sauce"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "hot pimentón or cayenne",
+     "group": "Brava sauce"
+    },
+    {
+     "id": "vegetable_stock",
+     "qty": 250,
+     "unit": "ml",
+     "group": "Brava sauce"
+    },
+    {
+     "id": "sherry_vinegar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Brava sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the potato chunks, put in cold salted water, bring to the boil and simmer for 5 minutes. Drain and dry well.",
+     "timerSec": 300
+    },
+    {
+     "text": "For the sauce, warm the olive oil over low heat, add the garlic and cook 1 minute, then stir in the flour for 1 minute."
+    },
+    {
+     "text": "Off the heat stir in both paprikas, then whisk in the stock."
+    },
+    {
+     "text": "Simmer, whisking, until thick and glossy; add the vinegar and salt. Blend smooth if you like.",
+     "timerSec": 300
+    },
+    {
+     "text": "Heat the frying oil to 160 C and fry the potatoes until tender and pale.",
+     "timerSec": 480
+    },
+    {
+     "text": "Raise the heat to 190 C and fry again until crisp and golden.",
+     "timerSec": 180
+    },
+    {
+     "text": "Drain, salt immediately and serve with the sauce spooned over."
+    }
+   ],
+   "tips": [
+    "Parboiling and double frying give a fluffy inside and a crunchy shell."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E0A33A",
+     "#B8361F",
+     "#F5D88E"
+    ]
+   }
+  },
+  {
+   "id": "gambas-al-ajillo",
+   "title": "Gambas al Ajillo",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "snack",
+   "description": "Prawns sizzled in a clay dish of olive oil with plenty of garlic and dried chili.",
+   "story": "A classic tapa from Madrid and Andalusia, brought to the table still sputtering in its little earthenware cazuela. The garlicky oil is half the point - it is mopped up with bread.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 8,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "quick",
+    "party",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "prawns",
+     "qty": 400,
+     "unit": "g",
+     "note": "raw, peeled, tails on"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 8,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cut into rings"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "baguette",
+     "qty": 1,
+     "unit": "piece",
+     "note": "to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the prawns dry and season with a little salt."
+    },
+    {
+     "text": "Put the oil, garlic and chili in a small clay dish or frying pan over medium-low heat and warm until the garlic just starts to turn golden.",
+     "timerSec": 240
+    },
+    {
+     "text": "Raise the heat to high, add the prawns in one layer and cook until pink and just opaque, turning once.",
+     "timerSec": 120
+    },
+    {
+     "text": "Sprinkle with parsley and serve immediately, still sizzling, with bread for dipping."
+    }
+   ],
+   "tips": [
+    "Take the pan off the heat while the prawns are still slightly translucent; they keep cooking in the hot oil."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#F08A5D",
+     "#F3D27A",
+     "#4E8A2E"
+    ]
+   }
+  },
+  {
+   "id": "pan-con-tomate",
+   "title": "Pan con Tomate",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "breakfast",
+   "description": "Toasted country bread rubbed with ripe tomato, garlic, olive oil and salt.",
+   "story": "Known in Catalonia as 'pa amb tomàquet', this is part of daily life there: eaten for breakfast, alongside cured meats, or with any meal. Across Spain a version with grated tomato is a classic breakfast toast.",
+   "servings": 4,
+   "prepMin": 5,
+   "cookMin": 5,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "no-cook",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "baguette",
+     "qty": 8,
+     "unit": "slice",
+     "note": "rustic bread, 1.5 cm thick"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "very ripe"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved",
+     "optional": true
+    },
+    {
+     "id": "olive_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "extra virgin"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "note": "flaky"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the bread on a griddle or under the grill until crisp and golden on both sides.",
+     "timerSec": 180
+    },
+    {
+     "text": "Rub the hot toast lightly with the cut garlic if using."
+    },
+    {
+     "text": "Halve the tomatoes and rub the cut sides firmly over the bread so the pulp soaks in and only the skin is left (or grate the tomatoes and spoon the pulp on)."
+    },
+    {
+     "text": "Drizzle generously with olive oil, sprinkle with salt and eat straight away."
+    }
+   ],
+   "tips": [
+    "Add slices of jamón or manchego on top for a heartier breakfast."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#D94A2F",
+     "#D9A55A",
+     "#F3E3B5"
+    ]
+   }
+  },
+  {
+   "id": "croquetas-de-jamon",
+   "title": "Croquetas de Jamón",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "snack",
+   "description": "Crunchy croquettes with a molten, creamy béchamel centre studded with cured ham.",
+   "story": "Croquetas are a favourite tapa and a classic of thrifty Spanish home cooking, made to use up leftover ham, chicken or fish. A good croqueta is judged by how creamy it is inside.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 30,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "party",
+    "make-ahead",
+    "leftover-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "butter",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "very finely chopped",
+     "optional": true
+    },
+    {
+     "id": "prosciutto",
+     "qty": 120,
+     "unit": "g",
+     "note": "jamón serrano, finely chopped"
+    },
+    {
+     "id": "maida",
+     "qty": 90,
+     "unit": "g"
+    },
+    {
+     "id": "milk",
+     "qty": 750,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "beaten",
+     "group": "Coating"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "fine",
+     "group": "Coating"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 800,
+     "unit": "ml",
+     "note": "for frying",
+     "group": "Coating"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter with the olive oil in a wide pan over medium-low heat, add the onion if using and cook 5 minutes until soft."
+    },
+    {
+     "text": "Add the ham and stir for 1 minute, then add the flour and cook, stirring, until it smells toasty but does not brown."
+    },
+    {
+     "text": "Add the warm milk a little at a time, stirring constantly, then keep cooking over low heat, stirring, until the béchamel is very thick and comes away from the sides of the pan.",
+     "timerSec": 900
+    },
+    {
+     "text": "Season with nutmeg and a little salt (taste first - the ham is salty)."
+    },
+    {
+     "text": "Spread in a dish, press cling film onto the surface and chill until firm, ideally overnight.",
+     "timerSec": 14400
+    },
+    {
+     "text": "With oiled hands or two spoons shape the dough into small cylinders. Roll in beaten egg, then breadcrumbs."
+    },
+    {
+     "text": "Heat the oil to 180 C and fry a few at a time until deep golden.",
+     "timerSec": 120
+    },
+    {
+     "text": "Drain on paper and serve hot."
+    }
+   ],
+   "tips": [
+    "Shaped croquetas freeze very well; fry them straight from frozen."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A3B",
+     "#F4E3C3",
+     "#B5463A"
+    ]
+   }
+  },
+  {
+   "id": "pisto-manchego",
+   "title": "Pisto Manchego",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "main",
+   "description": "La Mancha's slow-cooked medley of peppers, courgette, onion and tomato, often crowned with a fried egg.",
+   "story": "Pisto is the Spanish cousin of ratatouille, from La Mancha in central Spain. It is eaten as a main dish with bread, usually topped with a fried egg, or as a side for meat.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 60,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "one-pot",
+    "make-ahead"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "olive_oil",
+     "qty": 5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "green, diced"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "zucchini",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 800,
+     "unit": "g",
+     "note": "ripe, peeled and chopped"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "to fry and serve on top",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a wide pan over medium heat and cook the onions slowly until soft and golden.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the peppers and cook until soft.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the courgettes and garlic and cook until tender.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the tomatoes, a pinch of sugar and salt and cook gently, stirring now and then, until the vegetables are soft and the sauce is thick.",
+     "timerSec": 1800
+    },
+    {
+     "text": "If serving with eggs, fry them in olive oil until the whites are crisp at the edges and the yolks still runny."
+    },
+    {
+     "text": "Serve the pisto hot with an egg on top and plenty of bread."
+    }
+   ],
+   "tips": [
+    "Like most stews, it is even better reheated the next day."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#C2452B",
+     "#6F8E2F",
+     "#F2C04B"
+    ]
+   }
+  },
+  {
+   "id": "espinacas-con-garbanzos",
+   "title": "Espinacas con Garbanzos",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "main",
+   "description": "Sevillian spinach and chickpea stew thickened with fried bread, garlic, cumin and smoked paprika.",
+   "story": "A favourite tapa in Seville's bars and a traditional Lenten dish. The cumin and the fried-bread thickener are often seen as echoes of Andalusia's long Moorish history.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "healthy",
+    "one-pot",
+    "budget",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "easter"
+   ],
+   "ingredients": [
+    {
+     "id": "chickpeas",
+     "qty": 250,
+     "unit": "g",
+     "note": "soaked overnight and cooked, or 2 x 400 g cans, drained"
+    },
+    {
+     "id": "spinach",
+     "qty": 500,
+     "unit": "g",
+     "note": "washed"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "baguette",
+     "qty": 2,
+     "unit": "slice",
+     "note": "day-old"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "smoked_paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "pinch",
+     "optional": true
+    },
+    {
+     "id": "sherry_vinegar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "note": "or chickpea cooking liquid"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wilt the spinach in a large pan with a splash of water over medium heat; drain and chop roughly.",
+     "timerSec": 180
+    },
+    {
+     "text": "In a frying pan heat the oil over medium heat and fry the bread and whole garlic cloves until golden on both sides.",
+     "timerSec": 240
+    },
+    {
+     "text": "Transfer the bread and garlic to a mortar or small blender. Take the pan off the heat and stir the cumin, paprika and chili into the hot oil for a few seconds."
+    },
+    {
+     "text": "Add the spiced oil and vinegar to the bread and pound or blend to a thick paste."
+    },
+    {
+     "text": "Put the chickpeas, spinach and water in a pan, stir in the paste and simmer gently until thick and saucy.",
+     "timerSec": 600
+    },
+    {
+     "text": "Season with salt and serve hot with bread, as a tapa or a main."
+    }
+   ],
+   "tips": [
+    "Watch the paprika - it burns in seconds in hot oil and turns bitter."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#4C6A2A",
+     "#C98A3B",
+     "#B4542C"
+    ]
+   }
+  },
+  {
+   "id": "fabada-asturiana",
+   "title": "Fabada Asturiana",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "main",
+   "description": "Rich Asturian stew of buttery white beans slowly simmered with chorizo, pork belly and saffron.",
+   "story": "Fabada is the great dish of Asturias in green northern Spain, made with the region's large, creamy faba beans. The full 'compango' of meats traditionally includes chorizo, morcilla (blood sausage) and cured pork belly.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 180,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "white_beans",
+     "qty": 500,
+     "unit": "g",
+     "note": "large faba or butter beans, soaked overnight"
+    },
+    {
+     "id": "chorizo",
+     "qty": 2,
+     "unit": "piece",
+     "note": "whole cooking chorizo"
+    },
+    {
+     "id": "pork_belly",
+     "qty": 250,
+     "unit": "g",
+     "note": "cured or fresh, in one piece"
+    },
+    {
+     "id": "smoked_sausage",
+     "qty": 1,
+     "unit": "piece",
+     "note": "or morcilla, whole",
+     "optional": true
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "water",
+     "qty": 2000,
+     "unit": "ml",
+     "note": "cold"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "If the pork belly is salt-cured, soak it in water overnight alongside the beans.",
+     "timerSec": 28800
+    },
+    {
+     "text": "Put the drained beans in a wide pot with the chorizo, pork belly and sausage, and cover with the cold water by about 3 cm."
+    },
+    {
+     "text": "Bring slowly to the boil over medium heat, skimming off the foam.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the saffron, turn down to the gentlest simmer and cook, partly covered, until the beans are creamy and tender.",
+     "timerSec": 9000
+    },
+    {
+     "text": "Every 30 minutes or so add a splash of cold water to 'scare' the beans and gently shake the pot instead of stirring, so the beans stay whole."
+    },
+    {
+     "text": "Taste and add salt near the end. Turn off the heat and rest.",
+     "timerSec": 900
+    },
+    {
+     "text": "Slice the meats and serve them on top of the beans in shallow bowls."
+    }
+   ],
+   "tips": [
+    "Shake the pot, don't stir - the beans should stay intact.",
+    "If you can find morcilla, add it for the last hour instead of the smoked sausage."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#EAD7B0",
+     "#B03A1E",
+     "#7A3A22"
+    ]
+   }
+  },
+  {
+   "id": "pulpo-a-la-gallega",
+   "title": "Pulpo a la Gallega",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "main",
+   "description": "Tender octopus on boiled potatoes, dressed with olive oil, flaky salt and smoky pimentón.",
+   "story": "Known as 'pulpo á feira', this is the dish of Galician fairs and festivals, where octopus is boiled in copper pots and served on wooden plates. It is dressed only with olive oil, salt and paprika.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "healthy",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "octopus",
+     "qty": 1500,
+     "unit": "g",
+     "note": "whole, previously frozen and thawed"
+    },
+    {
+     "id": "potato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "waxy, in their skins"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 80,
+     "unit": "ml",
+     "note": "extra virgin"
+    },
+    {
+     "id": "smoked_paprika",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "sweet, or mixed sweet and hot"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "note": "coarse sea salt"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring a large pot of unsalted water to a rolling boil with the bay leaf."
+    },
+    {
+     "text": "Holding the octopus by the head, dip it into the water and lift it out three times so the tentacles curl, then submerge it."
+    },
+    {
+     "text": "Simmer gently until a skewer slides easily into the thickest part of a tentacle.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Turn off the heat and leave the octopus in the water to finish softening.",
+     "timerSec": 900
+    },
+    {
+     "text": "Lift it out and cook the potatoes in the same pink water until tender.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Slice the potatoes thickly and arrange on a wooden board or plate. Snip the tentacles into 1 cm coins with scissors and lay on top."
+    },
+    {
+     "text": "Sprinkle with coarse salt and paprika and drizzle generously with olive oil. Serve warm."
+    }
+   ],
+   "tips": [
+    "Freezing octopus before cooking tenderises it; most sold octopus has already been frozen."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#B65A4A",
+     "#E0B07A",
+     "#C0392B"
+    ]
+   }
+  },
+  {
+   "id": "crema-catalana",
+   "title": "Crema Catalana",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "dessert",
+   "description": "Lemon- and cinnamon-scented custard with a crackling burnt-sugar top.",
+   "story": "Catalonia's custard dessert is traditionally eaten on 19 March, Saint Joseph's Day, which is why it is also called 'crema de Sant Josep'. Unlike crème brûlée it is made with milk and thickened on the stove.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "make-ahead",
+    "sweet"
+   ],
+   "seasons": [
+    "spring",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "milk",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peel in strips"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1.5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 6,
+     "unit": "tbsp",
+     "note": "for the topping",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the milk with the lemon peel and cinnamon over medium heat until it just begins to boil, then cover and infuse off the heat.",
+     "timerSec": 900
+    },
+    {
+     "text": "Whisk the yolks, sugar and cornstarch in a bowl until pale and smooth."
+    },
+    {
+     "text": "Strain the warm milk onto the yolks, whisking constantly, then return to the pan."
+    },
+    {
+     "text": "Cook over low heat, stirring constantly with a wooden spoon, until the custard thickens and coats the spoon. Don't let it boil hard.",
+     "timerSec": 420
+    },
+    {
+     "text": "Pour into shallow earthenware dishes, cool, then chill.",
+     "timerSec": 10800
+    },
+    {
+     "text": "Just before serving sprinkle each with sugar and caramelise with a kitchen torch or a hot iron until dark amber and crisp."
+    }
+   ],
+   "tips": [
+    "Caramelise right before serving so the top stays brittle."
+   ],
+   "art": {
+    "vessel": "cup",
+    "colors": [
+     "#F4D57A",
+     "#B8651E",
+     "#FBEBC0"
+    ]
+   }
+  },
+  {
+   "id": "churros-con-chocolate",
+   "title": "Churros con Chocolate",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "dessert",
+   "description": "Crisp ridged fritters dusted with sugar, for dunking into thick hot chocolate.",
+   "story": "Churros with thick hot chocolate are eaten across Spain for breakfast or as an afternoon treat; in Madrid many people end New Year's Eve celebrations with them in the early hours of 1 January.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "sweet",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "water",
+     "qty": 250,
+     "unit": "ml",
+     "note": "boiling",
+     "group": "Churros"
+    },
+    {
+     "id": "maida",
+     "qty": 250,
+     "unit": "g",
+     "group": "Churros"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Churros"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1000,
+     "unit": "ml",
+     "note": "for frying",
+     "group": "Churros"
+    },
+    {
+     "id": "sugar",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "for dusting",
+     "group": "Churros"
+    },
+    {
+     "id": "milk",
+     "qty": 500,
+     "unit": "ml",
+     "group": "Chocolate"
+    },
+    {
+     "id": "dark_chocolate",
+     "qty": 150,
+     "unit": "g",
+     "note": "chopped",
+     "group": "Chocolate"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Chocolate"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Chocolate"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the flour and salt in a bowl, pour in the boiling water and beat hard with a wooden spoon until you have a smooth, sticky dough with no lumps."
+    },
+    {
+     "text": "Rest the dough while you heat the oil.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the oil to 185 C in a deep pan. Spoon the dough into a piping bag fitted with a large star nozzle."
+    },
+    {
+     "text": "Pipe 12 cm lengths straight into the oil, snipping them off with scissors, and fry a few at a time, turning, until crisp and golden.",
+     "timerSec": 180
+    },
+    {
+     "text": "Drain on paper and roll in sugar."
+    },
+    {
+     "text": "For the chocolate, whisk the cornstarch into a little of the cold milk. Heat the rest of the milk with the sugar and chocolate over medium heat, stirring, until melted."
+    },
+    {
+     "text": "Whisk in the cornstarch mixture and simmer, stirring, until thick enough to coat a churro.",
+     "timerSec": 180
+    },
+    {
+     "text": "Serve the churros hot with cups of chocolate for dunking."
+    }
+   ],
+   "tips": [
+    "A stiff dough is normal - it gives churros their crisp, ridged surface."
+   ],
+   "art": {
+    "vessel": "cup",
+    "colors": [
+     "#3B2216",
+     "#D9A04A",
+     "#F3D99A"
+    ]
+   }
+  },
+  {
+   "id": "torrijas",
+   "title": "Torrijas",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "dessert",
+   "description": "Spanish Easter treat of thick bread slices soaked in cinnamon-lemon milk, fried and coated in sugar.",
+   "story": "Torrijas are the classic sweet of Semana Santa, Holy Week, when they fill bakery windows across Spain. Like French pain perdu, they began as a way to use up stale bread.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "sweet",
+    "festive",
+    "leftover-friendly"
+   ],
+   "seasons": [
+    "easter",
+    "spring"
+   ],
+   "ingredients": [
+    {
+     "id": "baguette",
+     "qty": 12,
+     "unit": "slice",
+     "note": "day-old bread, 2 cm thick"
+    },
+    {
+     "id": "milk",
+     "qty": 750,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peel in strips"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 300,
+     "unit": "ml",
+     "note": "mild, for frying"
+    },
+    {
+     "id": "sugar",
+     "qty": 6,
+     "unit": "tbsp",
+     "group": "Coating"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Coating"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the milk with the sugar, cinnamon stick and lemon peel until it just boils, then turn off and infuse; cool until warm.",
+     "timerSec": 900
+    },
+    {
+     "text": "Lay the bread in a deep dish, strain the milk over and leave to soak, turning once, until saturated but not falling apart."
+    },
+    {
+     "text": "Heat the oil in a frying pan over medium heat to about 170 C."
+    },
+    {
+     "text": "Lift each slice carefully with a spatula, dip in beaten egg on both sides and fry in batches."
+    },
+    {
+     "text": "Fry until golden brown, turning once.",
+     "timerSec": 180
+    },
+    {
+     "text": "Drain on paper, then dredge in the mixed sugar and cinnamon while warm."
+    },
+    {
+     "text": "Serve warm or at room temperature."
+    }
+   ],
+   "tips": [
+    "Some families soak torrijas in wine or drizzle them with honey syrup instead of sugar."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A3B",
+     "#E8C27A",
+     "#8B5A2B"
+    ]
+   }
+  },
+  {
+   "id": "polvorones",
+   "title": "Polvorones",
+   "country": "ES",
+   "cuisine": "spanish",
+   "course": "dessert",
+   "description": "Crumbly Andalusian Christmas shortbreads of toasted flour, almonds and lard that melt in the mouth.",
+   "story": "Polvorones are a Christmas staple in Spain, especially associated with Estepa in Andalusia. The name comes from 'polvo', dust, because they crumble to powder; they are traditionally wrapped individually in paper.",
+   "servings": 24,
+   "prepMin": 20,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "id": "almond_flour",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "id": "lard",
+     "qty": 125,
+     "unit": "g",
+     "note": "soft"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 100,
+     "unit": "g",
+     "note": "plus extra for dusting"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "toasted",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Spread the flour on a tray and toast in a 160 C oven, stirring every 10 minutes, until it is the colour of pale sand.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Toast the ground almonds in a dry pan over medium-low heat, stirring, until golden.",
+     "timerSec": 300
+    },
+    {
+     "text": "Sift the cooled flour into a bowl and mix in the almonds, sugar, cinnamon, sesame and salt."
+    },
+    {
+     "text": "Work in the lard with your fingers until the mixture holds together when pressed; it will be very crumbly."
+    },
+    {
+     "text": "Press into a 1.5 cm thick slab between sheets of baking paper and chill.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Cut into rounds or ovals with a small cutter and set on a lined tray."
+    },
+    {
+     "text": "Bake at 170 C until firm on the surface but not coloured.",
+     "timerSec": 720
+    },
+    {
+     "text": "Cool completely on the tray (they break easily when warm), dust with powdered sugar and wrap individually in paper."
+    }
+   ],
+   "tips": [
+    "Squeeze a polvorón gently in its wrapper before opening, as Spaniards do, so it doesn't crumble everywhere."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#EADBC0",
+     "#D7B98A",
+     "#FFFFFF"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,676 @@
+{
+ "cuisine": "ghanaian",
+ "recipes": [
+  {
+   "id": "groundnut-soup",
+   "title": "Groundnut Soup",
+   "country": "GH",
+   "cuisine": "ghanaian",
+   "course": "soup",
+   "description": "Rich, peanut-thickened tomato soup with tender chicken and chili.",
+   "story": "Nkatenkwan, groundnut soup, is a Sunday favourite in Ghana, served with fufu, rice balls (omo tuo) or banku. Peanuts have been grown in West Africa for centuries.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1.2,
+     "unit": "kg",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "one chopped, one blended"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "grated"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "stock_cube",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "blended"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 2,
+     "unit": "piece",
+     "note": "whole"
+    },
+    {
+     "id": "peanut_butter",
+     "qty": 1,
+     "unit": "cup",
+     "note": "natural, unsweetened"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Season the chicken with chopped onion, ginger, garlic, stock cube and salt and steam it in a covered pot over medium heat for 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the blended onion, tomatoes, tomato paste, scotch bonnets and 1 litre water and simmer 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Mix the peanut butter with 500 ml of the hot broth into a smooth paste, then simmer it in a separate small pot, stirring, for 10 minutes until oil appears on top.",
+     "timerSec": 600
+    },
+    {
+     "text": "Stir the peanut paste into the soup and simmer gently, partly covered, for 30 minutes until thickened and oil pools on the surface.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Mash the soft peppers into the soup for more heat, or lift them out. Serve with fufu or rice balls."
+    }
+   ],
+   "tips": [
+    "Cooking the peanut paste separately first stops it catching and splitting.",
+    "Add smoked fish or goat meat for extra depth."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#B5562A",
+     "#8C3A1E",
+     "#E3A65A"
+    ]
+   }
+  },
+  {
+   "id": "red-red",
+   "title": "Red-Red",
+   "country": "GH",
+   "cuisine": "ghanaian",
+   "course": "main",
+   "description": "Black-eyed pea stew in red palm oil, served with sweet fried plantain.",
+   "story": "Red-red gets its name from the red palm oil in the stew and the red-orange fried plantains beside it. It is a cheap, much-loved everyday meal in Ghana.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 60,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "budget",
+    "comfort",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "black_eyed_peas",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "soaked 2 hours"
+    },
+    {
+     "id": "water",
+     "qty": 1.2,
+     "unit": "l"
+    },
+    {
+     "id": "red_palm_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "blended"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "plantain",
+     "qty": 3,
+     "unit": "piece",
+     "note": "ripe, sliced on the diagonal",
+     "group": "Plantain"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 250,
+     "unit": "ml",
+     "note": "for frying",
+     "group": "Plantain"
+    },
+    {
+     "id": "gari",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "to sprinkle",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the beans in the water until tender but whole, 40-45 minutes. Drain, keeping a cup of liquid.",
+     "timerSec": 2550
+    },
+    {
+     "text": "Warm the palm oil over medium heat for 1 minute, add the onion and cook 5 minutes.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add garlic, ginger, scotch bonnet, tomatoes and tomato paste and cook until thick and the oil separates, 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Stir in the beans, salt and a splash of the cooking liquid and simmer 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Meanwhile fry the plantain slices in hot oil until deep golden and caramelised, 2-3 minutes per side.",
+     "timerSec": 300
+    },
+    {
+     "text": "Serve the stew with the plantains and a sprinkle of gari."
+    }
+   ],
+   "tips": [
+    "Very ripe, almost black plantains fry up sweetest.",
+    "Add flaked smoked fish to the stew if you like."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C2401E",
+     "#E39B2A",
+     "#8C5A2B"
+    ]
+   }
+  },
+  {
+   "id": "waakye",
+   "title": "Waakye",
+   "country": "GH",
+   "cuisine": "ghanaian",
+   "course": "main",
+   "description": "Rice and beans cooked together until tinted a deep red-brown.",
+   "story": "Waakye began as a northern Ghanaian dish and is now a breakfast and lunch staple sold from street stalls nationwide, served with shito, spaghetti, egg and gari.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 75,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "rice",
+    "budget",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "black_eyed_peas",
+     "qty": 1,
+     "unit": "cup",
+     "note": "or red cowpeas, soaked 2 hours"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "if no waakye leaves"
+    },
+    {
+     "id": "rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece",
+     "note": "boiled, to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the beans in the water with the baking soda (or a handful of dried sorghum waakye leaves) until almost tender, about 35 minutes; the liquid will turn reddish brown.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Add the rice and salt, making sure the liquid covers it by about 1.5 cm; top up with hot water if needed."
+    },
+    {
+     "text": "Bring back to a boil, then cover and cook on low until the rice and beans are tender and the liquid absorbed, 25-30 minutes.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Remove any leaves, fluff and serve with shito, boiled eggs, fried plantain and gari."
+    }
+   ],
+   "tips": [
+    "Dried waakye leaves give the authentic colour and are sold in African shops.",
+    "The baking soda softens the beans and deepens the colour."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A3E2E",
+     "#C9A35A"
+    ]
+   }
+  },
+  {
+   "id": "kelewele",
+   "title": "Kelewele",
+   "country": "GH",
+   "cuisine": "ghanaian",
+   "course": "snack",
+   "description": "Spicy fried plantain cubes tossed with ginger, chili and nutmeg.",
+   "story": "Kelewele is a popular Ghanaian evening street snack, fried in roadside pans and often eaten with roasted peanuts.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "street-food",
+    "fried",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "plantain",
+     "qty": 3,
+     "unit": "piece",
+     "note": "ripe, cubed"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "grated"
+    },
+    {
+     "id": "onion",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "cloves",
+     "qty": 2,
+     "unit": "piece",
+     "note": "ground",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "peanuts",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "roasted, to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the ginger, onion, scotch bonnet, nutmeg, cloves and salt with 1 tbsp water into a paste."
+    },
+    {
+     "text": "Toss the plantain cubes in the paste and leave 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the oil to 175°C and fry the plantain in batches until dark golden and caramelised, 3-4 minutes.",
+     "timerSec": 210
+    },
+    {
+     "text": "Drain on paper and serve hot with roasted peanuts."
+    }
+   ],
+   "tips": [
+    "Choose plantains with mostly black skins for sweetness.",
+    "Do not crowd the pan or they will go soggy."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9822E",
+     "#7A3E15"
+    ]
+   }
+  },
+  {
+   "id": "shito",
+   "title": "Shito",
+   "country": "GH",
+   "cuisine": "ghanaian",
+   "course": "condiment",
+   "description": "Dark, smoky hot pepper sauce with dried fish and shrimp, slow-fried in oil.",
+   "story": "Shito, from the Ga word for pepper, is Ghana's essential condiment, served with waakye, kenkey and rice. Students take jars of it to boarding school.",
+   "servings": 20,
+   "prepMin": 20,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 3,
+   "tags": [
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "vegetable_oil",
+     "qty": 360,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "blended"
+    },
+    {
+     "id": "garlic",
+     "qty": 8,
+     "unit": "piece",
+     "note": "blended with the ginger"
+    },
+    {
+     "id": "ginger",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "grated"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "ground"
+    },
+    {
+     "id": "dried_fish",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "smoked or dried fish, ground"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "or ground dried chili"
+    },
+    {
+     "id": "stock_cube",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a heavy pot over medium heat and fry the blended onion, stirring, until it darkens, 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Add the garlic and ginger and fry 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the tomato paste and fry 10 minutes, stirring often.",
+     "timerSec": 600
+    },
+    {
+     "text": "Stir in the ground shrimp, fish, chili, crumbled stock cubes and salt and cook on low, stirring frequently, until very dark brown and the oil separates, 30-40 minutes.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Cool completely and store in clean jars, with oil covering the top, for several weeks."
+    }
+   ],
+   "tips": [
+    "Stir constantly at the end: shito burns quickly.",
+    "Use less chili for a milder 'black pepper' sauce."
+   ],
+   "art": {
+    "vessel": "jar",
+    "colors": [
+     "#2B1A12",
+     "#6B2E1A"
+    ]
+   }
+  },
+  {
+   "id": "kontomire-stew",
+   "title": "Kontomire Stew",
+   "country": "GH",
+   "cuisine": "ghanaian",
+   "course": "main",
+   "description": "Cocoyam leaves simmered with palm oil, tomato and ground melon seeds.",
+   "story": "Kontomire, young cocoyam leaves, are a staple green in southern Ghana. The stew is served with boiled yam, plantain (ampesi) or rice.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "healthy",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "colocasia_leaves",
+     "qty": 400,
+     "unit": "g",
+     "note": "young cocoyam leaves (or spinach), stems removed"
+    },
+    {
+     "id": "red_palm_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "egusi",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "ground, mixed with 120 ml water"
+    },
+    {
+     "id": "dried_fish",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "smoked fish, flaked",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "boiled, to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the cocoyam leaves in salted water for 15 minutes, drain and chop finely.",
+     "timerSec": 900
+    },
+    {
+     "text": "Warm the palm oil over medium heat and fry the onion for 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the tomatoes and scotch bonnet and cook 8 minutes until thick.",
+     "timerSec": 480
+    },
+    {
+     "text": "Pour in the egusi paste and let it set into curds without stirring for 5 minutes, then stir gently.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the chopped leaves, smoked fish and salt and simmer 8 minutes. Serve with boiled yam or plantain and eggs.",
+     "timerSec": 480
+    }
+   ],
+   "tips": [
+    "Cocoyam leaves must be well cooked to remove their itchiness.",
+    "Spinach is a good substitute; just cook it briefly."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#2F5A1E",
+     "#C2401E",
+     "#E3A62E"
+    ]
+   }
+  }
+ ]
+}
