@@ -6,15 +6,19 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.State
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
 import com.recipeatlas.AppContainer
 import com.recipeatlas.R
 import com.recipeatlas.container
@@ -66,3 +70,13 @@ fun currentSeasons(today: LocalDate = LocalDate.now()): Set<String> = when (toda
     6, 7, 8 -> setOf("summer", "monsoon")
     else -> setOf("autumn", "monsoon")
 }
+
+/** Neutral track, no end dot: the default light-green track read as a full bar at 0%. */
+@Composable
+fun AtlasProgress(fraction: Float, modifier: Modifier = Modifier) = LinearProgressIndicator(
+    progress = { fraction },
+    modifier = modifier,
+    trackColor = MaterialTheme.colorScheme.surfaceVariant,
+    gapSize = 0.dp,
+    drawStopIndicator = {},
+)

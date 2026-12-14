@@ -54,7 +54,6 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Icon
-import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -147,7 +146,7 @@ fun PassportScreen(nav: Nav) {
                                 Text(stringResource(regionLabel(region)), Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
                                 Text(stringResource(R.string.badge_progress, done, total), style = MaterialTheme.typography.labelMedium)
                             }
-                            LinearProgressIndicator(progress = { done.toFloat() / total }, Modifier.fillMaxWidth().padding(top = 4.dp))
+                            AtlasProgress(done.toFloat() / total, Modifier.fillMaxWidth().padding(top = 4.dp))
                         }
                     }
                 }
@@ -187,7 +186,7 @@ fun PassportScreen(nav: Nav) {
                 Column {
                     Text(b.badge.description)
                     Spacer(Modifier.height(12.dp))
-                    LinearProgressIndicator(progress = { b.fraction }, Modifier.fillMaxWidth())
+                    AtlasProgress(b.fraction, Modifier.fillMaxWidth())
                     Text(if (b.earned) stringResource(R.string.badge_earned) else stringResource(R.string.badge_progress, b.current, b.badge.rule.n),
                         Modifier.padding(top = 6.dp), style = MaterialTheme.typography.labelLarge)
                 }
@@ -213,8 +212,8 @@ private fun BadgeTile(b: BadgeProgress, modifier: Modifier, onClick: () -> Unit)
         Column(Modifier.fillMaxWidth().padding(8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Icon(if (earned) badgeIcon(b.badge.icon) else Icons.Filled.Lock, null, Modifier.size(28.dp),
                 tint = if (earned) MaterialTheme.colorScheme.onTertiaryContainer else MaterialTheme.colorScheme.outline)
-            Text(b.badge.title, style = MaterialTheme.typography.labelSmall, textAlign = TextAlign.Center, maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 4.dp))
-            if (!earned) LinearProgressIndicator(progress = { b.fraction }, Modifier.fillMaxWidth().padding(top = 4.dp))
+            Text(b.badge.title, style = MaterialTheme.typography.labelSmall, textAlign = TextAlign.Center, minLines = 2, maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 4.dp))
+            if (!earned) AtlasProgress(b.fraction, Modifier.fillMaxWidth().padding(top = 4.dp))
         }
     }
 }

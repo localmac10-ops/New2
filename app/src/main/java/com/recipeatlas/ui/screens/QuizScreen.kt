@@ -11,7 +11,6 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
@@ -75,7 +74,7 @@ fun QuizScreen(nav: Nav) {
                 return@Column
             }
             val q = questions[index]
-            LinearProgressIndicator(progress = { index.toFloat() / questions.size }, Modifier.fillMaxWidth())
+            AtlasProgress(index.toFloat() / questions.size, Modifier.fillMaxWidth())
             Text(stringResource(R.string.quiz_score, score, index), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Text(
                 stringResource(

@@ -41,7 +41,6 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.InputChip
-import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
@@ -160,7 +159,7 @@ fun CookScreen(nav: Nav, id: String, servings: Int, settings: AppSettings) {
             }
             IconButton(onClick = { customTimer = true }) { Icon(Icons.Filled.Timer, stringResource(R.string.custom_timer)) }
         }
-        LinearProgressIndicator(progress = { (pager.currentPage + 1f) / r.steps.size }, modifier = Modifier.fillMaxWidth())
+        AtlasProgress((pager.currentPage + 1f) / r.steps.size, Modifier.fillMaxWidth())
         TimerBar(timers, now, onAdd = c.timers::addMinute, onCancel = c.timers::cancel)
 
         BoxWithConstraints(Modifier.weight(1f)) {
