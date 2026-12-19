@@ -19,7 +19,7 @@ techniques are facts; wording must be yours. No brand names. No medical claims.
 | `content/cuisines.json` | list of cuisines |
 | `content/recipes/<cuisine-id>.json` | `{ "cuisine": "<id>", "recipes": [ ... ] }` |
 | `content/substitutions.json` | list of substitutions |
-| `content/collections.json` | list of collections, generated: run `tools/content/make_collections.py` after adding recipes (lunar festival windows need a yearly shift) |
+| `content/collections.json` | list of collections, generated: run `tools/content/make_collections.py` after adding recipes. Moving festivals (Eid, Diwali, Easter...) get dated windows for 2026-2030 from `MOVING` in that script; add years before 2030 runs out |
 | `content/badges.json` | list of badges |
 | `content/l10n/<lang>.json` or `content/l10n/<lang>/<part>.json` | translations (partial OK, English fallback); parts merge per id and field, a field translated in two parts is an error |
 

@@ -35,7 +35,10 @@ import kotlinx.coroutines.withContext
 
 data class Country(val code: String, val name: String, val region: String, val lat: Double, val lon: Double, val story: String)
 data class Cuisine(val id: String, val name: String, val country: String, val region: String?, val description: String)
-data class RecipeCollection(val id: String, val title: String, val description: String, val recipeIds: List<String>, val from: String?, val to: String?)
+data class RecipeCollection(
+    val id: String, val title: String, val description: String, val recipeIds: List<String>,
+    val from: String?, val to: String?, val dates: String? = null,
+)
 data class SubOption(val text: String, val uses: List<String>)
 data class Substitution(val id: String, val forId: String, val options: List<SubOption>)
 
@@ -168,7 +171,7 @@ class ContentRepository(
             Substitution(s.id, s.forId, opts)
         }.groupBy { it.forId }
         val collections = e.o.map {
-            RecipeCollection(it.id, t("o.${it.id}.title", it.title), t("o.${it.id}.description", it.description), Codec.uncsv(it.recipeIds), it.windowFrom, it.windowTo)
+            RecipeCollection(it.id, t("o.${it.id}.title", it.title), t("o.${it.id}.description", it.description), Codec.uncsv(it.recipeIds), it.windowFrom, it.windowTo, it.windowDates)
         }
         val badges = e.b.map { BadgeDef(it.id, t("b.${it.id}.title", it.title), t("b.${it.id}.description", it.description), it.icon, BadgeRule(it.ruleType, it.ruleN, it.ruleArg)) }
         return Catalog(lang, recipes, ingredients, countries, cuisines, subs, collections, badges)

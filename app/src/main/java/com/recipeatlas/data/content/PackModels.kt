@@ -122,6 +122,8 @@ data class PCollection(
     val description: String = "",
     val recipes: List<String> = emptyList(),
     val window: PWindow? = null,
+    /** Dated windows (YYYY-MM-DD) for festivals that move each year; [window] covers years not listed. */
+    val dates: List<PWindow> = emptyList(),
 )
 
 @Serializable

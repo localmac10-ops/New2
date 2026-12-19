@@ -1,6 +1,7 @@
 package com.recipeatlas.data.db
 
 import android.content.Context
+import androidx.room.AutoMigration
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
@@ -12,8 +13,9 @@ import androidx.room.RoomDatabase
         FavoriteEntity::class, CookLogEntity::class, PlanEntryEntity::class, GroceryListEntity::class,
         GroceryItemEntity::class, PantryItemEntity::class, QuizStatEntity::class,
     ],
-    version = 1,
+    version = 2,
     exportSchema = true,
+    autoMigrations = [AutoMigration(from = 1, to = 2)], // 2: collection.windowDates
 )
 abstract class AppDatabase : RoomDatabase() {
     abstract fun content(): ContentDao

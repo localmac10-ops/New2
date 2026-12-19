@@ -54,8 +54,19 @@ fun BackTopBar(title: String, onBack: () -> Unit, actions: @Composable RowScope.
 
 fun List<RecipeSummary>.forDiet(diets: Set<Diet>) = if (diets.isEmpty()) this else filter { Diet.matches(it.dietMask, diets) }
 
-/** True when [today] falls inside an MM-DD window (inclusive), which may wrap the year end. */
-fun inWindow(from: String?, to: String?, today: LocalDate = LocalDate.now()): Boolean {
+/**
+ * True when [today] falls inside the collection's window (inclusive).
+ * [dates] ("YYYY-MM-DD..YYYY-MM-DD;...") pins moving festivals to real dates: if one of them starts or ends in
+ * today's year, only the dated windows count. Otherwise the yearly MM-DD window applies; it may wrap the year end.
+ */
+fun inWindow(from: String?, to: String?, today: LocalDate = LocalDate.now(), dates: String? = null): Boolean {
+    val dated = dates.orEmpty().split(';').mapNotNull { w ->
+        val parts = w.split("..")
+        runCatching { LocalDate.parse(parts[0]) to LocalDate.parse(parts[1]) }.getOrNull()
+    }
+    if (dated.any { (f, t) -> f.year == today.year || t.year == today.year }) {
+        return dated.any { (f, t) -> !today.isBefore(f) && !today.isAfter(t) }
+    }
     if (from == null || to == null) return false
     val f = runCatching { MonthDay.parse("--$from") }.getOrNull() ?: return false
     val t = runCatching { MonthDay.parse("--$to") }.getOrNull() ?: return false

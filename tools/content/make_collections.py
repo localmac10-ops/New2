@@ -4,10 +4,12 @@
 Run after adding recipes, then rebuild the pack:
     python3 tools/content/make_collections.py && python3 tools/content/build.py
 
-Lunar festivals (Eid, Ramadan, Lunar New Year, Onam, ...) move every year: their windows
-below are set for 2027 and must be shifted yearly (ship the change in an update pack).
+Festivals that move every year (Eid, Diwali, Lunar New Year, Easter, ...) get dated windows from
+MOVING below; the MM-DD window in SEASONAL is the fallback for years not listed. Add a year to
+MOVING before it runs out (dates are approximate; windows are wide on purpose).
 """
 import json
+from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -36,6 +38,56 @@ SEASONAL = [
     ("summer", "Summer Coolers", "Light, cooling dishes for hot days.", "summer", ("04-01", "06-30")),
     ("monsoon", "Monsoon Cravings", "Fritters, chai-time snacks and comfort bowls for rainy days.", "monsoon", ("06-15", "09-30")),
 ]
+
+# Festival day(s) per year, then the window around each: (days before, days after).
+MOVING = {
+    "ramadan": (["2026-02-18", "2027-02-08", "2028-01-28", "2029-01-16", "2030-01-06"], (5, 30)),  # first day of fasting
+    "eid": (["2026-03-20", "2026-05-27", "2027-03-10", "2027-05-17", "2028-02-27", "2028-05-05",
+             "2029-02-15", "2029-04-24", "2030-02-05", "2030-04-14"], (7, 4)),  # Eid al-Fitr and Eid al-Adha
+    "lunar-new-year": (["2026-02-17", "2027-02-06", "2028-01-26", "2029-02-13", "2030-02-03"], (14, 15)),
+    "diwali": (["2026-11-08", "2027-10-29", "2028-10-17", "2029-11-05", "2030-10-26"], (21, 5)),
+    "holi": (["2026-03-04", "2027-03-22", "2028-03-11", "2029-03-01", "2030-03-20"], (14, 3)),
+    "navratri": (["2026-10-11", "2027-09-30", "2028-09-19", "2029-10-08", "2030-09-28"], (3, 10)),  # first night
+    "durga-puja": (["2026-10-20", "2027-10-09", "2028-09-28", "2029-10-17", "2030-10-06"], (10, 3)),  # Vijaya Dashami
+    "onam": (["2026-08-26", "2027-09-12", "2028-08-31", "2029-08-21", "2030-09-09"], (10, 5)),  # Thiruvonam
+    "ganesh-chaturthi": (["2026-09-14", "2027-09-04", "2028-08-23", "2029-09-11", "2030-09-01"], (7, 10)),
+    "raksha-bandhan": (["2026-08-28", "2027-08-17", "2028-08-05", "2029-08-23", "2030-08-13"], (14, 1)),
+}
+YEARS = range(2026, 2031)
+
+
+def easter(y: int) -> date:
+    """Western Easter Sunday (Meeus/Jones/Butcher algorithm)."""
+    a, b, c = y % 19, y // 100, y % 100
+    d, e = b // 4, b % 4
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = c // 4, c % 4
+    l = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * l) // 451
+    n = h + l - 7 * m + 114
+    return date(y, n // 31, n % 31 + 1)
+
+
+def thanksgiving(y: int) -> date:
+    """US Thanksgiving: fourth Thursday of November."""
+    first = date(y, 11, 1)
+    return first + timedelta(days=(3 - first.weekday()) % 7 + 21)
+
+
+MOVING["easter"] = ([easter(y).isoformat() for y in YEARS], (21, 1))
+MOVING["thanksgiving"] = ([thanksgiving(y).isoformat() for y in YEARS], (14, 3))
+
+
+def dated_windows(cid: str) -> list[dict]:
+    days, (before, after) = MOVING.get(cid, ([], (0, 0)))
+    out = []
+    for d in days:
+        day = date.fromisoformat(d)
+        out.append({"from": (day - timedelta(days=before)).isoformat(), "to": (day + timedelta(days=after)).isoformat()})
+    return out
+
 
 EVERGREEN = [
     ("quick-weeknight", "Quick Weeknight", "On the table in 30 minutes or less.", "quick"),
@@ -80,7 +132,10 @@ def main() -> None:
     for cid, title, desc, key, (frm, to) in SEASONAL:
         ids = pick([r for r in recipes if key in r.get("seasons", [])])
         if len(ids) >= MIN_RECIPES:
-            cols.append({"id": cid, "title": title, "description": desc, "recipes": ids, "window": {"from": frm, "to": to}})
+            col = {"id": cid, "title": title, "description": desc, "recipes": ids, "window": {"from": frm, "to": to}}
+            if cid in MOVING:
+                col["dates"] = dated_windows(cid)
+            cols.append(col)
     for cid, title, desc, tag in EVERGREEN:
         ids = pick([r for r in recipes if tag in r.get("tags", [])])
         if len(ids) >= MIN_RECIPES:

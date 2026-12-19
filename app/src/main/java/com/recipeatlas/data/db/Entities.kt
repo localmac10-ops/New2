@@ -1,5 +1,6 @@
 package com.recipeatlas.data.db
 
+import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.Index
 import androidx.room.PrimaryKey
@@ -125,6 +126,8 @@ data class CollectionEntity(
     val recipeIds: String,
     val windowFrom: String?,
     val windowTo: String?,
+    /** "from..to" dated windows joined with ';' (see PCollection.dates), or null. */
+    @ColumnInfo(defaultValue = "NULL") val windowDates: String? = null,
 )
 
 @Entity(tableName = "badge", indices = [Index("packId")])

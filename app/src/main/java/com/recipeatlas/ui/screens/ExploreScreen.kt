@@ -101,7 +101,7 @@ fun ExploreScreen(nav: Nav, settings: AppSettings) {
         }
         // One row per collection whose date window is open (e.g. Christmas, Winter), each under its own title.
         val visibleById = visible.associateBy { it.id }
-        val seasonalRows = cat.collections.filter { inWindow(it.from, it.to, today) }
+        val seasonalRows = cat.collections.filter { inWindow(it.from, it.to, today, it.dates) }
             .map { col -> col to col.recipeIds.mapNotNull { visibleById[it] } }
             .filter { (_, rs) -> rs.isNotEmpty() }
         seasonalRows.forEach { (col, rs) ->

@@ -47,7 +47,10 @@ class PackImporter(private val db: AppDatabase) {
             dao.insertRecipes(pack.recipes.map { it.toEntity(p, packDir, now) })
             dao.insertSubstitutions(pack.substitutions.map { SubstitutionEntity(it.id, p, it.forId, Codec.encodeSubs(it.options)) })
             dao.insertCollections(pack.collections.map {
-                CollectionEntity(it.id, p, it.title, it.description, Codec.csv(it.recipes), it.window?.from, it.window?.to)
+                CollectionEntity(
+                    it.id, p, it.title, it.description, Codec.csv(it.recipes), it.window?.from, it.window?.to,
+                    it.dates.takeIf { d -> d.isNotEmpty() }?.joinToString(";") { w -> "${w.from}..${w.to}" },
+                )
             })
             dao.insertBadges(pack.badges.map {
                 BadgeEntity(it.id, p, it.title, it.description, it.icon, it.rule.type, it.rule.n, it.rule.region ?: it.rule.diet ?: it.rule.course)

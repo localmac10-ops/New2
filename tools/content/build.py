@@ -17,6 +17,7 @@ import io
 import json
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -408,6 +409,13 @@ def validate(data: dict, errs: Errors) -> None:
         win = c.get("window")
         if win is not None and not (MMDD_RE.match(str(win.get("from", ""))) and MMDD_RE.match(str(win.get("to", "")))):
             errs.add(w, "window needs from/to as MM-DD")
+        for d in c.get("dates", []):
+            try:
+                ok = date.fromisoformat(d["from"]) <= date.fromisoformat(d["to"])
+            except (KeyError, TypeError, ValueError):
+                ok = False
+            if not ok:
+                errs.add(w, f"dates entry {d!r} needs from <= to as YYYY-MM-DD")
     for bid, b in data["badges"].items():
         w = f"badges[{bid}]"
         if not _str(b.get("title")) or not _str(b.get("description"), 5):

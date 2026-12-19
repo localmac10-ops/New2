@@ -750,6 +750,3745 @@
     "maida",
     "all purpose flour"
    ]
+  },
+  "bread_flour": {
+   "name": "ಬ್ರೆಡ್ ಹಿಟ್ಟು",
+   "aka": [
+    "bread flour",
+    "strong flour"
+   ]
+  },
+  "semolina": {
+   "name": "ರವೆ (ಸೂಜಿ)",
+   "aka": [
+    "rave",
+    "chiroti rave",
+    "bombay rave",
+    "sooji",
+    "semolina"
+   ]
+  },
+  "broken_wheat": {
+   "name": "ಗೋಧಿ ನುಚ್ಚು (ದಲಿಯಾ)",
+   "aka": [
+    "godhi nuchchu",
+    "godhi rave",
+    "dalia",
+    "broken wheat"
+   ]
+  },
+  "bulgur": {
+   "name": "ಬುಲ್ಗರ್ ಗೋಧಿ",
+   "aka": [
+    "bulgur"
+   ]
+  },
+  "freekeh": {
+   "name": "ಫ್ರೀಕಾ (ಹಸಿರು ಗೋಧಿ)",
+   "aka": [
+    "freekeh"
+   ]
+  },
+  "couscous": {
+   "name": "ಕೂಸ್‌ಕೂಸ್",
+   "aka": [
+    "couscous"
+   ]
+  },
+  "pearl_barley": {
+   "name": "ಬಾರ್ಲಿ (ಜವೆಗೋಧಿ)",
+   "aka": [
+    "barley",
+    "jave godhi",
+    "jau"
+   ]
+  },
+  "rolled_oats": {
+   "name": "ಓಟ್ಸ್",
+   "aka": [
+    "oats",
+    "rolled oats"
+   ]
+  },
+  "cornmeal": {
+   "name": "ಮೆಕ್ಕೆಜೋಳದ ಹಿಟ್ಟು",
+   "aka": [
+    "mekkejolada hittu",
+    "makki atta",
+    "cornmeal",
+    "polenta"
+   ]
+  },
+  "masa_harina": {
+   "name": "ಮಾಸಾ ಹರಿನಾ (ಜೋಳದ ಹಿಟ್ಟು)",
+   "aka": [
+    "masa harina"
+   ]
+  },
+  "masarepa": {
+   "name": "ಮಸಾರೆಪಾ (ಬೇಯಿಸಿದ ಜೋಳದ ಹಿಟ್ಟು)",
+   "aka": [
+    "masarepa",
+    "arepa flour"
+   ]
+  },
+  "ragi_flour": {
+   "name": "ರಾಗಿ ಹಿಟ್ಟು",
+   "aka": [
+    "ragi hittu",
+    "ragi",
+    "finger millet"
+   ]
+  },
+  "jowar_flour": {
+   "name": "ಜೋಳದ ಹಿಟ್ಟು",
+   "aka": [
+    "jolada hittu",
+    "jola",
+    "jowar",
+    "sorghum flour"
+   ]
+  },
+  "bajra_flour": {
+   "name": "ಸಜ್ಜೆ ಹಿಟ್ಟು",
+   "aka": [
+    "sajje hittu",
+    "sajje",
+    "bajra",
+    "pearl millet"
+   ]
+  },
+  "foxtail_millet": {
+   "name": "ನವಣೆ",
+   "aka": [
+    "navane",
+    "foxtail millet"
+   ]
+  },
+  "teff_flour": {
+   "name": "ಟೆಫ್ ಹಿಟ್ಟು",
+   "aka": [
+    "teff"
+   ]
+  },
+  "kuttu_atta": {
+   "name": "ಕುಟ್ಟು ಹಿಟ್ಟು (ಬಕ್‌ವೀಟ್)",
+   "aka": [
+    "kuttu atta",
+    "buckwheat flour"
+   ]
+  },
+  "buckwheat_groats": {
+   "name": "ಬಕ್‌ವೀಟ್ ಕಾಳು (ಕುಟ್ಟು)",
+   "aka": [
+    "buckwheat",
+    "kuttu",
+    "kasha"
+   ]
+  },
+  "singhara_atta": {
+   "name": "ಸಿಂಗಾಡ ಹಿಟ್ಟು",
+   "aka": [
+    "singhara atta",
+    "water chestnut flour"
+   ]
+  },
+  "rajgira_atta": {
+   "name": "ರಾಜಗಿರಾ ಹಿಟ್ಟು (ದಂಟಿನ ಬೀಜ)",
+   "aka": [
+    "rajgira",
+    "amaranth flour"
+   ]
+  },
+  "samak_rice": {
+   "name": "ಊದಲು (ಸಾಮಕ್ ಅಕ್ಕಿ)",
+   "aka": [
+    "udalu",
+    "samak rice",
+    "barnyard millet"
+   ]
+  },
+  "sabudana": {
+   "name": "ಸಬ್ಬಕ್ಕಿ",
+   "aka": [
+    "sabbakki",
+    "sabudana",
+    "sago"
+   ]
+  },
+  "quinoa": {
+   "name": "ಕೀನ್ವಾ",
+   "aka": [
+    "quinoa"
+   ]
+  },
+  "gari": {
+   "name": "ಗಾರಿ (ಮರಗೆಣಸಿನ ಕಾಳು)",
+   "aka": [
+    "gari",
+    "cassava flour"
+   ]
+  },
+  "spaghetti": {
+   "name": "ಸ್ಪಘೆಟ್ಟಿ",
+   "aka": [
+    "spaghetti",
+    "pasta"
+   ]
+  },
+  "short_pasta": {
+   "name": "ಸಣ್ಣ ಪಾಸ್ತಾ (ಪೆನ್ನೆ/ಮ್ಯಾಕರೋನಿ)",
+   "aka": [
+    "pasta",
+    "penne",
+    "macaroni"
+   ]
+  },
+  "lasagne_sheets": {
+   "name": "ಲಸಾನ್ಯ ಶೀಟ್",
+   "aka": [
+    "lasagne"
+   ]
+  },
+  "egg_noodles": {
+   "name": "ಎಗ್ ನೂಡಲ್ಸ್",
+   "aka": [
+    "egg noodles"
+   ]
+  },
+  "hakka_noodles": {
+   "name": "ಹಕ್ಕಾ ನೂಡಲ್ಸ್",
+   "aka": [
+    "hakka noodles",
+    "noodles"
+   ]
+  },
+  "ramen_noodles": {
+   "name": "ರಾಮೆನ್ ನೂಡಲ್ಸ್",
+   "aka": [
+    "ramen"
+   ]
+  },
+  "udon": {
+   "name": "ಉಡಾನ್ ನೂಡಲ್ಸ್",
+   "aka": [
+    "udon"
+   ]
+  },
+  "soba": {
+   "name": "ಸೋಬಾ ನೂಡಲ್ಸ್",
+   "aka": [
+    "soba"
+   ]
+  },
+  "rice_noodles": {
+   "name": "ಚಪ್ಪಟೆ ಅಕ್ಕಿ ನೂಡಲ್ಸ್",
+   "aka": [
+    "rice noodles",
+    "flat rice noodles"
+   ]
+  },
+  "rice_vermicelli": {
+   "name": "ಅಕ್ಕಿ ಶಾವಿಗೆ",
+   "aka": [
+    "akki shavige",
+    "rice vermicelli"
+   ]
+  },
+  "glass_noodles": {
+   "name": "ಗ್ಲಾಸ್ ನೂಡಲ್ಸ್",
+   "aka": [
+    "glass noodles"
+   ]
+  },
+  "wheat_vermicelli": {
+   "name": "ಶಾವಿಗೆ",
+   "aka": [
+    "shavige",
+    "semiya",
+    "vermicelli"
+   ]
+  },
+  "rice_paper": {
+   "name": "ರೈಸ್ ಪೇಪರ್",
+   "aka": [
+    "rice paper"
+   ]
+  },
+  "dumpling_wrappers": {
+   "name": "ಡಂಪ್ಲಿಂಗ್ ಹಾಳೆಗಳು (ಮೊಮೊ ಹಾಳೆ)",
+   "aka": [
+    "momo wrappers",
+    "dumpling wrappers",
+    "wonton wrappers"
+   ]
+  },
+  "spring_roll_wrappers": {
+   "name": "ಸ್ಪ್ರಿಂಗ್ ರೋಲ್ ಹಾಳೆಗಳು (ಸಮೋಸಾ ಪಟ್ಟಿ)",
+   "aka": [
+    "samosa patti",
+    "spring roll wrappers"
+   ]
+  },
+  "phyllo_dough": {
+   "name": "ಫಿಲೊ ಪೇಸ್ಟ್ರಿ",
+   "aka": [
+    "phyllo",
+    "filo"
+   ]
+  },
+  "puff_pastry": {
+   "name": "ಪಫ್ ಪೇಸ್ಟ್ರಿ",
+   "aka": [
+    "puff pastry"
+   ]
+  },
+  "white_bread": {
+   "name": "ಬಿಳಿ ಬ್ರೆಡ್",
+   "aka": [
+    "bread",
+    "white bread"
+   ]
+  },
+  "whole_wheat_bread": {
+   "name": "ಗೋಧಿ ಬ್ರೆಡ್ (ಬ್ರೌನ್ ಬ್ರೆಡ್)",
+   "aka": [
+    "brown bread",
+    "whole wheat bread"
+   ]
+  },
+  "pav": {
+   "name": "ಪಾವ್ (ಬನ್)",
+   "aka": [
+    "pav",
+    "bun"
+   ]
+  },
+  "burger_buns": {
+   "name": "ಬರ್ಗರ್ ಬನ್",
+   "aka": [
+    "burger buns"
+   ]
+  },
+  "baguette": {
+   "name": "ಬ್ಯಾಗೆಟ್ (ಫ್ರೆಂಚ್ ಬ್ರೆಡ್)",
+   "aka": [
+    "baguette",
+    "French bread"
+   ]
+  },
+  "rye_bread": {
+   "name": "ರೈ ಬ್ರೆಡ್",
+   "aka": [
+    "rye bread"
+   ]
+  },
+  "pita_bread": {
+   "name": "ಪಿಟಾ ಬ್ರೆಡ್",
+   "aka": [
+    "pita",
+    "khubz"
+   ]
+  },
+  "flour_tortillas": {
+   "name": "ಮೈದಾ ಟೋರ್ಟಿಯಾ",
+   "aka": [
+    "tortillas",
+    "wraps"
+   ]
+  },
+  "corn_tortillas": {
+   "name": "ಜೋಳದ ಟೋರ್ಟಿಯಾ",
+   "aka": [
+    "corn tortillas"
+   ]
+  },
+  "breadcrumbs": {
+   "name": "ಬ್ರೆಡ್ ಪುಡಿ",
+   "aka": [
+    "bread crumbs",
+    "panko"
+   ]
+  },
+  "ladyfingers": {
+   "name": "ಲೇಡಿಫಿಂಗರ್ ಬಿಸ್ಕತ್",
+   "aka": [
+    "ladyfingers",
+    "savoiardi"
+   ]
+  },
+  "puri_shells": {
+   "name": "ಪಾನಿಪುರಿ ಪುರಿ",
+   "aka": [
+    "pani puri",
+    "golgappa"
+   ]
+  },
+  "toor_dal": {
+   "name": "ತೊಗರಿಬೇಳೆ",
+   "aka": [
+    "togari bele",
+    "toor dal",
+    "arhar dal"
+   ]
+  },
+  "moong_dal": {
+   "name": "ಹೆಸರುಬೇಳೆ",
+   "aka": [
+    "hesaru bele",
+    "moong dal"
+   ]
+  },
+  "green_moong": {
+   "name": "ಹೆಸರುಕಾಳು",
+   "aka": [
+    "hesaru kalu",
+    "green moong",
+    "green gram"
+   ]
+  },
+  "masoor_dal": {
+   "name": "ಮಸೂರ್ ಬೇಳೆ (ಕೆಂಪು ಬೇಳೆ)",
+   "aka": [
+    "masoor dal",
+    "red lentils"
+   ]
+  },
+  "brown_lentils": {
+   "name": "ಇಡೀ ಮಸೂರ್ ಕಾಳು",
+   "aka": [
+    "masoor kalu",
+    "whole masoor",
+    "brown lentils"
+   ]
+  },
+  "urad_dal": {
+   "name": "ಉದ್ದಿನ ಬೇಳೆ",
+   "aka": [
+    "uddina bele",
+    "urad dal"
+   ]
+  },
+  "whole_urad": {
+   "name": "ಇಡೀ ಉದ್ದು (ಕಪ್ಪು ಉದ್ದು)",
+   "aka": [
+    "uddu",
+    "kappu uddu",
+    "whole urad",
+    "black gram"
+   ]
+  },
+  "chana_dal": {
+   "name": "ಕಡಲೆಬೇಳೆ",
+   "aka": [
+    "kadale bele",
+    "chana dal"
+   ]
+  },
+  "kala_chana": {
+   "name": "ಕಪ್ಪು ಕಡಲೆಕಾಳು",
+   "aka": [
+    "kadale kalu",
+    "kappu kadale",
+    "kala chana"
+   ]
+  },
+  "chickpeas": {
+   "name": "ಕಾಬೂಲಿ ಕಡಲೆ (ಬಿಳಿ ಕಡಲೆಕಾಳು)",
+   "aka": [
+    "kabuli kadale",
+    "bili kadale",
+    "chole",
+    "chickpeas"
+   ]
+  },
+  "canned_chickpeas": {
+   "name": "ಡಬ್ಬಿಯ ಕಡಲೆಕಾಳು",
+   "aka": [
+    "canned chickpeas"
+   ]
+  },
+  "rajma": {
+   "name": "ರಾಜ್ಮಾ",
+   "aka": [
+    "rajma",
+    "kidney beans"
+   ]
+  },
+  "black_beans": {
+   "name": "ಕಪ್ಪು ಬೀನ್ಸ್",
+   "aka": [
+    "black beans"
+   ]
+  },
+  "canned_black_beans": {
+   "name": "ಡಬ್ಬಿಯ ಕಪ್ಪು ಬೀನ್ಸ್",
+   "aka": [
+    "canned black beans"
+   ]
+  },
+  "pinto_beans": {
+   "name": "ಪಿಂಟೊ ಬೀನ್ಸ್",
+   "aka": [
+    "pinto beans"
+   ]
+  },
+  "white_beans": {
+   "name": "ಬಿಳಿ ಬೀನ್ಸ್",
+   "aka": [
+    "white beans",
+    "cannellini"
+   ]
+  },
+  "baked_beans": {
+   "name": "ಬೇಕ್ಡ್ ಬೀನ್ಸ್ (ಡಬ್ಬಿ)",
+   "aka": [
+    "baked beans"
+   ]
+  },
+  "black_eyed_peas": {
+   "name": "ಅಲಸಂದೆ ಕಾಳು",
+   "aka": [
+    "alasande",
+    "lobia",
+    "cowpeas"
+   ]
+  },
+  "fava_beans": {
+   "name": "ಫಾವಾ ಬೀನ್ಸ್ (ಒಣ)",
+   "aka": [
+    "fava beans",
+    "broad beans"
+   ]
+  },
+  "yellow_split_peas": {
+   "name": "ಹಳದಿ ಒಡೆದ ಬಟಾಣಿ",
+   "aka": [
+    "batani bele",
+    "yellow split peas"
+   ]
+  },
+  "dried_white_peas": {
+   "name": "ಒಣ ಬಿಳಿ ಬಟಾಣಿ",
+   "aka": [
+    "batani",
+    "dried peas",
+    "white peas",
+    "ragda"
+   ]
+  },
+  "moth_beans": {
+   "name": "ಮಡಕೆ ಕಾಳು (ಮಟ್ಕಿ)",
+   "aka": [
+    "madake kalu",
+    "matki",
+    "moth beans"
+   ]
+  },
+  "horse_gram": {
+   "name": "ಹುರುಳಿ",
+   "aka": [
+    "hurali",
+    "huruli",
+    "horse gram"
+   ]
+  },
+  "adzuki_beans": {
+   "name": "ಅಡ್ಜುಕಿ ಬೀನ್ಸ್",
+   "aka": [
+    "adzuki",
+    "red beans"
+   ]
+  },
+  "soybeans": {
+   "name": "ಸೋಯಾ ಅವರೆ (ಒಣ)",
+   "aka": [
+    "soya beans",
+    "soybeans"
+   ]
+  },
+  "soya_chunks": {
+   "name": "ಸೋಯಾ ಚಂಕ್ಸ್ (ಮೀಲ್ ಮೇಕರ್)",
+   "aka": [
+    "soya chunks",
+    "meal maker"
+   ]
+  },
+  "tofu": {
+   "name": "ಟೋಫು (ಗಟ್ಟಿ)",
+   "aka": [
+    "tofu"
+   ]
+  },
+  "silken_tofu": {
+   "name": "ಸಿಲ್ಕನ್ ಟೋಫು (ಮೃದು)",
+   "aka": [
+    "silken tofu",
+    "soft tofu"
+   ]
+  },
+  "tempeh": {
+   "name": "ಟೆಂಪೆ",
+   "aka": [
+    "tempeh"
+   ]
+  },
+  "besan": {
+   "name": "ಕಡಲೆಹಿಟ್ಟು",
+   "aka": [
+    "kadle hittu",
+    "besan",
+    "gram flour"
+   ]
+  },
+  "sattu": {
+   "name": "ಸತ್ತು (ಹುರಿದ ಕಡಲೆಹಿಟ್ಟು)",
+   "aka": [
+    "sattu"
+   ]
+  },
+  "roasted_chana_dal": {
+   "name": "ಹುರಿಗಡಲೆ (ಪುಟಾಣಿ)",
+   "aka": [
+    "hurigadale",
+    "putani",
+    "roasted gram"
+   ]
+  },
+  "papad": {
+   "name": "ಹಪ್ಪಳ",
+   "aka": [
+    "happala",
+    "papad"
+   ]
+  },
+  "sev": {
+   "name": "ಸೇವ್ (ಖಾರಾ ಸೇವ್)",
+   "aka": [
+    "sev",
+    "khara sev",
+    "omapodi"
+   ]
+  },
+  "boondi": {
+   "name": "ಬೂಂದಿ",
+   "aka": [
+    "boondi",
+    "khara boondi"
+   ]
+  },
+  "chicken_whole": {
+   "name": "ಇಡೀ ಕೋಳಿ",
+   "aka": [
+    "koli",
+    "whole chicken"
+   ]
+  },
+  "chicken_curry_cut": {
+   "name": "ಚಿಕನ್ ಕರಿ ಕಟ್ (ಮೂಳೆ ಸಹಿತ)",
+   "aka": [
+    "koli",
+    "chicken",
+    "curry cut"
+   ]
+  },
+  "chicken_breast": {
+   "name": "ಚಿಕನ್ ಬ್ರೆಸ್ಟ್ (ಮೂಳೆ ರಹಿತ)",
+   "aka": [
+    "boneless chicken",
+    "chicken breast"
+   ]
+  },
+  "chicken_thigh": {
+   "name": "ಚಿಕನ್ ತೊಡೆ (ಮೂಳೆ ರಹಿತ)",
+   "aka": [
+    "chicken thigh"
+   ]
+  },
+  "chicken_drumstick": {
+   "name": "ಚಿಕನ್ ಲೆಗ್ (ಡ್ರಮ್‌ಸ್ಟಿಕ್)",
+   "aka": [
+    "chicken leg",
+    "drumstick",
+    "tangdi"
+   ]
+  },
+  "chicken_wings": {
+   "name": "ಚಿಕನ್ ವಿಂಗ್ಸ್",
+   "aka": [
+    "chicken wings",
+    "lollipop"
+   ]
+  },
+  "chicken_mince": {
+   "name": "ಚಿಕನ್ ಕೀಮಾ",
+   "aka": [
+    "chicken keema",
+    "chicken mince"
+   ]
+  },
+  "chicken_liver": {
+   "name": "ಕೋಳಿ ಲಿವರ್ (ಪಿತ್ತಜನಕಾಂಗ)",
+   "aka": [
+    "chicken liver",
+    "kaleji"
+   ]
+  },
+  "duck": {
+   "name": "ಬಾತುಕೋಳಿ",
+   "aka": [
+    "batukoli",
+    "duck"
+   ]
+  },
+  "turkey": {
+   "name": "ಟರ್ಕಿ ಕೋಳಿ",
+   "aka": [
+    "turkey"
+   ]
+  },
+  "mutton": {
+   "name": "ಮಟನ್ (ಮೇಕೆ ಮಾಂಸ, ಕರಿ ಕಟ್)",
+   "aka": [
+    "mutton",
+    "mamsa",
+    "goat meat"
+   ]
+  },
+  "mutton_boneless": {
+   "name": "ಮಟನ್ (ಮೂಳೆ ರಹಿತ)",
+   "aka": [
+    "boneless mutton"
+   ]
+  },
+  "mutton_mince": {
+   "name": "ಮಟನ್ ಕೀಮಾ",
+   "aka": [
+    "keema",
+    "mutton mince"
+   ]
+  },
+  "goat_trotters": {
+   "name": "ಮೇಕೆ ಕಾಲು (ಪಾಯಾ)",
+   "aka": [
+    "paya",
+    "kaal",
+    "trotters"
+   ]
+  },
+  "lamb": {
+   "name": "ಕುರಿಮರಿ ಮಾಂಸ",
+   "aka": [
+    "lamb",
+    "kuri mamsa"
+   ]
+  },
+  "lamb_mince": {
+   "name": "ಕುರಿಮರಿ ಕೀಮಾ",
+   "aka": [
+    "lamb mince"
+   ]
+  },
+  "lamb_chops": {
+   "name": "ಕುರಿಮರಿ ಚಾಪ್ಸ್",
+   "aka": [
+    "lamb chops",
+    "mutton chops"
+   ]
+  },
+  "lamb_shank": {
+   "name": "ಕುರಿಮರಿ ನಳ್ಳಿ (ಶ್ಯಾಂಕ್)",
+   "aka": [
+    "nalli",
+    "lamb shank"
+   ]
+  },
+  "beef": {
+   "name": "ಗೋಮಾಂಸ (ಸ್ಟ್ಯೂ ಕಟ್)",
+   "aka": [
+    "beef"
+   ]
+  },
+  "beef_steak": {
+   "name": "ಬೀಫ್ ಸ್ಟೀಕ್",
+   "aka": [
+    "beef steak",
+    "sirloin"
+   ]
+  },
+  "beef_mince": {
+   "name": "ಬೀಫ್ ಕೀಮಾ",
+   "aka": [
+    "beef mince",
+    "ground beef"
+   ]
+  },
+  "beef_brisket": {
+   "name": "ಬೀಫ್ ಬ್ರಿಸ್ಕೆಟ್",
+   "aka": [
+    "brisket"
+   ]
+  },
+  "beef_short_ribs": {
+   "name": "ಬೀಫ್ ಶಾರ್ಟ್ ರಿಬ್ಸ್",
+   "aka": [
+    "short ribs",
+    "galbi"
+   ]
+  },
+  "oxtail": {
+   "name": "ಎತ್ತಿನ ಬಾಲ (ಆಕ್ಸ್‌ಟೇಲ್)",
+   "aka": [
+    "oxtail"
+   ]
+  },
+  "corned_beef": {
+   "name": "ಕಾರ್ನ್ಡ್ ಬೀಫ್",
+   "aka": [
+    "corned beef"
+   ]
+  },
+  "veal": {
+   "name": "ಕರುವಿನ ಮಾಂಸ (ವೀಲ್)",
+   "aka": [
+    "veal"
+   ]
+  },
+  "pork": {
+   "name": "ಹಂದಿಮಾಂಸ (ಭುಜ)",
+   "aka": [
+    "handi mamsa",
+    "pork"
+   ]
+  },
+  "pork_belly": {
+   "name": "ಹಂದಿಮಾಂಸದ ಹೊಟ್ಟೆ ಭಾಗ",
+   "aka": [
+    "pork belly"
+   ]
+  },
+  "pork_mince": {
+   "name": "ಹಂದಿಮಾಂಸದ ಕೀಮಾ",
+   "aka": [
+    "pork mince"
+   ]
+  },
+  "pork_chops": {
+   "name": "ಪೋರ್ಕ್ ಚಾಪ್ಸ್",
+   "aka": [
+    "pork chops"
+   ]
+  },
+  "pork_ribs": {
+   "name": "ಪೋರ್ಕ್ ರಿಬ್ಸ್",
+   "aka": [
+    "pork ribs",
+    "spare ribs"
+   ]
+  },
+  "bacon": {
+   "name": "ಬೇಕನ್",
+   "aka": [
+    "bacon"
+   ]
+  },
+  "ham": {
+   "name": "ಹ್ಯಾಮ್",
+   "aka": [
+    "ham"
+   ]
+  },
+  "prosciutto": {
+   "name": "ಪ್ರೊಶುಟ್ಟೊ (ಉಪ್ಪು ಹಾಕಿದ ಹ್ಯಾಮ್)",
+   "aka": [
+    "prosciutto",
+    "cured ham"
+   ]
+  },
+  "chorizo": {
+   "name": "ಚೊರಿಜೊ ಸಾಸೇಜ್",
+   "aka": [
+    "chorizo",
+    "Goan sausage"
+   ]
+  },
+  "pork_sausage": {
+   "name": "ಪೋರ್ಕ್ ಸಾಸೇಜ್",
+   "aka": [
+    "pork sausage"
+   ]
+  },
+  "smoked_sausage": {
+   "name": "ಹೊಗೆಯಾಡಿಸಿದ ಸಾಸೇಜ್",
+   "aka": [
+    "smoked sausage",
+    "kielbasa"
+   ]
+  },
+  "frankfurter": {
+   "name": "ಫ್ರ್ಯಾಂಕ್‌ಫರ್ಟರ್ (ಹಾಟ್ ಡಾಗ್ ಸಾಸೇಜ್)",
+   "aka": [
+    "hot dogs",
+    "frankfurter"
+   ]
+  },
+  "pepperoni": {
+   "name": "ಪೆಪ್ಪರೋನಿ",
+   "aka": [
+    "pepperoni",
+    "salami"
+   ]
+  },
+  "chinese_sausage": {
+   "name": "ಚೈನೀಸ್ ಸಾಸೇಜ್ (ಲ್ಯಾಪ್ ಚೆಯಾಂಗ್)",
+   "aka": [
+    "lap cheong"
+   ]
+  },
+  "rohu": {
+   "name": "ರೋಹು ಮೀನು",
+   "aka": [
+    "rohu",
+    "carp"
+   ]
+  },
+  "hilsa": {
+   "name": "ಹಿಲ್ಸಾ ಮೀನು (ಇಲಿಶ್)",
+   "aka": [
+    "hilsa",
+    "ilish"
+   ]
+  },
+  "pomfret": {
+   "name": "ಮಾಂಜಿ ಮೀನು (ಪಾಂಫ್ರೆಟ್)",
+   "aka": [
+    "manji",
+    "pomfret"
+   ]
+  },
+  "surmai": {
+   "name": "ಅಂಜಲ್ ಮೀನು (ಸುರ್ಮಾಯಿ)",
+   "aka": [
+    "anjal",
+    "surmai",
+    "seer fish",
+    "kingfish"
+   ]
+  },
+  "mackerel": {
+   "name": "ಬಂಗುಡೆ",
+   "aka": [
+    "bangude",
+    "mackerel"
+   ]
+  },
+  "sardines": {
+   "name": "ಬೂತಾಯಿ (ಸಾರ್ಡೀನ್)",
+   "aka": [
+    "bhutai",
+    "boothai",
+    "tarle",
+    "sardines"
+   ]
+  },
+  "basa": {
+   "name": "ಬಾಸಾ ಮೀನು",
+   "aka": [
+    "basa"
+   ]
+  },
+  "barramundi": {
+   "name": "ಬರಮುಂಡಿ (ಭೇಟ್ಕಿ, ಸೀ ಬಾಸ್)",
+   "aka": [
+    "barramundi",
+    "bhetki",
+    "sea bass"
+   ]
+  },
+  "salmon": {
+   "name": "ಸಾಲ್ಮನ್ ಮೀನು",
+   "aka": [
+    "salmon"
+   ]
+  },
+  "smoked_salmon": {
+   "name": "ಹೊಗೆಯಾಡಿಸಿದ ಸಾಲ್ಮನ್",
+   "aka": [
+    "smoked salmon"
+   ]
+  },
+  "tuna": {
+   "name": "ಟ್ಯೂನಾ ಮೀನು (ಕೇದರ್)",
+   "aka": [
+    "tuna",
+    "kedar"
+   ]
+  },
+  "canned_tuna": {
+   "name": "ಡಬ್ಬಿಯ ಟ್ಯೂನಾ",
+   "aka": [
+    "canned tuna"
+   ]
+  },
+  "cod": {
+   "name": "ಕಾಡ್ ಮೀನು (ಬಿಳಿ ಮೀನು)",
+   "aka": [
+    "cod",
+    "white fish"
+   ]
+  },
+  "tilapia": {
+   "name": "ತಿಲಾಪಿಯಾ ಮೀನು",
+   "aka": [
+    "tilapia"
+   ]
+  },
+  "catfish": {
+   "name": "ಮುರುಗೋಡು (ಕ್ಯಾಟ್‌ಫಿಶ್)",
+   "aka": [
+    "catfish",
+    "magur"
+   ]
+  },
+  "snapper": {
+   "name": "ಕೆಂಪು ಸ್ನ್ಯಾಪರ್ (ಕೆಂಪು ಮೀನು)",
+   "aka": [
+    "red snapper",
+    "kempu meenu"
+   ]
+  },
+  "herring": {
+   "name": "ಹೆರಿಂಗ್ ಮೀನು",
+   "aka": [
+    "herring"
+   ]
+  },
+  "anchovies": {
+   "name": "ಆಂಕೋವಿ ಮೀನು (ಸಣ್ಣ ಮೀನು)",
+   "aka": [
+    "anchovies",
+    "nethili"
+   ]
+  },
+  "anchovy_fillets": {
+   "name": "ಆಂಕೋವಿ ಫಿಲೆಟ್ (ಎಣ್ಣೆಯಲ್ಲಿ)",
+   "aka": [
+    "anchovy fillets"
+   ]
+  },
+  "dried_anchovies": {
+   "name": "ಒಣ ಆಂಕೋವಿ ಮೀನು",
+   "aka": [
+    "dried anchovies",
+    "ikan bilis"
+   ]
+  },
+  "dried_fish": {
+   "name": "ಒಣಮೀನು (ಉಪ್ಪು ಹಾಕಿದ)",
+   "aka": [
+    "onameenu",
+    "dried fish",
+    "karuvadu"
+   ]
+  },
+  "salt_cod": {
+   "name": "ಉಪ್ಪು ಹಾಕಿದ ಕಾಡ್ (ಬಕಾಲ್ಯಾವ್)",
+   "aka": [
+    "salt cod",
+    "bacalhau"
+   ]
+  },
+  "prawns": {
+   "name": "ಸಿಗಡಿ",
+   "aka": [
+    "sigadi",
+    "prawns",
+    "shrimp"
+   ]
+  },
+  "tiger_prawns": {
+   "name": "ದೊಡ್ಡ ಸಿಗಡಿ (ಟೈಗರ್ ಪ್ರಾನ್ಸ್)",
+   "aka": [
+    "tiger prawns",
+    "jumbo prawns"
+   ]
+  },
+  "dried_shrimp": {
+   "name": "ಒಣ ಸಿಗಡಿ",
+   "aka": [
+    "ona sigadi",
+    "dried shrimp"
+   ]
+  },
+  "crab": {
+   "name": "ಏಡಿ",
+   "aka": [
+    "edi",
+    "crab"
+   ]
+  },
+  "lobster": {
+   "name": "ನಳ್ಳಿ (ಲಾಬ್‌ಸ್ಟರ್)",
+   "aka": [
+    "lobster"
+   ]
+  },
+  "squid": {
+   "name": "ಬೊಂಡಾಸ್ (ಸ್ಕ್ವಿಡ್)",
+   "aka": [
+    "bondas",
+    "squid",
+    "calamari"
+   ]
+  },
+  "octopus": {
+   "name": "ಆಕ್ಟೋಪಸ್ (ಅಷ್ಟಪದಿ)",
+   "aka": [
+    "octopus"
+   ]
+  },
+  "mussels": {
+   "name": "ಪಚ್ಚಿಲೆ (ಮಸಲ್ಸ್)",
+   "aka": [
+    "pachile",
+    "mussels"
+   ]
+  },
+  "clams": {
+   "name": "ಮರುವಾಯಿ (ಕ್ಲಾಮ್ಸ್)",
+   "aka": [
+    "marvai",
+    "clams"
+   ]
+  },
+  "vegetable_oil": {
+   "name": "ಅಡುಗೆ ಎಣ್ಣೆ",
+   "aka": [
+    "aduge enne",
+    "refined oil",
+    "sunflower oil",
+    "vegetable oil"
+   ]
+  },
+  "mustard_oil": {
+   "name": "ಸಾಸಿವೆ ಎಣ್ಣೆ",
+   "aka": [
+    "sasive enne",
+    "mustard oil"
+   ]
+  },
+  "coconut_oil": {
+   "name": "ತೆಂಗಿನೆಣ್ಣೆ (ಕೊಬ್ಬರಿ ಎಣ್ಣೆ)",
+   "aka": [
+    "tengina enne",
+    "kobbari enne",
+    "coconut oil"
+   ]
+  },
+  "groundnut_oil": {
+   "name": "ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+   "aka": [
+    "kadlekai enne",
+    "groundnut oil",
+    "peanut oil"
+   ]
+  },
+  "sesame_oil": {
+   "name": "ಎಳ್ಳೆಣ್ಣೆ",
+   "aka": [
+    "ellenne",
+    "gingelly oil",
+    "sesame oil"
+   ]
+  },
+  "toasted_sesame_oil": {
+   "name": "ಹುರಿದ ಎಳ್ಳಿನ ಎಣ್ಣೆ",
+   "aka": [
+    "toasted sesame oil"
+   ]
+  },
+  "olive_oil": {
+   "name": "ಆಲಿವ್ ಎಣ್ಣೆ",
+   "aka": [
+    "olive oil"
+   ]
+  },
+  "red_palm_oil": {
+   "name": "ಕೆಂಪು ತಾಳೆ ಎಣ್ಣೆ",
+   "aka": [
+    "palm oil"
+   ]
+  },
+  "chili_oil": {
+   "name": "ಚಿಲ್ಲಿ ಆಯಿಲ್ (ಮೆಣಸಿನ ಎಣ್ಣೆ)",
+   "aka": [
+    "chili oil"
+   ]
+  },
+  "white_vinegar": {
+   "name": "ಬಿಳಿ ವಿನೆಗರ್",
+   "aka": [
+    "vinegar",
+    "white vinegar"
+   ]
+  },
+  "apple_cider_vinegar": {
+   "name": "ಆಪಲ್ ಸೈಡರ್ ವಿನೆಗರ್",
+   "aka": [
+    "apple cider vinegar"
+   ]
+  },
+  "rice_vinegar": {
+   "name": "ರೈಸ್ ವಿನೆಗರ್",
+   "aka": [
+    "rice vinegar"
+   ]
+  },
+  "red_wine_vinegar": {
+   "name": "ರೆಡ್ ವೈನ್ ವಿನೆಗರ್",
+   "aka": [
+    "red wine vinegar"
+   ]
+  },
+  "balsamic_vinegar": {
+   "name": "ಬಾಲ್ಸಾಮಿಕ್ ವಿನೆಗರ್",
+   "aka": [
+    "balsamic vinegar"
+   ]
+  },
+  "malt_vinegar": {
+   "name": "ಮಾಲ್ಟ್ ವಿನೆಗರ್",
+   "aka": [
+    "malt vinegar"
+   ]
+  },
+  "black_vinegar": {
+   "name": "ಚೈನೀಸ್ ಬ್ಲ್ಯಾಕ್ ವಿನೆಗರ್",
+   "aka": [
+    "black vinegar"
+   ]
+  },
+  "soy_sauce": {
+   "name": "ಸೋಯಾ ಸಾಸ್ (ಲೈಟ್)",
+   "aka": [
+    "soy sauce"
+   ]
+  },
+  "dark_soy_sauce": {
+   "name": "ಡಾರ್ಕ್ ಸೋಯಾ ಸಾಸ್",
+   "aka": [
+    "dark soy sauce"
+   ]
+  },
+  "kecap_manis": {
+   "name": "ಸಿಹಿ ಸೋಯಾ ಸಾಸ್ (ಕೆಚಾಪ್ ಮನಿಸ್)",
+   "aka": [
+    "kecap manis"
+   ]
+  },
+  "fish_sauce": {
+   "name": "ಫಿಶ್ ಸಾಸ್",
+   "aka": [
+    "fish sauce"
+   ]
+  },
+  "oyster_sauce": {
+   "name": "ಆಯ್ಸ್ಟರ್ ಸಾಸ್",
+   "aka": [
+    "oyster sauce"
+   ]
+  },
+  "hoisin_sauce": {
+   "name": "ಹೊಯ್ಸಿನ್ ಸಾಸ್",
+   "aka": [
+    "hoisin"
+   ]
+  },
+  "doubanjiang": {
+   "name": "ಚಿಲ್ಲಿ ಬೀನ್ ಪೇಸ್ಟ್ (ಡೌಬಾನ್‌ಜಿಯಾಂಗ್)",
+   "aka": [
+    "doubanjiang"
+   ]
+  },
+  "fermented_black_beans": {
+   "name": "ಹುದುಗಿಸಿದ ಕಪ್ಪು ಬೀನ್ಸ್ (ಡೌಚಿ)",
+   "aka": [
+    "douchi",
+    "fermented black beans"
+   ]
+  },
+  "gochujang": {
+   "name": "ಗೋಚುಜಾಂಗ್",
+   "aka": [
+    "gochujang"
+   ]
+  },
+  "doenjang": {
+   "name": "ಡೋಎನ್‌ಜಾಂಗ್",
+   "aka": [
+    "doenjang"
+   ]
+  },
+  "miso": {
+   "name": "ಮಿಸೋ ಪೇಸ್ಟ್",
+   "aka": [
+    "miso"
+   ]
+  },
+  "mirin": {
+   "name": "ಮಿರಿನ್",
+   "aka": [
+    "mirin"
+   ]
+  },
+  "sake": {
+   "name": "ಸಾಕೇ (ಅಡುಗೆಯ ಅಕ್ಕಿ ವೈನ್)",
+   "aka": [
+    "sake",
+    "rice wine"
+   ]
+  },
+  "shaoxing_wine": {
+   "name": "ಶಾಓಶಿಂಗ್ ವೈನ್",
+   "aka": [
+    "shaoxing wine"
+   ]
+  },
+  "sweet_chili_sauce": {
+   "name": "ಸ್ವೀಟ್ ಚಿಲ್ಲಿ ಸಾಸ್",
+   "aka": [
+    "sweet chili sauce"
+   ]
+  },
+  "sriracha": {
+   "name": "ರೆಡ್ ಚಿಲ್ಲಿ ಸಾಸ್",
+   "aka": [
+    "red chilli sauce",
+    "sriracha"
+   ]
+  },
+  "green_chili_sauce": {
+   "name": "ಗ್ರೀನ್ ಚಿಲ್ಲಿ ಸಾಸ್",
+   "aka": [
+    "green chilli sauce"
+   ]
+  },
+  "hot_sauce": {
+   "name": "ಹಾಟ್ ಸಾಸ್ (ಪೆಪ್ಪರ್ ಸಾಸ್)",
+   "aka": [
+    "hot sauce",
+    "tabasco"
+   ]
+  },
+  "sambal_oelek": {
+   "name": "ಸಂಬಲ್ (ಮೆಣಸಿನ ಪೇಸ್ಟ್)",
+   "aka": [
+    "sambal"
+   ]
+  },
+  "shrimp_paste": {
+   "name": "ಸೀಗಡಿ ಪೇಸ್ಟ್ (ಬೆಲಾಚನ್)",
+   "aka": [
+    "shrimp paste",
+    "belacan"
+   ]
+  },
+  "red_curry_paste": {
+   "name": "ಥಾಯ್ ರೆಡ್ ಕರಿ ಪೇಸ್ಟ್",
+   "aka": [
+    "red curry paste"
+   ]
+  },
+  "green_curry_paste": {
+   "name": "ಥಾಯ್ ಗ್ರೀನ್ ಕರಿ ಪೇಸ್ಟ್",
+   "aka": [
+    "green curry paste"
+   ]
+  },
+  "japanese_curry_roux": {
+   "name": "ಜಪಾನೀ ಕರಿ ರೂ",
+   "aka": [
+    "japanese curry roux"
+   ]
+  },
+  "dashi": {
+   "name": "ದಾಶಿ ಸಾರು",
+   "aka": [
+    "dashi"
+   ]
+  },
+  "bonito_flakes": {
+   "name": "ಬೊನಿಟೊ ಚೂರುಗಳು (ಕಟ್ಸುವೊಬುಶಿ)",
+   "aka": [
+    "katsuobushi",
+    "bonito flakes"
+   ]
+  },
+  "kombu": {
+   "name": "ಕೊಂಬು (ಒಣ ಕಡಲಕಳೆ)",
+   "aka": [
+    "kombu",
+    "kelp"
+   ]
+  },
+  "nori": {
+   "name": "ನೋರಿ ಹಾಳೆಗಳು (ಕಡಲಕಳೆ)",
+   "aka": [
+    "nori",
+    "seaweed"
+   ]
+  },
+  "wakame": {
+   "name": "ವಾಕಾಮೆ (ಒಣ ಕಡಲಕಳೆ)",
+   "aka": [
+    "wakame",
+    "seaweed"
+   ]
+  },
+  "worcestershire_sauce": {
+   "name": "ವೂಸ್ಟರ್‌ಶೈರ್ ಸಾಸ್",
+   "aka": [
+    "worcestershire sauce"
+   ]
+  },
+  "tomato_ketchup": {
+   "name": "ಟೊಮೆಟೊ ಕೆಚಪ್ (ಸಾಸ್)",
+   "aka": [
+    "ketchup",
+    "tomato sauce"
+   ]
+  },
+  "bbq_sauce": {
+   "name": "ಬಾರ್ಬೆಕ್ಯೂ ಸಾಸ್",
+   "aka": [
+    "bbq sauce"
+   ]
+  },
+  "mayonnaise": {
+   "name": "ಮೇಯನೀಸ್",
+   "aka": [
+    "mayonnaise",
+    "mayo"
+   ]
+  },
+  "prepared_mustard": {
+   "name": "ಮಸ್ಟರ್ಡ್ ಸಾಸ್ (ಸಾಸಿವೆ ಸಾಸ್)",
+   "aka": [
+    "mustard sauce",
+    "dijon",
+    "kasundi"
+   ]
+  },
+  "harissa": {
+   "name": "ಹರಿಸ್ಸಾ",
+   "aka": [
+    "harissa"
+   ]
+  },
+  "chipotle_in_adobo": {
+   "name": "ಅಡೋಬೊದಲ್ಲಿ ಚಿಪೋಟ್ಲೆ ಮೆಣಸು",
+   "aka": [
+    "chipotle"
+   ]
+  },
+  "aji_amarillo_paste": {
+   "name": "ಆಹಿ ಅಮರಿಯೊ ಪೇಸ್ಟ್",
+   "aka": [
+    "aji amarillo"
+   ]
+  },
+  "tahini": {
+   "name": "ತಹಿನಿ (ಎಳ್ಳಿನ ಪೇಸ್ಟ್)",
+   "aka": [
+    "tahini",
+    "sesame paste"
+   ]
+  },
+  "peanut_butter": {
+   "name": "ಪೀನಟ್ ಬಟರ್ (ಕಡಲೆಕಾಯಿ ಬೆಣ್ಣೆ)",
+   "aka": [
+    "peanut butter"
+   ]
+  },
+  "pomegranate_molasses": {
+   "name": "ದಾಳಿಂಬೆ ಕಾಕಂಬಿ",
+   "aka": [
+    "pomegranate molasses"
+   ]
+  },
+  "tamarind": {
+   "name": "ಹುಣಸೆಹಣ್ಣು",
+   "aka": [
+    "hunase hannu",
+    "hunase",
+    "tamarind",
+    "imli"
+   ]
+  },
+  "tamarind_paste": {
+   "name": "ಹುಣಸೆ ಪೇಸ್ಟ್ (ಹುಣಸೆ ರಸ)",
+   "aka": [
+    "hunase rasa",
+    "tamarind paste"
+   ]
+  },
+  "ginger_garlic_paste": {
+   "name": "ಶುಂಠಿ-ಬೆಳ್ಳುಳ್ಳಿ ಪೇಸ್ಟ್",
+   "aka": [
+    "shunti bellulli paste",
+    "ginger garlic paste"
+   ]
+  },
+  "fried_onions": {
+   "name": "ಕರಿದ ಈರುಳ್ಳಿ (ಬಿರಿಸ್ತಾ)",
+   "aka": [
+    "birista",
+    "fried onions"
+   ]
+  },
+  "mango_pickle": {
+   "name": "ಮಾವಿನಕಾಯಿ ಉಪ್ಪಿನಕಾಯಿ",
+   "aka": [
+    "mavinakayi uppinakayi",
+    "mango pickle"
+   ]
+  },
+  "kimchi": {
+   "name": "ಕಿಮ್ಚಿ",
+   "aka": [
+    "kimchi"
+   ]
+  },
+  "sauerkraut": {
+   "name": "ಸಾವರ್‌ಕ್ರಾಟ್ (ಹುದುಗಿಸಿದ ಎಲೆಕೋಸು)",
+   "aka": [
+    "sauerkraut"
+   ]
+  },
+  "dill_pickles": {
+   "name": "ಉಪ್ಪಿನಕಾಯಿ ಸೌತೆಕಾಯಿ (ಗರ್ಕಿನ್)",
+   "aka": [
+    "gherkins",
+    "pickles"
+   ]
+  },
+  "preserved_lemon": {
+   "name": "ಉಪ್ಪಿನಲ್ಲಿ ಹಾಕಿದ ನಿಂಬೆ",
+   "aka": [
+    "preserved lemon"
+   ]
+  },
+  "olives": {
+   "name": "ಆಲಿವ್ ಕಾಯಿ",
+   "aka": [
+    "olives"
+   ]
+  },
+  "capers": {
+   "name": "ಕೇಪರ್ಸ್",
+   "aka": [
+    "capers"
+   ]
+  },
+  "canned_ackee": {
+   "name": "ಆಕೀ (ಡಬ್ಬಿ)",
+   "aka": [
+    "ackee"
+   ]
+  },
+  "canned_tomatoes": {
+   "name": "ಡಬ್ಬಿಯ ಟೊಮೆಟೊ",
+   "aka": [
+    "canned tomatoes"
+   ]
+  },
+  "tomato_puree": {
+   "name": "ಟೊಮೆಟೊ ಪ್ಯೂರಿ",
+   "aka": [
+    "tomato puree",
+    "passata"
+   ]
+  },
+  "tomato_paste": {
+   "name": "ಟೊಮೆಟೊ ಪೇಸ್ಟ್",
+   "aka": [
+    "tomato paste"
+   ]
+  },
+  "chicken_stock": {
+   "name": "ಚಿಕನ್ ಸ್ಟಾಕ್ (ಕೋಳಿ ಸಾರು)",
+   "aka": [
+    "chicken stock",
+    "yakhni"
+   ]
+  },
+  "beef_stock": {
+   "name": "ಬೀಫ್ ಸ್ಟಾಕ್",
+   "aka": [
+    "beef stock"
+   ]
+  },
+  "vegetable_stock": {
+   "name": "ತರಕಾರಿ ಸ್ಟಾಕ್ (ತರಕಾರಿ ಸಾರು)",
+   "aka": [
+    "vegetable stock"
+   ]
+  },
+  "stock_cube": {
+   "name": "ಸ್ಟಾಕ್ ಕ್ಯೂಬ್",
+   "aka": [
+    "stock cube",
+    "bouillon",
+    "maggi cube"
+   ]
+  },
+  "coconut_milk": {
+   "name": "ತೆಂಗಿನ ಹಾಲು (ಕಾಯಿ ಹಾಲು)",
+   "aka": [
+    "kayi halu",
+    "tengina halu",
+    "coconut milk"
+   ]
+  },
+  "coconut_cream": {
+   "name": "ತೆಂಗಿನ ಕ್ರೀಮ್ (ಗಟ್ಟಿ ಕಾಯಿ ಹಾಲು)",
+   "aka": [
+    "coconut cream"
+   ]
+  },
+  "desiccated_coconut": {
+   "name": "ಒಣ ಕೊಬ್ಬರಿ ತುರಿ",
+   "aka": [
+    "kobbari",
+    "kobbari turi",
+    "desiccated coconut",
+    "copra"
+   ]
+  },
+  "coconut_water": {
+   "name": "ಎಳನೀರು",
+   "aka": [
+    "elaneeru",
+    "coconut water"
+   ]
+  },
+  "sugar": {
+   "name": "ಸಕ್ಕರೆ",
+   "aka": [
+    "sakkare",
+    "sugar"
+   ]
+  },
+  "brown_sugar": {
+   "name": "ಕಂದು ಸಕ್ಕರೆ",
+   "aka": [
+    "brown sugar"
+   ]
+  },
+  "powdered_sugar": {
+   "name": "ಸಕ್ಕರೆ ಪುಡಿ (ಐಸಿಂಗ್ ಶುಗರ್)",
+   "aka": [
+    "sakkare pudi",
+    "icing sugar",
+    "powdered sugar"
+   ]
+  },
+  "jaggery": {
+   "name": "ಬೆಲ್ಲ",
+   "aka": [
+    "bella",
+    "jaggery",
+    "gur"
+   ]
+  },
+  "palm_sugar": {
+   "name": "ತಾಳೆ ಬೆಲ್ಲ",
+   "aka": [
+    "taale bella",
+    "palm sugar",
+    "karupatti",
+    "coconut sugar"
+   ]
+  },
+  "honey": {
+   "name": "ಜೇನುತುಪ್ಪ",
+   "aka": [
+    "jenutuppa",
+    "honey"
+   ]
+  },
+  "maple_syrup": {
+   "name": "ಮೇಪಲ್ ಸಿರಪ್",
+   "aka": [
+    "maple syrup"
+   ]
+  },
+  "golden_syrup": {
+   "name": "ಗೋಲ್ಡನ್ ಸಿರಪ್",
+   "aka": [
+    "golden syrup"
+   ]
+  },
+  "rose_syrup": {
+   "name": "ಗುಲಾಬಿ ಸಿರಪ್ (ರೋಸ್ ಶರಬತ್)",
+   "aka": [
+    "rose syrup",
+    "rose sharbat"
+   ]
+  },
+  "gulkand": {
+   "name": "ಗುಲ್ಕಂದ್ (ಗುಲಾಬಿ ದಳದ ಮುರಬ್ಬ)",
+   "aka": [
+    "gulkand"
+   ]
+  },
+  "fruit_jam": {
+   "name": "ಹಣ್ಣಿನ ಜಾಮ್",
+   "aka": [
+    "jam",
+    "fruit jam"
+   ]
+  },
+  "dates": {
+   "name": "ಖರ್ಜೂರ",
+   "aka": [
+    "kharjura",
+    "dates"
+   ]
+  },
+  "baking_soda": {
+   "name": "ಅಡುಗೆ ಸೋಡಾ",
+   "aka": [
+    "aduge soda",
+    "baking soda",
+    "cooking soda"
+   ]
+  },
+  "baking_powder": {
+   "name": "ಬೇಕಿಂಗ್ ಪೌಡರ್",
+   "aka": [
+    "baking powder"
+   ]
+  },
+  "dry_yeast": {
+   "name": "ಇನ್‌ಸ್ಟಂಟ್ ಡ್ರೈ ಯೀಸ್ಟ್",
+   "aka": [
+    "yeast",
+    "dry yeast"
+   ]
+  },
+  "cocoa_powder": {
+   "name": "ಕೋಕೋ ಪುಡಿ",
+   "aka": [
+    "cocoa powder"
+   ]
+  },
+  "dark_chocolate": {
+   "name": "ಡಾರ್ಕ್ ಚಾಕೊಲೇಟ್",
+   "aka": [
+    "dark chocolate",
+    "chocolate"
+   ]
+  },
+  "vanilla_extract": {
+   "name": "ವೆನಿಲ್ಲಾ ಎಸೆನ್ಸ್",
+   "aka": [
+    "vanilla essence",
+    "vanilla extract"
+   ]
+  },
+  "gelatin": {
+   "name": "ಜೆಲಾಟಿನ್",
+   "aka": [
+    "gelatin"
+   ]
+  },
+  "agar_agar": {
+   "name": "ಅಗರ್ ಅಗರ್ (ಚೈನಾ ಗ್ರಾಸ್)",
+   "aka": [
+    "agar agar",
+    "china grass"
+   ]
+  },
+  "cornstarch": {
+   "name": "ಕಾರ್ನ್‌ಫ್ಲೋರ್ (ಜೋಳದ ಪಿಷ್ಟ)",
+   "aka": [
+    "cornflour",
+    "cornstarch"
+   ]
+  },
+  "tapioca_starch": {
+   "name": "ಟಪಿಯೋಕಾ ಸ್ಟಾರ್ಚ್ (ಮರಗೆಣಸಿನ ಪಿಷ್ಟ)",
+   "aka": [
+    "tapioca starch"
+   ]
+  },
+  "custard_powder": {
+   "name": "ಕಸ್ಟರ್ಡ್ ಪೌಡರ್",
+   "aka": [
+    "custard powder"
+   ]
+  },
+  "saffron": {
+   "name": "ಕೇಸರಿ",
+   "aka": [
+    "kesari",
+    "kesar",
+    "saffron"
+   ]
+  },
+  "rose_water": {
+   "name": "ಗುಲಾಬಿ ಜಲ (ಪನ್ನೀರು)",
+   "aka": [
+    "pannir",
+    "gulab jal",
+    "rose water"
+   ]
+  },
+  "kewra_water": {
+   "name": "ಕೇವ್ಡಾ ಜಲ (ಕೇದಗೆ ನೀರು)",
+   "aka": [
+    "kewra",
+    "kedage",
+    "kewra water"
+   ]
+  },
+  "orange_blossom_water": {
+   "name": "ಕಿತ್ತಳೆ ಹೂವಿನ ಜಲ",
+   "aka": [
+    "orange blossom water"
+   ]
+  },
+  "dried_hibiscus": {
+   "name": "ಒಣ ದಾಸವಾಳ ಹೂವು (ರೊಸೆಲ್)",
+   "aka": [
+    "dasavala",
+    "hibiscus",
+    "roselle",
+    "bissap"
+   ]
+  },
+  "peanuts": {
+   "name": "ಕಡಲೆಕಾಯಿ ಬೀಜ (ಶೇಂಗಾ)",
+   "aka": [
+    "kadlekai",
+    "shenga",
+    "peanuts",
+    "groundnuts"
+   ]
+  },
+  "cashews": {
+   "name": "ಗೋಡಂಬಿ",
+   "aka": [
+    "godambi",
+    "cashew",
+    "kaju"
+   ]
+  },
+  "almonds": {
+   "name": "ಬಾದಾಮಿ",
+   "aka": [
+    "badami",
+    "almonds"
+   ]
+  },
+  "almond_flour": {
+   "name": "ಬಾದಾಮಿ ಹಿಟ್ಟು",
+   "aka": [
+    "badami hittu",
+    "almond flour"
+   ]
+  },
+  "pistachios": {
+   "name": "ಪಿಸ್ತಾ",
+   "aka": [
+    "pista",
+    "pistachios"
+   ]
+  },
+  "walnuts": {
+   "name": "ಅಕ್ರೋಟು",
+   "aka": [
+    "akrotu",
+    "walnuts",
+    "akhrot"
+   ]
+  },
+  "pine_nuts": {
+   "name": "ಪೈನ್ ನಟ್ಸ್ (ಚಿಲ್ಗೋಜಾ)",
+   "aka": [
+    "pine nuts",
+    "chilgoza"
+   ]
+  },
+  "pecans": {
+   "name": "ಪೆಕಾನ್ ಬೀಜ",
+   "aka": [
+    "pecans"
+   ]
+  },
+  "candlenuts": {
+   "name": "ಕ್ಯಾಂಡಲ್‌ನಟ್ (ಕೆಮಿರಿ)",
+   "aka": [
+    "candlenuts",
+    "kemiri"
+   ]
+  },
+  "chironji": {
+   "name": "ಚಾರೋಳಿ",
+   "aka": [
+    "charoli",
+    "chironji"
+   ]
+  },
+  "makhana": {
+   "name": "ಮಖಾನಾ (ತಾವರೆ ಬೀಜ)",
+   "aka": [
+    "makhana",
+    "fox nuts",
+    "lotus seeds"
+   ]
+  },
+  "sesame_seeds": {
+   "name": "ಎಳ್ಳು",
+   "aka": [
+    "ellu",
+    "til",
+    "sesame seeds"
+   ]
+  },
+  "black_sesame_seeds": {
+   "name": "ಕರಿಎಳ್ಳು",
+   "aka": [
+    "kari ellu",
+    "black sesame"
+   ]
+  },
+  "poppy_seeds": {
+   "name": "ಗಸಗಸೆ",
+   "aka": [
+    "gasagase",
+    "khus khus",
+    "poppy seeds"
+   ]
+  },
+  "melon_seeds": {
+   "name": "ಕರ್ಬೂಜ ಬೀಜ (ಮಗಜ್)",
+   "aka": [
+    "magaz",
+    "melon seeds"
+   ]
+  },
+  "egusi": {
+   "name": "ಎಗುಸಿ (ಕಲ್ಲಂಗಡಿ ಬೀಜದ ಪುಡಿ)",
+   "aka": [
+    "egusi"
+   ]
+  },
+  "pumpkin_seeds": {
+   "name": "ಕುಂಬಳ ಬೀಜ",
+   "aka": [
+    "kumbala beeja",
+    "pumpkin seeds"
+   ]
+  },
+  "chia_seeds": {
+   "name": "ಚಿಯಾ ಬೀಜ",
+   "aka": [
+    "chia seeds"
+   ]
+  },
+  "basil_seeds": {
+   "name": "ಕಾಮಕಸ್ತೂರಿ ಬೀಜ (ಸಬ್ಜಾ)",
+   "aka": [
+    "kamakasturi",
+    "sabja",
+    "basil seeds"
+   ]
+  },
+  "raisins": {
+   "name": "ಒಣದ್ರಾಕ್ಷಿ",
+   "aka": [
+    "onadrakshi",
+    "kismis",
+    "raisins"
+   ]
+  },
+  "dried_apricots": {
+   "name": "ಒಣ ಏಪ್ರಿಕಾಟ್ (ಖುಬಾನಿ)",
+   "aka": [
+    "dried apricots",
+    "khubani"
+   ]
+  },
+  "dried_figs": {
+   "name": "ಒಣ ಅಂಜೂರ",
+   "aka": [
+    "anjura",
+    "dried figs"
+   ]
+  },
+  "dried_barberries": {
+   "name": "ಒಣ ಬಾರ್ಬೆರಿ (ಜೆರೆಶ್ಕ್)",
+   "aka": [
+    "barberries",
+    "zereshk"
+   ]
+  },
+  "ker_sangri": {
+   "name": "ಕೇರ್ ಸಾಂಗ್ರಿ (ಒಣ ಮರುಭೂಮಿ ಕಾಯಿ)",
+   "aka": [
+    "ker sangri"
+   ]
+  },
+  "water": {
+   "name": "ನೀರು",
+   "aka": [
+    "neeru",
+    "water"
+   ]
+  },
+  "ice": {
+   "name": "ಐಸ್ (ಮಂಜುಗಡ್ಡೆ)",
+   "aka": [
+    "ice",
+    "manjugadde"
+   ]
+  },
+  "soda_water": {
+   "name": "ಸೋಡಾ ನೀರು",
+   "aka": [
+    "soda",
+    "soda water"
+   ]
+  },
+  "orange_juice": {
+   "name": "ಕಿತ್ತಳೆ ರಸ",
+   "aka": [
+    "kittale rasa",
+    "orange juice"
+   ]
+  },
+  "tea_leaves": {
+   "name": "ಚಹಾ ಪುಡಿ (ಟೀ ಪುಡಿ)",
+   "aka": [
+    "tea pudi",
+    "chaha",
+    "tea leaves"
+   ]
+  },
+  "coffee_powder": {
+   "name": "ಕಾಫಿ ಪುಡಿ",
+   "aka": [
+    "kaapi pudi",
+    "filter coffee",
+    "coffee powder"
+   ]
+  },
+  "instant_coffee": {
+   "name": "ಇನ್‌ಸ್ಟಂಟ್ ಕಾಫಿ",
+   "aka": [
+    "instant coffee"
+   ]
+  },
+  "red_wine": {
+   "name": "ರೆಡ್ ವೈನ್",
+   "aka": [
+    "red wine"
+   ]
+  },
+  "white_wine": {
+   "name": "ವೈಟ್ ವೈನ್",
+   "aka": [
+    "white wine"
+   ]
+  },
+  "beer": {
+   "name": "ಬಿಯರ್",
+   "aka": [
+    "beer"
+   ]
+  },
+  "onion": {
+   "name": "ಈರುಳ್ಳಿ",
+   "aka": [
+    "eerulli",
+    "onion",
+    "ullagadde"
+   ]
+  },
+  "red_onion": {
+   "name": "ಕೆಂಪು ಈರುಳ್ಳಿ",
+   "aka": [
+    "kempu eerulli",
+    "red onion"
+   ]
+  },
+  "shallot": {
+   "name": "ಸಣ್ಣ ಈರುಳ್ಳಿ (ಸಾಂಬಾರ್ ಈರುಳ್ಳಿ)",
+   "aka": [
+    "sanna eerulli",
+    "sambar onion",
+    "shallots"
+   ]
+  },
+  "spring_onion": {
+   "name": "ಈರುಳ್ಳಿ ಸೊಪ್ಪು",
+   "aka": [
+    "eerulli soppu",
+    "spring onion",
+    "green onion"
+   ]
+  },
+  "leek": {
+   "name": "ಲೀಕ್",
+   "aka": [
+    "leek"
+   ]
+  },
+  "chives": {
+   "name": "ಚೈವ್ಸ್",
+   "aka": [
+    "chives"
+   ]
+  },
+  "garlic": {
+   "name": "ಬೆಳ್ಳುಳ್ಳಿ",
+   "aka": [
+    "bellulli",
+    "garlic"
+   ]
+  },
+  "ginger": {
+   "name": "ಶುಂಠಿ",
+   "aka": [
+    "shunti",
+    "ginger"
+   ]
+  },
+  "fresh_turmeric": {
+   "name": "ಹಸಿ ಅರಿಶಿನ",
+   "aka": [
+    "hasi arishina",
+    "fresh turmeric"
+   ]
+  },
+  "galangal": {
+   "name": "ಗಲಂಗಲ್",
+   "aka": [
+    "galangal",
+    "kha"
+   ]
+  },
+  "potato": {
+   "name": "ಆಲೂಗಡ್ಡೆ",
+   "aka": [
+    "alugadde",
+    "batate",
+    "potato"
+   ]
+  },
+  "baby_potato": {
+   "name": "ಸಣ್ಣ ಆಲೂಗಡ್ಡೆ",
+   "aka": [
+    "sanna alugadde",
+    "baby potatoes"
+   ]
+  },
+  "sweet_potato": {
+   "name": "ಗೆಣಸು (ಸಿಹಿ ಗೆಣಸು)",
+   "aka": [
+    "genasu",
+    "sihi genasu",
+    "sweet potato"
+   ]
+  },
+  "carrot": {
+   "name": "ಕ್ಯಾರೆಟ್ (ಗಜ್ಜರಿ)",
+   "aka": [
+    "carrot",
+    "gajjari"
+   ]
+  },
+  "beetroot": {
+   "name": "ಬೀಟ್‌ರೂಟ್",
+   "aka": [
+    "beetroot"
+   ]
+  },
+  "radish": {
+   "name": "ಮೂಲಂಗಿ",
+   "aka": [
+    "moolangi",
+    "radish"
+   ]
+  },
+  "turnip": {
+   "name": "ಟರ್ನಿಪ್ (ಶಲ್ಗಂ)",
+   "aka": [
+    "turnip",
+    "shalgam"
+   ]
+  },
+  "parsnip": {
+   "name": "ಪಾರ್ಸ್ನಿಪ್",
+   "aka": [
+    "parsnip"
+   ]
+  },
+  "colocasia": {
+   "name": "ಕೆಸುವಿನ ಗೆಡ್ಡೆ",
+   "aka": [
+    "kesuvina gadde",
+    "arbi",
+    "colocasia",
+    "taro"
+   ]
+  },
+  "elephant_yam": {
+   "name": "ಸುವರ್ಣಗೆಡ್ಡೆ",
+   "aka": [
+    "suvarna gadde",
+    "elephant yam",
+    "suran"
+   ]
+  },
+  "yam": {
+   "name": "ಗೆಣಸು (ಬಿಳಿ/ನೇರಳೆ)",
+   "aka": [
+    "genasu",
+    "yam",
+    "purple yam"
+   ]
+  },
+  "cassava": {
+   "name": "ಮರಗೆಣಸು",
+   "aka": [
+    "maragenasu",
+    "cassava",
+    "tapioca"
+   ]
+  },
+  "lotus_stem": {
+   "name": "ತಾವರೆ ದಂಟು",
+   "aka": [
+    "tavare dantu",
+    "lotus stem",
+    "kamal kakdi"
+   ]
+  },
+  "water_chestnut": {
+   "name": "ಸಿಂಗಾಡ (ವಾಟರ್ ಚೆಸ್ಟ್‌ನಟ್)",
+   "aka": [
+    "singhara",
+    "water chestnut"
+   ]
+  },
+  "tomato": {
+   "name": "ಟೊಮೆಟೊ",
+   "aka": [
+    "tomato",
+    "tamata"
+   ]
+  },
+  "cherry_tomato": {
+   "name": "ಚೆರ್ರಿ ಟೊಮೆಟೊ",
+   "aka": [
+    "cherry tomatoes"
+   ]
+  },
+  "tomatillo": {
+   "name": "ಟೊಮಾಟಿಯೊ (ಹಸಿರು ಟೊಮೆಟೊ)",
+   "aka": [
+    "tomatillo"
+   ]
+  },
+  "eggplant": {
+   "name": "ದೊಡ್ಡ ಬದನೆಕಾಯಿ",
+   "aka": [
+    "badanekai",
+    "brinjal",
+    "eggplant"
+   ]
+  },
+  "small_eggplant": {
+   "name": "ಸಣ್ಣ ಬದನೆಕಾಯಿ",
+   "aka": [
+    "sanna badanekai",
+    "gulla",
+    "brinjal"
+   ]
+  },
+  "okra": {
+   "name": "ಬೆಂಡೆಕಾಯಿ",
+   "aka": [
+    "bendekai",
+    "okra",
+    "ladies finger"
+   ]
+  },
+  "bell_pepper": {
+   "name": "ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿ (ಕ್ಯಾಪ್ಸಿಕಂ)",
+   "aka": [
+    "dappa menasinakai",
+    "capsicum",
+    "shimla mirch"
+   ]
+  },
+  "red_bell_pepper": {
+   "name": "ಕೆಂಪು ಕ್ಯಾಪ್ಸಿಕಂ",
+   "aka": [
+    "red capsicum",
+    "red bell pepper"
+   ]
+  },
+  "yellow_bell_pepper": {
+   "name": "ಹಳದಿ ಕ್ಯಾಪ್ಸಿಕಂ",
+   "aka": [
+    "yellow capsicum"
+   ]
+  },
+  "green_chili": {
+   "name": "ಹಸಿಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "hasi menasinakai",
+    "green chilli"
+   ]
+  },
+  "fresh_red_chili": {
+   "name": "ಹಸಿ ಕೆಂಪು ಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "kempu menasinakai",
+    "red chilli"
+   ]
+  },
+  "bird_eye_chili": {
+   "name": "ಗಾಂಧಾರಿ ಮೆಣಸು",
+   "aka": [
+    "gandhari menasu",
+    "bird eye chili",
+    "thai chili"
+   ]
+  },
+  "bhavnagri_chili": {
+   "name": "ಬಜ್ಜಿ ಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "bajji menasinakai",
+    "bhavnagri mirch"
+   ]
+  },
+  "jalapeno": {
+   "name": "ಹಾಲಪೇನೋ ಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "jalapeno"
+   ]
+  },
+  "poblano": {
+   "name": "ಪೊಬ್ಲಾನೊ ಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "poblano"
+   ]
+  },
+  "scotch_bonnet": {
+   "name": "ಸ್ಕಾಚ್ ಬಾನೆಟ್ ಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "scotch bonnet",
+    "habanero"
+   ]
+  },
+  "cucumber": {
+   "name": "ಸೌತೆಕಾಯಿ",
+   "aka": [
+    "southekai",
+    "cucumber"
+   ]
+  },
+  "zucchini": {
+   "name": "ಜುಕಿನಿ",
+   "aka": [
+    "zucchini"
+   ]
+  },
+  "pumpkin": {
+   "name": "ಸಿಹಿ ಕುಂಬಳಕಾಯಿ (ಕೆಂಪು)",
+   "aka": [
+    "sihi kumbalakai",
+    "pumpkin"
+   ]
+  },
+  "butternut_squash": {
+   "name": "ಬಟರ್‌ನಟ್ ಸ್ಕ್ವಾಶ್",
+   "aka": [
+    "butternut squash"
+   ]
+  },
+  "bottle_gourd": {
+   "name": "ಸೋರೆಕಾಯಿ",
+   "aka": [
+    "sorekai",
+    "bottle gourd",
+    "lauki"
+   ]
+  },
+  "ridge_gourd": {
+   "name": "ಹೀರೇಕಾಯಿ",
+   "aka": [
+    "heerekai",
+    "ridge gourd"
+   ]
+  },
+  "bitter_gourd": {
+   "name": "ಹಾಗಲಕಾಯಿ",
+   "aka": [
+    "hagalakai",
+    "bitter gourd",
+    "karela"
+   ]
+  },
+  "snake_gourd": {
+   "name": "ಪಡವಲಕಾಯಿ",
+   "aka": [
+    "padavalakai",
+    "snake gourd"
+   ]
+  },
+  "ash_gourd": {
+   "name": "ಬೂದುಗುಂಬಳಕಾಯಿ",
+   "aka": [
+    "boodu kumbalakai",
+    "ash gourd"
+   ]
+  },
+  "ivy_gourd": {
+   "name": "ತೊಂಡೆಕಾಯಿ",
+   "aka": [
+    "tondekai",
+    "ivy gourd",
+    "tindora"
+   ]
+  },
+  "pointed_gourd": {
+   "name": "ಪರ್ವಲ್ (ಪಟೋಲ)",
+   "aka": [
+    "parwal",
+    "pointed gourd"
+   ]
+  },
+  "chayote": {
+   "name": "ಸೀಮೆ ಬದನೆಕಾಯಿ (ಚೌ ಚೌ)",
+   "aka": [
+    "seeme badanekai",
+    "chow chow",
+    "chayote"
+   ]
+  },
+  "drumstick": {
+   "name": "ನುಗ್ಗೆಕಾಯಿ",
+   "aka": [
+    "nuggekai",
+    "drumstick",
+    "moringa"
+   ]
+  },
+  "raw_banana": {
+   "name": "ಬಾಳೆಕಾಯಿ",
+   "aka": [
+    "balekai",
+    "raw banana"
+   ]
+  },
+  "plantain": {
+   "name": "ಮಾಗಿದ ನೇಂದ್ರ ಬಾಳೆಹಣ್ಣು (ಪ್ಲಾಂಟೈನ್)",
+   "aka": [
+    "nendra bale",
+    "plantain"
+   ]
+  },
+  "banana_flower": {
+   "name": "ಬಾಳೆ ಹೂವು",
+   "aka": [
+    "bale hoovu",
+    "banana flower"
+   ]
+  },
+  "raw_jackfruit": {
+   "name": "ಹಲಸಿನಕಾಯಿ (ಎಳೆ ಹಲಸು)",
+   "aka": [
+    "halasinakai",
+    "raw jackfruit"
+   ]
+  },
+  "bamboo_shoot": {
+   "name": "ಕಳಲೆ (ಬಿದಿರು ಮೊಳಕೆ)",
+   "aka": [
+    "kalale",
+    "bamboo shoot"
+   ]
+  },
+  "sweet_corn": {
+   "name": "ಸಿಹಿ ಮೆಕ್ಕೆಜೋಳ (ಸ್ವೀಟ್ ಕಾರ್ನ್)",
+   "aka": [
+    "sweet corn",
+    "mekkejola",
+    "bhutta"
+   ]
+  },
+  "baby_corn": {
+   "name": "ಬೇಬಿ ಕಾರ್ನ್",
+   "aka": [
+    "baby corn"
+   ]
+  },
+  "cauliflower": {
+   "name": "ಹೂಕೋಸು",
+   "aka": [
+    "hookosu",
+    "gobi",
+    "cauliflower"
+   ]
+  },
+  "cabbage": {
+   "name": "ಎಲೆಕೋಸು",
+   "aka": [
+    "elekosu",
+    "cabbage"
+   ]
+  },
+  "napa_cabbage": {
+   "name": "ನಾಪಾ ಎಲೆಕೋಸು (ಚೈನೀಸ್ ಕ್ಯಾಬೇಜ್)",
+   "aka": [
+    "napa cabbage",
+    "chinese cabbage"
+   ]
+  },
+  "bok_choy": {
+   "name": "ಬೊಕ್ ಚೋಯ್",
+   "aka": [
+    "bok choy",
+    "pak choi"
+   ]
+  },
+  "gai_lan": {
+   "name": "ಚೈನೀಸ್ ಬ್ರೊಕೊಲಿ (ಗೈ ಲಾನ್)",
+   "aka": [
+    "gai lan",
+    "chinese broccoli"
+   ]
+  },
+  "broccoli": {
+   "name": "ಬ್ರೊಕೊಲಿ",
+   "aka": [
+    "broccoli"
+   ]
+  },
+  "kohlrabi": {
+   "name": "ನವಿಲುಕೋಸು",
+   "aka": [
+    "navilu kosu",
+    "knol khol",
+    "kohlrabi"
+   ]
+  },
+  "green_peas": {
+   "name": "ಹಸಿ ಬಟಾಣಿ",
+   "aka": [
+    "batani",
+    "green peas",
+    "matar"
+   ]
+  },
+  "french_beans": {
+   "name": "ಹುರುಳಿಕಾಯಿ (ಬೀನ್ಸ್)",
+   "aka": [
+    "hurulikai",
+    "beans",
+    "french beans"
+   ]
+  },
+  "flat_beans": {
+   "name": "ಚಪ್ಪರದ ಅವರೆಕಾಯಿ",
+   "aka": [
+    "avarekai",
+    "chappara avare",
+    "flat beans",
+    "papdi"
+   ]
+  },
+  "cluster_beans": {
+   "name": "ಗೋರಿಕಾಯಿ",
+   "aka": [
+    "gorikai",
+    "cluster beans",
+    "gavar"
+   ]
+  },
+  "yardlong_beans": {
+   "name": "ಉದ್ದ ಅಲಸಂದೆಕಾಯಿ",
+   "aka": [
+    "alasande kai",
+    "long beans",
+    "yardlong beans"
+   ]
+  },
+  "bean_sprouts": {
+   "name": "ಮೊಳಕೆ ಕಾಳು (ಹೆಸರುಕಾಳು ಮೊಳಕೆ)",
+   "aka": [
+    "molake kalu",
+    "bean sprouts",
+    "moong sprouts"
+   ]
+  },
+  "mushroom": {
+   "name": "ಅಣಬೆ (ಬಟನ್ ಮಶ್ರೂಮ್)",
+   "aka": [
+    "anabe",
+    "mushroom",
+    "button mushroom"
+   ]
+  },
+  "shiitake": {
+   "name": "ಶಿಟಾಕೆ ಅಣಬೆ (ತಾಜಾ)",
+   "aka": [
+    "shiitake"
+   ]
+  },
+  "dried_shiitake": {
+   "name": "ಒಣ ಶಿಟಾಕೆ ಅಣಬೆ",
+   "aka": [
+    "dried shiitake"
+   ]
+  },
+  "oyster_mushroom": {
+   "name": "ಆಯ್ಸ್ಟರ್ ಅಣಬೆ",
+   "aka": [
+    "oyster mushroom"
+   ]
+  },
+  "wood_ear_mushroom": {
+   "name": "ವುಡ್ ಇಯರ್ ಅಣಬೆ (ಒಣ)",
+   "aka": [
+    "wood ear",
+    "black fungus"
+   ]
+  },
+  "celery": {
+   "name": "ಸೆಲರಿ",
+   "aka": [
+    "celery"
+   ]
+  },
+  "fennel_bulb": {
+   "name": "ಸೋಂಪಿನ ಗಡ್ಡೆ (ಫೆನೆಲ್ ಬಲ್ಬ್)",
+   "aka": [
+    "fennel bulb"
+   ]
+  },
+  "asparagus": {
+   "name": "ಆಸ್ಪರಾಗಸ್ (ಶತಾವರಿ)",
+   "aka": [
+    "asparagus"
+   ]
+  },
+  "spinach": {
+   "name": "ಪಾಲಕ್ ಸೊಪ್ಪು",
+   "aka": [
+    "palak",
+    "palak soppu",
+    "spinach"
+   ]
+  },
+  "fenugreek_leaves": {
+   "name": "ಮೆಂತ್ಯ ಸೊಪ್ಪು",
+   "aka": [
+    "menthya soppu",
+    "methi",
+    "fenugreek leaves"
+   ]
+  },
+  "mustard_greens": {
+   "name": "ಸಾಸಿವೆ ಸೊಪ್ಪು",
+   "aka": [
+    "sasive soppu",
+    "sarson",
+    "mustard greens"
+   ]
+  },
+  "bathua": {
+   "name": "ಚಕ್ಕೋತ ಸೊಪ್ಪು (ಬಥುವಾ)",
+   "aka": [
+    "chakkota soppu",
+    "bathua"
+   ]
+  },
+  "amaranth_leaves": {
+   "name": "ದಂಟಿನ ಸೊಪ್ಪು (ಹರಿವೆ ಸೊಪ್ಪು)",
+   "aka": [
+    "dantina soppu",
+    "harive soppu",
+    "amaranth"
+   ]
+  },
+  "colocasia_leaves": {
+   "name": "ಕೆಸುವಿನ ಎಲೆ",
+   "aka": [
+    "kesuvina ele",
+    "pathrode leaves",
+    "colocasia leaves"
+   ]
+  },
+  "sorrel_leaves": {
+   "name": "ಪುಂಡಿ ಸೊಪ್ಪು (ಗೋಂಗೂರ)",
+   "aka": [
+    "pundi soppu",
+    "gongura",
+    "sorrel"
+   ]
+  },
+  "moringa_leaves": {
+   "name": "ನುಗ್ಗೆ ಸೊಪ್ಪು",
+   "aka": [
+    "nugge soppu",
+    "moringa leaves",
+    "drumstick leaves"
+   ]
+  },
+  "water_spinach": {
+   "name": "ನೀರು ಪಾಲಕ್ (ಕಂಗ್‌ಕಾಂಗ್)",
+   "aka": [
+    "kangkong",
+    "water spinach"
+   ]
+  },
+  "jute_leaves": {
+   "name": "ಸೆಣಬಿನ ಸೊಪ್ಪು (ಮೊಲೊಖಿಯಾ)",
+   "aka": [
+    "jute leaves",
+    "molokhia"
+   ]
+  },
+  "ugu_leaves": {
+   "name": "ಉಗು ಎಲೆ (ಫ್ಲೂಟೆಡ್ ಕುಂಬಳದ ಎಲೆ)",
+   "aka": [
+    "ugu",
+    "fluted pumpkin leaves"
+   ]
+  },
+  "collard_greens": {
+   "name": "ಕೊಲಾರ್ಡ್ ಸೊಪ್ಪು (ಹಾಖ್)",
+   "aka": [
+    "collard greens",
+    "haak",
+    "sukuma wiki"
+   ]
+  },
+  "kale": {
+   "name": "ಕೇಲ್ ಸೊಪ್ಪು",
+   "aka": [
+    "kale"
+   ]
+  },
+  "lettuce": {
+   "name": "ಲೆಟ್ಯೂಸ್ (ಐಸ್‌ಬರ್ಗ್)",
+   "aka": [
+    "lettuce",
+    "iceberg"
+   ]
+  },
+  "romaine": {
+   "name": "ರೊಮೇನ್ ಲೆಟ್ಯೂಸ್",
+   "aka": [
+    "romaine",
+    "cos lettuce"
+   ]
+  },
+  "arugula": {
+   "name": "ರಾಕೆಟ್ ಸೊಪ್ಪು (ಅರುಗುಲಾ)",
+   "aka": [
+    "rocket",
+    "arugula"
+   ]
+  },
+  "betel_leaves": {
+   "name": "ವೀಳ್ಯದೆಲೆ",
+   "aka": [
+    "veelyadele",
+    "paan",
+    "betel leaves"
+   ]
+  },
+  "banana_leaf": {
+   "name": "ಬಾಳೆ ಎಲೆ",
+   "aka": [
+    "bale ele",
+    "banana leaf"
+   ]
+  },
+  "coriander_leaves": {
+   "name": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು",
+   "aka": [
+    "kottambari soppu",
+    "coriander leaves",
+    "cilantro",
+    "dhaniya"
+   ]
+  },
+  "mint_leaves": {
+   "name": "ಪುದೀನ ಸೊಪ್ಪು",
+   "aka": [
+    "pudina",
+    "mint leaves"
+   ]
+  },
+  "curry_leaves": {
+   "name": "ಕರಿಬೇವು",
+   "aka": [
+    "karibevu",
+    "curry leaves"
+   ]
+  },
+  "dill": {
+   "name": "ಸಬ್ಬಸಿಗೆ ಸೊಪ್ಪು",
+   "aka": [
+    "sabbasige soppu",
+    "dill",
+    "suva"
+   ]
+  },
+  "basil": {
+   "name": "ಬೇಸಿಲ್ (ಸಿಹಿ ತುಳಸಿ)",
+   "aka": [
+    "basil",
+    "sweet basil"
+   ]
+  },
+  "thai_basil": {
+   "name": "ಥಾಯ್ ಬೇಸಿಲ್ (ಥಾಯ್ ತುಳಸಿ)",
+   "aka": [
+    "thai basil",
+    "tulsi"
+   ]
+  },
+  "parsley": {
+   "name": "ಪಾರ್ಸ್ಲಿ ಸೊಪ್ಪು",
+   "aka": [
+    "parsley"
+   ]
+  },
+  "rosemary": {
+   "name": "ರೋಸ್ಮರಿ",
+   "aka": [
+    "rosemary"
+   ]
+  },
+  "thyme": {
+   "name": "ಥೈಮ್",
+   "aka": [
+    "thyme"
+   ]
+  },
+  "tarragon": {
+   "name": "ಟ್ಯಾರಗನ್",
+   "aka": [
+    "tarragon"
+   ]
+  },
+  "lemongrass": {
+   "name": "ಮಜ್ಜಿಗೆ ಹುಲ್ಲು (ಲೆಮನ್‌ಗ್ರಾಸ್)",
+   "aka": [
+    "majjige hullu",
+    "lemongrass"
+   ]
+  },
+  "kaffir_lime_leaves": {
+   "name": "ಕಾಫಿರ್ ಲೈಮ್ ಎಲೆ",
+   "aka": [
+    "kaffir lime leaves",
+    "makrut lime leaves"
+   ]
+  },
+  "pandan_leaves": {
+   "name": "ಪಾಂಡನ್ ಎಲೆ (ರಂಪೆ)",
+   "aka": [
+    "pandan",
+    "rampe",
+    "screwpine leaves"
+   ]
+  },
+  "lemon": {
+   "name": "ನಿಂಬೆಹಣ್ಣು",
+   "aka": [
+    "nimbe hannu",
+    "lemon"
+   ]
+  },
+  "lemon_juice": {
+   "name": "ನಿಂಬೆರಸ",
+   "aka": [
+    "nimbe rasa",
+    "lemon juice"
+   ]
+  },
+  "lime": {
+   "name": "ಲೈಮ್ (ಹಸಿರು ನಿಂಬೆ)",
+   "aka": [
+    "lime"
+   ]
+  },
+  "lime_juice": {
+   "name": "ಲೈಮ್ ರಸ",
+   "aka": [
+    "lime juice"
+   ]
+  },
+  "orange": {
+   "name": "ಕಿತ್ತಳೆಹಣ್ಣು",
+   "aka": [
+    "kittale",
+    "orange"
+   ]
+  },
+  "raw_mango": {
+   "name": "ಮಾವಿನಕಾಯಿ",
+   "aka": [
+    "mavinakai",
+    "raw mango"
+   ]
+  },
+  "mango": {
+   "name": "ಮಾವಿನಹಣ್ಣು",
+   "aka": [
+    "mavina hannu",
+    "mango"
+   ]
+  },
+  "banana": {
+   "name": "ಬಾಳೆಹಣ್ಣು",
+   "aka": [
+    "bale hannu",
+    "banana"
+   ]
+  },
+  "apple": {
+   "name": "ಸೇಬು",
+   "aka": [
+    "sebu",
+    "apple"
+   ]
+  },
+  "pear": {
+   "name": "ಪೇರ್ ಹಣ್ಣು (ನಾಸ್ಪತಿ)",
+   "aka": [
+    "pear",
+    "nashpati"
+   ]
+  },
+  "pineapple": {
+   "name": "ಅನಾನಸ್",
+   "aka": [
+    "ananas",
+    "pineapple"
+   ]
+  },
+  "papaya": {
+   "name": "ಪರಂಗಿಹಣ್ಣು",
+   "aka": [
+    "parangi hannu",
+    "papaya"
+   ]
+  },
+  "raw_papaya": {
+   "name": "ಪರಂಗಿಕಾಯಿ",
+   "aka": [
+    "parangi kai",
+    "raw papaya",
+    "green papaya"
+   ]
+  },
+  "pomegranate": {
+   "name": "ದಾಳಿಂಬೆ",
+   "aka": [
+    "dalimbe",
+    "pomegranate"
+   ]
+  },
+  "grapes": {
+   "name": "ದ್ರಾಕ್ಷಿ",
+   "aka": [
+    "drakshi",
+    "grapes"
+   ]
+  },
+  "watermelon": {
+   "name": "ಕಲ್ಲಂಗಡಿ ಹಣ್ಣು",
+   "aka": [
+    "kallangadi",
+    "watermelon"
+   ]
+  },
+  "muskmelon": {
+   "name": "ಕರ್ಬೂಜ ಹಣ್ಣು",
+   "aka": [
+    "karbuja",
+    "muskmelon"
+   ]
+  },
+  "strawberry": {
+   "name": "ಸ್ಟ್ರಾಬೆರಿ",
+   "aka": [
+    "strawberry"
+   ]
+  },
+  "blueberries": {
+   "name": "ಬ್ಲೂಬೆರಿ",
+   "aka": [
+    "blueberries"
+   ]
+  },
+  "cherries": {
+   "name": "ಚೆರ್ರಿ ಹಣ್ಣು",
+   "aka": [
+    "cherries"
+   ]
+  },
+  "peach": {
+   "name": "ಪೀಚ್ ಹಣ್ಣು",
+   "aka": [
+    "peach"
+   ]
+  },
+  "plum": {
+   "name": "ಪ್ಲಮ್ ಹಣ್ಣು (ಆಲೂ ಬುಖಾರಾ)",
+   "aka": [
+    "plum",
+    "aloo bukhara"
+   ]
+  },
+  "guava": {
+   "name": "ಸೀಬೆಹಣ್ಣು (ಪೇರಲ)",
+   "aka": [
+    "seebe",
+    "perala",
+    "guava"
+   ]
+  },
+  "kiwi": {
+   "name": "ಕಿವಿ ಹಣ್ಣು",
+   "aka": [
+    "kiwi"
+   ]
+  },
+  "passion_fruit": {
+   "name": "ಪ್ಯಾಶನ್ ಫ್ರೂಟ್",
+   "aka": [
+    "passion fruit"
+   ]
+  },
+  "ripe_jackfruit": {
+   "name": "ಹಲಸಿನಹಣ್ಣು",
+   "aka": [
+    "halasina hannu",
+    "jackfruit"
+   ]
+  },
+  "amla": {
+   "name": "ನೆಲ್ಲಿಕಾಯಿ",
+   "aka": [
+    "nellikai",
+    "amla",
+    "gooseberry"
+   ]
+  },
+  "avocado": {
+   "name": "ಬೆಣ್ಣೆಹಣ್ಣು (ಅವಕಾಡೊ)",
+   "aka": [
+    "benne hannu",
+    "avocado",
+    "butter fruit"
+   ]
+  },
+  "breadfruit": {
+   "name": "ದೀವಿ ಹಲಸು",
+   "aka": [
+    "deevi halasu",
+    "breadfruit"
+   ]
+  },
+  "coconut": {
+   "name": "ತೆಂಗಿನಕಾಯಿ ತುರಿ (ಹಸಿ ಕಾಯಿತುರಿ)",
+   "aka": [
+    "kayi turi",
+    "tengina kayi",
+    "coconut"
+   ]
+  },
+  "salt": {
+   "name": "ಉಪ್ಪು",
+   "aka": [
+    "uppu",
+    "salt"
+   ]
+  },
+  "rock_salt": {
+   "name": "ಸೈಂಧವ ಲವಣ (ಸೇಂಧಾ ನಮಕ್)",
+   "aka": [
+    "saindhava lavana",
+    "sendha namak",
+    "rock salt"
+   ]
+  },
+  "black_salt": {
+   "name": "ಕಪ್ಪು ಉಪ್ಪು (ಕಾಲಾ ನಮಕ್)",
+   "aka": [
+    "kappu uppu",
+    "kala namak",
+    "black salt"
+   ]
+  },
+  "turmeric_powder": {
+   "name": "ಅರಿಶಿನ ಪುಡಿ",
+   "aka": [
+    "arishina",
+    "turmeric",
+    "haldi"
+   ]
+  },
+  "red_chili_powder": {
+   "name": "ಅಚ್ಚ ಖಾರದ ಪುಡಿ (ಮೆಣಸಿನ ಪುಡಿ)",
+   "aka": [
+    "khara pudi",
+    "menasina pudi",
+    "chilli powder"
+   ]
+  },
+  "kashmiri_chili_powder": {
+   "name": "ಕಾಶ್ಮೀರಿ ಮೆಣಸಿನ ಪುಡಿ",
+   "aka": [
+    "kashmiri chilli powder",
+    "byadgi menasina pudi"
+   ]
+  },
+  "paprika": {
+   "name": "ಪಾಪ್ರಿಕಾ (ಸಿಹಿ)",
+   "aka": [
+    "paprika"
+   ]
+  },
+  "smoked_paprika": {
+   "name": "ಹೊಗೆಯಾಡಿಸಿದ ಪಾಪ್ರಿಕಾ",
+   "aka": [
+    "smoked paprika"
+   ]
+  },
+  "chili_flakes": {
+   "name": "ಚಿಲ್ಲಿ ಫ್ಲೇಕ್ಸ್ (ಜಜ್ಜಿದ ಒಣಮೆಣಸು)",
+   "aka": [
+    "chilli flakes"
+   ]
+  },
+  "gochugaru": {
+   "name": "ಗೋಚುಗಾರು (ಕೊರಿಯನ್ ಮೆಣಸಿನ ಚೂರು)",
+   "aka": [
+    "gochugaru"
+   ]
+  },
+  "aleppo_pepper": {
+   "name": "ಅಲೆಪ್ಪೊ ಮೆಣಸು",
+   "aka": [
+    "aleppo pepper",
+    "pul biber"
+   ]
+  },
+  "chili_powder_blend": {
+   "name": "ಚಿಲ್ಲಿ ಪೌಡರ್ (ಅಮೆರಿಕನ್ ಮಿಶ್ರಣ)",
+   "aka": [
+    "chili powder blend"
+   ]
+  },
+  "dried_red_chili": {
+   "name": "ಒಣಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "ona menasinakai",
+    "byadgi",
+    "guntur",
+    "dried red chilli"
+   ]
+  },
+  "kashmiri_dried_chili": {
+   "name": "ಕಾಶ್ಮೀರಿ ಒಣಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "kashmiri chilli"
+   ]
+  },
+  "ancho_chili": {
+   "name": "ಆಂಚೊ ಮೆಣಸಿನಕಾಯಿ (ಒಣ)",
+   "aka": [
+    "ancho"
+   ]
+  },
+  "guajillo_chili": {
+   "name": "ಗ್ವಾಹಿಯೊ ಮೆಣಸಿನಕಾಯಿ (ಒಣ)",
+   "aka": [
+    "guajillo"
+   ]
+  },
+  "sichuan_peppercorns": {
+   "name": "ಸಿಚುವಾನ್ ಮೆಣಸು",
+   "aka": [
+    "sichuan pepper",
+    "timur"
+   ]
+  },
+  "tirphal": {
+   "name": "ತಿರ್ಫಳ (ತೆಪ್ಪಲ್)",
+   "aka": [
+    "tirphal",
+    "teppal"
+   ]
+  },
+  "cumin_seeds": {
+   "name": "ಜೀರಿಗೆ",
+   "aka": [
+    "jeerige",
+    "jeera",
+    "cumin"
+   ]
+  },
+  "cumin_powder": {
+   "name": "ಜೀರಿಗೆ ಪುಡಿ",
+   "aka": [
+    "jeerige pudi",
+    "cumin powder"
+   ]
+  },
+  "roasted_cumin_powder": {
+   "name": "ಹುರಿದ ಜೀರಿಗೆ ಪುಡಿ",
+   "aka": [
+    "hurida jeerige pudi",
+    "roasted cumin powder"
+   ]
+  },
+  "coriander_seeds": {
+   "name": "ಧನಿಯಾ (ಕೊತ್ತಂಬರಿ ಬೀಜ)",
+   "aka": [
+    "dhaniya",
+    "kottambari beeja",
+    "coriander seeds"
+   ]
+  },
+  "coriander_powder": {
+   "name": "ಧನಿಯಾ ಪುಡಿ",
+   "aka": [
+    "dhaniya pudi",
+    "coriander powder"
+   ]
+  },
+  "fennel_seeds": {
+   "name": "ಸೋಂಪು",
+   "aka": [
+    "sompu",
+    "saunf",
+    "fennel seeds"
+   ]
+  },
+  "fennel_powder": {
+   "name": "ಸೋಂಪಿನ ಪುಡಿ",
+   "aka": [
+    "sompu pudi",
+    "fennel powder"
+   ]
+  },
+  "fenugreek_seeds": {
+   "name": "ಮೆಂತ್ಯ",
+   "aka": [
+    "menthya",
+    "methi seeds",
+    "fenugreek seeds"
+   ]
+  },
+  "kasuri_methi": {
+   "name": "ಕಸೂರಿ ಮೇಥಿ (ಒಣ ಮೆಂತ್ಯ ಸೊಪ್ಪು)",
+   "aka": [
+    "kasuri methi"
+   ]
+  },
+  "mustard_seeds": {
+   "name": "ಸಾಸಿವೆ",
+   "aka": [
+    "sasive",
+    "rai",
+    "mustard seeds"
+   ]
+  },
+  "yellow_mustard_seeds": {
+   "name": "ಹಳದಿ ಸಾಸಿವೆ",
+   "aka": [
+    "haladi sasive",
+    "yellow mustard"
+   ]
+  },
+  "mustard_powder": {
+   "name": "ಸಾಸಿವೆ ಪುಡಿ",
+   "aka": [
+    "sasive pudi",
+    "mustard powder"
+   ]
+  },
+  "nigella_seeds": {
+   "name": "ಕರಿಜೀರಿಗೆ (ಕಲೋಂಜಿ)",
+   "aka": [
+    "kari jeerige",
+    "kalonji",
+    "nigella"
+   ]
+  },
+  "ajwain": {
+   "name": "ಓಮ (ಅಜವಾನ)",
+   "aka": [
+    "oma",
+    "ajwain",
+    "carom seeds"
+   ]
+  },
+  "shahi_jeera": {
+   "name": "ಶಾಹಿ ಜೀರಿಗೆ (ಕಪ್ಪು ಜೀರಿಗೆ)",
+   "aka": [
+    "shahi jeera",
+    "black cumin"
+   ]
+  },
+  "caraway_seeds": {
+   "name": "ಕ್ಯಾರವೇ ಬೀಜ (ಶಾಜೀರಿಗೆ)",
+   "aka": [
+    "caraway"
+   ]
+  },
+  "annatto_seeds": {
+   "name": "ಅನ್ನಾಟೊ ಬೀಜ (ಸಿಂಧೂರ ಬೀಜ)",
+   "aka": [
+    "annatto",
+    "achiote"
+   ]
+  },
+  "juniper_berries": {
+   "name": "ಜುನಿಪರ್ ಬೆರಿ",
+   "aka": [
+    "juniper"
+   ]
+  },
+  "black_peppercorns": {
+   "name": "ಕಾಳುಮೆಣಸು",
+   "aka": [
+    "kalu menasu",
+    "menasu",
+    "black pepper"
+   ]
+  },
+  "black_pepper": {
+   "name": "ಕಾಳುಮೆಣಸಿನ ಪುಡಿ",
+   "aka": [
+    "menasina pudi",
+    "pepper powder",
+    "black pepper"
+   ]
+  },
+  "white_pepper": {
+   "name": "ಬಿಳಿ ಮೆಣಸಿನ ಪುಡಿ",
+   "aka": [
+    "bili menasu",
+    "white pepper"
+   ]
+  },
+  "green_cardamom": {
+   "name": "ಏಲಕ್ಕಿ",
+   "aka": [
+    "elakki",
+    "yalakki",
+    "cardamom",
+    "elaichi"
+   ]
+  },
+  "cardamom_powder": {
+   "name": "ಏಲಕ್ಕಿ ಪುಡಿ",
+   "aka": [
+    "elakki pudi",
+    "cardamom powder"
+   ]
+  },
+  "black_cardamom": {
+   "name": "ದೊಡ್ಡ ಏಲಕ್ಕಿ (ಕಪ್ಪು ಏಲಕ್ಕಿ)",
+   "aka": [
+    "dodda elakki",
+    "black cardamom",
+    "badi elaichi"
+   ]
+  },
+  "cloves": {
+   "name": "ಲವಂಗ",
+   "aka": [
+    "lavanga",
+    "cloves"
+   ]
+  },
+  "cinnamon_stick": {
+   "name": "ಚಕ್ಕೆ (ದಾಲ್ಚಿನ್ನಿ)",
+   "aka": [
+    "chakke",
+    "dalchini",
+    "cinnamon"
+   ]
+  },
+  "cinnamon_powder": {
+   "name": "ಚಕ್ಕೆ ಪುಡಿ (ದಾಲ್ಚಿನ್ನಿ ಪುಡಿ)",
+   "aka": [
+    "chakke pudi",
+    "cinnamon powder"
+   ]
+  },
+  "bay_leaf": {
+   "name": "ಪಲಾವ್ ಎಲೆ (ಪತ್ರೆ)",
+   "aka": [
+    "palav ele",
+    "patre",
+    "bay leaf",
+    "tej patta"
+   ]
+  },
+  "star_anise": {
+   "name": "ಚಕ್ರಮೊಗ್ಗು",
+   "aka": [
+    "chakramoggu",
+    "star anise"
+   ]
+  },
+  "mace": {
+   "name": "ಜಾಪತ್ರೆ",
+   "aka": [
+    "japatre",
+    "mace",
+    "javitri"
+   ]
+  },
+  "nutmeg": {
+   "name": "ಜಾಯಿಕಾಯಿ",
+   "aka": [
+    "jayikai",
+    "nutmeg"
+   ]
+  },
+  "allspice": {
+   "name": "ಆಲ್‌ಸ್ಪೈಸ್ (ಕಬಾಬ್ ಚೀನಿ)",
+   "aka": [
+    "allspice",
+    "pimento"
+   ]
+  },
+  "dried_rose_petals": {
+   "name": "ಒಣ ಗುಲಾಬಿ ದಳ",
+   "aka": [
+    "gulabi dala",
+    "rose petals"
+   ]
+  },
+  "stone_flower": {
+   "name": "ಕಲ್ಲು ಹೂವು (ಕಲ್ಪಾಸಿ)",
+   "aka": [
+    "kallu hoovu",
+    "kalpasi",
+    "dagad phool",
+    "stone flower"
+   ]
+  },
+  "dried_lime": {
+   "name": "ಒಣ ಲೈಮ್ (ಲೂಮಿ)",
+   "aka": [
+    "loomi",
+    "dried lime",
+    "black lime"
+   ]
+  },
+  "kokum": {
+   "name": "ಪುನರ್ಪುಳಿ (ಕೋಕಂ)",
+   "aka": [
+    "punarpuli",
+    "murugalu",
+    "kokum"
+   ]
+  },
+  "kudampuli": {
+   "name": "ಉಪ್ಪಾಗೆ ಹುಳಿ (ಕುಡಂಪುಳಿ)",
+   "aka": [
+    "uppage",
+    "kudampuli",
+    "malabar tamarind"
+   ]
+  },
+  "amchur": {
+   "name": "ಆಮ್‌ಚೂರ್ (ಒಣ ಮಾವಿನಕಾಯಿ ಪುಡಿ)",
+   "aka": [
+    "amchur",
+    "mango powder"
+   ]
+  },
+  "anardana": {
+   "name": "ಅನಾರ್‌ದಾನಾ (ಒಣ ದಾಳಿಂಬೆ ಬೀಜ)",
+   "aka": [
+    "anardana",
+    "dried pomegranate seeds"
+   ]
+  },
+  "sumac": {
+   "name": "ಸುಮಾಕ್",
+   "aka": [
+    "sumac"
+   ]
+  },
+  "dry_ginger_powder": {
+   "name": "ಒಣಶುಂಠಿ ಪುಡಿ",
+   "aka": [
+    "ona shunti",
+    "shunti pudi",
+    "dry ginger powder",
+    "sonth"
+   ]
+  },
+  "asafoetida": {
+   "name": "ಇಂಗು",
+   "aka": [
+    "ingu",
+    "hing",
+    "asafoetida"
+   ]
+  },
+  "garlic_powder": {
+   "name": "ಬೆಳ್ಳುಳ್ಳಿ ಪುಡಿ",
+   "aka": [
+    "bellulli pudi",
+    "garlic powder"
+   ]
+  },
+  "onion_powder": {
+   "name": "ಈರುಳ್ಳಿ ಪುಡಿ",
+   "aka": [
+    "eerulli pudi",
+    "onion powder"
+   ]
+  },
+  "dried_oregano": {
+   "name": "ಒಣ ಓರೆಗಾನೊ",
+   "aka": [
+    "oregano"
+   ]
+  },
+  "dried_thyme": {
+   "name": "ಒಣ ಥೈಮ್",
+   "aka": [
+    "dried thyme"
+   ]
+  },
+  "dried_rosemary": {
+   "name": "ಒಣ ರೋಸ್ಮರಿ",
+   "aka": [
+    "dried rosemary"
+   ]
+  },
+  "dried_basil": {
+   "name": "ಒಣ ಬೇಸಿಲ್",
+   "aka": [
+    "dried basil"
+   ]
+  },
+  "dried_mint": {
+   "name": "ಒಣ ಪುದೀನ",
+   "aka": [
+    "ona pudina",
+    "dried mint"
+   ]
+  },
+  "dried_sage": {
+   "name": "ಒಣ ಸೇಜ್",
+   "aka": [
+    "dried sage"
+   ]
+  },
+  "dried_marjoram": {
+   "name": "ಒಣ ಮರ್ಜೋರಮ್",
+   "aka": [
+    "marjoram"
+   ]
+  },
+  "dried_dill": {
+   "name": "ಒಣ ಸಬ್ಬಸಿಗೆ ಸೊಪ್ಪು",
+   "aka": [
+    "ona sabbasige",
+    "dried dill"
+   ]
+  },
+  "herbes_de_provence": {
+   "name": "ಹರ್ಬ್ಸ್ ದ ಪ್ರೊವಾನ್ಸ್ (ಫ್ರೆಂಚ್ ಸೊಪ್ಪಿನ ಮಿಶ್ರಣ)",
+   "aka": [
+    "herbes de provence"
+   ]
+  },
+  "italian_seasoning": {
+   "name": "ಇಟಾಲಿಯನ್ ಸೀಸನಿಂಗ್ (ಒಣ ಸೊಪ್ಪಿನ ಮಿಶ್ರಣ)",
+   "aka": [
+    "italian seasoning",
+    "mixed herbs",
+    "oregano mix"
+   ]
+  },
+  "garam_masala": {
+   "name": "ಗರಂ ಮಸಾಲೆ",
+   "aka": [
+    "garam masala"
+   ]
+  },
+  "chaat_masala": {
+   "name": "ಚಾಟ್ ಮಸಾಲೆ",
+   "aka": [
+    "chaat masala"
+   ]
+  },
+  "sambar_powder": {
+   "name": "ಸಾಂಬಾರ್ ಪುಡಿ (ಹುಳಿ ಪುಡಿ)",
+   "aka": [
+    "sambar pudi",
+    "huli pudi",
+    "sambar powder"
+   ]
+  },
+  "rasam_powder": {
+   "name": "ಸಾರಿನ ಪುಡಿ (ರಸಂ ಪುಡಿ)",
+   "aka": [
+    "saarina pudi",
+    "rasam powder"
+   ]
+  },
+  "goda_masala": {
+   "name": "ಗೋಡಾ ಮಸಾಲೆ",
+   "aka": [
+    "goda masala",
+    "kala masala"
+   ]
+  },
+  "pav_bhaji_masala": {
+   "name": "ಪಾವ್ ಭಾಜಿ ಮಸಾಲೆ",
+   "aka": [
+    "pav bhaji masala"
+   ]
+  },
+  "chole_masala": {
+   "name": "ಛೋಲೆ ಮಸಾಲೆ",
+   "aka": [
+    "chole masala",
+    "chana masala"
+   ]
+  },
+  "biryani_masala": {
+   "name": "ಬಿರಿಯಾನಿ ಮಸಾಲೆ",
+   "aka": [
+    "biryani masala"
+   ]
+  },
+  "tandoori_masala": {
+   "name": "ತಂದೂರಿ ಮಸಾಲೆ",
+   "aka": [
+    "tandoori masala"
+   ]
+  },
+  "meat_masala": {
+   "name": "ಮಾಂಸದ ಮಸಾಲೆ (ಮಟನ್ ಮಸಾಲೆ)",
+   "aka": [
+    "meat masala",
+    "chicken masala",
+    "mutton masala"
+   ]
+  },
+  "panch_phoron": {
+   "name": "ಪಂಚ್ ಫೋರನ್ (ಬಂಗಾಳಿ ಐದು ಮಸಾಲೆ)",
+   "aka": [
+    "panch phoron"
+   ]
+  },
+  "curry_powder": {
+   "name": "ಕರಿ ಪುಡಿ",
+   "aka": [
+    "curry powder"
+   ]
+  },
+  "five_spice_powder": {
+   "name": "ಚೈನೀಸ್ ಫೈವ್ ಸ್ಪೈಸ್ ಪುಡಿ",
+   "aka": [
+    "five spice"
+   ]
+  },
+  "ras_el_hanout": {
+   "name": "ರಾಸ್ ಎಲ್ ಹನೌತ್",
+   "aka": [
+    "ras el hanout"
+   ]
+  },
+  "zaatar": {
+   "name": "ಜಾತರ್",
+   "aka": [
+    "zaatar"
+   ]
+  },
+  "baharat": {
+   "name": "ಬಹಾರಾತ್ (ಏಳು ಮಸಾಲೆ)",
+   "aka": [
+    "baharat",
+    "seven spice"
+   ]
+  },
+  "berbere": {
+   "name": "ಬರ್ಬೆರೆ ಮಸಾಲೆ",
+   "aka": [
+    "berbere"
+   ]
+  },
+  "mitmita": {
+   "name": "ಮಿಟ್ಮಿಟಾ ಮಸಾಲೆ",
+   "aka": [
+    "mitmita"
+   ]
+  },
+  "hawaij": {
+   "name": "ಹವಾಯಿಜ್ ಮಸಾಲೆ",
+   "aka": [
+    "hawaij"
+   ]
+  },
+  "advieh": {
+   "name": "ಅದ್ವಿಯೆ (ಪರ್ಷಿಯನ್ ಮಸಾಲೆ ಮಿಶ್ರಣ)",
+   "aka": [
+    "advieh"
+   ]
+  },
+  "khmeli_suneli": {
+   "name": "ಖ್ಮೇಲಿ ಸುನೇಲಿ",
+   "aka": [
+    "khmeli suneli"
+   ]
+  },
+  "shichimi_togarashi": {
+   "name": "ಶಿಚಿಮಿ ತೊಗರಾಶಿ",
+   "aka": [
+    "shichimi togarashi"
+   ]
+  },
+  "cajun_seasoning": {
+   "name": "ಕೇಜನ್ ಸೀಸನಿಂಗ್",
+   "aka": [
+    "cajun seasoning"
+   ]
+  },
+  "suya_spice": {
+   "name": "ಸುಯಾ ಮಸಾಲೆ (ಯಾಜಿ)",
+   "aka": [
+    "suya spice",
+    "yaji"
+   ]
   }
  },
  "countries": {
@@ -1344,7 +5083,7 @@
    "description": "ಮನತಣಿಸುವ ಆಹಾರ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ಪರಂಪರೆಗಳ ಸಂಗಮ. ಬರ್ಗರ್, ಮ್ಯಾಕ್ ಅಂಡ್ ಚೀಸ್, ಪ್ಯಾನ್‌ಕೇಕ್, ಚಿಲ್ಲಿ ಮತ್ತು ಆಪಲ್ ಪೈ ಪ್ರಸಿದ್ಧ."
   },
   "southern-us": {
-   "name": "ದಕ್ಷಿಣ ಅಮೆರಿಕ (ಯುಎಸ್)",
+   "name": "ಅಮೆರಿಕದ ದಕ್ಷಿಣ ರಾಜ್ಯಗಳು",
    "description": "ನಿಧಾನವಾಗಿ ಕುದಿಸಿದ ಸೊಪ್ಪು, ಮೆಕ್ಕೆಜೋಳದ ಹಿಟ್ಟು, ಮಜ್ಜಿಗೆ ಮತ್ತು ಹೊಗೆಯ ಬಾರ್ಬೆಕ್ಯೂಗಳ ಆತ್ಮೀಯ ಅಡುಗೆ. ಫ್ರೈಡ್ ಚಿಕನ್, ಗ್ರೇವಿ ಜೊತೆ ಬಿಸ್ಕತ್, ಕಾರ್ನ್‌ಬ್ರೆಡ್ ಮತ್ತು ಪೀಚ್ ಕಾಬ್ಲರ್ ಇದರ ಗುರುತು."
   },
   "cajun-creole": {
