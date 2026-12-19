@@ -1,0 +1,2399 @@
+{
+ "ingredients": {
+  "milk": {
+   "name": "ਦੁੱਧ (ਫੁੱਲ ਕਰੀਮ)",
+   "aka": [
+    "doodh",
+    "dudh",
+    "milk"
+   ]
+  },
+  "condensed_milk": {
+   "name": "ਕੰਡੈਂਸਡ ਮਿਲਕ",
+   "aka": [
+    "condensed milk",
+    "ਮਿਲਕਮੇਡ"
+   ]
+  },
+  "evaporated_milk": {
+   "name": "ਇਵੈਪੋਰੇਟਿਡ ਮਿਲਕ",
+   "aka": [
+    "evaporated milk"
+   ]
+  },
+  "milk_powder": {
+   "name": "ਮਿਲਕ ਪਾਊਡਰ (ਸੁੱਕਾ ਦੁੱਧ)",
+   "aka": [
+    "milk powder",
+    "doodh powder"
+   ]
+  },
+  "curd": {
+   "name": "ਦਹੀਂ",
+   "aka": [
+    "dahi",
+    "dahee",
+    "curd",
+    "yogurt"
+   ]
+  },
+  "greek_yogurt": {
+   "name": "ਟੰਗਿਆ ਦਹੀਂ (ਗ੍ਰੀਕ ਯੋਗਰਟ)",
+   "aka": [
+    "hung curd",
+    "Greek yogurt",
+    "ਚੱਕਾ"
+   ]
+  },
+  "labneh": {
+   "name": "ਲਬਨੇਹ",
+   "aka": [
+    "labneh"
+   ]
+  },
+  "buttermilk": {
+   "name": "ਲੱਸੀ (ਛਾਹ)",
+   "aka": [
+    "chaas",
+    "chhachh",
+    "lassi",
+    "buttermilk",
+    "ਛਾਛ"
+   ]
+  },
+  "kefir": {
+   "name": "ਕੇਫ਼ਿਰ",
+   "aka": [
+    "kefir"
+   ]
+  },
+  "paneer": {
+   "name": "ਪਨੀਰ",
+   "aka": [
+    "paneer",
+    "panir"
+   ]
+  },
+  "chhena": {
+   "name": "ਛੈਨਾ (ਤਾਜ਼ਾ ਫਟਿਆ ਪਨੀਰ)",
+   "aka": [
+    "chhena",
+    "chenna"
+   ]
+  },
+  "khoya": {
+   "name": "ਖੋਆ (ਮਾਵਾ)",
+   "aka": [
+    "khoya",
+    "khoa",
+    "mawa"
+   ]
+  },
+  "ghee": {
+   "name": "ਘਿਓ",
+   "aka": [
+    "ghee",
+    "desi ghee",
+    "ਦੇਸੀ ਘਿਓ",
+    "ਘੀ"
+   ]
+  },
+  "butter": {
+   "name": "ਮੱਖਣ (ਨਮਕੀਨ)",
+   "aka": [
+    "makkhan",
+    "makhan",
+    "butter"
+   ]
+  },
+  "unsalted_butter": {
+   "name": "ਚਿੱਟਾ ਮੱਖਣ (ਬਿਨਾਂ ਨਮਕ)",
+   "aka": [
+    "white butter",
+    "safed makkhan",
+    "unsalted butter",
+    "ਦੇਸੀ ਮੱਖਣ"
+   ]
+  },
+  "fresh_cream": {
+   "name": "ਫ਼ਰੈੱਸ਼ ਕਰੀਮ (ਮਲਾਈ)",
+   "aka": [
+    "malai",
+    "fresh cream",
+    "ਮਲਾਈ"
+   ]
+  },
+  "heavy_cream": {
+   "name": "ਹੈਵੀ ਕਰੀਮ (ਵਿੱਪਿੰਗ ਕਰੀਮ)",
+   "aka": [
+    "whipping cream",
+    "heavy cream"
+   ]
+  },
+  "sour_cream": {
+   "name": "ਸਾਵਰ ਕਰੀਮ",
+   "aka": [
+    "sour cream"
+   ]
+  },
+  "cream_cheese": {
+   "name": "ਕਰੀਮ ਚੀਜ਼",
+   "aka": [
+    "cream cheese"
+   ]
+  },
+  "cheddar": {
+   "name": "ਚੈਡਰ ਚੀਜ਼",
+   "aka": [
+    "cheddar",
+    "cheese"
+   ]
+  },
+  "processed_cheese": {
+   "name": "ਪ੍ਰੋਸੈੱਸਡ ਚੀਜ਼ (ਚੀਜ਼ ਸਲਾਈਸ)",
+   "aka": [
+    "cheese slices",
+    "processed cheese"
+   ]
+  },
+  "mozzarella": {
+   "name": "ਮੋਜ਼ਰੇਲਾ ਚੀਜ਼",
+   "aka": [
+    "mozzarella",
+    "pizza cheese"
+   ]
+  },
+  "parmesan": {
+   "name": "ਪਾਰਮੇਜ਼ਾਨ ਚੀਜ਼",
+   "aka": [
+    "parmesan"
+   ]
+  },
+  "pecorino": {
+   "name": "ਪੇਕੋਰੀਨੋ ਚੀਜ਼",
+   "aka": [
+    "pecorino"
+   ]
+  },
+  "feta": {
+   "name": "ਫ਼ੇਟਾ ਚੀਜ਼",
+   "aka": [
+    "feta"
+   ]
+  },
+  "halloumi": {
+   "name": "ਹਲੂਮੀ ਚੀਜ਼",
+   "aka": [
+    "halloumi"
+   ]
+  },
+  "queso_fresco": {
+   "name": "ਕੇਸੋ ਫ਼ਰੈਸਕੋ (ਤਾਜ਼ਾ ਚਿੱਟਾ ਚੀਜ਼)",
+   "aka": [
+    "queso fresco"
+   ]
+  },
+  "gruyere": {
+   "name": "ਗਰੂਏਰ ਚੀਜ਼",
+   "aka": [
+    "gruyere"
+   ]
+  },
+  "emmental": {
+   "name": "ਐਮੈਂਟਲ ਚੀਜ਼ (ਸਵਿੱਸ ਚੀਜ਼)",
+   "aka": [
+    "emmental",
+    "Swiss cheese"
+   ]
+  },
+  "gouda": {
+   "name": "ਗੌਡਾ ਚੀਜ਼",
+   "aka": [
+    "gouda"
+   ]
+  },
+  "manchego": {
+   "name": "ਮਾਨਚੇਗੋ ਚੀਜ਼",
+   "aka": [
+    "manchego"
+   ]
+  },
+  "ricotta": {
+   "name": "ਰਿਕੋਟਾ ਚੀਜ਼",
+   "aka": [
+    "ricotta"
+   ]
+  },
+  "mascarpone": {
+   "name": "ਮਸਕਾਰਪੋਨੇ ਚੀਜ਼",
+   "aka": [
+    "mascarpone"
+   ]
+  },
+  "cottage_cheese": {
+   "name": "ਕੌਟੇਜ ਚੀਜ਼",
+   "aka": [
+    "cottage cheese"
+   ]
+  },
+  "goat_cheese": {
+   "name": "ਬੱਕਰੀ ਦੇ ਦੁੱਧ ਦਾ ਚੀਜ਼",
+   "aka": [
+    "goat cheese"
+   ]
+  },
+  "cheese_curds": {
+   "name": "ਚੀਜ਼ ਕਰਡਜ਼",
+   "aka": [
+    "cheese curds"
+   ]
+  },
+  "dulce_de_leche": {
+   "name": "ਦੁਲਸੇ ਦੇ ਲੇਚੇ",
+   "aka": [
+    "dulce de leche"
+   ]
+  },
+  "vanilla_ice_cream": {
+   "name": "ਵਨੀਲਾ ਆਈਸਕ੍ਰੀਮ",
+   "aka": [
+    "ice cream"
+   ]
+  },
+  "egg": {
+   "name": "ਆਂਡਾ",
+   "aka": [
+    "anda",
+    "ande",
+    "egg"
+   ]
+  },
+  "egg_white": {
+   "name": "ਆਂਡੇ ਦੀ ਸਫ਼ੈਦੀ",
+   "aka": [
+    "egg white",
+    "anda safedi"
+   ]
+  },
+  "egg_yolk": {
+   "name": "ਆਂਡੇ ਦੀ ਜ਼ਰਦੀ",
+   "aka": [
+    "egg yolk",
+    "anda zardi"
+   ]
+  },
+  "graham_crackers": {
+   "name": "ਗ੍ਰਾਹਮ ਕਰੈਕਰਜ਼",
+   "aka": [
+    "graham crackers",
+    "ਡਾਈਜੈਸਟਿਵ ਬਿਸਕੁਟ"
+   ]
+  },
+  "soda_crackers": {
+   "name": "ਸੋਡਾ ਕਰੈਕਰਜ਼",
+   "aka": [
+    "saltines",
+    "soda crackers"
+   ]
+  },
+  "beef_heart": {
+   "name": "ਬੀਫ਼ ਹਾਰਟ (ਗਾਂ ਦਾ ਦਿਲ)",
+   "aka": [
+    "beef heart"
+   ]
+  },
+  "aji_panca_paste": {
+   "name": "ਆਹੀ ਪਾਂਕਾ ਪੇਸਟ (ਪੇਰੂ ਦੀ ਲਾਲ ਮਿਰਚ)",
+   "aka": [
+    "aji panca"
+   ]
+  },
+  "purple_corn": {
+   "name": "ਸੁੱਕੀ ਜਾਮਣੀ ਮੱਕੀ",
+   "aka": [
+    "purple corn",
+    "maíz morado"
+   ]
+  },
+  "pasilla_chili": {
+   "name": "ਪਾਸੀਆ ਮਿਰਚ (ਸੁੱਕੀ)",
+   "aka": [
+    "pasilla chili"
+   ]
+  },
+  "mulato_chili": {
+   "name": "ਮੁਲਾਤੋ ਮਿਰਚ (ਸੁੱਕੀ)",
+   "aka": [
+    "mulato chili"
+   ]
+  },
+  "hominy": {
+   "name": "ਹੋਮਿਨੀ (ਉਬਲੀ ਮੱਕੀ)",
+   "aka": [
+    "hominy",
+    "pozole corn"
+   ]
+  },
+  "corn_husks": {
+   "name": "ਛੱਲੀ ਦੇ ਸੁੱਕੇ ਛਿਲਕੇ",
+   "aka": [
+    "corn husks"
+   ]
+  },
+  "grits": {
+   "name": "ਗ੍ਰਿਟਸ (ਦਰੜੀ ਮੱਕੀ)",
+   "aka": [
+    "grits"
+   ]
+  },
+  "cranberries": {
+   "name": "ਕਰੈਨਬੇਰੀ",
+   "aka": [
+    "cranberry"
+   ]
+  },
+  "blue_cheese": {
+   "name": "ਬਲੂ ਚੀਜ਼",
+   "aka": [
+    "blue cheese",
+    "gorgonzola"
+   ]
+  },
+  "preserved_mustard_greens": {
+   "name": "ਅਚਾਰੀ ਸਰ੍ਹੋਂ ਦਾ ਸਾਗ (ਚੀਨੀ)",
+   "aka": [
+    "ya cai",
+    "zha cai"
+   ]
+  },
+  "preserved_radish": {
+   "name": "ਨਮਕੀਨ ਸੁੱਕੀ ਮੂਲੀ (ਚੀਨੀ)",
+   "aka": [
+    "chai poh",
+    "preserved radish"
+   ]
+  },
+  "sweet_bean_sauce": {
+   "name": "ਸਵੀਟ ਬੀਨ ਸੌਸ",
+   "aka": [
+    "sweet bean sauce",
+    "tianmianjiang"
+   ]
+  },
+  "oysters": {
+   "name": "ਓਇਸਟਰ (ਸਿੱਪੀ)",
+   "aka": [
+    "oysters"
+   ]
+  },
+  "plum_sauce": {
+   "name": "ਪਲੱਮ ਸੌਸ",
+   "aka": [
+    "plum sauce"
+   ]
+  },
+  "pickled_ginger": {
+   "name": "ਅਚਾਰੀ ਅਦਰਕ (ਸੁਸ਼ੀ ਅਦਰਕ)",
+   "aka": [
+    "gari",
+    "pickled ginger"
+   ]
+  },
+  "fish_cake": {
+   "name": "ਫ਼ਿਸ਼ ਕੇਕ",
+   "aka": [
+    "fish cake"
+   ]
+  },
+  "kashk": {
+   "name": "ਕਸ਼ਕ (ਈਰਾਨੀ ਮੱਠਾ)",
+   "aka": [
+    "kashk"
+   ]
+  },
+  "jameed": {
+   "name": "ਜਮੀਦ (ਸੁੱਕਾ ਨਮਕੀਨ ਦਹੀਂ)",
+   "aka": [
+    "jameed"
+   ]
+  },
+  "mahlab": {
+   "name": "ਮਹਿਲਬ",
+   "aka": [
+    "mahlab",
+    "mahleb"
+   ]
+  },
+  "pepper_paste": {
+   "name": "ਲਾਲ ਸ਼ਿਮਲਾ ਮਿਰਚ ਪੇਸਟ (ਤੁਰਕੀ)",
+   "aka": [
+    "biber salçası",
+    "pepper paste"
+   ]
+  },
+  "pepper_soup_spice": {
+   "name": "ਪੈੱਪਰ ਸੂਪ ਮਸਾਲਾ",
+   "aka": [
+    "pepper soup spice"
+   ]
+  },
+  "anise_seeds": {
+   "name": "ਵਲੈਤੀ ਸੌਂਫ (ਐਨੀਸ)",
+   "aka": [
+    "aniseed",
+    "anise"
+   ]
+  },
+  "wheat_berries": {
+   "name": "ਸਾਬਤ ਕਣਕ",
+   "aka": [
+    "wheat berries",
+    "harees wheat",
+    "ਕਣਕ ਦੇ ਦਾਣੇ"
+   ]
+  },
+  "rye_flour": {
+   "name": "ਰਾਈ ਅਨਾਜ ਦਾ ਆਟਾ",
+   "aka": [
+    "rye flour"
+   ]
+  },
+  "red_cabbage": {
+   "name": "ਲਾਲ ਬੰਦ ਗੋਭੀ",
+   "aka": [
+    "red cabbage",
+    "purple cabbage"
+   ]
+  },
+  "horseradish": {
+   "name": "ਹੌਰਸਰੈਡਿਸ਼",
+   "aka": [
+    "horseradish"
+   ]
+  },
+  "belgian_endive": {
+   "name": "ਬੈਲਜੀਅਨ ਐਂਡਿਵ",
+   "aka": [
+    "endive",
+    "chicory"
+   ]
+  },
+  "candied_peel": {
+   "name": "ਮਿੱਠਾ ਕੀਤਾ ਸੰਤਰੇ ਦਾ ਛਿਲਕਾ",
+   "aka": [
+    "candied peel",
+    "mixed peel"
+   ]
+  },
+  "prunes": {
+   "name": "ਸੁੱਕਾ ਆਲੂਬੁਖਾਰਾ",
+   "aka": [
+    "prunes",
+    "aloo bukhara"
+   ]
+  },
+  "hazelnuts": {
+   "name": "ਹੇਜ਼ਲਨਟ",
+   "aka": [
+    "hazelnuts"
+   ]
+  },
+  "green_tea_leaves": {
+   "name": "ਗ੍ਰੀਨ ਟੀ (ਪੱਤੀ)",
+   "aka": [
+    "green tea",
+    "kahwa patti",
+    "ਕਾਹਵਾ"
+   ]
+  },
+  "chaat_papdi": {
+   "name": "ਪਾਪੜੀ (ਚਾਟ ਵਾਲੀ)",
+   "aka": [
+    "papdi",
+    "papri"
+   ]
+  },
+  "sage": {
+   "name": "ਸੇਜ (ਤਾਜ਼ੇ ਪੱਤੇ)",
+   "aka": [
+    "sage"
+   ]
+  },
+  "dried_porcini": {
+   "name": "ਸੁੱਕੇ ਪੋਰਚੀਨੀ ਮਸ਼ਰੂਮ",
+   "aka": [
+    "porcini"
+   ]
+  },
+  "bomba_rice": {
+   "name": "ਪਾਏਯਾ ਚੌਲ (ਬੋਂਬਾ)",
+   "aka": [
+    "bomba",
+    "paella rice"
+   ]
+  },
+  "lard": {
+   "name": "ਸੂਰ ਦੀ ਚਰਬੀ (ਲਾਰਡ)",
+   "aka": [
+    "lard"
+   ]
+  },
+  "vine_leaves": {
+   "name": "ਅੰਗੂਰ ਦੇ ਪੱਤੇ (ਨਮਕੀਨ ਪਾਣੀ ਵਿੱਚ)",
+   "aka": [
+    "vine leaves",
+    "grape leaves"
+   ]
+  },
+  "sherry_vinegar": {
+   "name": "ਸ਼ੈਰੀ ਸਿਰਕਾ",
+   "aka": [
+    "sherry vinegar"
+   ]
+  },
+  "ricotta_salata": {
+   "name": "ਰਿਕੋਟਾ ਸਲਾਟਾ (ਨਮਕੀਨ ਸੁੱਕਾ ਰਿਕੋਟਾ)",
+   "aka": [
+    "ricotta salata"
+   ]
+  },
+  "rice_ada": {
+   "name": "ਚੌਲਾਂ ਦੀ ਅਡਾ (ਪਾਯਸਮ ਵਾਲੀ)",
+   "aka": [
+    "ada",
+    "rice ada"
+   ]
+  },
+  "fermented_tea_leaves": {
+   "name": "ਖ਼ਮੀਰੀ ਚਾਹ ਪੱਤੀ (ਲਾਫੇਤ)",
+   "aka": [
+    "laphet",
+    "lahpet"
+   ]
+  },
+  "gotu_kola": {
+   "name": "ਗੋਟੂ ਕੋਲਾ (ਬ੍ਰਾਹਮੀ)",
+   "aka": [
+    "gotu kola",
+    "centella"
+   ]
+  },
+  "fermented_fish_paste": {
+   "name": "ਖ਼ਮੀਰੀ ਮੱਛੀ ਦਾ ਪੇਸਟ",
+   "aka": [
+    "prahok",
+    "fermented fish paste"
+   ]
+  },
+  "massaman_curry_paste": {
+   "name": "ਮਸਾਮਨ ਕਰੀ ਪੇਸਟ",
+   "aka": [
+    "massaman curry paste"
+   ]
+  },
+  "gundruk": {
+   "name": "ਗੁੰਦਰੁਕ (ਖ਼ਮੀਰੀ ਸੁੱਕਾ ਸਾਗ)",
+   "aka": [
+    "gundruk"
+   ]
+  },
+  "potato_salli": {
+   "name": "ਆਲੂ ਸੱਲੀ (ਆਲੂ ਲੱਛਾ)",
+   "aka": [
+    "salli",
+    "potato sticks",
+    "ਆਲੂ ਲੱਛਾ"
+   ]
+  },
+  "king_chili": {
+   "name": "ਭੂਤ ਜੋਲੋਕੀਆ (ਰਾਜਾ ਮਿਰਚ)",
+   "aka": [
+    "bhut jolokia",
+    "ghost pepper"
+   ]
+  },
+  "basmati_rice": {
+   "name": "ਬਾਸਮਤੀ ਚੌਲ",
+   "aka": [
+    "basmati",
+    "basmati chawal",
+    "ਬਾਸਮਤੀ"
+   ]
+  },
+  "rice": {
+   "name": "ਚੌਲ",
+   "aka": [
+    "chawal",
+    "chaul",
+    "rice"
+   ]
+  },
+  "sona_masoori_rice": {
+   "name": "ਸੋਨਾ ਮਸੂਰੀ ਚੌਲ",
+   "aka": [
+    "sona masoori",
+    "sona masuri"
+   ]
+  },
+  "idli_rice": {
+   "name": "ਉਸਨਾ ਚੌਲ (ਇਡਲੀ ਚੌਲ)",
+   "aka": [
+    "idli rice",
+    "parboiled rice"
+   ]
+  },
+  "red_rice": {
+   "name": "ਲਾਲ ਚੌਲ (ਕੇਰਲਾ ਮੱਟਾ)",
+   "aka": [
+    "matta rice",
+    "red rice"
+   ]
+  },
+  "short_grain_aromatic_rice": {
+   "name": "ਛੋਟੇ ਦਾਣੇ ਦੇ ਖ਼ੁਸ਼ਬੂਦਾਰ ਚੌਲ (ਗੋਬਿੰਦਭੋਗ)",
+   "aka": [
+    "gobindobhog",
+    "kalijeera"
+   ]
+  },
+  "jasmine_rice": {
+   "name": "ਜੈਸਮਿਨ ਚੌਲ",
+   "aka": [
+    "jasmine rice"
+   ]
+  },
+  "sushi_rice": {
+   "name": "ਸੁਸ਼ੀ ਚੌਲ (ਜਪਾਨੀ ਛੋਟੇ ਚੌਲ)",
+   "aka": [
+    "sushi rice"
+   ]
+  },
+  "arborio_rice": {
+   "name": "ਆਰਬੋਰੀਓ ਚੌਲ (ਰਿਸੋਟੋ ਚੌਲ)",
+   "aka": [
+    "arborio",
+    "risotto rice"
+   ]
+  },
+  "glutinous_rice": {
+   "name": "ਚਿਪਚਿਪੇ ਚੌਲ (ਸਟਿੱਕੀ ਰਾਈਸ)",
+   "aka": [
+    "sticky rice",
+    "glutinous rice"
+   ]
+  },
+  "brown_rice": {
+   "name": "ਬ੍ਰਾਊਨ ਰਾਈਸ",
+   "aka": [
+    "brown rice"
+   ]
+  },
+  "black_rice": {
+   "name": "ਕਾਲੇ ਚੌਲ (ਚਕ-ਹਾਓ)",
+   "aka": [
+    "black rice",
+    "chakhao"
+   ]
+  },
+  "puffed_rice": {
+   "name": "ਮੁਰਮੁਰੇ (ਫੁੱਲੇ)",
+   "aka": [
+    "murmura",
+    "puffed rice",
+    "ਫੁੱਲੇ"
+   ]
+  },
+  "flattened_rice": {
+   "name": "ਪੋਹਾ (ਚਿੜਵੇ)",
+   "aka": [
+    "poha",
+    "chiwda",
+    "ਚਿੜਵਾ"
+   ]
+  },
+  "rice_flour": {
+   "name": "ਚੌਲਾਂ ਦਾ ਆਟਾ",
+   "aka": [
+    "rice flour",
+    "chawal ka atta"
+   ]
+  },
+  "glutinous_rice_flour": {
+   "name": "ਚਿਪਚਿਪੇ ਚੌਲਾਂ ਦਾ ਆਟਾ",
+   "aka": [
+    "glutinous rice flour",
+    "mochiko"
+   ]
+  },
+  "rice_cakes": {
+   "name": "ਕੋਰੀਆਈ ਰਾਈਸ ਕੇਕ (ਤੋਕ)",
+   "aka": [
+    "tteok",
+    "rice cakes"
+   ]
+  },
+  "atta": {
+   "name": "ਕਣਕ ਦਾ ਆਟਾ",
+   "aka": [
+    "atta",
+    "gehun ka atta",
+    "ਆਟਾ"
+   ]
+  },
+  "maida": {
+   "name": "ਮੈਦਾ",
+   "aka": [
+    "maida",
+    "all purpose flour"
+   ]
+  },
+  "bread_flour": {
+   "name": "ਬ੍ਰੈੱਡ ਫ਼ਲੋਰ",
+   "aka": [
+    "bread flour"
+   ]
+  },
+  "semolina": {
+   "name": "ਸੂਜੀ (ਰਵਾ)",
+   "aka": [
+    "sooji",
+    "suji",
+    "rava",
+    "semolina"
+   ]
+  },
+  "broken_wheat": {
+   "name": "ਦਲੀਆ",
+   "aka": [
+    "dalia",
+    "daliya",
+    "broken wheat"
+   ]
+  },
+  "bulgur": {
+   "name": "ਬੁਲਗੁਰ",
+   "aka": [
+    "bulgur",
+    "burghul"
+   ]
+  },
+  "freekeh": {
+   "name": "ਫ਼ਰੀਕਾ (ਹਰੀ ਕਣਕ)",
+   "aka": [
+    "freekeh"
+   ]
+  },
+  "couscous": {
+   "name": "ਕੁਸਕੁਸ",
+   "aka": [
+    "couscous"
+   ]
+  },
+  "pearl_barley": {
+   "name": "ਜੌਂ",
+   "aka": [
+    "jau",
+    "barley",
+    "ਜੌ"
+   ]
+  },
+  "rolled_oats": {
+   "name": "ਓਟਸ (ਜਵੀ)",
+   "aka": [
+    "oats",
+    "jai"
+   ]
+  },
+  "cornmeal": {
+   "name": "ਮੱਕੀ ਦਾ ਆਟਾ",
+   "aka": [
+    "makki ka atta",
+    "makki atta",
+    "cornmeal",
+    "ਮੱਕੀ ਆਟਾ"
+   ]
+  },
+  "masa_harina": {
+   "name": "ਮਾਸਾ ਹਰੀਨਾ (ਮੱਕੀ ਦਾ ਆਟਾ)",
+   "aka": [
+    "masa harina",
+    "masa"
+   ]
+  },
+  "masarepa": {
+   "name": "ਮਾਸਾਰੇਪਾ (ਪੱਕਿਆ ਮੱਕੀ ਦਾ ਆਟਾ)",
+   "aka": [
+    "masarepa",
+    "arepa flour"
+   ]
+  },
+  "ragi_flour": {
+   "name": "ਰਾਗੀ ਦਾ ਆਟਾ (ਮੰਡੂਆ)",
+   "aka": [
+    "ragi",
+    "nachni",
+    "finger millet"
+   ]
+  },
+  "jowar_flour": {
+   "name": "ਜਵਾਰ ਦਾ ਆਟਾ",
+   "aka": [
+    "jowar",
+    "jowar atta",
+    "sorghum"
+   ]
+  },
+  "bajra_flour": {
+   "name": "ਬਾਜਰੇ ਦਾ ਆਟਾ",
+   "aka": [
+    "bajra",
+    "bajra atta",
+    "pearl millet",
+    "ਬਾਜਰਾ"
+   ]
+  },
+  "foxtail_millet": {
+   "name": "ਕੰਗਣੀ",
+   "aka": [
+    "kangni",
+    "foxtail millet"
+   ]
+  },
+  "teff_flour": {
+   "name": "ਟੈਫ਼ ਆਟਾ",
+   "aka": [
+    "teff"
+   ]
+  },
+  "kuttu_atta": {
+   "name": "ਕੁੱਟੂ ਦਾ ਆਟਾ",
+   "aka": [
+    "kuttu",
+    "kuttu ka atta",
+    "buckwheat flour"
+   ]
+  },
+  "buckwheat_groats": {
+   "name": "ਸਾਬਤ ਕੁੱਟੂ",
+   "aka": [
+    "kasha",
+    "buckwheat groats"
+   ]
+  },
+  "singhara_atta": {
+   "name": "ਸਿੰਘਾੜੇ ਦਾ ਆਟਾ",
+   "aka": [
+    "singhara atta",
+    "water chestnut flour"
+   ]
+  },
+  "rajgira_atta": {
+   "name": "ਰਾਜਗਿਰਾ ਆਟਾ (ਚੌਲਾਈ)",
+   "aka": [
+    "rajgira",
+    "ramdana",
+    "amaranth flour"
+   ]
+  },
+  "samak_rice": {
+   "name": "ਸਾਮਕ ਚੌਲ (ਵਰਤ ਦੇ ਚੌਲ)",
+   "aka": [
+    "samak",
+    "sama ke chawal",
+    "vrat ke chawal"
+   ]
+  },
+  "sabudana": {
+   "name": "ਸਾਬੂਦਾਣਾ",
+   "aka": [
+    "sabudana",
+    "sago",
+    "ਸਾਬੂਦਾਨਾ"
+   ]
+  },
+  "quinoa": {
+   "name": "ਕਿਨੋਆ",
+   "aka": [
+    "quinoa"
+   ]
+  },
+  "gari": {
+   "name": "ਗਾਰੀ (ਕਸਾਵਾ ਦੇ ਦਾਣੇ)",
+   "aka": [
+    "gari",
+    "garri"
+   ]
+  },
+  "spaghetti": {
+   "name": "ਸਪੈਗੇਟੀ",
+   "aka": [
+    "spaghetti",
+    "pasta"
+   ]
+  },
+  "short_pasta": {
+   "name": "ਪਾਸਤਾ (ਪੈਨੇ/ਮੈਕਰੋਨੀ)",
+   "aka": [
+    "penne",
+    "macaroni",
+    "pasta"
+   ]
+  },
+  "lasagne_sheets": {
+   "name": "ਲਜ਼ਾਨਿਆ ਸ਼ੀਟਾਂ",
+   "aka": [
+    "lasagne"
+   ]
+  },
+  "egg_noodles": {
+   "name": "ਐੱਗ ਨੂਡਲਜ਼",
+   "aka": [
+    "egg noodles"
+   ]
+  },
+  "hakka_noodles": {
+   "name": "ਹੱਕਾ ਨੂਡਲਜ਼",
+   "aka": [
+    "hakka noodles",
+    "chow mein",
+    "ਚਾਊਮੀਨ"
+   ]
+  },
+  "ramen_noodles": {
+   "name": "ਰਾਮੇਨ ਨੂਡਲਜ਼",
+   "aka": [
+    "ramen"
+   ]
+  },
+  "udon": {
+   "name": "ਉਡੋਨ ਨੂਡਲਜ਼",
+   "aka": [
+    "udon"
+   ]
+  },
+  "soba": {
+   "name": "ਸੋਬਾ ਨੂਡਲਜ਼",
+   "aka": [
+    "soba"
+   ]
+  },
+  "rice_noodles": {
+   "name": "ਚਪਟੇ ਰਾਈਸ ਨੂਡਲਜ਼",
+   "aka": [
+    "rice noodles",
+    "pad thai noodles"
+   ]
+  },
+  "rice_vermicelli": {
+   "name": "ਚੌਲਾਂ ਦੀਆਂ ਸੇਵੀਆਂ",
+   "aka": [
+    "rice vermicelli",
+    "bee hoon"
+   ]
+  },
+  "glass_noodles": {
+   "name": "ਗਲਾਸ ਨੂਡਲਜ਼",
+   "aka": [
+    "glass noodles"
+   ]
+  },
+  "wheat_vermicelli": {
+   "name": "ਸੇਵੀਆਂ",
+   "aka": [
+    "seviyan",
+    "sevaiyan",
+    "vermicelli"
+   ]
+  },
+  "rice_paper": {
+   "name": "ਰਾਈਸ ਪੇਪਰ (ਰੈਪਰ)",
+   "aka": [
+    "rice paper"
+   ]
+  },
+  "dumpling_wrappers": {
+   "name": "ਮੋਮੋ ਰੈਪਰ (ਡੰਪਲਿੰਗ ਸ਼ੀਟ)",
+   "aka": [
+    "momo wrappers",
+    "wonton wrappers"
+   ]
+  },
+  "spring_roll_wrappers": {
+   "name": "ਸਪਰਿੰਗ ਰੋਲ ਸ਼ੀਟ (ਸਮੋਸਾ ਪੱਟੀ)",
+   "aka": [
+    "samosa patti",
+    "spring roll wrappers"
+   ]
+  },
+  "phyllo_dough": {
+   "name": "ਫ਼ਿਲੋ ਪੇਸਟਰੀ",
+   "aka": [
+    "filo",
+    "phyllo"
+   ]
+  },
+  "puff_pastry": {
+   "name": "ਪੱਫ਼ ਪੇਸਟਰੀ",
+   "aka": [
+    "puff pastry"
+   ]
+  },
+  "white_bread": {
+   "name": "ਬ੍ਰੈੱਡ (ਚਿੱਟੀ)",
+   "aka": [
+    "double roti",
+    "bread",
+    "ਡਬਲ ਰੋਟੀ"
+   ]
+  },
+  "whole_wheat_bread": {
+   "name": "ਬ੍ਰਾਊਨ ਬ੍ਰੈੱਡ (ਆਟਾ ਬ੍ਰੈੱਡ)",
+   "aka": [
+    "brown bread",
+    "atta bread"
+   ]
+  },
+  "pav": {
+   "name": "ਪਾਵ",
+   "aka": [
+    "pav",
+    "pao",
+    "bun"
+   ]
+  },
+  "burger_buns": {
+   "name": "ਬਰਗਰ ਬਨ",
+   "aka": [
+    "burger buns"
+   ]
+  },
+  "baguette": {
+   "name": "ਬੈਗੇਟ (ਫ਼ਰੈਂਚ ਬ੍ਰੈੱਡ)",
+   "aka": [
+    "baguette",
+    "French bread"
+   ]
+  },
+  "rye_bread": {
+   "name": "ਰਾਈ ਬ੍ਰੈੱਡ",
+   "aka": [
+    "rye bread"
+   ]
+  },
+  "pita_bread": {
+   "name": "ਪੀਟਾ ਬ੍ਰੈੱਡ",
+   "aka": [
+    "pita",
+    "khubz"
+   ]
+  },
+  "flour_tortillas": {
+   "name": "ਮੈਦੇ ਦੀ ਟੌਰਟੀਆ",
+   "aka": [
+    "tortillas",
+    "wraps"
+   ]
+  },
+  "corn_tortillas": {
+   "name": "ਮੱਕੀ ਦੀ ਟੌਰਟੀਆ",
+   "aka": [
+    "corn tortillas"
+   ]
+  },
+  "breadcrumbs": {
+   "name": "ਬ੍ਰੈੱਡਕਰੰਬਜ਼",
+   "aka": [
+    "breadcrumbs",
+    "panko"
+   ]
+  },
+  "ladyfingers": {
+   "name": "ਲੇਡੀਫ਼ਿੰਗਰ ਬਿਸਕੁਟ",
+   "aka": [
+    "savoiardi",
+    "ladyfingers"
+   ]
+  },
+  "puri_shells": {
+   "name": "ਗੋਲਗੱਪਿਆਂ ਦੀਆਂ ਪੂਰੀਆਂ",
+   "aka": [
+    "golgappa",
+    "pani puri",
+    "puchka",
+    "ਗੋਲਗੱਪੇ"
+   ]
+  },
+  "toor_dal": {
+   "name": "ਅਰਹਰ ਦੀ ਦਾਲ (ਤੂਰ ਦਾਲ)",
+   "aka": [
+    "arhar dal",
+    "toor dal",
+    "tuvar dal"
+   ]
+  },
+  "moong_dal": {
+   "name": "ਮੂੰਗੀ ਦੀ ਦਾਲ (ਧੋਤੀ)",
+   "aka": [
+    "moong dal",
+    "dhuli moong",
+    "ਮੂੰਗ ਦਾਲ"
+   ]
+  },
+  "green_moong": {
+   "name": "ਸਾਬਤ ਹਰੀ ਮੂੰਗੀ",
+   "aka": [
+    "sabut moong",
+    "green moong",
+    "mung beans"
+   ]
+  },
+  "masoor_dal": {
+   "name": "ਮਸਰ ਦੀ ਦਾਲ (ਲਾਲ)",
+   "aka": [
+    "masoor dal",
+    "red lentils",
+    "ਮਸੂਰ ਦਾਲ"
+   ]
+  },
+  "brown_lentils": {
+   "name": "ਸਾਬਤ ਮਸਰ",
+   "aka": [
+    "sabut masoor",
+    "brown lentils"
+   ]
+  },
+  "urad_dal": {
+   "name": "ਧੋਤੀ ਮਾਂਹ ਦੀ ਦਾਲ (ਉੜਦ)",
+   "aka": [
+    "urad dal",
+    "dhuli urad",
+    "ਉੜਦ ਦਾਲ"
+   ]
+  },
+  "whole_urad": {
+   "name": "ਸਾਬਤ ਮਾਂਹ (ਕਾਲੀ ਦਾਲ)",
+   "aka": [
+    "sabut urad",
+    "maa ki dal",
+    "kali dal",
+    "ਮਾਂਹ"
+   ]
+  },
+  "chana_dal": {
+   "name": "ਛੋਲਿਆਂ ਦੀ ਦਾਲ",
+   "aka": [
+    "chana dal",
+    "ਚਨਾ ਦਾਲ"
+   ]
+  },
+  "kala_chana": {
+   "name": "ਕਾਲੇ ਛੋਲੇ",
+   "aka": [
+    "kala chana",
+    "black chickpeas"
+   ]
+  },
+  "chickpeas": {
+   "name": "ਚਿੱਟੇ ਛੋਲੇ (ਕਾਬਲੀ ਛੋਲੇ)",
+   "aka": [
+    "chole",
+    "chhole",
+    "kabuli chana",
+    "chickpeas"
+   ]
+  },
+  "canned_chickpeas": {
+   "name": "ਡੱਬਾਬੰਦ ਛੋਲੇ",
+   "aka": [
+    "canned chickpeas"
+   ]
+  },
+  "rajma": {
+   "name": "ਰਾਜਮਾਂਹ",
+   "aka": [
+    "rajma",
+    "kidney beans",
+    "ਰਾਜਮਾ"
+   ]
+  },
+  "black_beans": {
+   "name": "ਬਲੈਕ ਬੀਨਜ਼ (ਕਾਲੇ ਰਾਜਮਾਂਹ)",
+   "aka": [
+    "black beans"
+   ]
+  },
+  "canned_black_beans": {
+   "name": "ਡੱਬਾਬੰਦ ਬਲੈਕ ਬੀਨਜ਼",
+   "aka": [
+    "canned black beans"
+   ]
+  },
+  "pinto_beans": {
+   "name": "ਪਿੰਟੋ ਬੀਨਜ਼ (ਚਿਤਰਾ ਰਾਜਮਾਂਹ)",
+   "aka": [
+    "pinto beans"
+   ]
+  },
+  "white_beans": {
+   "name": "ਚਿੱਟੇ ਰਾਜਮਾਂਹ (ਵਾਈਟ ਬੀਨਜ਼)",
+   "aka": [
+    "cannellini",
+    "white beans"
+   ]
+  },
+  "baked_beans": {
+   "name": "ਬੇਕਡ ਬੀਨਜ਼ (ਡੱਬਾਬੰਦ)",
+   "aka": [
+    "baked beans"
+   ]
+  },
+  "black_eyed_peas": {
+   "name": "ਰਵਾਂਹ (ਲੋਬੀਆ)",
+   "aka": [
+    "lobia",
+    "rawan",
+    "black-eyed peas",
+    "ਲੋਬੀਆ"
+   ]
+  },
+  "fava_beans": {
+   "name": "ਸੁੱਕੀ ਬਾਕਲਾ (ਫ਼ਾਵਾ ਬੀਨਜ਼)",
+   "aka": [
+    "fava beans",
+    "ful"
+   ]
+  },
+  "yellow_split_peas": {
+   "name": "ਪੀਲੀ ਮਟਰ ਦਾਲ",
+   "aka": [
+    "yellow split peas",
+    "matar dal"
+   ]
+  },
+  "dried_white_peas": {
+   "name": "ਚਿੱਟੇ ਸੁੱਕੇ ਮਟਰ",
+   "aka": [
+    "safed vatana",
+    "white peas",
+    "ragda"
+   ]
+  },
+  "moth_beans": {
+   "name": "ਮੋਠ",
+   "aka": [
+    "moth",
+    "matki"
+   ]
+  },
+  "horse_gram": {
+   "name": "ਕੁਲਥੀ",
+   "aka": [
+    "kulthi",
+    "horse gram"
+   ]
+  },
+  "adzuki_beans": {
+   "name": "ਅਡਜ਼ੂਕੀ ਬੀਨਜ਼ (ਲਾਲ ਰਵਾਂਹ)",
+   "aka": [
+    "adzuki",
+    "azuki"
+   ]
+  },
+  "soybeans": {
+   "name": "ਸੋਇਆਬੀਨ (ਸੁੱਕੀ)",
+   "aka": [
+    "soybean",
+    "soya bean"
+   ]
+  },
+  "soya_chunks": {
+   "name": "ਸੋਇਆ ਚੰਕਸ (ਸੋਇਆ ਬੜੀ)",
+   "aka": [
+    "soya chunks",
+    "nutrela",
+    "soya badi"
+   ]
+  },
+  "tofu": {
+   "name": "ਟੋਫ਼ੂ",
+   "aka": [
+    "tofu",
+    "bean curd"
+   ]
+  },
+  "silken_tofu": {
+   "name": "ਸਿਲਕਨ ਟੋਫ਼ੂ (ਨਰਮ ਟੋਫ਼ੂ)",
+   "aka": [
+    "silken tofu"
+   ]
+  },
+  "tempeh": {
+   "name": "ਟੈਂਪੇ",
+   "aka": [
+    "tempeh"
+   ]
+  },
+  "besan": {
+   "name": "ਵੇਸਣ",
+   "aka": [
+    "besan",
+    "gram flour",
+    "chickpea flour",
+    "ਬੇਸਣ"
+   ]
+  },
+  "sattu": {
+   "name": "ਸੱਤੂ",
+   "aka": [
+    "sattu"
+   ]
+  },
+  "roasted_chana_dal": {
+   "name": "ਭੁੱਜੇ ਛੋਲੇ (ਦਾਲੀਆ)",
+   "aka": [
+    "bhuna chana",
+    "roasted gram",
+    "ਭੁੱਜੇ ਛੋਲੇ"
+   ]
+  },
+  "papad": {
+   "name": "ਪਾਪੜ",
+   "aka": [
+    "papad",
+    "papadum"
+   ]
+  },
+  "sev": {
+   "name": "ਸੇਵ (ਭੁਜੀਆ)",
+   "aka": [
+    "sev",
+    "bhujia"
+   ]
+  },
+  "boondi": {
+   "name": "ਬੂੰਦੀ",
+   "aka": [
+    "boondi"
+   ]
+  },
+  "chicken_whole": {
+   "name": "ਸਾਰਾ ਮੁਰਗਾ",
+   "aka": [
+    "whole chicken",
+    "murga"
+   ]
+  },
+  "chicken_curry_cut": {
+   "name": "ਚਿਕਨ ਕਰੀ ਕੱਟ (ਹੱਡੀ ਵਾਲਾ)",
+   "aka": [
+    "chicken",
+    "murga",
+    "ਮੁਰਗਾ",
+    "ਚਿਕਨ"
+   ]
+  },
+  "chicken_breast": {
+   "name": "ਚਿਕਨ ਬ੍ਰੈਸਟ (ਬੋਨਲੈੱਸ)",
+   "aka": [
+    "chicken breast",
+    "boneless chicken"
+   ]
+  },
+  "chicken_thigh": {
+   "name": "ਚਿਕਨ ਥਾਈ (ਬੋਨਲੈੱਸ)",
+   "aka": [
+    "chicken thigh"
+   ]
+  },
+  "chicken_drumstick": {
+   "name": "ਚਿਕਨ ਡਰੱਮਸਟਿਕ (ਟੰਗੜੀ)",
+   "aka": [
+    "drumstick",
+    "tangdi"
+   ]
+  },
+  "chicken_wings": {
+   "name": "ਚਿਕਨ ਵਿੰਗਜ਼",
+   "aka": [
+    "chicken wings"
+   ]
+  },
+  "chicken_mince": {
+   "name": "ਚਿਕਨ ਕੀਮਾ",
+   "aka": [
+    "chicken keema",
+    "chicken mince"
+   ]
+  },
+  "chicken_liver": {
+   "name": "ਚਿਕਨ ਕਲੇਜੀ",
+   "aka": [
+    "kaleji",
+    "chicken liver"
+   ]
+  },
+  "duck": {
+   "name": "ਬੱਤਖ਼",
+   "aka": [
+    "duck",
+    "batakh"
+   ]
+  },
+  "turkey": {
+   "name": "ਟਰਕੀ (ਸਾਰਾ)",
+   "aka": [
+    "turkey"
+   ]
+  },
+  "mutton": {
+   "name": "ਮਟਨ (ਬੱਕਰੇ ਦਾ ਮੀਟ, ਕਰੀ ਕੱਟ)",
+   "aka": [
+    "mutton",
+    "meat",
+    "gosht",
+    "ਮੀਟ"
+   ]
+  },
+  "mutton_boneless": {
+   "name": "ਮਟਨ (ਬੋਨਲੈੱਸ)",
+   "aka": [
+    "boneless mutton",
+    "boti"
+   ]
+  },
+  "mutton_mince": {
+   "name": "ਮਟਨ ਕੀਮਾ",
+   "aka": [
+    "keema",
+    "qeema",
+    "ਕੀਮਾ"
+   ]
+  },
+  "goat_trotters": {
+   "name": "ਪਾਏ",
+   "aka": [
+    "paya",
+    "paye"
+   ]
+  },
+  "lamb": {
+   "name": "ਭੇਡ ਦਾ ਮੀਟ (ਲੈਂਬ)",
+   "aka": [
+    "lamb"
+   ]
+  },
+  "lamb_mince": {
+   "name": "ਲੈਂਬ ਕੀਮਾ",
+   "aka": [
+    "lamb mince"
+   ]
+  },
+  "lamb_chops": {
+   "name": "ਲੈਂਬ ਚੌਪਸ",
+   "aka": [
+    "lamb chops",
+    "mutton chops"
+   ]
+  },
+  "lamb_shank": {
+   "name": "ਨੱਲੀ (ਲੈਂਬ ਸ਼ੈਂਕ)",
+   "aka": [
+    "nalli",
+    "lamb shank"
+   ]
+  },
+  "beef": {
+   "name": "ਬੀਫ਼ (ਸਟੂ ਕੱਟ)",
+   "aka": [
+    "beef"
+   ]
+  },
+  "beef_steak": {
+   "name": "ਬੀਫ਼ ਸਟੇਕ",
+   "aka": [
+    "steak",
+    "sirloin"
+   ]
+  },
+  "beef_mince": {
+   "name": "ਬੀਫ਼ ਕੀਮਾ",
+   "aka": [
+    "beef mince",
+    "ground beef"
+   ]
+  },
+  "beef_brisket": {
+   "name": "ਬੀਫ਼ ਬ੍ਰਿਸਕੇਟ",
+   "aka": [
+    "brisket"
+   ]
+  },
+  "beef_short_ribs": {
+   "name": "ਬੀਫ਼ ਸ਼ਾਰਟ ਰਿਬਜ਼",
+   "aka": [
+    "short ribs",
+    "galbi"
+   ]
+  },
+  "oxtail": {
+   "name": "ਔਕਸਟੇਲ (ਬਲਦ ਦੀ ਪੂਛ)",
+   "aka": [
+    "oxtail"
+   ]
+  },
+  "corned_beef": {
+   "name": "ਕੌਰਨਡ ਬੀਫ਼",
+   "aka": [
+    "corned beef"
+   ]
+  },
+  "veal": {
+   "name": "ਵੀਲ ਕਟਲੇਟ",
+   "aka": [
+    "veal"
+   ]
+  },
+  "pork": {
+   "name": "ਪੋਰਕ (ਸੂਰ ਦਾ ਮੀਟ)",
+   "aka": [
+    "pork"
+   ]
+  },
+  "pork_belly": {
+   "name": "ਪੋਰਕ ਬੈਲੀ",
+   "aka": [
+    "pork belly"
+   ]
+  },
+  "pork_mince": {
+   "name": "ਪੋਰਕ ਕੀਮਾ",
+   "aka": [
+    "pork mince"
+   ]
+  },
+  "pork_chops": {
+   "name": "ਪੋਰਕ ਚੌਪਸ",
+   "aka": [
+    "pork chops"
+   ]
+  },
+  "pork_ribs": {
+   "name": "ਪੋਰਕ ਰਿਬਜ਼",
+   "aka": [
+    "pork ribs",
+    "spare ribs"
+   ]
+  },
+  "bacon": {
+   "name": "ਬੇਕਨ",
+   "aka": [
+    "bacon"
+   ]
+  },
+  "ham": {
+   "name": "ਹੈਮ",
+   "aka": [
+    "ham"
+   ]
+  },
+  "prosciutto": {
+   "name": "ਪ੍ਰੋਸ਼ੂਤੋ (ਸੁੱਕਾ ਹੈਮ)",
+   "aka": [
+    "prosciutto",
+    "cured ham"
+   ]
+  },
+  "chorizo": {
+   "name": "ਚੋਰੀਜ਼ੋ ਸੌਸੇਜ",
+   "aka": [
+    "chorizo",
+    "Goan sausage"
+   ]
+  },
+  "pork_sausage": {
+   "name": "ਪੋਰਕ ਸੌਸੇਜ",
+   "aka": [
+    "pork sausage",
+    "sausages"
+   ]
+  },
+  "smoked_sausage": {
+   "name": "ਸਮੋਕਡ ਸੌਸੇਜ",
+   "aka": [
+    "smoked sausage",
+    "kielbasa"
+   ]
+  },
+  "frankfurter": {
+   "name": "ਫ਼ਰੈਂਕਫ਼ਰਟਰ (ਹੌਟ ਡੌਗ ਸੌਸੇਜ)",
+   "aka": [
+    "hot dogs",
+    "frankfurter"
+   ]
+  },
+  "pepperoni": {
+   "name": "ਪੈਪਰੋਨੀ",
+   "aka": [
+    "pepperoni",
+    "salami"
+   ]
+  },
+  "chinese_sausage": {
+   "name": "ਚੀਨੀ ਸੌਸੇਜ (ਲਾਪ ਚੋਂਗ)",
+   "aka": [
+    "lap cheong",
+    "Chinese sausage"
+   ]
+  },
+  "rohu": {
+   "name": "ਰੋਹੂ ਮੱਛੀ",
+   "aka": [
+    "rohu",
+    "rui",
+    "carp"
+   ]
+  },
+  "hilsa": {
+   "name": "ਹਿਲਸਾ (ਇਲਿਸ਼)",
+   "aka": [
+    "hilsa",
+    "ilish"
+   ]
+  },
+  "pomfret": {
+   "name": "ਪੌਮਫ਼ਰੇਟ (ਪਾਪਲੇਟ)",
+   "aka": [
+    "pomfret",
+    "paplet"
+   ]
+  },
+  "surmai": {
+   "name": "ਸੁਰਮਈ",
+   "aka": [
+    "surmai",
+    "seer fish",
+    "king mackerel"
+   ]
+  },
+  "mackerel": {
+   "name": "ਬਾਂਗੜਾ (ਮੈਕਰਲ)",
+   "aka": [
+    "bangda",
+    "mackerel"
+   ]
+  },
+  "sardines": {
+   "name": "ਸਾਰਡੀਨ (ਤਾਜ਼ੀ)",
+   "aka": [
+    "sardines",
+    "mathi"
+   ]
+  },
+  "basa": {
+   "name": "ਬਾਸਾ ਮੱਛੀ",
+   "aka": [
+    "basa",
+    "pangasius"
+   ]
+  },
+  "barramundi": {
+   "name": "ਭੇਟਕੀ ਮੱਛੀ",
+   "aka": [
+    "bhetki",
+    "barramundi"
+   ]
+  },
+  "salmon": {
+   "name": "ਸੈਲਮਨ ਮੱਛੀ",
+   "aka": [
+    "salmon"
+   ]
+  },
+  "smoked_salmon": {
+   "name": "ਸਮੋਕਡ ਸੈਲਮਨ",
+   "aka": [
+    "smoked salmon",
+    "lox"
+   ]
+  },
+  "tuna": {
+   "name": "ਟੂਨਾ ਮੱਛੀ (ਤਾਜ਼ੀ)",
+   "aka": [
+    "tuna"
+   ]
+  },
+  "canned_tuna": {
+   "name": "ਡੱਬਾਬੰਦ ਟੂਨਾ",
+   "aka": [
+    "canned tuna"
+   ]
+  },
+  "cod": {
+   "name": "ਕੌਡ (ਚਿੱਟੀ ਮੱਛੀ)",
+   "aka": [
+    "cod",
+    "white fish"
+   ]
+  },
+  "tilapia": {
+   "name": "ਤਿਲਾਪੀਆ ਮੱਛੀ",
+   "aka": [
+    "tilapia"
+   ]
+  },
+  "catfish": {
+   "name": "ਮਾਂਗੁਰ ਮੱਛੀ (ਕੈਟਫ਼ਿਸ਼)",
+   "aka": [
+    "magur",
+    "catfish",
+    "singhi"
+   ]
+  },
+  "snapper": {
+   "name": "ਰੈੱਡ ਸਨੈਪਰ ਮੱਛੀ",
+   "aka": [
+    "snapper"
+   ]
+  },
+  "herring": {
+   "name": "ਹੈਰਿੰਗ ਮੱਛੀ",
+   "aka": [
+    "herring"
+   ]
+  },
+  "anchovies": {
+   "name": "ਐਂਚੋਵੀ (ਤਾਜ਼ੀ)",
+   "aka": [
+    "anchovies",
+    "nethili"
+   ]
+  },
+  "anchovy_fillets": {
+   "name": "ਐਂਚੋਵੀ ਫ਼ਿਲੇ (ਤੇਲ ਵਿੱਚ)",
+   "aka": [
+    "anchovy fillets"
+   ]
+  },
+  "dried_anchovies": {
+   "name": "ਸੁੱਕੀ ਐਂਚੋਵੀ",
+   "aka": [
+    "dried anchovies",
+    "ikan bilis"
+   ]
+  },
+  "dried_fish": {
+   "name": "ਸੁੱਕੀ ਨਮਕੀਨ ਮੱਛੀ",
+   "aka": [
+    "dried fish",
+    "sukhi machhi"
+   ]
+  },
+  "salt_cod": {
+   "name": "ਨਮਕੀਨ ਕੌਡ ਮੱਛੀ",
+   "aka": [
+    "salt cod",
+    "bacalhau"
+   ]
+  },
+  "prawns": {
+   "name": "ਝੀਂਗਾ",
+   "aka": [
+    "jhinga",
+    "prawns",
+    "shrimp",
+    "ਝੀਂਗੇ"
+   ]
+  },
+  "tiger_prawns": {
+   "name": "ਵੱਡੇ ਝੀਂਗੇ (ਟਾਈਗਰ ਪ੍ਰੌਨ)",
+   "aka": [
+    "tiger prawns",
+    "jumbo prawns"
+   ]
+  },
+  "dried_shrimp": {
+   "name": "ਸੁੱਕੇ ਝੀਂਗੇ",
+   "aka": [
+    "dried shrimp",
+    "sukka jhinga"
+   ]
+  },
+  "crab": {
+   "name": "ਕੇਕੜਾ",
+   "aka": [
+    "kekda",
+    "crab"
+   ]
+  },
+  "lobster": {
+   "name": "ਲੌਬਸਟਰ",
+   "aka": [
+    "lobster"
+   ]
+  },
+  "squid": {
+   "name": "ਸਕੁਇਡ (ਕੈਲਾਮਾਰੀ)",
+   "aka": [
+    "squid",
+    "calamari"
+   ]
+  },
+  "octopus": {
+   "name": "ਔਕਟੋਪਸ",
+   "aka": [
+    "octopus"
+   ]
+  },
+  "mussels": {
+   "name": "ਮਸਲਜ਼ (ਸਿੱਪੀਆਂ)",
+   "aka": [
+    "mussels"
+   ]
+  },
+  "clams": {
+   "name": "ਸਿੱਪੀਆਂ (ਕਲੈਮਜ਼)",
+   "aka": [
+    "clams"
+   ]
+  },
+  "vegetable_oil": {
+   "name": "ਰਿਫ਼ਾਈਂਡ ਤੇਲ",
+   "aka": [
+    "refined oil",
+    "cooking oil",
+    "vegetable oil",
+    "ਤੇਲ"
+   ]
+  },
+  "mustard_oil": {
+   "name": "ਸਰ੍ਹੋਂ ਦਾ ਤੇਲ",
+   "aka": [
+    "sarson ka tel",
+    "mustard oil",
+    "ਸਰੋਂ ਦਾ ਤੇਲ"
+   ]
+  },
+  "coconut_oil": {
+   "name": "ਨਾਰੀਅਲ ਦਾ ਤੇਲ",
+   "aka": [
+    "nariyal tel",
+    "coconut oil"
+   ]
+  },
+  "groundnut_oil": {
+   "name": "ਮੂੰਗਫਲੀ ਦਾ ਤੇਲ",
+   "aka": [
+    "peanut oil",
+    "groundnut oil"
+   ]
+  },
+  "sesame_oil": {
+   "name": "ਤਿਲਾਂ ਦਾ ਤੇਲ",
+   "aka": [
+    "til ka tel",
+    "sesame oil",
+    "gingelly oil"
+   ]
+  },
+  "toasted_sesame_oil": {
+   "name": "ਭੁੰਨੇ ਤਿਲਾਂ ਦਾ ਤੇਲ",
+   "aka": [
+    "toasted sesame oil"
+   ]
+  },
+  "olive_oil": {
+   "name": "ਜ਼ੈਤੂਨ ਦਾ ਤੇਲ (ਔਲਿਵ ਆਇਲ)",
+   "aka": [
+    "olive oil"
+   ]
+  },
+  "red_palm_oil": {
+   "name": "ਲਾਲ ਪਾਮ ਆਇਲ",
+   "aka": [
+    "palm oil"
+   ]
+  },
+  "chili_oil": {
+   "name": "ਚਿੱਲੀ ਆਇਲ (ਮਿਰਚ ਦਾ ਤੇਲ)",
+   "aka": [
+    "chili oil",
+    "chilli crisp"
+   ]
+  },
+  "white_vinegar": {
+   "name": "ਸਿਰਕਾ",
+   "aka": [
+    "sirka",
+    "vinegar"
+   ]
+  },
+  "apple_cider_vinegar": {
+   "name": "ਸੇਬ ਦਾ ਸਿਰਕਾ",
+   "aka": [
+    "apple cider vinegar",
+    "ACV"
+   ]
+  },
+  "rice_vinegar": {
+   "name": "ਚੌਲਾਂ ਦਾ ਸਿਰਕਾ",
+   "aka": [
+    "rice vinegar"
+   ]
+  },
+  "red_wine_vinegar": {
+   "name": "ਰੈੱਡ ਵਾਈਨ ਸਿਰਕਾ",
+   "aka": [
+    "red wine vinegar"
+   ]
+  },
+  "balsamic_vinegar": {
+   "name": "ਬਾਲਸਾਮਿਕ ਸਿਰਕਾ",
+   "aka": [
+    "balsamic vinegar"
+   ]
+  },
+  "malt_vinegar": {
+   "name": "ਮਾਲਟ ਸਿਰਕਾ",
+   "aka": [
+    "malt vinegar"
+   ]
+  },
+  "black_vinegar": {
+   "name": "ਚੀਨੀ ਕਾਲਾ ਸਿਰਕਾ",
+   "aka": [
+    "black vinegar",
+    "Chinkiang vinegar"
+   ]
+  },
+  "soy_sauce": {
+   "name": "ਸੋਇਆ ਸੌਸ",
+   "aka": [
+    "soy sauce",
+    "soya sauce"
+   ]
+  },
+  "dark_soy_sauce": {
+   "name": "ਡਾਰਕ ਸੋਇਆ ਸੌਸ",
+   "aka": [
+    "dark soy sauce"
+   ]
+  },
+  "kecap_manis": {
+   "name": "ਮਿੱਠਾ ਸੋਇਆ ਸੌਸ (ਕੇਚਾਪ ਮਾਨਿਸ)",
+   "aka": [
+    "kecap manis",
+    "sweet soy sauce"
+   ]
+  },
+  "fish_sauce": {
+   "name": "ਫ਼ਿਸ਼ ਸੌਸ",
+   "aka": [
+    "fish sauce",
+    "nam pla"
+   ]
+  },
+  "oyster_sauce": {
+   "name": "ਓਇਸਟਰ ਸੌਸ",
+   "aka": [
+    "oyster sauce"
+   ]
+  },
+  "hoisin_sauce": {
+   "name": "ਹੋਇਸਿਨ ਸੌਸ",
+   "aka": [
+    "hoisin"
+   ]
+  },
+  "doubanjiang": {
+   "name": "ਚਿੱਲੀ ਬੀਨ ਪੇਸਟ (ਦੋਬਾਨਜਿਆਂਗ)",
+   "aka": [
+    "doubanjiang",
+    "chili bean paste"
+   ]
+  },
+  "fermented_black_beans": {
+   "name": "ਖ਼ਮੀਰੀ ਕਾਲੀ ਸੋਇਆਬੀਨ (ਡੌਚੀ)",
+   "aka": [
+    "douchi",
+    "fermented black beans"
+   ]
+  },
+  "gochujang": {
+   "name": "ਗੋਚੁਜਾਂਗ (ਕੋਰੀਆਈ ਮਿਰਚ ਪੇਸਟ)",
+   "aka": [
+    "gochujang"
+   ]
+  },
+  "doenjang": {
+   "name": "ਦੋਏਨਜਾਂਗ (ਕੋਰੀਆਈ ਸੋਇਆਬੀਨ ਪੇਸਟ)",
+   "aka": [
+    "doenjang"
+   ]
+  },
+  "miso": {
+   "name": "ਮਿਸੋ ਪੇਸਟ",
+   "aka": [
+    "miso"
+   ]
+  },
+  "mirin": {
+   "name": "ਮਿਰਿਨ",
+   "aka": [
+    "mirin"
+   ]
+  },
+  "sake": {
+   "name": "ਸਾਕੇ (ਕੁਕਿੰਗ ਰਾਈਸ ਵਾਈਨ)",
+   "aka": [
+    "sake",
+    "rice wine"
+   ]
+  },
+  "shaoxing_wine": {
+   "name": "ਸ਼ਾਓਸ਼ਿੰਗ ਵਾਈਨ",
+   "aka": [
+    "Shaoxing wine",
+    "Chinese cooking wine"
+   ]
+  },
+  "sweet_chili_sauce": {
+   "name": "ਸਵੀਟ ਚਿੱਲੀ ਸੌਸ",
+   "aka": [
+    "sweet chili sauce"
+   ]
+  },
+  "sriracha": {
+   "name": "ਰੈੱਡ ਚਿੱਲੀ ਸੌਸ",
+   "aka": [
+    "red chilli sauce",
+    "sriracha",
+    "chili sauce"
+   ]
+  },
+  "green_chili_sauce": {
+   "name": "ਗ੍ਰੀਨ ਚਿੱਲੀ ਸੌਸ",
+   "aka": [
+    "green chilli sauce",
+    "hari mirch sauce"
+   ]
+  },
+  "hot_sauce": {
+   "name": "ਹੌਟ ਸੌਸ",
+   "aka": [
+    "hot sauce",
+    "pepper sauce"
+   ]
+  },
+  "sambal_oelek": {
+   "name": "ਸੰਬਲ (ਮਿਰਚ ਪੇਸਟ)",
+   "aka": [
+    "sambal",
+    "chili paste"
+   ]
+  },
+  "shrimp_paste": {
+   "name": "ਝੀਂਗਾ ਪੇਸਟ (ਬੇਲਾਕਨ)",
+   "aka": [
+    "shrimp paste",
+    "belacan"
+   ]
+  },
+  "red_curry_paste": {
+   "name": "ਥਾਈ ਰੈੱਡ ਕਰੀ ਪੇਸਟ",
+   "aka": [
+    "red curry paste"
+   ]
+  },
+  "green_curry_paste": {
+   "name": "ਥਾਈ ਗ੍ਰੀਨ ਕਰੀ ਪੇਸਟ",
+   "aka": [
+    "green curry paste"
+   ]
+  },
+  "japanese_curry_roux": {
+   "name": "ਜਪਾਨੀ ਕਰੀ ਰੂ (ਕਰੀ ਕਿਊਬ)",
+   "aka": [
+    "curry roux"
+   ]
+  },
+  "dashi": {
+   "name": "ਦਾਸ਼ੀ (ਜਪਾਨੀ ਸਟੌਕ)",
+   "aka": [
+    "dashi"
+   ]
+  },
+  "bonito_flakes": {
+   "name": "ਬੋਨੀਟੋ ਫ਼ਲੇਕਸ (ਕਾਤਸੁਓਬੁਸ਼ੀ)",
+   "aka": [
+    "katsuobushi",
+    "bonito flakes"
+   ]
+  },
+  "kombu": {
+   "name": "ਕੋਂਬੂ (ਸੁੱਕੀ ਸਮੁੰਦਰੀ ਘਾਹ)",
+   "aka": [
+    "kombu",
+    "kelp"
+   ]
+  },
+  "nori": {
+   "name": "ਨੋਰੀ ਸ਼ੀਟਾਂ (ਸਮੁੰਦਰੀ ਘਾਹ)",
+   "aka": [
+    "nori",
+    "seaweed"
+   ]
+  },
+  "wakame": {
+   "name": "ਵਾਕਾਮੇ (ਸੁੱਕੀ ਸਮੁੰਦਰੀ ਘਾਹ)",
+   "aka": [
+    "wakame"
+   ]
+  },
+  "worcestershire_sauce": {
+   "name": "ਵੂਸਟਰਸ਼ਾਇਰ ਸੌਸ",
+   "aka": [
+    "Worcestershire sauce"
+   ]
+  },
+  "tomato_ketchup": {
+   "name": "ਟਮਾਟਰ ਕੈਚਅੱਪ (ਟਮਾਟੋ ਸੌਸ)",
+   "aka": [
+    "ketchup",
+    "tomato sauce"
+   ]
+  },
+  "bbq_sauce": {
+   "name": "ਬਾਰਬੀਕਿਊ ਸੌਸ",
+   "aka": [
+    "BBQ sauce"
+   ]
+  },
+  "mayonnaise": {
+   "name": "ਮੇਯੋਨੀਜ਼",
+   "aka": [
+    "mayo",
+    "mayonnaise"
+   ]
+  },
+  "prepared_mustard": {
+   "name": "ਮਸਟਰਡ ਸੌਸ (ਰਾਈ ਦੀ ਚਟਣੀ)",
+   "aka": [
+    "mustard",
+    "Dijon mustard",
+    "kasundi"
+   ]
+  },
+  "harissa": {
+   "name": "ਹਰੀਸਾ",
+   "aka": [
+    "harissa"
+   ]
+  },
+  "chipotle_in_adobo": {
+   "name": "ਅਡੋਬੋ ਵਿੱਚ ਚਿਪੋਟਲੇ ਮਿਰਚ",
+   "aka": [
+    "chipotle"
+   ]
+  },
+  "aji_amarillo_paste": {
+   "name": "ਆਹੀ ਅਮਾਰੀਓ ਪੇਸਟ (ਪੀਲੀ ਮਿਰਚ)",
+   "aka": [
+    "aji amarillo"
+   ]
+  },
+  "tahini": {
+   "name": "ਤਾਹਿਨੀ (ਤਿਲਾਂ ਦਾ ਪੇਸਟ)",
+   "aka": [
+    "tahini",
+    "sesame paste"
+   ]
+  },
+  "peanut_butter": {
+   "name": "ਪੀਨਟ ਬਟਰ",
+   "aka": [
+    "peanut butter"
+   ]
+  },
+  "pomegranate_molasses": {
+   "name": "ਅਨਾਰ ਦਾ ਸ਼ੀਰਾ",
+   "aka": [
+    "pomegranate molasses"
+   ]
+  },
+  "tamarind": {
+   "name": "ਇਮਲੀ",
+   "aka": [
+    "imli",
+    "tamarind"
+   ]
+  },
+  "tamarind_paste": {
+   "name": "ਇਮਲੀ ਦਾ ਪੇਸਟ",
+   "aka": [
+    "imli paste",
+    "tamarind paste"
+   ]
+  },
+  "ginger_garlic_paste": {
+   "name": "ਅਦਰਕ-ਲਸਣ ਦਾ ਪੇਸਟ",
+   "aka": [
+    "ginger garlic paste",
+    "adrak lehsun paste"
+   ]
+  },
+  "fried_onions": {
+   "name": "ਤਲੇ ਹੋਏ ਪਿਆਜ਼ (ਬਿਰਿਸਤਾ)",
+   "aka": [
+    "birista",
+    "fried onions"
+   ]
+  },
+  "mango_pickle": {
+   "name": "ਅੰਬ ਦਾ ਅਚਾਰ",
+   "aka": [
+    "aam ka achaar",
+    "mango pickle",
+    "achar"
+   ]
+  },
+  "kimchi": {
+   "name": "ਕਿਮਚੀ",
+   "aka": [
+    "kimchi"
+   ]
+  },
+  "sauerkraut": {
+   "name": "ਸਾਵਰਕਰਾਊਟ (ਖੱਟੀ ਬੰਦ ਗੋਭੀ)",
+   "aka": [
+    "sauerkraut"
+   ]
+  },
+  "dill_pickles": {
+   "name": "ਖੀਰੇ ਦਾ ਅਚਾਰ (ਗਰਕਿਨ)",
+   "aka": [
+    "gherkins",
+    "pickles"
+   ]
+  },
+  "preserved_lemon": {
+   "name": "ਨਮਕ ਵਿੱਚ ਰੱਖੇ ਨਿੰਬੂ",
+   "aka": [
+    "preserved lemon"
+   ]
+  },
+  "olives": {
+   "name": "ਜ਼ੈਤੂਨ (ਔਲਿਵ)",
+   "aka": [
+    "olives"
+   ]
+  },
+  "capers": {
+   "name": "ਕੇਪਰਜ਼",
+   "aka": [
+    "capers"
+   ]
+  },
+  "canned_ackee": {
+   "name": "ਐਕੀ (ਡੱਬਾਬੰਦ)",
+   "aka": [
+    "ackee"
+   ]
+  },
+  "canned_tomatoes": {
+   "name": "ਡੱਬਾਬੰਦ ਟਮਾਟਰ",
+   "aka": [
+    "canned tomatoes"
+   ]
+  },
+  "tomato_puree": {
+   "name": "ਟਮਾਟਰ ਪਿਊਰੀ",
+   "aka": [
+    "tomato puree",
+    "passata"
+   ]
+  },
+  "tomato_paste": {
+   "name": "ਟਮਾਟਰ ਪੇਸਟ",
+   "aka": [
+    "tomato paste"
+   ]
+  },
+  "chicken_stock": {
+   "name": "ਚਿਕਨ ਸਟੌਕ (ਯਖ਼ਨੀ)",
+   "aka": [
+    "chicken stock",
+    "yakhni"
+   ]
+  },
+  "beef_stock": {
+   "name": "ਬੀਫ਼ ਸਟੌਕ",
+   "aka": [
+    "beef stock"
+   ]
+  },
+  "vegetable_stock": {
+   "name": "ਵੈਜੀਟੇਬਲ ਸਟੌਕ (ਸਬਜ਼ੀਆਂ ਦਾ ਪਾਣੀ)",
+   "aka": [
+    "vegetable stock"
+   ]
+  },
+  "stock_cube": {
+   "name": "ਸਟੌਕ ਕਿਊਬ (ਮੈਗੀ ਕਿਊਬ)",
+   "aka": [
+    "stock cube",
+    "bouillon"
+   ]
+  },
+  "coconut_milk": {
+   "name": "ਨਾਰੀਅਲ ਦਾ ਦੁੱਧ",
+   "aka": [
+    "coconut milk",
+    "nariyal doodh"
+   ]
+  },
+  "coconut_cream": {
+   "name": "ਨਾਰੀਅਲ ਕਰੀਮ (ਗਾੜ੍ਹਾ ਨਾਰੀਅਲ ਦੁੱਧ)",
+   "aka": [
+    "coconut cream"
+   ]
+  },
+  "desiccated_coconut": {
+   "name": "ਸੁੱਕਾ ਨਾਰੀਅਲ (ਬੁਰਾਦਾ)",
+   "aka": [
+    "desiccated coconut",
+    "khopra",
+    "ਖੋਪਾ"
+   ]
+  },
+  "coconut_water": {
+   "name": "ਨਾਰੀਅਲ ਪਾਣੀ",
+   "aka": [
+    "coconut water"
+   ]
+  },
+  "sugar": {
+   "name": "ਖੰਡ (ਚੀਨੀ)",
+   "aka": [
+    "sugar",
+    "cheeni",
+    "chini",
+    "ਚੀਨੀ"
+   ]
+  },
+  "brown_sugar": {
+   "name": "ਬ੍ਰਾਊਨ ਸ਼ੂਗਰ",
+   "aka": [
+    "brown sugar"
+   ]
+  },
+  "powdered_sugar": {
+   "name": "ਪੀਸੀ ਖੰਡ (ਬੂਰਾ)",
+   "aka": [
+    "icing sugar",
+    "powdered sugar",
+    "bura",
+    "ਪੀਸੀ ਚੀਨੀ"
+   ]
+  }
+ }
+}
