@@ -2394,6 +2394,2064 @@
     "bura",
     "ਪੀਸੀ ਚੀਨੀ"
    ]
+  },
+  "jaggery": {
+   "name": "ਗੁੜ",
+   "aka": [
+    "gur",
+    "gud",
+    "jaggery",
+    "ਸ਼ੱਕਰ"
+   ]
+  },
+  "palm_sugar": {
+   "name": "ਤਾੜ ਦਾ ਗੁੜ (ਨਲੇਨ ਗੁੜ)",
+   "aka": [
+    "palm sugar",
+    "nolen gur"
+   ]
+  },
+  "honey": {
+   "name": "ਸ਼ਹਿਦ",
+   "aka": [
+    "shahad",
+    "honey"
+   ]
+  },
+  "maple_syrup": {
+   "name": "ਮੇਪਲ ਸਿਰਪ",
+   "aka": [
+    "maple syrup"
+   ]
+  },
+  "golden_syrup": {
+   "name": "ਗੋਲਡਨ ਸਿਰਪ",
+   "aka": [
+    "golden syrup"
+   ]
+  },
+  "rose_syrup": {
+   "name": "ਗੁਲਾਬ ਸ਼ਰਬਤ",
+   "aka": [
+    "rose syrup",
+    "rooh afza",
+    "ਰੂਹ ਅਫ਼ਜ਼ਾ"
+   ]
+  },
+  "gulkand": {
+   "name": "ਗੁਲਕੰਦ",
+   "aka": [
+    "gulkand"
+   ]
+  },
+  "fruit_jam": {
+   "name": "ਫ਼ਰੂਟ ਜੈਮ",
+   "aka": [
+    "jam"
+   ]
+  },
+  "dates": {
+   "name": "ਖਜੂਰ",
+   "aka": [
+    "khajur",
+    "khajoor",
+    "dates",
+    "ਛੁਹਾਰੇ"
+   ]
+  },
+  "baking_soda": {
+   "name": "ਮਿੱਠਾ ਸੋਡਾ (ਖਾਣ ਵਾਲਾ ਸੋਡਾ)",
+   "aka": [
+    "baking soda",
+    "meetha soda"
+   ]
+  },
+  "baking_powder": {
+   "name": "ਬੇਕਿੰਗ ਪਾਊਡਰ",
+   "aka": [
+    "baking powder"
+   ]
+  },
+  "dry_yeast": {
+   "name": "ਡਰਾਈ ਯੀਸਟ (ਖ਼ਮੀਰ)",
+   "aka": [
+    "yeast",
+    "khameer"
+   ]
+  },
+  "cocoa_powder": {
+   "name": "ਕੋਕੋ ਪਾਊਡਰ",
+   "aka": [
+    "cocoa"
+   ]
+  },
+  "dark_chocolate": {
+   "name": "ਡਾਰਕ ਚੌਕਲੇਟ",
+   "aka": [
+    "dark chocolate",
+    "chocolate"
+   ]
+  },
+  "vanilla_extract": {
+   "name": "ਵਨੀਲਾ ਐਸੈਂਸ",
+   "aka": [
+    "vanilla essence",
+    "vanilla"
+   ]
+  },
+  "gelatin": {
+   "name": "ਜਿਲੇਟਿਨ",
+   "aka": [
+    "gelatin"
+   ]
+  },
+  "agar_agar": {
+   "name": "ਅਗਰ-ਅਗਰ (ਚਾਈਨਾ ਗ੍ਰਾਸ)",
+   "aka": [
+    "agar agar",
+    "china grass"
+   ]
+  },
+  "cornstarch": {
+   "name": "ਕੌਰਨਫ਼ਲੋਰ (ਮੱਕੀ ਦਾ ਸਟਾਰਚ)",
+   "aka": [
+    "cornflour",
+    "cornstarch"
+   ]
+  },
+  "tapioca_starch": {
+   "name": "ਟੈਪੀਓਕਾ ਸਟਾਰਚ (ਸਾਬੂਦਾਣਾ ਆਟਾ)",
+   "aka": [
+    "tapioca starch"
+   ]
+  },
+  "custard_powder": {
+   "name": "ਕਸਟਰਡ ਪਾਊਡਰ",
+   "aka": [
+    "custard powder"
+   ]
+  },
+  "saffron": {
+   "name": "ਕੇਸਰ",
+   "aka": [
+    "kesar",
+    "zafran",
+    "saffron"
+   ]
+  },
+  "rose_water": {
+   "name": "ਗੁਲਾਬ ਜਲ",
+   "aka": [
+    "gulab jal",
+    "rose water"
+   ]
+  },
+  "kewra_water": {
+   "name": "ਕੇਵੜਾ ਜਲ",
+   "aka": [
+    "kewra",
+    "kewda"
+   ]
+  },
+  "orange_blossom_water": {
+   "name": "ਸੰਤਰੇ ਦੇ ਫੁੱਲਾਂ ਦਾ ਪਾਣੀ",
+   "aka": [
+    "orange blossom water"
+   ]
+  },
+  "dried_hibiscus": {
+   "name": "ਗੁੜਹਲ ਦੇ ਸੁੱਕੇ ਫੁੱਲ",
+   "aka": [
+    "hibiscus",
+    "sorrel"
+   ]
+  },
+  "peanuts": {
+   "name": "ਮੂੰਗਫਲੀ",
+   "aka": [
+    "moongphali",
+    "peanuts"
+   ]
+  },
+  "cashews": {
+   "name": "ਕਾਜੂ",
+   "aka": [
+    "kaju",
+    "cashews"
+   ]
+  },
+  "almonds": {
+   "name": "ਬਦਾਮ",
+   "aka": [
+    "badam",
+    "almonds"
+   ]
+  },
+  "almond_flour": {
+   "name": "ਬਦਾਮਾਂ ਦਾ ਆਟਾ",
+   "aka": [
+    "almond flour",
+    "badam atta"
+   ]
+  },
+  "pistachios": {
+   "name": "ਪਿਸਤਾ",
+   "aka": [
+    "pista",
+    "pistachios"
+   ]
+  },
+  "walnuts": {
+   "name": "ਅਖਰੋਟ",
+   "aka": [
+    "akhrot",
+    "walnuts"
+   ]
+  },
+  "pine_nuts": {
+   "name": "ਚਿਲਗੋਜ਼ਾ",
+   "aka": [
+    "chilgoza",
+    "pine nuts"
+   ]
+  },
+  "pecans": {
+   "name": "ਪੀਕਨ ਨਟਸ",
+   "aka": [
+    "pecans"
+   ]
+  },
+  "candlenuts": {
+   "name": "ਕੈਂਡਲਨਟ (ਕੇਮਿਰੀ)",
+   "aka": [
+    "candlenuts",
+    "kemiri"
+   ]
+  },
+  "chironji": {
+   "name": "ਚਿਰੌਂਜੀ",
+   "aka": [
+    "chironji",
+    "charoli"
+   ]
+  },
+  "makhana": {
+   "name": "ਮਖਾਣੇ",
+   "aka": [
+    "makhana",
+    "fox nuts",
+    "ਮਖਾਨਾ"
+   ]
+  },
+  "sesame_seeds": {
+   "name": "ਤਿਲ (ਚਿੱਟੇ)",
+   "aka": [
+    "til",
+    "sesame"
+   ]
+  },
+  "black_sesame_seeds": {
+   "name": "ਕਾਲੇ ਤਿਲ",
+   "aka": [
+    "kala til",
+    "black sesame"
+   ]
+  },
+  "poppy_seeds": {
+   "name": "ਖਸਖਸ",
+   "aka": [
+    "khus khus",
+    "poppy seeds"
+   ]
+  },
+  "melon_seeds": {
+   "name": "ਮਗਜ਼ (ਖਰਬੂਜੇ ਦੇ ਬੀਜ)",
+   "aka": [
+    "magaz",
+    "char magaz",
+    "melon seeds"
+   ]
+  },
+  "egusi": {
+   "name": "ਏਗੂਸੀ (ਪੀਸੇ ਖਰਬੂਜੇ ਦੇ ਬੀਜ)",
+   "aka": [
+    "egusi"
+   ]
+  },
+  "pumpkin_seeds": {
+   "name": "ਕੱਦੂ ਦੇ ਬੀਜ",
+   "aka": [
+    "pumpkin seeds",
+    "pepitas"
+   ]
+  },
+  "chia_seeds": {
+   "name": "ਚੀਆ ਸੀਡਜ਼",
+   "aka": [
+    "chia"
+   ]
+  },
+  "basil_seeds": {
+   "name": "ਤੁਖਮਲੰਗਾ (ਸਬਜਾ)",
+   "aka": [
+    "sabja",
+    "tukmaria",
+    "basil seeds",
+    "tukhmalanga"
+   ]
+  },
+  "raisins": {
+   "name": "ਸੌਗੀ (ਕਿਸ਼ਮਿਸ਼)",
+   "aka": [
+    "kishmish",
+    "raisins",
+    "saugi"
+   ]
+  },
+  "dried_apricots": {
+   "name": "ਸੁੱਕੀ ਖ਼ੁਰਮਾਨੀ",
+   "aka": [
+    "khubani",
+    "dried apricots"
+   ]
+  },
+  "dried_figs": {
+   "name": "ਅੰਜੀਰ",
+   "aka": [
+    "anjeer",
+    "figs"
+   ]
+  },
+  "dried_barberries": {
+   "name": "ਜ਼ਰਿਸ਼ਕ (ਸੁੱਕੀ ਬਾਰਬੇਰੀ)",
+   "aka": [
+    "zereshk",
+    "barberries"
+   ]
+  },
+  "ker_sangri": {
+   "name": "ਕੇਰ ਸਾਂਗਰੀ",
+   "aka": [
+    "ker sangri"
+   ]
+  },
+  "water": {
+   "name": "ਪਾਣੀ",
+   "aka": [
+    "pani",
+    "water"
+   ]
+  },
+  "ice": {
+   "name": "ਬਰਫ਼",
+   "aka": [
+    "barf",
+    "ice"
+   ]
+  },
+  "soda_water": {
+   "name": "ਸੋਡਾ ਵਾਟਰ",
+   "aka": [
+    "soda",
+    "club soda"
+   ]
+  },
+  "orange_juice": {
+   "name": "ਸੰਤਰੇ ਦਾ ਜੂਸ",
+   "aka": [
+    "orange juice"
+   ]
+  },
+  "tea_leaves": {
+   "name": "ਚਾਹ ਪੱਤੀ",
+   "aka": [
+    "chai patti",
+    "tea"
+   ]
+  },
+  "coffee_powder": {
+   "name": "ਕੌਫ਼ੀ ਪਾਊਡਰ (ਫ਼ਿਲਟਰ ਕੌਫ਼ੀ)",
+   "aka": [
+    "coffee",
+    "filter coffee"
+   ]
+  },
+  "instant_coffee": {
+   "name": "ਇੰਸਟੈਂਟ ਕੌਫ਼ੀ",
+   "aka": [
+    "instant coffee"
+   ]
+  },
+  "red_wine": {
+   "name": "ਰੈੱਡ ਵਾਈਨ",
+   "aka": [
+    "red wine"
+   ]
+  },
+  "white_wine": {
+   "name": "ਵਾਈਟ ਵਾਈਨ",
+   "aka": [
+    "white wine"
+   ]
+  },
+  "beer": {
+   "name": "ਬੀਅਰ",
+   "aka": [
+    "beer"
+   ]
+  },
+  "onion": {
+   "name": "ਪਿਆਜ਼",
+   "aka": [
+    "pyaz",
+    "pyaaz",
+    "onion",
+    "ਗੰਢਾ"
+   ]
+  },
+  "red_onion": {
+   "name": "ਲਾਲ ਪਿਆਜ਼",
+   "aka": [
+    "red onion"
+   ]
+  },
+  "shallot": {
+   "name": "ਛੋਟੇ ਪਿਆਜ਼ (ਸਾਂਬਰ ਪਿਆਜ਼)",
+   "aka": [
+    "shallots",
+    "sambar onion"
+   ]
+  },
+  "spring_onion": {
+   "name": "ਹਰਾ ਪਿਆਜ਼",
+   "aka": [
+    "spring onion",
+    "scallion",
+    "hara pyaz"
+   ]
+  },
+  "leek": {
+   "name": "ਲੀਕ (ਵਲੈਤੀ ਹਰਾ ਪਿਆਜ਼)",
+   "aka": [
+    "leek"
+   ]
+  },
+  "chives": {
+   "name": "ਚਾਈਵਜ਼",
+   "aka": [
+    "chives"
+   ]
+  },
+  "garlic": {
+   "name": "ਲਸਣ",
+   "aka": [
+    "lehsun",
+    "lasan",
+    "garlic"
+   ]
+  },
+  "ginger": {
+   "name": "ਅਦਰਕ",
+   "aka": [
+    "adrak",
+    "ginger"
+   ]
+  },
+  "fresh_turmeric": {
+   "name": "ਕੱਚੀ ਹਲਦੀ",
+   "aka": [
+    "kachi haldi",
+    "fresh turmeric"
+   ]
+  },
+  "galangal": {
+   "name": "ਗਲੰਗਲ (ਥਾਈ ਅਦਰਕ)",
+   "aka": [
+    "galangal"
+   ]
+  },
+  "potato": {
+   "name": "ਆਲੂ",
+   "aka": [
+    "aloo",
+    "potato"
+   ]
+  },
+  "baby_potato": {
+   "name": "ਛੋਟੇ ਆਲੂ",
+   "aka": [
+    "baby potatoes",
+    "chhote aloo"
+   ]
+  },
+  "sweet_potato": {
+   "name": "ਸ਼ਕਰਕੰਦੀ",
+   "aka": [
+    "shakarkandi",
+    "sweet potato"
+   ]
+  },
+  "carrot": {
+   "name": "ਗਾਜਰ",
+   "aka": [
+    "gajar",
+    "carrot"
+   ]
+  },
+  "beetroot": {
+   "name": "ਚੁਕੰਦਰ",
+   "aka": [
+    "chukandar",
+    "beetroot"
+   ]
+  },
+  "radish": {
+   "name": "ਮੂਲੀ",
+   "aka": [
+    "mooli",
+    "radish"
+   ]
+  },
+  "turnip": {
+   "name": "ਸ਼ਲਗਮ (ਗੋਂਗਲੂ)",
+   "aka": [
+    "shalgam",
+    "turnip",
+    "gongloo"
+   ]
+  },
+  "parsnip": {
+   "name": "ਪਾਰਸਨਿਪ (ਚਿੱਟੀ ਗਾਜਰ)",
+   "aka": [
+    "parsnip"
+   ]
+  },
+  "colocasia": {
+   "name": "ਅਰਬੀ",
+   "aka": [
+    "arbi",
+    "arvi",
+    "taro"
+   ]
+  },
+  "elephant_yam": {
+   "name": "ਜ਼ਿਮੀਕੰਦ (ਸੂਰਨ)",
+   "aka": [
+    "suran",
+    "jimikand",
+    "yam"
+   ]
+  },
+  "yam": {
+   "name": "ਰਤਾਲੂ",
+   "aka": [
+    "ratalu",
+    "yam"
+   ]
+  },
+  "cassava": {
+   "name": "ਕਸਾਵਾ (ਟੈਪੀਓਕਾ)",
+   "aka": [
+    "cassava",
+    "tapioca",
+    "yuca"
+   ]
+  },
+  "lotus_stem": {
+   "name": "ਕਮਲ ਕੱਕੜੀ (ਭੇਂ)",
+   "aka": [
+    "kamal kakdi",
+    "bhein",
+    "nadru",
+    "lotus stem"
+   ]
+  },
+  "water_chestnut": {
+   "name": "ਸਿੰਘਾੜਾ",
+   "aka": [
+    "singhara",
+    "water chestnut"
+   ]
+  },
+  "tomato": {
+   "name": "ਟਮਾਟਰ",
+   "aka": [
+    "tamatar",
+    "tomato"
+   ]
+  },
+  "cherry_tomato": {
+   "name": "ਚੈਰੀ ਟਮਾਟਰ",
+   "aka": [
+    "cherry tomatoes"
+   ]
+  },
+  "tomatillo": {
+   "name": "ਟੋਮਾਟੀਓ (ਛਿਲਕੇ ਵਾਲਾ ਹਰਾ ਟਮਾਟਰ)",
+   "aka": [
+    "tomatillo"
+   ]
+  },
+  "eggplant": {
+   "name": "ਵੱਡਾ ਬੈਂਗਣ (ਭੜਥੇ ਵਾਲਾ)",
+   "aka": [
+    "baingan",
+    "brinjal",
+    "eggplant",
+    "ਬਤਾਊਂ"
+   ]
+  },
+  "small_eggplant": {
+   "name": "ਛੋਟੇ ਬੈਂਗਣ",
+   "aka": [
+    "baby baingan",
+    "small brinjal"
+   ]
+  },
+  "okra": {
+   "name": "ਭਿੰਡੀ",
+   "aka": [
+    "bhindi",
+    "okra",
+    "ladies finger"
+   ]
+  },
+  "bell_pepper": {
+   "name": "ਸ਼ਿਮਲਾ ਮਿਰਚ",
+   "aka": [
+    "shimla mirch",
+    "capsicum"
+   ]
+  },
+  "red_bell_pepper": {
+   "name": "ਲਾਲ ਸ਼ਿਮਲਾ ਮਿਰਚ",
+   "aka": [
+    "red capsicum",
+    "red bell pepper"
+   ]
+  },
+  "yellow_bell_pepper": {
+   "name": "ਪੀਲੀ ਸ਼ਿਮਲਾ ਮਿਰਚ",
+   "aka": [
+    "yellow capsicum"
+   ]
+  },
+  "green_chili": {
+   "name": "ਹਰੀ ਮਿਰਚ",
+   "aka": [
+    "hari mirch",
+    "green chilli"
+   ]
+  },
+  "fresh_red_chili": {
+   "name": "ਤਾਜ਼ੀ ਲਾਲ ਮਿਰਚ",
+   "aka": [
+    "fresh red chilli"
+   ]
+  },
+  "bird_eye_chili": {
+   "name": "ਛੋਟੀ ਤਿੱਖੀ ਮਿਰਚ (ਬਰਡਜ਼ ਆਈ)",
+   "aka": [
+    "bird's eye chili",
+    "thai chili"
+   ]
+  },
+  "bhavnagri_chili": {
+   "name": "ਮੋਟੀ ਹਰੀ ਮਿਰਚ (ਪਕੌੜਿਆਂ ਵਾਲੀ)",
+   "aka": [
+    "bhavnagri mirch",
+    "bajji mirchi"
+   ]
+  },
+  "jalapeno": {
+   "name": "ਹਲਾਪੇਨੋ ਮਿਰਚ",
+   "aka": [
+    "jalapeno"
+   ]
+  },
+  "poblano": {
+   "name": "ਪੋਬਲਾਨੋ ਮਿਰਚ",
+   "aka": [
+    "poblano"
+   ]
+  },
+  "scotch_bonnet": {
+   "name": "ਸਕੌਚ ਬੋਨਟ ਮਿਰਚ",
+   "aka": [
+    "scotch bonnet",
+    "habanero"
+   ]
+  },
+  "cucumber": {
+   "name": "ਖੀਰਾ",
+   "aka": [
+    "kheera",
+    "cucumber",
+    "ਤਰ"
+   ]
+  },
+  "zucchini": {
+   "name": "ਜ਼ੁਕੀਨੀ",
+   "aka": [
+    "zucchini",
+    "courgette"
+   ]
+  },
+  "pumpkin": {
+   "name": "ਕੱਦੂ (ਹਲਵਾ ਕੱਦੂ)",
+   "aka": [
+    "kaddu",
+    "pumpkin",
+    "sitaphal",
+    "ਪੇਠਾ"
+   ]
+  },
+  "butternut_squash": {
+   "name": "ਬਟਰਨਟ ਸਕੁਐਸ਼",
+   "aka": [
+    "butternut squash"
+   ]
+  },
+  "bottle_gourd": {
+   "name": "ਘੀਆ (ਲੌਕੀ)",
+   "aka": [
+    "ghiya",
+    "lauki",
+    "bottle gourd",
+    "ਘੀਆ ਕੱਦੂ"
+   ]
+  },
+  "ridge_gourd": {
+   "name": "ਤੋਰੀ",
+   "aka": [
+    "tori",
+    "turai",
+    "ridge gourd"
+   ]
+  },
+  "bitter_gourd": {
+   "name": "ਕਰੇਲਾ",
+   "aka": [
+    "karela",
+    "bitter gourd"
+   ]
+  },
+  "snake_gourd": {
+   "name": "ਚਿਚਿੰਡਾ",
+   "aka": [
+    "chichinda",
+    "snake gourd"
+   ]
+  },
+  "ash_gourd": {
+   "name": "ਪੇਠਾ (ਚਿੱਟਾ ਕੱਦੂ)",
+   "aka": [
+    "petha",
+    "ash gourd"
+   ]
+  },
+  "ivy_gourd": {
+   "name": "ਕੁੰਦਰੂ (ਟਿੰਡੋਰਾ)",
+   "aka": [
+    "tindora",
+    "kundru",
+    "ivy gourd"
+   ]
+  },
+  "pointed_gourd": {
+   "name": "ਪਰਵਲ",
+   "aka": [
+    "parwal",
+    "pointed gourd"
+   ]
+  },
+  "chayote": {
+   "name": "ਚਾਊ-ਚਾਊ (ਇਸਕੁਸ਼)",
+   "aka": [
+    "chayote",
+    "chow chow"
+   ]
+  },
+  "drumstick": {
+   "name": "ਸੁਹਾਂਜਣੇ ਦੀਆਂ ਫਲੀਆਂ",
+   "aka": [
+    "sahjan",
+    "drumstick",
+    "moringa",
+    "ਸਹਿਜਨ"
+   ]
+  },
+  "raw_banana": {
+   "name": "ਕੱਚਾ ਕੇਲਾ",
+   "aka": [
+    "kachcha kela",
+    "raw banana"
+   ]
+  },
+  "plantain": {
+   "name": "ਪੱਕਿਆ ਪਲਾਂਟੇਨ (ਵੱਡਾ ਕੇਲਾ)",
+   "aka": [
+    "plantain"
+   ]
+  },
+  "banana_flower": {
+   "name": "ਕੇਲੇ ਦਾ ਫੁੱਲ",
+   "aka": [
+    "banana flower",
+    "mocha"
+   ]
+  },
+  "raw_jackfruit": {
+   "name": "ਕੱਚਾ ਕਟਹਲ",
+   "aka": [
+    "kathal",
+    "raw jackfruit"
+   ]
+  },
+  "bamboo_shoot": {
+   "name": "ਬਾਂਸ ਦੀਆਂ ਕੋਂਪਲਾਂ",
+   "aka": [
+    "bamboo shoots"
+   ]
+  },
+  "sweet_corn": {
+   "name": "ਸਵੀਟ ਕੌਰਨ (ਛੱਲੀ)",
+   "aka": [
+    "sweet corn",
+    "bhutta",
+    "ਛੱਲੀ",
+    "ਮੱਕੀ"
+   ]
+  },
+  "baby_corn": {
+   "name": "ਬੇਬੀ ਕੌਰਨ",
+   "aka": [
+    "baby corn"
+   ]
+  },
+  "cauliflower": {
+   "name": "ਫੁੱਲ ਗੋਭੀ",
+   "aka": [
+    "gobhi",
+    "phool gobi",
+    "cauliflower"
+   ]
+  },
+  "cabbage": {
+   "name": "ਬੰਦ ਗੋਭੀ",
+   "aka": [
+    "patta gobi",
+    "band gobhi",
+    "cabbage"
+   ]
+  },
+  "napa_cabbage": {
+   "name": "ਚੀਨੀ ਬੰਦ ਗੋਭੀ",
+   "aka": [
+    "napa cabbage",
+    "chinese cabbage"
+   ]
+  },
+  "bok_choy": {
+   "name": "ਬੋਕ ਚੌਏ",
+   "aka": [
+    "bok choy",
+    "pak choi"
+   ]
+  },
+  "gai_lan": {
+   "name": "ਚੀਨੀ ਬ੍ਰੋਕਲੀ (ਕਾਈ ਲਾਨ)",
+   "aka": [
+    "gai lan",
+    "Chinese broccoli"
+   ]
+  },
+  "broccoli": {
+   "name": "ਬ੍ਰੋਕਲੀ",
+   "aka": [
+    "broccoli",
+    "hari gobhi"
+   ]
+  },
+  "kohlrabi": {
+   "name": "ਗੰਢ ਗੋਭੀ",
+   "aka": [
+    "kohlrabi",
+    "ganth gobhi",
+    "knol khol"
+   ]
+  },
+  "green_peas": {
+   "name": "ਹਰੇ ਮਟਰ",
+   "aka": [
+    "matar",
+    "green peas",
+    "ਮਟਰ"
+   ]
+  },
+  "french_beans": {
+   "name": "ਫਲੀਆਂ (ਫ਼ਰੈਂਚ ਬੀਨਜ਼)",
+   "aka": [
+    "french beans",
+    "green beans",
+    "beans"
+   ]
+  },
+  "flat_beans": {
+   "name": "ਸੇਮ ਦੀਆਂ ਫਲੀਆਂ (ਪਾਪੜੀ)",
+   "aka": [
+    "sem",
+    "papdi",
+    "flat beans"
+   ]
+  },
+  "cluster_beans": {
+   "name": "ਗੁਆਰੇ ਦੀਆਂ ਫਲੀਆਂ",
+   "aka": [
+    "gavar",
+    "guar phali",
+    "cluster beans",
+    "ਗੁਆਰਾ"
+   ]
+  },
+  "yardlong_beans": {
+   "name": "ਲੰਮੀਆਂ ਫਲੀਆਂ (ਬਰਬਟੀ)",
+   "aka": [
+    "long beans",
+    "barbati"
+   ]
+  },
+  "bean_sprouts": {
+   "name": "ਪੁੰਗਰੀ ਮੂੰਗੀ (ਸਪਰਾਊਟਸ)",
+   "aka": [
+    "sprouts",
+    "moong sprouts",
+    "bean sprouts"
+   ]
+  },
+  "mushroom": {
+   "name": "ਖੁੰਬਾਂ (ਮਸ਼ਰੂਮ)",
+   "aka": [
+    "khumb",
+    "mushroom",
+    "ਮਸ਼ਰੂਮ"
+   ]
+  },
+  "shiitake": {
+   "name": "ਸ਼ਿਟਾਕੇ ਮਸ਼ਰੂਮ (ਤਾਜ਼ੇ)",
+   "aka": [
+    "shiitake"
+   ]
+  },
+  "dried_shiitake": {
+   "name": "ਸੁੱਕੇ ਸ਼ਿਟਾਕੇ ਮਸ਼ਰੂਮ",
+   "aka": [
+    "dried shiitake"
+   ]
+  },
+  "oyster_mushroom": {
+   "name": "ਢੀਂਗਰੀ ਖੁੰਬ (ਓਇਸਟਰ ਮਸ਼ਰੂਮ)",
+   "aka": [
+    "dhingri",
+    "oyster mushroom"
+   ]
+  },
+  "wood_ear_mushroom": {
+   "name": "ਵੁੱਡ ਈਅਰ ਮਸ਼ਰੂਮ (ਸੁੱਕੇ)",
+   "aka": [
+    "wood ear",
+    "black fungus"
+   ]
+  },
+  "celery": {
+   "name": "ਸੈਲਰੀ (ਅਜਮੋਦ)",
+   "aka": [
+    "celery",
+    "ajmoda"
+   ]
+  },
+  "fennel_bulb": {
+   "name": "ਸੌਂਫ ਦੀ ਗੰਢ (ਫ਼ੈਨਲ ਬਲਬ)",
+   "aka": [
+    "fennel bulb"
+   ]
+  },
+  "asparagus": {
+   "name": "ਐਸਪੈਰੇਗਸ (ਸ਼ਤਾਵਰੀ)",
+   "aka": [
+    "asparagus"
+   ]
+  },
+  "spinach": {
+   "name": "ਪਾਲਕ",
+   "aka": [
+    "palak",
+    "spinach"
+   ]
+  },
+  "fenugreek_leaves": {
+   "name": "ਹਰੀ ਮੇਥੀ",
+   "aka": [
+    "methi",
+    "fenugreek leaves",
+    "ਮੇਥੀ"
+   ]
+  },
+  "mustard_greens": {
+   "name": "ਸਰ੍ਹੋਂ ਦਾ ਸਾਗ",
+   "aka": [
+    "sarson",
+    "sarson ka saag",
+    "mustard greens",
+    "ਸਰ੍ਹੋਂ",
+    "ਸਾਗ"
+   ]
+  },
+  "bathua": {
+   "name": "ਬਾਥੂ",
+   "aka": [
+    "bathua",
+    "bathu"
+   ]
+  },
+  "amaranth_leaves": {
+   "name": "ਚੌਲਾਈ ਦਾ ਸਾਗ",
+   "aka": [
+    "chaulai",
+    "lal saag",
+    "amaranth"
+   ]
+  },
+  "colocasia_leaves": {
+   "name": "ਅਰਬੀ ਦੇ ਪੱਤੇ",
+   "aka": [
+    "arbi ke patte",
+    "patra",
+    "colocasia leaves"
+   ]
+  },
+  "sorrel_leaves": {
+   "name": "ਗੋਂਗੂਰਾ (ਅੰਬਾੜੀ ਦੇ ਪੱਤੇ)",
+   "aka": [
+    "gongura",
+    "ambadi"
+   ]
+  },
+  "moringa_leaves": {
+   "name": "ਸੁਹਾਂਜਣੇ ਦੇ ਪੱਤੇ",
+   "aka": [
+    "moringa leaves",
+    "sahjan patta"
+   ]
+  },
+  "water_spinach": {
+   "name": "ਕਲਮੀ ਸਾਗ",
+   "aka": [
+    "kangkong",
+    "water spinach"
+   ]
+  },
+  "jute_leaves": {
+   "name": "ਪਟਸਨ ਦੇ ਪੱਤੇ",
+   "aka": [
+    "jute leaves",
+    "molokhia"
+   ]
+  },
+  "ugu_leaves": {
+   "name": "ਉਗੂ ਪੱਤੇ (ਅਫ਼ਰੀਕੀ ਕੱਦੂ ਦੇ ਪੱਤੇ)",
+   "aka": [
+    "ugu"
+   ]
+  },
+  "collard_greens": {
+   "name": "ਹਾਕ ਸਾਗ (ਕੋਲਾਰਡ)",
+   "aka": [
+    "haak",
+    "collard greens"
+   ]
+  },
+  "kale": {
+   "name": "ਕੇਲ",
+   "aka": [
+    "kale"
+   ]
+  },
+  "lettuce": {
+   "name": "ਸਲਾਦ ਪੱਤਾ (ਆਈਸਬਰਗ)",
+   "aka": [
+    "lettuce",
+    "iceberg"
+   ]
+  },
+  "romaine": {
+   "name": "ਰੋਮੇਨ ਸਲਾਦ ਪੱਤਾ",
+   "aka": [
+    "romaine"
+   ]
+  },
+  "arugula": {
+   "name": "ਰਾਕੇਟ ਪੱਤੇ (ਅਰੁਗੁਲਾ)",
+   "aka": [
+    "rocket",
+    "arugula"
+   ]
+  },
+  "betel_leaves": {
+   "name": "ਪਾਨ ਦਾ ਪੱਤਾ",
+   "aka": [
+    "paan",
+    "betel leaves"
+   ]
+  },
+  "banana_leaf": {
+   "name": "ਕੇਲੇ ਦਾ ਪੱਤਾ",
+   "aka": [
+    "banana leaf"
+   ]
+  },
+  "coriander_leaves": {
+   "name": "ਹਰਾ ਧਨੀਆ",
+   "aka": [
+    "dhaniya",
+    "hara dhaniya",
+    "cilantro",
+    "ਧਨੀਆ"
+   ]
+  },
+  "mint_leaves": {
+   "name": "ਪੁਦੀਨਾ",
+   "aka": [
+    "pudina",
+    "mint"
+   ]
+  },
+  "curry_leaves": {
+   "name": "ਕੜੀ ਪੱਤਾ",
+   "aka": [
+    "kadi patta",
+    "curry leaves"
+   ]
+  },
+  "dill": {
+   "name": "ਸੋਏ ਦਾ ਸਾਗ",
+   "aka": [
+    "suva",
+    "sowa",
+    "dill",
+    "ਸੋਆ"
+   ]
+  },
+  "basil": {
+   "name": "ਬੇਸਿਲ (ਇਤਾਲਵੀ ਤੁਲਸੀ)",
+   "aka": [
+    "basil"
+   ]
+  },
+  "thai_basil": {
+   "name": "ਥਾਈ ਬੇਸਿਲ",
+   "aka": [
+    "thai basil",
+    "tulsi"
+   ]
+  },
+  "parsley": {
+   "name": "ਪਾਰਸਲੇ",
+   "aka": [
+    "parsley"
+   ]
+  },
+  "rosemary": {
+   "name": "ਰੋਜ਼ਮੇਰੀ (ਤਾਜ਼ੀ)",
+   "aka": [
+    "rosemary"
+   ]
+  },
+  "thyme": {
+   "name": "ਥਾਈਮ (ਤਾਜ਼ਾ)",
+   "aka": [
+    "thyme"
+   ]
+  },
+  "tarragon": {
+   "name": "ਟੈਰਾਗਨ (ਤਾਜ਼ਾ)",
+   "aka": [
+    "tarragon"
+   ]
+  },
+  "lemongrass": {
+   "name": "ਲੈਮਨਗ੍ਰਾਸ (ਹਰੀ ਚਾਹ)",
+   "aka": [
+    "lemongrass",
+    "hari chai"
+   ]
+  },
+  "kaffir_lime_leaves": {
+   "name": "ਕਾਫ਼ਿਰ ਲਾਈਮ ਦੇ ਪੱਤੇ",
+   "aka": [
+    "kaffir lime leaves"
+   ]
+  },
+  "pandan_leaves": {
+   "name": "ਪਾਂਡਨ ਦੇ ਪੱਤੇ",
+   "aka": [
+    "pandan"
+   ]
+  },
+  "lemon": {
+   "name": "ਨਿੰਬੂ",
+   "aka": [
+    "nimbu",
+    "lemon"
+   ]
+  },
+  "lemon_juice": {
+   "name": "ਨਿੰਬੂ ਦਾ ਰਸ",
+   "aka": [
+    "nimbu ras",
+    "lemon juice"
+   ]
+  },
+  "lime": {
+   "name": "ਕਾਗ਼ਜ਼ੀ ਨਿੰਬੂ",
+   "aka": [
+    "lime",
+    "kagzi nimbu"
+   ]
+  },
+  "lime_juice": {
+   "name": "ਕਾਗ਼ਜ਼ੀ ਨਿੰਬੂ ਦਾ ਰਸ",
+   "aka": [
+    "lime juice"
+   ]
+  },
+  "orange": {
+   "name": "ਸੰਤਰਾ",
+   "aka": [
+    "santra",
+    "orange",
+    "ਕਿੰਨੂ"
+   ]
+  },
+  "raw_mango": {
+   "name": "ਕੱਚਾ ਅੰਬ (ਅੰਬੀ)",
+   "aka": [
+    "kachcha aam",
+    "kairi",
+    "raw mango",
+    "ਅੰਬੀ"
+   ]
+  },
+  "mango": {
+   "name": "ਅੰਬ (ਪੱਕਿਆ)",
+   "aka": [
+    "aam",
+    "mango"
+   ]
+  },
+  "banana": {
+   "name": "ਕੇਲਾ",
+   "aka": [
+    "kela",
+    "banana"
+   ]
+  },
+  "apple": {
+   "name": "ਸੇਬ",
+   "aka": [
+    "seb",
+    "apple"
+   ]
+  },
+  "pear": {
+   "name": "ਨਾਸ਼ਪਾਤੀ",
+   "aka": [
+    "nashpati",
+    "pear"
+   ]
+  },
+  "pineapple": {
+   "name": "ਅਨਾਨਾਸ",
+   "aka": [
+    "ananas",
+    "pineapple"
+   ]
+  },
+  "papaya": {
+   "name": "ਪਪੀਤਾ (ਪੱਕਿਆ)",
+   "aka": [
+    "papita",
+    "papaya"
+   ]
+  },
+  "raw_papaya": {
+   "name": "ਕੱਚਾ ਪਪੀਤਾ",
+   "aka": [
+    "raw papaya",
+    "green papaya"
+   ]
+  },
+  "pomegranate": {
+   "name": "ਅਨਾਰ",
+   "aka": [
+    "anar",
+    "pomegranate"
+   ]
+  },
+  "grapes": {
+   "name": "ਅੰਗੂਰ",
+   "aka": [
+    "angoor",
+    "grapes"
+   ]
+  },
+  "watermelon": {
+   "name": "ਹਦਵਾਣਾ (ਤਰਬੂਜ਼)",
+   "aka": [
+    "tarbooz",
+    "watermelon",
+    "hadwana"
+   ]
+  },
+  "muskmelon": {
+   "name": "ਖਰਬੂਜ਼ਾ",
+   "aka": [
+    "kharbuja",
+    "muskmelon"
+   ]
+  },
+  "strawberry": {
+   "name": "ਸਟ੍ਰਾਬੇਰੀ",
+   "aka": [
+    "strawberry"
+   ]
+  },
+  "blueberries": {
+   "name": "ਬਲੂਬੇਰੀ",
+   "aka": [
+    "blueberries"
+   ]
+  },
+  "cherries": {
+   "name": "ਚੈਰੀ",
+   "aka": [
+    "cherries"
+   ]
+  },
+  "peach": {
+   "name": "ਆੜੂ",
+   "aka": [
+    "aadoo",
+    "peach"
+   ]
+  },
+  "plum": {
+   "name": "ਆਲੂਬੁਖਾਰਾ (ਤਾਜ਼ਾ)",
+   "aka": [
+    "aloo bukhara",
+    "plum",
+    "ਅਲੂਚਾ"
+   ]
+  },
+  "guava": {
+   "name": "ਅਮਰੂਦ",
+   "aka": [
+    "amrood",
+    "guava"
+   ]
+  },
+  "kiwi": {
+   "name": "ਕੀਵੀ",
+   "aka": [
+    "kiwi"
+   ]
+  },
+  "passion_fruit": {
+   "name": "ਪੈਸ਼ਨ ਫ਼ਰੂਟ",
+   "aka": [
+    "passion fruit"
+   ]
+  },
+  "ripe_jackfruit": {
+   "name": "ਪੱਕਿਆ ਕਟਹਲ",
+   "aka": [
+    "ripe jackfruit"
+   ]
+  },
+  "amla": {
+   "name": "ਔਲਾ",
+   "aka": [
+    "amla",
+    "aonla",
+    "Indian gooseberry",
+    "ਆਂਵਲਾ"
+   ]
+  },
+  "avocado": {
+   "name": "ਐਵੋਕਾਡੋ (ਬਟਰ ਫ਼ਰੂਟ)",
+   "aka": [
+    "avocado",
+    "butter fruit"
+   ]
+  },
+  "breadfruit": {
+   "name": "ਬ੍ਰੈੱਡਫ਼ਰੂਟ",
+   "aka": [
+    "breadfruit"
+   ]
+  },
+  "coconut": {
+   "name": "ਤਾਜ਼ਾ ਨਾਰੀਅਲ (ਕੱਦੂਕਸ ਕੀਤਾ)",
+   "aka": [
+    "nariyal",
+    "coconut"
+   ]
+  },
+  "salt": {
+   "name": "ਲੂਣ (ਨਮਕ)",
+   "aka": [
+    "namak",
+    "loon",
+    "salt",
+    "ਨਮਕ"
+   ]
+  },
+  "rock_salt": {
+   "name": "ਸੇਂਧਾ ਲੂਣ",
+   "aka": [
+    "sendha namak",
+    "rock salt",
+    "ਸੇਂਧਾ ਨਮਕ"
+   ]
+  },
+  "black_salt": {
+   "name": "ਕਾਲਾ ਲੂਣ",
+   "aka": [
+    "kala namak",
+    "black salt",
+    "ਕਾਲਾ ਨਮਕ"
+   ]
+  },
+  "turmeric_powder": {
+   "name": "ਹਲਦੀ",
+   "aka": [
+    "haldi",
+    "turmeric"
+   ]
+  },
+  "red_chili_powder": {
+   "name": "ਲਾਲ ਮਿਰਚ ਪਾਊਡਰ",
+   "aka": [
+    "lal mirch",
+    "red chilli powder",
+    "ਲਾਲ ਮਿਰਚ"
+   ]
+  },
+  "kashmiri_chili_powder": {
+   "name": "ਕਸ਼ਮੀਰੀ ਲਾਲ ਮਿਰਚ ਪਾਊਡਰ",
+   "aka": [
+    "kashmiri mirch",
+    "deggi mirch"
+   ]
+  },
+  "paprika": {
+   "name": "ਪਪਰਿਕਾ (ਮਿੱਠੀ)",
+   "aka": [
+    "paprika"
+   ]
+  },
+  "smoked_paprika": {
+   "name": "ਸਮੋਕਡ ਪਪਰਿਕਾ",
+   "aka": [
+    "smoked paprika"
+   ]
+  },
+  "chili_flakes": {
+   "name": "ਕੁੱਟੀ ਲਾਲ ਮਿਰਚ (ਚਿੱਲੀ ਫ਼ਲੇਕਸ)",
+   "aka": [
+    "chilli flakes",
+    "kuti lal mirch"
+   ]
+  },
+  "gochugaru": {
+   "name": "ਗੋਚੁਗਾਰੂ (ਕੋਰੀਆਈ ਮਿਰਚ ਫ਼ਲੇਕਸ)",
+   "aka": [
+    "gochugaru"
+   ]
+  },
+  "aleppo_pepper": {
+   "name": "ਅਲੈਪੋ ਮਿਰਚ",
+   "aka": [
+    "aleppo pepper",
+    "pul biber"
+   ]
+  },
+  "chili_powder_blend": {
+   "name": "ਅਮਰੀਕੀ ਚਿੱਲੀ ਪਾਊਡਰ (ਮਸਾਲਾ ਮਿਸ਼ਰਣ)",
+   "aka": [
+    "chili powder blend"
+   ]
+  },
+  "dried_red_chili": {
+   "name": "ਸਾਬਤ ਸੁੱਕੀ ਲਾਲ ਮਿਰਚ",
+   "aka": [
+    "sabut lal mirch",
+    "dried red chilli"
+   ]
+  },
+  "kashmiri_dried_chili": {
+   "name": "ਸਾਬਤ ਕਸ਼ਮੀਰੀ ਲਾਲ ਮਿਰਚ",
+   "aka": [
+    "kashmiri chillies"
+   ]
+  },
+  "ancho_chili": {
+   "name": "ਆਂਚੋ ਮਿਰਚ (ਸੁੱਕੀ)",
+   "aka": [
+    "ancho"
+   ]
+  },
+  "guajillo_chili": {
+   "name": "ਗੁਆਹੀਓ ਮਿਰਚ (ਸੁੱਕੀ)",
+   "aka": [
+    "guajillo"
+   ]
+  },
+  "sichuan_peppercorns": {
+   "name": "ਸਿਚੁਆਨ ਮਿਰਚ (ਟਿਮੁਰ)",
+   "aka": [
+    "sichuan pepper",
+    "timur"
+   ]
+  },
+  "tirphal": {
+   "name": "ਤਿਰਫਲ",
+   "aka": [
+    "tirphal",
+    "teppal"
+   ]
+  },
+  "cumin_seeds": {
+   "name": "ਜੀਰਾ",
+   "aka": [
+    "jeera",
+    "zeera",
+    "cumin"
+   ]
+  },
+  "cumin_powder": {
+   "name": "ਜੀਰਾ ਪਾਊਡਰ",
+   "aka": [
+    "jeera powder",
+    "cumin powder"
+   ]
+  },
+  "roasted_cumin_powder": {
+   "name": "ਭੁੰਨਿਆ ਜੀਰਾ ਪਾਊਡਰ",
+   "aka": [
+    "bhuna jeera",
+    "roasted cumin"
+   ]
+  },
+  "coriander_seeds": {
+   "name": "ਸਾਬਤ ਧਨੀਆ",
+   "aka": [
+    "sabut dhaniya",
+    "coriander seeds"
+   ]
+  },
+  "coriander_powder": {
+   "name": "ਧਨੀਆ ਪਾਊਡਰ",
+   "aka": [
+    "dhaniya powder",
+    "coriander powder",
+    "ਪੀਸਿਆ ਧਨੀਆ"
+   ]
+  },
+  "fennel_seeds": {
+   "name": "ਸੌਂਫ",
+   "aka": [
+    "saunf",
+    "fennel seeds"
+   ]
+  },
+  "fennel_powder": {
+   "name": "ਸੌਂਫ ਪਾਊਡਰ",
+   "aka": [
+    "saunf powder",
+    "fennel powder"
+   ]
+  },
+  "fenugreek_seeds": {
+   "name": "ਮੇਥੀ ਦਾਣਾ",
+   "aka": [
+    "methi dana",
+    "fenugreek seeds",
+    "ਮੇਥਰੇ"
+   ]
+  },
+  "kasuri_methi": {
+   "name": "ਕਸੂਰੀ ਮੇਥੀ",
+   "aka": [
+    "kasuri methi",
+    "dried fenugreek leaves"
+   ]
+  },
+  "mustard_seeds": {
+   "name": "ਰਾਈ (ਕਾਲੀ ਸਰ੍ਹੋਂ)",
+   "aka": [
+    "rai",
+    "mustard seeds"
+   ]
+  },
+  "yellow_mustard_seeds": {
+   "name": "ਪੀਲੀ ਸਰ੍ਹੋਂ",
+   "aka": [
+    "peeli sarson",
+    "yellow mustard seeds"
+   ]
+  },
+  "mustard_powder": {
+   "name": "ਰਾਈ ਪਾਊਡਰ",
+   "aka": [
+    "mustard powder",
+    "rai powder"
+   ]
+  },
+  "nigella_seeds": {
+   "name": "ਕਲੌਂਜੀ",
+   "aka": [
+    "kalonji",
+    "nigella",
+    "onion seeds"
+   ]
+  },
+  "ajwain": {
+   "name": "ਅਜਵਾਇਣ",
+   "aka": [
+    "ajwain",
+    "carom seeds"
+   ]
+  },
+  "shahi_jeera": {
+   "name": "ਸ਼ਾਹੀ ਜੀਰਾ (ਕਾਲਾ ਜੀਰਾ)",
+   "aka": [
+    "shahi jeera",
+    "kala jeera"
+   ]
+  },
+  "caraway_seeds": {
+   "name": "ਕੈਰਾਵੇ ਬੀਜ (ਵਲੈਤੀ ਜੀਰਾ)",
+   "aka": [
+    "caraway"
+   ]
+  },
+  "annatto_seeds": {
+   "name": "ਸੰਧੂਰੀ ਬੀਜ (ਅਨਾਟੋ)",
+   "aka": [
+    "annatto",
+    "achiote"
+   ]
+  },
+  "juniper_berries": {
+   "name": "ਜੂਨੀਪਰ ਬੇਰੀ",
+   "aka": [
+    "juniper"
+   ]
+  },
+  "black_peppercorns": {
+   "name": "ਸਾਬਤ ਕਾਲੀ ਮਿਰਚ",
+   "aka": [
+    "kali mirch",
+    "black peppercorns"
+   ]
+  },
+  "black_pepper": {
+   "name": "ਕਾਲੀ ਮਿਰਚ ਪਾਊਡਰ",
+   "aka": [
+    "kali mirch powder",
+    "black pepper"
+   ]
+  },
+  "white_pepper": {
+   "name": "ਚਿੱਟੀ ਮਿਰਚ ਪਾਊਡਰ",
+   "aka": [
+    "safed mirch",
+    "white pepper"
+   ]
+  },
+  "green_cardamom": {
+   "name": "ਛੋਟੀ ਇਲਾਇਚੀ",
+   "aka": [
+    "elaichi",
+    "choti elaichi",
+    "cardamom"
+   ]
+  },
+  "cardamom_powder": {
+   "name": "ਇਲਾਇਚੀ ਪਾਊਡਰ",
+   "aka": [
+    "elaichi powder",
+    "cardamom powder"
+   ]
+  },
+  "black_cardamom": {
+   "name": "ਵੱਡੀ ਇਲਾਇਚੀ",
+   "aka": [
+    "badi elaichi",
+    "black cardamom",
+    "ਮੋਟੀ ਇਲਾਇਚੀ"
+   ]
+  },
+  "cloves": {
+   "name": "ਲੌਂਗ",
+   "aka": [
+    "laung",
+    "cloves"
+   ]
+  },
+  "cinnamon_stick": {
+   "name": "ਦਾਲਚੀਨੀ",
+   "aka": [
+    "dalchini",
+    "cinnamon"
+   ]
+  },
+  "cinnamon_powder": {
+   "name": "ਦਾਲਚੀਨੀ ਪਾਊਡਰ",
+   "aka": [
+    "dalchini powder",
+    "cinnamon powder"
+   ]
+  },
+  "bay_leaf": {
+   "name": "ਤੇਜ ਪੱਤਾ",
+   "aka": [
+    "tej patta",
+    "bay leaf"
+   ]
+  },
+  "star_anise": {
+   "name": "ਚੱਕਰ ਫੁੱਲ (ਸਟਾਰ ਐਨੀਸ)",
+   "aka": [
+    "chakra phool",
+    "star anise"
+   ]
+  },
+  "mace": {
+   "name": "ਜਾਵਿਤਰੀ",
+   "aka": [
+    "javitri",
+    "mace"
+   ]
+  },
+  "nutmeg": {
+   "name": "ਜਾਇਫਲ",
+   "aka": [
+    "jaiphal",
+    "nutmeg"
+   ]
+  },
+  "allspice": {
+   "name": "ਆਲਸਪਾਈਸ",
+   "aka": [
+    "allspice"
+   ]
+  },
+  "dried_rose_petals": {
+   "name": "ਗੁਲਾਬ ਦੀਆਂ ਸੁੱਕੀਆਂ ਪੱਤੀਆਂ",
+   "aka": [
+    "rose petals"
+   ]
+  },
+  "stone_flower": {
+   "name": "ਪੱਥਰ ਦਾ ਫੁੱਲ (ਦਗੜ ਫੁੱਲ)",
+   "aka": [
+    "stone flower",
+    "dagad phool",
+    "kalpasi"
+   ]
+  },
+  "dried_lime": {
+   "name": "ਸੁੱਕਾ ਨਿੰਬੂ (ਲੂਮੀ)",
+   "aka": [
+    "loomi",
+    "dried lime",
+    "black lime"
+   ]
+  },
+  "kokum": {
+   "name": "ਕੋਕਮ",
+   "aka": [
+    "kokum"
+   ]
+  },
+  "kudampuli": {
+   "name": "ਕੁਦਮਪੁਲੀ (ਮਾਲਾਬਾਰ ਇਮਲੀ)",
+   "aka": [
+    "kudampuli",
+    "Malabar tamarind"
+   ]
+  },
+  "amchur": {
+   "name": "ਅਮਚੂਰ",
+   "aka": [
+    "amchur",
+    "amchoor",
+    "dry mango powder"
+   ]
+  },
+  "anardana": {
+   "name": "ਅਨਾਰਦਾਣਾ",
+   "aka": [
+    "anardana",
+    "ਅਨਾਰਦਾਨਾ"
+   ]
+  },
+  "sumac": {
+   "name": "ਸੁਮਾਕ",
+   "aka": [
+    "sumac"
+   ]
+  },
+  "dry_ginger_powder": {
+   "name": "ਸੁੰਢ",
+   "aka": [
+    "saunth",
+    "sonth",
+    "dry ginger",
+    "ਸੁੰਢ ਪਾਊਡਰ"
+   ]
+  },
+  "asafoetida": {
+   "name": "ਹਿੰਗ",
+   "aka": [
+    "hing",
+    "asafoetida"
+   ]
+  },
+  "garlic_powder": {
+   "name": "ਲਸਣ ਪਾਊਡਰ",
+   "aka": [
+    "garlic powder"
+   ]
+  },
+  "onion_powder": {
+   "name": "ਪਿਆਜ਼ ਪਾਊਡਰ",
+   "aka": [
+    "onion powder"
+   ]
+  },
+  "dried_oregano": {
+   "name": "ਓਰੇਗਾਨੋ",
+   "aka": [
+    "oregano"
+   ]
+  },
+  "dried_thyme": {
+   "name": "ਸੁੱਕਾ ਥਾਈਮ",
+   "aka": [
+    "dried thyme"
+   ]
+  },
+  "dried_rosemary": {
+   "name": "ਸੁੱਕੀ ਰੋਜ਼ਮੇਰੀ",
+   "aka": [
+    "dried rosemary"
+   ]
+  },
+  "dried_basil": {
+   "name": "ਸੁੱਕੀ ਬੇਸਿਲ",
+   "aka": [
+    "dried basil"
+   ]
+  },
+  "dried_mint": {
+   "name": "ਸੁੱਕਾ ਪੁਦੀਨਾ",
+   "aka": [
+    "dried mint",
+    "pudina powder"
+   ]
+  },
+  "dried_sage": {
+   "name": "ਸੁੱਕੀ ਸੇਜ",
+   "aka": [
+    "dried sage"
+   ]
+  },
+  "dried_marjoram": {
+   "name": "ਸੁੱਕਾ ਮਰਜੋਰਮ",
+   "aka": [
+    "marjoram"
+   ]
+  },
+  "dried_dill": {
+   "name": "ਸੁੱਕੇ ਸੋਏ",
+   "aka": [
+    "dried dill"
+   ]
+  },
+  "herbes_de_provence": {
+   "name": "ਏਰਬ ਦ ਪ੍ਰੋਵਾਂਸ (ਫ਼ਰਾਂਸੀਸੀ ਹਰਬ ਮਿਕਸ)",
+   "aka": [
+    "herbes de provence"
+   ]
+  },
+  "italian_seasoning": {
+   "name": "ਇਤਾਲਵੀ ਸੀਜ਼ਨਿੰਗ (ਮਿਕਸਡ ਹਰਬਜ਼)",
+   "aka": [
+    "italian seasoning",
+    "mixed herbs"
+   ]
+  },
+  "garam_masala": {
+   "name": "ਗਰਮ ਮਸਾਲਾ",
+   "aka": [
+    "garam masala"
+   ]
+  },
+  "chaat_masala": {
+   "name": "ਚਾਟ ਮਸਾਲਾ",
+   "aka": [
+    "chaat masala"
+   ]
+  },
+  "sambar_powder": {
+   "name": "ਸਾਂਬਰ ਮਸਾਲਾ",
+   "aka": [
+    "sambar powder"
+   ]
+  },
+  "rasam_powder": {
+   "name": "ਰਸਮ ਪਾਊਡਰ",
+   "aka": [
+    "rasam powder"
+   ]
+  },
+  "goda_masala": {
+   "name": "ਗੋਡਾ ਮਸਾਲਾ",
+   "aka": [
+    "goda masala"
+   ]
+  },
+  "pav_bhaji_masala": {
+   "name": "ਪਾਵ ਭਾਜੀ ਮਸਾਲਾ",
+   "aka": [
+    "pav bhaji masala"
+   ]
+  },
+  "chole_masala": {
+   "name": "ਛੋਲੇ ਮਸਾਲਾ",
+   "aka": [
+    "chole masala",
+    "chana masala"
+   ]
+  },
+  "biryani_masala": {
+   "name": "ਬਿਰਯਾਨੀ ਮਸਾਲਾ",
+   "aka": [
+    "biryani masala"
+   ]
+  },
+  "tandoori_masala": {
+   "name": "ਤੰਦੂਰੀ ਮਸਾਲਾ",
+   "aka": [
+    "tandoori masala"
+   ]
+  },
+  "meat_masala": {
+   "name": "ਮੀਟ ਮਸਾਲਾ",
+   "aka": [
+    "meat masala",
+    "chicken masala"
+   ]
+  },
+  "panch_phoron": {
+   "name": "ਪੰਚ ਫੋਰਨ",
+   "aka": [
+    "panch phoron",
+    "Bengali five spice"
+   ]
+  },
+  "curry_powder": {
+   "name": "ਕਰੀ ਪਾਊਡਰ",
+   "aka": [
+    "curry powder"
+   ]
+  },
+  "five_spice_powder": {
+   "name": "ਚੀਨੀ ਫ਼ਾਈਵ ਸਪਾਈਸ ਪਾਊਡਰ",
+   "aka": [
+    "five spice"
+   ]
+  },
+  "ras_el_hanout": {
+   "name": "ਰਾਸ ਅਲ ਹਾਨੂਤ (ਮੋਰੱਕੋ ਮਸਾਲਾ)",
+   "aka": [
+    "ras el hanout"
+   ]
+  },
+  "zaatar": {
+   "name": "ਜ਼ਾਤਰ",
+   "aka": [
+    "zaatar"
+   ]
+  },
+  "baharat": {
+   "name": "ਬਹਾਰਾਤ (ਸੱਤ ਮਸਾਲਾ)",
+   "aka": [
+    "baharat",
+    "seven spice"
+   ]
+  },
+  "berbere": {
+   "name": "ਬਰਬੇਰੇ (ਇਥੋਪੀਆਈ ਮਸਾਲਾ)",
+   "aka": [
+    "berbere"
+   ]
+  },
+  "mitmita": {
+   "name": "ਮਿਤਮਿਤਾ (ਇਥੋਪੀਆਈ ਤਿੱਖਾ ਮਸਾਲਾ)",
+   "aka": [
+    "mitmita"
+   ]
+  },
+  "hawaij": {
+   "name": "ਹਵਾਇਜ (ਯਮਨੀ ਮਸਾਲਾ)",
+   "aka": [
+    "hawaij"
+   ]
+  },
+  "advieh": {
+   "name": "ਅਦਵੀਏ (ਈਰਾਨੀ ਮਸਾਲਾ)",
+   "aka": [
+    "advieh"
+   ]
+  },
+  "khmeli_suneli": {
+   "name": "ਖ਼ਮੇਲੀ ਸੁਨੇਲੀ (ਜਾਰਜੀਆਈ ਮਸਾਲਾ)",
+   "aka": [
+    "khmeli suneli"
+   ]
+  },
+  "shichimi_togarashi": {
+   "name": "ਸ਼ਿਚਿਮੀ ਤੋਗਾਰਾਸ਼ੀ (ਜਪਾਨੀ ਮਿਰਚ ਮਸਾਲਾ)",
+   "aka": [
+    "shichimi togarashi"
+   ]
+  },
+  "cajun_seasoning": {
+   "name": "ਕੇਜਨ ਸੀਜ਼ਨਿੰਗ",
+   "aka": [
+    "cajun seasoning"
+   ]
+  },
+  "suya_spice": {
+   "name": "ਸੂਯਾ ਮਸਾਲਾ (ਯਾਜੀ)",
+   "aka": [
+    "suya spice",
+    "yaji"
+   ]
   }
  }
 }
