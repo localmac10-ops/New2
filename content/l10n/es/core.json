@@ -1,0 +1,6802 @@
+{
+ "ingredients": {
+  "salt": {
+   "name": "Sal",
+   "aka": [
+    "sal de mesa",
+    "sal marina",
+    "sal fina"
+   ]
+  },
+  "rock_salt": {
+   "name": "Sal de roca (sendha namak)",
+   "aka": [
+    "sendha namak",
+    "sal rosa del Himalaya",
+    "sal rosa"
+   ]
+  },
+  "black_salt": {
+   "name": "Sal negra (kala namak)",
+   "aka": [
+    "kala namak",
+    "sal negra india"
+   ]
+  },
+  "turmeric_powder": {
+   "name": "Cúrcuma en polvo",
+   "aka": [
+    "cúrcuma",
+    "haldi",
+    "palillo",
+    "azafrán de la India"
+   ]
+  },
+  "red_chili_powder": {
+   "name": "Chile rojo en polvo",
+   "aka": [
+    "ají molido",
+    "guindilla molida",
+    "cayena",
+    "chile en polvo",
+    "lal mirch"
+   ]
+  },
+  "kashmiri_chili_powder": {
+   "name": "Chile de Cachemira en polvo",
+   "aka": [
+    "kashmiri mirch",
+    "chile rojo suave en polvo",
+    "deggi mirch"
+   ]
+  },
+  "paprika": {
+   "name": "Pimentón dulce",
+   "aka": [
+    "paprika",
+    "páprika",
+    "pimentón"
+   ]
+  },
+  "smoked_paprika": {
+   "name": "Pimentón ahumado",
+   "aka": [
+    "pimentón de la Vera",
+    "paprika ahumada"
+   ]
+  },
+  "chili_flakes": {
+   "name": "Chile rojo en escamas",
+   "aka": [
+    "hojuelas de chile",
+    "guindilla triturada",
+    "ají triturado",
+    "peperoncino"
+   ]
+  },
+  "gochugaru": {
+   "name": "Gochugaru (chile coreano en escamas)",
+   "aka": [
+    "chile coreano",
+    "gochugaru"
+   ]
+  },
+  "aleppo_pepper": {
+   "name": "Pimienta de Alepo",
+   "aka": [
+    "pul biber",
+    "chile turco en escamas"
+   ]
+  },
+  "chili_powder_blend": {
+   "name": "Chili en polvo (mezcla estadounidense)",
+   "aka": [
+    "condimento para chili",
+    "chili powder"
+   ]
+  },
+  "dried_red_chili": {
+   "name": "Chiles rojos secos",
+   "aka": [
+    "guindillas secas",
+    "ají seco",
+    "chile de árbol",
+    "sukhi lal mirch"
+   ]
+  },
+  "kashmiri_dried_chili": {
+   "name": "Chiles secos de Cachemira",
+   "aka": [
+    "kashmiri mirch",
+    "chiles rojos suaves secos"
+   ]
+  },
+  "ancho_chili": {
+   "name": "Chile ancho (seco)",
+   "aka": [
+    "ancho",
+    "poblano seco"
+   ]
+  },
+  "guajillo_chili": {
+   "name": "Chile guajillo (seco)",
+   "aka": [
+    "guajillo"
+   ]
+  },
+  "sichuan_peppercorns": {
+   "name": "Pimienta de Sichuan",
+   "aka": [
+    "huajiao",
+    "timur",
+    "pimienta de Szechuan"
+   ]
+  },
+  "tirphal": {
+   "name": "Tirphal (pimienta de Goa)",
+   "aka": [
+    "teppal",
+    "triphal"
+   ]
+  },
+  "cumin_seeds": {
+   "name": "Comino en grano",
+   "aka": [
+    "comino",
+    "semillas de comino",
+    "jeera"
+   ]
+  },
+  "cumin_powder": {
+   "name": "Comino molido",
+   "aka": [
+    "comino en polvo",
+    "jeera en polvo"
+   ]
+  },
+  "roasted_cumin_powder": {
+   "name": "Comino tostado molido",
+   "aka": [
+    "bhuna jeera",
+    "comino tostado en polvo"
+   ]
+  },
+  "coriander_seeds": {
+   "name": "Semillas de cilantro",
+   "aka": [
+    "coriandro en grano",
+    "dhaniya",
+    "semillas de culantro"
+   ]
+  },
+  "coriander_powder": {
+   "name": "Cilantro molido",
+   "aka": [
+    "coriandro molido",
+    "dhaniya en polvo",
+    "cilantro en polvo"
+   ]
+  },
+  "fennel_seeds": {
+   "name": "Semillas de hinojo",
+   "aka": [
+    "hinojo en grano",
+    "saunf"
+   ]
+  },
+  "fennel_powder": {
+   "name": "Hinojo molido",
+   "aka": [
+    "hinojo en polvo",
+    "saunf en polvo"
+   ]
+  },
+  "fenugreek_seeds": {
+   "name": "Semillas de fenogreco",
+   "aka": [
+    "alholva",
+    "methi",
+    "fenogreco"
+   ]
+  },
+  "kasuri_methi": {
+   "name": "Hojas secas de fenogreco (kasuri methi)",
+   "aka": [
+    "kasuri methi",
+    "methi seco"
+   ]
+  },
+  "mustard_seeds": {
+   "name": "Semillas de mostaza negra",
+   "aka": [
+    "mostaza parda",
+    "rai",
+    "mostaza en grano"
+   ]
+  },
+  "yellow_mustard_seeds": {
+   "name": "Semillas de mostaza amarilla",
+   "aka": [
+    "mostaza blanca en grano"
+   ]
+  },
+  "mustard_powder": {
+   "name": "Mostaza en polvo",
+   "aka": [
+    "mostaza seca"
+   ]
+  },
+  "nigella_seeds": {
+   "name": "Semillas de nigella (kalonji)",
+   "aka": [
+    "kalonji",
+    "ajenuz",
+    "neguilla",
+    "comino negro"
+   ]
+  },
+  "ajwain": {
+   "name": "Ajwain (semillas de carom)",
+   "aka": [
+    "ajowan",
+    "carom",
+    "ajwain"
+   ]
+  },
+  "shahi_jeera": {
+   "name": "Comino negro (shahi jeera)",
+   "aka": [
+    "shahi jeera",
+    "kala jeera",
+    "comino real"
+   ]
+  },
+  "caraway_seeds": {
+   "name": "Alcaravea",
+   "aka": [
+    "semillas de alcaravea",
+    "kümmel",
+    "comino de prado"
+   ]
+  },
+  "annatto_seeds": {
+   "name": "Achiote (semillas)",
+   "aka": [
+    "achiote",
+    "onoto",
+    "bija",
+    "urucum"
+   ]
+  },
+  "juniper_berries": {
+   "name": "Bayas de enebro",
+   "aka": [
+    "enebro",
+    "nebrina"
+   ]
+  },
+  "black_peppercorns": {
+   "name": "Pimienta negra en grano",
+   "aka": [
+    "pimienta en grano",
+    "kali mirch"
+   ]
+  },
+  "black_pepper": {
+   "name": "Pimienta negra molida",
+   "aka": [
+    "pimienta",
+    "pimienta negra"
+   ]
+  },
+  "white_pepper": {
+   "name": "Pimienta blanca molida",
+   "aka": [
+    "pimienta blanca"
+   ]
+  },
+  "green_cardamom": {
+   "name": "Cardamomo verde (vainas)",
+   "aka": [
+    "cardamomo",
+    "elaichi"
+   ]
+  },
+  "cardamom_powder": {
+   "name": "Cardamomo molido",
+   "aka": [
+    "cardamomo en polvo",
+    "elaichi en polvo"
+   ]
+  },
+  "black_cardamom": {
+   "name": "Cardamomo negro",
+   "aka": [
+    "badi elaichi",
+    "cardamomo ahumado"
+   ]
+  },
+  "cloves": {
+   "name": "Clavos de olor",
+   "aka": [
+    "clavo",
+    "clavo de olor",
+    "laung"
+   ]
+  },
+  "cinnamon_stick": {
+   "name": "Canela en rama",
+   "aka": [
+    "rama de canela",
+    "casia",
+    "dalchini"
+   ]
+  },
+  "cinnamon_powder": {
+   "name": "Canela molida",
+   "aka": [
+    "canela en polvo"
+   ]
+  },
+  "bay_leaf": {
+   "name": "Hoja de laurel",
+   "aka": [
+    "laurel",
+    "tej patta"
+   ]
+  },
+  "star_anise": {
+   "name": "Anís estrellado",
+   "aka": [
+    "badiana",
+    "anís estrella"
+   ]
+  },
+  "mace": {
+   "name": "Macis",
+   "aka": [
+    "flor de nuez moscada",
+    "javitri"
+   ]
+  },
+  "nutmeg": {
+   "name": "Nuez moscada",
+   "aka": [
+    "jaiphal"
+   ]
+  },
+  "allspice": {
+   "name": "Pimienta de Jamaica",
+   "aka": [
+    "pimienta gorda",
+    "malagueta",
+    "pimienta dulce"
+   ]
+  },
+  "dried_rose_petals": {
+   "name": "Pétalos de rosa secos",
+   "aka": [
+    "rosa seca",
+    "capullos de rosa"
+   ]
+  },
+  "stone_flower": {
+   "name": "Flor de piedra (kalpasi)",
+   "aka": [
+    "kalpasi",
+    "dagad phool"
+   ]
+  },
+  "dried_lime": {
+   "name": "Lima seca (loomi)",
+   "aka": [
+    "loomi",
+    "limón negro",
+    "lima negra"
+   ]
+  },
+  "kokum": {
+   "name": "Kokum (cáscara seca)",
+   "aka": [
+    "kokum",
+    "amsul"
+   ]
+  },
+  "kudampuli": {
+   "name": "Tamarindo malabar (kudampuli)",
+   "aka": [
+    "kudampuli",
+    "garcinia",
+    "goraka"
+   ]
+  },
+  "amchur": {
+   "name": "Mango seco en polvo (amchur)",
+   "aka": [
+    "amchur",
+    "polvo de mango verde"
+   ]
+  },
+  "anardana": {
+   "name": "Semillas de granada secas (anardana)",
+   "aka": [
+    "anardana",
+    "granada seca"
+   ]
+  },
+  "sumac": {
+   "name": "Zumaque",
+   "aka": [
+    "sumac",
+    "sumak"
+   ]
+  },
+  "dry_ginger_powder": {
+   "name": "Jengibre molido (saunth)",
+   "aka": [
+    "jengibre en polvo",
+    "jengibre seco",
+    "saunth"
+   ]
+  },
+  "asafoetida": {
+   "name": "Asafétida (hing)",
+   "aka": [
+    "hing",
+    "asafoetida"
+   ]
+  },
+  "garlic_powder": {
+   "name": "Ajo en polvo",
+   "aka": [
+    "ajo granulado",
+    "ajo deshidratado"
+   ]
+  },
+  "onion_powder": {
+   "name": "Cebolla en polvo",
+   "aka": [
+    "cebolla deshidratada"
+   ]
+  },
+  "dried_oregano": {
+   "name": "Orégano seco",
+   "aka": [
+    "orégano",
+    "orégano mexicano"
+   ]
+  },
+  "dried_thyme": {
+   "name": "Tomillo seco",
+   "aka": [
+    "tomillo"
+   ]
+  },
+  "dried_rosemary": {
+   "name": "Romero seco",
+   "aka": [
+    "romero"
+   ]
+  },
+  "dried_basil": {
+   "name": "Albahaca seca",
+   "aka": [
+    "albahaca"
+   ]
+  },
+  "dried_mint": {
+   "name": "Menta seca",
+   "aka": [
+    "hierbabuena seca",
+    "pudina seca"
+   ]
+  },
+  "dried_sage": {
+   "name": "Salvia seca",
+   "aka": [
+    "salvia"
+   ]
+  },
+  "dried_marjoram": {
+   "name": "Mejorana seca",
+   "aka": [
+    "mejorana"
+   ]
+  },
+  "dried_dill": {
+   "name": "Eneldo seco",
+   "aka": [
+    "eneldo"
+   ]
+  },
+  "herbes_de_provence": {
+   "name": "Hierbas provenzales",
+   "aka": [
+    "hierbas de Provenza"
+   ]
+  },
+  "italian_seasoning": {
+   "name": "Hierbas italianas",
+   "aka": [
+    "finas hierbas",
+    "mezcla de hierbas secas"
+   ]
+  },
+  "garam_masala": {
+   "name": "Garam masala"
+  },
+  "chaat_masala": {
+   "name": "Chaat masala",
+   "aka": [
+    "chat masala"
+   ]
+  },
+  "sambar_powder": {
+   "name": "Sambar en polvo",
+   "aka": [
+    "sambar podi",
+    "masala para sambar"
+   ]
+  },
+  "rasam_powder": {
+   "name": "Rasam en polvo",
+   "aka": [
+    "rasam podi",
+    "masala para rasam"
+   ]
+  },
+  "goda_masala": {
+   "name": "Goda masala",
+   "aka": [
+    "kala masala",
+    "masala maratí"
+   ]
+  },
+  "pav_bhaji_masala": {
+   "name": "Pav bhaji masala",
+   "aka": [
+    "masala para pav bhaji"
+   ]
+  },
+  "chole_masala": {
+   "name": "Chole masala",
+   "aka": [
+    "chana masala",
+    "masala para garbanzos"
+   ]
+  },
+  "biryani_masala": {
+   "name": "Biryani masala",
+   "aka": [
+    "masala para biryani"
+   ]
+  },
+  "tandoori_masala": {
+   "name": "Tandoori masala",
+   "aka": [
+    "masala tandoori",
+    "especias tandoori"
+   ]
+  },
+  "meat_masala": {
+   "name": "Masala para carne",
+   "aka": [
+    "masala para cordero",
+    "masala para pollo"
+   ]
+  },
+  "panch_phoron": {
+   "name": "Panch phoron (cinco especias bengalí)",
+   "aka": [
+    "panch phoran",
+    "cinco especias bengalí"
+   ]
+  },
+  "curry_powder": {
+   "name": "Curry en polvo",
+   "aka": [
+    "curry",
+    "curry Madrás"
+   ]
+  },
+  "five_spice_powder": {
+   "name": "Cinco especias chinas",
+   "aka": [
+    "polvo de cinco especias",
+    "wu xiang fen"
+   ]
+  },
+  "ras_el_hanout": {
+   "name": "Ras el hanout",
+   "aka": [
+    "especias marroquíes"
+   ]
+  },
+  "zaatar": {
+   "name": "Za'atar",
+   "aka": [
+    "zaatar",
+    "zatar"
+   ]
+  },
+  "baharat": {
+   "name": "Baharat (siete especias)",
+   "aka": [
+    "siete especias",
+    "baharat"
+   ]
+  },
+  "berbere": {
+   "name": "Berbere",
+   "aka": [
+    "especias etíopes",
+    "berbere"
+   ]
+  },
+  "mitmita": {
+   "name": "Mitmita",
+   "aka": [
+    "especia picante etíope"
+   ]
+  },
+  "hawaij": {
+   "name": "Hawaij (mezcla yemení)",
+   "aka": [
+    "hawayej",
+    "especias yemeníes"
+   ]
+  },
+  "advieh": {
+   "name": "Advieh (mezcla persa de especias)",
+   "aka": [
+    "advieh",
+    "especias persas"
+   ]
+  },
+  "khmeli_suneli": {
+   "name": "Khmeli suneli (mezcla georgiana)",
+   "aka": [
+    "khmeli suneli",
+    "especias georgianas"
+   ]
+  },
+  "shichimi_togarashi": {
+   "name": "Shichimi togarashi",
+   "aka": [
+    "togarashi",
+    "siete especias japonesas"
+   ]
+  },
+  "cajun_seasoning": {
+   "name": "Condimento cajún",
+   "aka": [
+    "especias cajún",
+    "condimento criollo"
+   ]
+  },
+  "suya_spice": {
+   "name": "Especia suya (yaji)",
+   "aka": [
+    "yaji",
+    "suya"
+   ]
+  },
+  "onion": {
+   "name": "Cebolla",
+   "aka": [
+    "cebolla blanca",
+    "pyaaz"
+   ]
+  },
+  "red_onion": {
+   "name": "Cebolla morada",
+   "aka": [
+    "cebolla roja",
+    "cebolla colorada"
+   ]
+  },
+  "shallot": {
+   "name": "Chalotas",
+   "aka": [
+    "chalote",
+    "echalote",
+    "escalonia",
+    "cebolla sambar"
+   ]
+  },
+  "spring_onion": {
+   "name": "Cebolleta (cebollín)",
+   "aka": [
+    "cebollín",
+    "cebolla de verdeo",
+    "cebolla larga",
+    "cebolla de cambray",
+    "cebolla tierna"
+   ]
+  },
+  "leek": {
+   "name": "Puerro",
+   "aka": [
+    "poro",
+    "ajo porro"
+   ]
+  },
+  "chives": {
+   "name": "Cebollino",
+   "aka": [
+    "ciboulette",
+    "cebollín"
+   ]
+  },
+  "garlic": {
+   "name": "Ajo (dientes)",
+   "aka": [
+    "ajo",
+    "dientes de ajo",
+    "lehsun"
+   ]
+  },
+  "ginger": {
+   "name": "Jengibre fresco",
+   "aka": [
+    "jengibre",
+    "kión",
+    "adrak"
+   ]
+  },
+  "fresh_turmeric": {
+   "name": "Cúrcuma fresca (raíz)",
+   "aka": [
+    "raíz de cúrcuma",
+    "haldi fresca"
+   ]
+  },
+  "galangal": {
+   "name": "Galanga",
+   "aka": [
+    "galangal",
+    "jengibre azul"
+   ]
+  },
+  "potato": {
+   "name": "Papa (patata)",
+   "aka": [
+    "patata",
+    "papa",
+    "aloo"
+   ]
+  },
+  "baby_potato": {
+   "name": "Papas pequeñas",
+   "aka": [
+    "patatas baby",
+    "papas cambray",
+    "papines",
+    "patatas nuevas"
+   ]
+  },
+  "sweet_potato": {
+   "name": "Batata (camote)",
+   "aka": [
+    "camote",
+    "boniato",
+    "papa dulce",
+    "moniato"
+   ]
+  },
+  "carrot": {
+   "name": "Zanahoria"
+  },
+  "beetroot": {
+   "name": "Remolacha",
+   "aka": [
+    "betabel",
+    "betarraga",
+    "betarava"
+   ]
+  },
+  "radish": {
+   "name": "Rábano blanco (daikon)",
+   "aka": [
+    "daikon",
+    "mooli",
+    "nabo japonés"
+   ]
+  },
+  "turnip": {
+   "name": "Nabo",
+   "aka": [
+    "shalgam"
+   ]
+  },
+  "parsnip": {
+   "name": "Chirivía",
+   "aka": [
+    "pastinaca"
+   ]
+  },
+  "colocasia": {
+   "name": "Taro (malanga)",
+   "aka": [
+    "malanga",
+    "arbi",
+    "pituca",
+    "otoe",
+    "eddo"
+   ]
+  },
+  "elephant_yam": {
+   "name": "Ñame pata de elefante (suran)",
+   "aka": [
+    "suran",
+    "jimikand"
+   ]
+  },
+  "yam": {
+   "name": "Ñame",
+   "aka": [
+    "ñame morado",
+    "ube",
+    "ñame blanco"
+   ]
+  },
+  "cassava": {
+   "name": "Yuca (mandioca)",
+   "aka": [
+    "mandioca",
+    "tapioca",
+    "guacamota"
+   ]
+  },
+  "lotus_stem": {
+   "name": "Raíz de loto",
+   "aka": [
+    "kamal kakdi",
+    "nadru",
+    "tallo de loto"
+   ]
+  },
+  "water_chestnut": {
+   "name": "Castañas de agua (frescas)",
+   "aka": [
+    "singhara",
+    "castaña de agua china"
+   ]
+  },
+  "tomato": {
+   "name": "Tomate",
+   "aka": [
+    "jitomate"
+   ]
+  },
+  "cherry_tomato": {
+   "name": "Tomates cherry",
+   "aka": [
+    "tomatitos cherry",
+    "cherrys"
+   ]
+  },
+  "tomatillo": {
+   "name": "Tomatillo (tomate verde)",
+   "aka": [
+    "tomate verde",
+    "tomate de cáscara",
+    "miltomate"
+   ]
+  },
+  "eggplant": {
+   "name": "Berenjena (grande)",
+   "aka": [
+    "berenjena",
+    "baingan"
+   ]
+  },
+  "small_eggplant": {
+   "name": "Berenjenas pequeñas",
+   "aka": [
+    "berenjena baby",
+    "berenjena tailandesa",
+    "baby baingan"
+   ]
+  },
+  "okra": {
+   "name": "Okra (quimbombó)",
+   "aka": [
+    "quimbombó",
+    "gombo",
+    "ocra",
+    "bhindi"
+   ]
+  },
+  "bell_pepper": {
+   "name": "Pimiento verde (morrón)",
+   "aka": [
+    "pimiento morrón verde",
+    "chile morrón",
+    "pimentón verde",
+    "ají dulce",
+    "capsicum"
+   ]
+  },
+  "red_bell_pepper": {
+   "name": "Pimiento rojo (morrón)",
+   "aka": [
+    "pimiento morrón rojo",
+    "pimentón rojo",
+    "ají rojo dulce"
+   ]
+  },
+  "yellow_bell_pepper": {
+   "name": "Pimiento amarillo (morrón)",
+   "aka": [
+    "pimiento morrón amarillo",
+    "pimentón amarillo"
+   ]
+  },
+  "green_chili": {
+   "name": "Chile verde",
+   "aka": [
+    "guindilla verde",
+    "ají verde",
+    "chile serrano",
+    "hari mirch"
+   ]
+  },
+  "fresh_red_chili": {
+   "name": "Chile rojo fresco",
+   "aka": [
+    "guindilla roja",
+    "ají rojo",
+    "chile rojo largo"
+   ]
+  },
+  "bird_eye_chili": {
+   "name": "Chile ojo de pájaro",
+   "aka": [
+    "chile tailandés",
+    "ají ojo de pájaro"
+   ]
+  },
+  "bhavnagri_chili": {
+   "name": "Chiles verdes grandes y suaves",
+   "aka": [
+    "bhavnagri mirch",
+    "pimiento italiano",
+    "chile cubanelle",
+    "chile güero"
+   ]
+  },
+  "jalapeno": {
+   "name": "Jalapeño",
+   "aka": [
+    "chile jalapeño"
+   ]
+  },
+  "poblano": {
+   "name": "Chile poblano",
+   "aka": [
+    "poblano"
+   ]
+  },
+  "scotch_bonnet": {
+   "name": "Chile Scotch bonnet",
+   "aka": [
+    "habanero",
+    "chile habanero",
+    "ají caballero"
+   ]
+  },
+  "cucumber": {
+   "name": "Pepino",
+   "aka": [
+    "kheera"
+   ]
+  },
+  "zucchini": {
+   "name": "Calabacín (zapallito)",
+   "aka": [
+    "zapallito",
+    "calabacita",
+    "zucchini",
+    "zuquini"
+   ]
+  },
+  "pumpkin": {
+   "name": "Calabaza (zapallo)",
+   "aka": [
+    "zapallo",
+    "auyama",
+    "ayote",
+    "calabaza roja",
+    "kaddu"
+   ]
+  },
+  "butternut_squash": {
+   "name": "Calabaza butternut",
+   "aka": [
+    "zapallo anco",
+    "calabaza moscada",
+    "ahuyama"
+   ]
+  },
+  "bottle_gourd": {
+   "name": "Calabaza larga (lauki)",
+   "aka": [
+    "lauki",
+    "doodhi",
+    "calabaza de peregrino",
+    "calabaza vinatera"
+   ]
+  },
+  "ridge_gourd": {
+   "name": "Calabaza esponja (turai)",
+   "aka": [
+    "turai",
+    "luffa",
+    "estropajo"
+   ]
+  },
+  "bitter_gourd": {
+   "name": "Melón amargo (karela)",
+   "aka": [
+    "karela",
+    "cundeamor",
+    "balsamina",
+    "pepino amargo"
+   ]
+  },
+  "snake_gourd": {
+   "name": "Calabaza serpiente (padwal)",
+   "aka": [
+    "padwal",
+    "chichinda"
+   ]
+  },
+  "ash_gourd": {
+   "name": "Calabaza de cera (petha)",
+   "aka": [
+    "petha",
+    "melón de invierno",
+    "calabaza blanca"
+   ]
+  },
+  "ivy_gourd": {
+   "name": "Tindora (pepinillo de la India)",
+   "aka": [
+    "tindora",
+    "tendli",
+    "kundru"
+   ]
+  },
+  "pointed_gourd": {
+   "name": "Parwal (calabacita puntiaguda)",
+   "aka": [
+    "parwal",
+    "potol"
+   ]
+  },
+  "chayote": {
+   "name": "Chayote",
+   "aka": [
+    "guatila",
+    "cayota",
+    "chuchu",
+    "tayota",
+    "güisquil",
+    "papa del aire"
+   ]
+  },
+  "drumstick": {
+   "name": "Vainas de moringa (drumsticks)",
+   "aka": [
+    "drumsticks",
+    "sahjan",
+    "murungakkai"
+   ]
+  },
+  "raw_banana": {
+   "name": "Plátano verde",
+   "aka": [
+    "plátano macho verde",
+    "banana verde",
+    "kachcha kela"
+   ]
+  },
+  "plantain": {
+   "name": "Plátano macho maduro",
+   "aka": [
+    "plátano maduro",
+    "maduro"
+   ]
+  },
+  "banana_flower": {
+   "name": "Flor de plátano",
+   "aka": [
+    "bellota de plátano",
+    "mocha"
+   ]
+  },
+  "raw_jackfruit": {
+   "name": "Yaca verde",
+   "aka": [
+    "jaca verde",
+    "jackfruit verde",
+    "kathal"
+   ]
+  },
+  "bamboo_shoot": {
+   "name": "Brotes de bambú",
+   "aka": [
+    "bambú"
+   ]
+  },
+  "sweet_corn": {
+   "name": "Maíz dulce",
+   "aka": [
+    "elote",
+    "choclo",
+    "mazorca",
+    "granos de maíz"
+   ]
+  },
+  "baby_corn": {
+   "name": "Mini mazorcas de maíz",
+   "aka": [
+    "baby corn",
+    "maicitos",
+    "mini elotes",
+    "mini choclos"
+   ]
+  },
+  "cauliflower": {
+   "name": "Coliflor",
+   "aka": [
+    "gobi"
+   ]
+  },
+  "cabbage": {
+   "name": "Repollo (col)",
+   "aka": [
+    "col",
+    "repollo blanco",
+    "patta gobi"
+   ]
+  },
+  "napa_cabbage": {
+   "name": "Col china (napa)",
+   "aka": [
+    "repollo chino",
+    "col napa",
+    "baechu"
+   ]
+  },
+  "bok_choy": {
+   "name": "Bok choy",
+   "aka": [
+    "pak choi",
+    "col china"
+   ]
+  },
+  "gai_lan": {
+   "name": "Brócoli chino (gai lan)",
+   "aka": [
+    "gai lan",
+    "kai lan"
+   ]
+  },
+  "broccoli": {
+   "name": "Brócoli",
+   "aka": [
+    "brécol"
+   ]
+  },
+  "kohlrabi": {
+   "name": "Colinabo",
+   "aka": [
+    "nabo col",
+    "kohlrabi"
+   ]
+  },
+  "green_peas": {
+   "name": "Arvejas (guisantes)",
+   "aka": [
+    "guisantes",
+    "chícharos",
+    "petit pois",
+    "matar"
+   ]
+  },
+  "french_beans": {
+   "name": "Judías verdes (ejotes)",
+   "aka": [
+    "ejotes",
+    "vainitas",
+    "chauchas",
+    "habichuelas",
+    "porotos verdes",
+    "judías verdes"
+   ]
+  },
+  "flat_beans": {
+   "name": "Vainas planas (papdi)",
+   "aka": [
+    "papdi",
+    "judías planas"
+   ]
+  },
+  "cluster_beans": {
+   "name": "Vainas de guar (gavar)",
+   "aka": [
+    "gavar",
+    "guar"
+   ]
+  },
+  "yardlong_beans": {
+   "name": "Vainas largas (frijol chino)",
+   "aka": [
+    "frijol chino",
+    "poroto chino",
+    "judía larga",
+    "sitaw"
+   ]
+  },
+  "bean_sprouts": {
+   "name": "Brotes de frijol mungo",
+   "aka": [
+    "brotes de soja",
+    "germinado de soja",
+    "germinados de moong"
+   ]
+  },
+  "mushroom": {
+   "name": "Champiñones",
+   "aka": [
+    "hongos",
+    "setas",
+    "champiñón blanco",
+    "champiñón portobelito"
+   ]
+  },
+  "shiitake": {
+   "name": "Shiitake frescos",
+   "aka": [
+    "shiitake",
+    "setas shiitake"
+   ]
+  },
+  "dried_shiitake": {
+   "name": "Shiitake secos",
+   "aka": [
+    "hongos chinos secos",
+    "setas shiitake secas"
+   ]
+  },
+  "oyster_mushroom": {
+   "name": "Setas ostra",
+   "aka": [
+    "gírgolas",
+    "orellanas",
+    "hongo ostra"
+   ]
+  },
+  "wood_ear_mushroom": {
+   "name": "Oreja de Judas (seca)",
+   "aka": [
+    "hongo oreja",
+    "hongo negro",
+    "kikurage"
+   ]
+  },
+  "celery": {
+   "name": "Apio",
+   "aka": [
+    "apio en rama",
+    "apio España"
+   ]
+  },
+  "fennel_bulb": {
+   "name": "Bulbo de hinojo",
+   "aka": [
+    "hinojo fresco",
+    "finocchio"
+   ]
+  },
+  "asparagus": {
+   "name": "Espárragos",
+   "aka": [
+    "espárrago verde"
+   ]
+  },
+  "spinach": {
+   "name": "Espinaca",
+   "aka": [
+    "palak"
+   ]
+  },
+  "fenugreek_leaves": {
+   "name": "Hojas frescas de fenogreco (methi)",
+   "aka": [
+    "methi",
+    "hojas de alholva"
+   ]
+  },
+  "mustard_greens": {
+   "name": "Hojas de mostaza (sarson)",
+   "aka": [
+    "sarson",
+    "mostaza china"
+   ]
+  },
+  "bathua": {
+   "name": "Bathua (hojas de cenizo)",
+   "aka": [
+    "bathua",
+    "cenizo",
+    "quelite cenizo"
+   ]
+  },
+  "amaranth_leaves": {
+   "name": "Hojas de amaranto",
+   "aka": [
+    "quelite",
+    "bledo",
+    "chaulai"
+   ]
+  },
+  "colocasia_leaves": {
+   "name": "Hojas de taro",
+   "aka": [
+    "hojas de malanga",
+    "arbi ke patte",
+    "hojas de patra"
+   ]
+  },
+  "sorrel_leaves": {
+   "name": "Gongura (hojas de rosella)",
+   "aka": [
+    "gongura",
+    "hojas de jamaica",
+    "rosella",
+    "acedera"
+   ]
+  },
+  "moringa_leaves": {
+   "name": "Hojas de moringa",
+   "aka": [
+    "moringa",
+    "malunggay"
+   ]
+  },
+  "water_spinach": {
+   "name": "Espinaca de agua (kangkong)",
+   "aka": [
+    "kangkong",
+    "kalmi saag",
+    "rau muong"
+   ]
+  },
+  "jute_leaves": {
+   "name": "Hojas de yute (molokhia)",
+   "aka": [
+    "molokhia",
+    "mulukhiyah",
+    "ewedu"
+   ]
+  },
+  "ugu_leaves": {
+   "name": "Hojas de calabaza acanalada (ugu)",
+   "aka": [
+    "ugu",
+    "ugwu"
+   ]
+  },
+  "collard_greens": {
+   "name": "Berza",
+   "aka": [
+    "col forrajera",
+    "couve",
+    "sukuma wiki",
+    "haak"
+   ]
+  },
+  "kale": {
+   "name": "Kale (col rizada)",
+   "aka": [
+    "col rizada",
+    "berza rizada",
+    "cavolo nero"
+   ]
+  },
+  "lettuce": {
+   "name": "Lechuga iceberg",
+   "aka": [
+    "lechuga",
+    "lechuga repollada"
+   ]
+  },
+  "romaine": {
+   "name": "Lechuga romana",
+   "aka": [
+    "lechuga orejona",
+    "cogollos"
+   ]
+  },
+  "arugula": {
+   "name": "Rúcula",
+   "aka": [
+    "rúgula",
+    "arúgula",
+    "roqueta"
+   ]
+  },
+  "betel_leaves": {
+   "name": "Hojas de betel (paan)",
+   "aka": [
+    "paan",
+    "betel"
+   ]
+  },
+  "banana_leaf": {
+   "name": "Hoja de plátano (para envolver)",
+   "aka": [
+    "hoja de banano",
+    "hoja de bijao"
+   ]
+  },
+  "coriander_leaves": {
+   "name": "Cilantro",
+   "aka": [
+    "culantro",
+    "coriandro",
+    "dhaniya",
+    "hojas de cilantro"
+   ]
+  },
+  "mint_leaves": {
+   "name": "Hojas de menta",
+   "aka": [
+    "menta",
+    "hierbabuena",
+    "pudina"
+   ]
+  },
+  "curry_leaves": {
+   "name": "Hojas de curry",
+   "aka": [
+    "kadi patta",
+    "curry patta"
+   ]
+  },
+  "dill": {
+   "name": "Eneldo fresco",
+   "aka": [
+    "eneldo",
+    "suva"
+   ]
+  },
+  "basil": {
+   "name": "Albahaca",
+   "aka": [
+    "albahaca fresca",
+    "albahaca italiana"
+   ]
+  },
+  "thai_basil": {
+   "name": "Albahaca tailandesa",
+   "aka": [
+    "horapha",
+    "albahaca sagrada",
+    "tulsi"
+   ]
+  },
+  "parsley": {
+   "name": "Perejil (liso)",
+   "aka": [
+    "perejil",
+    "perejil italiano",
+    "perejil rizado"
+   ]
+  },
+  "rosemary": {
+   "name": "Romero fresco",
+   "aka": [
+    "romero"
+   ]
+  },
+  "thyme": {
+   "name": "Tomillo fresco",
+   "aka": [
+    "tomillo"
+   ]
+  },
+  "tarragon": {
+   "name": "Estragón fresco",
+   "aka": [
+    "estragón"
+   ]
+  },
+  "lemongrass": {
+   "name": "Hierba limón",
+   "aka": [
+    "limoncillo",
+    "zacate limón",
+    "citronela",
+    "hierba luisa",
+    "té de limón"
+   ]
+  },
+  "kaffir_lime_leaves": {
+   "name": "Hojas de lima kaffir",
+   "aka": [
+    "hojas de lima makrut",
+    "hojas de combava"
+   ]
+  },
+  "pandan_leaves": {
+   "name": "Hojas de pandan",
+   "aka": [
+    "pandan",
+    "kewra"
+   ]
+  },
+  "lemon": {
+   "name": "Limón",
+   "aka": [
+    "limón amarillo",
+    "limón real",
+    "nimbu"
+   ]
+  },
+  "lemon_juice": {
+   "name": "Jugo de limón (fresco)",
+   "aka": [
+    "zumo de limón",
+    "jugo de limón amarillo"
+   ]
+  },
+  "lime": {
+   "name": "Lima (limón verde)",
+   "aka": [
+    "limón verde",
+    "limón",
+    "limón sutil",
+    "lima ácida"
+   ]
+  },
+  "lime_juice": {
+   "name": "Jugo de lima (fresco)",
+   "aka": [
+    "zumo de lima",
+    "jugo de limón verde"
+   ]
+  },
+  "orange": {
+   "name": "Naranja",
+   "aka": [
+    "china"
+   ]
+  },
+  "raw_mango": {
+   "name": "Mango verde",
+   "aka": [
+    "mango crudo",
+    "kairi"
+   ]
+  },
+  "mango": {
+   "name": "Mango maduro",
+   "aka": [
+    "mango",
+    "aam"
+   ]
+  },
+  "banana": {
+   "name": "Banana (plátano)",
+   "aka": [
+    "plátano",
+    "guineo",
+    "cambur"
+   ]
+  },
+  "apple": {
+   "name": "Manzana"
+  },
+  "pear": {
+   "name": "Pera"
+  },
+  "pineapple": {
+   "name": "Piña (ananá)",
+   "aka": [
+    "ananá",
+    "ananás"
+   ]
+  },
+  "papaya": {
+   "name": "Papaya (madura)",
+   "aka": [
+    "papaya",
+    "lechosa",
+    "fruta bomba"
+   ]
+  },
+  "raw_papaya": {
+   "name": "Papaya verde",
+   "aka": [
+    "lechosa verde"
+   ]
+  },
+  "pomegranate": {
+   "name": "Granada",
+   "aka": [
+    "anar"
+   ]
+  },
+  "grapes": {
+   "name": "Uvas",
+   "aka": [
+    "uva"
+   ]
+  },
+  "watermelon": {
+   "name": "Sandía",
+   "aka": [
+    "patilla"
+   ]
+  },
+  "muskmelon": {
+   "name": "Melón",
+   "aka": [
+    "melón cantalupo"
+   ]
+  },
+  "strawberry": {
+   "name": "Fresa (frutilla)",
+   "aka": [
+    "frutilla",
+    "fresas"
+   ]
+  },
+  "blueberries": {
+   "name": "Arándanos",
+   "aka": [
+    "arándano azul"
+   ]
+  },
+  "cherries": {
+   "name": "Cerezas",
+   "aka": [
+    "guindas"
+   ]
+  },
+  "peach": {
+   "name": "Durazno (melocotón)",
+   "aka": [
+    "melocotón",
+    "durazno"
+   ]
+  },
+  "plum": {
+   "name": "Ciruela",
+   "aka": [
+    "ciruela roja"
+   ]
+  },
+  "guava": {
+   "name": "Guayaba"
+  },
+  "kiwi": {
+   "name": "Kiwi"
+  },
+  "passion_fruit": {
+   "name": "Maracuyá",
+   "aka": [
+    "fruta de la pasión",
+    "parchita",
+    "granadilla"
+   ]
+  },
+  "ripe_jackfruit": {
+   "name": "Yaca madura",
+   "aka": [
+    "jaca madura",
+    "jackfruit"
+   ]
+  },
+  "amla": {
+   "name": "Grosella india (amla)",
+   "aka": [
+    "amla",
+    "amalaki"
+   ]
+  },
+  "avocado": {
+   "name": "Aguacate (palta)",
+   "aka": [
+    "palta",
+    "aguacate"
+   ]
+  },
+  "breadfruit": {
+   "name": "Fruto del pan",
+   "aka": [
+    "árbol del pan",
+    "pana",
+    "mapén"
+   ]
+  },
+  "coconut": {
+   "name": "Coco fresco (rallado)",
+   "aka": [
+    "coco rallado",
+    "coco"
+   ]
+  },
+  "milk": {
+   "name": "Leche (entera)",
+   "aka": [
+    "leche",
+    "leche entera",
+    "doodh"
+   ]
+  },
+  "condensed_milk": {
+   "name": "Leche condensada",
+   "aka": [
+    "lechera"
+   ]
+  },
+  "evaporated_milk": {
+   "name": "Leche evaporada"
+  },
+  "milk_powder": {
+   "name": "Leche en polvo"
+  },
+  "curd": {
+   "name": "Yogur natural (dahi)",
+   "aka": [
+    "dahi",
+    "yogurt natural",
+    "cuajada"
+   ]
+  },
+  "greek_yogurt": {
+   "name": "Yogur griego (colado)",
+   "aka": [
+    "yogur colado",
+    "hung curd",
+    "chakka"
+   ]
+  },
+  "labneh": {
+   "name": "Labneh",
+   "aka": [
+    "labne",
+    "queso de yogur"
+   ]
+  },
+  "buttermilk": {
+   "name": "Suero de leche (buttermilk)",
+   "aka": [
+    "buttermilk",
+    "chaas",
+    "mazada",
+    "leche de manteca",
+    "suero de mantequilla"
+   ]
+  },
+  "kefir": {
+   "name": "Kéfir",
+   "aka": [
+    "kefir"
+   ]
+  },
+  "paneer": {
+   "name": "Paneer (queso fresco indio)",
+   "aka": [
+    "paneer",
+    "panir",
+    "queso indio"
+   ]
+  },
+  "chhena": {
+   "name": "Chhena (requesón fresco indio)",
+   "aka": [
+    "chhena",
+    "chenna",
+    "requesón"
+   ]
+  },
+  "khoya": {
+   "name": "Khoya (leche reducida, mawa)",
+   "aka": [
+    "khoya",
+    "mawa",
+    "khoa"
+   ]
+  },
+  "ghee": {
+   "name": "Ghee (mantequilla clarificada)",
+   "aka": [
+    "ghee",
+    "mantequilla clarificada",
+    "manteca clarificada"
+   ]
+  },
+  "butter": {
+   "name": "Mantequilla (con sal)",
+   "aka": [
+    "mantequilla",
+    "manteca",
+    "makhan"
+   ]
+  },
+  "unsalted_butter": {
+   "name": "Mantequilla sin sal",
+   "aka": [
+    "manteca sin sal"
+   ]
+  },
+  "fresh_cream": {
+   "name": "Crema de leche ligera (nata)",
+   "aka": [
+    "nata para cocinar",
+    "crema para cocinar",
+    "crema",
+    "malai"
+   ]
+  },
+  "heavy_cream": {
+   "name": "Crema para batir (nata para montar)",
+   "aka": [
+    "nata para montar",
+    "crema doble",
+    "crema espesa",
+    "nata",
+    "crema de leche"
+   ]
+  },
+  "sour_cream": {
+   "name": "Crema agria",
+   "aka": [
+    "nata agria",
+    "smetana",
+    "crème fraîche"
+   ]
+  },
+  "cream_cheese": {
+   "name": "Queso crema",
+   "aka": [
+    "queso para untar",
+    "queso Philadelphia"
+   ]
+  },
+  "cheddar": {
+   "name": "Queso cheddar",
+   "aka": [
+    "cheddar"
+   ]
+  },
+  "processed_cheese": {
+   "name": "Queso fundido en lonchas",
+   "aka": [
+    "queso americano",
+    "queso amarillo",
+    "queso en fetas",
+    "queso en lonchas"
+   ]
+  },
+  "mozzarella": {
+   "name": "Mozzarella",
+   "aka": [
+    "muzzarella",
+    "queso mozzarella",
+    "queso Oaxaca"
+   ]
+  },
+  "parmesan": {
+   "name": "Parmesano",
+   "aka": [
+    "queso parmesano",
+    "parmigiano",
+    "grana padano"
+   ]
+  },
+  "pecorino": {
+   "name": "Pecorino romano",
+   "aka": [
+    "pecorino",
+    "queso de oveja"
+   ]
+  },
+  "feta": {
+   "name": "Queso feta",
+   "aka": [
+    "feta"
+   ]
+  },
+  "halloumi": {
+   "name": "Halloumi",
+   "aka": [
+    "hellim",
+    "queso para asar"
+   ]
+  },
+  "queso_fresco": {
+   "name": "Queso fresco",
+   "aka": [
+    "queso blanco",
+    "queso campesino"
+   ]
+  },
+  "gruyere": {
+   "name": "Gruyère",
+   "aka": [
+    "gruyer",
+    "comté"
+   ]
+  },
+  "emmental": {
+   "name": "Emmental",
+   "aka": [
+    "queso suizo"
+   ]
+  },
+  "gouda": {
+   "name": "Gouda",
+   "aka": [
+    "queso gouda",
+    "edam"
+   ]
+  },
+  "manchego": {
+   "name": "Manchego",
+   "aka": [
+    "queso manchego"
+   ]
+  },
+  "ricotta": {
+   "name": "Ricota",
+   "aka": [
+    "ricotta",
+    "requesón"
+   ]
+  },
+  "mascarpone": {
+   "name": "Mascarpone"
+  },
+  "cottage_cheese": {
+   "name": "Queso cottage",
+   "aka": [
+    "requesón",
+    "tvorog",
+    "quark"
+   ]
+  },
+  "goat_cheese": {
+   "name": "Queso de cabra",
+   "aka": [
+    "chèvre"
+   ]
+  },
+  "cheese_curds": {
+   "name": "Cuajada de queso (cheese curds)",
+   "aka": [
+    "cheese curds",
+    "granos de queso"
+   ]
+  },
+  "dulce_de_leche": {
+   "name": "Dulce de leche",
+   "aka": [
+    "cajeta",
+    "manjar",
+    "arequipe"
+   ]
+  },
+  "vanilla_ice_cream": {
+   "name": "Helado de vainilla",
+   "aka": [
+    "helado"
+   ]
+  },
+  "egg": {
+   "name": "Huevo",
+   "aka": [
+    "huevos"
+   ]
+  },
+  "egg_white": {
+   "name": "Clara de huevo",
+   "aka": [
+    "claras"
+   ]
+  },
+  "egg_yolk": {
+   "name": "Yema de huevo",
+   "aka": [
+    "yemas"
+   ]
+  },
+  "chicken_whole": {
+   "name": "Pollo entero",
+   "aka": [
+    "pollo"
+   ]
+  },
+  "chicken_curry_cut": {
+   "name": "Pollo en trozos con hueso (sin piel)",
+   "aka": [
+    "pollo troceado",
+    "presas de pollo",
+    "pollo para curry"
+   ]
+  },
+  "chicken_breast": {
+   "name": "Pechuga de pollo (deshuesada)",
+   "aka": [
+    "pechuga",
+    "filete de pollo"
+   ]
+  },
+  "chicken_thigh": {
+   "name": "Contramuslos de pollo (deshuesados)",
+   "aka": [
+    "muslos sin hueso",
+    "muslos deshuesados",
+    "trutro largo"
+   ]
+  },
+  "chicken_drumstick": {
+   "name": "Piernas de pollo",
+   "aka": [
+    "muslos",
+    "muslitos",
+    "patas de pollo",
+    "trutro corto"
+   ]
+  },
+  "chicken_wings": {
+   "name": "Alitas de pollo",
+   "aka": [
+    "alas de pollo"
+   ]
+  },
+  "chicken_mince": {
+   "name": "Pollo picado (molido)",
+   "aka": [
+    "carne molida de pollo",
+    "carne picada de pollo",
+    "chicken keema"
+   ]
+  },
+  "chicken_liver": {
+   "name": "Hígado de pollo",
+   "aka": [
+    "higaditos de pollo"
+   ]
+  },
+  "duck": {
+   "name": "Pato (entero)",
+   "aka": [
+    "pato"
+   ]
+  },
+  "turkey": {
+   "name": "Pavo (entero)",
+   "aka": [
+    "pavo",
+    "guajolote",
+    "chompipe"
+   ]
+  },
+  "mutton": {
+   "name": "Carne de cabra para curry (con hueso)",
+   "aka": [
+    "chivo",
+    "cabrito",
+    "cabra",
+    "mutton",
+    "gosht"
+   ]
+  },
+  "mutton_boneless": {
+   "name": "Carne de cabra (sin hueso)",
+   "aka": [
+    "chivo sin hueso",
+    "cabrito sin hueso",
+    "boti"
+   ]
+  },
+  "mutton_mince": {
+   "name": "Carne de cabra picada (keema)",
+   "aka": [
+    "keema",
+    "carne molida de cabra",
+    "cordero picado"
+   ]
+  },
+  "goat_trotters": {
+   "name": "Patas de cabra (paya)",
+   "aka": [
+    "paya",
+    "manitas de cordero",
+    "patitas"
+   ]
+  },
+  "lamb": {
+   "name": "Cordero (pierna o paleta)",
+   "aka": [
+    "cordero",
+    "pierna de cordero",
+    "paleta de cordero",
+    "borrego"
+   ]
+  },
+  "lamb_mince": {
+   "name": "Cordero picado (molido)",
+   "aka": [
+    "carne molida de cordero",
+    "carne picada de cordero"
+   ]
+  },
+  "lamb_chops": {
+   "name": "Chuletas de cordero",
+   "aka": [
+    "costillas de cordero",
+    "chuletillas"
+   ]
+  },
+  "lamb_shank": {
+   "name": "Jarretes de cordero",
+   "aka": [
+    "garrón de cordero",
+    "osobuco de cordero",
+    "nalli"
+   ]
+  },
+  "beef": {
+   "name": "Carne de res para guisar",
+   "aka": [
+    "ternera para guiso",
+    "carne de vaca",
+    "morcillo",
+    "aguja",
+    "carne para estofado"
+   ]
+  },
+  "beef_steak": {
+   "name": "Bistec de res (lomo o cadera)",
+   "aka": [
+    "entrecot",
+    "bife",
+    "filete de res",
+    "solomillo",
+    "churrasco"
+   ]
+  },
+  "beef_mince": {
+   "name": "Carne de res picada (molida)",
+   "aka": [
+    "carne molida",
+    "carne picada",
+    "carne de hamburguesa"
+   ]
+  },
+  "beef_brisket": {
+   "name": "Pecho de res",
+   "aka": [
+    "falda de res",
+    "punta de pecho",
+    "brisket"
+   ]
+  },
+  "beef_short_ribs": {
+   "name": "Costillas de res",
+   "aka": [
+    "asado de tira",
+    "costilla cargada",
+    "galbi"
+   ]
+  },
+  "oxtail": {
+   "name": "Rabo de res",
+   "aka": [
+    "rabo de toro",
+    "cola de res"
+   ]
+  },
+  "corned_beef": {
+   "name": "Corned beef (carne en conserva)",
+   "aka": [
+    "carne enlatada",
+    "carne curada"
+   ]
+  },
+  "veal": {
+   "name": "Escalopes de ternera",
+   "aka": [
+    "escalope",
+    "filete de ternera",
+    "ternera"
+   ]
+  },
+  "pork": {
+   "name": "Paleta de cerdo",
+   "aka": [
+    "bondiola",
+    "cabeza de lomo",
+    "cerdo",
+    "puerco",
+    "chancho",
+    "pernil"
+   ]
+  },
+  "pork_belly": {
+   "name": "Panceta de cerdo (fresca)",
+   "aka": [
+    "panceta",
+    "tocino fresco",
+    "pancita de cerdo",
+    "samgyeopsal"
+   ]
+  },
+  "pork_mince": {
+   "name": "Cerdo picado (molido)",
+   "aka": [
+    "carne molida de cerdo",
+    "carne picada de cerdo"
+   ]
+  },
+  "pork_chops": {
+   "name": "Chuletas de cerdo",
+   "aka": [
+    "chuleta",
+    "costeletas de cerdo"
+   ]
+  },
+  "pork_ribs": {
+   "name": "Costillas de cerdo",
+   "aka": [
+    "costillitas",
+    "costillar",
+    "ribs"
+   ]
+  },
+  "bacon": {
+   "name": "Tocino (bacon)",
+   "aka": [
+    "beicon",
+    "tocineta",
+    "panceta ahumada",
+    "bacon"
+   ]
+  },
+  "ham": {
+   "name": "Jamón cocido",
+   "aka": [
+    "jamón dulce",
+    "jamón york",
+    "jamón"
+   ]
+  },
+  "prosciutto": {
+   "name": "Jamón curado (prosciutto)",
+   "aka": [
+    "jamón serrano",
+    "jamón crudo",
+    "prosciutto"
+   ]
+  },
+  "chorizo": {
+   "name": "Chorizo"
+  },
+  "pork_sausage": {
+   "name": "Salchichas de cerdo",
+   "aka": [
+    "butifarra",
+    "longaniza",
+    "salchicha fresca",
+    "bratwurst"
+   ]
+  },
+  "smoked_sausage": {
+   "name": "Salchicha ahumada",
+   "aka": [
+    "kielbasa",
+    "longaniza ahumada",
+    "andouille"
+   ]
+  },
+  "frankfurter": {
+   "name": "Salchichas tipo Frankfurt",
+   "aka": [
+    "salchichas",
+    "hot dogs",
+    "salchichas viena",
+    "vienesas",
+    "panchos"
+   ]
+  },
+  "pepperoni": {
+   "name": "Pepperoni",
+   "aka": [
+    "salami"
+   ]
+  },
+  "chinese_sausage": {
+   "name": "Salchicha china (lap cheong)",
+   "aka": [
+    "lap cheong",
+    "lap chong"
+   ]
+  },
+  "rohu": {
+   "name": "Rohu (carpa india)",
+   "aka": [
+    "rui",
+    "carpa"
+   ]
+  },
+  "hilsa": {
+   "name": "Hilsa (sábalo indio)",
+   "aka": [
+    "ilish",
+    "sábalo"
+   ]
+  },
+  "pomfret": {
+   "name": "Palometa (pomfret)",
+   "aka": [
+    "pomfret",
+    "pámpano",
+    "palometa"
+   ]
+  },
+  "surmai": {
+   "name": "Sierra (caballa real)",
+   "aka": [
+    "surmai",
+    "carite",
+    "peto",
+    "caballa real"
+   ]
+  },
+  "mackerel": {
+   "name": "Caballa",
+   "aka": [
+    "macarela",
+    "verdel",
+    "bangda"
+   ]
+  },
+  "sardines": {
+   "name": "Sardinas (frescas)",
+   "aka": [
+    "sardina"
+   ]
+  },
+  "basa": {
+   "name": "Filete de basa (panga)",
+   "aka": [
+    "panga",
+    "pangasius",
+    "basa"
+   ]
+  },
+  "barramundi": {
+   "name": "Barramundi (bhetki)",
+   "aka": [
+    "bhetki",
+    "lubina asiática",
+    "róbalo"
+   ]
+  },
+  "salmon": {
+   "name": "Salmón",
+   "aka": [
+    "filete de salmón"
+   ]
+  },
+  "smoked_salmon": {
+   "name": "Salmón ahumado",
+   "aka": [
+    "lox"
+   ]
+  },
+  "tuna": {
+   "name": "Atún fresco",
+   "aka": [
+    "atún"
+   ]
+  },
+  "canned_tuna": {
+   "name": "Atún en lata",
+   "aka": [
+    "atún enlatado",
+    "atún en conserva"
+   ]
+  },
+  "cod": {
+   "name": "Bacalao fresco (pescado blanco)",
+   "aka": [
+    "merluza",
+    "abadejo",
+    "pescado blanco"
+   ]
+  },
+  "tilapia": {
+   "name": "Tilapia",
+   "aka": [
+    "mojarra"
+   ]
+  },
+  "catfish": {
+   "name": "Bagre",
+   "aka": [
+    "pez gato",
+    "magur"
+   ]
+  },
+  "snapper": {
+   "name": "Pargo rojo",
+   "aka": [
+    "huachinango",
+    "pargo",
+    "mero"
+   ]
+  },
+  "herring": {
+   "name": "Arenque",
+   "aka": [
+    "arenque en escabeche"
+   ]
+  },
+  "anchovies": {
+   "name": "Boquerones (anchoas frescas)",
+   "aka": [
+    "anchoveta",
+    "boquerón",
+    "anchoa fresca"
+   ]
+  },
+  "anchovy_fillets": {
+   "name": "Filetes de anchoa en aceite",
+   "aka": [
+    "anchoas",
+    "anchoas en aceite"
+   ]
+  },
+  "dried_anchovies": {
+   "name": "Anchoas secas",
+   "aka": [
+    "ikan bilis",
+    "anchoveta seca"
+   ]
+  },
+  "dried_fish": {
+   "name": "Pescado seco salado",
+   "aka": [
+    "pescado salado",
+    "karuvadu"
+   ]
+  },
+  "salt_cod": {
+   "name": "Bacalao salado",
+   "aka": [
+    "bacalao en salazón",
+    "bacalao seco"
+   ]
+  },
+  "prawns": {
+   "name": "Camarones (gambas)",
+   "aka": [
+    "gambas",
+    "langostinos",
+    "camarón",
+    "jhinga"
+   ]
+  },
+  "tiger_prawns": {
+   "name": "Langostinos (tigre)",
+   "aka": [
+    "camarones jumbo",
+    "gambones",
+    "camarón tigre"
+   ]
+  },
+  "dried_shrimp": {
+   "name": "Camarones secos",
+   "aka": [
+    "gambas secas",
+    "camarón seco"
+   ]
+  },
+  "crab": {
+   "name": "Cangrejo",
+   "aka": [
+    "jaiba"
+   ]
+  },
+  "lobster": {
+   "name": "Langosta",
+   "aka": [
+    "bogavante",
+    "colas de langosta"
+   ]
+  },
+  "squid": {
+   "name": "Calamar",
+   "aka": [
+    "calamares",
+    "chipirones"
+   ]
+  },
+  "octopus": {
+   "name": "Pulpo"
+  },
+  "mussels": {
+   "name": "Mejillones",
+   "aka": [
+    "choros",
+    "cholgas"
+   ]
+  },
+  "clams": {
+   "name": "Almejas",
+   "aka": [
+    "chirlas",
+    "vongole"
+   ]
+  },
+  "basmati_rice": {
+   "name": "Arroz basmati",
+   "aka": [
+    "basmati"
+   ]
+  },
+  "rice": {
+   "name": "Arroz blanco (grano largo)",
+   "aka": [
+    "arroz",
+    "arroz largo",
+    "chawal"
+   ]
+  },
+  "sona_masoori_rice": {
+   "name": "Arroz sona masoori",
+   "aka": [
+    "sona masuri",
+    "arroz ponni"
+   ]
+  },
+  "idli_rice": {
+   "name": "Arroz vaporizado (arroz para idli)",
+   "aka": [
+    "arroz para idli",
+    "arroz sancochado",
+    "arroz parboiled"
+   ]
+  },
+  "red_rice": {
+   "name": "Arroz rojo (matta de Kerala)",
+   "aka": [
+    "arroz matta",
+    "arroz rojo"
+   ]
+  },
+  "short_grain_aromatic_rice": {
+   "name": "Arroz aromático de grano corto",
+   "aka": [
+    "gobindobhog",
+    "kalijeera",
+    "seeraga samba"
+   ]
+  },
+  "jasmine_rice": {
+   "name": "Arroz jazmín",
+   "aka": [
+    "arroz tailandés",
+    "arroz aromático"
+   ]
+  },
+  "sushi_rice": {
+   "name": "Arroz japonés de grano corto",
+   "aka": [
+    "arroz para sushi",
+    "arroz redondo",
+    "calrose"
+   ]
+  },
+  "arborio_rice": {
+   "name": "Arroz arborio",
+   "aka": [
+    "arroz para risotto",
+    "carnaroli",
+    "arroz bomba",
+    "arroz para paella"
+   ]
+  },
+  "glutinous_rice": {
+   "name": "Arroz glutinoso",
+   "aka": [
+    "arroz pegajoso",
+    "arroz dulce",
+    "arroz para mochi"
+   ]
+  },
+  "brown_rice": {
+   "name": "Arroz integral",
+   "aka": [
+    "arroz moreno"
+   ]
+  },
+  "black_rice": {
+   "name": "Arroz negro",
+   "aka": [
+    "arroz prohibido",
+    "chak-hao"
+   ]
+  },
+  "puffed_rice": {
+   "name": "Arroz inflado",
+   "aka": [
+    "murmura",
+    "muri",
+    "arroz infladito"
+   ]
+  },
+  "flattened_rice": {
+   "name": "Arroz aplastado (poha)",
+   "aka": [
+    "poha",
+    "aval",
+    "arroz laminado"
+   ]
+  },
+  "rice_flour": {
+   "name": "Harina de arroz"
+  },
+  "glutinous_rice_flour": {
+   "name": "Harina de arroz glutinoso",
+   "aka": [
+    "mochiko",
+    "harina de arroz dulce"
+   ]
+  },
+  "rice_cakes": {
+   "name": "Pastelitos de arroz coreanos (tteok)",
+   "aka": [
+    "tteok",
+    "tteokbokki tteok",
+    "bastones de arroz"
+   ]
+  },
+  "atta": {
+   "name": "Harina integral de trigo (atta)",
+   "aka": [
+    "atta",
+    "harina para chapati",
+    "harina de trigo integral"
+   ]
+  },
+  "maida": {
+   "name": "Harina de trigo común (maida)",
+   "aka": [
+    "harina",
+    "harina blanca",
+    "harina todo uso",
+    "harina 000",
+    "maida"
+   ]
+  },
+  "bread_flour": {
+   "name": "Harina de fuerza",
+   "aka": [
+    "harina para pan",
+    "harina panadera",
+    "harina 0000 de fuerza"
+   ]
+  },
+  "semolina": {
+   "name": "Sémola de trigo (sooji/rava)",
+   "aka": [
+    "sooji",
+    "rava",
+    "sémola",
+    "semolina"
+   ]
+  },
+  "broken_wheat": {
+   "name": "Trigo partido (dalia)",
+   "aka": [
+    "dalia",
+    "trigo quebrado",
+    "trigo triturado"
+   ]
+  },
+  "bulgur": {
+   "name": "Bulgur",
+   "aka": [
+    "trigo bulgur",
+    "burghul"
+   ]
+  },
+  "freekeh": {
+   "name": "Freekeh",
+   "aka": [
+    "trigo verde"
+   ]
+  },
+  "couscous": {
+   "name": "Cuscús",
+   "aka": [
+    "couscous"
+   ]
+  },
+  "pearl_barley": {
+   "name": "Cebada perlada",
+   "aka": [
+    "cebada"
+   ]
+  },
+  "rolled_oats": {
+   "name": "Copos de avena",
+   "aka": [
+    "avena",
+    "avena en hojuelas",
+    "avena arrollada"
+   ]
+  },
+  "cornmeal": {
+   "name": "Harina de maíz",
+   "aka": [
+    "sémola de maíz",
+    "polenta",
+    "makki atta",
+    "harina de maíz amarilla"
+   ]
+  },
+  "masa_harina": {
+   "name": "Masa harina (harina de maíz nixtamalizado)",
+   "aka": [
+    "masa harina",
+    "harina para tortillas",
+    "Maseca"
+   ]
+  },
+  "masarepa": {
+   "name": "Harina de maíz precocida (masarepa)",
+   "aka": [
+    "masarepa",
+    "harina para arepas",
+    "harina PAN"
+   ]
+  },
+  "ragi_flour": {
+   "name": "Harina de ragi (mijo africano)",
+   "aka": [
+    "ragi",
+    "nachni",
+    "harina de eleusine"
+   ]
+  },
+  "jowar_flour": {
+   "name": "Harina de sorgo (jowar)",
+   "aka": [
+    "jowar",
+    "sorgo"
+   ]
+  },
+  "bajra_flour": {
+   "name": "Harina de mijo perla (bajra)",
+   "aka": [
+    "bajra",
+    "mijo perla"
+   ]
+  },
+  "foxtail_millet": {
+   "name": "Mijo cola de zorra",
+   "aka": [
+    "mijo",
+    "kangni",
+    "thinai"
+   ]
+  },
+  "teff_flour": {
+   "name": "Harina de teff",
+   "aka": [
+    "teff",
+    "tef"
+   ]
+  },
+  "kuttu_atta": {
+   "name": "Harina de trigo sarraceno (kuttu)",
+   "aka": [
+    "kuttu",
+    "alforfón",
+    "harina de alforfón"
+   ]
+  },
+  "buckwheat_groats": {
+   "name": "Trigo sarraceno en grano",
+   "aka": [
+    "kasha",
+    "alforfón",
+    "grechka"
+   ]
+  },
+  "singhara_atta": {
+   "name": "Harina de castaña de agua (singhara)",
+   "aka": [
+    "singhara atta"
+   ]
+  },
+  "rajgira_atta": {
+   "name": "Harina de amaranto (rajgira)",
+   "aka": [
+    "rajgira",
+    "amaranto",
+    "kiwicha"
+   ]
+  },
+  "samak_rice": {
+   "name": "Mijo japonés (samak)",
+   "aka": [
+    "samak",
+    "sama ke chawal",
+    "arroz de ayuno"
+   ]
+  },
+  "sabudana": {
+   "name": "Sabudana (perlas de tapioca)",
+   "aka": [
+    "sabudana",
+    "tapioca",
+    "perlas de tapioca",
+    "sagú"
+   ]
+  },
+  "quinoa": {
+   "name": "Quinoa",
+   "aka": [
+    "quinua"
+   ]
+  },
+  "gari": {
+   "name": "Gari (yuca granulada)",
+   "aka": [
+    "garri",
+    "farofa",
+    "fariña",
+    "harina de mandioca"
+   ]
+  },
+  "spaghetti": {
+   "name": "Espaguetis",
+   "aka": [
+    "spaghetti",
+    "tallarines",
+    "pasta larga",
+    "fideos"
+   ]
+  },
+  "short_pasta": {
+   "name": "Pasta corta (penne/macarrones)",
+   "aka": [
+    "macarrones",
+    "penne",
+    "fusilli",
+    "coditos",
+    "tirabuzones"
+   ]
+  },
+  "lasagne_sheets": {
+   "name": "Láminas de lasaña",
+   "aka": [
+    "lasaña",
+    "placas de lasaña"
+   ]
+  },
+  "egg_noodles": {
+   "name": "Fideos de huevo",
+   "aka": [
+    "tallarines al huevo",
+    "fettuccine",
+    "tagliatelle"
+   ]
+  },
+  "hakka_noodles": {
+   "name": "Fideos hakka (fideos de trigo)",
+   "aka": [
+    "fideos chow mein",
+    "fideos chinos",
+    "lo mein"
+   ]
+  },
+  "ramen_noodles": {
+   "name": "Fideos ramen",
+   "aka": [
+    "ramen"
+   ]
+  },
+  "udon": {
+   "name": "Fideos udon (secos)",
+   "aka": [
+    "udon"
+   ]
+  },
+  "soba": {
+   "name": "Fideos soba",
+   "aka": [
+    "soba",
+    "fideos de alforfón"
+   ]
+  },
+  "rice_noodles": {
+   "name": "Fideos de arroz planos",
+   "aka": [
+    "fideos para pad thai",
+    "fideos para pho",
+    "tallarines de arroz"
+   ]
+  },
+  "rice_vermicelli": {
+   "name": "Fideos finos de arroz",
+   "aka": [
+    "vermicelli de arroz",
+    "fideos de arroz",
+    "bún"
+   ]
+  },
+  "glass_noodles": {
+   "name": "Fideos de cristal",
+   "aka": [
+    "fideos de celofán",
+    "fideos de soja",
+    "dangmyeon"
+   ]
+  },
+  "wheat_vermicelli": {
+   "name": "Fideos finos (seviyan)",
+   "aka": [
+    "seviyan",
+    "cabello de ángel",
+    "fideos cabellito",
+    "semiya"
+   ]
+  },
+  "rice_paper": {
+   "name": "Papel de arroz",
+   "aka": [
+    "obleas de arroz",
+    "bánh tráng"
+   ]
+  },
+  "dumpling_wrappers": {
+   "name": "Masas para empanadillas (gyoza/wonton)",
+   "aka": [
+    "obleas para gyoza",
+    "masa wonton",
+    "obleas para momos"
+   ]
+  },
+  "spring_roll_wrappers": {
+   "name": "Masas para rollitos primavera",
+   "aka": [
+    "obleas para rollitos",
+    "masa para lumpia",
+    "samosa patti"
+   ]
+  },
+  "phyllo_dough": {
+   "name": "Masa filo",
+   "aka": [
+    "filo",
+    "pasta filo",
+    "yufka",
+    "masa brick"
+   ]
+  },
+  "puff_pastry": {
+   "name": "Hojaldre",
+   "aka": [
+    "masa de hojaldre",
+    "láminas de hojaldre"
+   ]
+  },
+  "white_bread": {
+   "name": "Pan de molde blanco",
+   "aka": [
+    "pan blanco",
+    "pan lactal",
+    "pan de caja",
+    "pan de sándwich"
+   ]
+  },
+  "whole_wheat_bread": {
+   "name": "Pan de molde integral",
+   "aka": [
+    "pan integral"
+   ]
+  },
+  "pav": {
+   "name": "Pav (panecillos suaves)",
+   "aka": [
+    "pav",
+    "panecillos",
+    "bollitos de pan"
+   ]
+  },
+  "burger_buns": {
+   "name": "Panes de hamburguesa",
+   "aka": [
+    "pan de hamburguesa",
+    "pan brioche"
+   ]
+  },
+  "baguette": {
+   "name": "Baguette",
+   "aka": [
+    "pan francés",
+    "barra de pan",
+    "bolillo",
+    "pan de agua"
+   ]
+  },
+  "rye_bread": {
+   "name": "Pan de centeno",
+   "aka": [
+    "pumpernickel",
+    "pan negro"
+   ]
+  },
+  "pita_bread": {
+   "name": "Pan pita",
+   "aka": [
+    "pita",
+    "pan árabe"
+   ]
+  },
+  "flour_tortillas": {
+   "name": "Tortillas de harina",
+   "aka": [
+    "wraps",
+    "tortillas de trigo"
+   ]
+  },
+  "corn_tortillas": {
+   "name": "Tortillas de maíz",
+   "aka": [
+    "tortillas"
+   ]
+  },
+  "breadcrumbs": {
+   "name": "Pan rallado",
+   "aka": [
+    "pan molido",
+    "panko",
+    "migas de pan"
+   ]
+  },
+  "ladyfingers": {
+   "name": "Bizcochos de soletilla",
+   "aka": [
+    "vainillas",
+    "soletillas",
+    "savoiardi",
+    "plantillas"
+   ]
+  },
+  "puri_shells": {
+   "name": "Puris para pani puri",
+   "aka": [
+    "golgappa",
+    "puchka",
+    "pani puri"
+   ]
+  },
+  "toor_dal": {
+   "name": "Toor dal (gandules partidos)",
+   "aka": [
+    "toor dal",
+    "arhar dal",
+    "gandules",
+    "guandú",
+    "frijol de palo"
+   ]
+  },
+  "moong_dal": {
+   "name": "Moong dal (frijol mungo amarillo partido)",
+   "aka": [
+    "moong dal",
+    "mungo partido",
+    "dal amarillo"
+   ]
+  },
+  "green_moong": {
+   "name": "Frijol mungo verde entero",
+   "aka": [
+    "moong",
+    "mungo",
+    "soja verde",
+    "judía mungo"
+   ]
+  },
+  "masoor_dal": {
+   "name": "Masoor dal (lentejas rojas)",
+   "aka": [
+    "lentejas rojas",
+    "lentejas coral",
+    "masoor"
+   ]
+  },
+  "brown_lentils": {
+   "name": "Lentejas pardas",
+   "aka": [
+    "lentejas",
+    "lentejas verdes",
+    "masoor entero"
+   ]
+  },
+  "urad_dal": {
+   "name": "Urad dal (partido y pelado)",
+   "aka": [
+    "urad dal",
+    "urad blanco",
+    "frijol negro indio pelado"
+   ]
+  },
+  "whole_urad": {
+   "name": "Urad negro entero",
+   "aka": [
+    "urad",
+    "kali dal",
+    "frijol negro indio",
+    "lenteja negra"
+   ]
+  },
+  "chana_dal": {
+   "name": "Chana dal (garbanzo bengalí partido)",
+   "aka": [
+    "chana dal",
+    "garbanzo partido"
+   ]
+  },
+  "kala_chana": {
+   "name": "Garbanzos negros (kala chana)",
+   "aka": [
+    "kala chana",
+    "garbanzo negro",
+    "garbanzo pardo"
+   ]
+  },
+  "chickpeas": {
+   "name": "Garbanzos (kabuli chana)",
+   "aka": [
+    "garbanzos",
+    "chole",
+    "kabuli chana"
+   ]
+  },
+  "canned_chickpeas": {
+   "name": "Garbanzos en lata",
+   "aka": [
+    "garbanzos cocidos",
+    "garbanzos en conserva"
+   ]
+  },
+  "rajma": {
+   "name": "Frijoles rojos (rajma)",
+   "aka": [
+    "rajma",
+    "judías rojas",
+    "porotos rojos",
+    "alubias rojas",
+    "caraotas rojas"
+   ]
+  },
+  "black_beans": {
+   "name": "Frijoles negros",
+   "aka": [
+    "judías negras",
+    "porotos negros",
+    "caraotas negras",
+    "alubias negras"
+   ]
+  },
+  "canned_black_beans": {
+   "name": "Frijoles negros en lata",
+   "aka": [
+    "frijoles negros cocidos",
+    "porotos negros en lata"
+   ]
+  },
+  "pinto_beans": {
+   "name": "Frijoles pintos",
+   "aka": [
+    "porotos pintos",
+    "judías pintas",
+    "alubias pintas",
+    "borlotti"
+   ]
+  },
+  "white_beans": {
+   "name": "Frijoles blancos (cannellini)",
+   "aka": [
+    "alubias blancas",
+    "judías blancas",
+    "porotos blancos",
+    "cannellini",
+    "fabes"
+   ]
+  },
+  "baked_beans": {
+   "name": "Frijoles cocidos en salsa de tomate (baked beans)",
+   "aka": [
+    "baked beans",
+    "alubias con tomate",
+    "judías en salsa"
+   ]
+  },
+  "black_eyed_peas": {
+   "name": "Frijoles de ojo negro (lobia)",
+   "aka": [
+    "lobia",
+    "caupí",
+    "carillas",
+    "frijol cabecita negra",
+    "chícharo de vaca"
+   ]
+  },
+  "fava_beans": {
+   "name": "Habas secas",
+   "aka": [
+    "habas",
+    "ful",
+    "haba seca"
+   ]
+  },
+  "yellow_split_peas": {
+   "name": "Arvejas amarillas partidas",
+   "aka": [
+    "guisantes partidos",
+    "chícharos secos",
+    "arvejas secas"
+   ]
+  },
+  "dried_white_peas": {
+   "name": "Arvejas blancas secas (safed vatana)",
+   "aka": [
+    "safed vatana",
+    "guisantes secos",
+    "arveja seca"
+   ]
+  },
+  "moth_beans": {
+   "name": "Frijoles moth (matki)",
+   "aka": [
+    "matki",
+    "moth",
+    "judía polilla"
+   ]
+  },
+  "horse_gram": {
+   "name": "Frijol de caballo (kulthi)",
+   "aka": [
+    "kulthi",
+    "kollu"
+   ]
+  },
+  "adzuki_beans": {
+   "name": "Frijoles adzuki",
+   "aka": [
+    "azuki",
+    "judías azuki",
+    "porotos aduki"
+   ]
+  },
+  "soybeans": {
+   "name": "Soja en grano (seca)",
+   "aka": [
+    "soya",
+    "frijol de soja",
+    "porotos de soja"
+   ]
+  },
+  "soya_chunks": {
+   "name": "Trozos de soja texturizada",
+   "aka": [
+    "soja texturizada",
+    "proteína de soya",
+    "carne de soya",
+    "meal maker"
+   ]
+  },
+  "tofu": {
+   "name": "Tofu (firme)",
+   "aka": [
+    "tofu",
+    "queso de soja"
+   ]
+  },
+  "silken_tofu": {
+   "name": "Tofu sedoso",
+   "aka": [
+    "tofu suave",
+    "sundubu"
+   ]
+  },
+  "tempeh": {
+   "name": "Tempeh",
+   "aka": [
+    "tempe"
+   ]
+  },
+  "besan": {
+   "name": "Harina de garbanzo (besan)",
+   "aka": [
+    "besan",
+    "harina de garbanzos"
+   ]
+  },
+  "sattu": {
+   "name": "Sattu (harina de garbanzo tostado)",
+   "aka": [
+    "sattu"
+   ]
+  },
+  "roasted_chana_dal": {
+   "name": "Garbanzo tostado partido (pottukadalai)",
+   "aka": [
+    "pottukadalai",
+    "bhuna chana",
+    "garbanzo tostado"
+   ]
+  },
+  "papad": {
+   "name": "Papad",
+   "aka": [
+    "papadum",
+    "pappadam",
+    "appalam"
+   ]
+  },
+  "sev": {
+   "name": "Sev (fideos fritos de harina de garbanzo)",
+   "aka": [
+    "sev",
+    "bhujia"
+   ]
+  },
+  "boondi": {
+   "name": "Boondi (bolitas fritas de harina de garbanzo)",
+   "aka": [
+    "boondi",
+    "bundi"
+   ]
+  },
+  "vegetable_oil": {
+   "name": "Aceite vegetal",
+   "aka": [
+    "aceite de girasol",
+    "aceite de canola",
+    "aceite para cocinar",
+    "aceite de maíz"
+   ]
+  },
+  "mustard_oil": {
+   "name": "Aceite de mostaza",
+   "aka": [
+    "sarson ka tel"
+   ]
+  },
+  "coconut_oil": {
+   "name": "Aceite de coco"
+  },
+  "groundnut_oil": {
+   "name": "Aceite de cacahuete (maní)",
+   "aka": [
+    "aceite de maní",
+    "aceite de cacahuate"
+   ]
+  },
+  "sesame_oil": {
+   "name": "Aceite de sésamo (ajonjolí)",
+   "aka": [
+    "aceite de ajonjolí",
+    "aceite de gingelly",
+    "til ka tel"
+   ]
+  },
+  "toasted_sesame_oil": {
+   "name": "Aceite de sésamo tostado",
+   "aka": [
+    "aceite de ajonjolí tostado",
+    "aceite de sésamo oscuro"
+   ]
+  },
+  "olive_oil": {
+   "name": "Aceite de oliva",
+   "aka": [
+    "aceite de oliva virgen extra",
+    "AOVE"
+   ]
+  },
+  "red_palm_oil": {
+   "name": "Aceite de palma rojo",
+   "aka": [
+    "aceite de palma",
+    "dendê",
+    "aceite de corozo"
+   ]
+  },
+  "chili_oil": {
+   "name": "Aceite de chile",
+   "aka": [
+    "aceite picante",
+    "aceite de guindilla",
+    "chili crisp",
+    "rayu"
+   ]
+  },
+  "white_vinegar": {
+   "name": "Vinagre blanco",
+   "aka": [
+    "vinagre",
+    "vinagre de alcohol",
+    "vinagre de caña"
+   ]
+  },
+  "apple_cider_vinegar": {
+   "name": "Vinagre de manzana",
+   "aka": [
+    "vinagre de sidra"
+   ]
+  },
+  "rice_vinegar": {
+   "name": "Vinagre de arroz"
+  },
+  "red_wine_vinegar": {
+   "name": "Vinagre de vino tinto",
+   "aka": [
+    "vinagre de vino"
+   ]
+  },
+  "balsamic_vinegar": {
+   "name": "Vinagre balsámico",
+   "aka": [
+    "aceto balsámico"
+   ]
+  },
+  "malt_vinegar": {
+   "name": "Vinagre de malta"
+  },
+  "black_vinegar": {
+   "name": "Vinagre negro chino",
+   "aka": [
+    "vinagre de Chinkiang"
+   ]
+  },
+  "soy_sauce": {
+   "name": "Salsa de soja (clara)",
+   "aka": [
+    "salsa de soya",
+    "sillao",
+    "shoyu",
+    "soja clara"
+   ]
+  },
+  "dark_soy_sauce": {
+   "name": "Salsa de soja oscura",
+   "aka": [
+    "salsa de soya oscura"
+   ]
+  },
+  "kecap_manis": {
+   "name": "Salsa de soja dulce (kecap manis)",
+   "aka": [
+    "kecap manis",
+    "soya dulce"
+   ]
+  },
+  "fish_sauce": {
+   "name": "Salsa de pescado",
+   "aka": [
+    "nam pla",
+    "nuoc mam",
+    "patis"
+   ]
+  },
+  "oyster_sauce": {
+   "name": "Salsa de ostras",
+   "aka": [
+    "salsa de ostión"
+   ]
+  },
+  "hoisin_sauce": {
+   "name": "Salsa hoisin",
+   "aka": [
+    "hoisin"
+   ]
+  },
+  "doubanjiang": {
+   "name": "Pasta de habas picante (doubanjiang)",
+   "aka": [
+    "doubanjiang",
+    "toban djan"
+   ]
+  },
+  "fermented_black_beans": {
+   "name": "Frijoles negros fermentados (douchi)",
+   "aka": [
+    "douchi",
+    "soja negra fermentada"
+   ]
+  },
+  "gochujang": {
+   "name": "Gochujang (pasta coreana de chile)",
+   "aka": [
+    "pasta de chile coreana"
+   ]
+  },
+  "doenjang": {
+   "name": "Doenjang (pasta coreana de soja)",
+   "aka": [
+    "pasta de soja coreana"
+   ]
+  },
+  "miso": {
+   "name": "Pasta de miso",
+   "aka": [
+    "miso",
+    "miso blanco",
+    "miso rojo"
+   ]
+  },
+  "mirin": {
+   "name": "Mirin",
+   "aka": [
+    "vino de arroz dulce"
+   ]
+  },
+  "sake": {
+   "name": "Sake (para cocinar)",
+   "aka": [
+    "vino de arroz",
+    "sake de cocina"
+   ]
+  },
+  "shaoxing_wine": {
+   "name": "Vino de Shaoxing",
+   "aka": [
+    "vino chino para cocinar",
+    "vino de arroz chino"
+   ]
+  },
+  "sweet_chili_sauce": {
+   "name": "Salsa de chile dulce",
+   "aka": [
+    "salsa tailandesa de chile dulce"
+   ]
+  },
+  "sriracha": {
+   "name": "Salsa de chile roja",
+   "aka": [
+    "sriracha",
+    "salsa picante roja",
+    "chili sauce"
+   ]
+  },
+  "green_chili_sauce": {
+   "name": "Salsa de chile verde",
+   "aka": [
+    "salsa verde picante"
+   ]
+  },
+  "hot_sauce": {
+   "name": "Salsa picante",
+   "aka": [
+    "tabasco",
+    "salsa de ají",
+    "piri piri",
+    "salsa Valentina"
+   ]
+  },
+  "sambal_oelek": {
+   "name": "Sambal (pasta de chile)",
+   "aka": [
+    "sambal oelek",
+    "pasta de chile"
+   ]
+  },
+  "shrimp_paste": {
+   "name": "Pasta de camarón",
+   "aka": [
+    "belacan",
+    "terasi",
+    "bagoong",
+    "pasta de gambas"
+   ]
+  },
+  "red_curry_paste": {
+   "name": "Pasta de curry rojo tailandés",
+   "aka": [
+    "curry rojo"
+   ]
+  },
+  "green_curry_paste": {
+   "name": "Pasta de curry verde tailandés",
+   "aka": [
+    "curry verde"
+   ]
+  },
+  "japanese_curry_roux": {
+   "name": "Curry japonés en bloques (roux)",
+   "aka": [
+    "curry japonés",
+    "roux de curry"
+   ]
+  },
+  "dashi": {
+   "name": "Caldo dashi",
+   "aka": [
+    "dashi"
+   ]
+  },
+  "bonito_flakes": {
+   "name": "Copos de bonito (katsuobushi)",
+   "aka": [
+    "katsuobushi",
+    "bonito seco"
+   ]
+  },
+  "kombu": {
+   "name": "Kombu (alga seca)",
+   "aka": [
+    "alga kombu",
+    "kelp"
+   ]
+  },
+  "nori": {
+   "name": "Hojas de alga nori",
+   "aka": [
+    "nori",
+    "alga nori"
+   ]
+  },
+  "wakame": {
+   "name": "Wakame (seca)",
+   "aka": [
+    "alga wakame"
+   ]
+  },
+  "worcestershire_sauce": {
+   "name": "Salsa Worcestershire",
+   "aka": [
+    "salsa inglesa",
+    "salsa Perrins"
+   ]
+  },
+  "tomato_ketchup": {
+   "name": "Kétchup",
+   "aka": [
+    "ketchup",
+    "cátsup",
+    "salsa de tomate"
+   ]
+  },
+  "bbq_sauce": {
+   "name": "Salsa barbacoa",
+   "aka": [
+    "salsa BBQ"
+   ]
+  },
+  "mayonnaise": {
+   "name": "Mayonesa",
+   "aka": [
+    "mayo",
+    "mahonesa"
+   ]
+  },
+  "prepared_mustard": {
+   "name": "Mostaza preparada",
+   "aka": [
+    "mostaza",
+    "mostaza de Dijon",
+    "mostaza amarilla"
+   ]
+  },
+  "harissa": {
+   "name": "Harissa",
+   "aka": [
+    "pasta de harissa"
+   ]
+  },
+  "chipotle_in_adobo": {
+   "name": "Chiles chipotles en adobo",
+   "aka": [
+    "chipotle",
+    "chipotles en adobo"
+   ]
+  },
+  "aji_amarillo_paste": {
+   "name": "Pasta de ají amarillo",
+   "aka": [
+    "ají amarillo",
+    "ají panca"
+   ]
+  },
+  "tahini": {
+   "name": "Tahini (pasta de sésamo)",
+   "aka": [
+    "tahín",
+    "tahina",
+    "pasta de ajonjolí"
+   ]
+  },
+  "peanut_butter": {
+   "name": "Mantequilla de cacahuete (maní)",
+   "aka": [
+    "mantequilla de maní",
+    "crema de cacahuate",
+    "pasta de maní"
+   ]
+  },
+  "pomegranate_molasses": {
+   "name": "Melaza de granada",
+   "aka": [
+    "jarabe de granada",
+    "dibs rumman"
+   ]
+  },
+  "tamarind": {
+   "name": "Tamarindo",
+   "aka": [
+    "imli"
+   ]
+  },
+  "tamarind_paste": {
+   "name": "Pasta de tamarindo (concentrado)",
+   "aka": [
+    "concentrado de tamarindo",
+    "pulpa de tamarindo"
+   ]
+  },
+  "ginger_garlic_paste": {
+   "name": "Pasta de jengibre y ajo",
+   "aka": [
+    "pasta de ajo y jengibre",
+    "adrak lehsun"
+   ]
+  },
+  "fried_onions": {
+   "name": "Cebolla frita (birista)",
+   "aka": [
+    "birista",
+    "cebolla crujiente"
+   ]
+  },
+  "mango_pickle": {
+   "name": "Encurtido de mango (achar)",
+   "aka": [
+    "achar de mango",
+    "pickle de mango",
+    "aam ka achaar"
+   ]
+  },
+  "kimchi": {
+   "name": "Kimchi",
+   "aka": [
+    "kimchi de col"
+   ]
+  },
+  "sauerkraut": {
+   "name": "Chucrut",
+   "aka": [
+    "col fermentada",
+    "choucroute"
+   ]
+  },
+  "dill_pickles": {
+   "name": "Pepinillos en vinagre",
+   "aka": [
+    "pepinillos",
+    "encurtidos",
+    "pepinillos al eneldo"
+   ]
+  },
+  "preserved_lemon": {
+   "name": "Limones en conserva",
+   "aka": [
+    "limón encurtido",
+    "limón confitado en sal"
+   ]
+  },
+  "olives": {
+   "name": "Aceitunas",
+   "aka": [
+    "olivas",
+    "aceitunas verdes",
+    "aceitunas negras"
+   ]
+  },
+  "capers": {
+   "name": "Alcaparras",
+   "aka": [
+    "alcaparrones"
+   ]
+  },
+  "canned_ackee": {
+   "name": "Ackee (en lata)",
+   "aka": [
+    "ackee",
+    "akí",
+    "seso vegetal"
+   ]
+  },
+  "canned_tomatoes": {
+   "name": "Tomates en lata",
+   "aka": [
+    "tomate en conserva",
+    "tomate triturado de lata",
+    "tomates pelados"
+   ]
+  },
+  "tomato_puree": {
+   "name": "Puré de tomate (passata)",
+   "aka": [
+    "passata",
+    "tomate triturado",
+    "salsa de tomate natural"
+   ]
+  },
+  "tomato_paste": {
+   "name": "Concentrado de tomate",
+   "aka": [
+    "pasta de tomate",
+    "extracto de tomate",
+    "tomate concentrado"
+   ]
+  },
+  "chicken_stock": {
+   "name": "Caldo de pollo",
+   "aka": [
+    "consomé de pollo",
+    "fondo de pollo",
+    "yakhni"
+   ]
+  },
+  "beef_stock": {
+   "name": "Caldo de res",
+   "aka": [
+    "caldo de carne",
+    "fondo de carne",
+    "caldo de huesos"
+   ]
+  },
+  "vegetable_stock": {
+   "name": "Caldo de verduras",
+   "aka": [
+    "caldo vegetal"
+   ]
+  },
+  "stock_cube": {
+   "name": "Cubito de caldo",
+   "aka": [
+    "pastilla de caldo",
+    "caldo en cubo",
+    "Maggi",
+    "Knorr",
+    "caldo en polvo"
+   ]
+  },
+  "coconut_milk": {
+   "name": "Leche de coco"
+  },
+  "coconut_cream": {
+   "name": "Crema de coco",
+   "aka": [
+    "leche de coco espesa"
+   ]
+  },
+  "desiccated_coconut": {
+   "name": "Coco rallado seco",
+   "aka": [
+    "coco deshidratado",
+    "coco seco"
+   ]
+  },
+  "coconut_water": {
+   "name": "Agua de coco"
+  },
+  "sugar": {
+   "name": "Azúcar",
+   "aka": [
+    "azúcar blanca",
+    "azúcar blanco",
+    "cheeni"
+   ]
+  },
+  "brown_sugar": {
+   "name": "Azúcar moreno",
+   "aka": [
+    "azúcar morena",
+    "azúcar mascabado",
+    "azúcar rubia",
+    "demerara"
+   ]
+  },
+  "powdered_sugar": {
+   "name": "Azúcar glas",
+   "aka": [
+    "azúcar glass",
+    "azúcar impalpable",
+    "azúcar en polvo",
+    "azúcar flor"
+   ]
+  },
+  "jaggery": {
+   "name": "Jaggery (azúcar de caña sin refinar)",
+   "aka": [
+    "gur",
+    "panela",
+    "piloncillo",
+    "chancaca",
+    "papelón",
+    "raspadura"
+   ]
+  },
+  "palm_sugar": {
+   "name": "Azúcar de palma",
+   "aka": [
+    "gula melaka",
+    "azúcar de coco"
+   ]
+  },
+  "honey": {
+   "name": "Miel",
+   "aka": [
+    "miel de abeja"
+   ]
+  },
+  "maple_syrup": {
+   "name": "Sirope de arce",
+   "aka": [
+    "jarabe de arce",
+    "miel de maple",
+    "maple"
+   ]
+  },
+  "golden_syrup": {
+   "name": "Golden syrup (jarabe de azúcar dorado)",
+   "aka": [
+    "melaza clara",
+    "jarabe de maíz",
+    "miel de caña"
+   ]
+  },
+  "rose_syrup": {
+   "name": "Jarabe de rosas",
+   "aka": [
+    "sirope de rosas",
+    "sharbat de rosas"
+   ]
+  },
+  "gulkand": {
+   "name": "Gulkand (confitura de pétalos de rosa)",
+   "aka": [
+    "gulkand",
+    "mermelada de rosas"
+   ]
+  },
+  "fruit_jam": {
+   "name": "Mermelada",
+   "aka": [
+    "mermelada de fresa",
+    "mermelada de albaricoque",
+    "confitura",
+    "jalea"
+   ]
+  },
+  "dates": {
+   "name": "Dátiles",
+   "aka": [
+    "khajur"
+   ]
+  },
+  "baking_soda": {
+   "name": "Bicarbonato de sodio",
+   "aka": [
+    "bicarbonato",
+    "bicarbonato sódico"
+   ]
+  },
+  "baking_powder": {
+   "name": "Polvo de hornear",
+   "aka": [
+    "levadura química",
+    "polvo para hornear",
+    "Royal"
+   ]
+  },
+  "dry_yeast": {
+   "name": "Levadura seca instantánea",
+   "aka": [
+    "levadura",
+    "levadura de panadería",
+    "levadura seca"
+   ]
+  },
+  "cocoa_powder": {
+   "name": "Cacao en polvo (sin azúcar)",
+   "aka": [
+    "cacao",
+    "cacao puro"
+   ]
+  },
+  "dark_chocolate": {
+   "name": "Chocolate negro",
+   "aka": [
+    "chocolate amargo",
+    "chocolate semiamargo",
+    "chocolate para fundir",
+    "chispas de chocolate"
+   ]
+  },
+  "vanilla_extract": {
+   "name": "Esencia de vainilla",
+   "aka": [
+    "extracto de vainilla",
+    "vainilla"
+   ]
+  },
+  "gelatin": {
+   "name": "Gelatina sin sabor",
+   "aka": [
+    "grenetina",
+    "colapez",
+    "hojas de gelatina",
+    "gelatina neutra"
+   ]
+  },
+  "agar_agar": {
+   "name": "Agar-agar",
+   "aka": [
+    "agar",
+    "kanten",
+    "gelatina vegetal"
+   ]
+  },
+  "cornstarch": {
+   "name": "Maicena (fécula de maíz)",
+   "aka": [
+    "maicena",
+    "almidón de maíz",
+    "fécula de maíz"
+   ]
+  },
+  "tapioca_starch": {
+   "name": "Almidón de tapioca",
+   "aka": [
+    "almidón de yuca",
+    "fécula de mandioca",
+    "polvilho"
+   ]
+  },
+  "custard_powder": {
+   "name": "Polvo para natillas",
+   "aka": [
+    "natillas en polvo",
+    "flan en polvo",
+    "custard powder"
+   ]
+  },
+  "saffron": {
+   "name": "Azafrán",
+   "aka": [
+    "kesar"
+   ]
+  },
+  "rose_water": {
+   "name": "Agua de rosas",
+   "aka": [
+    "gulab jal"
+   ]
+  },
+  "kewra_water": {
+   "name": "Agua de kewra",
+   "aka": [
+    "esencia de kewra",
+    "agua de pandano"
+   ]
+  },
+  "orange_blossom_water": {
+   "name": "Agua de azahar",
+   "aka": [
+    "agua de flor de naranjo"
+   ]
+  },
+  "dried_hibiscus": {
+   "name": "Flor de jamaica seca",
+   "aka": [
+    "jamaica",
+    "hibisco",
+    "bissap",
+    "rosa de Jamaica",
+    "flor de Jamaica"
+   ]
+  },
+  "peanuts": {
+   "name": "Cacahuetes (maní)",
+   "aka": [
+    "maní",
+    "cacahuates",
+    "cacahuete"
+   ]
+  },
+  "cashews": {
+   "name": "Anacardos (castañas de cajú)",
+   "aka": [
+    "castañas de cajú",
+    "nueces de la India",
+    "merey",
+    "marañón",
+    "kaju"
+   ]
+  },
+  "almonds": {
+   "name": "Almendras",
+   "aka": [
+    "badam"
+   ]
+  },
+  "almond_flour": {
+   "name": "Harina de almendra",
+   "aka": [
+    "almendra molida",
+    "polvo de almendra"
+   ]
+  },
+  "pistachios": {
+   "name": "Pistachos",
+   "aka": [
+    "pista"
+   ]
+  },
+  "walnuts": {
+   "name": "Nueces",
+   "aka": [
+    "nuez",
+    "akhrot"
+   ]
+  },
+  "pine_nuts": {
+   "name": "Piñones",
+   "aka": [
+    "piñón"
+   ]
+  },
+  "pecans": {
+   "name": "Nueces pecanas",
+   "aka": [
+    "pecanas",
+    "nuez pecana",
+    "nuez de pecán"
+   ]
+  },
+  "candlenuts": {
+   "name": "Nueces de la India (kemiri)",
+   "aka": [
+    "kemiri",
+    "nuez de candil",
+    "macadamia"
+   ]
+  },
+  "chironji": {
+   "name": "Chironji (charoli)",
+   "aka": [
+    "charoli"
+   ]
+  },
+  "makhana": {
+   "name": "Semillas de loto infladas (makhana)",
+   "aka": [
+    "makhana",
+    "semillas de loto",
+    "fox nuts"
+   ]
+  },
+  "sesame_seeds": {
+   "name": "Semillas de sésamo (ajonjolí)",
+   "aka": [
+    "ajonjolí",
+    "sésamo",
+    "til"
+   ]
+  },
+  "black_sesame_seeds": {
+   "name": "Sésamo negro",
+   "aka": [
+    "ajonjolí negro"
+   ]
+  },
+  "poppy_seeds": {
+   "name": "Semillas de amapola",
+   "aka": [
+    "amapola",
+    "khus khus",
+    "adormidera"
+   ]
+  },
+  "melon_seeds": {
+   "name": "Semillas de melón (magaz)",
+   "aka": [
+    "magaz",
+    "pepitas de melón"
+   ]
+  },
+  "egusi": {
+   "name": "Egusi (semillas de melón molidas)",
+   "aka": [
+    "egusi",
+    "agushi"
+   ]
+  },
+  "pumpkin_seeds": {
+   "name": "Semillas de calabaza",
+   "aka": [
+    "pepitas",
+    "pipas de calabaza"
+   ]
+  },
+  "chia_seeds": {
+   "name": "Semillas de chía",
+   "aka": [
+    "chía"
+   ]
+  },
+  "basil_seeds": {
+   "name": "Semillas de albahaca (sabja)",
+   "aka": [
+    "sabja",
+    "tukmaria"
+   ]
+  },
+  "raisins": {
+   "name": "Pasas",
+   "aka": [
+    "uvas pasas",
+    "pasas de uva",
+    "kishmish"
+   ]
+  },
+  "dried_apricots": {
+   "name": "Orejones de albaricoque",
+   "aka": [
+    "albaricoques secos",
+    "chabacanos secos",
+    "damascos secos",
+    "orejones"
+   ]
+  },
+  "dried_figs": {
+   "name": "Higos secos",
+   "aka": [
+    "anjeer"
+   ]
+  },
+  "dried_barberries": {
+   "name": "Agracejo seco (zereshk)",
+   "aka": [
+    "zereshk",
+    "bayas de agracejo"
+   ]
+  },
+  "ker_sangri": {
+   "name": "Ker sangri (bayas y vainas secas del desierto)",
+   "aka": [
+    "ker sangri",
+    "ker",
+    "sangri"
+   ]
+  },
+  "water": {
+   "name": "Agua"
+  },
+  "ice": {
+   "name": "Cubitos de hielo",
+   "aka": [
+    "hielo"
+   ]
+  },
+  "soda_water": {
+   "name": "Agua con gas",
+   "aka": [
+    "soda",
+    "agua mineral con gas",
+    "agua carbonatada"
+   ]
+  },
+  "orange_juice": {
+   "name": "Jugo de naranja",
+   "aka": [
+    "zumo de naranja"
+   ]
+  },
+  "tea_leaves": {
+   "name": "Té negro (hojas)",
+   "aka": [
+    "té",
+    "hojas de té",
+    "chai patti"
+   ]
+  },
+  "coffee_powder": {
+   "name": "Café molido",
+   "aka": [
+    "café",
+    "café de filtro"
+   ]
+  },
+  "instant_coffee": {
+   "name": "Café instantáneo",
+   "aka": [
+    "café soluble",
+    "Nescafé"
+   ]
+  },
+  "red_wine": {
+   "name": "Vino tinto",
+   "aka": [
+    "vino tinto seco"
+   ]
+  },
+  "white_wine": {
+   "name": "Vino blanco",
+   "aka": [
+    "vino blanco seco"
+   ]
+  },
+  "beer": {
+   "name": "Cerveza"
+  },
+  "graham_crackers": {
+   "name": "Galletas Graham",
+   "aka": [
+    "galletas digestivas",
+    "galletas María",
+    "galletas integrales"
+   ]
+  },
+  "soda_crackers": {
+   "name": "Galletas de soda",
+   "aka": [
+    "galletas saladas",
+    "crackers",
+    "galletas de agua"
+   ]
+  },
+  "beef_heart": {
+   "name": "Corazón de res",
+   "aka": [
+    "corazón de vaca",
+    "anticucho"
+   ]
+  },
+  "aji_panca_paste": {
+   "name": "Pasta de ají panca",
+   "aka": [
+    "ají panca"
+   ]
+  },
+  "purple_corn": {
+   "name": "Maíz morado seco",
+   "aka": [
+    "maíz morado",
+    "maíz para chicha"
+   ]
+  },
+  "pasilla_chili": {
+   "name": "Chile pasilla (seco)",
+   "aka": [
+    "pasilla",
+    "chile negro",
+    "chilaca seca"
+   ]
+  },
+  "mulato_chili": {
+   "name": "Chile mulato (seco)",
+   "aka": [
+    "mulato"
+   ]
+  },
+  "hominy": {
+   "name": "Maíz pozolero (cocido o en lata)",
+   "aka": [
+    "maíz pozolero",
+    "mote",
+    "maíz blanco pelado",
+    "nixtamal"
+   ]
+  },
+  "corn_husks": {
+   "name": "Hojas de maíz secas",
+   "aka": [
+    "hojas para tamales",
+    "totomoxtle",
+    "chala",
+    "panca"
+   ]
+  },
+  "grits": {
+   "name": "Grits (sémola gruesa de maíz)",
+   "aka": [
+    "grits",
+    "sémola de maíz",
+    "polenta"
+   ]
+  },
+  "cranberries": {
+   "name": "Arándanos rojos (frescos o congelados)",
+   "aka": [
+    "arándanos rojos",
+    "cranberries"
+   ]
+  },
+  "blue_cheese": {
+   "name": "Queso azul",
+   "aka": [
+    "gorgonzola",
+    "roquefort",
+    "queso roquefort",
+    "cabrales"
+   ]
+  },
+  "preserved_mustard_greens": {
+   "name": "Hojas de mostaza en conserva",
+   "aka": [
+    "ya cai",
+    "zha cai",
+    "suan cai"
+   ]
+  },
+  "preserved_radish": {
+   "name": "Rábano en conserva",
+   "aka": [
+    "chai poh",
+    "rábano salado"
+   ]
+  },
+  "sweet_bean_sauce": {
+   "name": "Salsa de soja dulce china (tianmianjiang)",
+   "aka": [
+    "tianmianjiang",
+    "pasta dulce de soja"
+   ]
+  },
+  "oysters": {
+   "name": "Ostras",
+   "aka": [
+    "ostiones"
+   ]
+  },
+  "plum_sauce": {
+   "name": "Salsa de ciruela",
+   "aka": [
+    "salsa de ciruela china",
+    "salsa de pato"
+   ]
+  },
+  "pickled_ginger": {
+   "name": "Jengibre encurtido",
+   "aka": [
+    "gari",
+    "jengibre para sushi",
+    "beni shoga"
+   ]
+  },
+  "fish_cake": {
+   "name": "Pastel de pescado (fish cake)",
+   "aka": [
+    "eomuk",
+    "odeng",
+    "surimi",
+    "kamaboko"
+   ]
+  },
+  "kashk": {
+   "name": "Kashk (suero líquido)",
+   "aka": [
+    "kashk",
+    "suero persa"
+   ]
+  },
+  "jameed": {
+   "name": "Jameed (yogur seco salado)",
+   "aka": [
+    "jameed",
+    "jamid",
+    "kurut"
+   ]
+  },
+  "mahlab": {
+   "name": "Mahlab (hueso de cereza molido)",
+   "aka": [
+    "mahleb",
+    "mahlep"
+   ]
+  },
+  "pepper_paste": {
+   "name": "Pasta de pimiento rojo (biber salçası)",
+   "aka": [
+    "biber salçası",
+    "pasta de pimiento turca"
+   ]
+  },
+  "pepper_soup_spice": {
+   "name": "Especias para sopa de pimienta",
+   "aka": [
+    "mezcla para pepper soup"
+   ]
+  },
+  "anise_seeds": {
+   "name": "Semillas de anís",
+   "aka": [
+    "anís",
+    "anís verde",
+    "matalahúva",
+    "matalahúga"
+   ]
+  },
+  "wheat_berries": {
+   "name": "Trigo en grano (trigo para harees)",
+   "aka": [
+    "trigo entero",
+    "trigo pelado",
+    "granos de trigo"
+   ]
+  },
+  "rye_flour": {
+   "name": "Harina de centeno",
+   "aka": [
+    "centeno"
+   ]
+  },
+  "red_cabbage": {
+   "name": "Col lombarda (repollo morado)",
+   "aka": [
+    "lombarda",
+    "repollo morado",
+    "col morada"
+   ]
+  },
+  "horseradish": {
+   "name": "Rábano picante",
+   "aka": [
+    "rábano rusticano",
+    "raíz picante",
+    "kren"
+   ]
+  },
+  "belgian_endive": {
+   "name": "Endibia",
+   "aka": [
+    "endivia",
+    "achicoria de Bruselas"
+   ]
+  },
+  "candied_peel": {
+   "name": "Cáscara de cítricos confitada",
+   "aka": [
+    "piel de naranja confitada",
+    "cáscara confitada",
+    "fruta confitada",
+    "acitrón"
+   ]
+  },
+  "prunes": {
+   "name": "Ciruelas pasas",
+   "aka": [
+    "ciruelas secas",
+    "ciruelas deshidratadas"
+   ]
+  },
+  "hazelnuts": {
+   "name": "Avellanas",
+   "aka": [
+    "avellana"
+   ]
+  },
+  "green_tea_leaves": {
+   "name": "Té verde (hojas)",
+   "aka": [
+    "té verde",
+    "kahwa"
+   ]
+  },
+  "chaat_papdi": {
+   "name": "Papdi (galletitas crujientes para chaat)",
+   "aka": [
+    "papdi",
+    "papri"
+   ]
+  },
+  "sage": {
+   "name": "Salvia fresca",
+   "aka": [
+    "salvia"
+   ]
+  },
+  "dried_porcini": {
+   "name": "Boletus secos (porcini)",
+   "aka": [
+    "porcini secos",
+    "hongos secos",
+    "setas secas",
+    "boletus"
+   ]
+  },
+  "bomba_rice": {
+   "name": "Arroz para paella (bomba)",
+   "aka": [
+    "arroz bomba",
+    "arroz redondo",
+    "arroz de Calasparra"
+   ]
+  },
+  "lard": {
+   "name": "Manteca de cerdo",
+   "aka": [
+    "manteca",
+    "grasa de cerdo",
+    "lardo",
+    "unto"
+   ]
+  },
+  "vine_leaves": {
+   "name": "Hojas de parra (en salmuera)",
+   "aka": [
+    "hojas de uva",
+    "hojas de vid"
+   ]
+  },
+  "sherry_vinegar": {
+   "name": "Vinagre de Jerez"
+  },
+  "ricotta_salata": {
+   "name": "Ricota salada",
+   "aka": [
+    "ricotta salata"
+   ]
+  },
+  "rice_ada": {
+   "name": "Ada de arroz (láminas secas para payasam)",
+   "aka": [
+    "ada",
+    "ari ada",
+    "palada"
+   ]
+  },
+  "fermented_tea_leaves": {
+   "name": "Hojas de té fermentadas",
+   "aka": [
+    "laphet",
+    "lahpet"
+   ]
+  },
+  "gotu_kola": {
+   "name": "Gotu kola (centella asiática)",
+   "aka": [
+    "centella",
+    "centella asiática",
+    "vallarai"
+   ]
+  },
+  "fermented_fish_paste": {
+   "name": "Pasta de pescado fermentado",
+   "aka": [
+    "prahok",
+    "padaek",
+    "pla ra"
+   ]
+  },
+  "massaman_curry_paste": {
+   "name": "Pasta de curry massaman",
+   "aka": [
+    "curry massaman"
+   ]
+  },
+  "gundruk": {
+   "name": "Gundruk (hojas verdes fermentadas y secas)",
+   "aka": [
+    "gundruk"
+   ]
+  },
+  "potato_salli": {
+   "name": "Salli (palitos de papa crujientes)",
+   "aka": [
+    "salli",
+    "papas pay",
+    "patatas paja",
+    "papitas al hilo"
+   ]
+  },
+  "king_chili": {
+   "name": "Chile bhut jolokia",
+   "aka": [
+    "bhut jolokia",
+    "chile fantasma",
+    "raja mircha"
+   ]
+  }
+ },
+ "countries": {
+  "IN": {
+   "name": "India",
+   "story": "La cocina india trabaja las especias en capas, sofriéndolas en ghee o aceite caliente para despertar su aroma. Cada región tiene sus básicos: panes de trigo y curris cremosos en el norte, y arroz, lentejas y coco en el sur. La cocina vegetariana es especialmente rica, y las comidas suelen terminar con encurtidos, chutneys y algo dulce."
+  },
+  "PK": {
+   "name": "Pakistán",
+   "story": "La cocina pakistaní es generosa y contundente, basada en panes planos de trigo, curris de carne a fuego lento y arroz aromático. En las parrillas de carbón se hacen kebabs y tikka, y los platos karahi se cocinan rápido en una sartén honda parecida a un wok. Las comidas suelen terminar con un té con leche dulce o postres ricos."
+  },
+  "BD": {
+   "name": "Bangladés",
+   "story": "En Bangladés, el arroz y el pescado son el corazón de la mesa, marcados por los muchos ríos del país. El aceite de mostaza, la pasta de mostaza y la mezcla de cinco especias panch phoron dan a los platos un carácter intenso y cálido. El dal de lentejas, las verduras de hoja y una gran variedad de dulces de leche completan las comidas diarias."
+  },
+  "LK": {
+   "name": "Sri Lanka",
+   "story": "La comida de Sri Lanka acompaña el arroz con varios curris, sambols y mallums, todos llenos de coco, chile y hojas de curry. Los curris en polvo tostados aportan un fondo oscuro y tostado. Los hoppers y string hoppers, hechos con masa de arroz fermentada, son desayunos muy queridos."
+  },
+  "NP": {
+   "name": "Nepal",
+   "story": "Las comidas nepalíes giran en torno al dal bhat: sopa de lentejas con arroz, servida con curry de verduras y un encurtido ácido. La influencia de la montaña trae empanadillas llamadas momo, sopas reconfortantes y platos sazonados con timur, un pariente cítrico de la pimienta de Sichuan. Es una comida sencilla, nutritiva y pensada para dar energía en jornadas largas."
+  },
+  "AF": {
+   "name": "Afganistán",
+   "story": "La cocina afgana es suavemente especiada y gira en torno al pulao, un arroz aromático que suele llevar zanahoria, pasas y frutos secos. Los panes planos, los kebabs a la parrilla y las empanadillas rellenas como el mantu y el ashak son favoritos. El yogur, las hierbas frescas y la fruta seca aparecen por toda la cocina."
+  },
+  "CN": {
+   "name": "China",
+   "story": "Las enormes tradiciones culinarias de China van desde los platos picantes y adormecedores de Sichuan hasta el delicado vapor cantonés y los fideos de trigo y las empanadillas del norte. El wok es central: se usa para saltear, guisar y cocinar al vapor. El equilibrio de sabor, textura y color guía cada comida."
+  },
+  "JP": {
+   "name": "Japón",
+   "story": "La cocina japonesa celebra la temporada y el sabor natural de los ingredientes. El caldo dashi, hecho con alga kombu y bonito seco, da profundidad sabrosa a sopas, guisos y fideos. El arroz es la base de la comida, acompañado de encurtidos, sopa de miso y pescado o verduras preparados con cuidado."
+  },
+  "KR": {
+   "name": "Corea del Sur",
+   "story": "Las comidas coreanas reúnen en la mesa arroz, sopa y una colorida variedad de guarniciones llamadas banchan. La fermentación está en todas partes, desde el kimchi hasta la pasta de chile gochujang y la pasta de soja doenjang. Las carnes a la parrilla, los guisos contundentes y los cuencos de arroz mezclado son clásicos reconfortantes."
+  },
+  "TW": {
+   "name": "Taiwán",
+   "story": "Taiwán es famoso por sus mercados nocturnos, donde se preparan al momento tortitas de cebolleta, arroz con cerdo guisado y pollo frito. Su cocina mezcla raíces del sur de China con productos y mariscos locales. La sopa de fideos con ternera y el té de burbujas se han vuelto favoritos nacionales."
+  },
+  "TH": {
+   "name": "Tailandia",
+   "story": "La cocina tailandesa equilibra lo dulce, lo ácido, lo salado y lo picante en casi cada plato. Hierbas frescas como la hierba limón, el galanga, la albahaca tailandesa y las hojas de lima kaffir perfuman curris, sopas y ensaladas. Tanto en los puestos callejeros como en casa se preparan salteados, fideos y arroz glutinoso."
+  },
+  "VN": {
+   "name": "Vietnam",
+   "story": "La comida vietnamita es ligera y fresca, con capas de hierbas, lima y salsa de pescado. Los fideos de arroz son protagonistas en sopas como el pho y en ensaladas frías, mientras que los bocadillos en baguette muestran una huella francesa duradera. Las comidas suelen llegar con un cesto de hierbas y una salsa para mojar."
+  },
+  "ID": {
+   "name": "Indonesia",
+   "story": "Repartida en miles de islas, la cocina indonesia es atrevida, con chile, chalota, ajo y pastas de especias aromáticas. El arroz es central y se sirve a menudo con sambal, satay y platos a fuego lento como el rendang. Las salsas de cacahuete, la leche de coco y los productos de soja fermentada como el tempeh aportan profundidad."
+  },
+  "MY": {
+   "name": "Malasia",
+   "story": "La comida malaya reúne las tradiciones malaya, china e india en una mesa vibrante. El arroz con coco nasi lemak, las sopas de fideos picantes laksa y el satay a la parrilla son favoritos de cada día. La pasta de gambas, el tamarindo y el pandan dan a esta cocina su carácter tan propio."
+  },
+  "SG": {
+   "name": "Singapur",
+   "story": "Los hawker centres de Singapur reúnen bajo un mismo techo la cocina malaya, china, india y peranakan. El arroz con pollo, el cangrejo al chile, el laksa y el roti prata son básicos muy queridos. Comer fuera es una forma de vida y la comida es una pasión nacional compartida."
+  },
+  "PH": {
+   "name": "Filipinas",
+   "story": "La cocina filipina adora el juego entre lo ácido, lo salado y lo dulce, y usa a menudo vinagre, calamansi y salsa de soja. El adobo, el sinigang y el pancit son clásicos caseros, y el arroz acompaña casi todas las comidas. Las influencias española, china y estadounidense se mezclan con las tradiciones de las islas."
+  },
+  "MM": {
+   "name": "Myanmar",
+   "story": "La cocina birmana está en el cruce entre el sur y el sudeste de Asia. Los curris se cocinan despacio en aceite con cebolla, ajo y jengibre, mientras que ensaladas como la de hojas de té son crujientes, ácidas y sabrosas. El mohinga, una sopa de pescado con fideos de arroz, es un desayuno muy querido."
+  },
+  "KH": {
+   "name": "Camboya",
+   "story": "La comida camboyana se basa en arroz, pescado y hierbas frescas, con sabores suavemente equilibrados más que picantes. El kroeung, una pasta aromática de hierba limón, galanga y cúrcuma, sazona muchos platos. El amok, un curry de pescado con coco al vapor, es una especialidad muy celebrada."
+  },
+  "LB": {
+   "name": "Líbano",
+   "story": "La cocina libanesa brilla con aceite de oliva, limón, ajo y puñados de hierbas frescas. Las comidas suelen empezar con un generoso mezze de hummus, tabulé, baba ganush y pan plano caliente. Después llegan las carnes a la parrilla, las verduras rellenas y los pasteles con almíbar."
+  },
+  "TR": {
+   "name": "Turquía",
+   "story": "La cocina turca bebe de siglos de cocinas palaciegas y cocina de pueblo. Los kebabs a la parrilla, las verduras rellenas, los hojaldres salados y los platos con mucho yogur son básicos diarios. Los desayunos son abundantes, y las comidas suelen terminar con té o café fuerte y algo dulce."
+  },
+  "IR": {
+   "name": "Irán",
+   "story": "La cocina persa es famosa por su arroz perfumado con una costra dorada y crujiente llamada tahdig. Los guisos a fuego lento, o khoresh, combinan carne con hierbas, fruta y frutos secos en un suave equilibrio agridulce. El azafrán, la lima seca, la granada y el agua de rosas dan elegancia a esta cocina."
+  },
+  "SY": {
+   "name": "Siria",
+   "story": "La cocina siria forma parte de la rica tradición levantina, con mezze, carnes a la parrilla y platos de arroz aromáticos. La pimienta de Alepo, la melaza de granada y el zumaque aportan calidez y acidez. El kibbeh, en sus muchas formas, es una especialidad muy querida."
+  },
+  "IQ": {
+   "name": "Irak",
+   "story": "La comida iraquí es contundente y reconfortante, nacida en la tierra fértil entre dos grandes ríos. El arroz con guisos a fuego lento, las verduras rellenas llamadas dolma y el pescado a la parrilla son clásicos. Los dátiles, la lima seca y las mezclas de especias cálidas aparecen por todas partes."
+  },
+  "JO": {
+   "name": "Jordania",
+   "story": "La cocina jordana refleja la hospitalidad beduina y los sabores del Levante. El mansaf, cordero cocinado en yogur seco fermentado y servido sobre arroz, es el célebre plato nacional. El mezze, los panes planos, el aceite de oliva y el za'atar forman parte de las comidas diarias."
+  },
+  "YE": {
+   "name": "Yemen",
+   "story": "La cocina yemení es aromática y reconfortante, con mezclas de especias como el hawaij que sazonan tanto sopas como café. Los platos de carne y arroz a fuego lento, una salsa picante de chile verde llamada zhug y los panes cocidos en hornos de barro son básicos. La saltah, un guiso burbujeante cubierto con espuma de fenogreco, es un almuerzo muy querido."
+  },
+  "AE": {
+   "name": "Emiratos Árabes Unidos",
+   "story": "La cocina emiratí mezcla tradiciones beduinas y costeras con especias que llegaron tras siglos de comercio. Platos de arroz como el machboos se sazonan con lima seca, azafrán y especias cálidas. Los dátiles, el café con cardamomo y unas bolitas dulces fritas llamadas luqaimat son señales de hospitalidad."
+  },
+  "MA": {
+   "name": "Marruecos",
+   "story": "La cocina marroquí es aromática y llena de capas, con tajines a fuego lento que combinan carne con fruta, aceitunas o limón en conserva. El cuscús es un plato muy querido para compartir, y mezclas de especias como el ras el hanout aportan calidez. El té de menta servido desde lo alto es un símbolo de bienvenida."
+  },
+  "EG": {
+   "name": "Egipto",
+   "story": "La comida egipcia es contundente y en gran parte vegetal, basada en habas, lentejas, arroz y pan. El ful medames y el koshari son favoritos de cada día, y la ta'ameya, un falafel de habas, es un tentempié callejero muy querido. El ajo, el comino, el cilantro y el limón sazonan muchos platos."
+  },
+  "TN": {
+   "name": "Túnez",
+   "story": "La cocina tunecina es conocida por su picante: la pasta de chile harissa da fuego a guisos, cuscús y huevos. El aceite de oliva, el marisco y los limones en conserva reflejan su costa mediterránea. La shakshuka, los hojaldres brik y el cuscús especiado son platos populares."
+  },
+  "ET": {
+   "name": "Etiopía",
+   "story": "Las comidas etíopes se sirven sobre injera, un pan plano esponjoso y algo ácido hecho de teff que también hace de cubierto. Los guisos llamados wat llevan mucha berbere y se cocinan despacio en mantequilla clarificada especiada. Muchos platos son veganos, reflejo de una larga tradición de días de ayuno."
+  },
+  "NG": {
+   "name": "Nigeria",
+   "story": "La cocina nigeriana es atrevida y contundente, con tomate, pimiento y aceite de palma como base de muchos platos. El arroz jollof, las sopas de pimienta y los guisos espesos servidos con ñame machacado u otros acompañamientos de masa son básicos diarios. El suya, carne especiada a la parrilla, es una comida callejera muy querida."
+  },
+  "GH": {
+   "name": "Ghana",
+   "story": "La comida ghanesa es cálida y reconfortante, basada en básicos como la yuca, el plátano macho, el ñame y el maíz. Sopas y guisos sabrosos como la sopa de cacahuete y la light soup se sirven con fufu o banku. El arroz jollof y el kelewele, plátano macho frito y especiado, son favoritos nacionales."
+  },
+  "SN": {
+   "name": "Senegal",
+   "story": "La cocina senegalesa es conocida por sus aromáticos platos de arroz y pescado, sobre todo el thieboudienne. La cebolla, el limón y la mostaza dan sabor al yassa, y el guiso de cacahuete mafé es rico y reconfortante. Las comidas se suelen compartir de una sola bandeja grande."
+  },
+  "KE": {
+   "name": "Kenia",
+   "story": "La cocina keniana es sencilla y saciante, con ugali, unas gachas firmes de maíz, servidas junto a guisos y verduras. El nyama choma, carne a la parrilla, es un favorito para reunirse. Las cocinas de la costa añaden coco, especias e influencias de siglos de comercio en el océano Índico."
+  },
+  "ZA": {
+   "name": "Sudáfrica",
+   "story": "La comida sudafricana mezcla tradiciones africanas, neerlandesas, malayas e indias. El braai, la parrillada al aire libre, es un ritual social, mientras que el bobotie, el bunny chow y el chakalaka muestran la herencia variada del país. Unas gachas de maíz llamadas pap son un básico muy extendido."
+  },
+  "IT": {
+   "name": "Italia",
+   "story": "La cocina italiana es regional y de temporada, basada en pocos ingredientes excelentes tratados con sencillez. La pasta, el risotto, la polenta y el pan forman la base, y el aceite de oliva, el tomate, el queso y las hierbas dan el sabor. Cada región guarda sus propias recetas y tradiciones."
+  },
+  "FR": {
+   "name": "Francia",
+   "story": "La cocina francesa ha marcado la técnica culinaria en todo el mundo, desde las salsas madre hasta la pastelería. Los platos regionales van desde la cocina con mucha mantequilla de Normandía hasta las hierbas y el aceite de oliva de la Provenza. El pan, el queso y el vino forman parte de la vida diaria."
+  },
+  "ES": {
+   "name": "España",
+   "story": "La cocina española es alegre y social, con tapas para compartir y largas comidas en familia. El aceite de oliva, el ajo, el pimentón y el azafrán dan sabor a platos como la paella, la tortilla y los guisos. Cada región tiene sus especialidades, desde el marisco vasco hasta las sopas frías andaluzas."
+  },
+  "PT": {
+   "name": "Portugal",
+   "story": "La cocina portuguesa celebra el mar, con el bacalao salado, las sardinas y los guisos de marisco en su centro. El aceite de oliva, el ajo, el piri-piri y los embutidos ahumados aportan sabor. Los pastelitos de nata y los dulces con mucho huevo son caprichos muy queridos."
+  },
+  "GR": {
+   "name": "Grecia",
+   "story": "La cocina griega se basa en el aceite de oliva, las verduras frescas, las hierbas, las legumbres y el marisco. La musaca, el souvlaki, la spanakopita y las ensaladas sencillas con feta son clásicos. Las comidas son relajadas y para compartir, a menudo con muchos mezedes."
+  },
+  "DE": {
+   "name": "Alemania",
+   "story": "La cocina alemana es contundente y reconfortante, con asados, salchichas, papas y col en su centro. Hacer pan es una tradición de la que se sienten orgullosos, con innumerables panes y panecillos de centeno y trigo. Los platos regionales, las bolas de masa y la repostería festiva le dan variedad."
+  },
+  "GB": {
+   "name": "Reino Unido",
+   "story": "La cocina británica se basa en asados, pasteles salados, pudines y productos de temporada. El fish and chips, el asado del domingo y el té de la tarde con scones son tradiciones muy queridas. Los restaurantes de curry y las influencias de todo el mundo también forman parte de la comida diaria."
+  },
+  "IE": {
+   "name": "Irlanda",
+   "story": "La cocina irlandesa es sencilla y nutritiva, basada en papas, lácteos, cordero y marisco. Los guisos, el pan de soda y el colcannon son básicos reconfortantes. La mantequilla y la leche fresca de vacas alimentadas con pasto son motivo de orgullo."
+  },
+  "HU": {
+   "name": "Hungría",
+   "story": "La cocina húngara se define por el pimentón, que se usa dulce y picante. El gulash, el paprikash y la col rellena son clásicos contundentes, a menudo servidos con bolitas de masa o fideos. La repostería y las tartas de capas son una tradición muy apreciada."
+  },
+  "PL": {
+   "name": "Polonia",
+   "story": "La cocina polaca es reconfortante y generosa, con empanadillas pierogi, sopas contundentes y platos de col. Los sabores ácidos de la col fermentada, los encurtidos y el centeno agrio le dan carácter. El pan de centeno, los embutidos y la repostería festiva son centrales en las celebraciones."
+  },
+  "RU": {
+   "name": "Rusia",
+   "story": "La cocina rusa está hecha para inviernos largos, con sopas contundentes, empanadillas y conservas. El borsch, los pelmeni y los blinis son clásicos, a menudo servidos con crema agria y eneldo. Las verduras encurtidas, el trigo sarraceno y el pan oscuro de centeno son básicos diarios."
+  },
+  "UA": {
+   "name": "Ucrania",
+   "story": "La cocina ucraniana es rica en cereales, remolacha, col y papas. El borsch, las empanadillas varenyky y los holubtsi, hojas de col rellenas, son platos muy queridos. El pan ocupa un lugar especial, sobre todo en fiestas y para recibir a los invitados."
+  },
+  "GE": {
+   "name": "Georgia",
+   "story": "La cocina georgiana es famosa por sus generosos banquetes, llamados supra. El pan con queso khachapuri, las empanadillas khinkali y las salsas de nuez son platos emblemáticos. Las hierbas frescas, la granada y las mezclas de especias dan a la comida un sabor vivo y muy propio."
+  },
+  "SE": {
+   "name": "Suecia",
+   "story": "La cocina sueca, y la nórdica en general, aprovecha al máximo sus estaciones cortas conservando, curando y ahumando. El salmón curado, el arenque en escabeche, las albóndigas y los panes crujientes de centeno son tradicionales. Los bollos de cardamomo y canela acompañan las pausas para el café."
+  },
+  "NL": {
+   "name": "Países Bajos",
+   "story": "La cocina neerlandesa es práctica y contundente, con stamppot de puré de verduras, sopa de guisantes y queso. Las panaderías y los puestos callejeros ofrecen stroopwafels, poffertjes y fritos. Su historia comercial trajo especias y platos indonesios a la mesa diaria."
+  },
+  "BE": {
+   "name": "Bélgica",
+   "story": "La cocina belga une la finura francesa con platos contundentes del norte. Los mejillones con papas fritas, la ternera guisada en cerveza y los gofres son muy queridos. El chocolate y una profunda tradición cervecera son motivo de orgullo nacional."
+  },
+  "AT": {
+   "name": "Austria",
+   "story": "La cocina austriaca es famosa por su cultura de cafés y su elegante repostería. El escalope vienés, el gulash y las bolas de masa son básicos contundentes. Los strudels, las tartas y los panes dulces de levadura muestran una larga tradición repostera."
+  },
+  "CH": {
+   "name": "Suiza",
+   "story": "La cocina suiza refleja su paisaje de montaña y sus regiones alemana, francesa e italiana. El queso es central: se funde en fondue y raclette o se hornea en gratinados. El rösti de papa, el muesli y el chocolate son aportaciones muy conocidas."
+  },
+  "US": {
+   "name": "Estados Unidos",
+   "story": "La cocina estadounidense es un mosaico de tradiciones regionales y cocinas de inmigrantes. La barbacoa, las hamburguesas, las tartas y la comida casera reconfortante conviven con especialidades sureñas, tex-mex y cajún. Los diners, las barbacoas al aire libre y los banquetes festivos son centrales en su cultura gastronómica."
+  },
+  "CA": {
+   "name": "Canadá",
+   "story": "La cocina canadiense bebe de tradiciones indígenas, francesas, británicas y de inmigrantes. El sirope de arce, el pescado salvaje, la caza y platos contundentes como la poutine y la tourtière son emblemáticos. Cada provincia aporta sus propias especialidades de temporada."
+  },
+  "MX": {
+   "name": "México",
+   "story": "La cocina mexicana se basa en el maíz, el frijol y el chile, y la masa de maíz nixtamalizado da forma a tortillas y tamales. Las salsas complejas como el mole, las salsas frescas y las carnes a fuego lento son su sello. La comida callejera, de los tacos al elote, es una parte vibrante de la vida diaria."
+  },
+  "CU": {
+   "name": "Cuba",
+   "story": "La cocina cubana mezcla influencias españolas, africanas y caribeñas en una comida casera cálida y sabrosa. Los frijoles negros con arroz, la ropa vieja y el cerdo asado con mojo de cítricos son clásicos. Un sofrito de cebolla, ajo y ají es la base de muchos platos."
+  },
+  "JM": {
+   "name": "Jamaica",
+   "story": "La cocina jamaicana es atrevida y picante, con pimienta de Jamaica y chiles Scotch bonnet en su corazón. El pollo jerk, el ackee con bacalao y el curry de cabra son platos célebres. El arroz con frijoles cocido en leche de coco es un básico diario."
+  },
+  "PE": {
+   "name": "Perú",
+   "story": "La cocina peruana reúne influencias andinas, españolas, africanas, chinas y japonesas. El ceviche, el lomo saltado y los platos de papa lucen los ingredientes locales. Los chiles nativos llamados ají dan a muchos platos un picante vivo y afrutado."
+  },
+  "BR": {
+   "name": "Brasil",
+   "story": "La cocina brasileña refleja raíces indígenas, portuguesas y africanas. La feijoada de frijoles negros, el churrasco y el pan de queso son favoritos nacionales. Las frutas tropicales, la yuca y el coco aparecen por todas partes, sobre todo en el norte y el nordeste."
+  },
+  "AR": {
+   "name": "Argentina",
+   "story": "La cocina argentina es famosa por el asado, carne de res a la parrilla con fuego de leña compartida entre familia y amigos. El chimichurri, las empanadas y la pasta y pizza de influencia italiana son favoritos diarios. El dulce de leche endulza muchos postres."
+  },
+  "CO": {
+   "name": "Colombia",
+   "story": "La cocina colombiana cambia de la costa a la montaña, pero es contundente en todas partes. Las arepas, sopas sustanciosas como el ajiaco y la generosa bandeja paisa son clásicos. Las frutas tropicales, el plátano y los jugos naturales están por todas partes."
+  },
+  "CL": {
+   "name": "Chile",
+   "story": "La cocina chilena se beneficia de una costa larguísima y de fértiles valles centrales. Los guisos de mariscos, las empanadas y el pastel de choclo son muy queridos. Salsas frescas como el pebre acompañan muchas comidas."
+  },
+  "VE": {
+   "name": "Venezuela",
+   "story": "La cocina venezolana gira en torno a la arepa, una torta de maíz a la plancha que se abre y se rellena de todo tipo de cosas. El pabellón criollo, con carne mechada, caraotas negras, arroz y tajadas de plátano frito, es el plato nacional. Las hallacas envueltas en hoja de plátano son una tradición navideña."
+  },
+  "AU": {
+   "name": "Australia",
+   "story": "La cocina australiana mezcla raíces británicas, ingredientes indígenas y fuertes influencias mediterráneas y asiáticas. Las barbacoas, el marisco fresco y la cultura de café son centrales en la vida diaria. Los pasteles de carne, los lamingtons y la pavlova son clásicos muy queridos."
+  },
+  "NZ": {
+   "name": "Nueva Zelanda",
+   "story": "La cocina neozelandesa celebra el cordero, el marisco y los productos frescos de sus granjas y costas. El hāngi maorí, un banquete cocinado en un horno de tierra, es una tradición muy querida. La pavlova, los pasteles de carne y los postres de kiwi son favoritos populares."
+  },
+  "FJ": {
+   "name": "Fiyi",
+   "story": "La cocina fiyiana bebe de las tradiciones isleñas y de influencias indias. El kokoda, pescado crudo marinado en cítricos y leche de coco, es un plato emblemático. Los tubérculos como el taro y la yuca, junto con curris y roti, son básicos diarios."
+  },
+  "NO": {
+   "name": "Noruega",
+   "story": "La cocina casera noruega nació de fiordos, granjas e inviernos largos: pescado salado y seco, cordero, tubérculos y lácteos. El fårikål, una olla a fuego lento de cordero y col, es tan querido que se le llama el plato nacional."
+  },
+  "FI": {
+   "name": "Finlandia",
+   "story": "La comida finlandesa es sencilla y de temporada, basada en centeno, papas, bayas, setas y pescado de lago. Las empanadas carelianas de centeno y la cremosa sopa de salmón son favoritas diarias, y recolectar en el bosque es un pasatiempo nacional."
+  },
+  "DK": {
+   "name": "Dinamarca",
+   "story": "La cocina danesa es conocida por sus sándwiches abiertos de pan de centeno, los asados de cerdo y su repostería rica. En Navidad, las familias terminan la cena con risalamande, un arroz con leche frío que esconde una almendra entera que gana un premio."
+  }
+ },
+ "cuisines": {
+  "punjabi": {
+   "name": "Panyabí",
+   "description": "Cocina contundente y con mucha mantequilla de los trigales del norte, con panes horneados en tandoor, dales cremosos y curris con mucho tomate. Piensa en dal makhani, sarson ka saag con makki roti y chole con bhature."
+  },
+  "mughlai": {
+   "name": "Mogol",
+   "description": "Cocina rica de las cortes reales que guisa la carne despacio con yogur, crema, frutos secos y azafrán. Los kormas, el nihari, los kebabs y los biryanis en capas son su sello."
+  },
+  "awadhi": {
+   "name": "Awadhi",
+   "description": "Refinada cocina de Lucknow conocida por el dum, la cocción lenta en olla sellada que funde los aromas con suavidad. Los sedosos kebabs galouti, los delicados kormas y el pulao aromático la definen."
+  },
+  "rajasthani": {
+   "name": "Rajastaní",
+   "description": "Cocina del desierto que usa lentejas, harina de garbanzo, legumbres secas y ghee para hacer platos sabrosos que aguantan mucho tiempo. El dal baati churma, el gatte ki sabzi y el picante laal maas son clásicos."
+  },
+  "gujarati": {
+   "name": "Guyaratí",
+   "description": "Cocina mayormente vegetariana con un suave equilibrio dulce, ácido y picante, a menudo gracias al jaggery y al kokum. Tentempiés al vapor como el dhokla y el khandvi conviven con el dal, la kadhi y el generoso thali."
+  },
+  "maharashtrian": {
+   "name": "Maratí",
+   "description": "Cocina que va del suave varan bhaat casero a los fogosos curris de Kolhapur, a menudo sazonada con goda masala y cacahuetes. El misal pav, el vada pav y el puran poli son favoritos muy queridos."
+  },
+  "goan": {
+   "name": "Goana",
+   "description": "Cocina costera donde el coco, el kokum y el vinagre se encuentran con la influencia portuguesa. El ácido vindaloo, el xacuti, el arroz con curry de pescado y el postre en capas bebinca son su sello."
+  },
+  "bengali": {
+   "name": "Bengalí",
+   "description": "Cocina sutil y en capas basada en aceite de mostaza, pasta de mostaza y panch phoron, con el pescado de río en el centro. El shorshe ilish, el kosha mangsho y dulces de leche como el rosogolla y el mishti doi son muy queridos."
+  },
+  "odia": {
+   "name": "Odia",
+   "description": "Cocina suavemente especiada y con poco aceite, centrada en arroz, lentejas, verduras y marisco. El dalma, el pakhala bhata y el chhena poda, un dulce de queso fresco horneado, son su sello."
+  },
+  "bihari": {
+   "name": "Bihari",
+   "description": "Cocina rústica y terrosa que usa con generosidad el sattu, una harina de garbanzo tostado, y el aceite de mostaza. El litti chokha, el sattu paratha y el thekua son platos clásicos."
+  },
+  "kashmiri": {
+   "name": "Cachemira",
+   "description": "Cocina aromática que usa hinojo, jengibre seco y chile rojo de Cachemira, que da color sin picar demasiado. El rogan josh, el yakhni y el dum aloo son emblemas del festivo banquete wazwan de la región."
+  },
+  "hyderabadi": {
+   "name": "Hyderabadí",
+   "description": "Una mezcla de la riqueza mogol y las especias del Decán, famosa por su biryani dum en capas. El haleem, el mirchi ka salan y el double ka meetha son platos emblemáticos."
+  },
+  "andhra": {
+   "name": "Andhra",
+   "description": "Una de las cocinas más picantes de la India, llena de chiles rojos y verdes, tamarindo y sésamo. El encurtido de gongura, el pesarattu y el fogoso pappu son platos emblemáticos."
+  },
+  "tamil": {
+   "name": "Tamil",
+   "description": "Cocina basada en el arroz, llena de tamarindo, lentejas, hojas de curry y semillas de mostaza sofritas. El sambar, el rasam, el idli, la dosa y el pongal son clásicos de cada día."
+  },
+  "chettinad": {
+   "name": "Chettinad",
+   "description": "Cocina atrevida y con mucha pimienta de la comunidad chettiar, con especias recién tostadas y molidas como el anís estrellado, el kalpasi y la pimienta negra. El pollo chettinad y los curris kuzhambu son sus platos más conocidos."
+  },
+  "kerala": {
+   "name": "Kerala",
+   "description": "Cocina costera rica en coco, con hojas de curry, pimienta negra y aceite de coco. El appam con estofado, el fish moilee, el avial y el festivo banquete sadya sobre hoja de plátano son su sello."
+  },
+  "udupi": {
+   "name": "Udupi y Karnataka",
+   "description": "Cocina vegetariana nacida en los templos de la costa de Karnataka, junto a los platos del resto del estado. Las dosas crujientes, el rasam, el bisi bele bath y los curris a base de coco son su sello."
+  },
+  "northeast-indian": {
+   "name": "Noreste de la India",
+   "description": "Cocina ligera y llena de hierbas con brotes de bambú fermentados, carnes ahumadas y chiles locales muy picantes. Los momos al vapor, la thukpa, el tenga de pescado asamés y los platos de cerdo naga son emblemáticos."
+  },
+  "sindhi": {
+   "name": "Sindhi",
+   "description": "Cocina casera y contundente de la comunidad sindhi, muy aficionada a la harina de garbanzo, el tamarindo y los panes fritos. La kadhi sindhi, el sai bhaji y el dal pakwan son muy queridos."
+  },
+  "parsi": {
+   "name": "Parsi",
+   "description": "Cocina reconfortante que une raíces persas con sabores guyaratíes y de la costa india, equilibrando a menudo lo dulce y lo ácido. El dhansak, el patra ni machhi y platos de huevo como el akuri son su sello."
+  },
+  "indo-chinese": {
+   "name": "Indochina",
+   "description": "Una versión india y atrevida de la cocina china, con salsa de soja, chile, ajo y vinagre salteados a fuego vivo. El chilli chicken, el gobi manchurian y los fideos hakka son favoritos."
+  },
+  "indian-street": {
+   "name": "Comida callejera india",
+   "description": "Tentempiés ácidos, crujientes y picantes que se sirven en carritos y puestos de todo el país. El pani puri, el bhel puri, el pav bhaji, la samosa y el chaat con capas de chutney son iconos."
+  },
+  "pakistani": {
+   "name": "Pakistaní",
+   "description": "Cocina contundente basada en panes de trigo, curris de carne a fuego lento y arroz aromático. El biryani, el karahi, el nihari y los seekh kebabs al carbón son su sello."
+  },
+  "bangladeshi": {
+   "name": "Bangladesí",
+   "description": "Cocina de arroz y pescado con aceite de mostaza, chiles verdes y panch phoron. Los curris bhuna, los purés bhorta y el festivo kacchi biryani son muy queridos."
+  },
+  "sri-lankan": {
+   "name": "Esrilanquesa",
+   "description": "Cocina picante y rica en coco, con curris en polvo tostados oscuros, hojas de curry y pandan. El arroz con curry, los hoppers, el kottu roti y el pol sambol son clásicos."
+  },
+  "nepali": {
+   "name": "Nepalí",
+   "description": "Nutritiva cocina del Himalaya centrada en el dal bhat con curris de verduras y un achar ácido. Las empanadillas momo, la thukpa y los platos sazonados con pimienta timur son su sello."
+  },
+  "afghan": {
+   "name": "Afgana",
+   "description": "Cocina suavemente especiada, conocida por su arroz aromático y sus empanadillas rellenas. El kabuli pulao con zanahoria y pasas, el mantu, los panes planos bolani y los kebabs son clásicos."
+  },
+  "sichuan": {
+   "name": "Sichuan",
+   "description": "Cocina atrevida y picante, famosa por el sabor mala, que adormece y pica, de la pimienta de Sichuan y los chiles secos. El mapo tofu, el pollo kung pao y los fideos dan dan son su sello."
+  },
+  "cantonese": {
+   "name": "Cantonesa",
+   "description": "Cocina delicada que valora la frescura, el vapor y el salteado rápido para conservar los sabores naturales. El dim sum, el char siu, el pescado al vapor y la sopa de fideos con wonton son emblemas."
+  },
+  "northern-chinese": {
+   "name": "China del norte",
+   "description": "Cocina basada en el trigo, con fideos estirados a mano, empanadillas y bollos al vapor. Los jiaozi, el pato asado, las tortitas de cebolleta y los guisos contundentes son clásicos."
+  },
+  "japanese": {
+   "name": "Japonesa",
+   "description": "Cocina precisa y de temporada basada en arroz, caldo dashi, salsa de soja y miso. El sushi, el ramen, la tempura, el teriyaki y los reconfortantes cuencos donburi son su sello."
+  },
+  "korean": {
+   "name": "Coreana",
+   "description": "Sabores fermentados intensos de kimchi, gochujang y doenjang, servidos con arroz y muchas guarniciones. El bibimbap, el bulgogi, el kimchi jjigae y el tteokbokki son favoritos."
+  },
+  "taiwanese": {
+   "name": "Taiwanesa",
+   "description": "Cocina de mercado nocturno rica en carnes guisadas en soja, fideos y tentempiés crujientes. La sopa de fideos con ternera, el arroz con cerdo guisado, las tortitas de cebolleta y el pollo popcorn son iconos."
+  },
+  "thai": {
+   "name": "Tailandesa",
+   "description": "Cocina vibrante que equilibra lo dulce, lo ácido, lo salado y lo picante con salsa de pescado, lima, azúcar de palma y chile. El curry verde, el tom yum, el pad thai y la ensalada de papaya som tam son su sello."
+  },
+  "vietnamese": {
+   "name": "Vietnamita",
+   "description": "Cocina fresca y llena de hierbas, con salsa de pescado, lima y fideos de arroz. El pho, el banh mi, los rollitos frescos y el bun cha son clásicos."
+  },
+  "indonesian": {
+   "name": "Indonesia",
+   "description": "Cocina de pastas de especias, rica en chile, chalota, coco y cacahuete. El nasi goreng, el satay con salsa de cacahuete, el gado-gado y el rendang a fuego lento son su sello."
+  },
+  "malaysian": {
+   "name": "Malasia",
+   "description": "Una fusión de sabores malayos, chinos e indios con coco, pasta de gambas, tamarindo y pandan. El nasi lemak, el laksa, el satay y el roti canai son favoritos."
+  },
+  "singaporean": {
+   "name": "Singapurense",
+   "description": "Cocina de hawker centre que une tradiciones china, malaya, india y peranakan. El arroz con pollo hainanés, el cangrejo al chile, el laksa y el char kway teow son iconos."
+  },
+  "filipino": {
+   "name": "Filipina",
+   "description": "Cocina ácida, salada y dulce que se apoya en el vinagre, la salsa de soja y el calamansi. El adobo, el sinigang, el pancit y el lumpia son clásicos caseros."
+  },
+  "burmese": {
+   "name": "Birmana",
+   "description": "Curris con mucho aceite y ensaladas vivas sazonadas con salsa de pescado, cúrcuma y hojas de té fermentadas. El mohinga, la ensalada de hojas de té y la sopa de fideos con coco ohn no khao swe son su sello."
+  },
+  "cambodian": {
+   "name": "Camboyana",
+   "description": "Cocina suavemente equilibrada, sazonada con la pasta de hierbas kroeung, prahok y hierbas frescas. El amok de pescado, el lok lak y la sopa de fideos kuy teav son clásicos."
+  },
+  "lebanese": {
+   "name": "Libanesa",
+   "description": "Cocina luminosa llena de aceite de oliva, limón, ajo, zumaque y hierbas frescas, servida a menudo como mezze para compartir. El hummus, el tabulé, el fattoush, el kibbeh y el shawarma son su sello."
+  },
+  "turkish": {
+   "name": "Turca",
+   "description": "Cocina variada que va de los kebabs al carbón a las verduras en aceite de oliva y los hojaldres. El döner, el köfte, el lahmacun, el menemen y el baklava son favoritos."
+  },
+  "persian": {
+   "name": "Persa",
+   "description": "Cocina elegante con azafrán, lima seca, granada y hierbas frescas en un equilibrio agridulce. El arroz tahdig, el ghormeh sabzi, el fesenjan y el kebab koobideh son su sello."
+  },
+  "syrian": {
+   "name": "Siria",
+   "description": "Cocina levantina rica en pimienta de Alepo, melaza de granada y especias cálidas. El kibbeh, la muhammara, el fattet hummus y el shish barak son clásicos."
+  },
+  "iraqi": {
+   "name": "Iraquí",
+   "description": "Cocina contundente con arroz, guisos lentos, lima seca y dátiles. El pescado a la parrilla masgouf, la dolma, la kubba y el quzi con arroz son su sello."
+  },
+  "jordanian": {
+   "name": "Jordana",
+   "description": "Cocina levantina de raíz beduina con cordero, yogur, aceite de oliva y za'atar. El mansaf, la maqluba y el pan musakhan con cebolla al zumaque son clásicos."
+  },
+  "yemeni": {
+   "name": "Yemení",
+   "description": "Cocina aromática sazonada con la especia hawaij y la picante salsa zhug. El arroz mandi, el guiso saltah, la fahsa y el bint al sahn bañado en miel son su sello."
+  },
+  "emirati": {
+   "name": "Emiratí",
+   "description": "Cocina del Golfo que perfuma el arroz y la carne con azafrán, cardamomo y lima seca. El machboos, el harees, el balaleet y las bolitas luqaimat son favoritos tradicionales."
+  },
+  "moroccan": {
+   "name": "Marroquí",
+   "description": "Cocina aromática basada en mezclas de especias como el ras el hanout, el limón en conserva y la cocción lenta. Los tajines, el cuscús, la sopa harira y la pastela son su sello."
+  },
+  "egyptian": {
+   "name": "Egipcia",
+   "description": "Cocina contundente y en gran parte vegetal con habas, lentejas, arroz y ajo. El koshari, el ful medames, la ta'ameya y la molokhia son clásicos."
+  },
+  "tunisian": {
+   "name": "Tunecina",
+   "description": "Cocina mediterránea con carácter, encendida con harissa, alcaravea y aceite de oliva. La shakshuka, la sopa de garbanzos lablabi, los hojaldres brik y el cuscús de pescado son su sello."
+  },
+  "ethiopian": {
+   "name": "Etíope",
+   "description": "Guisos muy especiados con berbere y niter kibbeh, servidos sobre injera de teff, algo ácida. El doro wat, el misir wat y el shiro son clásicos, con muchos platos veganos de ayuno."
+  },
+  "nigerian": {
+   "name": "Nigeriana",
+   "description": "Cocina atrevida con bases de tomate y pimiento, aceite de palma y especias ahumadas. El arroz jollof, la sopa egusi, la sopa de pimienta y el suya son favoritos."
+  },
+  "ghanaian": {
+   "name": "Ghanesa",
+   "description": "Cocina reconfortante basada en yuca, plátano macho, ñame y sopas ricas en cacahuete. La sopa de cacahuete con fufu, el guiso de frijoles red-red, el waakye y el kelewele son su sello."
+  },
+  "senegalese": {
+   "name": "Senegalesa",
+   "description": "Aromática cocina de África occidental con pescado, arroz, cebolla y cacahuete. El thieboudienne, el pollo yassa y el mafé de cacahuete son favoritos nacionales."
+  },
+  "kenyan": {
+   "name": "Keniana",
+   "description": "Cocina sencilla y saciante basada en maíz, verduras de hoja y carne a la parrilla, con especias de la costa suajili. El ugali con sukuma wiki, el nyama choma y el pilau son clásicos."
+  },
+  "south-african": {
+   "name": "Sudafricana",
+   "description": "Cocina arcoíris que mezcla influencias africanas, malayas del Cabo, neerlandesas e indias. El bobotie, el bunny chow, el chakalaka y las carnes del braai con pap son su sello."
+  },
+  "italian": {
+   "name": "Italiana",
+   "description": "Cocina regional que deja brillar ingredientes excelentes, del aceite de oliva y el tomate a los quesos curados. La pasta, el risotto, la pizza, el minestrone y el tiramisú son clásicos muy queridos."
+  },
+  "french": {
+   "name": "Francesa",
+   "description": "Cocina guiada por la técnica, basada en mantequilla, vino, hierbas y salsas cuidadas. El coq au vin, el ratatouille, la quiche, las crepes y la crème brûlée son su sello."
+  },
+  "spanish": {
+   "name": "Española",
+   "description": "Cocina sociable con aceite de oliva, ajo, pimentón ahumado y azafrán. La paella, la tortilla española, el gazpacho y las tapas para compartir son clásicos."
+  },
+  "portuguese": {
+   "name": "Portuguesa",
+   "description": "Cocina centrada en el mar, con bacalao salado, aceite de oliva, ajo y piri-piri. Los platos de bacalhau, la sopa caldo verde y los pastéis de nata son su sello."
+  },
+  "greek": {
+   "name": "Griega",
+   "description": "Cocina mediterránea con aceite de oliva, limón, orégano, feta y muchas verduras. La musaca, el souvlaki, la spanakopita y la ensalada horiatiki son clásicos."
+  },
+  "german": {
+   "name": "Alemana",
+   "description": "Cocina contundente de asados, salchichas, papas, col y bolas de masa, más una orgullosa tradición panadera. El schnitzel, el sauerbraten, los spätzle y los pretzels son favoritos."
+  },
+  "british": {
+   "name": "Británica",
+   "description": "Cocina reconfortante de asados, pasteles salados, pudines y horneados para la hora del té. El fish and chips, el shepherd's pie, el asado del domingo y los scones son su sello."
+  },
+  "irish": {
+   "name": "Irlandesa",
+   "description": "Cocina nutritiva que celebra la papa, la mantequilla, el cordero y el marisco. El estofado irlandés, el colcannon, el boxty y el pan de soda son clásicos."
+  },
+  "hungarian": {
+   "name": "Húngara",
+   "description": "Cocina contundente basada en pimentón, cebolla y manteca o aceite. El gulash, el pollo paprikash, el lángos y las tartas de capas son su sello."
+  },
+  "polish": {
+   "name": "Polaca",
+   "description": "Cocina reconfortante con empanadillas, col, papas y sabores fermentados ácidos. Los pierogi, el bigos, la sopa żurek y los gołąbki son favoritos."
+  },
+  "russian": {
+   "name": "Rusa",
+   "description": "Cocina contundente para climas fríos, con remolacha, col, trigo sarraceno, eneldo y crema agria. El borsch, los pelmeni, los blinis y el strogonoff de ternera son clásicos."
+  },
+  "ukrainian": {
+   "name": "Ucraniana",
+   "description": "Rica cocina casera de remolacha, cereales, col y papas. El borsch, los varenyky, los holubtsi y los syrnyky son muy queridos."
+  },
+  "georgian": {
+   "name": "Georgiana",
+   "description": "Cocina de banquete conocida por las nueces, las hierbas frescas, la granada y mezclas de especias como el khmeli suneli. El khachapuri, los khinkali, el pkhali y el badrijani son su sello."
+  },
+  "nordic": {
+   "name": "Nórdica",
+   "description": "Cocina escandinava de temporada centrada en pescado, centeno, tubérculos y conservas curadas, ahumadas y encurtidas. El gravlax, las albóndigas, los sándwiches abiertos y los bollos de cardamomo son clásicos."
+  },
+  "dutch": {
+   "name": "Neerlandesa",
+   "description": "Cocina práctica y contundente con papas, queso y guisos reconfortantes. El stamppot, la erwtensoep, los poffertjes y los stroopwafels son favoritos."
+  },
+  "belgian": {
+   "name": "Belga",
+   "description": "Cocina contundente con finura francesa, que usa a menudo cerveza en los guisos. Los mejillones con papas fritas, la carbonnade flamande, los gofres y el chocolate fino son su sello."
+  },
+  "austrian": {
+   "name": "Austriaca",
+   "description": "Cocina de café famosa por sus carnes empanadas, sus bolas de masa y su gran repostería. El escalope vienés, el tafelspitz, el strudel de manzana y la Sachertorte son clásicos."
+  },
+  "swiss": {
+   "name": "Suiza",
+   "description": "Cocina alpina basada en queso, papas y lácteos. La fondue, la raclette, el rösti y el muesli Bircher son su sello."
+  },
+  "american": {
+   "name": "Estadounidense",
+   "description": "Un crisol de comida reconfortante y tradiciones regionales. Las hamburguesas, los macarrones con queso, los pancakes, el chili y la tarta de manzana son clásicos."
+  },
+  "southern-us": {
+   "name": "Sur de EE. UU.",
+   "description": "Cocina con alma de verduras de hoja a fuego lento, harina de maíz, suero de leche y barbacoa ahumada. El pollo frito, los biscuits con gravy, el pan de maíz y el cobbler de melocotón son su sello."
+  },
+  "cajun-creole": {
+   "name": "Cajún y criolla",
+   "description": "Cocina de Luisiana basada en un roux oscuro y la «santísima trinidad» de cebolla, apio y pimiento. El gumbo, la jambalaya, el étouffée y los frijoles rojos con arroz son clásicos."
+  },
+  "canadian": {
+   "name": "Canadiense",
+   "description": "Cocina contundente marcada por raíces francesas, británicas e indígenas y por el amor al arce. La poutine, la tourtière, las butter tarts y las barritas Nanaimo son favoritas."
+  },
+  "mexican": {
+   "name": "Mexicana",
+   "description": "Cocina vibrante basada en la masa de maíz, los frijoles y un mundo de chiles frescos y secos. Los tacos, las enchiladas, el mole, los tamales y el pozole son su sello."
+  },
+  "cuban": {
+   "name": "Cubana",
+   "description": "Sabrosa cocina caribeña basada en sofrito, comino, cítricos y ajo. La ropa vieja, los frijoles negros con arroz, el lechón asado y el sándwich cubano son clásicos."
+  },
+  "jamaican": {
+   "name": "Jamaicana",
+   "description": "Atrevida cocina isleña encendida con chiles Scotch bonnet, pimienta de Jamaica y tomillo. El pollo jerk, el ackee con bacalao, el curry de cabra y el arroz con frijoles son su sello."
+  },
+  "peruvian": {
+   "name": "Peruana",
+   "description": "Cocina diversa que une ingredientes andinos con influencias españolas, chinas y japonesas, avivada con ají y limón. El ceviche, el lomo saltado, el ají de gallina y la causa son clásicos."
+  },
+  "brazilian": {
+   "name": "Brasileña",
+   "description": "Cocina generosa con raíces indígenas, portuguesas y africanas, con frijoles negros, yuca y coco. La feijoada, el pão de queijo, la moqueca y los brigadeiros son favoritos."
+  },
+  "argentine": {
+   "name": "Argentina",
+   "description": "Cocina centrada en la parrilla, famosa por la carne asada a la leña y el chimichurri de hierbas. El asado, las empanadas, la milanesa y los postres con dulce de leche son su sello."
+  },
+  "colombian": {
+   "name": "Colombiana",
+   "description": "Cocina contundente de maíz, plátano, frijoles y fruta tropical. Las arepas, el ajiaco, la bandeja paisa y las empanadas son clásicos."
+  },
+  "chilean": {
+   "name": "Chilena",
+   "description": "Cocina de costa y de valle con mariscos, choclo y salsas frescas. El pastel de choclo, las empanadas de pino, la cazuela y el pebre son favoritos."
+  },
+  "venezuelan": {
+   "name": "Venezolana",
+   "description": "Cocina basada en el maíz y centrada en la arepa a la plancha. El pabellón criollo, las cachapas, los tequeños y las hallacas navideñas son su sello."
+  },
+  "australian": {
+   "name": "Australiana",
+   "description": "Cocina relajada que une raíces británicas con sabores mediterráneos y asiáticos y mucha barbacoa. Los pasteles de carne, los lamingtons, la pavlova y el marisco a la parrilla son favoritos."
+  },
+  "new-zealand": {
+   "name": "Neozelandesa",
+   "description": "Cocina fresca de cordero, marisco y lácteos, junto a las tradiciones maoríes del horno de tierra. El hāngi, el cordero asado, la pavlova y el helado hokey pokey son clásicos."
+  },
+  "fijian": {
+   "name": "Fiyiana",
+   "description": "Cocina isleña de coco, tubérculos y pescado fresco, con una fuerte influencia del curry indo-fiyiano. El kokoda, los banquetes lovo en horno de tierra y el roti con curry son su sello."
+  }
+ },
+ "substitutions": {
+  "sub_curd": {
+   "options": [
+    "Yogur griego aligerado con un chorrito de agua o leche.",
+    "Para adobos: 1 taza de leche + 1 cucharada de jugo de limón, deja reposar 10 minutos.",
+    "Sin lácteos: leche de coco espesa con un chorrito de lima."
+   ]
+  },
+  "sub_greek_yogurt": {
+   "options": [
+    "Cuelga yogur natural en una tela de muselina 2-3 horas para que escurra el suero."
+   ]
+  },
+  "sub_ghee": {
+   "options": [
+    "Mantequilla sin sal: cocínala a fuego suave hasta que deje de espumar, para un sabor más a nuez.",
+    "Un aceite neutro sirve para sofreír las especias; el sabor será más ligero.",
+    "Vegano: aceite de coco, sobre todo en platos del sur de la India."
+   ]
+  },
+  "sub_butter": {
+   "options": [
+    "Usa 3/4 de la cantidad en ghee.",
+    "Para saltear: aceite de oliva o un aceite neutro."
+   ]
+  },
+  "sub_unsalted_butter": {
+   "options": [
+    "Mantequilla con sal, y quita una pizca de la sal de la receta por cada 50 g."
+   ]
+  },
+  "sub_fresh_cream": {
+   "options": [
+    "Tritura 2 cucharadas de anacardos remojados en agua caliente con 3 cucharadas de leche por cada 1/4 de taza de crema.",
+    "Crema de coco espesa para un curry sin lácteos.",
+    "Bate 1 cucharada de mantequilla derretida con 3 cucharadas de leche (no sirve para montar)."
+   ]
+  },
+  "sub_heavy_cream": {
+   "options": [
+    "La crema de leche ligera sirve para cocinar; para montar necesita al menos un 30 % de grasa.",
+    "Para salsas, mezcla 1 parte de mantequilla derretida con 3 partes de leche."
+   ]
+  },
+  "sub_coconut_milk": {
+   "options": [
+    "Tritura 1 taza de coco rallado con 1 taza de agua tibia y cuela.",
+    "1 cucharada de coco rallado seco triturada con 1/2 taza de agua caliente, colada.",
+    "Si no importa que sea vegano: leche con un poco de crema; el sabor cambia."
+   ]
+  },
+  "sub_coconut_cream": {
+   "options": [
+    "Enfría una lata de leche de coco y saca con una cuchara la capa espesa de arriba."
+   ]
+  },
+  "sub_coconut": {
+   "options": [
+    "Coco rallado seco remojado en agua tibia 10 minutos."
+   ]
+  },
+  "sub_desiccated_coconut": {
+   "options": [
+    "Coco fresco rallado y secado en una sartén sin aceite a fuego bajo."
+   ]
+  },
+  "sub_paneer": {
+   "options": [
+    "Tofu firme, prensado 20 minutos (vegano).",
+    "Hazlo en casa: hierve 1 L de leche, añade 2 cucharadas de jugo de limón, cuela y prensa 1 hora."
+   ]
+  },
+  "sub_chhena": {
+   "options": [
+    "Paneer fresco desmenuzado y amasado hasta que quede liso."
+   ]
+  },
+  "sub_khoya": {
+   "options": [
+    "Cocina 1 taza de leche en polvo con 1/4 de taza de leche y 1 cucharada de ghee hasta que forme una masa.",
+    "Reduce leche condensada en una olla hasta que espese (pon menos azúcar en la receta)."
+   ]
+  },
+  "sub_condensed_milk": {
+   "options": [
+    "Cuece a fuego lento 2 tazas de leche con 1/2 taza de azúcar hasta que se reduzca a unos 3/4 de taza."
+   ]
+  },
+  "sub_evaporated_milk": {
+   "options": [
+    "Cuece la leche a fuego lento hasta que se reduzca más o menos a la mitad."
+   ]
+  },
+  "sub_feta": {
+   "options": [
+    "Paneer desmenuzado con una pizca de sal y un chorrito de limón."
+   ]
+  },
+  "sub_ricotta": {
+   "options": [
+    "Paneer fresco desmenuzado o chhena."
+   ]
+  },
+  "sub_cream_cheese": {
+   "options": [
+    "Yogur colado batido hasta que quede liso, con una pizca de sal."
+   ]
+  },
+  "sub_mozzarella": {
+   "options": [
+    "El queso fundido en lonchas se derrite parecido; el sabor es más salado."
+   ]
+  },
+  "sub_egg": {
+   "options": [
+    "Para ligar: 1 cucharada de linaza molida o harina de garbanzo + 3 cucharadas de agua por huevo.",
+    "Para hornear: 1/4 de taza de yogur natural por huevo.",
+    "Para horneados dulces: 1/4 de taza de banana madura aplastada por huevo."
+   ]
+  },
+  "sub_egg_yolk": {
+   "options": [
+    "1 cucharada de maicena + 1 cucharada de crema de leche para espesar natillas y cremas."
+   ]
+  },
+  "sub_mayonnaise": {
+   "options": [
+    "Yogur colado espeso con una pizca de sal, mostaza y limón."
+   ]
+  },
+  "sub_milk": {
+   "options": [
+    "Sin lácteos: leche de coco ligera o bebida de soja.",
+    "Agua con una cucharada de crema."
+   ]
+  },
+  "sub_onion": {
+   "options": [
+    "Chalotas, unas 3 pequeñas por cebolla; son más dulces.",
+    "Jain/vrat: repollo rallado o papaya verde para dar volumen, y una pizca de asafétida para el sabor."
+   ]
+  },
+  "sub_red_onion": {
+   "options": [
+    "Para ensaladas, cebolla común remojada en agua fría 10 minutos."
+   ]
+  },
+  "sub_shallot": {
+   "options": [
+    "Cebolla, más o menos 1 cebolla pequeña por cada 3 chalotas."
+   ]
+  },
+  "sub_spring_onion": {
+   "options": [
+    "Cebollino para decorar.",
+    "Cebolla cortada muy fina para cocinar."
+   ]
+  },
+  "sub_leek": {
+   "options": [
+    "Cebolletas, la parte blanca y la verde clara."
+   ]
+  },
+  "sub_garlic": {
+   "options": [
+    "Jain/sin ajo: una pizca de asafétida sofrita en aceite caliente.",
+    "1/8 de cucharadita de ajo en polvo por diente."
+   ]
+  },
+  "sub_ginger": {
+   "options": [
+    "1/4 de cucharadita de jengibre molido por cada pulgada (2,5 cm) de jengibre fresco."
+   ]
+  },
+  "sub_ginger_garlic_paste": {
+   "options": [
+    "Muele partes iguales de jengibre y ajo con un poco de agua."
+   ]
+  },
+  "sub_dry_ginger_powder": {
+   "options": [
+    "Jengibre fresco rallado fino, 1 cucharadita por cada 1/4 de cucharadita de polvo."
+   ]
+  },
+  "sub_galangal": {
+   "options": [
+    "Jengibre fresco con un chorrito de lima."
+   ]
+  },
+  "sub_lemongrass": {
+   "options": [
+    "Ralladura de lima y un poco de jugo de lima."
+   ]
+  },
+  "sub_kaffir_lime_leaves": {
+   "options": [
+    "Ralladura de lima, 1/2 cucharadita por cada 2 hojas.",
+    "Una hoja de laurel con ralladura de lima."
+   ]
+  },
+  "sub_tomato": {
+   "options": [
+    "Concentrado de tomate, 1 cucharada por tomate mediano más un poco de agua.",
+    "Base ácida sin tomate: yogur natural o tamarindo."
+   ]
+  },
+  "sub_tomato_paste": {
+   "options": [
+    "Cocina 3 tomates picados hasta que estén espesos y oscuros."
+   ]
+  },
+  "sub_cherry_tomato": {
+   "options": [
+    "Tomates normales cortados en gajos."
+   ]
+  },
+  "sub_tomato_ketchup": {
+   "options": [
+    "Concentrado de tomate con un poco de azúcar y vinagre."
+   ]
+  },
+  "sub_green_chili": {
+   "options": [
+    "1/4 de cucharadita de chile rojo en polvo por chile.",
+    "Jalapeño, más suave y carnoso."
+   ]
+  },
+  "sub_bird_eye_chili": {
+   "options": [
+    "Chiles verdes; usa más para el mismo picante."
+   ]
+  },
+  "sub_jalapeno": {
+   "options": [
+    "Chiles verdes sin semillas."
+   ]
+  },
+  "sub_fresh_red_chili": {
+   "options": [
+    "Chiles rojos secos remojados en agua caliente."
+   ]
+  },
+  "sub_dried_red_chili": {
+   "options": [
+    "1/4 de cucharadita de chile en escamas por chile."
+   ]
+  },
+  "sub_kashmiri_chili_powder": {
+   "options": [
+    "3 partes de pimentón dulce + 1 parte de chile rojo en polvo, para dar color sin mucho picante."
+   ]
+  },
+  "sub_kashmiri_dried_chili": {
+   "options": [
+    "Chile byadgi o cualquier chile seco suave.",
+    "Pimentón dulce para el color."
+   ]
+  },
+  "sub_red_chili_powder": {
+   "options": [
+    "Chile en escamas molido fino.",
+    "Pimentón dulce para un color suave."
+   ]
+  },
+  "sub_paprika": {
+   "options": [
+    "Chile de Cachemira en polvo."
+   ]
+  },
+  "sub_aleppo_pepper": {
+   "options": [
+    "Mezcla pimentón dulce con una pizca de chile en escamas."
+   ]
+  },
+  "sub_gochugaru": {
+   "options": [
+    "Chile de Cachemira en polvo con una pizca de chile en escamas."
+   ]
+  },
+  "sub_gochujang": {
+   "options": [
+    "Miso o doenjang mezclado con chile en polvo y un poco de azúcar."
+   ]
+  },
+  "sub_sriracha": {
+   "options": [
+    "Salsa de chile y ajo, o chiles rojos triturados con ajo, vinagre y azúcar."
+   ]
+  },
+  "sub_chili_oil": {
+   "options": [
+    "Calienta 1/2 taza de aceite y viértelo sobre 2 cucharadas de chile en escamas y un diente de ajo machacado."
+   ]
+  },
+  "sub_garam_masala": {
+   "options": [
+    "Muele 1 rama de canela, 6 clavos, 6 cardamomos verdes, 1 cucharadita de comino en grano y 1 cucharadita de pimienta negra en grano."
+   ]
+  },
+  "sub_cumin_powder": {
+   "options": [
+    "Tuesta el comino en grano en seco y muélelo."
+   ]
+  },
+  "sub_roasted_cumin_powder": {
+   "options": [
+    "Tuesta el comino en grano en seco hasta que oscurezca y luego muélelo."
+   ]
+  },
+  "sub_coriander_powder": {
+   "options": [
+    "Muele semillas de cilantro."
+   ]
+  },
+  "sub_cardamom_powder": {
+   "options": [
+    "Machaca las semillas de cardamomo verde con un poco de azúcar."
+   ]
+  },
+  "sub_green_cardamom": {
+   "options": [
+    "1/4 de cucharadita de cardamomo molido por cada 3 vainas."
+   ]
+  },
+  "sub_cinnamon_powder": {
+   "options": [
+    "Muele canela en rama."
+   ]
+  },
+  "sub_cinnamon_stick": {
+   "options": [
+    "1/2 cucharadita de canela molida por rama, añadida más tarde en la cocción."
+   ]
+  },
+  "sub_fennel_powder": {
+   "options": [
+    "Muele semillas de hinojo."
+   ]
+  },
+  "sub_black_pepper": {
+   "options": [
+    "Machaca pimienta negra en grano.",
+    "Pimienta blanca, un poco menos."
+   ]
+  },
+  "sub_white_pepper": {
+   "options": [
+    "Pimienta negra; se verán los puntitos."
+   ]
+  },
+  "sub_asafoetida": {
+   "options": [
+    "Omítela; añade un poco más de ajo o cebolla si están permitidos."
+   ]
+  },
+  "sub_amchur": {
+   "options": [
+    "Jugo de limón añadido al final, 1 cucharadita por cada 1/2 cucharadita de amchur.",
+    "Un poco de pasta de tamarindo."
+   ]
+  },
+  "sub_anardana": {
+   "options": [
+    "Amchur, la mitad de la cantidad.",
+    "Unas gotas de melaza de granada."
+   ]
+  },
+  "sub_chaat_masala": {
+   "options": [
+    "Mezcla amchur, comino tostado molido, sal negra y una pizca de pimienta negra."
+   ]
+  },
+  "sub_black_salt": {
+   "options": [
+    "Sal común; faltará el toque sulfuroso."
+   ]
+  },
+  "sub_rock_salt": {
+   "options": [
+    "Sal común (pero no para el ayuno vrat)."
+   ]
+  },
+  "sub_kasuri_methi": {
+   "options": [
+    "Hojas frescas de fenogreco, un puñadito.",
+    "Una pizca de semillas de fenogreco tostadas y machacadas."
+   ]
+  },
+  "sub_fenugreek_leaves": {
+   "options": [
+    "Kasuri methi, 1 cucharada por cada taza de hojas frescas.",
+    "Espinaca con una pizca de semillas de fenogreco."
+   ]
+  },
+  "sub_curry_leaves": {
+   "options": [
+    "No hay un sustituto real; omítelas o añade una hoja de laurel y ralladura de lima."
+   ]
+  },
+  "sub_coriander_leaves": {
+   "options": [
+    "Perejil para dar color.",
+    "Menta, en menor cantidad."
+   ]
+  },
+  "sub_parsley": {
+   "options": [
+    "Cilantro."
+   ]
+  },
+  "sub_mint_leaves": {
+   "options": [
+    "Menta seca, 1 cucharadita por cada 1/4 de taza de menta fresca."
+   ]
+  },
+  "sub_dried_mint": {
+   "options": [
+    "Menta fresca, el triple de la cantidad."
+   ]
+  },
+  "sub_thai_basil": {
+   "options": [
+    "Menta y cilantro."
+   ]
+  },
+  "sub_dill": {
+   "options": [
+    "Hojas de hinojo o una pizca de semillas de hinojo."
+   ]
+  },
+  "sub_sumac": {
+   "options": [
+    "Ralladura de limón con una pizca de sal.",
+    "Un poco de amchur."
+   ]
+  },
+  "sub_zaatar": {
+   "options": [
+    "Mezcla menta seca, semillas de sésamo, zumaque y sal."
+   ]
+  },
+  "sub_baharat": {
+   "options": [
+    "Mezcla pimienta negra, comino, cilantro molido, canela, clavo y pimentón dulce."
+   ]
+  },
+  "sub_five_spice_powder": {
+   "options": [
+    "Muele anís estrellado, clavos, canela, semillas de hinojo y pimienta de Sichuan o negra."
+   ]
+  },
+  "sub_sichuan_peppercorns": {
+   "options": [
+    "Pimienta negra en grano con ralladura de limón; no adormece."
+   ]
+  },
+  "sub_saffron": {
+   "options": [
+    "Una pizca de cúrcuma para el color (el sabor es distinto)."
+   ]
+  },
+  "sub_kewra_water": {
+   "options": [
+    "Agua de rosas, la mitad de la cantidad."
+   ]
+  },
+  "sub_rose_water": {
+   "options": [
+    "Agua de kewra, la mitad de la cantidad.",
+    "Cardamomo molido para el aroma."
+   ]
+  },
+  "sub_orange_blossom_water": {
+   "options": [
+    "Agua de rosas, la mitad de la cantidad."
+   ]
+  },
+  "sub_vanilla_extract": {
+   "options": [
+    "Una pizca de cardamomo molido."
+   ]
+  },
+  "sub_lemon_juice": {
+   "options": [
+    "Jugo de lima.",
+    "Vinagre blanco, la mitad de la cantidad."
+   ]
+  },
+  "sub_lime_juice": {
+   "options": [
+    "Jugo de limón."
+   ]
+  },
+  "sub_lemon": {
+   "options": [
+    "Lima."
+   ]
+  },
+  "sub_lime": {
+   "options": [
+    "Limón."
+   ]
+  },
+  "sub_tamarind_paste": {
+   "options": [
+    "Remoja una bola de tamarindo del tamaño de una lima en 1/2 taza de agua caliente, exprime y cuela.",
+    "Jugo de limón con una pizca de jaggery."
+   ]
+  },
+  "sub_tamarind": {
+   "options": [
+    "Pasta de tamarindo, 1 cucharada por cada bola del tamaño de una lima."
+   ]
+  },
+  "sub_kokum": {
+   "options": [
+    "Un poco de pasta de tamarindo.",
+    "Amchur."
+   ]
+  },
+  "sub_kudampuli": {
+   "options": [
+    "Pasta de tamarindo.",
+    "Kokum."
+   ]
+  },
+  "sub_raw_mango": {
+   "options": [
+    "Amchur con un poco de tamarindo para dar acidez."
+   ]
+  },
+  "sub_pomegranate_molasses": {
+   "options": [
+    "Pasta de tamarindo con un poco de miel."
+   ]
+  },
+  "sub_white_vinegar": {
+   "options": [
+    "Vinagre de arroz.",
+    "Jugo de limón."
+   ]
+  },
+  "sub_rice_vinegar": {
+   "options": [
+    "Vinagre blanco rebajado con un poco de agua y una pizca de azúcar."
+   ]
+  },
+  "sub_black_vinegar": {
+   "options": [
+    "Vinagre de arroz con unas gotas de salsa de soja y una pizca de azúcar."
+   ]
+  },
+  "sub_mirin": {
+   "options": [
+    "Vinagre de arroz con azúcar: 1 cucharada + 1 cucharadita por cada cucharada de mirin."
+   ]
+  },
+  "sub_sake": {
+   "options": [
+    "Vino de Shaoxing, o agua con una pizca de azúcar."
+   ]
+  },
+  "sub_shaoxing_wine": {
+   "options": [
+    "Omítelo y añade un chorrito de caldo con una pizca de azúcar (sin alcohol).",
+    "Sake."
+   ]
+  },
+  "sub_soy_sauce": {
+   "options": [
+    "Sin gluten: tamari.",
+    "Sal con un poco de salsa de soja oscura para el color."
+   ]
+  },
+  "sub_dark_soy_sauce": {
+   "options": [
+    "Salsa de soja con un poco de azúcar moreno."
+   ]
+  },
+  "sub_fish_sauce": {
+   "options": [
+    "Vegetariano: salsa de soja con una pizca de sal."
+   ]
+  },
+  "sub_oyster_sauce": {
+   "options": [
+    "Vegetariano: salsa hoisin o salsa de soja con un poco de azúcar."
+   ]
+  },
+  "sub_hoisin_sauce": {
+   "options": [
+    "Salsa de soja, miel, ajo y un poco de mantequilla de cacahuete."
+   ]
+  },
+  "sub_doubanjiang": {
+   "options": [
+    "Miso con chile en escamas."
+   ]
+  },
+  "sub_doenjang": {
+   "options": [
+    "Miso."
+   ]
+  },
+  "sub_miso": {
+   "options": [
+    "Doenjang."
+   ]
+  },
+  "sub_shrimp_paste": {
+   "options": [
+    "Un poco de salsa de pescado."
+   ]
+  },
+  "sub_dashi": {
+   "options": [
+    "Deja reposar kombu y copos de bonito en agua caliente 10 minutos.",
+    "Vegetariano: kombu y shiitake secos remojados en agua."
+   ]
+  },
+  "sub_chicken_stock": {
+   "options": [
+    "Caldo de verduras.",
+    "Agua con una pizca de sal y cebolla salteada."
+   ]
+  },
+  "sub_vegetable_stock": {
+   "options": [
+    "Cuece a fuego lento cebolla, zanahoria, apio y una hoja de laurel en agua 30 minutos."
+   ]
+  },
+  "sub_sesame_oil": {
+   "options": [
+    "Aceite neutro con un poco de pasta de sésamo tostado."
+   ]
+  },
+  "sub_toasted_sesame_oil": {
+   "options": [
+    "Tuesta semillas de sésamo y muélelas con aceite neutro."
+   ]
+  },
+  "sub_mustard_oil": {
+   "options": [
+    "Aceite neutro con una pizca de mostaza en polvo."
+   ]
+  },
+  "sub_coconut_oil": {
+   "options": [
+    "Aceite neutro; los platos del sur de la India pierden algo de aroma."
+   ]
+  },
+  "sub_olive_oil": {
+   "options": [
+    "Aceite neutro."
+   ]
+  },
+  "sub_groundnut_oil": {
+   "options": [
+    "Aceite neutro."
+   ]
+  },
+  "sub_tahini": {
+   "options": [
+    "Muele semillas de sésamo tostadas con un poco de aceite."
+   ]
+  },
+  "sub_peanut_butter": {
+   "options": [
+    "Muele cacahuetes tostados con una pizca de sal."
+   ]
+  },
+  "sub_jaggery": {
+   "options": [
+    "Azúcar moreno.",
+    "Azúcar de palma."
+   ]
+  },
+  "sub_palm_sugar": {
+   "options": [
+    "Jaggery.",
+    "Azúcar moreno."
+   ]
+  },
+  "sub_brown_sugar": {
+   "options": [
+    "Azúcar con un poco de jaggery."
+   ]
+  },
+  "sub_powdered_sugar": {
+   "options": [
+    "Muele azúcar con 1 cucharadita de maicena por taza."
+   ]
+  },
+  "sub_honey": {
+   "options": [
+    "Jarabe de jaggery: derrite jaggery con un poco de agua."
+   ]
+  },
+  "sub_maida": {
+   "options": [
+    "Atta, aunque la textura será más densa."
+   ]
+  },
+  "sub_atta": {
+   "options": [
+    "Mitad maida, mitad atta."
+   ]
+  },
+  "sub_besan": {
+   "options": [
+    "Muele fino chana dal tostado."
+   ]
+  },
+  "sub_rice_flour": {
+   "options": [
+    "Muele fino arroz remojado y secado."
+   ]
+  },
+  "sub_semolina": {
+   "options": [
+    "Trigo partido, molido un poco."
+   ]
+  },
+  "sub_cornstarch": {
+   "options": [
+    "Harina de arroz o almidón de tapioca.",
+    "Maida, el doble de la cantidad."
+   ]
+  },
+  "sub_tapioca_starch": {
+   "options": [
+    "Maicena."
+   ]
+  },
+  "sub_baking_soda": {
+   "options": [
+    "Polvo de hornear, el triple de la cantidad."
+   ]
+  },
+  "sub_baking_powder": {
+   "options": [
+    "1/4 de cucharadita de bicarbonato + 1/2 cucharadita de jugo de limón por cada cucharadita."
+   ]
+  },
+  "sub_dry_yeast": {
+   "options": [
+    "Para panes planos: yogur natural con una pizca de bicarbonato."
+   ]
+  },
+  "sub_breadcrumbs": {
+   "options": [
+    "Tuesta pan de molde blanco y desmígalo.",
+    "Sémola para el rebozado."
+   ]
+  },
+  "sub_basmati_rice": {
+   "options": [
+    "Cualquier arroz de grano largo.",
+    "Arroz jazmín, más blando."
+   ]
+  },
+  "sub_jasmine_rice": {
+   "options": [
+    "Arroz basmati."
+   ]
+  },
+  "sub_sushi_rice": {
+   "options": [
+    "Arroz aromático de grano corto."
+   ]
+  },
+  "sub_sona_masoori_rice": {
+   "options": [
+    "Cualquier arroz de grano medio."
+   ]
+  },
+  "sub_idli_rice": {
+   "options": [
+    "Cualquier arroz vaporizado (parboiled)."
+   ]
+  },
+  "sub_rice_noodles": {
+   "options": [
+    "Fideos finos de arroz.",
+    "Fideos de cristal."
+   ]
+  },
+  "sub_hakka_noodles": {
+   "options": [
+    "Fideos de huevo."
+   ]
+  },
+  "sub_egg_noodles": {
+   "options": [
+    "Fideos hakka (sin huevo)."
+   ]
+  },
+  "sub_toor_dal": {
+   "options": [
+    "Masoor dal, se cuece más rápido.",
+    "Moong dal."
+   ]
+  },
+  "sub_masoor_dal": {
+   "options": [
+    "Toor dal, se cuece más tiempo."
+   ]
+  },
+  "sub_chana_dal": {
+   "options": [
+    "Arvejas amarillas partidas."
+   ]
+  },
+  "sub_chickpeas": {
+   "options": [
+    "Garbanzos en lata, escurridos."
+   ]
+  },
+  "sub_canned_chickpeas": {
+   "options": [
+    "Remoja garbanzos secos toda la noche y cuécelos en olla a presión."
+   ]
+  },
+  "sub_rajma": {
+   "options": [
+    "Frijoles de ojo negro."
+   ]
+  },
+  "sub_pav": {
+   "options": [
+    "Panes de hamburguesa.",
+    "Pan de molde blanco."
+   ]
+  },
+  "sub_burger_buns": {
+   "options": [
+    "Panecillos pav suaves."
+   ]
+  },
+  "sub_pita_bread": {
+   "options": [
+    "Rotis suaves."
+   ]
+  },
+  "sub_chicken_thigh": {
+   "options": [
+    "Pechuga de pollo; cocínala un poco menos."
+   ]
+  },
+  "sub_chicken_breast": {
+   "options": [
+    "Contramuslo de pollo; queda más jugoso."
+   ]
+  },
+  "sub_mutton": {
+   "options": [
+    "Cordero.",
+    "Vegetariano: yaca verde o champiñones."
+   ]
+  },
+  "sub_lamb": {
+   "options": [
+    "Carne de cabra; cocínala más tiempo."
+   ]
+  },
+  "sub_mutton_mince": {
+   "options": [
+    "Cordero picado."
+   ]
+  },
+  "sub_lamb_mince": {
+   "options": [
+    "Carne de cabra picada.",
+    "Pollo picado."
+   ]
+  },
+  "sub_beef_mince": {
+   "options": [
+    "Cordero picado.",
+    "Pollo picado."
+   ]
+  },
+  "sub_pork_mince": {
+   "options": [
+    "Pollo picado con un poco de aceite."
+   ]
+  },
+  "sub_pork_belly": {
+   "options": [
+    "Contramuslo de pollo con piel."
+   ]
+  },
+  "sub_prawns": {
+   "options": [
+    "Pescado blanco firme cortado en dados.",
+    "Vegetariano: paneer o tofu."
+   ]
+  },
+  "sub_surmai": {
+   "options": [
+    "Cualquier pescado firme, como caballa o bacalao."
+   ]
+  },
+  "sub_rohu": {
+   "options": [
+    "Bagre o cualquier pescado de río."
+   ]
+  },
+  "sub_pomfret": {
+   "options": [
+    "Pargo."
+   ]
+  },
+  "sub_hilsa": {
+   "options": [
+    "Caballa."
+   ]
+  },
+  "sub_tofu": {
+   "options": [
+    "Paneer."
+   ]
+  },
+  "sub_silken_tofu": {
+   "options": [
+    "Tofu normal, triturado."
+   ]
+  },
+  "sub_eggplant": {
+   "options": [
+    "Calabacín."
+   ]
+  },
+  "sub_bottle_gourd": {
+   "options": [
+    "Calabacín.",
+    "Calabaza de cera."
+   ]
+  },
+  "sub_raw_papaya": {
+   "options": [
+    "Repollo o calabaza larga (lauki)."
+   ]
+  },
+  "sub_raw_banana": {
+   "options": [
+    "Papa.",
+    "Plátano macho."
+   ]
+  },
+  "sub_plantain": {
+   "options": [
+    "Plátano verde."
+   ]
+  },
+  "sub_sweet_potato": {
+   "options": [
+    "Calabaza."
+   ]
+  },
+  "sub_spinach": {
+   "options": [
+    "Hojas de amaranto."
+   ]
+  },
+  "sub_gai_lan": {
+   "options": [
+    "Tallos de brócoli o bok choy."
+   ]
+  },
+  "sub_napa_cabbage": {
+   "options": [
+    "Repollo común."
+   ]
+  },
+  "sub_shiitake": {
+   "options": [
+    "Champiñones."
+   ]
+  },
+  "sub_dried_shiitake": {
+   "options": [
+    "Shiitake frescos."
+   ]
+  },
+  "sub_bean_sprouts": {
+   "options": [
+    "Frijol mungo verde germinado."
+   ]
+  },
+  "sub_kimchi": {
+   "options": [
+    "Encurtido rápido: col china, gochugaru, ajo, sal y vinagre."
+   ]
+  },
+  "sub_bulgur": {
+   "options": [
+    "Trigo partido."
+   ]
+  },
+  "sub_broken_wheat": {
+   "options": [
+    "Bulgur."
+   ]
+  },
+  "sub_phyllo_dough": {
+   "options": [
+    "Masa de maida estirada muy fina."
+   ]
+  },
+  "sub_cashews": {
+   "options": [
+    "Almendras remojadas y peladas.",
+    "Semillas de melón."
+   ]
+  },
+  "sub_almonds": {
+   "options": [
+    "Anacardos."
+   ]
+  },
+  "sub_pistachios": {
+   "options": [
+    "Almendras."
+   ]
+  },
+  "sub_pine_nuts": {
+   "options": [
+    "Chironji o pipas de girasol peladas."
+   ]
+  },
+  "sub_chironji": {
+   "options": [
+    "Almendras picadas."
+   ]
+  },
+  "sub_poppy_seeds": {
+   "options": [
+    "Semillas de melón o pasta de anacardos."
+   ]
+  },
+  "sub_melon_seeds": {
+   "options": [
+    "Anacardos."
+   ]
+  },
+  "sub_walnuts": {
+   "options": [
+    "Nueces pecanas o almendras."
+   ]
+  },
+  "sub_raisins": {
+   "options": [
+    "Dátiles picados."
+   ]
+  },
+  "sub_dates": {
+   "options": [
+    "Pasas."
+   ]
+  },
+  "sub_sabudana": {
+   "options": [
+    "No hay un sustituto parecido para el ayuno vrat; las perlas de tapioca son lo mismo."
+   ]
+  },
+  "sub_biryani_masala": {
+   "options": [
+    "Garam masala con más macis y nuez moscada."
+   ]
+  },
+  "sub_sambar_powder": {
+   "options": [
+    "Tuesta y muele semillas de cilantro, chana dal, chile rojo seco, semillas de fenogreco y hojas de curry."
+   ]
+  },
+  "sub_rasam_powder": {
+   "options": [
+    "Tuesta y muele semillas de cilantro, comino en grano, pimienta negra en grano y chile rojo seco."
+   ]
+  },
+  "sub_pav_bhaji_masala": {
+   "options": [
+    "Garam masala con amchur y chile de Cachemira en polvo."
+   ]
+  },
+  "sub_chole_masala": {
+   "options": [
+    "Garam masala con amchur y anardana."
+   ]
+  },
+  "sub_curry_powder": {
+   "options": [
+    "Mezcla cúrcuma, cilantro molido, comino molido y chile rojo en polvo."
+   ]
+  },
+  "sub_japanese_curry_roux": {
+   "options": [
+    "Cocina 2 cucharadas de mantequilla con 2 cucharadas de maida y 1 cucharada de curry en polvo."
+   ]
+  },
+  "sub_green_curry_paste": {
+   "options": [
+    "Muele chiles verdes, hierba limón, ajo, chalota, cilantro fresco y jengibre."
+   ]
+  },
+  "sub_red_curry_paste": {
+   "options": [
+    "Muele chiles rojos secos remojados, hierba limón, ajo, chalota y jengibre."
+   ]
+  },
+  "sub_panch_phoron": {
+   "options": [
+    "Mezcla a partes iguales semillas de comino, hinojo, mostaza, nigella y fenogreco."
+   ]
+  },
+  "sub_pandan_leaves": {
+   "options": [
+    "Unas gotas de esencia de vainilla."
+   ]
+  },
+  "sub_banana_leaf": {
+   "options": [
+    "Papel de horno o papel de aluminio para envolver."
+   ]
+  },
+  "sub_bamboo_shoot": {
+   "options": [
+    "Castañas de agua para dar un toque crujiente."
+   ]
+  },
+  "sub_water_chestnut": {
+   "options": [
+    "Rábano cortado en dados."
+   ]
+  },
+  "sub_worcestershire_sauce": {
+   "options": [
+    "Salsa de soja, pasta de tamarindo y un poco de azúcar."
+   ]
+  },
+  "sub_agar_agar": {
+   "options": [
+    "Maicena para postres de cuajado suave (no firme)."
+   ]
+  },
+  "sub_sweet_bean_sauce": {
+   "options": [
+    "Salsa hoisin."
+   ]
+  },
+  "sub_mango_pickle": {
+   "options": [
+    "Encurtido de limón o cualquier encurtido especiado."
+   ]
+  }
+ },
+ "collections": {
+  "diwali": {
+   "title": "Banquete de Diwali",
+   "description": "Dulces, tentempiés y curris sabrosos para la fiesta de las luces."
+  },
+  "holi": {
+   "title": "Delicias de Holi",
+   "description": "Thandai, gujiya y tentempiés coloridos para la fiesta de la primavera."
+  },
+  "navratri": {
+   "title": "Ayuno de Navratri",
+   "description": "Platos sin cereales y sin cebolla para las nueve noches."
+  },
+  "ramadan": {
+   "title": "Mesa de iftar",
+   "description": "Platos para romper el ayuno durante el Ramadán."
+  },
+  "eid": {
+   "title": "Banquetes de Eid",
+   "description": "Biryanis, kebabs y dulces para celebrar el Eid."
+  },
+  "lunar-new-year": {
+   "title": "Año Nuevo Lunar",
+   "description": "Empanadillas, fideos y platos de la suerte para el año nuevo."
+  },
+  "christmas": {
+   "title": "Mesa de Navidad",
+   "description": "Asados, pasteles y horneados festivos."
+  },
+  "nowruz": {
+   "title": "Nouruz",
+   "description": "Platos llenos de hierbas para el año nuevo persa."
+  },
+  "onam": {
+   "title": "Onam Sadya",
+   "description": "Platos del banquete de la cosecha de Kerala, servidos sobre hoja de plátano."
+  },
+  "durga-puja": {
+   "title": "Durga Puja",
+   "description": "Favoritos de la fiesta bengalí, del bhog a los dulces."
+  },
+  "ganesh-chaturthi": {
+   "title": "Ganesh Chaturthi",
+   "description": "Modak y ofrendas para Ganpati."
+  },
+  "raksha-bandhan": {
+   "title": "Raksha Bandhan",
+   "description": "Dulces para compartir entre hermanos."
+  },
+  "easter": {
+   "title": "Pascua",
+   "description": "Horneados de primavera y platos festivos."
+  },
+  "thanksgiving": {
+   "title": "Acción de Gracias",
+   "description": "Platos reconfortantes para una mesa compartida."
+  },
+  "winter": {
+   "title": "Para el frío",
+   "description": "Platos contundentes que calientan en los días fríos."
+  },
+  "summer": {
+   "title": "Refrescos de verano",
+   "description": "Platos ligeros y frescos para los días de calor."
+  },
+  "monsoon": {
+   "title": "Antojos de lluvia",
+   "description": "Frituras, tentempiés para el té y cuencos reconfortantes para los días de lluvia."
+  },
+  "quick-weeknight": {
+   "title": "Rápido entre semana",
+   "description": "En la mesa en 30 minutos o menos."
+  },
+  "budget": {
+   "title": "Económico",
+   "description": "Mucho sabor con ingredientes baratos de todos los días."
+  },
+  "street-food": {
+   "title": "Comida callejera",
+   "description": "Tentempiés y bocados de los puestos callejeros del mundo."
+  },
+  "one-pot": {
+   "title": "En una sola olla",
+   "description": "Menos platos que lavar."
+  },
+  "lunchbox": {
+   "title": "Para llevar",
+   "description": "Se transporta bien y está rico a temperatura ambiente."
+  },
+  "breakfast": {
+   "title": "Desayunos del mundo",
+   "description": "Así empieza el día en todo el mundo."
+  },
+  "soups": {
+   "title": "Sopas",
+   "description": "Cuencos reconfortantes de todos los rincones."
+  },
+  "no-cook": {
+   "title": "Sin cocinar",
+   "description": "Ensaladas, bebidas y platos sin fogón."
+  },
+  "kid-friendly": {
+   "title": "Para niños",
+   "description": "Platos suaves y divertidos que gustan a los niños."
+  },
+  "party": {
+   "title": "Para fiestas",
+   "description": "Platos pensados para compartir con mucha gente."
+  },
+  "make-ahead": {
+   "title": "Para dejar hecho",
+   "description": "Cocina una vez y come bien después."
+  }
+ },
+ "badges": {
+  "countries-1": {
+   "title": "Primer sello",
+   "description": "Cocina un plato de cualquier país."
+  },
+  "countries-5": {
+   "title": "Pasaporte listo",
+   "description": "Cocina platos de 5 países."
+  },
+  "countries-10": {
+   "title": "Trotamundos",
+   "description": "Cocina platos de 10 países."
+  },
+  "countries-20": {
+   "title": "Chef viajero",
+   "description": "Cocina platos de 20 países."
+  },
+  "countries-35": {
+   "title": "Cartógrafo",
+   "description": "Cocina platos de 35 países."
+  },
+  "countries-50": {
+   "title": "El mundo en un plato",
+   "description": "Cocina platos de 50 países."
+  },
+  "cooks-1": {
+   "title": "Primer bocado",
+   "description": "Cocina tu primera receta."
+  },
+  "cooks-10": {
+   "title": "Cocinero casero",
+   "description": "Cocina 10 recetas."
+  },
+  "cooks-25": {
+   "title": "Habitual de la cocina",
+   "description": "Cocina 25 recetas."
+  },
+  "cooks-50": {
+   "title": "Segundo de cocina",
+   "description": "Cocina 50 recetas."
+  },
+  "cooks-100": {
+   "title": "Jefe de cocina",
+   "description": "Cocina 100 recetas."
+  },
+  "cooks-250": {
+   "title": "Maestro de los fogones",
+   "description": "Cocina 250 recetas."
+  },
+  "region-africa": {
+   "title": "Cena de safari",
+   "description": "Cocina platos de 3 países africanos."
+  },
+  "region-americas": {
+   "title": "Sartén panamericana",
+   "description": "Cocina platos de 3 países de América."
+  },
+  "region-asia": {
+   "title": "Cuchara de la Ruta de la Seda",
+   "description": "Cocina platos de 3 países asiáticos."
+  },
+  "region-europe": {
+   "title": "Gran viaje por Europa",
+   "description": "Cocina platos de 3 países europeos."
+  },
+  "region-middle-east": {
+   "title": "Ruta de las especias",
+   "description": "Cocina platos de 3 países de Oriente Medio."
+  },
+  "region-oceania": {
+   "title": "De isla en isla",
+   "description": "Cocina platos de 3 países de Oceanía."
+  },
+  "streak-3": {
+   "title": "Racha en marcha",
+   "description": "Cocina 3 días seguidos."
+  },
+  "streak-7": {
+   "title": "Semana de sabor",
+   "description": "Cocina 7 días seguidos."
+  },
+  "streak-14": {
+   "title": "Quincena de festín",
+   "description": "Cocina 14 días seguidos."
+  },
+  "streak-30": {
+   "title": "Chef imparable",
+   "description": "Cocina 30 días seguidos."
+  },
+  "cuisines-5": {
+   "title": "Catador",
+   "description": "Cocina platos de 5 cocinas diferentes."
+  },
+  "cuisines-15": {
+   "title": "Coleccionista de sabores",
+   "description": "Cocina platos de 15 cocinas diferentes."
+  },
+  "cuisines-30": {
+   "title": "Experto en cocinas",
+   "description": "Cocina platos de 30 cocinas diferentes."
+  },
+  "diet-vegan-10": {
+   "title": "Poder vegetal",
+   "description": "Cocina 10 recetas veganas."
+  },
+  "diet-jain-10": {
+   "title": "Maravilla sin raíces",
+   "description": "Cocina 10 recetas aptas para la dieta jainista."
+  },
+  "diet-vrat-10": {
+   "title": "Festín de ayuno",
+   "description": "Cocina 10 recetas aptas para el ayuno vrat."
+  },
+  "course-dessert-10": {
+   "title": "Goloso",
+   "description": "Cocina 10 postres."
+  },
+  "course-bread-10": {
+   "title": "Panadero de casa",
+   "description": "Hornea o cocina 10 panes."
+  },
+  "course-soup-10": {
+   "title": "Sabio de las sopas",
+   "description": "Cocina 10 sopas."
+  },
+  "course-breakfast-10": {
+   "title": "Arriba y a desayunar",
+   "description": "Cocina 10 desayunos."
+  },
+  "favorites-10": {
+   "title": "Coleccionista de corazones",
+   "description": "Guarda 10 recetas en tus favoritas."
+  },
+  "favorites-25": {
+   "title": "Cofre del tesoro",
+   "description": "Guarda 25 recetas en tus favoritas."
+  },
+  "quiz-10": {
+   "title": "As del quiz",
+   "description": "Responde bien 10 preguntas del quiz de cocina."
+  },
+  "quiz-50": {
+   "title": "Erudito culinario",
+   "description": "Responde bien 50 preguntas del quiz de cocina."
+  }
+ }
+}
