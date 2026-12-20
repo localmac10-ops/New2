@@ -36,14 +36,17 @@ interface ContentDao {
     @Query("SELECT * FROM ingredient") fun ingredientsFlow(): Flow<List<IngredientEntity>>
     @Query("SELECT * FROM country") fun countries(): Flow<List<CountryEntity>>
     @Query("SELECT * FROM cuisine") fun cuisines(): Flow<List<CuisineEntity>>
-    @Query("SELECT * FROM recipe") fun recipes(): Flow<List<RecipeEntity>>
+    /** Only the columns the browse/search list needs: skips steps, tips, story and ingredient JSON of every recipe. */
+    @Query("SELECT id, packId, title, country, cuisine, course, prepMin, cookMin, difficulty, spice, tags, seasons, artVessel, artColors, imagePath, requiredIds, dietMask, kcal, costInr, costUsd FROM recipe")
+    fun recipeIndex(): Flow<List<RecipeIndexRow>>
     @Query("SELECT * FROM recipe WHERE id = :id") fun recipe(id: String): Flow<RecipeEntity?>
     @Query("SELECT * FROM recipe WHERE id = :id") suspend fun recipeOnce(id: String): RecipeEntity?
     @Query("SELECT * FROM recipe WHERE id IN (:ids)") suspend fun recipesOnce(ids: List<String>): List<RecipeEntity>
     @Query("SELECT * FROM substitution") fun substitutions(): Flow<List<SubstitutionEntity>>
     @Query("SELECT * FROM collection") fun collections(): Flow<List<CollectionEntity>>
     @Query("SELECT * FROM badge") fun badges(): Flow<List<BadgeEntity>>
-    @Query("SELECT * FROM l10n WHERE lang = :lang") fun l10n(lang: String): Flow<List<L10nEntity>>
+    /** Names and titles for the catalog. Recipe descriptions, stories, steps and tips are read per recipe instead. */
+    @Query("SELECT * FROM l10n WHERE lang = :lang AND (key NOT LIKE 'r.%' OR key LIKE 'r.%.title')") fun l10n(lang: String): Flow<List<L10nEntity>>
     @Query("SELECT * FROM l10n WHERE lang = :lang AND key LIKE :prefix || '%'") suspend fun l10nPrefix(lang: String, prefix: String): List<L10nEntity>
     @Query("SELECT * FROM l10n WHERE key LIKE '%.title' OR key LIKE 'i.%.name' OR key LIKE 'i.%.aka'") suspend fun searchableL10n(): List<L10nEntity>
 }

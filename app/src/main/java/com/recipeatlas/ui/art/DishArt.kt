@@ -10,9 +10,14 @@ import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.Canvas as GfxCanvas
+import androidx.compose.ui.graphics.drawscope.CanvasDrawScope
 import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.lerp
@@ -56,30 +61,46 @@ fun DishArt(
     modifier: Modifier = Modifier,
     description: String? = null,
 ) {
-    val palette = remember(colors, course) {
-        val parsed = colors.map { parseHex(it) }
-        val d = defaultColors(course)
-        List(3) { i -> parsed.getOrNull(i) ?: parsed.getOrNull(0)?.let { lerp(it, d[i], 0.5f) } ?: d[i] }
-    }
+    val palette = remember(colors, course) { artPalette(colors, course) }
     val seed = remember(seedKey) { seedKey.hashCode().toLong() }
     Canvas(modifier.semantics { if (description != null) contentDescription = description }) {
-        val rnd = Random(seed)
-        drawBackdrop(palette, rnd)
-        when (vessel) {
-            "bowl" -> drawBowl(palette, rnd)
-            "glass" -> drawGlass(palette, rnd, mug = false)
-            "cup" -> drawGlass(palette, rnd, mug = true)
-            "pot" -> drawPot(palette, rnd)
-            "pan" -> drawPan(palette, rnd)
-            "tray" -> drawTray(palette, rnd)
-            "board" -> drawBoard(palette, rnd)
-            "skewer" -> drawSkewers(palette, rnd)
-            "leaf" -> drawLeaf(palette, rnd)
-            "basket" -> drawBasket(palette, rnd)
-            "jar" -> drawJar(palette, rnd)
-            else -> drawPlate(palette, rnd, course)
-        }
+        drawDish(palette, seed, vessel, course)
     }
+}
+
+internal fun artPalette(colors: List<String>, course: String): List<Color> {
+    val parsed = colors.map { parseHex(it) }
+    val d = defaultColors(course)
+    return List(3) { i -> parsed.getOrNull(i) ?: parsed.getOrNull(0)?.let { lerp(it, d[i], 0.5f) } ?: d[i] }
+}
+
+/** Paints the whole illustration into any [DrawScope]: a live Canvas or an offscreen bitmap. */
+internal fun DrawScope.drawDish(palette: List<Color>, seed: Long, vessel: String, course: String) {
+    val rnd = Random(seed)
+    drawBackdrop(palette, rnd)
+    when (vessel) {
+        "bowl" -> drawBowl(palette, rnd)
+        "glass" -> drawGlass(palette, rnd, mug = false)
+        "cup" -> drawGlass(palette, rnd, mug = true)
+        "pot" -> drawPot(palette, rnd)
+        "pan" -> drawPan(palette, rnd)
+        "tray" -> drawTray(palette, rnd)
+        "board" -> drawBoard(palette, rnd)
+        "skewer" -> drawSkewers(palette, rnd)
+        "leaf" -> drawLeaf(palette, rnd)
+        "basket" -> drawBasket(palette, rnd)
+        "jar" -> drawJar(palette, rnd)
+        else -> drawPlate(palette, rnd, course)
+    }
+}
+
+/** Draws the illustration once into a bitmap of [w] x [h] pixels, for list rows that would otherwise repaint it while scrolling. */
+fun renderDishBitmap(seedKey: String, vessel: String, colors: List<String>, course: String, w: Int, h: Int): ImageBitmap {
+    val bmp = ImageBitmap(w, h)
+    CanvasDrawScope().draw(Density(1f), LayoutDirection.Ltr, GfxCanvas(bmp), Size(w.toFloat(), h.toFloat())) {
+        drawDish(artPalette(colors, course), seedKey.hashCode().toLong(), vessel, course)
+    }
+    return bmp
 }
 
 private fun DrawScope.drawBackdrop(p: List<Color>, rnd: Random) {

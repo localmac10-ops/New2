@@ -51,6 +51,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.recipeatlas.R
 import com.recipeatlas.data.Catalog
+import com.recipeatlas.data.RecipeCollection
 import com.recipeatlas.data.prefs.AppSettings
 import com.recipeatlas.domain.RecipeSearch
 import com.recipeatlas.domain.RecipeSummary
@@ -77,6 +78,9 @@ fun ExploreScreen(nav: Nav, settings: AppSettings) {
     val visible = remember(cat, settings.diets) { cat.recipes.filterNot { it.isUser }.forDiet(settings.diets) }
     val today = remember { LocalDate.now() }
     var region by rememberSaveable { mutableStateOf("Asia") }
+    // Heavy list work is done once per catalog/day, not on every recomposition of the scrolling list.
+    val rows = remember(cat, visible, today) { ExploreRows.build(cat, visible, today) }
+    val recent = remember(log, cat) { log.map { it.recipeId }.distinct().mapNotNull { cat.byId[it] }.take(12) }
 
     LazyColumn(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars), contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
@@ -95,38 +99,28 @@ fun ExploreScreen(nav: Nav, settings: AppSettings) {
             item { EmptyState(stringResource(R.string.no_results), Modifier.height(240.dp)) }
             return@LazyColumn
         }
-        RecipeSearch.dishOfDay(visible, today.toEpochDay())?.let { dod ->
+        rows.dishOfDay?.let { dod ->
             item { SectionHeader(stringResource(R.string.dish_of_day)) }
             item { HeroCard(dod, cat) { nav.recipe(dod.id) } }
         }
         // One row per collection whose date window is open (e.g. Christmas, Winter), each under its own title.
-        val visibleById = visible.associateBy { it.id }
-        val seasonalRows = cat.collections.filter { inWindow(it.from, it.to, today, it.dates) }
-            .map { col -> col to col.recipeIds.mapNotNull { visibleById[it] } }
-            .filter { (_, rs) -> rs.isNotEmpty() }
-        seasonalRows.forEach { (col, rs) ->
+        rows.seasonal.forEach { (col, picks) ->
             item { SectionHeader(col.title, action = stringResource(R.string.see_all)) { nav.search(SearchRoute(collection = col.id)) } }
-            item { RecipeCarousel(rs.shuffledStable(today.toEpochDay()).take(15), cat::countryName, favSet, nav::recipe) }
+            item { RecipeCarousel(picks, cat::countryName, favSet, nav::recipe) }
         }
-        if (seasonalRows.isEmpty()) {
-            val seasonTags = currentSeasons(today)
-            val inSeason = visible.filter { it.seasons.any { s -> s in seasonTags } }
-            if (inSeason.isNotEmpty()) {
-                item { SectionHeader(stringResource(R.string.in_season)) }
-                item { RecipeCarousel(inSeason.shuffledStable(today.toEpochDay()).take(15), cat::countryName, favSet, nav::recipe) }
-            }
+        if (rows.seasonal.isEmpty() && rows.inSeason.isNotEmpty()) {
+            item { SectionHeader(stringResource(R.string.in_season)) }
+            item { RecipeCarousel(rows.inSeason, cat::countryName, favSet, nav::recipe) }
         }
-        val recent = log.map { it.recipeId }.distinct().mapNotNull { cat.byId[it] }.take(12)
         if (recent.isNotEmpty()) {
             item { SectionHeader(stringResource(R.string.recently_cooked), action = stringResource(R.string.see_all)) { nav.list("history") } }
             item { RecipeCarousel(recent, cat::countryName, favSet, nav::recipe) }
         }
-        val quick = visible.filter { it.totalMin in 1..30 }
-        if (quick.isNotEmpty()) {
+        if (rows.quick.isNotEmpty()) {
             item { SectionHeader(stringResource(R.string.quick_meals), action = stringResource(R.string.see_all)) { nav.search(SearchRoute(quick = true)) } }
-            item { RecipeCarousel(quick.shuffledStable(today.toEpochDay() + 1).take(15), cat::countryName, favSet, nav::recipe) }
+            item { RecipeCarousel(rows.quick, cat::countryName, favSet, nav::recipe) }
         }
-        val cols = cat.collections.filter { col -> col.recipeIds.any { id -> visible.any { it.id == id } } }
+        val cols = rows.collections
         if (cols.isNotEmpty()) {
             item { SectionHeader(stringResource(R.string.collections)) }
             item {
@@ -145,7 +139,7 @@ fun ExploreScreen(nav: Nav, settings: AppSettings) {
             }
         }
         item { CuisineGrid(cat, region, visible) { nav.search(SearchRoute(cuisine = it)) } }
-        val byCourse = visible.groupBy { it.course }
+        val byCourse = rows.byCourse
         item { SectionHeader(stringResource(R.string.all_recipes), action = stringResource(R.string.see_all)) { nav.search() } }
         item {
             LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -169,6 +163,38 @@ fun regionLabel(r: String): Int = when (r) {
 }
 
 private fun List<RecipeSummary>.shuffledStable(seed: Long) = shuffled(kotlin.random.Random(seed))
+
+/** Everything the Explore list derives from the catalog, computed in one pass. */
+private class ExploreRows(
+    val dishOfDay: RecipeSummary?,
+    val seasonal: List<Pair<RecipeCollection, List<RecipeSummary>>>,
+    val inSeason: List<RecipeSummary>,
+    val quick: List<RecipeSummary>,
+    val collections: List<RecipeCollection>,
+    val byCourse: Map<String, List<RecipeSummary>>,
+) {
+    companion object {
+        fun build(cat: Catalog, visible: List<RecipeSummary>, today: LocalDate): ExploreRows {
+            val day = today.toEpochDay()
+            val visibleById = visible.associateBy { it.id }
+            val seasonal = cat.collections.filter { inWindow(it.from, it.to, today, it.dates) }
+                .map { col -> col to col.recipeIds.mapNotNull { visibleById[it] } }
+                .filter { (_, rs) -> rs.isNotEmpty() }
+                .map { (col, rs) -> col to rs.shuffledStable(day).take(15) }
+            val seasonTags = currentSeasons(today)
+            val inSeason = if (seasonal.isEmpty()) visible.filter { it.seasons.any { s -> s in seasonTags } }.shuffledStable(day).take(15) else emptyList()
+            val quick = visible.filter { it.totalMin in 1..30 }.shuffledStable(day + 1).take(15)
+            return ExploreRows(
+                dishOfDay = RecipeSearch.dishOfDay(visible, day),
+                seasonal = seasonal,
+                inSeason = inSeason,
+                quick = quick,
+                collections = cat.collections.filter { col -> col.recipeIds.any { it in visibleById } },
+                byCourse = visible.groupBy { it.course },
+            )
+        }
+    }
+}
 
 @Composable
 private fun SearchBarButton(onClick: () -> Unit) {
@@ -201,7 +227,7 @@ private fun HeroCard(r: RecipeSummary, cat: Catalog, onClick: () -> Unit) {
 private fun CollectionCard(title: String, count: Int, cover: RecipeSummary?, onClick: () -> Unit) {
     Card(onClick = onClick, modifier = Modifier.width(220.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer)) {
         Row(Modifier.padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
-            if (cover != null) SummaryArt(cover, Modifier.size(56.dp).clip(MaterialTheme.shapes.small))
+            if (cover != null) SummaryArt(cover, Modifier.size(56.dp).clip(MaterialTheme.shapes.small), w = 56.dp, h = 56.dp)
             Column(Modifier.padding(start = 10.dp)) {
                 Text(title, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold, maxLines = 2, overflow = TextOverflow.Ellipsis, color = MaterialTheme.colorScheme.onTertiaryContainer)
                 Text(pluralStringResource(R.plurals.recipes_count, count, count), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onTertiaryContainer)
@@ -213,8 +239,10 @@ private fun CollectionCard(title: String, count: Int, cover: RecipeSummary?, onC
 @Composable
 private fun CuisineGrid(cat: Catalog, region: String, visible: List<RecipeSummary>, onOpen: (String) -> Unit) {
     val counts = remember(visible) { visible.groupingBy { it.cuisine }.eachCount() }
-    val list = cat.cuisines.values.filter { cu -> cat.countries[cu.country]?.region == region && (counts[cu.id] ?: 0) > 0 }
-        .sortedWith(compareBy({ cat.countryName(it.country) }, { it.name }))
+    val list = remember(cat, region, counts) {
+        cat.cuisines.values.filter { cu -> cat.countries[cu.country]?.region == region && (counts[cu.id] ?: 0) > 0 }
+            .sortedWith(compareBy({ cat.countryName(it.country) }, { it.name }))
+    }
     Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         list.chunked(2).forEach { row ->
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

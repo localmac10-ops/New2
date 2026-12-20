@@ -38,6 +38,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -53,6 +54,11 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.windowInsetsPadding
 import com.recipeatlas.R
+import com.recipeatlas.data.Catalog
+import com.recipeatlas.domain.RecipeSummary
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.withContext
 import com.recipeatlas.data.prefs.AppSettings
 import com.recipeatlas.domain.Diet
 import com.recipeatlas.domain.RecipeSearch
@@ -67,6 +73,18 @@ import com.recipeatlas.ui.common.dietLabel
 import com.recipeatlas.ui.common.difficultyLabel
 import com.recipeatlas.ui.common.flagEmoji
 import com.recipeatlas.ui.common.spiceLabel
+
+private fun runSearch(cat: Catalog, query: String, f: FState, cuisine: String?, country: String?, collection: String?, tag: String?): List<RecipeSummary> {
+    val col = collection?.let { id -> cat.collections.firstOrNull { it.id == id }?.recipeIds?.toSet() }
+    val base = if (cuisine == null && country == null && col == null && tag == null) cat.recipes else cat.recipes.filter { r ->
+        (cuisine == null || r.cuisine == cuisine) && (country == null || r.country == country) &&
+            (col == null || r.id in col) && (tag == null || tag in r.tags)
+    }
+    return RecipeSearch.search(
+        base, query,
+        SearchFilters(Diet.fromMask(f.diets), f.courses, maxMinutes = f.maxMin, maxDifficulty = f.maxDiff, maxSpice = f.maxSpice),
+    )
+}
 
 /** Filter state kept in saveable primitives. */
 private data class FState(
@@ -99,16 +117,13 @@ fun SearchScreen(nav: Nav, route: SearchRoute, settings: AppSettings) {
     val focus = remember { FocusRequester() }
     val fstate = FState(dietMask, courses.toSet(), maxMin.takeIf { it > 0 }, maxDiff.takeIf { it > 0 }, maxSpice.takeIf { it >= 0 })
 
-    val results = remember(cat, query, fstate, cuisine, country, collection, tag) {
-        val col = collection?.let { id -> cat.collections.firstOrNull { it.id == id }?.recipeIds?.toSet() }
-        val base = cat.recipes.filter { r ->
-            (cuisine == null || r.cuisine == cuisine) && (country == null || r.country == country) &&
-                (col == null || r.id in col) && (tag == null || tag in r.tags)
-        }
-        RecipeSearch.search(
-            base, query,
-            SearchFilters(Diet.fromMask(fstate.diets), fstate.courses, maxMinutes = fstate.maxMin, maxDifficulty = fstate.maxDiff, maxSpice = fstate.maxSpice),
-        )
+    // Typing is debounced and the search runs off the main thread; the previous results stay on screen until the new ones are ready.
+    val results by produceState(
+        initialValue = runSearch(cat, query, fstate, cuisine, country, collection, tag),
+        cat, query, fstate, cuisine, country, collection, tag,
+    ) {
+        if (query.isNotBlank()) delay(120)
+        value = withContext(Dispatchers.Default) { runSearch(cat, query, fstate, cuisine, country, collection, tag) }
     }
     LaunchedEffect(Unit) { if (route == SearchRoute()) runCatching { focus.requestFocus() } }
 

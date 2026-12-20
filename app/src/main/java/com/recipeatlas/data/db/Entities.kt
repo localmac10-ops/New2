@@ -108,6 +108,30 @@ data class RecipeEntity(
     val updatedAt: Long,
 )
 
+/** Light projection of [RecipeEntity] for lists and search. */
+data class RecipeIndexRow(
+    val id: String,
+    val packId: String,
+    val title: String,
+    val country: String,
+    val cuisine: String,
+    val course: String,
+    val prepMin: Int,
+    val cookMin: Int,
+    val difficulty: Int,
+    val spice: Int,
+    val tags: String,
+    val seasons: String,
+    val artVessel: String,
+    val artColors: String,
+    val imagePath: String?,
+    val requiredIds: String,
+    val dietMask: Int,
+    val kcal: Double,
+    val costInr: Double,
+    val costUsd: Double,
+)
+
 @Entity(tableName = "substitution", indices = [Index("packId"), Index("forId")])
 data class SubstitutionEntity(
     @PrimaryKey val id: String,

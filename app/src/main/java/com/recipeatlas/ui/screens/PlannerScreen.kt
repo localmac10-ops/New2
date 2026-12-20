@@ -172,7 +172,7 @@ private fun SlotRow(
             entries.forEach { e ->
                 val r = cat.byId[e.recipeId]
                 Row(Modifier.fillMaxWidth().padding(vertical = 2.dp), verticalAlignment = Alignment.CenterVertically) {
-                    if (r != null) SummaryArt(r, Modifier.size(40.dp).clip(RoundedCornerShape(8.dp)))
+                    if (r != null) SummaryArt(r, Modifier.size(40.dp).clip(RoundedCornerShape(8.dp)), w = 40.dp, h = 40.dp)
                     Text(r?.title ?: stringResource(R.string.recipe_missing), Modifier.weight(1f).padding(horizontal = 8.dp).clickable { if (r != null) onOpen(r.id) },
                         style = MaterialTheme.typography.bodyLarge, maxLines = 2, overflow = TextOverflow.Ellipsis)
                     IconButton(onClick = { if (e.servings > 1) onServings(e, e.servings - 1) }, Modifier.size(32.dp)) { Icon(Icons.Filled.Remove, null, Modifier.size(18.dp)) }

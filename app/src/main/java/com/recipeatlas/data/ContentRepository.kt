@@ -9,6 +9,7 @@ import com.recipeatlas.data.db.CuisineEntity
 import com.recipeatlas.data.db.IngredientEntity
 import com.recipeatlas.data.db.L10nEntity
 import com.recipeatlas.data.db.RecipeEntity
+import com.recipeatlas.data.db.RecipeIndexRow
 import com.recipeatlas.data.db.SubstitutionEntity
 import com.recipeatlas.domain.BadgeDef
 import com.recipeatlas.domain.BadgeRule
@@ -116,14 +117,14 @@ class ContentRepository(
     private val searchL10n = MutableStateFlow<List<L10nEntity>>(emptyList())
 
     val catalog: StateFlow<Catalog?> = language.flatMapLatest { lang ->
-        val base = combine(dao.recipes(), dao.ingredientsFlow(), dao.countries(), dao.cuisines(), dao.l10n(lang)) { r, i, c, k, t ->
+        val base = combine(dao.recipeIndex(), dao.ingredientsFlow(), dao.countries(), dao.cuisines(), dao.l10n(lang)) { r, i, c, k, t ->
             Base(r, i, c, k, t)
         }
         val extra = combine(dao.substitutions(), dao.collections(), dao.badges(), searchL10n) { s, o, b, sl -> Extra(s, o, b, sl) }
         combine(base, extra) { b, e -> buildCatalog(lang, b, e) }
     }.flowOn(Dispatchers.Default).stateIn(scope, SharingStarted.Eagerly, null)
 
-    private class Base(val r: List<RecipeEntity>, val i: List<IngredientEntity>, val c: List<CountryEntity>, val k: List<CuisineEntity>, val t: List<L10nEntity>)
+    private class Base(val r: List<RecipeIndexRow>, val i: List<IngredientEntity>, val c: List<CountryEntity>, val k: List<CuisineEntity>, val t: List<L10nEntity>)
     private class Extra(val s: List<SubstitutionEntity>, val o: List<CollectionEntity>, val b: List<com.recipeatlas.data.db.BadgeEntity>, val sl: List<L10nEntity>)
 
     private fun buildCatalog(lang: String, b: Base, e: Extra): Catalog {
@@ -146,12 +147,13 @@ class ContentRepository(
             ingWords.getOrPut(id) { StringBuilder() }.append(row.value.replace(',', ' ')).append(' ')
         }
 
+        val countryEn = b.c.associate { it.code to it.name }
         val recipes = b.r.map { r ->
             val req = Codec.uncsv(r.requiredIds).toSet()
             val kw = buildString {
                 append(r.title).append(' ')
                 allTitles[r.id]?.forEach { append(it.value).append(' ') }
-                append(countries[r.country]?.name ?: "").append(' ').append(b.c.firstOrNull { it.code == r.country }?.name ?: "").append(' ')
+                append(countries[r.country]?.name ?: "").append(' ').append(countryEn[r.country] ?: "").append(' ')
                 append(cuisines[r.cuisine]?.name ?: "").append(' ')
                 for (id in req) ingWords[id]?.let { append(it) }
             }

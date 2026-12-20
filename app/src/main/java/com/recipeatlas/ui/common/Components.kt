@@ -1,7 +1,9 @@
 package com.recipeatlas.ui.common
 
 import android.graphics.BitmapFactory
+import android.util.LruCache
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -39,6 +41,7 @@ import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -49,11 +52,32 @@ import com.recipeatlas.data.content.ImageStore
 import com.recipeatlas.domain.Diet
 import com.recipeatlas.domain.RecipeSummary
 import com.recipeatlas.ui.art.DishArt
+import com.recipeatlas.ui.art.renderDishBitmap
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.File
 
-/** Picture from an image pack when available, otherwise drawn dish art. */
+/** Decoded pictures and pre-rendered dish art, shared by every list so scrolling never redraws or re-decodes them. */
+private object ImageCache : LruCache<String, ImageBitmap>(
+    minOf(Runtime.getRuntime().maxMemory() / 8, 48L * 1024 * 1024).toInt(),
+) {
+    override fun sizeOf(key: String, value: ImageBitmap) = value.width * value.height * 4
+}
+
+private fun decodePhoto(f: File, targetW: Int): ImageBitmap? {
+    val path = f.path
+    val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+    BitmapFactory.decodeFile(path, bounds)
+    var sample = 1
+    while (bounds.outWidth / (sample * 2) >= targetW) sample *= 2
+    return BitmapFactory.decodeFile(path, BitmapFactory.Options().apply { inSampleSize = sample })?.asImageBitmap()
+}
+
+/**
+ * Picture from an image pack when available, otherwise drawn dish art.
+ * Pass [rasterW] and [rasterH] for list rows and cards: the art is then drawn once into a cached bitmap
+ * of that size instead of being repainted live.
+ */
 @Composable
 fun RecipeImage(
     id: String,
@@ -63,18 +87,37 @@ fun RecipeImage(
     course: String,
     modifier: Modifier = Modifier,
     description: String? = null,
+    rasterW: Dp? = null,
+    rasterH: Dp? = null,
 ) {
     val ctx = LocalContext.current
+    if (rasterW != null && rasterH != null) {
+        val density = LocalDensity.current
+        val scale = minOf(1f, 600f / with(density) { rasterW.toPx() })
+        val w = (with(density) { rasterW.toPx() } * scale).toInt().coerceAtLeast(8)
+        val h = (with(density) { rasterH.toPx() } * scale).toInt().coerceAtLeast(8)
+        val key = "$id|$imagePath|$vessel|${colors.joinToString(",")}|$course|${w}x$h"
+        val bmp by produceState(ImageCache.get(key), key) {
+            if (value == null) {
+                value = withContext(Dispatchers.Default) {
+                    val photo = runCatching {
+                        val f = imagePath?.let(::File)?.takeIf { it.isFile } ?: ImageStore.find(ctx.filesDir, id)
+                        f?.let { decodePhoto(it, w) }
+                    }.getOrNull()
+                    (photo ?: renderDishBitmap(id, vessel, colors, course, w, h)).also { ImageCache.put(key, it) }
+                }
+            }
+        }
+        val b = bmp
+        if (b != null) Image(b, description, modifier, contentScale = ContentScale.Crop)
+        else Box(modifier.background(MaterialTheme.colorScheme.surfaceVariant))
+        return
+    }
     val bmp by produceState<ImageBitmap?>(null, id, imagePath) {
         value = withContext(Dispatchers.IO) {
             runCatching {
                 val f = imagePath?.let(::File)?.takeIf { it.isFile } ?: ImageStore.find(ctx.filesDir, id) ?: return@runCatching null
-                val path = f.path
-                val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-                BitmapFactory.decodeFile(path, bounds)
-                var sample = 1
-                while (bounds.outWidth / (sample * 2) >= 720) sample *= 2
-                BitmapFactory.decodeFile(path, BitmapFactory.Options().apply { inSampleSize = sample })?.asImageBitmap()
+                decodePhoto(f, 720)
             }.getOrNull()
         }
     }
@@ -86,9 +129,10 @@ fun RecipeImage(
     }
 }
 
+/** Cached bitmap art for a list item drawn at [w] x [h]. */
 @Composable
-fun SummaryArt(r: RecipeSummary, modifier: Modifier = Modifier) {
-    RecipeImage(r.id, r.imagePath, r.vessel, r.colors, r.course, modifier)
+fun SummaryArt(r: RecipeSummary, modifier: Modifier = Modifier, w: Dp? = null, h: Dp? = null) {
+    RecipeImage(r.id, r.imagePath, r.vessel, r.colors, r.course, modifier, rasterW = w, rasterH = h)
 }
 
 @Composable
@@ -126,7 +170,7 @@ fun RecipeCard(
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
     ) {
         Box {
-            SummaryArt(r, Modifier.fillMaxWidth().aspectRatio(1.2f).clip(RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp)))
+            SummaryArt(r, Modifier.fillMaxWidth().aspectRatio(1.2f).clip(RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp)), w = width, h = width / 1.2f)
             if (favorite) Icon(Icons.Filled.Favorite, stringResource(R.string.favorites), Modifier.align(Alignment.TopEnd).padding(8.dp).size(20.dp), tint = MaterialTheme.colorScheme.primary)
         }
         Column(Modifier.padding(horizontal = 10.dp, vertical = 8.dp)) {
@@ -150,7 +194,7 @@ fun RecipeRow(
         modifier.fillMaxWidth().clickable(onClick = onClick).padding(horizontal = 16.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        SummaryArt(r, Modifier.size(72.dp).clip(MaterialTheme.shapes.small))
+        SummaryArt(r, Modifier.size(72.dp).clip(MaterialTheme.shapes.small), w = 72.dp, h = 72.dp)
         Column(Modifier.weight(1f).padding(horizontal = 12.dp)) {
             Text(r.title, style = MaterialTheme.typography.titleMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
             Spacer(Modifier.size(2.dp))

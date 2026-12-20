@@ -341,4 +341,16 @@ class SearchTest {
     @Test fun dishOfDayStable() {
         assertEquals(RecipeSearch.dishOfDay(all, 20000), RecipeSearch.dishOfDay(all.reversed(), 20000))
     }
+
+    @Test
+    fun searchStaysFastOnAFullCatalog() {
+        val big = (0 until 1000).map { n ->
+            s("r$n", "Dish number $n with paneer", "tomato onion garlic ginger cumin ${"मसाला ".repeat(30)} café", Diet.VEG.bit)
+        }
+        RecipeSearch.search(big, "pan") // warm up
+        val t0 = System.nanoTime()
+        repeat(20) { RecipeSearch.search(big, "paneer tom"); RecipeSearch.search(big, "cafe") }
+        val ms = (System.nanoTime() - t0) / 1_000_000
+        assertTrue("40 searches over 1000 recipes took $ms ms", ms < 1500)
+    }
 }

@@ -28,6 +28,15 @@ android {
     }
 
     buildTypes {
+        // Fast build for trying the app on a phone: optimised like release (not debuggable, no debug tooling),
+        // signed with the debug key. Not for distribution.
+        create("preview") {
+            initWith(getByName("release"))
+            isMinifyEnabled = false
+            isShrinkResources = false
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += "release"
+        }
         release {
             isMinifyEnabled = true
             isShrinkResources = true

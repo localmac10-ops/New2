@@ -25,7 +25,13 @@ data class RecipeSummary(
     val vessel: String = "plate",
     val colors: List<String> = emptyList(),
     val imagePath: String? = null,
-)
+) {
+    // Normalised once when the catalog is built (off the main thread), so each keystroke only compares strings.
+    val normTitle: String = TextNorm.norm(title)
+    val titleTokens: List<String> = TextNorm.tokens(title)
+    val normKeywords: String = TextNorm.norm(keywords + " " + tags.joinToString(" ") + " " + cuisine + " " + course)
+    val keywordTokens: List<String> = normKeywords.split(' ')
+}
 
 data class SearchFilters(
     val diets: Set<Diet> = emptySet(),
@@ -40,7 +46,8 @@ data class SearchFilters(
 }
 
 object TextNorm {
-    private val marks = Regex("\\p{Mn}+")
+    private val spaces = Regex("\\s+")
+    private val nonWord = Regex("[^\\p{L}\\p{N}\\p{M}]+")
 
     /** Lowercase, strip Latin diacritics (but keep Indic vowel signs), collapse spaces. */
     fun norm(s: String): String {
@@ -56,10 +63,10 @@ object TextNorm {
             if (!(isMark && prev.code < 0x250)) sb.append(c)
             i++
         }
-        return Normalizer.normalize(sb.toString(), Normalizer.Form.NFC).replace(Regex("\\s+"), " ").trim()
+        return Normalizer.normalize(sb.toString(), Normalizer.Form.NFC).replace(spaces, " ").trim()
     }
 
-    fun tokens(s: String): List<String> = norm(s).split(Regex("[^\\p{L}\\p{N}\\p{M}]+")).filter { it.isNotEmpty() }
+    fun tokens(s: String): List<String> = norm(s).split(nonWord).filter { it.isNotEmpty() }
 }
 
 object RecipeSearch {
@@ -79,10 +86,10 @@ object RecipeSearch {
         val q = TextNorm.tokens(query)
         if (q.isEmpty()) return candidates.sortedBy { it.title }
         return candidates.mapNotNull { r ->
-            val title = TextNorm.norm(r.title)
-            val titleTokens = TextNorm.tokens(r.title)
-            val kw = TextNorm.norm(r.keywords + " " + r.tags.joinToString(" ") + " " + r.cuisine + " " + r.course)
-            val kwTokens = kw.split(' ')
+            val title = r.normTitle
+            val titleTokens = r.titleTokens
+            val kw = r.normKeywords
+            val kwTokens = r.keywordTokens
             var score = 0
             for (t in q) {
                 score += when {
