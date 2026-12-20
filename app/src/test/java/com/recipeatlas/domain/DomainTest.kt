@@ -343,6 +343,19 @@ class SearchTest {
     }
 
     @Test
+    fun typosStillFindTheDish() {
+        val list = listOf(s("paneer-tikka", "Paneer Tikka", "cottage cheese", Diet.VEG.bit), s("biryani", "Hyderabadi Biryani", "rice"), s("dal", "Dal Tadka", "lentils"), s("pan", "Pancakes", ""))
+        fun ids(q: String) = RecipeSearch.search(list, q).map { it.id }
+        assertEquals(listOf("paneer-tikka"), ids("panner"))
+        assertEquals(listOf("paneer-tikka"), ids("paneeer tika"))
+        assertEquals(listOf("biryani"), ids("biriyani"))
+        assertEquals(listOf("biryani"), ids("hyderbadi"))
+        assertEquals(listOf("dal"), ids("dal"))          // short words are never fuzzy
+        assertEquals(emptyList<String>(), ids("zzzzzz"))
+        assertEquals(listOf("pan", "paneer-tikka"), ids("pan"))  // prefix hits only; no fuzzy noise
+    }
+
+    @Test
     fun searchStaysFastOnAFullCatalog() {
         val big = (0 until 1000).map { n ->
             s("r$n", "Dish number $n with paneer", "tomato onion garlic ginger cumin ${"मसाला ".repeat(30)} café", Diet.VEG.bit)

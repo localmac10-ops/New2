@@ -80,11 +80,46 @@ object RecipeSearch {
             r.ingredientIds.none { it in f.excludeAllergenIngredients }
     }
 
-    /** Scores: title prefix > title word > keyword prefix > substring. All query tokens must match. */
+    /** Scores: title prefix > title word > keyword prefix > substring. All query tokens must match. Falls back to typo-tolerant matching when nothing matches exactly. */
     fun search(all: List<RecipeSummary>, query: String, f: SearchFilters = SearchFilters()): List<RecipeSummary> {
         val candidates = filter(all, f)
         val q = TextNorm.tokens(query)
         if (q.isEmpty()) return candidates.sortedBy { it.title }
+        val exact = rank(candidates, q, fuzzy = false)
+        return if (exact.isNotEmpty() || q.all { it.length < MIN_FUZZY }) exact else rank(candidates, q, fuzzy = true)
+    }
+
+    private const val MIN_FUZZY = 4
+
+    /** Edits allowed for a query word: none for short words, one up to 7 letters, two beyond. */
+    private fun allowedEdits(len: Int) = when { len < MIN_FUZZY -> 0; len < 8 -> 1; else -> 2 }
+
+    /** True when [a] is within [k] edits of [b], or of the start of [b] (so a half-typed, misspelt word still matches). */
+    internal fun nearly(a: String, b: String, k: Int): Boolean {
+        if (k == 0) return false
+        if (kotlin.math.abs(a.length - b.length) > k && b.length < a.length + k) return false
+        return editDistance(a, b, k) <= k || (b.length > a.length && editDistance(a, b.substring(0, a.length), k) <= k)
+    }
+
+    /** Levenshtein distance, giving up early (returns k + 1) once every cell of a row exceeds [k]. */
+    private fun editDistance(a: String, b: String, k: Int): Int {
+        if (kotlin.math.abs(a.length - b.length) > k) return k + 1
+        var prev = IntArray(b.length + 1) { it }
+        var cur = IntArray(b.length + 1)
+        for (i in 1..a.length) {
+            cur[0] = i
+            var rowMin = cur[0]
+            for (j in 1..b.length) {
+                cur[j] = minOf(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + if (a[i - 1] == b[j - 1]) 0 else 1)
+                if (cur[j] < rowMin) rowMin = cur[j]
+            }
+            if (rowMin > k) return k + 1
+            val t = prev; prev = cur; cur = t
+        }
+        return prev[b.length]
+    }
+
+    private fun rank(candidates: List<RecipeSummary>, q: List<String>, fuzzy: Boolean): List<RecipeSummary> {
         return candidates.mapNotNull { r ->
             val title = r.normTitle
             val titleTokens = r.titleTokens
@@ -97,6 +132,8 @@ object RecipeSearch {
                     titleTokens.any { it.startsWith(t) } -> 60
                     kwTokens.any { it.startsWith(t) } -> 25
                     title.contains(t) || kw.contains(t) -> 10
+                    fuzzy && titleTokens.any { nearly(t, it, allowedEdits(t.length)) } -> 6
+                    fuzzy && kwTokens.any { nearly(t, it, allowedEdits(t.length)) } -> 3
                     else -> return@mapNotNull null
                 }
             }
