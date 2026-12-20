@@ -52,7 +52,6 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -112,7 +111,6 @@ fun PassportScreen(nav: Nav) {
         item {
             Row(Modifier.fillMaxWidth().padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
                 Text(stringResource(R.string.passport_title), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
-                FilledTonalButton(onClick = nav::quiz) { Icon(Icons.Filled.Quiz, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.quiz_start)) }
             }
         }
         item {
@@ -173,6 +171,11 @@ fun PassportScreen(nav: Nav) {
                     Text(LocalDate.ofEpochDay(lastDay).toString(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 Text(pluralStringResource(R.plurals.cooked_times, count, count), style = MaterialTheme.typography.labelLarge)
+            }
+        }
+        item {
+            TextButton(onClick = nav::quiz, Modifier.padding(horizontal = 8.dp, vertical = 8.dp)) {
+                Icon(Icons.Filled.Quiz, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.quiz_start))
             }
         }
     }
