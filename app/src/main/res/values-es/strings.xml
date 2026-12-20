@@ -395,4 +395,5 @@
     <string name="saved">Guardado</string>
     <string name="report_problem">Informar de un problema con esta receta</string>
     <string name="allergen_banner">Contiene: %1$s. Calculado a partir de la lista de ingredientes; si tienes alergia, revisa las etiquetas de los productos.</string>
+    <string name="auto_backup_note">Tus datos también se guardan automáticamente en la copia de seguridad en la nube de Android (si está activada en los ajustes del teléfono) y vuelven al configurar un teléfono nuevo.</string>
 </resources>

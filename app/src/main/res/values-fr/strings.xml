@@ -395,4 +395,5 @@
     <string name="saved">Enregistré</string>
     <string name="report_problem">Signaler un problème avec cette recette</string>
     <string name="allergen_banner">Contient : %1$s. Établi d\'après la liste des ingrédients ; en cas d\'allergie, vérifiez les étiquettes des produits.</string>
+    <string name="auto_backup_note">Vos données sont aussi enregistrées automatiquement dans la sauvegarde cloud d\'Android (si elle est activée dans les réglages du téléphone) et reviennent lors de la configuration d\'un nouveau téléphone.</string>
 </resources>

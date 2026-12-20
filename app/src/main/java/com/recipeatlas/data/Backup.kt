@@ -41,14 +41,20 @@ data class BackupDoc(
 class Backup(private val db: AppDatabase, private val importer: PackImporter) {
     private val json = Json { ignoreUnknownKeys = true; prettyPrint = false; encodeDefaults = true }
 
-    suspend fun export(out: OutputStream) = withContext(Dispatchers.IO) {
+    /** Everything the user created, as it is right now. */
+    suspend fun snapshot(): BackupDoc = withContext(Dispatchers.IO) {
         val u = db.user()
-        val doc = BackupDoc(
+        BackupDoc(
             createdAt = System.currentTimeMillis(),
             favorites = u.allFavorites(), cooks = u.allCooks(), plan = u.allPlan(),
             lists = u.allLists(), items = u.allItems(), pantry = u.allPantry(),
             quiz = u.quizOnce(), userRecipes = u.userRecipes(),
         )
+    }
+
+    suspend fun export(out: OutputStream) = write(snapshot(), out)
+
+    suspend fun write(doc: BackupDoc, out: OutputStream) = withContext(Dispatchers.IO) {
         out.bufferedWriter().use { it.write(json.encodeToString(BackupDoc.serializer(), doc)) }
     }
 

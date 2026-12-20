@@ -66,6 +66,7 @@ fun BackupScreen(nav: Nav) {
     Scaffold(topBar = { BackTopBar(stringResource(R.string.backup), nav.back) }) { pad ->
         Column(Modifier.fillMaxSize().padding(pad).padding(16.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
             Text(stringResource(R.string.backup_explain), style = MaterialTheme.typography.bodyLarge)
+            Text(stringResource(R.string.auto_backup_note), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Button(onClick = { exporter.launch("recipe-atlas-${LocalDate.now()}.json") }, Modifier.fillMaxWidth()) {
                 Icon(Icons.Filled.Download, null, Modifier.size(18.dp)); Text(stringResource(R.string.backup_export), Modifier.padding(start = 8.dp))
             }

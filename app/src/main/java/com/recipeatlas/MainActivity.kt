@@ -35,7 +35,7 @@ class BootViewModel(private val c: AppContainer) : ViewModel() {
     fun boot() {
         _state.value = Boot.Loading
         viewModelScope.launch {
-            _state.value = runCatching { c.content.ensureBundledContent() }
+            _state.value = runCatching { c.content.ensureBundledContent(); runCatching { c.autoBackup.restoreIfFresh() } }
                 .fold({ Boot.Ready }, { Boot.Failed(it.message ?: it.javaClass.simpleName) })
         }
     }
@@ -46,6 +46,12 @@ class MainActivity : AppCompatActivity() {
         androidx.lifecycle.viewmodel.viewModelFactory {
             addInitializer(BootViewModel::class) { BootViewModel(container) }
         }
+    }
+
+    /** Keeps the cloud-backed copy of the user's data current whenever the app leaves the screen. */
+    override fun onStop() {
+        super.onStop()
+        container.appScope.launch { container.autoBackup.save() }
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {

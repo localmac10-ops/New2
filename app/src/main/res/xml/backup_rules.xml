@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Only the user's own data copy and settings. The content database is large and rebuilt from the app. -->
 <full-backup-content>
-    <include domain="database" path="." />
+    <include domain="file" path="backup/" />
     <include domain="file" path="datastore/" />
 </full-backup-content>

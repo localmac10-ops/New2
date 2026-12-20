@@ -387,4 +387,5 @@
     <string name="saved">ਸੇਵ ਹੋ ਗਿਆ</string>
     <string name="report_problem">ਇਸ ਰੈਸਿਪੀ ਦੀ ਗਲਤੀ ਦੱਸੋ</string>
     <string name="allergen_banner">ਇਸ ਵਿੱਚ ਹੈ: %1$s। ਇਹ ਸਮੱਗਰੀ ਦੀ ਸੂਚੀ ਤੋਂ ਕੱਢਿਆ ਗਿਆ ਹੈ, ਇਸ ਲਈ ਐਲਰਜੀ ਹੋਵੇ ਤਾਂ ਪੈਕਟ ਦਾ ਲੇਬਲ ਜ਼ਰੂਰ ਵੇਖੋ।</string>
+    <string name="auto_backup_note">ਤੁਹਾਡਾ ਡੇਟਾ Android ਦੇ ਕਲਾਊਡ ਬੈਕਅੱਪ ਵਿੱਚ ਵੀ ਆਪਣੇ-ਆਪ ਸੇਵ ਹੁੰਦਾ ਹੈ (ਜੇ ਫ਼ੋਨ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਚਾਲੂ ਹੋਵੇ) ਅਤੇ ਨਵੇਂ ਫ਼ੋਨ ਉੱਤੇ ਵਾਪਸ ਆ ਜਾਂਦਾ ਹੈ।</string>
 </resources>

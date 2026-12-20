@@ -55,7 +55,7 @@ Order: A1 recipe review (checker + report button) > A2 fuzzy search > A3 allergy
 - [x] A1 Recipe review: step checker (tools/content/review_steps.py), 8 recipes fixed, in-app "Report a problem" button
 - [x] A2 Typo-tolerant search
 - [x] A3 Prominent allergy warning banner at the top of each recipe (13 languages)
-- [ ] A4 Automatic backup (Android Auto Backup rules, size check)
+- [x] A4 Automatic backup: user data copied to files/backup/auto.json (cloud-backed), restored on a fresh install; content DB left out of Android backup (25 MB cap)
 - [ ] A5 Faster first launch (measure, then fix)
 - [ ] B1 Quiz/badges lower profile; B2 language quality labels; B3 drop "1002" headline
 - [ ] C1 Local crash log + share; C2 font scale/tablet/accessibility checks; C3 Play Store readiness docs + signing hook

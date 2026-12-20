@@ -387,4 +387,5 @@
     <string name="saved">સેવ થયું</string>
     <string name="report_problem">આ રેસિપીની ભૂલ જણાવો</string>
     <string name="allergen_banner">તેમાં છે: %1$s. આ સામગ્રીની યાદી પરથી ગણેલું છે, તેથી એલર્જી હોય તો પેકેટનું લેબલ જરૂર તપાસો.</string>
+    <string name="auto_backup_note">તમારો ડેટા Android ના ક્લાઉડ બેકઅપમાં પણ આપમેળે સેવ થાય છે (ફોનની સેટિંગ્સમાં ચાલુ હોય તો) અને નવા ફોન પર પાછો આવે છે.</string>
 </resources>
