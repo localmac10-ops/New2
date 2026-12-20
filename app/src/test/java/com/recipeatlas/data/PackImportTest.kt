@@ -49,4 +49,12 @@ class PackImportTest {
             assertEquals("$lang ingredients", pack.ingredients.size, t.ingredients.size)
         }
     }
+
+    @Test
+    fun hindiTranslatesEveryRecipeStepList() = runBlocking {
+        val pack = ctx.assets.open("content/core.pack").use { PackImporter(db).parseGz(it) }
+        val hi = pack.l10n.getValue("hi")
+        val bad = pack.recipes.filter { hi.recipes[it.id]?.steps?.size != it.steps.size }.map { it.id }
+        assertTrue("hi steps missing or miscounted for ${bad.take(5)} (${bad.size})", bad.isEmpty())
+    }
 }
