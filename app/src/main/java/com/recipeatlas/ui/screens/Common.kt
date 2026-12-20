@@ -12,6 +12,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.State
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
@@ -35,7 +36,11 @@ fun rememberContainer(): AppContainer {
 }
 
 @Composable
-fun catalogState(): State<Catalog?> = rememberContainer().content.catalog.collectAsState()
+fun catalogState(): State<Catalog?> {
+    val raw = rememberContainer().content.catalog.collectAsState()
+    // A catalog seen mid-import has no recipes yet; treat it as still loading rather than "no results".
+    return remember(raw) { derivedStateOf { raw.value?.takeIf { it.recipes.isNotEmpty() } } }
+}
 
 @Composable
 fun favoritesState(): State<List<String>> = rememberContainer().user.favorites.collectAsState(initial = emptyList())

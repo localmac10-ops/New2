@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Kitchen
 import androidx.compose.material.icons.filled.Person
@@ -20,11 +21,14 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavDestination.Companion.hasRoute
 import androidx.navigation.NavDestination.Companion.hierarchy
@@ -115,7 +119,9 @@ private fun MainScaffold(settings: AppSettings) {
 
     Scaffold(
         bottomBar = {
-            if (showBar) NavigationBar {
+            // Tab labels are one short word; at the largest system font they would be cut, so cap their scale here only.
+            val d = LocalDensity.current
+            if (showBar) CompositionLocalProvider(LocalDensity provides Density(d.density, minOf(d.fontScale, 1.3f))) { NavigationBar {
                 tabs.forEach { t ->
                     val selected = dest?.hierarchy?.any { it.hasRoute(t.cls) } == true
                     NavigationBarItem(
@@ -131,10 +137,12 @@ private fun MainScaffold(settings: AppSettings) {
                         label = { Text(stringResource(t.label), maxLines = 1) },
                     )
                 }
-            }
+            } }
         },
     ) { pad ->
-        NavHost(nav, startDestination = ExploreRoute, modifier = Modifier.padding(bottom = if (showBar) pad.calculateBottomPadding() else 0.dp)) {
+        // On tablets keep reading width sensible instead of stretching lists across 1280dp.
+        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+        NavHost(nav, startDestination = ExploreRoute, modifier = Modifier.widthIn(max = 840.dp).padding(bottom = if (showBar) pad.calculateBottomPadding() else 0.dp)) {
             composable<ExploreRoute> { ExploreScreen(actions, settings) }
             composable<PantryRoute> { PantryScreen(actions, settings) }
             composable<PlannerRoute> { PlannerScreen(actions, settings) }
@@ -153,6 +161,7 @@ private fun MainScaffold(settings: AppSettings) {
             composable<AboutRoute> { AboutScreen(actions) }
             composable<BackupRoute> { BackupScreen(actions) }
             composable<ListRoute> { ListScreen(actions, it.toRoute<ListRoute>().kind) }
+        }
         }
     }
 }
