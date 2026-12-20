@@ -1994,11 +1994,11 @@
      "timerSec": 1200
     },
     {
-     "text": "Simmer the beef in the water, skimming, until tender, then lift out, shred and season with garlic, 1 teaspoon soy sauce and the sesame oil."
+     "text": "Simmer the beef in the water for 50 minutes, skimming, until tender.",
+     "timerSec": 3000
     },
     {
-     "text": "Simmer the beef for 50 minutes.",
-     "timerSec": 3000
+     "text": "Lift out the beef, shred it and season with garlic, 1 teaspoon soy sauce and the sesame oil."
     },
     {
      "text": "Fry the yolks and whites separately as thin sheets in a lightly oiled pan over low heat and cut into fine strips."
