@@ -58,6 +58,6 @@ Order: A1 recipe review (checker + report button) > A2 fuzzy search > A3 allergy
 - [x] A4 Automatic backup: user data copied to files/backup/auto.json (cloud-backed), restored on a fresh install; content DB left out of Android backup (25 MB cap)
 - [x] A5 Launch speed: measured import on JVM (parse 0.6 s + import 0.85 s for 1002 recipes x 13 languages; a phone is ~3-6x slower, first launch only). Every launch no longer waits for the all-language search index scan (now loads after the first screen). Deeper fix (prebuilt DB asset) left until measured on a device.
 - [x] B1 Quiz/badges lower profile; B2 language quality labels; B3 drop "1002" headline
-- [ ] C1 Local crash log + share; C2 font scale/tablet/accessibility checks; C3 Play Store readiness docs + signing hook
+- [x] C1 Local crash log + share; C2 font scale/tablet/accessibility checks; C3 Play Store readiness docs + signing hook
 - [ ] A6 Steps/stories/tips for bn mr ta te gu kn ml pa es fr ar (per language, parts like Hindi; prompt docs/L10N_STEPS_PROMPT.md)
 

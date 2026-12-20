@@ -26,6 +26,10 @@ class AppContainer(context: Context) {
     val user = UserRepository(db, importer)
     val backup = com.recipeatlas.data.Backup(db, importer)
     val autoBackup = com.recipeatlas.data.AutoBackup(backup, context.filesDir)
+    val crashLog = com.recipeatlas.data.CrashLog(
+        context.filesDir,
+        "App: ${BuildConfig.VERSION_NAME} (${BuildConfig.BUILD_TYPE})\nAndroid: ${android.os.Build.VERSION.SDK_INT}\nDevice: ${android.os.Build.MANUFACTURER} ${android.os.Build.MODEL}",
+    )
     val updater = com.recipeatlas.data.update.PackUpdater(db, importer, content, settings, context.filesDir)
     val timers = com.recipeatlas.timers.KitchenTimers(context.applicationContext, appScope)
 }
@@ -40,6 +44,7 @@ class RecipeAtlasApp : Application(), Configuration.Provider {
     override fun onCreate() {
         super.onCreate()
         container = AppContainer(this)
+        container.crashLog.install()
         // Keep the weekly pack check in step with the user's update settings.
         container.appScope.launch {
             container.settings.settings.map { it.autoUpdate to it.wifiOnly }.distinctUntilChanged().collect { (on, wifi) ->
