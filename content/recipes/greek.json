@@ -1868,7 +1868,7 @@
      "timerSec": 300
     },
     {
-     "text": "Drop the warm cookies a few at a time into the syrup and leave to soak, turning once.",
+     "text": "Let the baked cookies cool for a few minutes, then drop them a few at a time into the warm syrup and leave to soak, turning once.",
      "timerSec": 40
     },
     {
@@ -1876,7 +1876,7 @@
     }
    ],
    "tips": [
-    "Dip cooled cookies in hot syrup, or hot cookies in cooled syrup - this way they soak without falling apart."
+    "Dip slightly cooled cookies in warm syrup, never hot cookies in hot syrup - this way they soak without falling apart."
    ],
    "art": {
     "vessel": "plate",
