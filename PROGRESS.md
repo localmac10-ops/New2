@@ -49,3 +49,15 @@ americas_oceania: american 14, southern-us 8, cajun-creole 7, canadian 7, mexica
 - 2026-12-20: build.py rejects duplicate recipe titles per language (fixed Nihari/Sindhi Biryani/Zarda Pakistani twins, pa farali potatoes). Lint now only OldTargetApi (targetSdk 36; raising to 37 needs a behaviour-change review on a device).
 - 2026-12-20: owner chose: finish Hindi steps/story/tips for the other 630 recipes (prompt docs/L10N_STEPS_PROMPT.md). Parts: steps_se_asia (afghan burmese cambodian thai vietnamese indonesian malaysian singaporean filipino), steps_east_asia (cantonese sichuan northern-chinese japanese korean taiwanese), steps_mideast (lebanese turkish persian syrian iraqi jordanian yemeni emirati), steps_africa (egyptian moroccan tunisian ethiopian nigerian ghanaian senegalese kenyan south-african), steps_south_europe (italian french spanish portuguese greek), steps_north_europe (german british irish hungarian polish russian ukrainian georgian nordic dutch belgian austrian swiss), steps_americas (rest). First 3 running.
 - 2026-12-20: Hindi story/steps/tips done for all 1002 recipes (7 more parts: se_asia, east_asia, mideast, africa, south_europe, north_europe, americas). Fixed English slips found while translating (tteokguk order, African ingredient names, gnocchi, gazpacho, melomakarona, boxty, langos, zwetschgenkuchen, kaiserschmarrn, sachertorte, cullen skink, cornish pasty, gulyas, laugenbrezeln); kutia Hindi title. New test `hindiTranslatesEveryRecipeStepList`. Final local run: 64 tests, 0 failures, 0 lint errors (only OldTargetApi), release APK 5.3 MB, content OK.
+
+## Work queue (owner asked 2026-12-20: one item at a time, each committed + pushed, build green after each)
+Order: A1 recipe review (checker + report button) > A2 fuzzy search > A3 allergy/estimate warning > A4 auto backup > A5 first-launch speed > B (tone down) > C (blind spots) > A6 steps in other 11 languages (long tail). A0 real photos is blocked on a paid image service (pipeline ready).
+- [ ] A1 Recipe review: automated step/ingredient checker, fix findings, in-app "Report a problem"
+- [ ] A2 Typo-tolerant search
+- [ ] A3 Prominent allergy + estimate warning on recipes
+- [ ] A4 Automatic backup (Android Auto Backup rules, size check)
+- [ ] A5 Faster first launch (measure, then fix)
+- [ ] B1 Quiz/badges lower profile; B2 language quality labels; B3 drop "1002" headline
+- [ ] C1 Local crash log + share; C2 font scale/tablet/accessibility checks; C3 Play Store readiness docs + signing hook
+- [ ] A6 Steps/stories/tips for bn mr ta te gu kn ml pa es fr ar (per language, parts like Hindi; prompt docs/L10N_STEPS_PROMPT.md)
+
