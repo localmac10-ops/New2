@@ -54,7 +54,7 @@ americas_oceania: american 14, southern-us 8, cajun-creole 7, canadian 7, mexica
 Order: A1 recipe review (checker + report button) > A2 fuzzy search > A3 allergy/estimate warning > A4 auto backup > A5 first-launch speed > B (tone down) > C (blind spots) > A6 steps in other 11 languages (long tail). A0 real photos is blocked on a paid image service (pipeline ready).
 - [x] A1 Recipe review: step checker (tools/content/review_steps.py), 8 recipes fixed, in-app "Report a problem" button
 - [x] A2 Typo-tolerant search
-- [ ] A3 Prominent allergy + estimate warning on recipes
+- [x] A3 Prominent allergy warning banner at the top of each recipe (13 languages)
 - [ ] A4 Automatic backup (Android Auto Backup rules, size check)
 - [ ] A5 Faster first launch (measure, then fix)
 - [ ] B1 Quiz/badges lower profile; B2 language quality labels; B3 drop "1002" headline

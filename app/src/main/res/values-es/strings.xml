@@ -394,4 +394,5 @@
     <string name="about_licenses">Componentes de código abierto: AndroidX, Jetpack Compose, Kotlin y bibliotecas kotlinx (Apache License 2.0). Contornos del mapa mundial: Natural Earth, dominio público.</string>
     <string name="saved">Guardado</string>
     <string name="report_problem">Informar de un problema con esta receta</string>
+    <string name="allergen_banner">Contiene: %1$s. Calculado a partir de la lista de ingredientes; si tienes alergia, revisa las etiquetas de los productos.</string>
 </resources>

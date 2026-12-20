@@ -386,4 +386,5 @@
     <string name="about_licenses">ઓપન-સોર્સ ઘટકો: AndroidX, Jetpack Compose, Kotlin અને kotlinx લાઇબ્રેરી (Apache License 2.0). દુનિયાના નકશાની રૂપરેખા: Natural Earth, પબ્લિક ડોમેન.</string>
     <string name="saved">સેવ થયું</string>
     <string name="report_problem">આ રેસિપીની ભૂલ જણાવો</string>
+    <string name="allergen_banner">તેમાં છે: %1$s. આ સામગ્રીની યાદી પરથી ગણેલું છે, તેથી એલર્જી હોય તો પેકેટનું લેબલ જરૂર તપાસો.</string>
 </resources>

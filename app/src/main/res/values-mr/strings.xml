@@ -386,4 +386,5 @@
     <string name="about_licenses">ओपन-सोर्स घटक: AndroidX, Jetpack Compose, Kotlin आणि kotlinx लायब्ररी (Apache License 2.0). जगाच्या नकाशाच्या रेषा: Natural Earth, पब्लिक डोमेन.</string>
     <string name="saved">सेव्ह झाले</string>
     <string name="report_problem">या रेसिपीतील चूक कळवा</string>
+    <string name="allergen_banner">यात आहे: %1$s. हे साहित्याच्या यादीवरून काढले आहे, त्यामुळे अ‍ॅलर्जी असल्यास उत्पादनाचे लेबल नक्की तपासा.</string>
 </resources>

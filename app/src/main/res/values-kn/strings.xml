@@ -386,4 +386,5 @@
     <string name="about_licenses">ಓಪನ್-ಸೋರ್ಸ್ ಘಟಕಗಳು: AndroidX, Jetpack Compose, Kotlin ಮತ್ತು kotlinx ಲೈಬ್ರರಿಗಳು (Apache License 2.0). ವಿಶ್ವ ನಕ್ಷೆಯ ರೇಖೆಗಳು: Natural Earth, ಸಾರ್ವಜನಿಕ ಡೊಮೇನ್.</string>
     <string name="saved">ಉಳಿಸಲಾಗಿದೆ</string>
     <string name="report_problem">ಈ ಪಾಕವಿಧಾನದ ಸಮಸ್ಯೆಯನ್ನು ವರದಿ ಮಾಡಿ</string>
+    <string name="allergen_banner">ಇದರಲ್ಲಿ ಇರುವುದು: %1$s. ಇದು ಪದಾರ್ಥಗಳ ಪಟ್ಟಿಯಿಂದ ಲೆಕ್ಕಹಾಕಿದ್ದು; ಅಲರ್ಜಿ ಇದ್ದರೆ ಉತ್ಪನ್ನದ ಲೇಬಲ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
 </resources>

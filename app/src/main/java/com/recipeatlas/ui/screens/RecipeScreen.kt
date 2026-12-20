@@ -57,6 +57,7 @@ import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
+import androidx.compose.material3.Surface
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -170,6 +171,10 @@ fun RecipeScreen(nav: Nav, id: String, settings: AppSettings) {
                     Spacer(Modifier.height(12.dp))
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         headlineDiets(r.diets).forEach { Pill(stringResource(dietLabel(it))) }
+                    }
+                    if (r.allergens.isNotEmpty()) {
+                        Spacer(Modifier.height(12.dp))
+                        AllergenBanner(r.allergens.map { allergenName(it) }.joinToString(", "))
                     }
                     Spacer(Modifier.height(12.dp))
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
@@ -384,6 +389,17 @@ private fun NutritionCard(r: RecipeDetail, currency: Currency) {
 private fun one(v: Double) = "%.1f".format(v)
 
 @OptIn(ExperimentalLayoutApi::class)
+/** Shown at the top of a recipe so an allergy is not buried at the bottom of the page. */
+@Composable
+private fun AllergenBanner(names: String) {
+    Surface(shape = MaterialTheme.shapes.medium, color = MaterialTheme.colorScheme.errorContainer, modifier = Modifier.fillMaxWidth()) {
+        Row(Modifier.padding(12.dp), verticalAlignment = Alignment.Top) {
+            Icon(Icons.Outlined.WarningAmber, null, Modifier.size(20.dp), tint = MaterialTheme.colorScheme.onErrorContainer)
+            Text(stringResource(R.string.allergen_banner, names), Modifier.padding(start = 8.dp), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onErrorContainer)
+        }
+    }
+}
+
 @Composable
 private fun AllergenCard(r: RecipeDetail, cat: Catalog) {
     SectionTitle(stringResource(R.string.allergens))

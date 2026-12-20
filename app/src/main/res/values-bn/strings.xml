@@ -386,4 +386,5 @@
     <string name="about_licenses">ওপেন-সোর্স কম্পোনেন্ট: AndroidX, Jetpack Compose, Kotlin ও kotlinx লাইব্রেরি (Apache License 2.0)। বিশ্ব মানচিত্রের রেখা: Natural Earth, পাবলিক ডোমেন।</string>
     <string name="saved">সেভ হয়েছে</string>
     <string name="report_problem">এই রেসিপির সমস্যা জানান</string>
+    <string name="allergen_banner">এতে আছে: %1$s। উপকরণের তালিকা থেকে হিসাব করা, তাই অ্যালার্জি থাকলে প্যাকেটের লেবেল দেখে নিন।</string>
 </resources>

@@ -388,4 +388,5 @@
     <string name="about_licenses">Open-source components: AndroidX, Jetpack Compose, Kotlin and kotlinx libraries (Apache License 2.0). World map outlines: Natural Earth, public domain.</string>
     <string name="saved">Saved</string>
     <string name="report_problem">Report a problem with this recipe</string>
+    <string name="allergen_banner">Contains: %1$s. Worked out from the ingredient list, so please check product labels if you have an allergy.</string>
 </resources>

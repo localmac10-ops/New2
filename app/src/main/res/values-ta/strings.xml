@@ -386,4 +386,5 @@
     <string name="about_licenses">ஓப்பன்-சோர்ஸ் கூறுகள்: AndroidX, Jetpack Compose, Kotlin, kotlinx லைப்ரரிகள் (Apache License 2.0). உலக வரைபட எல்லைகள்: Natural Earth, பொது டொமைன்.</string>
     <string name="saved">சேமிக்கப்பட்டது</string>
     <string name="report_problem">இந்த சமையல் குறிப்பில் உள்ள பிழையைத் தெரிவிக்கவும்</string>
+    <string name="allergen_banner">இதில் உள்ளவை: %1$s. இது பொருட்கள் பட்டியலிலிருந்து கணக்கிடப்பட்டது; ஒவ்வாமை இருந்தால் பொருட்களின் லேபிளைச் சரிபார்க்கவும்.</string>
 </resources>
