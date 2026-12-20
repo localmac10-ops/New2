@@ -37,6 +37,8 @@ class BootViewModel(private val c: AppContainer) : ViewModel() {
         viewModelScope.launch {
             _state.value = runCatching { c.content.ensureBundledContent(); runCatching { c.autoBackup.restoreIfFresh() } }
                 .fold({ Boot.Ready }, { Boot.Failed(it.message ?: it.javaClass.simpleName) })
+            // Multi-language search words load after the first screen is up; they only add matches, they never block it.
+            if (_state.value is Boot.Ready) c.appScope.launch { runCatching { c.content.refreshSearchIndex() } }
         }
     }
 }

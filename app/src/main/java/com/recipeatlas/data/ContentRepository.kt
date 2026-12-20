@@ -217,7 +217,6 @@ class ContentRepository(
                 val pack = context.assets.open("content/core.pack").use { importer.parseGz(it) }
                 importer.import(pack, packDir = null)
             }
-            refreshSearchIndex()
         }
     }
 
