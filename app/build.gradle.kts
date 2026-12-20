@@ -19,6 +19,8 @@ android {
         versionName = "0.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables { useSupportLibrary = true }
+        // Where "Report a problem" opens. Single place to change.
+        buildConfigField("String", "REPORT_URL", "\"https://github.com/localmac10-ops/New2/issues/new\"")
         // Static host for update packs. Single place to change.
         buildConfigField(
             "String",

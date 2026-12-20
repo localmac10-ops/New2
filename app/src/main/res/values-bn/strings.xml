@@ -385,4 +385,5 @@
     <string name="history_delete_confirm">%1$s হিস্ট্রি থেকে সরাবেন? শুধু এই একবারই রাঁধা হলে এর স্ট্যাম্পও চলে যাবে।</string>
     <string name="about_licenses">ওপেন-সোর্স কম্পোনেন্ট: AndroidX, Jetpack Compose, Kotlin ও kotlinx লাইব্রেরি (Apache License 2.0)। বিশ্ব মানচিত্রের রেখা: Natural Earth, পাবলিক ডোমেন।</string>
     <string name="saved">সেভ হয়েছে</string>
+    <string name="report_problem">এই রেসিপির সমস্যা জানান</string>
 </resources>

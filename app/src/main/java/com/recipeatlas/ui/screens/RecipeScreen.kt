@@ -261,6 +261,11 @@ fun RecipeScreen(nav: Nav, id: String, settings: AppSettings) {
                     Icon(Icons.Filled.Verified, null); Spacer(Modifier.width(8.dp)); Text(stringResource(R.string.mark_cooked))
                 }
             }
+            if (!r.isUser) item {
+                TextButton(onClick = { reportProblem(ctx, r) }, Modifier.padding(horizontal = 8.dp)) {
+                    Icon(Icons.Outlined.WarningAmber, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.report_problem))
+                }
+            }
         }
         SnackbarHost(snack, Modifier.align(Alignment.BottomCenter).navigationBarsPadding())
     }
@@ -485,6 +490,19 @@ fun CookedDialog(r: RecipeDetail, onDismiss: () -> Unit, onConfirm: (Int?, Strin
         confirmButton = { TextButton(onClick = { onConfirm(rating, note.ifBlank { null }) }) { Text(stringResource(R.string.mark_cooked)) } },
         dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) } },
     )
+}
+
+/** Opens a prefilled issue page; if no browser can open it, falls back to the share sheet with the same text. */
+private fun reportProblem(ctx: android.content.Context, r: RecipeDetail) {
+    val title = "Recipe problem: ${r.title} (${r.id})"
+    val body = "Recipe id: ${r.id}\nPack: ${r.packId}\nApp: ${com.recipeatlas.BuildConfig.VERSION_NAME}\n\nWhat is wrong (step number, ingredient, amount, time)?\n"
+    val url = android.net.Uri.parse(com.recipeatlas.BuildConfig.REPORT_URL).buildUpon()
+        .appendQueryParameter("title", title).appendQueryParameter("body", body).build()
+    val opened = runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, url).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }.isSuccess
+    if (!opened) {
+        val send = Intent(Intent.ACTION_SEND).apply { type = "text/plain"; putExtra(Intent.EXTRA_SUBJECT, title); putExtra(Intent.EXTRA_TEXT, "$title\n\n$body") }
+        runCatching { ctx.startActivity(Intent.createChooser(send, title)) }
+    }
 }
 
 private fun share(ctx: android.content.Context, r: RecipeDetail, cat: Catalog, fmt: AmountFormatter, servings: Int, units: UnitSystem) {

@@ -385,4 +385,5 @@
     <string name="history_delete_confirm">ਕੀ %1$s ਨੂੰ ਹਿਸਟਰੀ ਵਿੱਚੋਂ ਹਟਾਉਣਾ ਹੈ? ਜੇ ਇਹ ਇੱਕੋ ਵਾਰ ਸੀ, ਤਾਂ ਇਸ ਦੀ ਸਟੈਂਪ ਵੀ ਹਟ ਜਾਵੇਗੀ।</string>
     <string name="about_licenses">ਓਪਨ-ਸੋਰਸ ਹਿੱਸੇ: AndroidX, Jetpack Compose, Kotlin ਅਤੇ kotlinx ਲਾਇਬ੍ਰੇਰੀਆਂ (Apache License 2.0)। ਦੁਨੀਆ ਦੇ ਨਕਸ਼ੇ ਦੀਆਂ ਰੇਖਾਵਾਂ: Natural Earth, ਪਬਲਿਕ ਡੋਮੇਨ।</string>
     <string name="saved">ਸੇਵ ਹੋ ਗਿਆ</string>
+    <string name="report_problem">ਇਸ ਰੈਸਿਪੀ ਦੀ ਗਲਤੀ ਦੱਸੋ</string>
 </resources>

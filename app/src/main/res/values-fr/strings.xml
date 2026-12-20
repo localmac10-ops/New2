@@ -393,4 +393,5 @@
     <string name="history_delete_confirm">Retirer %1$s de ton historique ? Son tampon sera aussi retiré si c\'était le seul.</string>
     <string name="about_licenses">Composants open source : AndroidX, Jetpack Compose, Kotlin et les bibliothèques kotlinx (Apache License 2.0). Contours de la carte du monde : Natural Earth, domaine public.</string>
     <string name="saved">Enregistré</string>
+    <string name="report_problem">Signaler un problème avec cette recette</string>
 </resources>

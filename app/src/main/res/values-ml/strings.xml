@@ -385,4 +385,5 @@
     <string name="history_delete_confirm">%1$s ചരിത്രത്തിൽ നിന്ന് നീക്കണോ? ഇതൊന്നു മാത്രമാണെങ്കിൽ അതിന്റെ സ്റ്റാമ്പും പോകും.</string>
     <string name="about_licenses">ഓപ്പൺ സോഴ്സ് ഘടകങ്ങൾ: AndroidX, Jetpack Compose, Kotlin, kotlinx ലൈബ്രറികൾ (Apache License 2.0). ലോക ഭൂപടത്തിന്റെ രൂപരേഖകൾ: Natural Earth, പബ്ലിക് ഡൊമെയ്ൻ.</string>
     <string name="saved">സേവ് ചെയ്തു</string>
+    <string name="report_problem">ഈ പാചകക്കുറിപ്പിലെ പ്രശ്നം അറിയിക്കുക</string>
 </resources>

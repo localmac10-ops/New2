@@ -385,4 +385,5 @@
     <string name="history_delete_confirm">%1$s इतिहासातून काढायचे? हा एकच असेल तर त्याचा स्टॅम्पही जाईल.</string>
     <string name="about_licenses">ओपन-सोर्स घटक: AndroidX, Jetpack Compose, Kotlin आणि kotlinx लायब्ररी (Apache License 2.0). जगाच्या नकाशाच्या रेषा: Natural Earth, पब्लिक डोमेन.</string>
     <string name="saved">सेव्ह झाले</string>
+    <string name="report_problem">या रेसिपीतील चूक कळवा</string>
 </resources>

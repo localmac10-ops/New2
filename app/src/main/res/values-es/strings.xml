@@ -393,4 +393,5 @@
     <string name="history_delete_confirm">¿Quitar %1$s de tu historial? Si era el único, también se quita su sello.</string>
     <string name="about_licenses">Componentes de código abierto: AndroidX, Jetpack Compose, Kotlin y bibliotecas kotlinx (Apache License 2.0). Contornos del mapa mundial: Natural Earth, dominio público.</string>
     <string name="saved">Guardado</string>
+    <string name="report_problem">Informar de un problema con esta receta</string>
 </resources>

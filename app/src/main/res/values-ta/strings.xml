@@ -385,4 +385,5 @@
     <string name="history_delete_confirm">%1$s உணவை வரலாற்றிலிருந்து நீக்கவா? அது ஒரே ஒரு முறை சமைத்தது என்றால், அதன் ஸ்டாம்பும் போய்விடும்.</string>
     <string name="about_licenses">ஓப்பன்-சோர்ஸ் கூறுகள்: AndroidX, Jetpack Compose, Kotlin, kotlinx லைப்ரரிகள் (Apache License 2.0). உலக வரைபட எல்லைகள்: Natural Earth, பொது டொமைன்.</string>
     <string name="saved">சேமிக்கப்பட்டது</string>
+    <string name="report_problem">இந்த சமையல் குறிப்பில் உள்ள பிழையைத் தெரிவிக்கவும்</string>
 </resources>

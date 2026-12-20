@@ -417,4 +417,5 @@
     <string name="history_delete_confirm">إزالة %1$s من سجلك؟ سيُزال ختمه أيضًا إن كان الوحيد.</string>
     <string name="about_licenses">مكونات مفتوحة المصدر: AndroidX وJetpack Compose وKotlin ومكتبات kotlinx (Apache License 2.0). حدود خريطة العالم: Natural Earth، ملكية عامة.</string>
     <string name="saved">تم الحفظ</string>
+    <string name="report_problem">الإبلاغ عن مشكلة في هذه الوصفة</string>
 </resources>

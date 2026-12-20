@@ -385,4 +385,5 @@
     <string name="history_delete_confirm">%1$s ને ઇતિહાસમાંથી કાઢીએ? જો આ એક જ વાર હતું, તો તેનો સ્ટેમ્પ પણ જશે.</string>
     <string name="about_licenses">ઓપન-સોર્સ ઘટકો: AndroidX, Jetpack Compose, Kotlin અને kotlinx લાઇબ્રેરી (Apache License 2.0). દુનિયાના નકશાની રૂપરેખા: Natural Earth, પબ્લિક ડોમેન.</string>
     <string name="saved">સેવ થયું</string>
+    <string name="report_problem">આ રેસિપીની ભૂલ જણાવો</string>
 </resources>

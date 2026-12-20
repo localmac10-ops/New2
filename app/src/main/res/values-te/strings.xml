@@ -385,4 +385,5 @@
     <string name="history_delete_confirm">%1$s ని హిస్టరీ నుంచి తీసేయాలా? ఒక్కసారే వండి ఉంటే, దాని స్టాంప్ కూడా పోతుంది.</string>
     <string name="about_licenses">ఓపెన్-సోర్స్ కాంపోనెంట్లు: AndroidX, Jetpack Compose, Kotlin, kotlinx లైబ్రరీలు (Apache License 2.0). ప్రపంచ పటం అవుట్‌లైన్లు: Natural Earth, పబ్లిక్ డొమైన్.</string>
     <string name="saved">సేవ్ అయింది</string>
+    <string name="report_problem">ఈ వంటకంలోని సమస్యను తెలియజేయండి</string>
 </resources>

@@ -385,4 +385,5 @@
     <string name="history_delete_confirm">%1$s ಅನ್ನು ಇತಿಹಾಸದಿಂದ ತೆಗೆಯಬೇಕೆ? ಅದೊಂದೇ ಇದ್ದರೆ ಅದರ ಸ್ಟ್ಯಾಂಪ್ ಕೂಡ ಹೋಗುತ್ತದೆ.</string>
     <string name="about_licenses">ಓಪನ್-ಸೋರ್ಸ್ ಘಟಕಗಳು: AndroidX, Jetpack Compose, Kotlin ಮತ್ತು kotlinx ಲೈಬ್ರರಿಗಳು (Apache License 2.0). ವಿಶ್ವ ನಕ್ಷೆಯ ರೇಖೆಗಳು: Natural Earth, ಸಾರ್ವಜನಿಕ ಡೊಮೇನ್.</string>
     <string name="saved">ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="report_problem">ಈ ಪಾಕವಿಧಾನದ ಸಮಸ್ಯೆಯನ್ನು ವರದಿ ಮಾಡಿ</string>
 </resources>

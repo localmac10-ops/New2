@@ -387,4 +387,5 @@
     <string name="history_delete_confirm">Remove %1$s from your history? Its stamp goes too if it was the only one.</string>
     <string name="about_licenses">Open-source components: AndroidX, Jetpack Compose, Kotlin and kotlinx libraries (Apache License 2.0). World map outlines: Natural Earth, public domain.</string>
     <string name="saved">Saved</string>
+    <string name="report_problem">Report a problem with this recipe</string>
 </resources>

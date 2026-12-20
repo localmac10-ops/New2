@@ -385,4 +385,5 @@
     <string name="history_delete_confirm">%1$s को हिस्ट्री से हटाएं? अगर यह इकलौती बार थी, तो इसका स्टाम्प भी हट जाएगा।</string>
     <string name="about_licenses">ओपन-सोर्स कंपोनेंट: AndroidX, Jetpack Compose, Kotlin और kotlinx लाइब्रेरी (Apache License 2.0)। दुनिया के नक्शे की रूपरेखा: Natural Earth, पब्लिक डोमेन।</string>
     <string name="saved">सेव हो गया</string>
+    <string name="report_problem">इस रेसिपी की कोई गड़बड़ी बताएँ</string>
 </resources>
