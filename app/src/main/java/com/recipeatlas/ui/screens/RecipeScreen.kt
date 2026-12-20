@@ -61,6 +61,8 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -121,7 +123,7 @@ fun RecipeScreen(nav: Nav, id: String, settings: AppSettings) {
         }
         return
     }
-    var servings by rememberSaveable(id) { mutableStateOf(r.servings) }
+    var servings by rememberSaveable(id) { mutableIntStateOf(r.servings) }
     var units by rememberSaveable { mutableStateOf(settings.unitSystem) }
     var checked by rememberSaveable(id) { mutableStateOf(setOf<Int>()) }
     var subFor by remember { mutableStateOf<String?>(null) }
@@ -431,7 +433,7 @@ fun slotLabel(s: String) = when (s) {
 @Composable
 fun PlanDialog(onDismiss: () -> Unit, onPick: (epochDay: Long, slot: String) -> Unit) {
     val today = remember { LocalDate.now() }
-    var day by remember { mutableStateOf(today.toEpochDay()) }
+    var day by remember { mutableLongStateOf(today.toEpochDay()) }
     var slot by remember { mutableStateOf("dinner") }
     AlertDialog(
         onDismissRequest = onDismiss,

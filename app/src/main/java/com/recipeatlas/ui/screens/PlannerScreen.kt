@@ -44,6 +44,7 @@ import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -81,7 +82,7 @@ fun PlannerScreen(nav: Nav, settings: AppSettings) {
     val c = rememberContainer()
     val catalog by catalogState()
     val cat = catalog ?: return EmptyState(stringResource(R.string.loading_content))
-    var weekOffset by rememberSaveable { mutableStateOf(0) }
+    var weekOffset by rememberSaveable { mutableIntStateOf(0) }
     val monday = remember(weekOffset) { LocalDate.now().with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY)).plusWeeks(weekOffset.toLong()) }
     val planFlow = remember(monday) { c.user.plan(monday.toEpochDay(), monday.toEpochDay() + 6) }
     val plan by planFlow.collectAsState(initial = emptyList())

@@ -33,6 +33,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -62,7 +63,7 @@ fun PantryScreen(nav: Nav, settings: AppSettings) {
     val catalog by catalogState()
     val pantry by c.user.pantry.collectAsState(initial = emptyList())
     val cat = catalog ?: return EmptyState(stringResource(R.string.loading_content))
-    var tab by rememberSaveable { mutableStateOf(if (pantry.isEmpty()) 1 else 0) }
+    var tab by rememberSaveable { mutableIntStateOf(if (pantry.isEmpty()) 1 else 0) }
 
     Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars)) {
         Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 4.dp, top = 12.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -86,7 +87,7 @@ fun PantryScreen(nav: Nav, settings: AppSettings) {
 
 @Composable
 private fun Matches(nav: Nav, cat: Catalog, pantry: Set<String>, settings: AppSettings) {
-    var maxMissing by rememberSaveable { mutableStateOf(2) }
+    var maxMissing by rememberSaveable { mutableIntStateOf(2) }
     var leftover by rememberSaveable { mutableStateOf<String?>(null) }
     if (pantry.isEmpty()) return EmptyState(stringResource(R.string.pantry_empty))
     val have = remember(pantry, settings.assumeStaples, cat) {

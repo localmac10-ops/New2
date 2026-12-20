@@ -434,6 +434,19 @@ def validate(data: dict, errs: Errors) -> None:
     }
     for lang, doc in data["l10n"].items():
         validate_l10n(lang, doc, f"l10n/{lang}.json", ids, errs)
+    # Two recipes with the same title look like one dish twice in lists and search.
+    titled = {"en": {rid: r.get("title") for rid, r in data["recipes"].items()}}
+    for lang, doc in data["l10n"].items():
+        titled[lang] = {rid: x.get("title") for rid, x in doc.get("recipes", {}).items()}
+    for lang, titles in titled.items():
+        seen: dict = {}
+        for rid in sorted(titles):
+            t = titles[rid]
+            if _str(t):
+                key = t.strip().casefold()
+                if key in seen:
+                    errs.add(f"{lang} recipes[{rid}]", f"title {t!r} already used by {seen[key]}")
+                seen.setdefault(key, rid)
 
 
 # ---------------------------------------------------------------- compile

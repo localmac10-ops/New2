@@ -36,6 +36,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -84,11 +85,11 @@ fun SearchScreen(nav: Nav, route: SearchRoute, settings: AppSettings) {
     val catalog by catalogState()
     val cat = catalog ?: return
     var query by rememberSaveable { mutableStateOf(route.query) }
-    var dietMask by rememberSaveable { mutableStateOf(Diet.toMask(settings.diets)) }
+    var dietMask by rememberSaveable { mutableIntStateOf(Diet.toMask(settings.diets)) }
     var courses by rememberSaveable { mutableStateOf(listOfNotNull(route.course)) }
-    var maxMin by rememberSaveable { mutableStateOf(if (route.quick) 30 else -1) }
-    var maxDiff by rememberSaveable { mutableStateOf(-1) }
-    var maxSpice by rememberSaveable { mutableStateOf(-1) }
+    var maxMin by rememberSaveable { mutableIntStateOf(if (route.quick) 30 else -1) }
+    var maxDiff by rememberSaveable { mutableIntStateOf(-1) }
+    var maxSpice by rememberSaveable { mutableIntStateOf(-1) }
     var cuisine by rememberSaveable { mutableStateOf(route.cuisine) }
     var country by rememberSaveable { mutableStateOf(route.country) }
     var collection by rememberSaveable { mutableStateOf(route.collection) }

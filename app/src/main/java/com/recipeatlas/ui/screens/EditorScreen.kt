@@ -53,6 +53,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -111,8 +112,8 @@ fun EditorScreen(nav: Nav, id: String?) {
     var servings by rememberSaveable { mutableStateOf("4") }
     var prep by rememberSaveable { mutableStateOf("10") }
     var cook by rememberSaveable { mutableStateOf("20") }
-    var difficulty by rememberSaveable { mutableStateOf(1) }
-    var spice by rememberSaveable { mutableStateOf(1) }
+    var difficulty by rememberSaveable { mutableIntStateOf(1) }
+    var spice by rememberSaveable { mutableIntStateOf(1) }
     var tips by rememberSaveable { mutableStateOf("") }
     var vessel by rememberSaveable { mutableStateOf("plate") }
     val lines = remember { mutableStateListOf<LineState>() }

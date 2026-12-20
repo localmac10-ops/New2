@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="app_name" translatable="false">Recipe Atlas</string>
 
     <!-- Navigation -->
@@ -107,7 +107,7 @@
     <string name="story">The story</string>
     <string name="nutrition">Nutrition per serving</string>
     <string name="nutrition_note">Approximate, calculated from standard food tables for the amounts above. Excludes optional and \"to taste\" items.</string>
-    <string name="kcal_value">%1$d kcal</string>
+    <string name="kcal_value" tools:ignore="PluralsCandidate">%1$d kcal</string>
     <string name="protein">Protein</string>
     <string name="carbs">Carbs</string>
     <string name="fat">Fat</string>
@@ -213,7 +213,7 @@
     <string name="pantry_no_match">Nothing close yet. Add more ingredients or allow more missing items.</string>
     <string name="pantry_leftover">Leftover remix</string>
     <string name="pantry_leftover_hint">Pick a leftover; every dish will use it.</string>
-    <string name="pantry_max_missing">Allow up to %1$d missing</string>
+    <string name="pantry_max_missing" tools:ignore="PluralsCandidate">Allow up to %1$d missing</string>
     <string name="pantry_clear">Clear pantry</string>
     <string name="pantry_matches">Dishes</string>
     <string name="pantry_my_items">My pantry</string>

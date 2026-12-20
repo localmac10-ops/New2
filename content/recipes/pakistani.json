@@ -151,7 +151,7 @@
   },
   {
    "id": "nihari-pakistani",
-   "title": "Nihari",
+   "title": "Nihari (Pakistani)",
    "country": "PK",
    "cuisine": "pakistani",
    "course": "main",
@@ -622,7 +622,7 @@
   },
   {
    "id": "sindhi-biryani-pakistani",
-   "title": "Sindhi Biryani",
+   "title": "Sindhi Biryani (Pakistani)",
    "country": "PK",
    "cuisine": "pakistani",
    "course": "main",
@@ -1930,7 +1930,7 @@
   },
   {
    "id": "zarda-pakistani",
-   "title": "Zarda",
+   "title": "Zarda (Pakistani)",
    "country": "PK",
    "cuisine": "pakistani",
    "course": "dessert",
