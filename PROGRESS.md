@@ -60,6 +60,6 @@ Order: A1 recipe review (checker + report button) > A2 fuzzy search > A3 allergy
 - [x] B1 Quiz/badges lower profile; B2 language quality labels; B3 drop "1002" headline
 - [x] C1 Local crash log + share
 - [x] C2 font scale / tablet / accessibility checks
-- [ ] C3 Play Store readiness docs + signing hook
+- [x] C3 Play Store readiness docs + signing hook
 - [ ] A6 Steps/stories/tips for bn mr ta te gu kn ml pa es fr ar (per language, parts like Hindi; prompt docs/L10N_STEPS_PROMPT.md)
 
