@@ -1,0 +1,2904 @@
+{
+ "recipes": {
+  "kabuli-palaw": {
+   "title": "Kabuli palaw",
+   "description": "El plato nacional de Afganistán: cordero enterrado en arroz de tono acaramelado, coronado con tiras de zanahoria dulce, pasas y almendras."
+  },
+  "mantu": {
+   "title": "Mantu",
+   "description": "Delicadas empanadillas al vapor de carne de res y cebolla, cubiertas con yogur al ajo, salsa de tomate con arvejas partidas y menta seca."
+  },
+  "bolani": {
+   "title": "Bolani",
+   "description": "Panes planos finos y crujientes, fritos y rellenos de puré de papa especiado y puerro, servidos con chutney de yogur."
+  },
+  "ashak": {
+   "title": "Ashak",
+   "description": "Empanadillas rellenas de puerro bañadas en yogur al ajo y salsa de tomate con arvejas partidas, terminadas con menta seca."
+  },
+  "borani-banjan": {
+   "title": "Borani banjan (berenjena con yogur)",
+   "description": "Rodajas de berenjena frita cocidas en salsa de tomate con ajo y servidas sobre yogur fresco al ajo con menta seca."
+  },
+  "afghan-shorwa": {
+   "title": "Shorwa (sopa afgana de cordero)",
+   "description": "Sopa clara de cordero suavemente especiada con papas, garbanzos y tomate, que se come con trozos de naan."
+  },
+  "firni-afghan": {
+   "title": "Firni",
+   "description": "Pudin de leche suave y frío espesado con maicena, perfumado con cardamomo y agua de rosas y cubierto con pistachos."
+  },
+  "naan-e-afghani": {
+   "title": "Naan afgano",
+   "description": "Pan plano afgano largo y ovalado con surcos en la superficie, tierno por dentro y dorado por fuera, espolvoreado con nigella y sésamo."
+  },
+  "roast-turkey-with-gravy": {
+   "title": "Pavo asado con salsa gravy",
+   "description": "Pavo asado dorado con mantequilla de hierbas y una salsa sedosa hecha con los jugos de la bandeja."
+  },
+  "cranberry-sauce": {
+   "title": "Salsa de arándanos rojos",
+   "description": "Arándanos rojos brillantes, ácidos y dulces, cocidos con naranja hasta que revientan y forman una salsa tipo mermelada."
+  },
+  "pumpkin-pie": {
+   "title": "Tarta de calabaza (pumpkin pie)",
+   "description": "Crema suave de calabaza ligeramente especiada, horneada en una masa quebrada de mantequilla."
+  },
+  "apple-pie": {
+   "title": "Tarta de manzana (apple pie)",
+   "description": "Tarta de doble masa repleta de manzanas con canela y una cubierta crujiente y azucarada."
+  },
+  "green-bean-casserole": {
+   "title": "Gratinado de judías verdes",
+   "description": "Judías verdes tiernas horneadas en una salsa cremosa de champiñones bajo una capa crujiente de cebolla frita."
+  },
+  "classic-cheeseburger": {
+   "title": "Hamburguesa con queso clásica",
+   "description": "Jugosas hamburguesas de res a la plancha con queso fundido, lechuga crujiente y tomate en un pan tostado."
+  },
+  "baked-mac-and-cheese": {
+   "title": "Macarrones con queso al horno",
+   "description": "Coditos de pasta envueltos en una salsa de cheddar intenso y horneados bajo pan rallado con mantequilla."
+  },
+  "buttermilk-pancakes": {
+   "title": "Panqueques de suero de leche (pancakes)",
+   "description": "Panqueques esponjosos y dorados de miga tierna, apilados en alto y bañados con sirope de arce."
+  },
+  "beef-chili": {
+   "title": "Chili con carne y frijoles",
+   "description": "Una olla espesa y ahumada de carne de res, frijoles y tomate cocidos a fuego lento con especias de chili."
+  },
+  "new-england-clam-chowder": {
+   "title": "Crema de almejas de Nueva Inglaterra (clam chowder)",
+   "description": "Sopa cremosa y reconfortante de almejas tiernas, papas y tocino ahumado."
+  },
+  "buffalo-wings": {
+   "title": "Alitas búfalo",
+   "description": "Alitas de pollo crujientes al horno bañadas en salsa picante con mantequilla, con apio y salsa de queso azul."
+  },
+  "chocolate-chip-cookies": {
+   "title": "Galletas con chispas de chocolate",
+   "description": "Galletas de centro tierno y bordes crujientes con charcos de chocolate derretido."
+  },
+  "new-york-cheesecake": {
+   "title": "Cheesecake de Nueva York",
+   "description": "Tarta de queso alta, densa y cremosa sobre una base de galletas Graham con mantequilla."
+  },
+  "eggnog": {
+   "title": "Ponche de huevo casero (eggnog)",
+   "description": "Bebida cremosa y rica de leche, crema y huevos cocidos, aromatizada con nuez moscada y vainilla."
+  },
+  "pesarattu": {
+   "title": "Pesarattu (crepe de frijol mungo)",
+   "description": "Crepe crujiente de color verde jade hecha con masa de frijol mungo entero, con cebolla, jengibre y chile por encima."
+  },
+  "gongura-pachadi": {
+   "title": "Gongura pachadi (salsa de hojas de rosella)",
+   "description": "Condimento ácido y muy picante de hojas de gongura salteadas y machacadas con chiles rojos tostados y ajo."
+  },
+  "gongura-mamsam": {
+   "title": "Gongura mamsam (cabra con gongura)",
+   "description": "Carne de cabra cocida lentamente en un masala picante y luego guisada con hojas ácidas de gongura."
+  },
+  "mamidikaya-pulihora": {
+   "title": "Mamidikaya pulihora (arroz con mango verde)",
+   "description": "Arroz mezclado con mango verde rallado, cacahuetes crujientes y un sofrito picante de mostaza y chile."
+  },
+  "tomato-pappu": {
+   "title": "Tomato pappu (dal con tomate)",
+   "description": "Toor dal bien cocido y aplastado con tomate ácido y chiles verdes, terminado con un tadka de ajo."
+  },
+  "gutti-vankaya-kura": {
+   "title": "Gutti vankaya kura (berenjenas rellenas)",
+   "description": "Berenjenas pequeñas rellenas de un polvo de cacahuete tostado, sésamo y especias, cocidas despacio hasta quedar muy tiernas."
+  },
+  "andhra-kodi-kura": {
+   "title": "Andhra kodi kura (curry de pollo)",
+   "description": "Curry de pollo muy picante a base de cebolla bien dorada, especias enteras recién molidas y abundante chile rojo."
+  },
+  "chepala-pulusu": {
+   "title": "Chepala pulusu (curry de pescado de Andhra)",
+   "description": "Pescado firme cocido en una salsa ligera y ácida de tamarindo y chile que sabe aún mejor al día siguiente."
+  },
+  "punugulu": {
+   "title": "Punugulu (buñuelos de arroz)",
+   "description": "Buñuelos crujientes por fuera y esponjosos por dentro, de masa fermentada de arroz y urad con cebolla y chile."
+  },
+  "ulava-charu": {
+   "title": "Ulava charu (sopa de frijol de caballo)",
+   "description": "Sopa oscura, terrosa y agridulce hecha con el caldo de frijol de caballo cocido a fuego lento."
+  },
+  "dondakaya-vepudu": {
+   "title": "Dondakaya vepudu (tindora frita)",
+   "description": "Rodajas finas de tindora fritas en sartén hasta quedar crujientes y mezcladas con un polvo de chile rojo, cacahuete y ajo."
+  },
+  "avakaya": {
+   "title": "Avakaya (encurtido de mango de Andhra)",
+   "description": "Trozos de mango verde ácido curados en chile, mostaza y aceite de sésamo: el rey de los encurtidos de Andhra."
+  },
+  "ariselu": {
+   "title": "Ariselu (dulces de arroz y jaggery)",
+   "description": "Discos tiernos de harina de arroz y jaggery con sésamo, fritos en ghee y prensados para escurrirlos."
+  },
+  "palli-chutney": {
+   "title": "Palli chutney (chutney de cacahuete)",
+   "description": "Chutney cremoso de cacahuete tostado con un toque de tamarindo y un sofrito chisporroteante de mostaza y hojas de curry."
+  },
+  "asado-de-tira": {
+   "title": "Asado de tira",
+   "description": "Costillas de res cortadas a lo ancho, asadas lentamente sobre brasas solo con sal y servidas con chimichurri."
+  },
+  "chimichurri": {
+   "title": "Chimichurri",
+   "description": "Salsa intensa y con mucho ajo, de perejil, orégano, chile en escamas, vinagre y aceite, para carnes asadas."
+  },
+  "empanadas-argentinas": {
+   "title": "Empanadas argentinas de carne",
+   "description": "Empanadas horneadas con repulgue a mano, rellenas de jugosa carne cortada a cuchillo, cebolla, huevo y aceitunas."
+  },
+  "milanesa-a-la-napolitana": {
+   "title": "Milanesa a la napolitana",
+   "description": "Milanesa de res crujiente, rebozada en pan rallado, cubierta con salsa de tomate, jamón y mozzarella fundida."
+  },
+  "locro": {
+   "title": "Locro",
+   "description": "Guiso espeso y reconfortante de maíz blanco, frijoles, calabaza, cerdo y chorizo, con aceite rojo de pimentón."
+  },
+  "alfajores-de-maicena": {
+   "title": "Alfajores de maicena",
+   "description": "Galletas de maicena que se deshacen en la boca, unidas con dulce de leche y rebozadas en coco."
+  },
+  "choripan": {
+   "title": "Choripán",
+   "description": "Chorizo a la parrilla abierto al medio y metido en pan crujiente con chimichurri."
+  },
+  "aussie-meat-pie": {
+   "title": "Pastel de carne australiano (meat pie)",
+   "description": "Pastel individual con un rico relleno de carne picada en salsa, en masa quebrada y con tapa de hojaldre."
+  },
+  "aussie-sausage-rolls": {
+   "title": "Rollos de salchicha (sausage rolls)",
+   "description": "Relleno sazonado de cerdo y verduras enrollado en hojaldre de mantequilla y horneado hasta quedar hojaldrado."
+  },
+  "chicken-parmigiana": {
+   "title": "Pollo a la parmesana (chicken parmigiana)",
+   "description": "Milanesa de pollo rebozada en pan rallado y cubierta con salsa de tomate, jamón y queso fundido, al estilo de pub australiano."
+  },
+  "garlic-prawns-barbecue": {
+   "title": "Langostinos al ajo a la barbacoa",
+   "description": "Langostinos jugosos a la parrilla con mantequilla de ajo, chile, limón y perejil."
+  },
+  "damper": {
+   "title": "Damper (pan de campamento australiano)",
+   "description": "Pan rústico con bicarbonato y corteza crujiente, tradicionalmente horneado entre las brasas de una fogata."
+  },
+  "lamingtons": {
+   "title": "Lamingtons",
+   "description": "Cuadrados de bizcocho ligero bañados en glaseado de chocolate y rebozados en coco rallado."
+  },
+  "anzac-biscuits": {
+   "title": "Galletas Anzac",
+   "description": "Galletas doradas de avena y coco, tiernas y crujientes, endulzadas con golden syrup."
+  },
+  "wiener-schnitzel": {
+   "title": "Wiener Schnitzel (escalope vienés)",
+   "description": "Ternera finísima con un rebozado de pan rallado dorado y esponjoso, frita en mantequilla clarificada y servida con limón."
+  },
+  "tafelspitz": {
+   "title": "Tafelspitz (cocido de res vienés)",
+   "description": "Carne de res cocida suavemente y servida en su caldo claro con salsa de manzana y rábano picante y salsa de cebollino."
+  },
+  "apfelstrudel": {
+   "title": "Apfelstrudel (strudel de manzana)",
+   "description": "Masa finísima estirada a mano y enrollada alrededor de manzanas con canela, pasas y migas de pan con mantequilla."
+  },
+  "sachertorte": {
+   "title": "Tarta Sacher",
+   "description": "Bizcocho denso de chocolate con una fina capa de mermelada de albaricoque bajo un brillante glaseado de chocolate negro."
+  },
+  "kaiserschmarrn": {
+   "title": "Kaiserschmarrn (crepe del emperador)",
+   "description": "Panqueque esponjoso y caramelizado cortado en trozos, espolvoreado con azúcar y servido con compota de ciruela."
+  },
+  "griessnockerlsuppe": {
+   "title": "Sopa de ñoquis de sémola (Grießnockerlsuppe)",
+   "description": "Ñoquis de sémola ligeros y esponjosos en un caldo claro de res con cebollino."
+  },
+  "vanillekipferl": {
+   "title": "Vanillekipferl (medialunas de vainilla)",
+   "description": "Galletas en forma de media luna de mantequilla y almendra molida que se deshacen en la boca, rebozadas en azúcar de vainilla."
+  },
+  "galouti-kebab": {
+   "title": "Galouti kebab",
+   "description": "Medallones de carne de cabra finamente molida, tiernísimos y perfumados con rosa, azafrán y kewra, dorados en ghee."
+  },
+  "lucknowi-mutton-biryani": {
+   "title": "Biryani de cabra de Lucknow",
+   "description": "Biryani pakki delicadamente especiado, con carne de cabra cocida en yakhni, en capas con arroz al azafrán y sellado para cocinar al dum."
+  },
+  "yakhni-pulao": {
+   "title": "Yakhni pulao de cabra",
+   "description": "Arroz basmati aromático cocido en un caldo de cabra rico y suavemente especiado, con carne tierna por todas partes."
+  },
+  "shami-kebab": {
+   "title": "Shami kebab",
+   "description": "Carne de cabra y chana dal cocidos con especias enteras, molidos hasta quedar finos y dorados en sartén en medallones crujientes y tiernos."
+  },
+  "kakori-kebab": {
+   "title": "Kakori kebab",
+   "description": "Kebabs largos y sedosos de carne de cabra finamente machacada con especias aromáticas, ensartados y asados sobre brasas."
+  },
+  "dahi-ke-kebab": {
+   "title": "Dahi ke kebab (kebab de yogur)",
+   "description": "Medallones de piel crujiente con un centro cremoso de yogur colado, paneer y especias aromáticas."
+  },
+  "sheermal": {
+   "title": "Sheermal",
+   "description": "Pan plano suave y ligeramente dulce de leche y azafrán, con la superficie dorada y brillante."
+  },
+  "baqarkhani": {
+   "title": "Baqarkhani",
+   "description": "Pan hojaldrado en capas, ligeramente dulce y rico en ghee, perfecto con té o con kebabs."
+  },
+  "tehri": {
+   "title": "Tehri (arroz con verduras)",
+   "description": "Arroz amarillo de cúrcuma hecho en una sola olla con papas, coliflor y arvejas, cocido con especias enteras."
+  },
+  "sultani-dal": {
+   "title": "Sultani dal",
+   "description": "Toor dal señorial de Lucknow enriquecido con leche, crema y yogur, terminado con un sofrito aromatizado con clavo."
+  },
+  "nimish": {
+   "title": "Nimish (makhan malai)",
+   "description": "Postre invernal ligero como una nube, de espuma de leche endulzada y batida, perfumado con azafrán y cardamomo."
+  },
+  "muzaffar": {
+   "title": "Muzaffar (fideos dulces al azafrán)",
+   "description": "Fideos finos fritos en ghee y cocidos en almíbar de azafrán con khoya y frutos secos."
+  },
+  "panta-ilish": {
+   "title": "Panta ilish",
+   "description": "Arroz fresco remojado durante la noche con hilsa frita en cúrcuma, cebolla cruda, chile verde y aceite de mostaza."
+  },
+  "dhakai-kacchi-biryani": {
+   "title": "Kacchi biryani de Daca",
+   "description": "Carne de cabra cruda y marinada sellada bajo arroz y papas y cocida lentamente en conjunto, perfumada con kewra, azafrán y ghee."
+  },
+  "beef-kala-bhuna": {
+   "title": "Kala bhuna de res",
+   "description": "La carne de res casi negra de Chattogram, frita durante horas en aceite de mostaza y especias tostadas hasta quedar oscura, seca e intensamente sabrosa."
+  },
+  "bhuna-khichuri": {
+   "title": "Bhuna khichuri",
+   "description": "Arroz aromático de grano corto y moong dal tostado cocidos en ghee con especias enteras: la comida clásica de los días de lluvia."
+  },
+  "aloo-bhorta": {
+   "title": "Aloo bhorta (puré de papa bengalí)",
+   "description": "Papa machacada a mano, intensa con aceite de mostaza crudo, cebolla, chile frito y cilantro."
+  },
+  "begun-bhorta": {
+   "title": "Begun bhorta (puré de berenjena)",
+   "description": "Berenjena asada al fuego con sabor ahumado, machacada con aceite de mostaza, cebolla cruda, ajo y chile verde."
+  },
+  "morog-polao": {
+   "title": "Morog polao (pilaf de pollo)",
+   "description": "Pilaf de pollo de boda: arroz aromático de grano corto cocido en caldo de pollo y ghee, en capas con un rico pollo guisado en yogur."
+  },
+  "bhapa-pitha": {
+   "title": "Bhapa pitha",
+   "description": "Pastelitos suaves de harina de arroz al vapor con un centro fundido de jaggery de palmera datilera y coco fresco."
+  },
+  "mishti-doi-bogura": {
+   "title": "Mishti doi (estilo Bogura)",
+   "description": "Yogur cuajado espeso y dulce como el caramelo, hecho en vasijas de barro y famoso en la ciudad de Bogura."
+  },
+  "chotpoti": {
+   "title": "Chotpoti",
+   "description": "El aperitivo callejero favorito de Daca: arvejas blancas tiernas y papa con huevo, cebolla, chile y un aliño intenso de tamarindo."
+  },
+  "moules-frites": {
+   "title": "Mejillones con papas fritas (moules-frites)",
+   "description": "Una olla de mejillones al vapor en vino blanco con chalotas y apio, servidos con papas fritas dos veces."
+  },
+  "carbonade-flamande": {
+   "title": "Carbonada flamenca",
+   "description": "Carne de res guisada en cerveza belga oscura con cebolla dulce caramelizada y una rebanada de pan untada con mostaza."
+  },
+  "gaufres-de-liege": {
+   "title": "Gofres de Lieja",
+   "description": "Gofres densos y tiernos de masa de brioche salpicados de azúcar perlado que se carameliza en la plancha."
+  },
+  "gentse-waterzooi": {
+   "title": "Waterzooi de Gante",
+   "description": "Guiso cremoso y delicado de pollo y verduras de Gante, terminado con yema de huevo y crema."
+  },
+  "chicons-au-gratin": {
+   "title": "Endibias gratinadas con jamón",
+   "description": "Endibias cocidas envueltas en jamón y horneadas bajo una bechamel con queso."
+  },
+  "speculoos": {
+   "title": "Speculoos (galletas especiadas)",
+   "description": "Galletas finas, crujientes y caramelizadas con especias, tradicionalmente prensadas en moldes de madera tallada."
+  },
+  "shorshe-ilish": {
+   "title": "Shorshe ilish (hilsa en mostaza)",
+   "description": "Rodajas de hilsa cocidas en una pasta intensa de mostaza negra y amarilla, chiles verdes y aceite de mostaza crudo."
+  },
+  "macher-jhol": {
+   "title": "Macher jhol (curry ligero de pescado)",
+   "description": "Curry ligero y cotidiano de rohu y papa en un caldo fino de cúrcuma y comino con nigella y chile verde."
+  },
+  "luchi": {
+   "title": "Luchi",
+   "description": "Panes fritos pequeños, pálidos e inflados como globos, de maida y ghee: el desayuno festivo bengalí."
+  },
+  "aloo-posto": {
+   "title": "Aloo posto (papas con amapola)",
+   "description": "Papas cocidas en una pasta cremosa y con sabor a fruto seco de semillas de amapola blanca, con chile verde y aceite de mostaza."
+  },
+  "mishti-doi": {
+   "title": "Mishti doi (yogur dulce)",
+   "description": "Yogur cuajado espeso y dulce como el caramelo, hecho con leche reducida, tradicionalmente en vasijas de barro."
+  },
+  "rasgulla": {
+   "title": "Rasgulla",
+   "description": "Bolitas suaves y esponjosas de chhena fresca cocidas en almíbar ligero y servidas frías."
+  },
+  "sandesh": {
+   "title": "Sandesh",
+   "description": "Dulces delicados de chhena fresca que se deshacen en la boca, cocidos ligeramente con azúcar y cardamomo."
+  },
+  "kosha-mangsho": {
+   "title": "Kosha mangsho (cabra al estilo bengalí)",
+   "description": "Carne de cabra frita lentamente en aceite de mostaza con cebolla y especias hasta que la salsa queda oscura, espesa y adherida."
+  },
+  "chingri-malai-curry": {
+   "title": "Chingri malai curry (camarones al coco)",
+   "description": "Langostinos grandes en una salsa suave y ligeramente dulce de leche de coco, perfumada con garam masala y ghee."
+  },
+  "shukto": {
+   "title": "Shukto",
+   "description": "Delicada mezcla agridulce de verduras en una salsa lechosa de mostaza y amapola, que se come al inicio de una comida bengalí."
+  },
+  "begun-bhaja": {
+   "title": "Begun bhaja (berenjena frita)",
+   "description": "Rodajas gruesas de berenjena untadas con cúrcuma y chile, fritas en aceite de mostaza hasta quedar cremosas por dentro."
+  },
+  "cholar-dal": {
+   "title": "Cholar dal",
+   "description": "Dal festivo de chana dal, dulce y suavemente especiado, con láminas de coco frito y pasas."
+  },
+  "bhoger-khichuri": {
+   "title": "Bhoger khichuri",
+   "description": "El khichuri de templo de Durga Puja: moong dal tostado y arroz aromático de grano corto con verduras y ghee."
+  },
+  "labra": {
+   "title": "Labra (verduras mixtas bengalíes)",
+   "description": "Mezcla suave y ligeramente dulce de calabaza, papa, rábano y hojas verdes con panch phoron, servida con el khichuri de puja."
+  },
+  "nolen-gur-payesh": {
+   "title": "Nolen gur payesh (arroz con leche)",
+   "description": "Arroz aromático gobindobhog cocido en leche y endulzado con el jaggery ahumado de palmera datilera del invierno."
+  },
+  "mochar-ghonto": {
+   "title": "Mochar ghonto (flor de plátano)",
+   "description": "Flor de plátano finamente picada cocida en seco con papa, coco y especias cálidas."
+  },
+  "jhalmuri": {
+   "title": "Jhalmuri",
+   "description": "El aperitivo de arroz inflado de Calcuta, mezclado con aceite de mostaza crudo, chile, cebolla, pepino y trocitos crujientes."
+  },
+  "bhetki-paturi": {
+   "title": "Bhetki paturi",
+   "description": "Filetes de barramundi cubiertos de mostaza, coco y chile verde, envueltos en hoja de plátano y cocidos al vapor."
+  },
+  "litti-chokha": {
+   "title": "Litti chokha",
+   "description": "Bolas de trigo ahumadas rellenas de sattu ácido y especiado, mojadas en ghee y servidas con un puré rústico de berenjena, papa y tomate asados."
+  },
+  "sattu-paratha": {
+   "title": "Sattu paratha",
+   "description": "Parathas de trigo integral rellenos de harina de garbanzo tostado, cebolla, ajo, chile y masala de encurtido."
+  },
+  "sattu-sharbat": {
+   "title": "Sattu sharbat (refresco de sattu)",
+   "description": "Bebida salada y refrescante de verano: harina de garbanzo tostado batida con agua, limón, comino tostado y sal negra."
+  },
+  "thekua": {
+   "title": "Thekua",
+   "description": "Galletas crujientes y fritas de trigo y jaggery prensadas con moldes decorados, aromatizadas con hinojo y coco."
+  },
+  "dal-pitha": {
+   "title": "Dal pitha",
+   "description": "Las 'empanadillas' de Bihar: finas masas de harina de arroz rellenas de pasta especiada de chana dal, cocidas al vapor y sofritas."
+  },
+  "champaran-mutton": {
+   "title": "Cabra al estilo Champaran",
+   "description": "Carne de cabra sellada en una olla de barro con aceite de mostaza, cabezas de ajo enteras y especias, cocida lentamente en su propio jugo."
+  },
+  "kadhi-bari": {
+   "title": "Kadhi bari",
+   "description": "Kadhi ácido de yogur y besan con buñuelos tiernos de harina de garbanzo, sofrito en aceite de mostaza con fenogreco y chiles."
+  },
+  "bihari-malpua": {
+   "title": "Malpua de Bihar",
+   "description": "Panqueques dulces de bordes calados y aroma de hinojo, fritos en ghee y bañados en almíbar: un dulce de Holi."
+  },
+  "feijoada": {
+   "title": "Feijoada",
+   "description": "Rico guiso de frijoles negros cocido lentamente con salchicha ahumada, costillas de cerdo y tocino, servido con arroz, berza y naranja."
+  },
+  "moqueca-baiana": {
+   "title": "Moqueca bahiana",
+   "description": "Pescado y camarones guisados suavemente en leche de coco y aceite de palma rojo con tomate, pimientos y cilantro."
+  },
+  "picanha-churrasco": {
+   "title": "Picaña a la parrilla (churrasco)",
+   "description": "Picaña con su capa de grasa frotada con sal gruesa, asada sobre brasas vivas y cortada en lonchas finas."
+  },
+  "pao-de-queijo": {
+   "title": "Pão de queijo (pan de queso)",
+   "description": "Bolitas de queso ligeras y elásticas hechas con almidón de tapioca, crujientes por fuera y chiclosas por dentro."
+  },
+  "coxinha": {
+   "title": "Coxinha",
+   "description": "Croquetas en forma de gota de pollo desmenuzado cremoso, envueltas en masa suave, rebozadas y fritas."
+  },
+  "acaraje": {
+   "title": "Acarajé",
+   "description": "Buñuelos crujientes de frijol de ojo negro fritos en aceite de palma rojo, abiertos y rellenos con una ensalada picante de camarón y tomate."
+  },
+  "farofa": {
+   "title": "Farofa",
+   "description": "Harina de yuca tostada en mantequilla con cebolla y ajo hasta quedar dorada y suelta."
+  },
+  "couve-a-mineira": {
+   "title": "Berza a la mineira (couve à mineira)",
+   "description": "Berza cortada en tiras muy finas y salteada rápidamente con ajo."
+  },
+  "brigadeiro": {
+   "title": "Brigadeiros",
+   "description": "Bombones de chocolate tiernos hechos con leche condensada y mantequilla, rebozados en chocolate."
+  },
+  "pudim-de-leite": {
+   "title": "Pudín de leche condensada",
+   "description": "Flan denso y sedoso de leche condensada con caramelo, en forma de rosca y con su charco de almíbar."
+  },
+  "fish-and-chips": {
+   "title": "Pescado con papas fritas (fish and chips)",
+   "description": "Pescado blanco que se deshace en láminas, en un rebozado crujiente de cerveza, con papas fritas gruesas, sal y vinagre de malta."
+  },
+  "mushy-peas": {
+   "title": "Puré de arvejas con menta (mushy peas)",
+   "description": "Arvejas tiernas machacadas con mantequilla y menta fresca, el acompañante clásico del fish and chips."
+  },
+  "shepherds-pie": {
+   "title": "Pastel de carne con puré (shepherd's pie)",
+   "description": "Cordero picado sabroso en una rica salsa bajo una tapa de puré de papa esponjoso y gratinado."
+  },
+  "roast-beef-yorkshire-pudding": {
+   "title": "Rosbif con Yorkshire puddings",
+   "description": "Asado de res rosado por dentro con altos y crujientes Yorkshire puddings y una salsa rápida de la bandeja."
+  },
+  "scones": {
+   "title": "Scones con mermelada y crema",
+   "description": "Scones altos y tiernos de suero de leche, abiertos en caliente y cubiertos de mermelada y crema espesa."
+  },
+  "full-english-breakfast": {
+   "title": "Desayuno inglés completo",
+   "description": "Salchichas, tocino, huevos, frijoles, champiñones, tomates y pan tostado en un plato generoso."
+  },
+  "sticky-toffee-pudding": {
+   "title": "Pudín de dátiles con toffee (sticky toffee pudding)",
+   "description": "Bizcocho húmedo de dátiles empapado en una salsa tibia de caramelo de mantequilla."
+  },
+  "cornish-pasty": {
+   "title": "Empanada de Cornualles (Cornish pasty)",
+   "description": "Empanadas de masa quebrada con borde trenzado, rellenas de res, papa, colinabo y cebolla, con pimienta y horneadas hasta dorar."
+  },
+  "mince-pies": {
+   "title": "Mince pies (tartaletas navideñas de frutas)",
+   "description": "Pequeñas tartaletas de masa quebradiza rellenas de manzana especiada, frutas secas y cítricos."
+  },
+  "welsh-rarebit": {
+   "title": "Welsh rarebit (tostada galesa con queso)",
+   "description": "Pan tostado cubierto con una salsa intensa de cheddar, cerveza y mostaza, gratinado hasta que burbujea."
+  },
+  "apple-crumble": {
+   "title": "Crumble de manzana",
+   "description": "Manzanas tiernas con canela bajo una cobertura dorada y crujiente de mantequilla."
+  },
+  "cullen-skink": {
+   "title": "Cullen skink (sopa escocesa de eglefino)",
+   "description": "Sopa escocesa cremosa de eglefino ahumado, papa y cebolla."
+  },
+  "mohinga": {
+   "title": "Mohinga",
+   "description": "El desayuno favorito de Birmania: fideos de arroz en un caldo espeso de pescado con hierba limón, con huevo, lima y toppings crujientes."
+  },
+  "laphet-thoke": {
+   "title": "Laphet thoke (ensalada de hojas de té)",
+   "description": "Hojas de té fermentadas mezcladas con repollo, tomate y una mezcla crujiente de ajo frito, cacahuetes, arvejas partidas y sésamo."
+  },
+  "ohn-no-khao-swe": {
+   "title": "Ohn no khao swe (fideos al curry de coco)",
+   "description": "Fideos de trigo en un rico caldo de curry de pollo y coco espesado con harina de garbanzo, con huevo, chalotas y lima."
+  },
+  "shan-khao-swe": {
+   "title": "Shan khao swe (fideos shan)",
+   "description": "Fideos de arroz planos mezclados con una salsa de tomate y pollo con ajo, cacahuetes triturados y sésamo tostado."
+  },
+  "shan-tofu-salad": {
+   "title": "Ensalada de tofu shan (to hpu thoke)",
+   "description": "'Tofu' dorado y sedoso cuajado con harina de garbanzo, en lonchas y aliñado con aceite de chile, aceite de ajo, soja, vinagre y cacahuetes."
+  },
+  "kyet-thar-hin": {
+   "title": "Kyet thar hin (curry birmano de pollo)",
+   "description": "Pollo cocido lentamente en su propio jugo con cebolla, ajo, jengibre y pimentón hasta que el aceite sube y se vuelve rojo."
+  },
+  "sanwin-makin": {
+   "title": "Sanwin makin (pastel de sémola)",
+   "description": "Pastel de sémola horneado, denso y aromático, hecho con leche de coco y mantequilla y cubierto con semillas de amapola."
+  },
+  "shwe-yin-aye": {
+   "title": "Shwe yin aye (postre helado de coco)",
+   "description": "Postre helado de leche de coco con gelatina de agar, perlas de sagú y pan tierno, pensado para combatir el calor."
+  },
+  "chicken-andouille-gumbo": {
+   "title": "Gumbo de pollo y andouille",
+   "description": "Guiso profundo de roux oscuro con pollo, salchicha ahumada y la 'santa trinidad' (cebolla, apio y pimiento), servido sobre arroz."
+  },
+  "jambalaya": {
+   "title": "Jambalaya criolla",
+   "description": "Arroz rojo hecho en una sola olla con pollo, salchicha ahumada, camarones y una base de tomate con pimienta."
+  },
+  "shrimp-etouffee": {
+   "title": "Étouffée de camarones",
+   "description": "Camarones carnosos 'ahogados' en una salsa de roux rubio con mantequilla y la santa trinidad, servidos sobre arroz."
+  },
+  "red-beans-and-rice": {
+   "title": "Frijoles rojos con arroz",
+   "description": "Frijoles rojos cremosos cocidos lentamente con salchicha ahumada y especias, sobre arroz suelto."
+  },
+  "beignets": {
+   "title": "Beignets de Nueva Orleans",
+   "description": "Cuadrados esponjosos de masa de levadura frita, sepultados bajo una nevada de azúcar glas."
+  },
+  "shrimp-po-boy": {
+   "title": "Po' boy de camarones fritos",
+   "description": "Camarones fritos crujientes en harina de maíz, apilados en pan crujiente con lechuga, tomate y salsa remoulade."
+  },
+  "maque-choux": {
+   "title": "Maque choux (maíz guisado cajún)",
+   "description": "Maíz dulce fresco guisado con pimientos, cebolla, tomate y un toque de crema."
+  },
+  "fish-amok": {
+   "title": "Amok de pescado",
+   "description": "Flan sedoso de pescado al vapor con coco y kroeung de hierba limón, cuajado en cuencos de hoja de plátano."
+  },
+  "beef-lok-lak": {
+   "title": "Lok lak de res",
+   "description": "Dados de res marinada salteados en wok en una salsa brillante con pimienta, sobre lechuga y tomate, con salsa de lima y pimienta de Kampot."
+  },
+  "bai-sach-chrouk": {
+   "title": "Bai sach chrouk (cerdo con arroz)",
+   "description": "Lonchas finas de cerdo marinado en coco y ajo, asadas al carbón, sobre arroz partido con encurtidos rápidos."
+  },
+  "nom-banh-chok": {
+   "title": "Nom banh chok (fideos jemeres)",
+   "description": "Fideos de arroz frescos bajo un caldo de curry verde kroeung con pescado, con verduras crudas, hierbas y flor de plátano."
+  },
+  "kuy-teav": {
+   "title": "Kuy teav (sopa de fideos camboyana)",
+   "description": "Sopa de fideos clara y delicada con caldo de huesos de cerdo, fideos de arroz, cerdo en lonchas, langostinos y mucho ajo frito."
+  },
+  "sankhya-lapov": {
+   "title": "Sankhya lapov (calabaza rellena de flan)",
+   "description": "Calabaza entera cocida al vapor con un flan de coco y azúcar de palma dentro, servida en gajos."
+  },
+  "poutine": {
+   "title": "Poutine",
+   "description": "Papas fritas dos veces y crujientes, cubiertas con cuajada de queso que chirría y una salsa gravy caliente y sabrosa."
+  },
+  "tourtiere": {
+   "title": "Tourtière (pastel de carne de Quebec)",
+   "description": "Pastel quebequense de doble masa relleno de cerdo y res suavemente especiados."
+  },
+  "butter-tarts": {
+   "title": "Tartaletas de mantequilla (butter tarts)",
+   "description": "Tartaletas hojaldradas con un relleno meloso de mantequilla y azúcar moreno y pasas jugosas."
+  },
+  "nanaimo-bars": {
+   "title": "Barritas Nanaimo",
+   "description": "Barritas en capas sin horno: base de chocolate y coco, crema de mantequilla con natillas y cobertura brillante de chocolate."
+  },
+  "quebec-split-pea-soup": {
+   "title": "Sopa de arvejas partidas de Quebec",
+   "description": "Sopa espesa y dorada de arvejas amarillas partidas cocida con jamón ahumado y hierbas."
+  },
+  "maple-glazed-salmon": {
+   "title": "Salmón glaseado con arce",
+   "description": "Filetes de salmón asados bajo un glaseado pegajoso de sirope de arce, mostaza y soja."
+  },
+  "bannock": {
+   "title": "Bannock (pan de sartén)",
+   "description": "Pan rápido y sencillo, dorado en sartén, crujiente por fuera y tierno por dentro."
+  },
+  "char-siu": {
+   "title": "Char siu (cerdo asado cantonés)",
+   "description": "Cerdo asado pegajoso y lacado, con bordes caramelizados y un glaseado dulce de cinco especias."
+  },
+  "steamed-whole-fish-cantonese": {
+   "title": "Pescado entero al vapor con jengibre y cebolleta",
+   "description": "Pescado entero cocido al vapor justo hasta que se separa en lascas, cubierto de jengibre, cebolleta y aceite chisporroteante."
+  },
+  "white-cut-chicken": {
+   "title": "Pollo blanco con aceite de jengibre y cebolleta",
+   "description": "Pollo sedoso escalfado suavemente, servido frío con un intenso aceite de jengibre y cebolleta."
+  },
+  "sliced-fish-congee": {
+   "title": "Congee de pescado",
+   "description": "Gachas de arroz aterciopeladas cocidas hasta quedar cremosas, vertidas sobre lonchas finas de pescado con jengibre y cebolleta."
+  },
+  "wonton-noodle-soup": {
+   "title": "Sopa de wonton con fideos",
+   "description": "Wontons carnosos de camarón y cerdo con fideos de huevo elásticos en un caldo claro y sabroso."
+  },
+  "beef-chow-fun": {
+   "title": "Chow fun de res (fideos anchos salteados)",
+   "description": "Fideos de arroz anchos con aroma ahumado de wok a fuego vivo, salteados con res tierna, brotes de frijol mungo y soja."
+  },
+  "sweet-and-sour-pork-cantonese": {
+   "title": "Cerdo agridulce",
+   "description": "Cerdo frito crujiente, piña y pimientos envueltos en un glaseado vivo y ácido."
+  },
+  "lo-bak-go": {
+   "title": "Pastel de nabo (lo bak go)",
+   "description": "Pastel salado de rábano al vapor con salchicha, setas y camarones secos, dorado en sartén."
+  },
+  "hong-kong-egg-tarts": {
+   "title": "Tartaletas de huevo de Hong Kong",
+   "description": "Cuencos de masa quebrada de mantequilla rellenos de una crema de huevo brillante, apenas cuajada."
+  },
+  "ginger-milk-curd": {
+   "title": "Cuajada de leche al jengibre",
+   "description": "Leche caliente cuajada en un pudín sedoso solo con jugo de jengibre fresco."
+  },
+  "nin-gou": {
+   "title": "Pastel cantonés de Año Nuevo (nin gou)",
+   "description": "Pastel chicloso de arroz glutinoso y azúcar moreno, cocido al vapor, cortado en lonchas y dorado en sartén hasta quedar crujiente por fuera."
+  },
+  "gai-lan-garlic": {
+   "title": "Gai lan salteado con ajo",
+   "description": "Brócoli chino de un verde intenso, escaldado y salteado con ajo dorado."
+  },
+  "chicken-chettinad": {
+   "title": "Pollo Chettinad",
+   "description": "Pollo en una salsa oscura y con mucha pimienta de especias recién tostadas, kalpasi y coco."
+  },
+  "mutton-chukka": {
+   "title": "Mutton chukka (cabra a la pimienta de Chettinad)",
+   "description": "Carne de cabra tierna cocida en seco con chalotas, hojas de curry y un montón de pimienta negra triturada."
+  },
+  "nandu-masala": {
+   "title": "Nandu masala (cangrejo masala de Chettinad)",
+   "description": "Cangrejos enteros envueltos en un masala espeso de chalota y tomate con pimienta, coco tostado e hinojo."
+  },
+  "kola-urundai": {
+   "title": "Kola urundai (albóndigas de cabra de Chettinad)",
+   "description": "Albóndigas fritas y crujientes de carne de cabra picada y especiada, ligadas con garbanzo tostado y coco."
+  },
+  "ennai-kathirikai-kuzhambu": {
+   "title": "Ennai kathirikai kuzhambu (berenjenas en tamarindo)",
+   "description": "Berenjenas pequeñas fritas en aceite de sésamo y cocidas en una salsa espesa y ácida de tamarindo con especias tostadas."
+  },
+  "vendakkai-mandi": {
+   "title": "Vendakkai mandi (okra en salsa de agua de arroz)",
+   "description": "Okra, chalotas y ajo cocidos en una salsa ácida, ligeramente espesada con el agua de lavar el arroz."
+  },
+  "kavuni-arisi": {
+   "title": "Kavuni arisi (dulce de arroz negro)",
+   "description": "Arroz negro chicloso y con sabor a fruto seco, cocido hasta ablandarse y mezclado con azúcar, coco fresco, cardamomo y ghee."
+  },
+  "paal-paniyaram": {
+   "title": "Paal paniyaram",
+   "description": "Bolitas fritas de arroz y urad empapadas en leche de coco dulce con cardamomo."
+  },
+  "vellai-paniyaram": {
+   "title": "Vellai paniyaram",
+   "description": "Bolitas blancas, suaves e infladas de arroz y urad, fritas brevemente para que queden pálidas, servidas con chutney picante."
+  },
+  "chettinad-vegetable-kurma": {
+   "title": "Kurma de verduras de Chettinad",
+   "description": "Verduras variadas en una salsa aromática de coco tostado, hinojo, semillas de amapola y pimienta."
+  },
+  "pastel-de-choclo": {
+   "title": "Pastel de choclo",
+   "description": "Relleno sabroso de res, pollo y aceitunas horneado bajo una costra dulce de maíz fresco con albahaca y una capa de azúcar."
+  },
+  "empanadas-de-pino": {
+   "title": "Empanadas de pino",
+   "description": "Grandes empanadas chilenas horneadas, rellenas de jugosa carne de res con mucha cebolla, huevo, aceituna y pasas."
+  },
+  "cazuela-de-vacuno": {
+   "title": "Cazuela de vacuno",
+   "description": "Sopa clara y contundente de res con trozos enteros de papa, calabaza, choclo y un poco de arroz."
+  },
+  "pebre": {
+   "title": "Pebre",
+   "description": "Salsa chilena fresca de tomate, cebolla, cilantro, ají y ajo con un chorrito de vinagre."
+  },
+  "sopaipillas-chilenas": {
+   "title": "Sopaipillas chilenas",
+   "description": "Panes fritos de calabaza, suaves e inflados, que se comen calientes con pebre o bañados en almíbar especiado."
+  },
+  "ajiaco-santafereno": {
+   "title": "Ajiaco santafereño",
+   "description": "Sopa cremosa de pollo de Bogotá espesada con tres tipos de papa, con mazorca, alcaparras, crema y aguacate."
+  },
+  "bandeja-paisa": {
+   "title": "Bandeja paisa",
+   "description": "Un plato generoso de frijoles rojos, arroz, carne molida, chicharrón crujiente, chorizo, huevo frito, plátano maduro, aguacate y arepa."
+  },
+  "arepas-de-queso": {
+   "title": "Arepas de queso",
+   "description": "Tortas de maíz doradas a la plancha con queso fundido por dentro, pintadas con mantequilla."
+  },
+  "patacones": {
+   "title": "Patacones con hogao",
+   "description": "Plátano verde aplastado y frito dos veces, crujiente y salado, cubierto con una salsa tibia de tomate y cebolleta."
+  },
+  "empanadas-colombianas": {
+   "title": "Empanadas colombianas",
+   "description": "Empanadas crujientes de maíz amarillo rellenas de papa y carne de res, servidas con ají."
+  },
+  "bunuelos-colombianos": {
+   "title": "Buñuelos colombianos",
+   "description": "Bolitas de queso fritas, doradas e infladas, de corteza crujiente y centro suave y ligeramente ácido."
+  },
+  "ropa-vieja": {
+   "title": "Ropa vieja",
+   "description": "Carne de res desmechada y tierna, guisada con pimientos, cebolla y tomate en una salsa con comino."
+  },
+  "moros-y-cristianos": {
+   "title": "Moros y cristianos",
+   "description": "Frijoles negros y arroz cocidos juntos en una sola olla con un sabroso sofrito."
+  },
+  "lechon-asado": {
+   "title": "Lechón asado",
+   "description": "Paleta de cerdo asada lentamente, marinada en mojo de naranja agria y ajo hasta quedar tiernísima."
+  },
+  "cuban-sandwich": {
+   "title": "Sándwich cubano",
+   "description": "Pan prensado relleno de cerdo asado, jamón, queso suizo, pepinillos y mostaza, crujiente y fundido."
+  },
+  "yuca-con-mojo": {
+   "title": "Yuca con mojo",
+   "description": "Yuca hervida y tierna bañada en una salsa chisporroteante de ajo, cítricos y aceite de oliva."
+  },
+  "flan-cubano": {
+   "title": "Flan cubano",
+   "description": "Flan de caramelo denso y sedoso hecho con leche condensada y evaporada."
+  },
+  "boerenkool-stamppot": {
+   "title": "Stamppot de kale (boerenkool)",
+   "description": "Puré cremoso de papa con kale finamente picado, servido con salchicha ahumada y salsa gravy."
+  },
+  "erwtensoep": {
+   "title": "Erwtensoep (sopa holandesa de arvejas partidas)",
+   "description": "Una sopa tan espesa que la cuchara se queda de pie, cargada de cerdo, salchicha ahumada y hortalizas de raíz."
+  },
+  "poffertjes": {
+   "title": "Poffertjes (mini panqueques holandeses)",
+   "description": "Diminutos panqueques esponjosos de levadura, chorreando mantequilla y espolvoreados con azúcar glas."
+  },
+  "appeltaart": {
+   "title": "Tarta de manzana holandesa (appeltaart)",
+   "description": "Tarta alta, casi como un pastel, repleta de manzanas con canela y pasas bajo un enrejado de masa."
+  },
+  "bitterballen": {
+   "title": "Bitterballen",
+   "description": "Bolitas crujientes rebozadas en pan rallado con un centro fundido de ragú de res, servidas con mostaza."
+  },
+  "oliebollen": {
+   "title": "Oliebollen (buñuelos holandeses)",
+   "description": "Buñuelos inflados de masa de levadura fritos, con pasas y manzana, rebozados en azúcar glas."
+  },
+  "koshari": {
+   "title": "Koshari",
+   "description": "Arroz, lentejas y pasta en capas con salsa de tomate especiada, vinagre al ajo y cebolla crujiente."
+  },
+  "ful-medames": {
+   "title": "Ful medames",
+   "description": "Habas cocidas a fuego lento y machacadas con comino, ajo, limón y aceite de oliva."
+  },
+  "taameya": {
+   "title": "Ta'ameya (falafel egipcio)",
+   "description": "Buñuelos de habas de un verde intenso con costra de sésamo, crujientes por fuera y esponjosos por dentro."
+  },
+  "molokhia": {
+   "title": "Molokhia",
+   "description": "Sopa verde y sedosa de hojas de yute con ajo frito y cilantro, servida con pollo y arroz."
+  },
+  "mahshi-kromb": {
+   "title": "Mahshi kromb (rollitos de repollo)",
+   "description": "Tiernos rollitos de repollo rellenos de arroz con tomate y hierbas, cocidos en caldo."
+  },
+  "fatta-egyptian": {
+   "title": "Fatta",
+   "description": "Pan crujiente y arroz en capas con salsa de tomate al ajo y vinagre y carne de res tierna."
+  },
+  "hawawshi": {
+   "title": "Hawawshi",
+   "description": "Panes planos crujientes rellenos de carne picada especiada, cebolla y pimientos, horneados hasta chisporrotear."
+  },
+  "mesakaa": {
+   "title": "Mesaka'a (berenjena al horno)",
+   "description": "Rodajas de berenjena frita horneadas en una salsa de tomate y pimiento con ajo."
+  },
+  "basbousa": {
+   "title": "Basbousa",
+   "description": "Pastel tierno de sémola y coco empapado en almíbar de limón."
+  },
+  "umm-ali": {
+   "title": "Umm Ali",
+   "description": "Pudín caliente de masa horneada con leche, crema, frutos secos y pasas."
+  },
+  "chicken-machboos": {
+   "title": "Machboos de pollo",
+   "description": "Pollo especiado y arroz cocidos juntos con tomate, lima seca y especias cálidas del Golfo."
+  },
+  "harees": {
+   "title": "Harees",
+   "description": "Trigo sedoso, como unas gachas, cocido lentamente con cordero hasta fundirse, terminado con ghee."
+  },
+  "balaleet": {
+   "title": "Balaleet",
+   "description": "Fideos dulces con azafrán y cardamomo, cubiertos con una tortilla fina y salada."
+  },
+  "luqaimat": {
+   "title": "Luqaimat",
+   "description": "Bolitas de masa crujientes y doradas, bañadas en sirope de dátiles y sésamo."
+  },
+  "thereed": {
+   "title": "Thereed",
+   "description": "Guiso contundente de cordero y verduras vertido sobre capas de pan fino."
+  },
+  "injera": {
+   "title": "Injera",
+   "description": "Pan plano esponjoso y ligeramente ácido de teff fermentado: el plato y la cuchara de la comida etíope."
+  },
+  "doro-wat": {
+   "title": "Doro wat",
+   "description": "Guiso de pollo rico y de un rojo profundo, con cebolla cocida lentamente, berbere y mantequilla especiada, con huevos enteros."
+  },
+  "misir-wat": {
+   "title": "Misir wat",
+   "description": "Guiso picante de lentejas rojas con berbere, cebolla y ajo."
+  },
+  "shiro-wat": {
+   "title": "Shiro wat",
+   "description": "Guiso sedoso y especiado de harina de garbanzo, cocido hasta quedar suave y rico."
+  },
+  "gomen": {
+   "title": "Gomen (berza etíope)",
+   "description": "Berza guisada suavemente con ajo, jengibre y chile verde."
+  },
+  "atakilt-wat": {
+   "title": "Atakilt wat",
+   "description": "Guiso suave de repollo, papa y zanahoria especiado con cúrcuma."
+  },
+  "kik-alicha": {
+   "title": "Kik alicha",
+   "description": "Guiso dorado de arvejas partidas, suave y aromático con cúrcuma y ajo."
+  },
+  "beef-tibs": {
+   "title": "Tibs de res",
+   "description": "Res salteada chisporroteante con cebolla, romero, chile y mantequilla especiada."
+  },
+  "kokoda": {
+   "title": "Kokoda",
+   "description": "Pescado fresco curado en jugo de lima y aliñado con crema de coco, chile, cebolla, tomate y pepino."
+  },
+  "rourou": {
+   "title": "Rourou (hojas de taro al coco)",
+   "description": "Hojas de taro cocidas lentamente en leche de coco con cebolla hasta quedar sedosas y ricas."
+  },
+  "indo-fijian-chicken-curry": {
+   "title": "Curry de pollo indo-fiyiano",
+   "description": "Curry casero de pollo y papa con masala fiyiano, hojas de curry y tomate, servido con roti."
+  },
+  "vakalavalava": {
+   "title": "Vakalavalava (pudín de yuca y coco)",
+   "description": "Pudín dulce y pegajoso de yuca y coco horneado en hojas de plátano."
+  },
+  "chicken-adobo": {
+   "title": "Adobo de pollo filipino",
+   "description": "Pollo guisado en vinagre, salsa de soja, ajo, laurel y pimienta en grano hasta quedar tierno y ácido."
+  },
+  "sinigang-na-baboy": {
+   "title": "Sinigang na baboy (sopa ácida de cerdo)",
+   "description": "Reconfortante caldo ácido de tamarindo con costillas de cerdo tiernas, rábano, judías y hojas verdes."
+  },
+  "kare-kare": {
+   "title": "Kare-kare",
+   "description": "Rabo de res y verduras en una salsa espesa y dorada de cacahuete, servidos con pasta de camarón salada."
+  },
+  "lumpia-shanghai": {
+   "title": "Lumpia Shanghai",
+   "description": "Rollitos primavera finos y crujientes rellenos de cerdo sazonado y verduras, con salsa de chile dulce."
+  },
+  "pancit-bihon": {
+   "title": "Pancit bihon",
+   "description": "Fideos finos de arroz salteados con pollo, verduras y soja, terminados con calamansí."
+  },
+  "leche-flan": {
+   "title": "Leche flan",
+   "description": "Flan denso y sedoso de yemas y leche bajo una capa brillante de caramelo ámbar."
+  },
+  "turon": {
+   "title": "Turon",
+   "description": "Banana y yaca envueltas en masa de rollito primavera, fritas en azúcar caramelizada hasta quedar crujientes."
+  },
+  "arroz-caldo": {
+   "title": "Arroz caldo",
+   "description": "Gachas de arroz con pollo y jengibre, cubiertas de ajo crujiente, cebolleta, huevo y calamansí."
+  },
+  "ginataang-kalabasa": {
+   "title": "Ginataang kalabasa at sitaw (calabaza al coco)",
+   "description": "Calabaza tierna y vainas largas cocidas en leche de coco cremosa con ajo y jengibre."
+  },
+  "pandesal": {
+   "title": "Pandesal",
+   "description": "Panecillos suaves y ligeramente dulces, de miga fina y corteza de pan rallado."
+  },
+  "boeuf-bourguignon": {
+   "title": "Boeuf bourguignon (res a la borgoñona)",
+   "description": "Carne de res de Borgoña guisada lentamente en vino tinto con tocino, champiñones y cebollitas."
+  },
+  "coq-au-vin": {
+   "title": "Coq au vin (pollo al vino)",
+   "description": "Pollo guisado en vino tinto con tocino, champiñones y chalotas hasta quedar rico y brillante."
+  },
+  "ratatouille": {
+   "title": "Ratatouille",
+   "description": "Guiso provenzal de verduras de verano: berenjena, calabacín, pimientos y tomate, fundidos lentamente en aceite de oliva."
+  },
+  "soupe-a-l-oignon": {
+   "title": "Sopa de cebolla gratinada",
+   "description": "Sopa de cebolla bien caramelizada bajo una tapa de pan tostado y queso fundido burbujeante."
+  },
+  "quiche-lorraine": {
+   "title": "Quiche lorraine",
+   "description": "Masa crujiente de mantequilla rellena de tocino ahumado y una crema salada apenas cuajada."
+  },
+  "croque-monsieur": {
+   "title": "Croque-monsieur",
+   "description": "El sándwich caliente de los cafés parisinos: jamón y Gruyère cubiertos con bechamel y gratinados hasta burbujear."
+  },
+  "crepes": {
+   "title": "Crepes dulces",
+   "description": "Crepes francesas finísimas y caladas, servidas simplemente con mantequilla, azúcar y limón."
+  },
+  "salade-nicoise": {
+   "title": "Ensalada nizarda",
+   "description": "La ensalada compuesta de Niza: tomates maduros, huevo, atún, anchoas, aceitunas y verduras crudas crujientes."
+  },
+  "gratin-dauphinois": {
+   "title": "Gratín dauphinois (papas gratinadas)",
+   "description": "Papas en láminas finas horneadas lentamente en crema y leche con ajo hasta quedar tiernísimas."
+  },
+  "omelette-aux-fines-herbes": {
+   "title": "Omelette a las finas hierbas",
+   "description": "Tortilla francesa suave y de un dorado pálido, enrollada en torno a un centro cremoso y salpicada de hierbas frescas."
+  },
+  "moules-marinieres": {
+   "title": "Mejillones a la marinera (moules marinières)",
+   "description": "Mejillones abiertos al vapor en vino blanco, chalotas, ajo y mantequilla, con mucho caldo para mojar pan."
+  },
+  "hachis-parmentier": {
+   "title": "Hachis parmentier (pastel de carne y puré)",
+   "description": "El pastel de carne francés: carne de res picada y sabrosa bajo un puré esponjoso con mantequilla y costra dorada de queso."
+  },
+  "cassoulet": {
+   "title": "Cassoulet",
+   "description": "Frijoles blancos horneados lentamente al estilo del Languedoc, con pato, cerdo y salchicha al ajo bajo una costra dorada."
+  },
+  "soupe-au-pistou": {
+   "title": "Sopa al pistou",
+   "description": "Sopa provenzal de verduras de verano y frijoles con un intenso pistou de albahaca y ajo."
+  },
+  "tarte-tatin": {
+   "title": "Tarta tatin",
+   "description": "Tarta de manzana invertida, con manzanas bien caramelizadas sobre una base de masa crujiente."
+  },
+  "creme-brulee": {
+   "title": "Crème brûlée (crema catalana francesa)",
+   "description": "Crema de vainilla fría bajo una fina capa vítrea de azúcar caramelizado."
+  },
+  "mousse-au-chocolat": {
+   "title": "Mousse de chocolate",
+   "description": "Mousse aireada e intensa de chocolate negro hecha solo con chocolate, huevos y un poco de azúcar."
+  },
+  "madeleines": {
+   "title": "Magdalenas francesas (madeleines)",
+   "description": "Pequeños bizcochos de mantequilla en forma de concha, con borde crujiente y su característica joroba."
+  },
+  "pain-perdu": {
+   "title": "Pain perdu (torrijas francesas)",
+   "description": "Tostadas francesas al estilo francés: pan del día anterior empapado en crema de vainilla y frito en mantequilla hasta caramelizar."
+  },
+  "tapenade": {
+   "title": "Tapenade",
+   "description": "Intensa pasta provenzal de aceitunas negras, alcaparras, anchoas y aceite de oliva."
+  },
+  "pissaladiere": {
+   "title": "Pissaladière",
+   "description": "Pan plano de Niza cubierto con cebolla confitada lentamente, anchoas y aceitunas negras."
+  },
+  "buche-de-noel": {
+   "title": "Tronco de Navidad (bûche de Noël)",
+   "description": "Tronco navideño de chocolate: bizcocho enrollado relleno de crema batida y cubierto de ganache con textura de corteza."
+  },
+  "salade-de-lentilles-du-puy": {
+   "title": "Ensalada de lentejas verdes de Puy",
+   "description": "Lentejas verdes tibias aliñadas con una vinagreta intensa de mostaza, con chalota, zanahoria y perejil."
+  },
+  "khachapuri-adjaruli": {
+   "title": "Khachapuri adjaruli",
+   "description": "Pan en forma de barca relleno de queso fundido, coronado con una yema de huevo y mantequilla para mezclar."
+  },
+  "khinkali": {
+   "title": "Khinkali",
+   "description": "Empanadillas plisadas llenas de caldo y de jugosa carne especiada con hierbas, que se comen con la mano."
+  },
+  "spinach-pkhali": {
+   "title": "Pkhali de espinaca",
+   "description": "Bolitas de un verde intenso de pasta de espinaca y nuez con ajo, hierbas y especias, coronadas con granada."
+  },
+  "badrijani-nigvzit": {
+   "title": "Badrijani nigvzit (rollitos de berenjena con nuez)",
+   "description": "Rodajas de berenjena frita enrolladas alrededor de un relleno especiado de nuez con ajo."
+  },
+  "lobio": {
+   "title": "Lobio (frijoles rojos georgianos)",
+   "description": "Frijoles rojos tiernos y especiados con cebolla, hierbas y nueces trituradas, servidos en cazuela de barro."
+  },
+  "chakhokhbili": {
+   "title": "Chakhokhbili (pollo con tomate y hierbas)",
+   "description": "Pollo guisado en su propio jugo con cebolla, tomates maduros y un montón de hierbas frescas."
+  },
+  "ajapsandali": {
+   "title": "Ajapsandali",
+   "description": "Guiso veraniego de berenjena, pimientos, tomate y papa perfumado con ajo y hierbas."
+  },
+  "satsivi": {
+   "title": "Satsivi (pollo en salsa de nuez)",
+   "description": "Pollo escalfado servido frío en una salsa sedosa y especiada de nuez y ajo."
+  },
+  "sauerbraten": {
+   "title": "Sauerbraten (asado agrio alemán)",
+   "description": "Carne de res marinada durante días en vinagre de vino especiado, guisada hasta quedar tierna y servida en una salsa agridulce con pasas."
+  },
+  "kasespatzle": {
+   "title": "Käsespätzle (spätzle con queso)",
+   "description": "Tiernos fideos de huevo en capas con queso de montaña fundido y coronados con cebolla frita dulce."
+  },
+  "rotkohl": {
+   "title": "Col lombarda estofada (Rotkohl)",
+   "description": "Col lombarda brillante y agridulce, estofada con manzana, cebolla y especias cálidas."
+  },
+  "schwabischer-kartoffelsalat": {
+   "title": "Ensalada de papa suaba",
+   "description": "Ensalada tibia y sedosa de papa aliñada con caldo, vinagre y cebolla en lugar de mayonesa."
+  },
+  "laugenbrezeln": {
+   "title": "Pretzels blandos (Brezeln)",
+   "description": "Pretzels tiernos de panadería con una corteza de color caoba intenso y sal gruesa."
+  },
+  "rinderrouladen": {
+   "title": "Rinderrouladen (rollos de res)",
+   "description": "Filetes finos de res enrollados con mostaza, tocino, cebolla y pepinillo, guisados en una salsa oscura y sabrosa."
+  },
+  "currywurst": {
+   "title": "Currywurst",
+   "description": "Salchicha a la plancha en rodajas bañada en una salsa de tomate tibia, dulce y especiada con curry."
+  },
+  "linseneintopf": {
+   "title": "Linseneintopf (guiso de lentejas)",
+   "description": "Guiso espeso y reconfortante de lentejas y hortalizas de raíz, avivado con un chorrito de vinagre."
+  },
+  "schwarzwalder-kirschtorte": {
+   "title": "Tarta Selva Negra",
+   "description": "Bizcocho de chocolate en capas con guindas y nubes de crema batida, coronado con virutas de chocolate."
+  },
+  "christstollen": {
+   "title": "Stollen de Navidad",
+   "description": "Pan dulce de levadura con mantequilla, salpicado de pasas, cáscara confitada y almendras, bajo una capa nevada de azúcar."
+  },
+  "zwetschgenkuchen": {
+   "title": "Zwetschgenkuchen (pastel de ciruelas en bandeja)",
+   "description": "Una bandeja de masa de levadura cubierta de hileras de ciruelas de final de verano y espolvoreada con azúcar y canela."
+  },
+  "konigsberger-klopse": {
+   "title": "Albóndigas de Königsberg",
+   "description": "Albóndigas tiernas escalfadas en caldo y servidas en una salsa cremosa y ácida de alcaparras."
+  },
+  "groundnut-soup": {
+   "title": "Sopa de cacahuete",
+   "description": "Rica sopa de tomate espesada con cacahuete, con pollo tierno y chile."
+  },
+  "red-red": {
+   "title": "Red-red (guiso de frijoles con plátano)",
+   "description": "Guiso de frijoles de ojo negro en aceite de palma rojo, servido con plátano maduro frito."
+  },
+  "waakye": {
+   "title": "Waakye (arroz con frijoles)",
+   "description": "Arroz y frijoles cocidos juntos hasta tomar un color marrón rojizo intenso."
+  },
+  "kelewele": {
+   "title": "Kelewele (plátano frito picante)",
+   "description": "Dados de plátano maduro fritos y picantes, mezclados con jengibre, chile y nuez moscada."
+  },
+  "shito": {
+   "title": "Shito (salsa picante ghanesa)",
+   "description": "Salsa picante oscura y ahumada con pescado y camarones secos, frita lentamente en aceite."
+  },
+  "kontomire-stew": {
+   "title": "Guiso de kontomire (hojas de taro)",
+   "description": "Hojas de taro cocidas con aceite de palma, tomate y semillas de melón molidas."
+  },
+  "pork-vindaloo": {
+   "title": "Vindaloo de cerdo de Goa",
+   "description": "Cerdo guisado en una pasta intensa de chiles de Cachemira, ajo y vinagre hasta quedar rojo intenso y tierno."
+  },
+  "chicken-xacuti": {
+   "title": "Xacuti de pollo",
+   "description": "Pollo en una salsa compleja con sabor a fruto seco de coco tostado, semillas de amapola y una docena de especias enteras."
+  },
+  "goan-fish-curry": {
+   "title": "Curry de pescado de Goa",
+   "description": "Curry cotidiano de pescado rojo al coco, acidulado con tamarindo y kokum: el corazón del 'xit-kodi' (arroz con curry)."
+  },
+  "chicken-cafreal": {
+   "title": "Pollo cafreal",
+   "description": "Pollo marinado en una pasta verde intensa de cilantro, chile y especias, dorado en sartén hasta tostarse por los bordes."
+  },
+  "prawn-balchao": {
+   "title": "Balchão de camarones",
+   "description": "Encurtido-curry de camarones picante, ácido y dulce, reducido en un masala de vinagre y chile rojo."
+  },
+  "rava-fried-fish": {
+   "title": "Pescado frito en sémola (rava fry)",
+   "description": "Rodajas de sierra con un adobo picante al estilo recheado, rebozadas en sémola y fritas en poco aceite hasta quedar crujientes."
+  },
+  "bebinca": {
+   "title": "Bebinca",
+   "description": "La reina de los dulces de Goa: muchas capas finas de masa de leche de coco y yema de huevo, cada una gratinada en ghee."
+  },
+  "sol-kadhi": {
+   "title": "Sol kadhi",
+   "description": "Bebida refrescante de color rosado de leche de coco y kokum con un toque de ajo y chile verde."
+  },
+  "khatkhate": {
+   "title": "Khatkhate (guiso festivo de verduras)",
+   "description": "Guiso festivo hindú de Goa con muchas verduras y lentejas en un masala de coco y tirphal."
+  },
+  "alsande-tonak": {
+   "title": "Alsande tonak (frijoles de ojo negro al coco)",
+   "description": "Frijoles de ojo negro en una salsa de coco tostado y especias, un querido curry vegetariano hindú de Goa."
+  },
+  "moussaka": {
+   "title": "Musaka",
+   "description": "Capas de berenjena dorada y ragú de cordero con canela bajo una gruesa costra gratinada de bechamel."
+  },
+  "spanakopita": {
+   "title": "Spanakopita (pastel griego de espinaca)",
+   "description": "Pastel de masa filo crujiente y hojaldrado relleno de espinaca, cebolleta, eneldo y queso feta."
+  },
+  "horiatiki": {
+   "title": "Horiatiki (ensalada griega)",
+   "description": "Tomates en trozos grandes, pepino, cebolla, pimiento y aceitunas bajo un bloque de feta, aliñados con aceite de oliva y orégano."
+  },
+  "tzatziki": {
+   "title": "Tzatziki",
+   "description": "Salsa espesa y fresca de yogur con ajo, pepino rallado, aceite de oliva y eneldo."
+  },
+  "souvlaki": {
+   "title": "Souvlaki de cerdo",
+   "description": "Brochetas de cerdo marinadas en limón y orégano, asadas hasta dorarse y envueltas en pan pita tibio con tomate y cebolla."
+  },
+  "gemista": {
+   "title": "Gemista (verduras rellenas)",
+   "description": "Tomates y pimientos de verano rellenos de arroz con hierbas, horneados en aceite de oliva con papas hasta quedar muy tiernos."
+  },
+  "fasolada": {
+   "title": "Fasolada (sopa griega de frijoles)",
+   "description": "La reconfortante sopa griega de frijoles blancos en caldo de tomate y aceite de oliva con apio y zanahoria."
+  },
+  "avgolemono-soup": {
+   "title": "Sopa avgolemono (pollo con huevo y limón)",
+   "description": "Sopa griega aterciopelada de pollo y arroz espesada con una mezcla espumosa de huevo y limón."
+  },
+  "briam": {
+   "title": "Briam (verduras griegas al horno)",
+   "description": "Verduras de verano asadas al estilo griego (papas, calabacín, berenjena y pimientos) horneadas en tomate y aceite de oliva."
+  },
+  "fava-santorinis": {
+   "title": "Fava (puré de arvejas amarillas)",
+   "description": "Puré griego sedoso de arvejas amarillas partidas con aceite de oliva y limón, con cebolla morada y alcaparras."
+  },
+  "dolmades": {
+   "title": "Dolmades (hojas de parra rellenas)",
+   "description": "Hojas de parra enrolladas alrededor de arroz al limón con eneldo, menta y cebolleta, cocidas en aceite de oliva."
+  },
+  "arni-me-patates-sto-fourno": {
+   "title": "Cordero asado de Pascua con papas al limón",
+   "description": "Pierna de cordero mechada con ajo y romero, asada lentamente con orégano y papas al limón que absorben los jugos."
+  },
+  "baklava-greek": {
+   "title": "Baklava griego",
+   "description": "Capas crujientes de filo con mantequilla y nueces y almendras especiadas, empapadas en almíbar de miel y limón."
+  },
+  "melomakarona": {
+   "title": "Melomakarona (galletas navideñas de miel)",
+   "description": "Galletas navideñas griegas tiernas, aromatizadas con naranja y especias, bañadas en almíbar de miel y cubiertas de nueces."
+  },
+  "khaman-dhokla": {
+   "title": "Khaman dhokla",
+   "description": "Cuadrados esponjosos de harina de garbanzo al vapor, agridulces, empapados en un sofrito chisporroteante de semillas de mostaza."
+  },
+  "khandvi": {
+   "title": "Khandvi",
+   "description": "Cintas sedosas de harina de garbanzo y yogur, enrolladas y abrillantadas con semillas de mostaza, sésamo y coco."
+  },
+  "methi-thepla": {
+   "title": "Methi thepla",
+   "description": "Panes planos suaves y especiados de trigo integral con fenogreco fresco, ideales para llevar de viaje."
+  },
+  "undhiyu": {
+   "title": "Undhiyu",
+   "description": "La mezcla invernal de Surat cocida lentamente: vainas, ñame, berenjenas pequeñas y bolitas de fenogreco en un masala verde de coco."
+  },
+  "handvo": {
+   "title": "Handvo (pastel salado de arroz y lentejas)",
+   "description": "Pastel salado de arroz y lentejas con calabaza lauki, con costra de sésamo por fuera y tierno por dentro."
+  },
+  "gujarati-dal": {
+   "title": "Dal guyaratí",
+   "description": "Toor dal ligero y agridulce con kokum, jaggery y cacahuetes, aromático con clavo y hojas de curry."
+  },
+  "gujarati-kadhi": {
+   "title": "Kadhi guyaratí",
+   "description": "Sopa ligera y dulzona de yogur y harina de garbanzo con un sofrito de clavo, canela y hojas de curry."
+  },
+  "fafda": {
+   "title": "Fafda",
+   "description": "Tiras crujientes de harina de garbanzo con ajwain, estiradas a mano y fritas: el desayuno clásico de Dussehra."
+  },
+  "sev-tameta-nu-shaak": {
+   "title": "Sev tameta nu shaak (curry de tomate con sev)",
+   "description": "Curry rápido de tomate al estilo Kathiyawadi, dulce, picante y ácido, cubierto con sev crujiente justo antes de servir."
+  },
+  "ringan-no-olo": {
+   "title": "Ringan no olo (puré de berenjena)",
+   "description": "Berenjena asada al fuego con sabor ahumado, machacada con ajo tierno, cebolleta y chile, al estilo Kathiyawadi."
+  },
+  "dal-dhokli": {
+   "title": "Dal dhokli",
+   "description": "Rombos de masa de trigo especiada cocidos en toor dal agridulce: una comida completa en un cuenco."
+  },
+  "dudhi-muthia": {
+   "title": "Dudhi muthia",
+   "description": "Bollitos al vapor de calabaza lauki y trigo, en rodajas y dorados en un sofrito de mostaza y sésamo."
+  },
+  "patra": {
+   "title": "Patra (rollitos de hoja de taro)",
+   "description": "Hojas de taro en capas con pasta agridulce y especiada de harina de garbanzo, enrolladas, cocidas al vapor y sofritas."
+  },
+  "shrikhand": {
+   "title": "Shrikhand",
+   "description": "Yogur colado espeso batido con azúcar, azafrán y cardamomo hasta lograr un postre fresco y aterciopelado."
+  },
+  "mohanthal": {
+   "title": "Mohanthal",
+   "description": "Cuadrados granulosos, como un fudge, de harina de garbanzo tostada en ghee con mawa, azafrán y cardamomo."
+  },
+  "sukhdi": {
+   "title": "Sukhdi",
+   "description": "Cuadrados guyaratíes de solo tres ingredientes: harina de trigo tostada en ghee y jaggery derretido."
+  },
+  "aamras": {
+   "title": "Aamras (pulpa de mango)",
+   "description": "Pulpa de mango maduro fría con un toque de jengibre seco y cardamomo, que se come con puris calientes."
+  },
+  "masala-chaas": {
+   "title": "Masala chaas (suero de leche especiado)",
+   "description": "Suero de leche ligero, refrescante y especiado con comino tostado, sal negra y cilantro fresco."
+  },
+  "farali-batata-nu-shaak": {
+   "title": "Farali batata nu shaak (papas de ayuno)",
+   "description": "Papas para días de ayuno salteadas con comino, chile verde, cacahuetes triturados y limón."
+  },
+  "bajra-no-rotlo": {
+   "title": "Bajra no rotlo (pan de mijo)",
+   "description": "Pan plano rústico y grueso de mijo perla, formado a mano y servido con ghee y jaggery."
+  },
+  "gulyas": {
+   "title": "Gulyás (sopa húngara de goulash)",
+   "description": "Sopa de res y pimentón de color rojo ladrillo con papas, pimientos y pequeños ñoquis pellizcados."
+  },
+  "csirkepaprikas-nokedli": {
+   "title": "Pollo al pimentón con nokedli",
+   "description": "Pollo cocido en una salsa aterciopelada de pimentón y crema agria, servido con pequeños ñoquis tiernos."
+  },
+  "langos": {
+   "title": "Lángos",
+   "description": "Pan plano inflado y frito, frotado con ajo y cubierto con crema agria y queso rallado."
+  },
+  "lecso": {
+   "title": "Lecsó",
+   "description": "Guiso veraniego de pimientos dulces y tomates fundidos con cebolla y pimentón."
+  },
+  "rakott-krumpli": {
+   "title": "Rakott krumpli (papas en capas)",
+   "description": "Capas horneadas de papa, huevo duro y salchicha ahumada ligadas con crema agria."
+  },
+  "tokfozelek": {
+   "title": "Tökfőzelék (guiso de calabacín con eneldo)",
+   "description": "Calabacín rallado guisado suavemente con eneldo y crema agria en un plato ácido y cremoso."
+  },
+  "palacsinta": {
+   "title": "Palacsinta (crepes húngaras)",
+   "description": "Crepes húngaras finas enrolladas con mermelada de albaricoque o nueces molidas endulzadas."
+  },
+  "biryani-hyderabadi": {
+   "title": "Kacchi gosht biryani de Hyderabad",
+   "description": "Cabra marinada en crudo y basmati veteado de azafrán, sellados juntos y cocidos lentamente al dum hasta perfumar cada grano."
+  },
+  "haleem": {
+   "title": "Haleem de Hyderabad",
+   "description": "Carne de cabra, trigo y lentejas cocidos lentamente y batidos en unas gachas sedosas con pimienta, coronadas con ghee y cebolla crujiente."
+  },
+  "mirchi-ka-salan": {
+   "title": "Mirchi ka salan (chiles en salsa)",
+   "description": "Chiles verdes carnosos cocidos en una salsa ácida de cacahuete, sésamo y coco: el compañero clásico del biryani."
+  },
+  "double-ka-meetha": {
+   "title": "Double ka meetha (pudín de pan)",
+   "description": "Pan frito en ghee empapado en almíbar de cardamomo y azafrán, cubierto con leche espesada y frutos secos tostados."
+  },
+  "qubani-ka-meetha": {
+   "title": "Qubani ka meetha (compota de albaricoque)",
+   "description": "Orejones de albaricoque cocidos en una compota brillante y ambarina, servidos con crema y almendras."
+  },
+  "bagara-baingan": {
+   "title": "Bagara baingan (berenjenas en salsa)",
+   "description": "Berenjenas pequeñas enteras guisadas en una salsa de cebolla tostada, cacahuete y sésamo acidulada con tamarindo."
+  },
+  "khatti-dal": {
+   "title": "Khatti dal (dal ácido)",
+   "description": "Toor dal caldoso y ácido de tamarindo, terminado con un tadka chisporroteante de ajo y chile rojo."
+  },
+  "bagara-rice": {
+   "title": "Arroz bagara",
+   "description": "Basmati aromático cocido con especias enteras, menta y cebolla: el pilaf cotidiano de Hyderabad."
+  },
+  "dalcha": {
+   "title": "Dalcha de cabra",
+   "description": "Carne de cabra tierna y chana dal cocidos con calabaza lauki en una salsa ácida de tamarindo."
+  },
+  "marag": {
+   "title": "Marag de Hyderabad",
+   "description": "Caldo de cabra suave y cremoso enriquecido con anacardos y yogur y perfumado con especias enteras."
+  },
+  "sheer-khurma-hyderabadi": {
+   "title": "Sheer khurma (estilo Hyderabad)",
+   "description": "Fideos tostados en leche cremosa con cardamomo, salpicados de dátiles, charoli y frutos secos."
+  },
+  "irani-chai-hyderabadi": {
+   "title": "Chai iraní de Hyderabad",
+   "description": "Té fuerte infusionado al dum, vertido sobre leche rica y reducida endulzada con leche condensada."
+  },
+  "tamatar-ka-kut": {
+   "title": "Tamatar ka kut (curry de tomate)",
+   "description": "Curry de tomate aterciopelado y ácido espesado con harina de garbanzo tostada y terminado con un sofrito de ajo y hojas de curry."
+  },
+  "pathar-ka-gosht": {
+   "title": "Pathar ka gosht (cabra a la piedra)",
+   "description": "Lonchas finas de carne de cabra ablandada, selladas sobre una piedra ardiente (o hierro fundido) hasta quedar ahumadas y tostadas en los bordes."
+  },
+  "pani-puri": {
+   "title": "Pani puri (golgappe)",
+   "description": "Puris huecos y crujientes rellenos de papa especiada y garbanzos, inundados con agua de menta ácida y helada."
+  },
+  "bhel-puri": {
+   "title": "Bhel puri",
+   "description": "Arroz inflado mezclado con papa, cebolla, tomate, chutneys y sev: un aperitivo crujiente, agridulce y picante."
+  },
+  "sev-puri": {
+   "title": "Sev puri",
+   "description": "Puris planos y crujientes cubiertos de papa, cebolla, tres chutneys y una nevada de sev fino."
+  },
+  "papdi-chaat": {
+   "title": "Papdi chaat",
+   "description": "Papdi crujiente en capas con papa, garbanzos, yogur dulce, chutneys ácidos, granada y sev."
+  },
+  "aloo-tikki-chaat": {
+   "title": "Aloo tikki chaat",
+   "description": "Croquetas de papa doradas y crujientes cubiertas de garbanzos especiados, yogur, chutneys y cebolla crujiente."
+  },
+  "samosa": {
+   "title": "Samosa punyabí",
+   "description": "Conos de masa hojaldrada con ajwain rellenos de papa especiada y arvejas, fritos lentamente hasta quedar dorados y con burbujas."
+  },
+  "vada-pav": {
+   "title": "Vada pav",
+   "description": "Un vada de papa especiado y rebozado, metido en un pav suave con un chutney de ajo picante y chutney verde."
+  },
+  "pav-bhaji": {
+   "title": "Pav bhaji",
+   "description": "Curry de verduras machacadas con mantequilla, cocinado en la plancha con pav bhaji masala y servido con panecillos tostados con mantequilla."
+  },
+  "ragda-pattice": {
+   "title": "Ragda pattice",
+   "description": "Croquetas de papa crujientes bañadas en curry especiado de arvejas blancas, chutneys, cebolla y sev."
+  },
+  "dabeli": {
+   "title": "Dabeli de Kutch",
+   "description": "Pav con mantequilla relleno de papa dabeli dulce y picante, cacahuetes masala, granada y sev."
+  },
+  "kanji-vada": {
+   "title": "Kanji vada",
+   "description": "Bolitas tiernas de lentejas remojadas en un agua ácida fermentada con mostaza, que es a la vez bebida y aperitivo."
+  },
+  "raj-kachori": {
+   "title": "Raj kachori",
+   "description": "Un puri gigante y crujiente abierto y relleno de papa, brotes, yogur, chutneys, granada y sev."
+  },
+  "dahi-bhalla": {
+   "title": "Dahi bhalla",
+   "description": "Bolitas tiernas y aireadas de urad dal remojadas y bañadas en yogur dulce con chutneys y comino tostado."
+  },
+  "kathi-roll": {
+   "title": "Kathi roll de pollo",
+   "description": "Pollo tikka ahumado envuelto en un paratha hojaldrado cubierto de huevo, con cebolla, chutney y lima."
+  },
+  "anda-bhurji": {
+   "title": "Anda bhurji pav (huevos revueltos especiados)",
+   "description": "Huevos revueltos especiados al estilo callejero con cebolla, tomate y chile, cocinados en mantequilla y servidos con pav tostado."
+  },
+  "bread-pakora": {
+   "title": "Bread pakora (sándwich rebozado)",
+   "description": "Rebanadas de pan rellenas de papa especiada, pasadas por masa de harina de garbanzo y fritas hasta quedar crujientes."
+  },
+  "ram-ladoo": {
+   "title": "Ram ladoo",
+   "description": "Buñuelos crujientes y aireados de moong dal y chana dal, cubiertos con rábano rallado, chutney verde y limón."
+  },
+  "matar-kulcha": {
+   "title": "Matar kulcha",
+   "description": "Arvejas blancas ácidas y especiadas con cebolla, chile y limón, servidas con kulchas tiernos hechos a la plancha."
+  },
+  "bombay-sandwich": {
+   "title": "Sándwich masala de Bombay",
+   "description": "Pan con mantequilla en capas con chutney verde, papa, pepino, tomate, cebolla y remolacha, espolvoreado con masala."
+  },
+  "masala-chai": {
+   "title": "Masala chai",
+   "description": "Té negro fuerte hervido con leche, jengibre, cardamomo y especias cálidas, dulce y reconfortante."
+  },
+  "jalebi": {
+   "title": "Jalebi",
+   "description": "Espirales crujientes de masa fermentada fritas en ghee y empapadas en almíbar, mejor comidas calientes."
+  },
+  "falooda": {
+   "title": "Falooda de rosas",
+   "description": "Bebida alta en capas de jarabe de rosas, semillas de albahaca, fideos tiernos, leche fría y una bola de kulfi."
+  },
+  "shakarkandi-chaat": {
+   "title": "Shakarkandi chaat (chaat de batata)",
+   "description": "Dados de batata asada mezclados con limón, sal de roca, comino tostado y pimienta: un chaat cálido de invierno."
+  },
+  "bhutta": {
+   "title": "Bhutta masala (elote asado)",
+   "description": "Mazorcas de maíz tostadas sobre brasas y frotadas con limón mojado en chile y sal."
+  },
+  "shikanji": {
+   "title": "Shikanji (limonada especiada)",
+   "description": "La limonada especiada del norte de la India con comino tostado, sal negra y menta, servida muy fría."
+  },
+  "veg-hakka-noodles": {
+   "title": "Fideos hakka con verduras",
+   "description": "Fideos de trigo salteados en wok con aroma ahumado, con repollo crujiente, zanahoria, pimiento y cebolleta en soja y vinagre."
+  },
+  "chilli-chicken": {
+   "title": "Pollo al chile (seco)",
+   "description": "Pollo frito crujiente salteado con chiles verdes, cebolla y pimiento en una brillante salsa de soja y chile con ajo."
+  },
+  "gobi-manchurian": {
+   "title": "Gobi manchurian (coliflor manchuriana)",
+   "description": "Ramilletes de coliflor rebozados y fritos, crujientes, envueltos en un glaseado pegajoso de soja, chile, tomate y ajo."
+  },
+  "veg-manchow-soup": {
+   "title": "Sopa manchow de verduras",
+   "description": "Sopa de verduras oscura, con pimienta y ajo, cubierta con fideos fritos crujientes."
+  },
+  "schezwan-fried-rice": {
+   "title": "Arroz frito Schezwan",
+   "description": "Arroz frito rojo y picante salteado con verduras y una salsa Schezwan casera de ajo y chile."
+  },
+  "chilli-paneer": {
+   "title": "Paneer al chile",
+   "description": "Dados de paneer con rebozado crujiente salteados con pimiento, cebolla y chiles verdes en un glaseado ácido de soja y chile."
+  },
+  "veg-sweet-corn-soup": {
+   "title": "Sopa de maíz dulce con verduras",
+   "description": "Sopa suave y sedosa de maíz dulce en crema y en grano con verduras finamente picadas y pimienta blanca."
+  },
+  "american-chop-suey": {
+   "title": "Chop suey americano",
+   "description": "Un nido de fideos fritos crujientes bajo una salsa de verduras dulce, ácida y roja de kétchup."
+  },
+  "honey-chilli-potato": {
+   "title": "Papas con miel y chile",
+   "description": "Bastones de papa fritos dos veces, envueltos en un glaseado pegajoso de miel, chile y ajo con sésamo tostado."
+  },
+  "chicken-lollipop": {
+   "title": "Chicken lollipop (alitas en forma de piruleta)",
+   "description": "Alitas de pollo con el hueso limpio, en un rebozado rojo picante, fritas hasta quedar crujientes y servidas con salsa Schezwan."
+  },
+  "nasi-goreng": {
+   "title": "Nasi goreng",
+   "description": "Arroz frito ahumado, dulce y salado, con pasta de camarón y kecap manis, coronado con un huevo frito crujiente."
+  },
+  "beef-rendang": {
+   "title": "Rendang de res",
+   "description": "Carne de res cocida lentamente en leche de coco especiada hasta que el líquido desaparece y la carne queda oscura, tierna y caramelizada."
+  },
+  "sate-ayam": {
+   "title": "Sate ayam con salsa de cacahuete",
+   "description": "Brochetas de pollo glaseadas con soja dulce, tostadas sobre brasas y bañadas en una rica salsa de cacahuete."
+  },
+  "gado-gado": {
+   "title": "Gado-gado",
+   "description": "Verduras escaldadas, tofu, tempeh, papa y huevo bajo un generoso aliño especiado de cacahuete."
+  },
+  "soto-ayam": {
+   "title": "Soto ayam (sopa de pollo indonesia)",
+   "description": "Caldo de pollo dorado con cúrcuma y hierba limón, con fideos de cristal, huevo y chalotas crujientes."
+  },
+  "mie-goreng": {
+   "title": "Mie goreng",
+   "description": "Fideos de huevo salteados en wok con soja dulce, pollo, repollo y verduras de hoja."
+  },
+  "tempe-orek": {
+   "title": "Tempe orek",
+   "description": "Tiras crujientes de tempeh caramelizadas en soja dulce con chile, galanga y chalotas."
+  },
+  "sayur-lodeh": {
+   "title": "Sayur lodeh",
+   "description": "Verduras variadas, tofu y tempeh cocidos en un caldo de coco suavemente especiado."
+  },
+  "opor-ayam": {
+   "title": "Opor ayam (pollo al coco)",
+   "description": "Pollo guisado suavemente en una salsa de coco clara y aromática con hierba limón y cilantro."
+  },
+  "klepon": {
+   "title": "Klepon",
+   "description": "Bolitas verdes de arroz glutinoso con pandan que estallan con azúcar de palma fundida, rebozadas en coco fresco."
+  },
+  "sambal-terasi": {
+   "title": "Sambal terasi",
+   "description": "Salsa de chile picante e intensa con pasta de camarón tostada, tomate y lima."
+  },
+  "perkedel-jagung": {
+   "title": "Perkedel jagung (buñuelos de maíz)",
+   "description": "Buñuelos crujientes y calados repletos de granos de maíz dulce, cebolleta y apio."
+  },
+  "masgouf": {
+   "title": "Masgouf (pescado asado iraquí)",
+   "description": "Pescado entero abierto en mariposa, frotado con cúrcuma y asado hasta quedar ahumado, cubierto con tomate y cebolla."
+  },
+  "dolma-iraqi": {
+   "title": "Dolma iraquí",
+   "description": "Una olla de hojas de parra, cebollas, berenjenas y pimientos rellenos de arroz ácido especiado con carne."
+  },
+  "tepsi-baytinjan": {
+   "title": "Tepsi baytinjan",
+   "description": "Bandeja al horno de berenjena frita, albóndigas, papas y tomates en una salsa ácida."
+  },
+  "kleicha": {
+   "title": "Kleicha (galletas de dátil)",
+   "description": "Galletas aromatizadas con cardamomo enrolladas con un relleno pegajoso de dátiles."
+  },
+  "quzi": {
+   "title": "Quzi",
+   "description": "Jarretes de cordero especiados guisados lentamente sobre arroz aromático con almendras y pasas."
+  },
+  "kubbat-halab": {
+   "title": "Kubbat halab",
+   "description": "Croquetas doradas y fritas con cubierta de arroz, rellenas de carne especiada, almendras y pasas."
+  },
+  "irish-stew": {
+   "title": "Estofado irlandés",
+   "description": "Cordero, papas y cebolla cocidos lentamente en un guiso reconfortante y sabroso de una sola olla."
+  },
+  "colcannon": {
+   "title": "Colcannon",
+   "description": "Puré de papa con mantequilla mezclado con kale o repollo tierno y cebolleta."
+  },
+  "boxty": {
+   "title": "Boxty (tortitas de papa)",
+   "description": "Tortitas a la plancha de papa cruda rallada y puré, crujientes por fuera y tiernas por dentro."
+  },
+  "irish-soda-bread": {
+   "title": "Pan integral irlandés de soda",
+   "description": "Pan rústico integral con sabor a fruto seco, leudado con suero de leche y bicarbonato, sin levadura ni amasado."
+  },
+  "dublin-coddle": {
+   "title": "Coddle de Dublín",
+   "description": "Salchichas, tocino, papas y cebolla guisados lentamente juntos en un caldo con pimienta."
+  },
+  "barmbrack": {
+   "title": "Barmbrack (pan de frutas al té)",
+   "description": "Pan de frutas denso para cortar en rebanadas, hecho con pasas remojadas en té y especias cálidas."
+  },
+  "spaghetti-carbonara": {
+   "title": "Espaguetis a la carbonara",
+   "description": "Sedosa pasta romana con guanciale crujiente, yemas de huevo, pecorino intenso y abundante pimienta negra, sin crema."
+  },
+  "cacio-e-pepe": {
+   "title": "Cacio e pepe (pasta con queso y pimienta)",
+   "description": "Pasta romana de tres ingredientes en la que el pecorino y la pimienta tostada se funden en una salsa cremosa."
+  },
+  "bucatini-all-amatriciana": {
+   "title": "Bucatini a la amatriciana",
+   "description": "Bucatini huecos en una salsa de tomate con guanciale crujiente, un toque de chile y pecorino rallado."
+  },
+  "penne-all-arrabbiata": {
+   "title": "Penne a la arrabbiata",
+   "description": "Salsa de tomate picante con ajo y chile pegada a los penne, terminada con perejil fresco."
+  },
+  "pasta-alla-norma": {
+   "title": "Pasta a la Norma",
+   "description": "Pasta siciliana con berenjena frita sedosa, salsa de tomate con albahaca y una nevada de ricota salada."
+  },
+  "trofie-al-pesto-genovese": {
+   "title": "Trofie al pesto genovés",
+   "description": "Pasta ligur en espiral cocida con papa y judías verdes y mezclada con pesto fresco de albahaca."
+  },
+  "tagliatelle-al-ragu-bolognese": {
+   "title": "Tallarines al ragú boloñés",
+   "description": "Salsa boloñesa de carne cocida a fuego lento con vino y leche, mezclada con cintas de tagliatelle al huevo."
+  },
+  "spaghetti-alle-vongole": {
+   "title": "Espaguetis con almejas (alle vongole)",
+   "description": "Espaguetis napolitanos con almejas dulces, ajo, vino blanco y perejil en una salsa ligera con sabor a mar."
+  },
+  "pasta-e-fagioli": {
+   "title": "Pasta e fagioli (sopa de pasta y frijoles)",
+   "description": "Sopa espesa y rústica de frijoles y pasta aromatizada con romero y terminada con buen aceite de oliva."
+  },
+  "risotto-alla-milanese": {
+   "title": "Risotto a la milanesa",
+   "description": "Risotto dorado de azafrán, cremoso y con mantequilla: el orgullo de Milán."
+  },
+  "risotto-ai-funghi": {
+   "title": "Risotto de boletus (ai funghi porcini)",
+   "description": "Risotto terroso de boletus y champiñones frescos, rico en mantequilla y parmesano."
+  },
+  "pizza-margherita": {
+   "title": "Pizza margarita",
+   "description": "Pizza al estilo napolitano con borde inflado y tostado, tomate vivo, mozzarella fundida y albahaca fresca."
+  },
+  "focaccia-genovese": {
+   "title": "Focaccia genovesa",
+   "description": "Pan plano ligur dorado y con hoyuelos, de base crujiente y charcos de salmuera de aceite de oliva."
+  },
+  "minestrone": {
+   "title": "Minestrone",
+   "description": "Contundente sopa italiana de verduras con frijoles, hojas verdes y un poco de pasta, que cambia con las estaciones."
+  },
+  "ribollita": {
+   "title": "Ribollita",
+   "description": "Espesa sopa toscana de pan con frijoles cannellini, col negra y verduras, recocida hasta poder comerse con cuchara."
+  },
+  "panzanella": {
+   "title": "Panzanella",
+   "description": "Ensalada toscana de verano con pan del día anterior empapado en jugo de tomate maduro, pepino, cebolla morada y albahaca."
+  },
+  "insalata-caprese": {
+   "title": "Ensalada caprese",
+   "description": "Tomates maduros, mozzarella lechosa y albahaca aliñados simplemente con aceite de oliva y sal."
+  },
+  "bruschetta-al-pomodoro": {
+   "title": "Bruschetta de tomate",
+   "description": "Pan tostado a la parrilla frotado con ajo y cubierto de tomates jugosos, albahaca y aceite de oliva."
+  },
+  "arancini": {
+   "title": "Arancini (bolas de arroz sicilianas)",
+   "description": "Bolas crujientes de arroz al azafrán sicilianas con un corazón fundido de mozzarella y arvejas."
+  },
+  "parmigiana-di-melanzane": {
+   "title": "Berenjenas a la parmesana",
+   "description": "Capas de berenjena frita, salsa de tomate con albahaca, mozzarella y parmesano horneadas hasta burbujear."
+  },
+  "gnocchi-burro-e-salvia": {
+   "title": "Ñoquis con mantequilla y salvia",
+   "description": "Ñoquis de papa esponjosos envueltos en mantequilla avellana con salvia crujiente y parmesano."
+  },
+  "saltimbocca-alla-romana": {
+   "title": "Saltimbocca a la romana",
+   "description": "Escalopes finos de ternera cubiertos con jamón curado y salvia, dorados en mantequilla con una rápida salsa de vino blanco."
+  },
+  "pollo-alla-cacciatora": {
+   "title": "Pollo a la cazadora (alla cacciatora)",
+   "description": "Pollo al estilo del cazador guisado con vino tinto, tomate, romero y aceitunas negras."
+  },
+  "caponata": {
+   "title": "Caponata siciliana",
+   "description": "Guiso agridulce siciliano de berenjena con apio, aceitunas, alcaparras y un chorrito de vinagre."
+  },
+  "frittata-di-zucchine": {
+   "title": "Frittata de calabacín",
+   "description": "Tortilla italiana gruesa y dorada repleta de calabacín salteado dulce, parmesano y hierbas frescas."
+  },
+  "torta-pasqualina": {
+   "title": "Torta pascualina",
+   "description": "Tarta ligur de Pascua con muchas capas finas de masa alrededor de verduras, ricota y huevos enteros horneados."
+  },
+  "tiramisu": {
+   "title": "Tiramisú",
+   "description": "Capas de bizcochos de soletilla empapados en café y una crema aireada de mascarpone bajo una capa de cacao."
+  },
+  "panna-cotta": {
+   "title": "Panna cotta con salsa de frutos rojos",
+   "description": "Crema sedosa de vainilla cuajada lo justo para temblar, servida con una viva salsa de fresa."
+  },
+  "cantucci": {
+   "title": "Cantucci (biscotti de Prato)",
+   "description": "Galletas toscanas de almendra, crujientes y horneadas dos veces, perfectas para mojar."
+  },
+  "struffoli": {
+   "title": "Struffoli",
+   "description": "Montaña navideña napolitana de bolitas de masa fritas glaseadas con miel y cítricos."
+  },
+  "granita-al-limone": {
+   "title": "Granizado de limón siciliano (granita)",
+   "description": "Granita siciliana de limón helada y refrescante, de cristales suaves para comer con cuchara."
+  },
+  "jerk-chicken": {
+   "title": "Pollo jerk",
+   "description": "Pollo marinado en una pasta picante de chile Scotch bonnet, pimienta de Jamaica y tomillo, asado hasta quedar ahumado y tostado."
+  },
+  "ackee-and-saltfish": {
+   "title": "Ackee con bacalao salado",
+   "description": "Ackee amarillo y mantecoso salteado con bacalao salado desmenuzado, pimientos, cebolla y chile Scotch bonnet."
+  },
+  "curry-goat": {
+   "title": "Curry de cabra jamaicano",
+   "description": "Cabra con hueso cocida a fuego lento en un curry aromático con pimienta de Jamaica y papas."
+  },
+  "rice-and-peas": {
+   "title": "Arroz con frijoles jamaicano (rice and peas)",
+   "description": "Arroz suelto cocido en leche de coco con frijoles rojos, tomillo y pimienta de Jamaica."
+  },
+  "jamaican-beef-patties": {
+   "title": "Empanadas jamaicanas de res (patties)",
+   "description": "Masa hojaldrada dorada con cúrcuma que envuelve un relleno picante de carne de res picada con tomillo."
+  },
+  "escovitch-fish": {
+   "title": "Pescado escovitch",
+   "description": "Pescado entero frito y crujiente cubierto con un encurtido ácido de vinagre, cebolla, zanahoria y chile Scotch bonnet."
+  },
+  "jamaican-sorrel": {
+   "title": "Agua de jamaica a la jamaicana (sorrel)",
+   "description": "Bebida de flor de jamaica de color rubí con jengibre, infusionada con clavo y pimienta de Jamaica."
+  },
+  "miso-soup-tofu-wakame": {
+   "title": "Sopa de miso con tofu y wakame",
+   "description": "Caldo suave y sabroso de miso con tofu tierno, wakame y cebolleta."
+  },
+  "chicken-teriyaki": {
+   "title": "Pollo teriyaki",
+   "description": "Contramuslos de pollo de piel crujiente glaseados en una brillante salsa dulce de soja y mirin."
+  },
+  "oyakodon": {
+   "title": "Oyakodon (pollo y huevo sobre arroz)",
+   "description": "Pollo y cebolla cocidos en dashi dulce y ligados con huevo apenas cuajado, sobre arroz."
+  },
+  "tonkatsu": {
+   "title": "Tonkatsu (chuleta de cerdo empanada)",
+   "description": "Una gruesa chuleta de cerdo con un rebozado de panko ultracrujiente, salsa katsu ácida y repollo en tiras."
+  },
+  "gyudon": {
+   "title": "Gyudon (cuenco de res)",
+   "description": "Lonchas finas de res y cebolla cocidas en dashi con soja dulce y servidas sobre arroz."
+  },
+  "chicken-karaage": {
+   "title": "Karaage de pollo",
+   "description": "Pollo jugoso marinado en jengibre y soja, frito dos veces hasta quedar crujientísimo."
+  },
+  "tamagoyaki": {
+   "title": "Tamagoyaki (tortilla enrollada)",
+   "description": "Tortilla enrollada en capas, dulce, tierna y prolija, para el desayuno o el bento."
+  },
+  "salmon-onigiri": {
+   "title": "Onigiri de salmón",
+   "description": "Triángulos de arroz formados a mano con salmón salado desmenuzado, envueltos en nori crujiente."
+  },
+  "vegetable-tempura": {
+   "title": "Tempura de verduras",
+   "description": "Rebozado calado y ultraligero alrededor de batata, berenjena, setas y judías verdes, con una salsa tibia para mojar."
+  },
+  "shoyu-ramen": {
+   "title": "Ramen shoyu",
+   "description": "Fideos elásticos en un caldo claro y profundo sazonado con soja, con cerdo tierno, huevo meloso y nori."
+  },
+  "okonomiyaki": {
+   "title": "Okonomiyaki",
+   "description": "Tortita salada de repollo cubierta con panceta de cerdo, salsa agridulce, mayonesa y copos de bonito."
+  },
+  "yakitori": {
+   "title": "Yakitori",
+   "description": "Brochetas de pollo y cebolleta asadas y pintadas con tare dulce de soja."
+  },
+  "nikujaga": {
+   "title": "Nikujaga",
+   "description": "Papas, carne de res y cebolla cocidas suavemente en dashi con soja dulce hasta quedar tiernas."
+  },
+  "japanese-chicken-curry": {
+   "title": "Curry japonés de pollo",
+   "description": "Curry espeso, suave y ligeramente dulce con pollo, papa y zanahoria sobre arroz."
+  },
+  "gyoza": {
+   "title": "Gyoza",
+   "description": "Empanadillas a la sartén con base dorada y crujiente y un jugoso relleno de cerdo y repollo."
+  },
+  "agedashi-tofu": {
+   "title": "Agedashi tofu",
+   "description": "Dados de tofu tierno con rebozado crujiente, servidos en un caldo dashi tibio y sabroso."
+  },
+  "spinach-goma-ae": {
+   "title": "Espinaca goma-ae (con sésamo)",
+   "description": "Espinaca tierna escaldada y mezclada con un aliño dulce de sésamo con sabor a fruto seco."
+  },
+  "dorayaki": {
+   "title": "Dorayaki",
+   "description": "Dos tortitas esponjosas de miel unidas con un relleno dulce de frijol rojo."
+  },
+  "mansaf": {
+   "title": "Mansaf",
+   "description": "Cordero tierno cocido en una salsa ácida de yogur jameed, servido sobre arroz y pan plano con frutos secos tostados."
+  },
+  "maqluba": {
+   "title": "Maqluba",
+   "description": "Olla en capas de arroz especiado, pollo y verduras fritas, que se voltea boca abajo en la mesa."
+  },
+  "musakhan": {
+   "title": "Musakhan",
+   "description": "Pollo asado con zumaque sobre pan plano cubierto de cebolla dulce y aceite de oliva."
+  },
+  "galayet-bandora": {
+   "title": "Galayet bandora (tomates guisados)",
+   "description": "Sartén rápida de tomates guisados en aceite de oliva con ajo y chile, para comer con pan."
+  },
+  "shorbet-freekeh": {
+   "title": "Sopa de freekeh",
+   "description": "Contundente sopa ahumada de trigo verde con pollo y especias cálidas."
+  },
+  "rogan-josh": {
+   "title": "Rogan josh",
+   "description": "Cordero guisado en ghee con chiles de Cachemira, hinojo y jengibre seco en un curry aromático de un rojo intenso."
+  },
+  "kashmiri-yakhni": {
+   "title": "Yakhni de cabra de Cachemira",
+   "description": "Carne de cabra tierna en una delicada salsa de yogur perfumada con hinojo, cardamomo y menta seca."
+  },
+  "tabak-maaz": {
+   "title": "Tabak maaz (costillas de cordero fritas)",
+   "description": "Costillas de cordero cocidas en leche y especias, luego fritas en ghee hasta quedar crujientes por fuera y tiernísimas por dentro."
+  },
+  "kashmiri-dum-aloo": {
+   "title": "Dum aloo de Cachemira",
+   "description": "Papas pequeñas fritas y cocidas lentamente en una salsa de yogur de un rojo vivo, aromática con hinojo y jengibre seco."
+  },
+  "nadru-yakhni": {
+   "title": "Nadru yakhni (raíz de loto en yogur)",
+   "description": "Rodajas crujientes de raíz de loto cocidas en una salsa clara de yogur con hinojo y menta seca."
+  },
+  "haak": {
+   "title": "Haak (berza de Cachemira)",
+   "description": "Hojas enteras de berza cocidas sencillamente en aceite de mostaza con asafétida y un chile rojo seco."
+  },
+  "chok-wangun": {
+   "title": "Chok wangun (berenjena agria)",
+   "description": "Berenjena ácida y picante frita en aceite de mostaza y cocida con tamarindo, hinojo y chile de Cachemira."
+  },
+  "chaman-kaliya": {
+   "title": "Chaman kaliya (paneer en salsa de leche)",
+   "description": "Paneer frito cocido en una salsa dorada de cúrcuma y leche con hinojo y jengibre seco."
+  },
+  "modur-pulao": {
+   "title": "Modur pulao (arroz dulce al azafrán)",
+   "description": "Arroz dulce al azafrán cocido con leche, ghee, especias enteras y abundantes frutas secas y frutos secos."
+  },
+  "kahwa": {
+   "title": "Kahwa de Cachemira",
+   "description": "Té verde dorado infusionado con azafrán, cardamomo y canela, servido con almendras laminadas."
+  },
+  "noon-chai": {
+   "title": "Noon chai (té rosa de Cachemira)",
+   "description": "Té rosado, salado y cremoso, hecho hirviendo largo rato té verde con una pizca de bicarbonato y añadiendo leche."
+  },
+  "rajma-gogji": {
+   "title": "Rajma gogji (frijoles rojos con nabo)",
+   "description": "Pequeños frijoles rojos y nabos cocidos lentamente con chile de Cachemira, hinojo y jengibre seco."
+  },
+  "ugali": {
+   "title": "Ugali",
+   "description": "Gachas firmes y lisas de maíz blanco, cortadas en porciones y comidas con la mano."
+  },
+  "sukuma-wiki": {
+   "title": "Sukuma wiki (berza guisada)",
+   "description": "Berza guisada rápidamente con tomate y cebolla."
+  },
+  "nyama-choma": {
+   "title": "Nyama choma (carne asada keniana)",
+   "description": "Cabra o res asada lentamente con un aderezo sencillo, servida con ensalada kachumbari."
+  },
+  "pilau-kenyan": {
+   "title": "Pilau keniano",
+   "description": "Arroz especiado, oscuro y aromático, cocido con carne de res, comino, cardamomo y clavo."
+  },
+  "mandazi": {
+   "title": "Mandazi",
+   "description": "Rosquillas fritas ligeras y esponjosas de coco y cardamomo."
+  },
+  "githeri": {
+   "title": "Githeri (guiso de maíz y frijoles)",
+   "description": "Guiso contundente de maíz y frijoles con tomate y cebolla."
+  },
+  "appam": {
+   "title": "Palappam (appam)",
+   "description": "Tortitas de arroz y coco en forma de cuenco, con bordes calados y crujientes y centro suave y esponjoso."
+  },
+  "kerala-vegetable-stew": {
+   "title": "Guiso de verduras de Kerala (ishtu)",
+   "description": "Guiso suave y cremoso de leche de coco con papa, zanahoria y judías, perfumado con especias enteras y hojas de curry."
+  },
+  "puttu": {
+   "title": "Puttu",
+   "description": "Cilindros de harina de arroz al vapor, esponjosa y suelta, en capas con coco fresco rallado."
+  },
+  "kadala-curry": {
+   "title": "Kadala curry (curry de garbanzos negros)",
+   "description": "Garbanzos negros en una salsa oscura y tostada de coco dorado, chalotas y especias."
+  },
+  "avial": {
+   "title": "Avial",
+   "description": "Verduras variadas ligadas con una pasta espesa de coco y comino, aciduladas con yogur y terminadas con aceite de coco crudo."
+  },
+  "olan": {
+   "title": "Olan",
+   "description": "Delicada calabaza de cera y frijoles rojos de ojo cocidos en leche de coco con chiles verdes y aceite de coco."
+  },
+  "cabbage-thoran": {
+   "title": "Thoran de repollo",
+   "description": "Repollo en tiras finas salteado con una mezcla machacada de coco, chile y chalota."
+  },
+  "fish-molee": {
+   "title": "Molee de pescado",
+   "description": "Sierra escalfada suavemente en una salsa de leche de coco dorada pálida y poco especiada, con jengibre y chile verde."
+  },
+  "parippu-curry": {
+   "title": "Parippu curry (dal de moong al coco)",
+   "description": "Moong dal cremoso mezclado con coco y comino, que se sirve primero en el sadya con ghee."
+  },
+  "sambharam": {
+   "title": "Sambharam (suero de leche especiado)",
+   "description": "Suero de leche ligero y refrescante machacado con chile verde, jengibre, chalota y hojas de curry."
+  },
+  "palada-pradhaman": {
+   "title": "Palada pradhaman",
+   "description": "Láminas finas de arroz cocidas lentamente en leche hasta que el payasam toma un suave tono rosado y queda muy cremoso."
+  },
+  "inji-puli": {
+   "title": "Inji puli (chutney de jengibre y tamarindo)",
+   "description": "Condimento brillante y oscuro, agridulce y picante, de jengibre frito reducido con tamarindo y jaggery."
+  },
+  "erissery": {
+   "title": "Erissery (calabaza con frijoles)",
+   "description": "Calabaza dulce y frijoles de ojo en una pasta de coco y comino, cubiertos con coco frito hasta dorar."
+  },
+  "kerala-beef-fry": {
+   "title": "Res frita de Kerala (beef ularthiyathu)",
+   "description": "Carne de res asada lentamente con láminas de coco, pimienta y hojas de curry, frita hasta quedar oscura y crujiente en los bordes."
+  },
+  "thalassery-biryani": {
+   "title": "Biryani de pollo de Thalassery",
+   "description": "Arroz jeerakasala de grano corto en capas con un rico masala de pollo, cebolla frita, anacardos y pasas."
+  },
+  "idiyappam": {
+   "title": "Idiyappam (nidos de fideos de arroz)",
+   "description": "Delicados nidos de fideos de arroz al vapor, prensados al momento y espolvoreados con coco."
+  },
+  "unniyappam": {
+   "title": "Unniyappam",
+   "description": "Pequeños buñuelos redondos de banana y jaggery, de corteza crujiente y centro tierno, con trocitos de coco frito."
+  },
+  "pazham-pori": {
+   "title": "Pazham pori (buñuelos de plátano)",
+   "description": "Tajadas largas de plátano macho maduro pasadas por una masa ligera y dulce y fritas hasta dorar."
+  },
+  "meen-pollichathu": {
+   "title": "Meen pollichathu (pescado en hoja de plátano)",
+   "description": "Pescado entero frito, cubierto con un espeso masala de chalota y tomate y horneado en hoja de plátano."
+  },
+  "chemmeen-curry": {
+   "title": "Chemmeen curry (curry de camarones de Kerala)",
+   "description": "Camarones cocidos en una salsa roja y ácida de leche de coco acidulada con kudampuli."
+  },
+  "mambazha-pulissery": {
+   "title": "Mambazha pulissery (mango maduro en yogur)",
+   "description": "Mangos maduros y dulces cocidos e incorporados a un curry de coco y yogur amarillo de cúrcuma."
+  },
+  "mutta-roast": {
+   "title": "Mutta roast (huevos en masala de Kerala)",
+   "description": "Huevos duros acomodados en un espeso masala de cebolla y tomate cocido lentamente con hinojo y pimienta."
+  },
+  "baechu-kimchi": {
+   "title": "Baechu kimchi (kimchi de col china)",
+   "description": "Col china salada frotada con una pasta picante de ajo, jengibre y chile, y dejada fermentar."
+  },
+  "kimchi-jjigae": {
+   "title": "Kimchi jjigae (guiso de kimchi)",
+   "description": "Guiso burbujeante, ácido y picante de kimchi bien fermentado, cerdo y tofu."
+  },
+  "bibimbap": {
+   "title": "Bibimbap",
+   "description": "Arroz caliente cubierto de verduras sazonadas, carne de res sabrosa, huevo frito y salsa gochujang, que se mezcla en la mesa."
+  },
+  "bulgogi": {
+   "title": "Bulgogi",
+   "description": "Lonchas finas de res marinadas en soja dulce, pera y ajo, doradas hasta caramelizar."
+  },
+  "japchae": {
+   "title": "Japchae",
+   "description": "Fideos brillantes de batata salteados con res, setas y verduras de colores."
+  },
+  "tteokbokki": {
+   "title": "Tteokbokki",
+   "description": "Pastelitos de arroz chiclosos y pastel de pescado cocidos en una salsa gochujang pegajosa, dulce y picante."
+  },
+  "sundubu-jjigae": {
+   "title": "Sundubu jjigae (guiso de tofu sedoso)",
+   "description": "Guiso de tofu sedoso en un caldo picante de mariscos con un huevo cascado al final."
+  },
+  "doenjang-jjigae": {
+   "title": "Doenjang jjigae (guiso de pasta de soja)",
+   "description": "Guiso contundente y terroso de pasta de soja con tofu, calabacín, papa y setas."
+  },
+  "pajeon": {
+   "title": "Pajeon (tortita de cebolleta)",
+   "description": "Tortita salada de bordes crujientes repleta de cebolletas enteras, servida con salsa de soja y vinagre."
+  },
+  "kimchi-bokkeumbap": {
+   "title": "Arroz frito con kimchi",
+   "description": "Arroz frito ácido y picante con kimchi bien agrio, coronado con un huevo frito de yema líquida."
+  },
+  "yangnyeom-chicken": {
+   "title": "Pollo yangnyeom",
+   "description": "Pollo crujiente frito dos veces, cubierto con un glaseado de gochujang pegajoso, dulce y picante."
+  },
+  "gyeran-mari": {
+   "title": "Gyeran mari (tortilla enrollada)",
+   "description": "Tortilla enrollada suave y salada salpicada de zanahoria y cebolleta."
+  },
+  "gimbap": {
+   "title": "Gimbap",
+   "description": "Arroz con aroma de sésamo y rellenos de colores enrollados en alga y cortados en rodajas."
+  },
+  "miyeok-guk": {
+   "title": "Miyeok-guk (sopa de algas)",
+   "description": "Sopa ligera y sabrosa de alga sedosa y res, con aceite de sésamo y ajo."
+  },
+  "tteokguk": {
+   "title": "Tteokguk (sopa de pastelitos de arroz)",
+   "description": "Tiernos pastelitos ovalados de arroz en un caldo claro de res, cubiertos con tiras de huevo y alga."
+  },
+  "hotteok": {
+   "title": "Hotteok (tortitas rellenas dulces)",
+   "description": "Tortitas de levadura chiclosas que rebosan azúcar moreno fundido, canela y frutos secos."
+  },
+  "hummus-bi-tahini": {
+   "title": "Hummus con tahini",
+   "description": "Crema sedosa de garbanzo y sésamo, con un charco de aceite de oliva y espolvoreada con pimentón."
+  },
+  "tabbouleh": {
+   "title": "Tabulé",
+   "description": "Ensalada fresca de perejil con limón, salpicada de menta, tomate y un poco de bulgur."
+  },
+  "fattoush": {
+   "title": "Fattoush",
+   "description": "Ensalada campesina crujiente con pan pita tostado, zumaque y un aliño ácido de granada."
+  },
+  "moutabal": {
+   "title": "Mutabal (crema de berenjena)",
+   "description": "Berenjena asada al fuego con sabor ahumado, batida con tahini, yogur, limón y ajo."
+  },
+  "falafel-lebanese": {
+   "title": "Falafel",
+   "description": "Buñuelos crujientes de garbanzo, verdes por las hierbas, con salsa de tahini al limón."
+  },
+  "kibbeh-bil-sanieh": {
+   "title": "Kibbeh al horno (kibbeh bil sanieh)",
+   "description": "Kibbeh en bandeja al horno: una corteza especiada de bulgur y cordero alrededor de un relleno de piñones y cebolla."
+  },
+  "shish-taouk": {
+   "title": "Shish taouk con toum",
+   "description": "Brochetas de pollo marinadas en yogur con ajo, tostadas a la parrilla y servidas con una esponjosa salsa de ajo."
+  },
+  "manakish-zaatar": {
+   "title": "Manakish de za'atar",
+   "description": "Panes planos tiernos horneados con una aromática cobertura de za'atar y aceite de oliva."
+  },
+  "mujaddara": {
+   "title": "Mujaddara (lentejas con arroz)",
+   "description": "Humildes lentejas con arroz coronadas con cebolla dulce bien dorada."
+  },
+  "warak-enab-bil-zeit": {
+   "title": "Warak enab (hojas de parra en aceite)",
+   "description": "Hojas de parra ácidas enrolladas alrededor de arroz con hierbas y cocidas lentamente en limón y aceite de oliva."
+  },
+  "knafeh-lebanese": {
+   "title": "Knafeh con queso",
+   "description": "Corteza dorada de sémola con mantequilla sobre queso fundido elástico, empapada en almíbar de azahar."
+  },
+  "adas-bi-hamod": {
+   "title": "Adas bi hamod (sopa de lentejas al limón)",
+   "description": "Sopa de lentejas al limón con hojas verdes, papa, ajo y cilantro."
+  },
+  "kanda-poha": {
+   "title": "Kanda poha",
+   "description": "Arroz aplastado esponjoso con cebolla, cacahuetes, hojas de curry y cúrcuma, terminado con limón y cilantro."
+  },
+  "misal-pav": {
+   "title": "Misal pav",
+   "description": "Curry picante de frijoles moth germinados cubierto con farsan, cebolla y limón, que se rebaña con pav tierno."
+  },
+  "puran-poli": {
+   "title": "Puran poli",
+   "description": "Panes planos finos y tiernos rellenos de chana dal dulce y jaggery, aromáticos con nuez moscada y cardamomo."
+  },
+  "sabudana-khichdi": {
+   "title": "Sabudana khichdi",
+   "description": "Perlas de tapioca salteadas con cacahuetes triturados, comino, chile verde y papa: el desayuno clásico de ayuno."
+  },
+  "sabudana-vada": {
+   "title": "Sabudana vada",
+   "description": "Croquetas doradas y crujientes de tapioca y papa con cacahuetes y chile, favoritas en días de ayuno."
+  },
+  "ukadiche-modak": {
+   "title": "Ukadiche modak",
+   "description": "Bolitas plisadas de harina de arroz al vapor rellenas de coco, jaggery y cardamomo, servidas con ghee."
+  },
+  "varan-bhaat": {
+   "title": "Varan bhaat (dal con arroz)",
+   "description": "Toor dal sencillo y reconfortante con una pizca de cúrcuma y asafétida, servido sobre arroz con ghee y limón."
+  },
+  "thalipeeth": {
+   "title": "Thalipeeth",
+   "description": "Pan plano crujiente de varios granos con sabor a fruto seco, formado a mano con cebolla y cilantro, servido con mantequilla blanca."
+  },
+  "kolhapuri-chicken": {
+   "title": "Pollo kolhapuri",
+   "description": "Pollo picante en un masala oscuro de coco tostado y chile, de Kolhapur."
+  },
+  "pithla": {
+   "title": "Pithla",
+   "description": "Gachas rápidas y rústicas de harina de garbanzo con ajo, chile y cilantro, que se comen con bhakri."
+  },
+  "jowar-bhakri": {
+   "title": "Jowar bhakri (pan de sorgo)",
+   "description": "Pan plano de sorgo formado a mano, de bordes crujientes e inflado sobre la llama."
+  },
+  "bharli-vangi": {
+   "title": "Bharli vangi (berenjenas rellenas)",
+   "description": "Berenjenas pequeñas rellenas de cacahuete tostado, coco, sésamo y goda masala, cocidas en una salsa rica."
+  },
+  "kothimbir-vadi": {
+   "title": "Kothimbir vadi",
+   "description": "Cuadrados de cilantro y harina de garbanzo con sésamo y chile, cocidos al vapor y luego dorados en sartén."
+  },
+  "malvani-fish-curry": {
+   "title": "Curry de pescado malvani",
+   "description": "Sierra cocida en una salsa roja y picante de coco acidulada con kokum, de la costa de Konkan."
+  },
+  "karanji": {
+   "title": "Karanji",
+   "description": "Empanadillas hojaldradas en forma de media luna rellenas de coco tostado, azúcar, semillas de amapola y cardamomo."
+  },
+  "chakli": {
+   "title": "Bhajanichi chakli",
+   "description": "Espirales saladas y crujientes de harina de arroz y lentejas, especiadas con sésamo, ajwain y chile."
+  },
+  "basundi": {
+   "title": "Basundi",
+   "description": "Leche cocida durante una hora hasta convertirse en un dulce espeso y cremoso con azafrán, cardamomo y frutos secos."
+  },
+  "kakdichi-koshimbir": {
+   "title": "Kakdichi koshimbir (ensalada de pepino)",
+   "description": "Ensalada crujiente de pepino con cacahuetes triturados, chile verde y limón, con un sofrito de comino en ghee."
+  },
+  "nasi-lemak": {
+   "title": "Nasi lemak",
+   "description": "Arroz aromático con coco, sambal picante de anchoas, anchoas crujientes, cacahuetes, huevo y pepino."
+  },
+  "char-kway-teow": {
+   "title": "Char kway teow",
+   "description": "Fideos de arroz planos fritos en un wok ardiente con camarones, salchicha china, huevo, brotes de frijol mungo y cebollino."
+  },
+  "curry-laksa": {
+   "title": "Laksa de curry",
+   "description": "Fideos en un rico caldo de curry de coco picante con pollo, camarones, tofu frito y brotes de frijol mungo."
+  },
+  "roti-canai": {
+   "title": "Roti canai",
+   "description": "Pan plano hojaldrado y elástico, estirado muy fino y doblado, servido con curry."
+  },
+  "teh-tarik": {
+   "title": "Teh tarik (té 'estirado')",
+   "description": "Té negro fuerte y leche condensada 'estirados' entre jarras hasta lograr una bebida espumosa, dulce y cremosa."
+  },
+  "ayam-masak-merah": {
+   "title": "Ayam masak merah (pollo en salsa roja)",
+   "description": "Pollo frito cocido en una salsa roja de tomate y chile, dulce, picante y ácida."
+  },
+  "kangkung-belacan": {
+   "title": "Kangkung belacan",
+   "description": "Espinaca de agua salteada al instante con ajo, chile y una intensa pasta de camarón."
+  },
+  "apam-balik": {
+   "title": "Apam balik",
+   "description": "Panqueque esponjoso de bordes crujientes, doblado y relleno de cacahuetes triturados, azúcar y maíz dulce."
+  },
+  "bubur-cha-cha": {
+   "title": "Bubur cha cha",
+   "description": "Dados de batata y taro con sagú chicloso en leche de coco tibia con pandan."
+  },
+  "mee-goreng-mamak": {
+   "title": "Mee goreng mamak",
+   "description": "Fideos amarillos fritos, picantes y ácidos, con tofu, papa, huevo y un chorrito de lima."
+  },
+  "tacos-al-pastor": {
+   "title": "Tacos al pastor",
+   "description": "Cerdo marinado en chile y achiote, dorado hasta quedar crujiente en los bordes, en tortillas calientes con piña, cebolla y cilantro."
+  },
+  "cochinita-pibil": {
+   "title": "Cochinita pibil",
+   "description": "Cerdo al estilo yucateco marinado en achiote y cítricos, cocido lentamente en hojas de plátano hasta deshacerse."
+  },
+  "mole-poblano": {
+   "title": "Mole poblano con pollo",
+   "description": "Pollo en una salsa oscura y sedosa de chiles secos, frutos secos, semillas, especias y un poco de chocolate."
+  },
+  "pozole-rojo": {
+   "title": "Pozole rojo",
+   "description": "Contundente sopa de cerdo y maíz pozolero en caldo de chile rojo, con abundantes guarniciones frescas y crujientes."
+  },
+  "tamales-rojos": {
+   "title": "Tamales rojos de cerdo",
+   "description": "Tamales esponjosos de masa de maíz al vapor rellenos de cerdo tierno en salsa de chile guajillo."
+  },
+  "chiles-rellenos": {
+   "title": "Chiles rellenos",
+   "description": "Chiles poblanos asados rellenos de queso que se funde, fritos en un capeado ligero de huevo y servidos en caldillo de tomate."
+  },
+  "enchiladas-verdes": {
+   "title": "Enchiladas verdes",
+   "description": "Tortillas de maíz suaves enrolladas con pollo deshebrado y bañadas en salsa ácida de tomatillo con crema y queso."
+  },
+  "chilaquiles-rojos": {
+   "title": "Chilaquiles rojos",
+   "description": "Totopos crujientes cocidos brevemente en salsa roja, cubiertos con crema, queso, cebolla y un huevo frito."
+  },
+  "huevos-rancheros": {
+   "title": "Huevos rancheros",
+   "description": "Huevos fritos sobre tortillas de bordes crujientes, bañados en una salsa ranchera de tomate tibia y con tropezones."
+  },
+  "guacamole": {
+   "title": "Guacamole",
+   "description": "Aguacate machacado con tropezones, con lima, cebolla, chile y cilantro fresco."
+  },
+  "pico-de-gallo": {
+   "title": "Pico de gallo",
+   "description": "Salsa fresca, viva y crujiente de tomate, cebolla, chile, cilantro y lima."
+  },
+  "salsa-verde-cocida": {
+   "title": "Salsa verde",
+   "description": "Salsa cocida y ácida de tomatillo y chile verde con ajo y cilantro."
+  },
+  "frijoles-refritos": {
+   "title": "Frijoles refritos",
+   "description": "Frijoles pintos machacados, cremosos y bien fritos, con cebolla y un poco de ajo."
+  },
+  "arroz-rojo": {
+   "title": "Arroz rojo",
+   "description": "Arroz suelto al estilo mexicano, dorado y cocido en un caldo de tomate y ajo."
+  },
+  "elote": {
+   "title": "Elote (maíz callejero mexicano)",
+   "description": "Mazorca de maíz asada cubierta de mayonesa cremosa y espolvoreada con queso, chile y lima."
+  },
+  "sopa-de-tortilla": {
+   "title": "Sopa de tortilla",
+   "description": "Caldo ahumado de tomate y chile vertido sobre tiras crujientes de tortilla, aguacate, queso y crema."
+  },
+  "horchata": {
+   "title": "Horchata",
+   "description": "Bebida fresca y cremosa de arroz y canela, ligeramente dulce y refrescante."
+  },
+  "agua-de-jamaica": {
+   "title": "Agua de jamaica",
+   "description": "Bebida fría de flor de jamaica, ácida y de color rubí, ligeramente endulzada."
+  },
+  "churros": {
+   "title": "Churros",
+   "description": "Bastones de masa frita, crujientes y estriados, rebozados en azúcar con canela, con chocolate caliente espeso para mojar."
+  },
+  "birria-de-res": {
+   "title": "Birria de res",
+   "description": "Carne de res guisada lentamente en un rico adobo de chiles secos y especias, servida con su consomé para mojar."
+  },
+  "chicken-tagine-preserved-lemon": {
+   "title": "Tajín de pollo con limón en conserva y aceitunas",
+   "description": "Pollo tierno guisado con azafrán, jengibre, limón en conserva y aceitunas verdes en una sedosa salsa de cebolla."
+  },
+  "lamb-tagine-apricots": {
+   "title": "Tajín de cordero con albaricoques y almendras",
+   "description": "Cordero cocido lentamente en una salsa con miel y canela, con orejones de albaricoque y almendras tostadas."
+  },
+  "couscous-seven-vegetables": {
+   "title": "Cuscús de siete verduras",
+   "description": "Cuscús esponjoso al vapor bajo un caldo aromático cargado de verduras y garbanzos."
+  },
+  "harira": {
+   "title": "Harira",
+   "description": "Sopa de tomate, lentejas y garbanzos espesada con harina y aromática con hierbas y jengibre."
+  },
+  "chicken-pastilla": {
+   "title": "Pastela de pollo",
+   "description": "Pastel de masa hojaldrada relleno de pollo especiado, huevo y almendras dulces con canela, espolvoreado con azúcar."
+  },
+  "kefta-tagine": {
+   "title": "Tajín de kefta con huevos",
+   "description": "Pequeñas albóndigas especiadas cocidas en salsa de tomate con comino y huevos escalfados encima."
+  },
+  "zaalouk": {
+   "title": "Zaalouk (ensalada de berenjena)",
+   "description": "Ensalada cocida de berenjena ahumada y tomate con ajo, comino y pimentón."
+  },
+  "bessara": {
+   "title": "Bessara (crema de habas)",
+   "description": "Sopa cremosa de habas partidas rociada con aceite de oliva, comino y pimentón."
+  },
+  "msemen": {
+   "title": "Msemen",
+   "description": "Panes planos cuadrados y hojaldrados a la sartén, en capas con mantequilla y sémola."
+  },
+  "chebakia": {
+   "title": "Chebakia",
+   "description": "Galletas de sésamo en forma de flor, fritas y bañadas en miel con agua de azahar."
+  },
+  "moroccan-mint-tea": {
+   "title": "Té marroquí con menta",
+   "description": "Té verde dulce con hierbabuena fresca, servido desde lo alto hasta que hace espuma."
+  },
+  "moroccan-carrot-salad": {
+   "title": "Ensalada marroquí de zanahoria",
+   "description": "Zanahorias tiernas mezcladas con ajo, comino, pimentón, limón y hierbas."
+  },
+  "chicken-korma": {
+   "title": "Korma de pollo",
+   "description": "Pollo guisado en yogur con cebolla dorada y pasta de almendra, en una salsa rica y suavemente especiada."
+  },
+  "nihari": {
+   "title": "Nihari",
+   "description": "Jarretes de cabra cocidos lentamente, como durante toda la noche, en una salsa sedosa y especiada espesada con harina."
+  },
+  "seekh-kebab": {
+   "title": "Seekh kebab de cabra",
+   "description": "Carne de cabra picada y especiada moldeada en brochetas y asada hasta quedar jugosa, ahumada y tostada."
+  },
+  "murgh-musallam": {
+   "title": "Murgh musallam (pollo entero relleno)",
+   "description": "Pollo entero relleno de huevos duros, marinado y asado lentamente en un rico masala de frutos secos y yogur."
+  },
+  "murgh-malai-tikka": {
+   "title": "Murgh malai tikka",
+   "description": "Pollo tierno deshuesado en una marinada cremosa de queso y yogur con cardamomo, asado hasta tostarse ligeramente."
+  },
+  "chicken-changezi": {
+   "title": "Pollo changezi",
+   "description": "Pollo al estilo de la vieja Delhi en una salsa cremosa de tomate y anacardo con mantequilla y un toque ahumado."
+  },
+  "shahi-paneer": {
+   "title": "Shahi paneer",
+   "description": "Paneer en una salsa señorial y ligeramente dulce de cebolla, anacardos, yogur, crema y azafrán."
+  },
+  "navratan-korma": {
+   "title": "Navratan korma (korma de las nueve joyas)",
+   "description": "Nueve joyas de verduras, paneer, fruta y frutos secos en un korma blanco, aromático y cremoso."
+  },
+  "malai-kofta": {
+   "title": "Malai kofta",
+   "description": "Bolitas de paneer y papa que se deshacen en la boca, rellenas de frutos secos y servidas en una aterciopelada salsa de tomate y anacardo."
+  },
+  "methi-malai-matar": {
+   "title": "Methi malai matar",
+   "description": "Arvejas dulces y fenogreco fresco en una salsa clara y cremosa de anacardo con un agradable toque amargo."
+  },
+  "shahi-tukda": {
+   "title": "Shahi tukda",
+   "description": "Pan frito en ghee empapado en almíbar de azafrán y coronado con rabri espeso y frutos secos."
+  },
+  "phirni": {
+   "title": "Phirni de azafrán (kesar phirni)",
+   "description": "Pudín sedoso de arroz molido perfumado con azafrán y cardamomo, cuajado en cuencos de barro."
+  },
+  "zarda": {
+   "title": "Zarda (arroz dulce al azafrán)",
+   "description": "Arroz dulce al azafrán brillante de ghee, salpicado de pasas, frutos secos y cardamomo."
+  },
+  "badam-halwa": {
+   "title": "Badam halwa (halwa de almendra)",
+   "description": "Almendra molida cocida lentamente en ghee, leche y azúcar hasta lograr un halwa brillante, dorado por el azafrán."
+  },
+  "malai-kulfi": {
+   "title": "Malai kulfi",
+   "description": "Helado denso de leche reducida lentamente, con cardamomo, azafrán y pistacho, congelado en conos."
+  },
+  "jhol-momo": {
+   "title": "Jhol momo",
+   "description": "Jugosas empanadillas de pollo con un toque de pimienta timur, servidas nadando en una sopa tibia y ácida de tomate y sésamo."
+  },
+  "dal-bhat": {
+   "title": "Dal bhat",
+   "description": "La comida diaria de Nepal: lentejas amarillas tiernas con un sofrito de comino y ajo en ghee, servidas sobre arroz blanco al vapor."
+  },
+  "aloo-tama": {
+   "title": "Aloo tama",
+   "description": "Guiso ácido y sabroso de brotes de bambú fermentados, papas y frijoles de ojo negro."
+  },
+  "sel-roti": {
+   "title": "Sel roti",
+   "description": "Pan dulce de arroz en forma de anillo, frito hasta dorar, crujiente por fuera y tierno y elástico por dentro."
+  },
+  "gundruk-ko-jhol": {
+   "title": "Gundruk ko jhol (sopa de hojas fermentadas)",
+   "description": "Sopa ácida y reconfortante de hojas verdes fermentadas y secas con tomate, ajo y soja tostada."
+  },
+  "kwati": {
+   "title": "Kwati (sopa de nueve frijoles)",
+   "description": "Sopa contundente de nueve tipos de legumbres germinadas, especiada con ajwain, comino y timur."
+  },
+  "chatamari": {
+   "title": "Chatamari",
+   "description": "Fina crepe newar de harina de arroz cubierta con pollo picado especiado, huevo, tomate y cebolla, cocinada tapada."
+  },
+  "yomari": {
+   "title": "Yomari",
+   "description": "Bollitos de arroz al vapor en forma de pez rellenos de melaza fundida y sésamo tostado."
+  },
+  "aloo-ko-achar": {
+   "title": "Aloo ko achar (ensalada de papa nepalí)",
+   "description": "Ensalada de papa ácida con sabor a fruto seco, aliñada con sésamo tostado molido, lima, chile verde y un sofrito de fenogreco en aceite de mostaza."
+  },
+  "chicken-choila": {
+   "title": "Choila de pollo",
+   "description": "Pollo ahumado y tostado mezclado con aceite de mostaza, ajo, jengibre, chile y timur: un picante favorito newar."
+  },
+  "pavlova": {
+   "title": "Pavlova",
+   "description": "Merengue de corteza crujiente y centro como malvavisco, cubierto de crema batida y kiwi, frutos rojos y maracuyá frescos."
+  },
+  "nz-roast-lamb": {
+   "title": "Cordero asado con romero y ajo",
+   "description": "Pierna de cordero mechada con ajo y romero, asada sobre papas y batatas, con salsa de menta."
+  },
+  "bacon-and-egg-pie": {
+   "title": "Pastel de tocino y huevo",
+   "description": "Huevos enteros y tocino ahumado horneados en una base crujiente de hojaldre, rico caliente o frío."
+  },
+  "hokey-pokey": {
+   "title": "Hokey pokey (caramelo de panal)",
+   "description": "Caramelo de panal crujiente y dorado hecho en minutos con azúcar, golden syrup y bicarbonato."
+  },
+  "pikelets": {
+   "title": "Pikelets (panqueques pequeños)",
+   "description": "Panqueques pequeños, gruesos y dulces para el té de la mañana o de la tarde, servidos con mantequilla y mermelada."
+  },
+  "jollof-rice": {
+   "title": "Arroz jollof nigeriano",
+   "description": "Arroz ahumado de color naranja intenso cocido en una rica base de tomate y pimiento."
+  },
+  "egusi-soup": {
+   "title": "Sopa egusi",
+   "description": "Guiso espeso de semillas de melón con sabor a fruto seco, con hojas verdes, aceite de palma y carne."
+  },
+  "suya": {
+   "title": "Suya",
+   "description": "Brochetas finas de res cubiertas de una especia ahumada de cacahuete y chile y asadas al fuego."
+  },
+  "goat-meat-pepper-soup": {
+   "title": "Sopa picante de cabra (pepper soup)",
+   "description": "Caldo de cabra picante y aromático con especias para sopa de pimienta y hierbas."
+  },
+  "moi-moi": {
+   "title": "Moi moi",
+   "description": "Pudín sedoso al vapor de frijoles de ojo negro triturados, pimientos y aceite de palma."
+  },
+  "akara": {
+   "title": "Akara",
+   "description": "Buñuelos esponjosos y crujientes de frijol de ojo negro con cebolla y chile."
+  },
+  "puff-puff": {
+   "title": "Puff-puff",
+   "description": "Bolitas de masa frita suaves y dulces con un toque de nuez moscada."
+  },
+  "zobo": {
+   "title": "Zobo (bebida de flor de jamaica)",
+   "description": "Bebida fría de flor de jamaica especiada con jengibre, clavo y piña."
+  },
+  "gravlax": {
+   "title": "Gravlax con salsa de mostaza y eneldo",
+   "description": "Salmón sedoso curado con azúcar, sal y eneldo, cortado en lonchas finas con una salsa dulce de mostaza."
+  },
+  "kottbullar": {
+   "title": "Köttbullar (albóndigas suecas)",
+   "description": "Albóndigas pequeñas y tiernas en una cremosa salsa oscura con mermelada de arándano rojo y puré de papa."
+  },
+  "kanelbullar": {
+   "title": "Kanelbullar (rollos de canela)",
+   "description": "Bollos tiernos con cardamomo, enrollados con mantequilla de canela y cubiertos de azúcar perlado."
+  },
+  "janssons-frestelse": {
+   "title": "Tentación de Jansson",
+   "description": "Gratinado cremoso de papa al horno en capas con cebolla y espadines suecos dulces."
+  },
+  "artsoppa-med-pannkakor": {
+   "title": "Ärtsoppa con panqueques",
+   "description": "Sopa espesa de arvejas amarillas con mostaza, seguida de panqueques finos con mermelada."
+  },
+  "farikal": {
+   "title": "Fårikål (cordero con repollo)",
+   "description": "Cordero y repollo en capas con pimienta negra en grano, guisados lentamente hasta quedar tiernísimos."
+  },
+  "karjalanpiirakka": {
+   "title": "Empanadillas de Carelia",
+   "description": "Finas empanadillas de masa de centeno rellenas de un cremoso arroz con leche y cubiertas de mantequilla con huevo."
+  },
+  "risalamande": {
+   "title": "Risalamande con salsa de cerezas",
+   "description": "Arroz con leche frío de vainilla mezclado con crema batida y almendras bajo una salsa caliente de cerezas."
+  },
+  "lohikeitto": {
+   "title": "Lohikeitto (sopa finlandesa de salmón)",
+   "description": "Sopa suave y cremosa de salmón, papas y puerro, con abundante eneldo por encima."
+  },
+  "lussekatter": {
+   "title": "Lussekatter (bollos de azafrán)",
+   "description": "Bollos dorados de azafrán enrollados en forma de S y salpicados de pasas."
+  },
+  "masor-tenga": {
+   "title": "Masor tenga (curry ácido de pescado)",
+   "description": "El curry de pescado ligero y ácido de Assam, acidulado con tomate y limón y terminado con cilantro fresco."
+  },
+  "aloo-pitika": {
+   "title": "Aloo pitika (puré de papa de Assam)",
+   "description": "Puré de papa asamés con aceite de mostaza crudo, cebolla, chile verde y cilantro."
+  },
+  "omita-khar": {
+   "title": "Omita khar (papaya verde)",
+   "description": "Papaya verde asamesa cocida con un poco de 'khar' alcalino, ajo y aceite de mostaza: suave, tierna y terrosa."
+  },
+  "til-pitha": {
+   "title": "Til pitha",
+   "description": "Finas crepes asamesas de arroz glutinoso enrolladas con sésamo negro y jaggery, hechas para Bihu."
+  },
+  "naga-pork-bamboo-shoot": {
+   "title": "Cerdo naga con brotes de bambú",
+   "description": "Cerdo graso cocido lentamente con brotes de bambú fermentados, jengibre y chiles bhut jolokia, al estilo de Nagaland."
+  },
+  "jadoh": {
+   "title": "Jadoh (arroz con cerdo khasi)",
+   "description": "Arroz khasi de Meghalaya cocido con cerdo, cúrcuma, jengibre y pimienta negra en un plato dorado y sabroso de una sola olla."
+  },
+  "chak-hao-kheer": {
+   "title": "Chak-hao kheer (pudín de arroz negro)",
+   "description": "Pudín de arroz negro de Manipur: morado, con sabor a fruto seco y cremoso, perfumado con cardamomo."
+  },
+  "singju": {
+   "title": "Singju (ensalada de Manipur)",
+   "description": "Ensalada crujiente de Manipur con repollo en tiras y raíz de loto, mezclada con chile tostado, harina de garbanzo tostada y hierbas."
+  },
+  "sikkimese-veg-momo": {
+   "title": "Momos de verduras de Sikkim con achar de tomate",
+   "description": "Empanadillas plisadas al vapor rellenas de repollo, zanahoria y cebolla, servidas con un picante chutney de tomate asado y timur."
+  },
+  "sikkimese-thukpa": {
+   "title": "Thukpa de Sikkim",
+   "description": "Sopa de fideos reconfortante con verduras en caldo de jengibre y ajo, como se sirve en los pueblos de montaña de Sikkim."
+  },
+  "jiaozi-pork-cabbage": {
+   "title": "Jiaozi de cerdo y col china",
+   "description": "Empanadillas hervidas hechas a mano con un jugoso relleno de cerdo y col, para mojar en vinagre negro."
+  },
+  "cong-you-bing": {
+   "title": "Tortitas de cebolleta (cong you bing)",
+   "description": "Panes planos hojaldrados en capas, salpicados de cebolleta y fritos hasta quedar crujientes y dorados."
+  },
+  "zhajiangmian": {
+   "title": "Zhajiangmian (fideos con salsa frita)",
+   "description": "Fideos de trigo elásticos bajo una rica y sabrosa salsa de cerdo y pasta de soja, con bastones de pepino crujiente."
+  },
+  "yang-rou-chuan": {
+   "title": "Brochetas de cordero al comino",
+   "description": "Brochetas de cordero asadas con aroma ahumado y costra de comino, chile y sal."
+  },
+  "tomato-egg-stir-fry": {
+   "title": "Salteado de tomate y huevo",
+   "description": "Huevos revueltos esponjosos mezclados con una salsa agridulce de tomates tiernos."
+  },
+  "di-san-xian": {
+   "title": "Di san xian (tres tesoros de la tierra)",
+   "description": "Berenjena, papa y pimiento verde dorados y glaseados en una salsa de soja con ajo."
+  },
+  "hot-and-sour-soup": {
+   "title": "Sopa agripicante",
+   "description": "Sopa espesa, con pimienta y ácida, llena de tofu, setas y sedosas hebras de huevo."
+  },
+  "jianbing": {
+   "title": "Jianbing (crepe chino de desayuno)",
+   "description": "Crepe fina cocinada con huevo, untada con salsas saladas y doblada alrededor de una galleta crujiente."
+  },
+  "mantou": {
+   "title": "Mantou (bollos al vapor)",
+   "description": "Bollos al vapor suaves y blancos como la nieve, de miga fina y ligeramente elástica."
+  },
+  "peking-duck-home": {
+   "title": "Pato laqueado de Pekín casero",
+   "description": "Pato asado de piel crujiente cortado en lonchas y envuelto en finas tortitas con salsa de soja dulce, pepino y cebolleta."
+  },
+  "dalma": {
+   "title": "Dalma",
+   "description": "El reconfortante toor dal de Odisha cocido con trozos de verduras, sofrito con panch phutana y cubierto con especias tostadas en polvo."
+  },
+  "pakhala-bhata": {
+   "title": "Dahi pakhala (arroz en agua y yogur)",
+   "description": "Arroz cocido remojado en agua fresca y yogur, con un sofrito de mostaza, hojas de curry y chile verde: la comida de verano de Odisha."
+  },
+  "santula": {
+   "title": "Santula (guiso ligero de verduras)",
+   "description": "Guiso de verduras odia, ligero y suavemente especiado, con papaya, papa y berenjena, terminado con un chorrito de leche."
+  },
+  "macha-besara": {
+   "title": "Macha besara (pescado en mostaza)",
+   "description": "Rohu frito cocido en una salsa intensa de mostaza con ajo, al estilo de Odisha."
+  },
+  "chhena-poda": {
+   "title": "Chhena poda (queso horneado)",
+   "description": "El pastel de 'queso quemado' de Odisha: chhena fresca endulzada y horneada hasta caramelizar por fuera y quedar tierna por dentro."
+  },
+  "rasabali": {
+   "title": "Rasabali",
+   "description": "Discos aplanados de chhena fritos y empapados en leche espesada con cardamomo."
+  },
+  "dahi-bara-aloo-dum": {
+   "title": "Dahi bara aloo dum",
+   "description": "Vadas tiernos de urad dal en yogur ligero sofrito, cubiertos con curry picante de papa, cebolla y sev: el clásico callejero de Cuttack."
+  },
+  "manda-pitha": {
+   "title": "Manda pitha",
+   "description": "Bollitos suaves de harina de arroz al vapor rellenos de coco, jaggery y cardamomo."
+  },
+  "chicken-karahi": {
+   "title": "Karahi de pollo",
+   "description": "Pollo con hueso dorado en un karahi tipo wok con tomate fresco, jengibre y chiles verdes hasta quedar brillante y bien adherido."
+  },
+  "nihari-pakistani": {
+   "title": "Nihari",
+   "description": "Jarrete de res cocido lentamente, como durante toda la noche, en una salsa sedosa rica en especias, terminado con jengibre, chiles y limón."
+  },
+  "chapli-kebab": {
+   "title": "Chapli kebab",
+   "description": "Hamburguesas anchas y planas de res al estilo de Peshawar con tomate, cilantro molido y semillas de granada, fritas hasta quedar crujientes en los bordes."
+  },
+  "bun-kebab": {
+   "title": "Bun kebab",
+   "description": "La hamburguesa callejera de Karachi: medallón especiado de lentejas y carne picada pasado por huevo, frito y metido en un pan suave con chutney y cebolla."
+  },
+  "sindhi-biryani-pakistani": {
+   "title": "Biryani sindhi",
+   "description": "Biryani de pollo en capas de Sindh, ácido por el tomate, el yogur y las ciruelas secas, con papas tiernas entre el arroz."
+  },
+  "daal-mash": {
+   "title": "Daal mash",
+   "description": "Urad dal blanco frito en seco al estilo de Lahore, con cada grano suelto, terminado con un tarka chisporroteante de ghee, ajo y chiles."
+  },
+  "chana-chaat": {
+   "title": "Chana chaat (ensalada de garbanzos)",
+   "description": "Ensalada ácida de garbanzos con papa, cebolla, tomate y tamarindo, infaltable en toda mesa de iftar paquistaní."
+  },
+  "lahori-chanay": {
+   "title": "Chanay de Lahore",
+   "description": "Curry espeso de garbanzos cocido lentamente, de los puestos de desayuno de Lahore, para comer con puri o kulcha."
+  },
+  "sheer-khurma": {
+   "title": "Sheer khurma",
+   "description": "Pudín cremoso de leche con fideos tostados, dátiles y frutos secos, servido la mañana del Eid."
+  },
+  "iftar-pakoray": {
+   "title": "Pakoras de iftar",
+   "description": "Buñuelos crujientes de harina de garbanzo repletos de papa, cebolla y espinaca: el corazón crujiente del iftar de Ramadán."
+  },
+  "aloo-gosht": {
+   "title": "Aloo gosht (cabra con papas)",
+   "description": "Curry cotidiano de cabra y papa en una salsa ligera de tomate y cebolla con pimienta, perfecta para mojar el roti."
+  },
+  "doodh-patti": {
+   "title": "Doodh patti chai",
+   "description": "Té fuerte infusionado directamente en leche hasta tomar un color caramelo intenso, dulce y cremoso: la taza diaria de Pakistán."
+  },
+  "haleem-pakistani": {
+   "title": "Haleem",
+   "description": "Trigo, cebada y lentejas cocidos lentamente con res y especias, batidos luego en unas gachas espesas y elásticas cubiertas de cebolla frita."
+  },
+  "zarda-pakistani": {
+   "title": "Zarda",
+   "description": "Arroz amarillo dulce y aromático salpicado de frutos secos, pasas y cardamomo: el postre clásico de bodas y del Eid."
+  },
+  "dhansak": {
+   "title": "Dhansak de cabra",
+   "description": "Carne de cabra cocida lentamente en un puré espeso y agridulce de lentejas, calabaza, berenjena y fenogreco."
+  },
+  "parsi-brown-rice": {
+   "title": "Arroz oscuro parsi",
+   "description": "Basmati cocido en un caldo de azúcar caramelizado y cebolla con especias enteras, brillante y ligeramente dulce."
+  },
+  "patra-ni-machhi": {
+   "title": "Patra ni machhi (pescado en hoja de plátano)",
+   "description": "Palometa cubierta con un chutney agridulce de coco y cilantro, envuelta en hoja de plátano y cocida al vapor."
+  },
+  "salli-boti": {
+   "title": "Salli boti",
+   "description": "Carne de cabra tierna en una salsa de tomate dulce, ácida y picante, coronada con un montón de palitos de papa crujientes."
+  },
+  "akuri": {
+   "title": "Akuri (huevos revueltos parsis)",
+   "description": "Huevos revueltos especiados al estilo parsi, cocidos suaves y cremosos con cebolla, tomate, chile y cilantro."
+  },
+  "sali-par-eedu": {
+   "title": "Sali par eedu (huevos sobre papas crujientes)",
+   "description": "Huevos horneados sobre una cama crujiente de palitos de papa especiados hasta quedar apenas cuajados."
+  },
+  "lagan-nu-custard": {
+   "title": "Lagan nu custard (flan parsi)",
+   "description": "Flan horneado rico de leche reducida, huevos, nuez moscada y cardamomo, con la superficie caramelizada y frutos secos."
+  },
+  "ravo": {
+   "title": "Ravo (pudín de sémola)",
+   "description": "Pudín suave y lechoso de sémola con nuez moscada, cardamomo y agua de rosas, cubierto de frutos secos fritos y pasas."
+  },
+  "chelow-tahdig": {
+   "title": "Chelow con tahdig",
+   "description": "Basmati al azafrán esponjoso al vapor con una costra dorada y crujiente del fondo de la olla."
+  },
+  "ghormeh-sabzi": {
+   "title": "Ghormeh sabzi",
+   "description": "Guiso de hierbas de un verde profundo cocido lentamente con cordero, frijoles rojos y limas secas ácidas."
+  },
+  "fesenjan": {
+   "title": "Fesenjan",
+   "description": "Pollo cocido en una salsa oscura y brillante de nueces molidas y melaza de granada."
+  },
+  "kebab-koobideh": {
+   "title": "Kebab koobideh",
+   "description": "Jugosos kebabs de cordero y res picados con cebolla y zumaque, servidos con arroz al azafrán."
+  },
+  "kashk-e-bademjan": {
+   "title": "Kashk-e bademjan",
+   "description": "Berenjena frita machacada con kashk ácido, cebolla crujiente, ajo y aceite de menta."
+  },
+  "mirza-ghasemi": {
+   "title": "Mirza ghasemi",
+   "description": "Berenjena asada al fuego con sabor ahumado, con ajo, tomate y huevos tiernos."
+  },
+  "ash-reshteh": {
+   "title": "Ash reshteh",
+   "description": "Sopa espesa de hierbas, legumbres y fideos cubierta con kashk, cebolla crujiente y aceite de menta."
+  },
+  "kuku-sabzi": {
+   "title": "Kuku sabzi (tortilla persa de hierbas)",
+   "description": "Tortilla gruesa de hierbas de color verde esmeralda, salpicada de nueces y agracejo."
+  },
+  "sabzi-polo": {
+   "title": "Sabzi polo (arroz con hierbas)",
+   "description": "Arroz aromático al vapor en capas con montones de hierbas verdes frescas y ajo."
+  },
+  "zereshk-polo-ba-morgh": {
+   "title": "Zereshk polo ba morgh (arroz con agracejo y pollo)",
+   "description": "Arroz al azafrán adornado como joyas con agracejo ácido, servido con pollo tierno guisado."
+  },
+  "salad-shirazi": {
+   "title": "Ensalada shirazi",
+   "description": "Pepino, tomate y cebolla en dados diminutos con lima y menta seca."
+  },
+  "sholeh-zard": {
+   "title": "Sholeh zard (arroz con leche al azafrán)",
+   "description": "Pudín de arroz dorado al azafrán perfumado con agua de rosas y cardamomo."
+  },
+  "ceviche-peruano": {
+   "title": "Ceviche peruano",
+   "description": "Pescado blanco fresquísimo 'cocido' en jugo de lima con ají, cebolla morada y cilantro, servido con camote y choclo."
+  },
+  "lomo-saltado": {
+   "title": "Lomo saltado",
+   "description": "Tiras de res salteadas en wok con cebolla, tomate y soja, mezcladas con papas fritas crujientes y servidas con arroz."
+  },
+  "aji-de-gallina": {
+   "title": "Ají de gallina",
+   "description": "Pollo deshilachado en una salsa cremosa y suavemente picante de ají amarillo y nueces, servido sobre arroz."
+  },
+  "causa-limena": {
+   "title": "Causa limeña",
+   "description": "Capas frías de puré de papa sazonado con lima y ají, rellenas de pollo cremoso y aguacate."
+  },
+  "papa-a-la-huancaina": {
+   "title": "Papa a la huancaína",
+   "description": "Rodajas de papa cocida bajo una aterciopelada salsa de ají amarillo y queso, ligeramente picante."
+  },
+  "anticuchos": {
+   "title": "Anticuchos",
+   "description": "Brochetas de corazón de res marinadas en ají panca, vinagre y comino, asadas a fuego vivo."
+  },
+  "arroz-chaufa": {
+   "title": "Arroz chaufa",
+   "description": "Arroz frito chino-peruano con pollo, huevo, cebolleta, jengibre y soja."
+  },
+  "chicha-morada": {
+   "title": "Chicha morada",
+   "description": "Bebida especiada de un morado intenso hecha con maíz morado, piña y canela, terminada con lima."
+  },
+  "picarones": {
+   "title": "Picarones",
+   "description": "Anillos crujientes de masa de camote y calabaza bañados en miel de chancaca especiada."
+  },
+  "pierogi-ruskie": {
+   "title": "Pierogi ruskie",
+   "description": "Empanadillas suaves en forma de media luna rellenas de papa, requesón y cebolla frita, cubiertas con más cebolla."
+  }
+ }
+}
