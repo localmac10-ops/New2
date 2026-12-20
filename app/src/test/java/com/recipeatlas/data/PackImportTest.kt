@@ -38,4 +38,15 @@ class PackImportTest {
         assertEquals(pack.recipes.size, dao.recipesOnce(pack.recipes.map { it.id }).size)
         assertTrue(pack.ingredients.isNotEmpty())
     }
+
+    @Test
+    fun everyLanguageNamesEveryRecipe() = runBlocking {
+        val pack = ctx.assets.open("content/core.pack").use { PackImporter(db).parseGz(it) }
+        assertEquals(setOf("hi", "bn", "mr", "ta", "te", "gu", "kn", "ml", "pa", "es", "fr", "ar"), pack.l10n.keys)
+        for ((lang, t) in pack.l10n) {
+            val missing = pack.recipes.map { it.id }.filter { t.recipes[it]?.title.isNullOrBlank() || t.recipes[it]?.description.isNullOrBlank() }
+            assertTrue("$lang lacks title/description for ${missing.take(5)} (${missing.size})", missing.isEmpty())
+            assertEquals("$lang ingredients", pack.ingredients.size, t.ingredients.size)
+        }
+    }
 }
