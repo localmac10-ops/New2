@@ -13,7 +13,7 @@ Recipe Atlas is a free cookbook that works without internet. Browse home-style d
 - Meal planner and grocery list that merges ingredients
 - Diet filters (vegetarian, vegan, gluten-free and more) and allergen warnings
 - Nutrition and cost estimates, metric or US units
-- 13 languages including Hindi, Bengali, Tamil, Arabic. Cooking steps are translated in Hindi, Bengali, Tamil and Telugu; other languages show steps in English for now
+- 13 languages including Hindi, Bengali, Tamil, Arabic. Cooking steps are translated in Hindi, Bengali, Marathi, Tamil and Telugu; other languages show steps in English for now
 - No ads, no accounts, no tracking. Your data stays on your phone
 - New recipes arrive as small optional updates
 
