@@ -8,5 +8,5 @@ Needs the owner:
 3. **Target SDK.** targetSdk is 36; Play wants the current level when you publish. Raise it only after the device pass above.
 4. **Public hosts.** The repo must be public (or the files moved) for `raw.githubusercontent.com/.../packs/` updates and the issue-report link to work for users. Publish `docs/PRIVACY.md` at a public URL; Play requires one.
 5. **Translations.** Get a native-speaker review of at least Hindi, Spanish, French, Arabic before listing those languages.
-6. **Dish photos.** Optional: run `tools/content/image_pack.py` with an image service for photo packs.
+6. **Dish photos.** Not planned for now; dishes use drawn art. `tools/content/image_pack.py` stays available if that changes.
 7. Bump `versionCode`/`versionName`, run the full verification command, upload the `.aab` (`./gradlew bundleRelease`).
