@@ -61,5 +61,5 @@ Order: A1 recipe review (checker + report button) > A2 fuzzy search > A3 allergy
 - [x] C1 Local crash log + share
 - [x] C2 font scale / tablet / accessibility checks
 - [x] C3 Play Store readiness docs + signing hook
-- [~] A6 Steps/stories/tips in other languages. DONE: hi, bn, mr, ta, te, gu (1002 each; machine translated, native-speaker review pending). Owner 2026-12-22: do mr gu kn ml pa es fr ar, ONE agent at a time (10 parts each; prompt docs/L10N_STEPS_PROMPT.md). Order: mr (done) gu (done) kn ml pa es fr ar.
+- [~] A6 Steps/stories/tips in other languages. DONE: hi, bn, mr, ta, te, gu (1002 each; machine translated, native-speaker review pending). Owner 2026-12-22: do mr gu kn ml pa es fr ar, ONE agent at a time (10 parts each; prompt docs/L10N_STEPS_PROMPT.md). Order: mr (done) gu (done) kn ml pa es fr ar. PAUSED 2026-12-22 by owner; resume later. kn: north_india, south_india done; west_east_india 100 of 110; other 7 parts not started.
 
