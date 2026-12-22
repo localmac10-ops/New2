@@ -390,7 +390,7 @@
     <string name="report_problem">Report a problem with this recipe</string>
     <string name="allergen_banner">Contains: %1$s. Worked out from the ingredient list, so please check product labels if you have an allergy.</string>
     <string name="auto_backup_note">Your data is also saved automatically to Android\'s cloud backup (if it is switched on in your phone\'s settings) and comes back when you set up a new phone.</string>
-    <string name="lang_quality_note">Hindi is fully translated. In other languages the menus and dish names are translated, but cooking steps and stories show in English for now, and some wording may need a native speaker\'s polish.</string>
+    <string name="lang_quality_note">Hindi, Bengali, Tamil and Telugu also have the cooking steps and stories translated. Other languages show those in English for now. Some wording may need a native speaker\'s polish.</string>
     <string name="crash_share">Share crash log</string>
     <string name="crash_note">The app closed unexpectedly last time. The log stays on this phone unless you share it.</string>
 </resources>

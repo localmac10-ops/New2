@@ -396,7 +396,7 @@
     <string name="report_problem">Informar de un problema con esta receta</string>
     <string name="allergen_banner">Contiene: %1$s. Calculado a partir de la lista de ingredientes; si tienes alergia, revisa las etiquetas de los productos.</string>
     <string name="auto_backup_note">Tus datos también se guardan automáticamente en la copia de seguridad en la nube de Android (si está activada en los ajustes del teléfono) y vuelven al configurar un teléfono nuevo.</string>
-    <string name="lang_quality_note">El hindi está totalmente traducido. En los demás idiomas se traducen los menús y los nombres de los platos, pero los pasos y las historias se muestran por ahora en inglés, y algunas expresiones necesitan revisión de un hablante nativo.</string>
+    <string name="lang_quality_note">El hindi, el bengalí, el tamil y el telugu también tienen traducidos los pasos y las historias. En los demás idiomas se muestran por ahora en inglés. Algunas expresiones necesitan la revisión de un hablante nativo.</string>
     <string name="crash_share">Compartir registro de fallos</string>
     <string name="crash_note">La app se cerró inesperadamente la última vez. El registro se queda en este teléfono salvo que lo compartas.</string>
 </resources>

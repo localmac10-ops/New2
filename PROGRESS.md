@@ -61,5 +61,5 @@ Order: A1 recipe review (checker + report button) > A2 fuzzy search > A3 allergy
 - [x] C1 Local crash log + share
 - [x] C2 font scale / tablet / accessibility checks
 - [x] C3 Play Store readiness docs + signing hook
-- [ ] A6 Steps/stories/tips for bn mr ta te gu kn ml pa es fr ar (per language, 10 parts like Hindi; generic prompt docs/L10N_STEPS_PROMPT.md, generator in scratchpad gen_lang_prompt.py). Owner order 2026-12-20: bn, ta, te first, 3 agents at once. Started: bn steps_west_east_india, ta+te steps_south_india. Done parts are listed by `ls content/l10n/<lang>/steps_*.json`.
+- [~] A6 Steps/stories/tips in other languages. DONE: hi, bn, ta, te (1002 each; machine translated, native-speaker review pending). NOT started: mr gu kn ml pa es fr ar (10 parts each; prompt docs/L10N_STEPS_PROMPT.md). Waiting on the owner to say which next.
 
