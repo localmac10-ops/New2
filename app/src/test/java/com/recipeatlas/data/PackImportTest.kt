@@ -53,7 +53,7 @@ class PackImportTest {
     @Test
     fun translatedLanguagesHaveEveryStepList() = runBlocking {
         val pack = ctx.assets.open("content/core.pack").use { PackImporter(db).parseGz(it) }
-        for (lang in listOf("hi", "bn", "mr", "ta", "te")) {
+        for (lang in listOf("hi", "bn", "mr", "ta", "te", "gu")) {
             val t = pack.l10n.getValue(lang)
             val bad = pack.recipes.filter { t.recipes[it.id]?.steps?.size != it.steps.size }.map { it.id }
             assertTrue("$lang steps missing or miscounted for ${bad.take(5)} (${bad.size})", bad.isEmpty())

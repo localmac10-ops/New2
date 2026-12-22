@@ -396,7 +396,7 @@
     <string name="report_problem">Signaler un problème avec cette recette</string>
     <string name="allergen_banner">Contient : %1$s. Établi d\'après la liste des ingrédients ; en cas d\'allergie, vérifiez les étiquettes des produits.</string>
     <string name="auto_backup_note">Vos données sont aussi enregistrées automatiquement dans la sauvegarde cloud d\'Android (si elle est activée dans les réglages du téléphone) et reviennent lors de la configuration d\'un nouveau téléphone.</string>
-    <string name="lang_quality_note">Le hindi, le bengali, le marathi, le tamoul et le télougou ont aussi les étapes et les histoires traduites. Dans les autres langues, elles restent pour l\'instant en anglais. Certaines formulations demandent la relecture d\'un locuteur natif.</string>
+    <string name="lang_quality_note">Le hindi, le bengali, le marathi, le gujarati, le tamoul et le télougou ont aussi les étapes et les histoires traduites. Dans les autres langues, elles restent pour l\'instant en anglais. Certaines formulations demandent la relecture d\'un locuteur natif.</string>
     <string name="crash_share">Partager le journal de plantage</string>
     <string name="crash_note">L\'appli s\'est fermée de façon inattendue la dernière fois. Le journal reste sur ce téléphone sauf si vous le partagez.</string>
 </resources>
