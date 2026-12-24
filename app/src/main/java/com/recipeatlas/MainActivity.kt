@@ -1,8 +1,10 @@
 package com.recipeatlas
 
 import android.os.Bundle
+import android.os.SystemClock
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.compose.runtime.getValue
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
@@ -17,7 +19,6 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-import androidx.activity.viewModels
 
 sealed interface Boot {
     data object Loading : Boot
@@ -43,6 +44,8 @@ class BootViewModel(private val c: AppContainer) : ViewModel() {
     }
 }
 
+private const val SPLASH_MAX_MS = 1500L
+
 class MainActivity : AppCompatActivity() {
     private val boot: BootViewModel by viewModels {
         androidx.lifecycle.viewmodel.viewModelFactory {
@@ -56,10 +59,19 @@ class MainActivity : AppCompatActivity() {
         container.appScope.launch { container.autoBackup.save() }
     }
 
+    private fun firstScreenReady(): Boolean = when (boot.state.value) {
+        is Boot.Failed -> true
+        is Boot.Loading -> false
+        is Boot.Ready -> boot.settings.value?.let { !it.onboarded || container.content.catalog.value?.recipes?.isNotEmpty() == true } == true
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         val splash = installSplashScreen()
         super.onCreate(savedInstanceState)
-        splash.setKeepOnScreenCondition { boot.state.value is Boot.Loading && boot.settings.value == null }
+        // Stay on the splash until the first real screen can be drawn, so start-up is one step instead of three.
+        // Not for long, though: the very first launch imports the recipes and shows its own progress.
+        val shownAt = SystemClock.uptimeMillis()
+        splash.setKeepOnScreenCondition { SystemClock.uptimeMillis() - shownAt < SPLASH_MAX_MS && !firstScreenReady() }
         enableEdgeToEdge()
         // Content language follows the active (per-app) locale.
         container.content.language.value = resources.configuration.locales[0].language.ifEmpty { "en" }

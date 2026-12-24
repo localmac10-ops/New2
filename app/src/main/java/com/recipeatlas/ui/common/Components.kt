@@ -2,6 +2,8 @@ package com.recipeatlas.ui.common
 
 import android.graphics.BitmapFactory
 import android.util.LruCache
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -32,14 +34,19 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.produceState
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
@@ -51,11 +58,10 @@ import com.recipeatlas.R
 import com.recipeatlas.data.content.ImageStore
 import com.recipeatlas.domain.Diet
 import com.recipeatlas.domain.RecipeSummary
-import com.recipeatlas.ui.art.DishArt
 import com.recipeatlas.ui.art.renderDishBitmap
+import java.io.File
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import java.io.File
 
 /** Decoded pictures and pre-rendered dish art, shared by every list so scrolling never redraws or re-decodes them. */
 private object ImageCache : LruCache<String, ImageBitmap>(
@@ -73,10 +79,14 @@ private fun decodePhoto(f: File, targetW: Int): ImageBitmap? {
     return BitmapFactory.decodeFile(path, BitmapFactory.Options().apply { inSampleSize = sample })?.asImageBitmap()
 }
 
+/** Longest picture side drawn for list cards and for full-width heroes. */
+private const val CARD_PX = 600f
+private const val HERO_PX = 1080f
+
 /**
- * Picture from an image pack when available, otherwise drawn dish art.
- * Pass [rasterW] and [rasterH] for list rows and cards: the art is then drawn once into a cached bitmap
- * of that size instead of being repainted live.
+ * Picture from an image pack when available, otherwise drawn dish art, shown at [w] x [h].
+ * Either way it is prepared once, off the main thread, into a cached bitmap: scrolling and screen
+ * transitions only ever move a finished picture. It fades in when it was not ready on the first frame.
  */
 @Composable
 fun RecipeImage(
@@ -85,55 +95,49 @@ fun RecipeImage(
     vessel: String,
     colors: List<String>,
     course: String,
+    w: Dp,
+    h: Dp,
     modifier: Modifier = Modifier,
     description: String? = null,
-    rasterW: Dp? = null,
-    rasterH: Dp? = null,
 ) {
     val ctx = LocalContext.current
-    if (rasterW != null && rasterH != null) {
-        val density = LocalDensity.current
-        val scale = minOf(1f, 600f / with(density) { rasterW.toPx() })
-        val w = (with(density) { rasterW.toPx() } * scale).toInt().coerceAtLeast(8)
-        val h = (with(density) { rasterH.toPx() } * scale).toInt().coerceAtLeast(8)
-        val key = "$id|$imagePath|$vessel|${colors.joinToString(",")}|$course|${w}x$h"
-        val bmp by produceState(ImageCache.get(key), key) {
+    val wantW = with(LocalDensity.current) { w.toPx() }
+    val wantH = with(LocalDensity.current) { h.toPx() }
+    val scale = minOf(1f, (if (w > 240.dp) HERO_PX else CARD_PX) / wantW)
+    val pxW = (wantW * scale).toInt().coerceAtLeast(8)
+    val pxH = (wantH * scale).toInt().coerceAtLeast(8)
+    val cacheKey = "$id|$imagePath|$vessel|${colors.joinToString(",")}|$course|${pxW}x$pxH"
+    key(cacheKey) {
+        val bmp by produceState(ImageCache.get(cacheKey)) {
             if (value == null) {
                 value = withContext(Dispatchers.Default) {
                     val photo = runCatching {
                         val f = imagePath?.let(::File)?.takeIf { it.isFile } ?: ImageStore.find(ctx.filesDir, id)
-                        f?.let { decodePhoto(it, w) }
+                        f?.let { decodePhoto(it, pxW) }
                     }.getOrNull()
-                    (photo ?: renderDishBitmap(id, vessel, colors, course, w, h)).also { ImageCache.put(key, it) }
+                    (photo ?: renderDishBitmap(id, vessel, colors, course, pxW, pxH)).also { ImageCache.put(cacheKey, it) }
                 }
             }
         }
-        val b = bmp
-        if (b != null) Image(b, description, modifier, contentScale = ContentScale.Crop)
-        else Box(modifier.background(MaterialTheme.colorScheme.surfaceVariant))
-        return
-    }
-    val bmp by produceState<ImageBitmap?>(null, id, imagePath) {
-        value = withContext(Dispatchers.IO) {
-            runCatching {
-                val f = imagePath?.let(::File)?.takeIf { it.isFile } ?: ImageStore.find(ctx.filesDir, id) ?: return@runCatching null
-                decodePhoto(f, 720)
-            }.getOrNull()
+        val alpha = remember { Animatable(if (bmp != null) 1f else 0f) }
+        LaunchedEffect(bmp != null) { if (bmp != null) alpha.animateTo(1f, tween(IMAGE_FADE_MS)) }
+        Box(modifier.background(MaterialTheme.colorScheme.surfaceVariant)) {
+            bmp?.let { Image(it, description, Modifier.matchParentSize().graphicsLayer { this.alpha = alpha.value }, contentScale = ContentScale.Crop) }
         }
-    }
-    val b = bmp
-    if (b != null) {
-        Image(b, description, modifier, contentScale = ContentScale.Crop)
-    } else {
-        DishArt(id, vessel, colors, course, modifier, description)
     }
 }
 
-/** Cached bitmap art for a list item drawn at [w] x [h]. */
+private const val IMAGE_FADE_MS = 180
+
+/** Art for a list item or hero drawn at [w] x [h]. */
 @Composable
-fun SummaryArt(r: RecipeSummary, modifier: Modifier = Modifier, w: Dp? = null, h: Dp? = null) {
-    RecipeImage(r.id, r.imagePath, r.vessel, r.colors, r.course, modifier, rasterW = w, rasterH = h)
+fun SummaryArt(r: RecipeSummary, w: Dp, h: Dp, modifier: Modifier = Modifier, description: String? = null) {
+    RecipeImage(r.id, r.imagePath, r.vessel, r.colors, r.course, w, h, modifier, description)
 }
+
+/** Width of the content column: the window, but at most the 840 dp the app uses on tablets. */
+@Composable
+fun contentWidth(): Dp = minOf(LocalConfiguration.current.screenWidthDp, 840).dp
 
 @Composable
 fun SectionHeader(title: String, modifier: Modifier = Modifier, action: String? = null, onAction: (() -> Unit)? = null) {
@@ -170,7 +174,7 @@ fun RecipeCard(
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
     ) {
         Box {
-            SummaryArt(r, Modifier.fillMaxWidth().aspectRatio(1.2f).clip(RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp)), w = width, h = width / 1.2f)
+            SummaryArt(r, width, width / 1.2f, Modifier.fillMaxWidth().aspectRatio(1.2f).clip(RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp)))
             if (favorite) Icon(Icons.Filled.Favorite, stringResource(R.string.favorites), Modifier.align(Alignment.TopEnd).padding(8.dp).size(20.dp), tint = MaterialTheme.colorScheme.primary)
         }
         Column(Modifier.padding(horizontal = 10.dp, vertical = 8.dp)) {
@@ -194,7 +198,7 @@ fun RecipeRow(
         modifier.fillMaxWidth().clickable(onClick = onClick).padding(horizontal = 16.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        SummaryArt(r, Modifier.size(72.dp).clip(MaterialTheme.shapes.small), w = 72.dp, h = 72.dp)
+        SummaryArt(r, 72.dp, 72.dp, Modifier.size(72.dp).clip(MaterialTheme.shapes.small))
         Column(Modifier.weight(1f).padding(horizontal = 12.dp)) {
             Text(r.title, style = MaterialTheme.typography.titleMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
             Spacer(Modifier.size(2.dp))

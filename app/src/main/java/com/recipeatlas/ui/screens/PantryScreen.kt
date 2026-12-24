@@ -1,5 +1,7 @@
 package com.recipeatlas.ui.screens
 
+import androidx.compose.animation.Crossfade
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -35,6 +37,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -49,19 +52,23 @@ import com.recipeatlas.data.Catalog
 import com.recipeatlas.data.prefs.AppSettings
 import com.recipeatlas.domain.GroceryMerger
 import com.recipeatlas.domain.PantryCandidate
+import com.recipeatlas.domain.PantryMatch
 import com.recipeatlas.domain.PantryMatcher
 import com.recipeatlas.domain.TextNorm
+import com.recipeatlas.ui.Motion
 import com.recipeatlas.ui.Nav
 import com.recipeatlas.ui.common.EmptyState
 import com.recipeatlas.ui.common.RecipeRow
 import com.recipeatlas.ui.common.aisleLabel
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 @Composable
 fun PantryScreen(nav: Nav, settings: AppSettings) {
     val c = rememberContainer()
     val catalog by catalogState()
-    val pantry by c.user.pantry.collectAsState(initial = emptyList())
+    val pantry by c.user.pantry.collectAsState()
     val cat = catalog ?: return EmptyState(stringResource(R.string.loading_content))
     var tab by rememberSaveable { mutableIntStateOf(if (pantry.isEmpty()) 1 else 0) }
 
@@ -77,11 +84,12 @@ fun PantryScreen(nav: Nav, settings: AppSettings) {
             Tab(tab == 0, { tab = 0 }, text = { Text(stringResource(R.string.pantry_matches)) })
             Tab(tab == 1, { tab = 1 }, text = { Text(stringResource(R.string.pantry_my_items) + " (${pantry.size})") })
         }
-        if (tab == 0) Matches(nav, cat, pantry.toSet(), settings)
+        val have = remember(pantry) { pantry.toSet() }
+        Crossfade(tab, animationSpec = tween(Motion.TOTAL_MS / 2), label = "tab") { t -> if (t == 0) Matches(nav, cat, have, settings)
         else PantryItems(cat, pantry.toSet(), settings,
             onToggle = { id, has -> c.appScope.launch { c.user.setPantry(id, has) } },
             onClear = { c.appScope.launch { c.user.clearPantry() } },
-            onStaples = { v -> c.appScope.launch { c.settings.setAssumeStaples(v) } })
+            onStaples = { v -> c.appScope.launch { c.settings.setAssumeStaples(v) } }) }
     }
 }
 
@@ -90,13 +98,15 @@ private fun Matches(nav: Nav, cat: Catalog, pantry: Set<String>, settings: AppSe
     var maxMissing by rememberSaveable { mutableIntStateOf(2) }
     var leftover by rememberSaveable { mutableStateOf<String?>(null) }
     if (pantry.isEmpty()) return EmptyState(stringResource(R.string.pantry_empty))
-    val have = remember(pantry, settings.assumeStaples, cat) {
-        pantry + if (settings.assumeStaples) cat.ingredients.values.filter { it.staple }.map { it.id } else emptyList()
+    // Ranked off the main thread; the previous matches stay on screen until the new ones are ready.
+    val ranked by produceState<List<PantryMatch>?>(null, cat, pantry, settings.assumeStaples, leftover, maxMissing, settings.diets) {
+        value = withContext(Dispatchers.Default) {
+            val have = pantry + if (settings.assumeStaples) cat.ingredients.values.filter { it.staple }.map { it.id } else emptyList()
+            val candidates = cat.recipes.forDiet(settings.diets).map { PantryCandidate(it.id, it.ingredientIds) }
+            PantryMatcher.rank(candidates, have, setOfNotNull(leftover), cat.substitutionSets, maxMissing)
+        }
     }
-    val results = remember(cat, have, leftover, maxMissing, settings.diets) {
-        val candidates = cat.recipes.forDiet(settings.diets).map { PantryCandidate(it.id, it.ingredientIds) }
-        PantryMatcher.rank(candidates, have, setOfNotNull(leftover), cat.substitutionSets, maxMissing)
-    }
+    val results = ranked ?: return
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 24.dp)) {
         item {
             Text(stringResource(R.string.pantry_leftover), Modifier.padding(start = 16.dp, top = 12.dp), style = MaterialTheme.typography.titleSmall)
@@ -127,7 +137,7 @@ private fun Matches(nav: Nav, cat: Catalog, pantry: Set<String>, settings: AppSe
                     }
                 }
             }
-            RecipeRow(r, cat.countryName(r.country), onClick = { nav.recipe(r.id) }, subtitle = sub)
+            RecipeRow(r, cat.countryName(r.country), onClick = { nav.recipe(r.id) }, modifier = Modifier.animateItem(), subtitle = sub)
         }
     }
 }
@@ -136,9 +146,11 @@ private fun Matches(nav: Nav, cat: Catalog, pantry: Set<String>, settings: AppSe
 private fun PantryItems(cat: Catalog, pantry: Set<String>, settings: AppSettings, onToggle: (String, Boolean) -> Unit, onClear: () -> Unit, onStaples: (Boolean) -> Unit) {
     var q by rememberSaveable { mutableStateOf("") }
     val all = remember(cat) { cat.ingredients.values.sortedBy { it.name } }
+    // Names are normalised once, on the first letter typed, not again for every letter.
+    val searchable by remember(all) { lazy(LazyThreadSafetyMode.NONE) { all.associate { i -> i.id to (listOf(i.name) + i.aka).map(TextNorm::norm) } } }
     val filtered = remember(all, q) {
         val t = TextNorm.norm(q)
-        if (t.isEmpty()) all else all.filter { i -> TextNorm.norm(i.name).contains(t) || i.aka.any { TextNorm.norm(it).contains(t) } || i.id.contains(t.replace(' ', '_')) }
+        if (t.isEmpty()) all else all.filter { i -> searchable.getValue(i.id).any { it.contains(t) } || i.id.contains(t.replace(' ', '_')) }
     }
     val grouped = remember(filtered) { filtered.groupBy { it.aisle }.toSortedMap(compareBy { GroceryMerger.aisleRank(it) }) }
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 24.dp)) {

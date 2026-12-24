@@ -47,20 +47,18 @@ android {
     }
 
     buildTypes {
-        // Fast build for trying the app on a phone: optimised like release (not debuggable, no debug tooling),
-        // signed with the debug key. Not for distribution.
-        create("preview") {
-            initWith(getByName("release"))
-            isMinifyEnabled = false
-            isShrinkResources = false
-            signingConfig = signingConfigs.getByName("debug")
-            matchingFallbacks += "release"
-        }
         release {
             isMinifyEnabled = true
             isShrinkResources = true
             if (keystoreProps.isNotEmpty()) signingConfig = signingConfigs.getByName("release")
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+        }
+        // For trying the app on a phone: exactly the release build (R8 included, which is what makes Compose fast),
+        // signed with the debug key. Not for distribution.
+        create("preview") {
+            initWith(getByName("release"))
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += "release"
         }
     }
     compileOptions {

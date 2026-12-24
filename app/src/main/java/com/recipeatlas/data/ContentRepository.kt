@@ -1,6 +1,7 @@
 package com.recipeatlas.data
 
 import android.content.Context
+import android.util.LruCache
 import com.recipeatlas.data.content.PackImporter
 import com.recipeatlas.data.db.AppDatabase
 import com.recipeatlas.data.db.CollectionEntity
@@ -179,8 +180,13 @@ class ContentRepository(
         return Catalog(lang, recipes, ingredients, countries, cuisines, subs, collections, badges)
     }
 
+    /** Recently opened recipes, so going back to one (or on to Cook mode) shows it at once. Own recipes are left out: they can be edited. */
+    private val recent = LruCache<String, RecipeDetail>(16)
+
+    fun recentRecipe(id: String): RecipeDetail? = recent.get("$id|${language.value}")
+
     fun recipe(id: String): Flow<RecipeDetail?> = combine(dao.recipe(id), language) { r, lang -> r to lang }
-        .map { (r, lang) -> r?.let { detail(it, lang) } }
+        .map { (r, lang) -> r?.let { e -> detail(e, lang).also { if (!it.isUser) recent.put("$id|$lang", it) } } }
         .flowOn(Dispatchers.IO)
 
     suspend fun recipeOnce(id: String): RecipeDetail? = withContext(Dispatchers.IO) {

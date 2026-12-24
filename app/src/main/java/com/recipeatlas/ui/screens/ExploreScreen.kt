@@ -1,5 +1,6 @@
 package com.recipeatlas.ui.screens
 
+import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -36,6 +37,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -53,6 +55,7 @@ import com.recipeatlas.R
 import com.recipeatlas.data.Catalog
 import com.recipeatlas.data.RecipeCollection
 import com.recipeatlas.data.prefs.AppSettings
+import com.recipeatlas.domain.Diet
 import com.recipeatlas.domain.RecipeSearch
 import com.recipeatlas.domain.RecipeSummary
 import com.recipeatlas.ui.Nav
@@ -61,9 +64,12 @@ import com.recipeatlas.ui.common.EmptyState
 import com.recipeatlas.ui.common.RecipeCarousel
 import com.recipeatlas.ui.common.SectionHeader
 import com.recipeatlas.ui.common.SummaryArt
+import com.recipeatlas.ui.common.contentWidth
 import com.recipeatlas.ui.common.dietLabel
 import com.recipeatlas.ui.common.flagEmoji
 import java.time.LocalDate
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 private val RegionOrder = listOf("Asia", "Middle East", "Europe", "Africa", "Americas", "Oceania")
 
@@ -72,18 +78,24 @@ fun ExploreScreen(nav: Nav, settings: AppSettings) {
     val catalog by catalogState()
     val favs by favoritesState()
     val c = rememberContainer()
-    val log by c.user.cookLog.collectAsState(initial = emptyList())
+    val log by c.user.cookLog.collectAsState()
     val cat = catalog ?: return EmptyState(stringResource(R.string.loading_content))
     val favSet = remember(favs) { favs.toSet() }
-    val visible = remember(cat, settings.diets) { cat.recipes.filterNot { it.isUser }.forDiet(settings.diets) }
     val today = remember { LocalDate.now() }
     var region by rememberSaveable { mutableStateOf("Asia") }
-    // Heavy list work is done once per catalog/day, not on every recomposition of the scrolling list.
-    val rows = remember(cat, visible, today) { ExploreRows.build(cat, visible, today) }
+    // Built off the main thread and kept for the next visit, so switching back to this tab costs nothing.
+    val built by produceState(ExploreRows.kept(cat, settings.diets, today), cat, settings.diets, today) {
+        value = ExploreRows.kept(cat, settings.diets, today) ?: withContext(Dispatchers.Default) { ExploreRows.build(cat, settings.diets, today) }
+    }
+    val rows = built ?: return
     val recent = remember(log, cat) { log.map { it.recipeId }.distinct().mapNotNull { cat.byId[it] }.take(12) }
 
     LazyColumn(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars), contentPadding = PaddingValues(bottom = 24.dp)) {
-        item {
+        // Keys keep the scroll position when a row appears or goes; content types let rows reuse each other's views.
+        fun header(key: String, content: @Composable () -> Unit) = item("h-$key", "header") { content() }
+        fun carousel(key: String, list: List<RecipeSummary>) =
+            item("c-$key", "carousel") { RecipeCarousel(list, cat::countryName, favSet, nav::recipe) }
+        item("top") {
             Column(Modifier.padding(16.dp)) {
                 Text(stringResource(R.string.explore_greeting), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(12.dp))
@@ -95,35 +107,35 @@ fun ExploreScreen(nav: Nav, settings: AppSettings) {
                 }
             }
         }
-        if (visible.isEmpty()) {
+        if (rows.isEmpty) {
             item { EmptyState(stringResource(R.string.no_results), Modifier.height(240.dp)) }
             return@LazyColumn
         }
         rows.dishOfDay?.let { dod ->
-            item { SectionHeader(stringResource(R.string.dish_of_day)) }
-            item { HeroCard(dod, cat) { nav.recipe(dod.id) } }
+            header("day") { SectionHeader(stringResource(R.string.dish_of_day)) }
+            item("hero") { HeroCard(dod, cat) { nav.recipe(dod.id) } }
         }
         // One row per collection whose date window is open (e.g. Christmas, Winter), each under its own title.
         rows.seasonal.forEach { (col, picks) ->
-            item { SectionHeader(col.title, action = stringResource(R.string.see_all)) { nav.search(SearchRoute(collection = col.id)) } }
-            item { RecipeCarousel(picks, cat::countryName, favSet, nav::recipe) }
+            header(col.id) { SectionHeader(col.title, action = stringResource(R.string.see_all)) { nav.search(SearchRoute(collection = col.id)) } }
+            carousel(col.id, picks)
         }
         if (rows.seasonal.isEmpty() && rows.inSeason.isNotEmpty()) {
-            item { SectionHeader(stringResource(R.string.in_season)) }
-            item { RecipeCarousel(rows.inSeason, cat::countryName, favSet, nav::recipe) }
+            header("season") { SectionHeader(stringResource(R.string.in_season)) }
+            carousel("season", rows.inSeason)
         }
         if (recent.isNotEmpty()) {
-            item { SectionHeader(stringResource(R.string.recently_cooked), action = stringResource(R.string.see_all)) { nav.list("history") } }
-            item { RecipeCarousel(recent, cat::countryName, favSet, nav::recipe) }
+            header("recent") { SectionHeader(stringResource(R.string.recently_cooked), action = stringResource(R.string.see_all)) { nav.list("history") } }
+            carousel("recent", recent)
         }
         if (rows.quick.isNotEmpty()) {
-            item { SectionHeader(stringResource(R.string.quick_meals), action = stringResource(R.string.see_all)) { nav.search(SearchRoute(quick = true)) } }
-            item { RecipeCarousel(rows.quick, cat::countryName, favSet, nav::recipe) }
+            header("quick") { SectionHeader(stringResource(R.string.quick_meals), action = stringResource(R.string.see_all)) { nav.search(SearchRoute(quick = true)) } }
+            carousel("quick", rows.quick)
         }
         val cols = rows.collections
         if (cols.isNotEmpty()) {
-            item { SectionHeader(stringResource(R.string.collections)) }
-            item {
+            header("collections") { SectionHeader(stringResource(R.string.collections)) }
+            item("collections") {
                 LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     items(cols, key = { it.id }) { col ->
                         val cover = col.recipeIds.firstNotNullOfOrNull { cat.byId[it] }
@@ -132,16 +144,16 @@ fun ExploreScreen(nav: Nav, settings: AppSettings) {
                 }
             }
         }
-        item { SectionHeader(stringResource(R.string.cuisines)) }
-        item {
+        header("cuisines") { SectionHeader(stringResource(R.string.cuisines)) }
+        item("regions") {
             LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 items(RegionOrder) { r -> FilterChip(selected = r == region, onClick = { region = r }, label = { Text(stringResource(regionLabel(r))) }) }
             }
         }
-        item { CuisineGrid(cat, region, visible) { nav.search(SearchRoute(cuisine = it)) } }
+        item("cuisines") { CuisineGrid(cat, region, rows.perCuisine) { nav.search(SearchRoute(cuisine = it)) } }
         val byCourse = rows.byCourse
-        item { SectionHeader(stringResource(R.string.all_recipes), action = stringResource(R.string.see_all)) { nav.search() } }
-        item {
+        header("all") { SectionHeader(stringResource(R.string.all_recipes), action = stringResource(R.string.see_all)) { nav.search() } }
+        item("courses") {
             LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 items(com.recipeatlas.ui.common.Courses.filter { byCourse.containsKey(it) }) { course ->
                     FilterChip(selected = false, onClick = { nav.search(SearchRoute(course = course)) },
@@ -166,15 +178,26 @@ private fun List<RecipeSummary>.shuffledStable(seed: Long) = shuffled(kotlin.ran
 
 /** Everything the Explore list derives from the catalog, computed in one pass. */
 private class ExploreRows(
+    private val builtFor: Triple<Catalog, Set<Diet>, LocalDate>,
     val dishOfDay: RecipeSummary?,
     val seasonal: List<Pair<RecipeCollection, List<RecipeSummary>>>,
     val inSeason: List<RecipeSummary>,
     val quick: List<RecipeSummary>,
     val collections: List<RecipeCollection>,
     val byCourse: Map<String, List<RecipeSummary>>,
+    val perCuisine: Map<String, Int>,
 ) {
+    val isEmpty get() = byCourse.isEmpty()
+
     companion object {
-        fun build(cat: Catalog, visible: List<RecipeSummary>, today: LocalDate): ExploreRows {
+        @Volatile private var last: ExploreRows? = null
+
+        /** The rows of the previous visit if nothing they depend on has changed. */
+        fun kept(cat: Catalog, diets: Set<Diet>, today: LocalDate) =
+            last?.takeIf { it.builtFor.first === cat && it.builtFor.second == diets && it.builtFor.third == today }
+
+        fun build(cat: Catalog, diets: Set<Diet>, today: LocalDate): ExploreRows {
+            val visible = cat.recipes.filterNot { it.isUser }.forDiet(diets)
             val day = today.toEpochDay()
             val visibleById = visible.associateBy { it.id }
             val seasonal = cat.collections.filter { inWindow(it.from, it.to, today, it.dates) }
@@ -185,13 +208,15 @@ private class ExploreRows(
             val inSeason = if (seasonal.isEmpty()) visible.filter { it.seasons.any { s -> s in seasonTags } }.shuffledStable(day).take(15) else emptyList()
             val quick = visible.filter { it.totalMin in 1..30 }.shuffledStable(day + 1).take(15)
             return ExploreRows(
+                builtFor = Triple(cat, diets, today),
                 dishOfDay = RecipeSearch.dishOfDay(visible, day),
                 seasonal = seasonal,
                 inSeason = inSeason,
                 quick = quick,
                 collections = cat.collections.filter { col -> col.recipeIds.any { it in visibleById } },
                 byCourse = visible.groupBy { it.course },
-            )
+                perCuisine = visible.groupingBy { it.cuisine }.eachCount(),
+            ).also { last = it }
         }
     }
 }
@@ -211,7 +236,8 @@ private fun SearchBarButton(onClick: () -> Unit) {
 private fun HeroCard(r: RecipeSummary, cat: Catalog, onClick: () -> Unit) {
     Card(onClick = onClick, modifier = Modifier.padding(horizontal = 16.dp).fillMaxWidth(), shape = MaterialTheme.shapes.large) {
         Box {
-            SummaryArt(r, Modifier.fillMaxWidth().aspectRatio(16f / 10f))
+            val w = contentWidth() - 32.dp
+            SummaryArt(r, w, w * 0.625f, Modifier.fillMaxWidth().aspectRatio(16f / 10f))
             Box(Modifier.fillMaxWidth().height(110.dp).align(Alignment.BottomCenter)
                 .background(Brush.verticalGradient(listOf(Color.Transparent, Color.Black.copy(alpha = 0.65f)))))
             Column(Modifier.align(Alignment.BottomStart).padding(16.dp)) {
@@ -227,7 +253,7 @@ private fun HeroCard(r: RecipeSummary, cat: Catalog, onClick: () -> Unit) {
 private fun CollectionCard(title: String, count: Int, cover: RecipeSummary?, onClick: () -> Unit) {
     Card(onClick = onClick, modifier = Modifier.width(220.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer)) {
         Row(Modifier.padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
-            if (cover != null) SummaryArt(cover, Modifier.size(56.dp).clip(MaterialTheme.shapes.small), w = 56.dp, h = 56.dp)
+            if (cover != null) SummaryArt(cover, 56.dp, 56.dp, Modifier.size(56.dp).clip(MaterialTheme.shapes.small))
             Column(Modifier.padding(start = 10.dp)) {
                 Text(title, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold, maxLines = 2, overflow = TextOverflow.Ellipsis, color = MaterialTheme.colorScheme.onTertiaryContainer)
                 Text(pluralStringResource(R.plurals.recipes_count, count, count), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onTertiaryContainer)
@@ -237,13 +263,12 @@ private fun CollectionCard(title: String, count: Int, cover: RecipeSummary?, onC
 }
 
 @Composable
-private fun CuisineGrid(cat: Catalog, region: String, visible: List<RecipeSummary>, onOpen: (String) -> Unit) {
-    val counts = remember(visible) { visible.groupingBy { it.cuisine }.eachCount() }
+private fun CuisineGrid(cat: Catalog, region: String, counts: Map<String, Int>, onOpen: (String) -> Unit) {
     val list = remember(cat, region, counts) {
         cat.cuisines.values.filter { cu -> cat.countries[cu.country]?.region == region && (counts[cu.id] ?: 0) > 0 }
             .sortedWith(compareBy({ cat.countryName(it.country) }, { it.name }))
     }
-    Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+    Column(Modifier.animateContentSize().padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         list.chunked(2).forEach { row ->
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 row.forEach { cu ->

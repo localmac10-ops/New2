@@ -1,6 +1,11 @@
 package com.recipeatlas.ui.screens
 
 import android.content.Intent
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -56,8 +61,8 @@ import androidx.compose.material3.SegmentedButtonDefaults
 import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
-import androidx.compose.material3.Text
 import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -93,6 +98,8 @@ import com.recipeatlas.ui.common.AmountFormatter
 import com.recipeatlas.ui.common.EmptyState
 import com.recipeatlas.ui.common.Pill
 import com.recipeatlas.ui.common.RecipeImage
+import com.recipeatlas.ui.common.SummaryArt
+import com.recipeatlas.ui.common.contentWidth
 import com.recipeatlas.ui.common.courseLabel
 import com.recipeatlas.ui.common.dietLabel
 import com.recipeatlas.ui.common.difficultyLabel
@@ -102,25 +109,33 @@ import com.recipeatlas.ui.common.formatMinutes
 import com.recipeatlas.ui.common.headlineDiets
 import com.recipeatlas.ui.common.rememberAmountFormatter
 import com.recipeatlas.ui.common.spiceLabel
-import kotlinx.coroutines.launch
 import java.time.LocalDate
 import kotlin.math.roundToInt
+import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun RecipeScreen(nav: Nav, id: String, settings: AppSettings) {
     val c = rememberContainer()
-    val detailFlow = remember(id) { c.content.recipe(id) }
-    val detail by detailFlow.collectAsState(initial = null)
+    val loaded by recipeState(id)
     val catalog by catalogState()
     val favs by favoritesState()
-    val pantry by c.user.pantry.collectAsState(initial = emptyList())
+    val pantry by c.user.pantry.collectAsState()
     val cat = catalog
-    val r = detail
+    val r = loaded?.recipe
+    // What the lists already know is shown at once, in the same place, while the full recipe is read.
+    val known = cat?.byId?.get(id)
+    if (r == null && loaded == null && known != null) {
+        Column {
+            SummaryArt(known, contentWidth(), contentWidth() * 0.75f, Modifier.fillMaxWidth().aspectRatio(4f / 3f), known.title)
+            Text(known.title, Modifier.padding(16.dp), style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
+        }
+        return
+    }
     if (r == null || cat == null) {
         Column(Modifier.statusBarsPadding()) {
             IconButton(onClick = nav.back) { Icon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.back)) }
-            EmptyState(stringResource(if (cat == null) R.string.loading_content else R.string.recipe_missing))
+            if (loaded != null) EmptyState(stringResource(if (cat == null) R.string.loading_content else R.string.recipe_missing))
         }
         return
     }
@@ -136,13 +151,14 @@ fun RecipeScreen(nav: Nav, id: String, settings: AppSettings) {
     val ctx = LocalContext.current
     val res = LocalResources.current
     val isFav = r.id in favs
+    val groups = remember(r) { r.lines.withIndex().groupBy { it.value.group } }
     val groceryTitle = stringResource(R.string.grocery_list_title, LocalDate.now().toString())
 
     Box(Modifier.fillMaxSize()) {
         LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 96.dp)) {
             item {
                 Box {
-                    RecipeImage(r.id, r.imagePath, r.artVessel, r.artColors, r.course, Modifier.fillMaxWidth().aspectRatio(4f / 3f), r.title)
+                    RecipeImage(r.id, r.imagePath, r.artVessel, r.artColors, r.course, contentWidth(), contentWidth() * 0.75f, Modifier.fillMaxWidth().aspectRatio(4f / 3f), r.title)
                     Row(Modifier.fillMaxWidth().statusBarsPadding().padding(8.dp), horizontalArrangement = Arrangement.SpaceBetween) {
                         RoundIcon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.back), nav.back)
                         Row {
@@ -215,11 +231,10 @@ fun RecipeScreen(nav: Nav, id: String, settings: AppSettings) {
                     }
                 }
             }
-            val groups = r.lines.withIndex().groupBy { it.value.group }
             groups.forEach { (group, lines) ->
                 if (group != null) item { Text(group, Modifier.padding(start = 16.dp, top = 12.dp), style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.primary) }
                 lines.forEach { (idx, line) ->
-                    item(key = "ing$idx") {
+                    item(key = "ing$idx", contentType = "ingredient") {
                         IngredientRow(
                             line = line, name = cat.ingredientName(line.ingredientId),
                             amount = lineText(line, r.servings, servings, units, cat, fmt),
@@ -238,7 +253,7 @@ fun RecipeScreen(nav: Nav, id: String, settings: AppSettings) {
             }
             item { SectionTitle(stringResource(R.string.method)) }
             r.steps.forEachIndexed { i, s ->
-                item(key = "step$i") {
+                item(key = "step$i", contentType = "step") {
                     Row(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                         Box(Modifier.size(28.dp), contentAlignment = Alignment.Center) {
                             StepNumber(i + 1)
@@ -334,7 +349,7 @@ private fun IngredientRow(line: RecipeLine, name: String, amount: String, checke
 @Composable
 private fun RoundIcon(icon: androidx.compose.ui.graphics.vector.ImageVector, desc: String, onClick: () -> Unit) {
     FilledIconButton(onClick = onClick, shape = CircleShape, colors = IconButtonDefaults.filledIconButtonColors(containerColor = MaterialTheme.colorScheme.surface.copy(alpha = 0.85f), contentColor = MaterialTheme.colorScheme.onSurface)) {
-        Icon(icon, desc)
+        AnimatedContent(icon, transitionSpec = { (scaleIn(initialScale = 0.6f) + fadeIn()) togetherWith fadeOut() }, label = "icon") { Icon(it, desc) }
     }
 }
 

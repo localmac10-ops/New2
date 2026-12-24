@@ -95,9 +95,9 @@ fun PassportScreen(nav: Nav) {
     val c = rememberContainer()
     val catalog by catalogState()
     val cat = catalog ?: return EmptyState(stringResource(R.string.loading_content))
-    val log by c.user.cookLog.collectAsState(initial = emptyList())
+    val log by c.user.cookLog.collectAsState()
     val favs by favoritesState()
-    val quiz by c.user.quiz.collectAsState(initial = null)
+    val quiz by c.user.quiz.collectAsState()
     val stats = remember(log) { Passport.stats(log.map { it.toEvent() }, LocalDate.now()) }
     val badges = remember(cat.badges, stats, favs, quiz) {
         Passport.progress(cat.badges, stats, favs.size, quiz?.correct ?: 0).sortedWith(compareBy({ !it.earned }, { -it.fraction }))

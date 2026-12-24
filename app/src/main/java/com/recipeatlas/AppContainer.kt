@@ -23,7 +23,7 @@ class AppContainer(context: Context) {
     val importer = PackImporter(db)
     val settings = SettingsRepository(context)
     val content = ContentRepository(context, db, importer, appScope)
-    val user = UserRepository(db, importer)
+    val user = UserRepository(db, importer, appScope)
     val backup = com.recipeatlas.data.Backup(db, importer)
     val autoBackup = com.recipeatlas.data.AutoBackup(backup, context.filesDir)
     val crashLog = com.recipeatlas.data.CrashLog(

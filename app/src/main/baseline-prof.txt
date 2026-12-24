@@ -1,0 +1,4 @@
+# Compiled ahead of time on the phone (instead of interpreted at first), so the first scrolls and taps are smooth.
+# The libraries bring their own profiles; this adds the app's code.
+HSPLcom/recipeatlas/**->**(**)**
+Lcom/recipeatlas/**;

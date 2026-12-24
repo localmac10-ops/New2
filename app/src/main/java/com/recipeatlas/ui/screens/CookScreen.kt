@@ -6,6 +6,7 @@ import android.speech.tts.TextToSpeech
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
@@ -28,6 +29,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
@@ -51,6 +53,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -67,7 +70,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
-import androidx.compose.foundation.text.KeyboardOptions
 import com.recipeatlas.R
 import com.recipeatlas.data.Catalog
 import com.recipeatlas.data.RecipeDetail
@@ -81,22 +83,21 @@ import com.recipeatlas.ui.Nav
 import com.recipeatlas.ui.common.AmountFormatter
 import com.recipeatlas.ui.common.EmptyState
 import com.recipeatlas.ui.common.rememberAmountFormatter
-import kotlinx.coroutines.launch
 import java.util.Locale
+import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun CookScreen(nav: Nav, id: String, servings: Int, settings: AppSettings) {
     val c = rememberContainer()
-    val flow = remember(id) { c.content.recipe(id) }
-    val detail by flow.collectAsState(initial = null)
+    val loaded by recipeState(id)
     val catalog by catalogState()
-    val r = detail
+    val r = loaded?.recipe
     val cat = catalog
     if (r == null || cat == null || r.steps.isEmpty()) {
         Column(Modifier.statusBarsPadding()) {
             IconButton(onClick = nav.back) { Icon(Icons.Filled.Close, stringResource(R.string.close)) }
-            EmptyState(stringResource(R.string.loading_content))
+            if (loaded != null) EmptyState(stringResource(if (cat == null) R.string.loading_content else R.string.recipe_missing))
         }
         return
     }
@@ -108,7 +109,7 @@ fun CookScreen(nav: Nav, id: String, servings: Int, settings: AppSettings) {
     val pager = rememberPagerState { r.steps.size }
     val scope = rememberCoroutineScope()
     val timers by c.timers.timers.collectAsState()
-    val now by c.timers.now.collectAsState()
+    val now = c.timers.now.collectAsState()
     var speaking by rememberSaveable { mutableStateOf(false) }
     var finishDialog by remember { mutableStateOf(false) }
     var customTimer by remember { mutableStateOf(false) }
@@ -163,7 +164,7 @@ fun CookScreen(nav: Nav, id: String, servings: Int, settings: AppSettings) {
             IconButton(onClick = { customTimer = true }) { Icon(Icons.Filled.Timer, stringResource(R.string.custom_timer)) }
         }
         AtlasProgress((pager.currentPage + 1f) / r.steps.size, Modifier.fillMaxWidth())
-        TimerBar(timers, now, onAdd = c.timers::addMinute, onCancel = c.timers::cancel)
+        TimerBar(timers, now::value, onAdd = c.timers::addMinute, onCancel = c.timers::cancel)
 
         BoxWithConstraints(Modifier.weight(1f)) {
             val wide = maxWidth > 600.dp
@@ -255,11 +256,11 @@ private fun StepPage(
 }
 
 @Composable
-private fun TimerBar(timers: List<KitchenTimer>, now: Long, onAdd: (Int) -> Unit, onCancel: (Int) -> Unit) {
-    if (timers.isEmpty()) return
-    LazyRow(Modifier.fillMaxWidth().padding(vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 12.dp)) {
+private fun TimerBar(timers: List<KitchenTimer>, now: () -> Long, onAdd: (Int) -> Unit, onCancel: (Int) -> Unit) {
+    AnimatedVisibility(timers.isNotEmpty()) { LazyRow(Modifier.fillMaxWidth().padding(vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 12.dp)) {
         items(timers, key = { it.id }) { t ->
-            val left = t.remainingSec(now)
+            // The clock ticks four times a second: only a changed second redraws, and only this chip's label.
+            val left by remember(t) { derivedStateOf { t.remainingSec(now()) } }
             InputChip(
                 selected = t.done,
                 onClick = { onAdd(t.id) },
@@ -275,7 +276,7 @@ private fun TimerBar(timers: List<KitchenTimer>, now: Long, onAdd: (Int) -> Unit
                 },
             )
         }
-    }
+    } }
 }
 
 @Composable

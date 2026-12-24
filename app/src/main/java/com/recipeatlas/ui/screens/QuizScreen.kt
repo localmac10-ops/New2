@@ -46,7 +46,7 @@ fun QuizScreen(nav: Nav) {
     val c = rememberContainer()
     val catalog by catalogState()
     val cat = catalog ?: return EmptyState(stringResource(R.string.loading_content))
-    val stat by c.user.quiz.collectAsState(initial = null)
+    val stat by c.user.quiz.collectAsState()
     var seed by rememberSaveable { mutableLongStateOf(System.currentTimeMillis()) }
     val questions = remember(cat, seed) {
         val items = cat.recipes.filterNot { it.isUser }.map { QuizItem(it.id, it.title, it.country, cat.countryName(it.country), cat.cuisineName(it.cuisine)) }

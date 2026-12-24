@@ -65,7 +65,7 @@ fun MeScreen(nav: Nav) {
     val c = rememberContainer()
     val catalog by catalogState()
     val favs by favoritesState()
-    val log by c.user.cookLog.collectAsState(initial = emptyList())
+    val log by c.user.cookLog.collectAsState()
     val cat = catalog
     val favRecipes = remember(cat, favs) { cat?.let { k -> favs.mapNotNull { k.byId[it] } } ?: emptyList() }
     val mine = remember(cat) { cat?.recipes?.filter { it.isUser } ?: emptyList() }
@@ -138,7 +138,7 @@ fun ListScreen(nav: Nav, kind: String) {
 private fun History(modifier: Modifier, nav: Nav) {
     val c = rememberContainer()
     val catalog by catalogState()
-    val log by c.user.cookLog.collectAsState(initial = emptyList())
+    val log by c.user.cookLog.collectAsState()
     var confirm by remember { mutableStateOf<CookLogEntity?>(null) }
     val fmt = remember { DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM) }
     LazyColumn(modifier.fillMaxSize()) {

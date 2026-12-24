@@ -18,12 +18,16 @@ import com.recipeatlas.domain.GroceryNeed
 import com.recipeatlas.domain.IngredientInfo
 import com.recipeatlas.domain.Measure
 import com.recipeatlas.domain.MeasureUnit
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.flow.Flow
-import kotlinx.coroutines.withContext
 import java.time.Instant
 import java.time.ZoneId
 import java.util.UUID
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.withContext
 
 data class UserRecipeDraft(
     val id: String?,
@@ -44,16 +48,20 @@ data class UserRecipeDraft(
     val colors: List<String>,
 )
 
-class UserRepository(private val db: AppDatabase, private val importer: PackImporter) {
+class UserRepository(private val db: AppDatabase, private val importer: PackImporter, scope: CoroutineScope) {
     private val dao = db.user()
 
+    // What several screens show at once is kept in memory: a screen then opens with its real content
+    // instead of an empty first frame that jumps when the database answers.
+    private fun <T> Flow<T>.kept(scope: CoroutineScope, initial: T): StateFlow<T> = stateIn(scope, SharingStarted.Eagerly, initial)
+
     // ---------------- favorites
-    val favorites: Flow<List<String>> = dao.favorites()
+    val favorites: StateFlow<List<String>> = dao.favorites().kept(scope, emptyList())
     suspend fun setFavorite(id: String, fav: Boolean) =
         if (fav) dao.addFavorite(FavoriteEntity(id, System.currentTimeMillis())) else dao.removeFavorite(id)
 
     // ---------------- cook log
-    val cookLog: Flow<List<CookLogEntity>> = dao.cookLog()
+    val cookLog: StateFlow<List<CookLogEntity>> = dao.cookLog().kept(scope, emptyList())
 
     suspend fun logCook(r: RecipeDetail, region: String?, dietMask: Int, now: Long = System.currentTimeMillis()): Long {
         val day = Instant.ofEpochMilli(now).atZone(ZoneId.systemDefault()).toLocalDate().toEpochDay()
@@ -63,7 +71,7 @@ class UserRepository(private val db: AppDatabase, private val importer: PackImpo
     suspend fun deleteCook(id: Long) = dao.deleteCook(id)
 
     // ---------------- pantry
-    val pantry: Flow<List<String>> = dao.pantry()
+    val pantry: StateFlow<List<String>> = dao.pantry().kept(scope, emptyList())
     suspend fun setPantry(id: String, has: Boolean) =
         if (has) dao.addPantry(listOf(PantryItemEntity(id, System.currentTimeMillis()))) else dao.removePantry(id)
     suspend fun addPantry(ids: Collection<String>) = dao.addPantry(ids.map { PantryItemEntity(it, System.currentTimeMillis()) })
@@ -131,7 +139,7 @@ class UserRepository(private val db: AppDatabase, private val importer: PackImpo
     suspend fun deleteList(listId: Long) = db.withTransaction { dao.clearList(listId); dao.deleteList(listId) }
 
     // ---------------- quiz
-    val quiz = dao.quiz()
+    val quiz: StateFlow<QuizStatEntity?> = dao.quiz().kept(scope, null)
     suspend fun recordQuiz(correct: Boolean, run: Int) {
         val q = dao.quizOnce() ?: QuizStatEntity(1, 0, 0, 0)
         dao.saveQuiz(q.copy(answered = q.answered + 1, correct = q.correct + if (correct) 1 else 0, bestRun = maxOf(q.bestRun, run)))

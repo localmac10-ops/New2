@@ -1,5 +1,6 @@
 package com.recipeatlas.ui.screens
 
+import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -46,6 +47,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -61,17 +63,20 @@ import com.recipeatlas.data.Catalog
 import com.recipeatlas.data.db.PlanEntryEntity
 import com.recipeatlas.data.prefs.AppSettings
 import com.recipeatlas.domain.RecipeSearch
+import com.recipeatlas.domain.RecipeSummary
 import com.recipeatlas.ui.Nav
 import com.recipeatlas.ui.common.EmptyState
 import com.recipeatlas.ui.common.RecipeRow
 import com.recipeatlas.ui.common.SummaryArt
 import com.recipeatlas.ui.common.rememberAmountFormatter
-import kotlinx.coroutines.launch
 import java.time.DayOfWeek
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
 import java.time.temporal.TemporalAdjusters
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 private val PlanSlots = listOf("breakfast", "lunch", "dinner", "snack")
 private const val DEFAULT_PLAN_SERVINGS = 2
@@ -86,7 +91,7 @@ fun PlannerScreen(nav: Nav, settings: AppSettings) {
     val monday = remember(weekOffset) { LocalDate.now().with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY)).plusWeeks(weekOffset.toLong()) }
     val planFlow = remember(monday) { c.user.plan(monday.toEpochDay(), monday.toEpochDay() + 6) }
     val plan by planFlow.collectAsState(initial = emptyList())
-    val pantry by c.user.pantry.collectAsState(initial = emptyList())
+    val pantry by c.user.pantry.collectAsState()
     var picking by remember { mutableStateOf<Pair<Long, String>?>(null) }
     var skipPantry by rememberSaveable { mutableStateOf(true) }
     val fmt = rememberAmountFormatter()
@@ -164,7 +169,7 @@ private fun SlotRow(
     onAdd: () -> Unit, onOpen: (String) -> Unit, onServings: (PlanEntryEntity, Int) -> Unit, onRemove: (PlanEntryEntity) -> Unit,
 ) {
     Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)) {
-        Column(Modifier.padding(horizontal = 12.dp, vertical = 8.dp)) {
+        Column(Modifier.animateContentSize().padding(horizontal = 12.dp, vertical = 8.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(stringResource(slotLabel(slot)), Modifier.weight(1f), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 TextButton(onClick = onAdd) { Icon(Icons.Filled.Add, null, Modifier.size(18.dp)); Text(stringResource(R.string.plan_empty_slot)) }
@@ -172,7 +177,7 @@ private fun SlotRow(
             entries.forEach { e ->
                 val r = cat.byId[e.recipeId]
                 Row(Modifier.fillMaxWidth().padding(vertical = 2.dp), verticalAlignment = Alignment.CenterVertically) {
-                    if (r != null) SummaryArt(r, Modifier.size(40.dp).clip(RoundedCornerShape(8.dp)), w = 40.dp, h = 40.dp)
+                    if (r != null) SummaryArt(r, 40.dp, 40.dp, Modifier.size(40.dp).clip(RoundedCornerShape(8.dp)))
                     Text(r?.title ?: stringResource(R.string.recipe_missing), Modifier.weight(1f).padding(horizontal = 8.dp).clickable { if (r != null) onOpen(r.id) },
                         style = MaterialTheme.typography.bodyLarge, maxLines = 2, overflow = TextOverflow.Ellipsis)
                     IconButton(onClick = { if (e.servings > 1) onServings(e, e.servings - 1) }, Modifier.size(32.dp)) { Icon(Icons.Filled.Remove, null, Modifier.size(18.dp)) }
@@ -189,16 +194,20 @@ private fun SlotRow(
 fun RecipePicker(cat: Catalog, settings: AppSettings, onPick: (String) -> Unit) {
     var q by rememberSaveable { mutableStateOf("") }
     val favs by favoritesState()
-    val list = remember(cat, q, favs, settings.diets) {
-        val base = cat.recipes.forDiet(settings.diets)
-        if (q.isBlank()) base.sortedByDescending { it.id in favs } else RecipeSearch.search(base, q)
+    // Off the main thread, so typing stays fluid; the previous list stays until the new one is ready.
+    val list by produceState(emptyList<RecipeSummary>(), cat, q, favs, settings.diets) {
+        value = withContext(Dispatchers.Default) {
+            val base = cat.recipes.forDiet(settings.diets)
+            val favSet = favs.toSet()
+            (if (q.isBlank()) base.sortedByDescending { it.id in favSet } else RecipeSearch.search(base, q)).take(200)
+        }
     }
     Column(Modifier.fillMaxHeight(0.9f).navigationBarsPadding()) {
         OutlinedTextField(q, { q = it.take(60) }, Modifier.fillMaxWidth().padding(horizontal = 16.dp), singleLine = true,
             leadingIcon = { Icon(Icons.Filled.Search, null) }, placeholder = { Text(stringResource(R.string.search_hint)) })
         Spacer(Modifier.height(8.dp))
         LazyColumn {
-            items(list.take(200), key = { it.id }) { r -> RecipeRow(r, cat.countryName(r.country), onClick = { onPick(r.id) }) }
+            items(list, key = { it.id }) { r -> RecipeRow(r, cat.countryName(r.country), onClick = { onPick(r.id) }) }
         }
     }
 }

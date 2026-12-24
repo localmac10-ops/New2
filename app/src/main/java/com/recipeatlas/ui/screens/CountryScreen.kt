@@ -43,7 +43,7 @@ fun CountryScreen(nav: Nav, code: String) {
     val catalog by catalogState()
     val cat = catalog ?: return EmptyState(stringResource(R.string.loading_content))
     val country = cat.countries[code]
-    val log by c.user.cookLog.collectAsState(initial = emptyList())
+    val log by c.user.cookLog.collectAsState()
     val cooked = remember(log, code) { log.count { it.country == code } }
     val recipes = remember(cat, code) { cat.recipes.filter { it.country == code }.sortedBy { it.title } }
     val cuisines = remember(cat, code) { cat.cuisines.values.filter { it.country == code }.sortedBy { it.name } }

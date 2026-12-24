@@ -91,10 +91,10 @@ fun GroceryScreen(nav: Nav) {
             val grouped = items.groupBy { it.aisle }.toSortedMap(compareBy { GroceryMerger.aisleRank(it) })
             grouped.forEach { (aisle, list) ->
                 item(key = "a$aisle") {
-                    Text(aisleNames[aisle] ?: aisle, Modifier.padding(start = 16.dp, top = 12.dp, bottom = 4.dp), style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.primary)
+                    Text(aisleNames[aisle] ?: aisle, Modifier.animateItem().padding(start = 16.dp, top = 12.dp, bottom = 4.dp), style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.primary)
                 }
                 items(list.sortedWith(compareBy({ it.checked }, { it.position })), key = { it.id }) { item ->
-                    Row(Modifier.fillMaxWidth().clickable { c.appScope.launch { c.user.checkItem(item.id, !item.checked) } }.padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Row(Modifier.animateItem().fillMaxWidth().clickable { c.appScope.launch { c.user.checkItem(item.id, !item.checked) } }.padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
                         Checkbox(item.checked, { v -> c.appScope.launch { c.user.checkItem(item.id, v) } })
                         Text(item.name, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge,
                             textDecoration = if (item.checked) TextDecoration.LineThrough else null,

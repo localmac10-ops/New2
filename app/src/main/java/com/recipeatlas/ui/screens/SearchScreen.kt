@@ -1,15 +1,19 @@
 package com.recipeatlas.ui.screens
 
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
@@ -38,7 +42,6 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -50,18 +53,12 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.compose.foundation.layout.WindowInsets
-import androidx.compose.foundation.layout.statusBars
-import androidx.compose.foundation.layout.windowInsetsPadding
 import com.recipeatlas.R
 import com.recipeatlas.data.Catalog
-import com.recipeatlas.domain.RecipeSummary
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.delay
-import kotlinx.coroutines.withContext
 import com.recipeatlas.data.prefs.AppSettings
 import com.recipeatlas.domain.Diet
 import com.recipeatlas.domain.RecipeSearch
+import com.recipeatlas.domain.RecipeSummary
 import com.recipeatlas.domain.SearchFilters
 import com.recipeatlas.ui.Nav
 import com.recipeatlas.ui.SearchRoute
@@ -73,6 +70,9 @@ import com.recipeatlas.ui.common.dietLabel
 import com.recipeatlas.ui.common.difficultyLabel
 import com.recipeatlas.ui.common.flagEmoji
 import com.recipeatlas.ui.common.spiceLabel
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.withContext
 
 private fun runSearch(cat: Catalog, query: String, f: FState, cuisine: String?, country: String?, collection: String?, tag: String?): List<RecipeSummary> {
     val col = collection?.let { id -> cat.collections.firstOrNull { it.id == id }?.recipeIds?.toSet() }
@@ -118,12 +118,11 @@ fun SearchScreen(nav: Nav, route: SearchRoute, settings: AppSettings) {
     val fstate = FState(dietMask, courses.toSet(), maxMin.takeIf { it > 0 }, maxDiff.takeIf { it > 0 }, maxSpice.takeIf { it >= 0 })
 
     // Typing is debounced and the search runs off the main thread; the previous results stay on screen until the new ones are ready.
-    val results by produceState(
-        initialValue = runSearch(cat, query, fstate, cuisine, country, collection, tag),
-        cat, query, fstate, cuisine, country, collection, tag,
-    ) {
+    // Only the very first list is computed in place, so returning from a recipe keeps the scroll position.
+    var results by remember { mutableStateOf(runSearch(cat, query, fstate, cuisine, country, collection, tag)) }
+    LaunchedEffect(cat, query, fstate, cuisine, country, collection, tag) {
         if (query.isNotBlank()) delay(120)
-        value = withContext(Dispatchers.Default) { runSearch(cat, query, fstate, cuisine, country, collection, tag) }
+        results = withContext(Dispatchers.Default) { runSearch(cat, query, fstate, cuisine, country, collection, tag) }
     }
     LaunchedEffect(Unit) { if (route == SearchRoute()) runCatching { focus.requestFocus() } }
 
@@ -220,5 +219,7 @@ private fun FilterGroup(title: String, content: @Composable () -> Unit) {
 fun DietInfo() {
     var open by remember { mutableStateOf(false) }
     TextButton(onClick = { open = !open }) { Text(stringResource(R.string.diet_info_title)) }
-    if (open) Text(stringResource(R.string.diet_info_body), Modifier.padding(bottom = 16.dp), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    AnimatedVisibility(open) {
+        Text(stringResource(R.string.diet_info_body), Modifier.padding(bottom = 16.dp), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    }
 }

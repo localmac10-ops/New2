@@ -1,5 +1,7 @@
 package com.recipeatlas.ui.screens
 
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
@@ -12,8 +14,8 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.State
-import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -24,10 +26,13 @@ import com.recipeatlas.AppContainer
 import com.recipeatlas.R
 import com.recipeatlas.container
 import com.recipeatlas.data.Catalog
+import com.recipeatlas.data.RecipeDetail
 import com.recipeatlas.domain.Diet
 import com.recipeatlas.domain.RecipeSummary
+import com.recipeatlas.ui.Motion
 import java.time.LocalDate
 import java.time.MonthDay
+import kotlinx.coroutines.flow.map
 
 @Composable
 fun rememberContainer(): AppContainer {
@@ -43,7 +48,18 @@ fun catalogState(): State<Catalog?> {
 }
 
 @Composable
-fun favoritesState(): State<List<String>> = rememberContainer().user.favorites.collectAsState(initial = emptyList())
+fun favoritesState(): State<List<String>> = rememberContainer().user.favorites.collectAsState()
+
+/** A recipe that has been looked up: [recipe] is null when it does not exist (any more). */
+class LoadedRecipe(val recipe: RecipeDetail?)
+
+/** Null only while the recipe is still being read, so screens can tell "loading" from "missing". */
+@Composable
+fun recipeState(id: String): State<LoadedRecipe?> {
+    val content = rememberContainer().content
+    val flow = remember(id) { content.recipe(id).map { LoadedRecipe(it) } }
+    return flow.collectAsState(initial = remember(id) { content.recentRecipe(id)?.let(::LoadedRecipe) })
+}
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -89,10 +105,13 @@ fun currentSeasons(today: LocalDate = LocalDate.now()): Set<String> = when (toda
 
 /** Neutral track, no end dot: the default light-green track read as a full bar at 0%. */
 @Composable
-fun AtlasProgress(fraction: Float, modifier: Modifier = Modifier) = LinearProgressIndicator(
-    progress = { fraction },
-    modifier = modifier,
-    trackColor = MaterialTheme.colorScheme.surfaceVariant,
-    gapSize = 0.dp,
-    drawStopIndicator = {},
-)
+fun AtlasProgress(fraction: Float, modifier: Modifier = Modifier) {
+    val shown = animateFloatAsState(fraction, tween(Motion.TOTAL_MS, easing = Motion.Easing), label = "progress")
+    LinearProgressIndicator(
+        progress = { shown.value },
+        modifier = modifier,
+        trackColor = MaterialTheme.colorScheme.surfaceVariant,
+        gapSize = 0.dp,
+        drawStopIndicator = {},
+    )
+}
