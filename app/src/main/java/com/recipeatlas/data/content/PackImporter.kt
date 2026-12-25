@@ -65,11 +65,7 @@ class PackImporter(private val db: AppDatabase) {
     suspend fun recomputeAnalysis() {
         val dao = db.content()
         val infos = dao.ingredients().associate { it.id to it.toInfo() }
-        val all = db.query("SELECT id FROM recipe", null).use { c ->
-            buildList { while (c.moveToNext()) add(c.getString(0)) }
-        }
-        val updated = dao.recipesOnce(all).map { r -> analyzed(r, infos) }
-        dao.insertRecipes(updated)
+        dao.insertRecipes(dao.allRecipesOnce().map { r -> analyzed(r, infos) })
     }
 
     private fun analyzed(r: RecipeEntity, infos: Map<String, com.recipeatlas.domain.IngredientInfo>): RecipeEntity {

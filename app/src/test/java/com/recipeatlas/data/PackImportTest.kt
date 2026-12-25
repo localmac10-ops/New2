@@ -5,6 +5,7 @@ import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import com.recipeatlas.data.content.PackImporter
 import com.recipeatlas.data.db.AppDatabase
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -19,7 +20,10 @@ import org.robolectric.annotation.Config
 @Config(sdk = [35])
 class PackImportTest {
     private val ctx = ApplicationProvider.getApplicationContext<Context>()
-    private val db = Room.inMemoryDatabaseBuilder(ctx, AppDatabase::class.java).allowMainThreadQueries().build()
+    private var mostValues = 0
+    private val db = Room.inMemoryDatabaseBuilder(ctx, AppDatabase::class.java).allowMainThreadQueries()
+        .setQueryCallback({ _, args -> mostValues = maxOf(mostValues, args.size) }, Runnable::run)
+        .build()
 
     @After fun close() = db.close()
 
@@ -32,10 +36,12 @@ class PackImportTest {
 
         importer.import(pack, packDir = null)
         importer.import(pack, packDir = null)
+        // SQLite up to Android 11 refuses a query with more than 999 values; the newer one used by this test does not.
+        assertTrue("a query binds $mostValues values", mostValues in 1..999)
 
         val dao = db.content()
         assertEquals(pack.version, dao.pack(PackImporter.CORE_PACK)?.version)
-        assertEquals(pack.recipes.size, dao.recipesOnce(pack.recipes.map { it.id }).size)
+        assertEquals(pack.recipes.size, dao.recipeIndex().first().size)
         assertTrue(pack.ingredients.isNotEmpty())
     }
 

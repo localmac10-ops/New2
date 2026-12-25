@@ -41,6 +41,8 @@ interface ContentDao {
     fun recipeIndex(): Flow<List<RecipeIndexRow>>
     @Query("SELECT * FROM recipe WHERE id = :id") fun recipe(id: String): Flow<RecipeEntity?>
     @Query("SELECT * FROM recipe WHERE id = :id") suspend fun recipeOnce(id: String): RecipeEntity?
+    @Query("SELECT * FROM recipe") suspend fun allRecipesOnce(): List<RecipeEntity>
+    /** For a handful of ids: SQLite up to Android 11 accepts at most 999 in one query. */
     @Query("SELECT * FROM recipe WHERE id IN (:ids)") suspend fun recipesOnce(ids: List<String>): List<RecipeEntity>
     @Query("SELECT * FROM substitution") fun substitutions(): Flow<List<SubstitutionEntity>>
     @Query("SELECT * FROM collection") fun collections(): Flow<List<CollectionEntity>>
