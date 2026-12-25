@@ -62,4 +62,7 @@ Order: A1 recipe review (checker + report button) > A2 fuzzy search > A3 allergy
 - [x] C2 font scale / tablet / accessibility checks
 - [x] C3 Play Store readiness docs + signing hook
 - [~] A6 Steps/stories/tips in other languages. DONE: hi, bn, mr, ta, te, gu (1002 each; machine translated, native-speaker review pending). Owner 2026-12-22: do mr gu kn ml pa es fr ar, ONE agent at a time (10 parts each; prompt docs/L10N_STEPS_PROMPT.md). Order: mr (done) gu (done) kn ml pa es fr ar. PAUSED 2026-12-22 by owner; resume later. kn: north_india, south_india done; west_east_india 100 of 110; other 7 parts not started.
-
+- [x] D1 Smoothness (owner, 2026-12-24): fixed 300 ms motion (ui/Motion.kt), bar slides, recipe opens with known picture/title, heavy list work off the main thread, art rasterised once, preview APK now R8-shrunk (7.6 MB), baseline profile. NavigationTest walks search > recipe > cook > back frame by frame.
+- [x] D2 First run on a real Android system (emulator, Android 11, software CPU). Found and fixed: recipes never loaded on Android 8-11 (SQLite 999-value limit). First launch peaks at about 103 MB of heap and settles at 24 MB; it grows with every translated language, so re-check before adding many more (weak phones allow 128 MB). Speed there says nothing about phones.
+- Emulator recipe: system image `android-30;aosp_atd;x86`, `ANDROID_I_WANT_MY_TCG=yes`, `-accel off -cores 4`, wait about 10 min, `adb root`, `setprop debug.hwui.drawing_enabled 1` (else screenshots are black).
+- GitHub CI runs again since 2026-12-24 and is green.

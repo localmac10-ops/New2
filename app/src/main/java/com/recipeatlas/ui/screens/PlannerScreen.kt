@@ -204,7 +204,7 @@ fun RecipePicker(cat: Catalog, settings: AppSettings, onPick: (String) -> Unit) 
     }
     Column(Modifier.fillMaxHeight(0.9f).navigationBarsPadding()) {
         OutlinedTextField(q, { q = it.take(60) }, Modifier.fillMaxWidth().padding(horizontal = 16.dp), singleLine = true,
-            leadingIcon = { Icon(Icons.Filled.Search, null) }, placeholder = { Text(stringResource(R.string.search_hint)) })
+            leadingIcon = { Icon(Icons.Filled.Search, null) }, placeholder = { Text(stringResource(R.string.search_hint), maxLines = 1, overflow = TextOverflow.Ellipsis) })
         Spacer(Modifier.height(8.dp))
         LazyColumn {
             items(list, key = { it.id }) { r -> RecipeRow(r, cat.countryName(r.country), onClick = { onPick(r.id) }) }

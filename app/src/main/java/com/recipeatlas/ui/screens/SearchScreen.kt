@@ -52,6 +52,7 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.recipeatlas.R
 import com.recipeatlas.data.Catalog
@@ -131,7 +132,7 @@ fun SearchScreen(nav: Nav, route: SearchRoute, settings: AppSettings) {
             IconButton(onClick = nav.back) { Icon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.back)) }
             OutlinedTextField(
                 value = query, onValueChange = { query = it.take(80) }, singleLine = true,
-                placeholder = { Text(stringResource(R.string.search_hint)) },
+                placeholder = { Text(stringResource(R.string.search_hint), maxLines = 1, overflow = TextOverflow.Ellipsis) },
                 trailingIcon = { if (query.isNotEmpty()) IconButton(onClick = { query = "" }) { Icon(Icons.Filled.Close, stringResource(R.string.clear)) } },
                 modifier = Modifier.weight(1f).focusRequester(focus), shape = MaterialTheme.shapes.large,
             )
