@@ -1,0 +1,1891 @@
+{
+ "cuisine": "greek",
+ "recipes": [
+  {
+   "id": "moussaka",
+   "title": "Moussaka",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "main",
+   "description": "Layers of golden aubergine and cinnamon-spiced lamb ragù under a thick, browned béchamel crust.",
+   "story": "Layered aubergine dishes are found across the eastern Mediterranean, but the Greek moussaka with its thick béchamel topping was popularised in the 1920s by the influential chef Nikolaos Tselementes, who was trained in French cooking.",
+   "servings": 8,
+   "prepMin": 50,
+   "cookMin": 100,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "comfort",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced lengthways 1 cm thick"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "peeled, sliced 5 mm thick",
+     "optional": true
+    },
+    {
+     "id": "olive_oil",
+     "qty": 100,
+     "unit": "ml",
+     "note": "for brushing and cooking"
+    },
+    {
+     "id": "lamb_mince",
+     "qty": 700,
+     "unit": "g",
+     "note": "or beef mince",
+     "group": "Meat sauce"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Meat sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Meat sauce"
+    },
+    {
+     "id": "red_wine",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Meat sauce"
+    },
+    {
+     "id": "canned_tomatoes",
+     "qty": 400,
+     "unit": "g",
+     "group": "Meat sauce"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Meat sauce"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Meat sauce"
+    },
+    {
+     "id": "allspice",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "ground",
+     "group": "Meat sauce"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Meat sauce"
+    },
+    {
+     "id": "butter",
+     "qty": 70,
+     "unit": "g",
+     "group": "Béchamel"
+    },
+    {
+     "id": "maida",
+     "qty": 70,
+     "unit": "g",
+     "group": "Béchamel"
+    },
+    {
+     "id": "milk",
+     "qty": 750,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Béchamel"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Béchamel"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Béchamel"
+    },
+    {
+     "id": "pecorino",
+     "qty": 60,
+     "unit": "g",
+     "note": "or kefalotyri, grated",
+     "group": "Béchamel"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200 C. Brush the aubergine (and potato, if using) slices with oil, season and roast on trays until soft and golden, turning once.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Meanwhile brown the mince in a little oil in a wide pan over high heat, then add the onion and garlic and cook until soft.",
+     "timerSec": 600
+    },
+    {
+     "text": "Pour in the wine and let it bubble away, then add the tomatoes, tomato paste, cinnamon, allspice, salt and pepper."
+    },
+    {
+     "text": "Simmer uncovered until thick and almost dry; remove the cinnamon and stir in the parsley.",
+     "timerSec": 1800
+    },
+    {
+     "text": "For the béchamel, melt the butter, stir in the flour for 1 minute, then whisk in the warm milk gradually and simmer, whisking, until thick. Off the heat beat in the yolks, nutmeg and half the cheese."
+    },
+    {
+     "text": "In a 23 x 33 cm dish layer the potatoes, half the aubergine, all the meat, then the rest of the aubergine."
+    },
+    {
+     "text": "Spread the béchamel over the top and sprinkle with the remaining cheese. Lower the oven to 180 C."
+    },
+    {
+     "text": "Bake until the top is deep golden.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Rest before cutting so the layers hold.",
+     "timerSec": 1800
+    }
+   ],
+   "tips": [
+    "Roasting the aubergine instead of frying it keeps the dish lighter.",
+    "Moussaka is easier to slice - and tastier - after resting, or the next day."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#D9A55A",
+     "#6B2F2A",
+     "#F3E1B5"
+    ]
+   }
+  },
+  {
+   "id": "spanakopita",
+   "title": "Spanakopita",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "main",
+   "description": "Crisp, flaky filo pie filled with spinach, spring onions, dill and tangy feta.",
+   "story": "Spinach pie is a staple of Greek home cooking and bakeries, eaten as a light meal or snack. In villages the filo is often rolled by hand, and wild greens picked in spring are used instead of spinach.",
+   "servings": 8,
+   "prepMin": 40,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "party",
+    "lunchbox",
+    "make-ahead"
+   ],
+   "seasons": [
+    "spring",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "spinach",
+     "qty": 1000,
+     "unit": "g",
+     "note": "washed and roughly chopped"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 6,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 120,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "dill",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "feta",
+     "qty": 250,
+     "unit": "g",
+     "note": "crumbled"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "phyllo_dough",
+     "qty": 12,
+     "unit": "piece",
+     "note": "sheets, thawed"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat 2 tbsp oil in a large pot over medium heat and cook the spring onions until soft, then add the spinach in batches and stir until wilted.",
+     "timerSec": 480
+    },
+    {
+     "text": "Tip into a colander, cool, then squeeze out as much liquid as you can.",
+     "timerSec": 900
+    },
+    {
+     "text": "Mix the spinach with the herbs, feta, eggs, nutmeg and pepper. Taste - feta is salty, so salt is rarely needed."
+    },
+    {
+     "text": "Heat the oven to 180 C. Brush a 23 x 33 cm dish with oil.",
+     "timerSec": 600
+    },
+    {
+     "text": "Lay in 6 sheets of filo, brushing each with oil and letting the edges hang over the sides."
+    },
+    {
+     "text": "Spread in the filling, fold the overhang over it, then top with the remaining sheets, oiling each and tucking in the edges."
+    },
+    {
+     "text": "Score the top layers into squares with a sharp knife and sprinkle with a few drops of water."
+    },
+    {
+     "text": "Bake until deep golden and crisp.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Rest before cutting along the scored lines.",
+     "timerSec": 900
+    }
+   ],
+   "tips": [
+    "Keep the filo you are not using under a damp towel so it doesn't dry out and crack."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#D9A54C",
+     "#3F6E2C",
+     "#F4E8C9"
+    ]
+   }
+  },
+  {
+   "id": "horiatiki",
+   "title": "Horiatiki (Greek Village Salad)",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "salad",
+   "description": "Chunky tomatoes, cucumber, onion, pepper and olives under a slab of feta, dressed with olive oil and oregano.",
+   "story": "Horiatiki means 'village' salad. It contains no lettuce: just summer vegetables, olives and a whole slice of feta, with plenty of olive oil for dipping bread into the juices at the bottom of the bowl.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "no-cook",
+    "healthy"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "ripe, cut into wedges"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thickly sliced"
+    },
+    {
+     "id": "red_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "green, sliced into rings"
+    },
+    {
+     "id": "olives",
+     "qty": 16,
+     "unit": "piece",
+     "note": "Kalamata"
+    },
+    {
+     "id": "feta",
+     "qty": 200,
+     "unit": "g",
+     "note": "one thick slab"
+    },
+    {
+     "id": "capers",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 80,
+     "unit": "ml",
+     "note": "extra virgin"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the tomatoes, cucumber, onion and pepper in a wide bowl and season with a pinch of salt."
+    },
+    {
+     "text": "Scatter over the olives and capers."
+    },
+    {
+     "text": "Lay the slab of feta on top and sprinkle everything with oregano."
+    },
+    {
+     "text": "Drizzle generously with olive oil (and a little vinegar if you like) and serve with bread to mop up the juices."
+    }
+   ],
+   "tips": [
+    "Don't toss after adding the feta - it is broken at the table."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9452C",
+     "#F7F4EC",
+     "#4E8A2E"
+    ]
+   }
+  },
+  {
+   "id": "tzatziki",
+   "title": "Tzatziki",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "condiment",
+   "description": "Thick, cool garlicky yogurt dip with grated cucumber, olive oil and dill.",
+   "story": "Tzatziki is on every Greek taverna table, served with bread, grilled meats and souvlaki. Its name comes from the Turkish 'cacık', a related yogurt and cucumber dish.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "no-cook",
+    "healthy",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "greek_yogurt",
+     "qty": 500,
+     "unit": "g",
+     "note": "full-fat strained yogurt"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely grated"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "plus extra to serve"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dill",
+     "qty": 3,
+     "unit": "sprig",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grate the cucumber coarsely, toss with a pinch of salt and leave in a sieve for 10 minutes."
+    },
+    {
+     "text": "Squeeze the cucumber hard in your hands or a cloth to remove as much water as possible."
+    },
+    {
+     "text": "Mix the yogurt with the garlic, olive oil, vinegar and dill, then stir in the cucumber."
+    },
+    {
+     "text": "Season with salt and chill so the flavours meld.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Serve drizzled with olive oil."
+    }
+   ],
+   "tips": [
+    "Squeezing the cucumber is essential, or the dip turns watery."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F5F3EA",
+     "#9BBF7A",
+     "#E8E2C8"
+    ]
+   }
+  },
+  {
+   "id": "souvlaki",
+   "title": "Pork Souvlaki",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "main",
+   "description": "Lemon- and oregano-marinated pork skewers grilled until charred, wrapped in warm pitta with tomato and onion.",
+   "story": "Souvlaki - 'little skewer' - is Greece's favourite fast food, sold from grills on street corners. Pork is the most common meat, served on the skewer or wrapped in pitta with tzatziki.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 12,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "grill",
+    "street-food",
+    "high-protein"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork",
+     "qty": 800,
+     "unit": "g",
+     "note": "shoulder or neck, cut into 3 cm cubes"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "pita_bread",
+     "qty": 4,
+     "unit": "piece",
+     "group": "To serve"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "red_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "To serve"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the pork with the oil, lemon juice, garlic, oregano, salt and pepper and marinate in the fridge.",
+     "timerSec": 7200
+    },
+    {
+     "text": "If using wooden skewers, soak them in water for 30 minutes. Thread the pork onto skewers, not too tightly."
+    },
+    {
+     "text": "Grill over hot coals or on a very hot griddle, turning every couple of minutes, until charred outside and just cooked through.",
+     "timerSec": 660
+    },
+    {
+     "text": "Warm the pittas on the grill for a few seconds each side, brushing with a little oil."
+    },
+    {
+     "text": "Serve the skewers with the pittas, tomato, onion, parsley, lemon wedges and tzatziki."
+    }
+   ],
+   "tips": [
+    "A bit of fat on the pork keeps it juicy on the grill."
+   ],
+   "art": {
+    "vessel": "skewer",
+    "colors": [
+     "#B9783F",
+     "#E8C27A",
+     "#4E8A2E"
+    ]
+   }
+  },
+  {
+   "id": "gemista",
+   "title": "Gemista",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "main",
+   "description": "Summer tomatoes and peppers stuffed with herby rice and baked in olive oil with potatoes until meltingly soft.",
+   "story": "Gemista means 'filled'. This is one of the 'ladera' dishes, vegetables cooked in plenty of olive oil, eaten across Greece in summer and during fasting periods when meat is avoided.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 80,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "healthy",
+    "make-ahead",
+    "rice"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "tomato",
+     "qty": 6,
+     "unit": "piece",
+     "note": "large and firm"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 4,
+     "unit": "piece",
+     "note": "green or mixed"
+    },
+    {
+     "id": "rice",
+     "qty": 200,
+     "unit": "g",
+     "note": "medium-grain"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "zucchini",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 150,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "dill",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "cut into wedges"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Slice the tops off the tomatoes and keep them as lids. Scoop out the insides into a bowl and blend the pulp. Sprinkle the inside of each tomato with a pinch of sugar."
+    },
+    {
+     "text": "Cut the tops off the peppers, keep as lids, and remove the seeds."
+    },
+    {
+     "text": "Heat 5 tbsp oil in a pan over medium heat and soften the onion, garlic and zucchini.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the rice, tomato paste and half the tomato pulp and simmer for 5 minutes until the rice starts to absorb it. Stir in the herbs, salt and pepper.",
+     "timerSec": 300
+    },
+    {
+     "text": "Heat the oven to 190 C.",
+     "timerSec": 600
+    },
+    {
+     "text": "Arrange the vegetables in a roasting tin and fill them three-quarters full with the rice (it swells). Put the lids back on."
+    },
+    {
+     "text": "Tuck the potato wedges between them, pour the remaining pulp and oil over everything and season."
+    },
+    {
+     "text": "Bake, basting occasionally, until the rice is tender and the vegetables are soft and caramelised at the edges.",
+     "timerSec": 4200
+    },
+    {
+     "text": "Rest before serving; gemista are best warm, not hot.",
+     "timerSec": 900
+    }
+   ],
+   "tips": [
+    "Add a splash of water to the tin if it starts to dry out."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C8452B",
+     "#5F8A2E",
+     "#E8B65A"
+    ]
+   }
+  },
+  {
+   "id": "fasolada",
+   "title": "Fasolada",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "soup",
+   "description": "Greece's comforting white bean soup in a tomato and olive oil broth with celery and carrot.",
+   "story": "Fasolada is often called Greece's national dish: an inexpensive, nourishing bean soup that sustained families through winters and the many fasting days of the Orthodox calendar.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 120,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "budget",
+    "comfort",
+    "one-pot",
+    "healthy"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "white_beans",
+     "qty": 500,
+     "unit": "g",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 120,
+     "unit": "ml",
+     "note": "plus extra to serve"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced, with leaves"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "canned_tomatoes",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 2000,
+     "unit": "ml"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the beans, cover with fresh water, bring to the boil and boil for 5 minutes; drain.",
+     "timerSec": 300
+    },
+    {
+     "text": "In a large pot heat the olive oil over medium heat and cook the onion, carrot and celery until soft.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the garlic and tomato paste and stir for 1 minute, then add the beans, tomatoes, bay leaf and water."
+    },
+    {
+     "text": "Bring to the boil, then simmer gently, partly covered, until the beans are very tender and the broth thick.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Season with salt, pepper and chili; mash a few beans against the side of the pot to thicken it further if you like."
+    },
+    {
+     "text": "Stir in the parsley and serve with bread, olives and a drizzle of olive oil."
+    }
+   ],
+   "tips": [
+    "Greeks eat it with olives, raw onion or a piece of salty cured fish on the side."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D47A3A",
+     "#F2D8A8",
+     "#5E8B3A"
+    ]
+   }
+  },
+  {
+   "id": "avgolemono-soup",
+   "title": "Kotosoupa Avgolemono",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "soup",
+   "description": "Velvety Greek chicken and rice soup thickened with a frothy egg-and-lemon mixture.",
+   "story": "Avgolemono, egg-lemon, is the great Greek sauce and soup thickener. Chicken soup finished with it is what Greek grandmothers make for anyone feeling under the weather.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "high-protein",
+    "one-pot"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_whole",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 1.2 kg"
+    },
+    {
+     "id": "water",
+     "qty": 2500,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "celery",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "rice",
+     "qty": 150,
+     "unit": "g",
+     "note": "medium-grain"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 100,
+     "unit": "ml",
+     "note": "from 2-3 lemons"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the chicken in a large pot with the water and bring slowly to the boil, skimming off the foam.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the onion, carrots, celery, bay leaf and salt and simmer gently until the chicken is very tender.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Lift out the chicken and vegetables. Strain the broth and return 1.8 litres to the pot. Shred the chicken, discarding skin and bones; dice the carrots."
+    },
+    {
+     "text": "Bring the broth to the boil, add the rice and simmer until soft.",
+     "timerSec": 1080
+    },
+    {
+     "text": "In a bowl whisk the eggs until frothy, then whisk in the lemon juice."
+    },
+    {
+     "text": "Whisking constantly, add 2 ladles of hot broth very slowly to the eggs to temper them."
+    },
+    {
+     "text": "Take the pot off the heat and pour the egg mixture back in, stirring. Return to very low heat for 1-2 minutes until it thickens slightly; do not boil or it will curdle."
+    },
+    {
+     "text": "Add the shredded chicken and carrots, season with pepper and serve."
+    }
+   ],
+   "tips": [
+    "Never let the soup boil after adding the egg-lemon."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F3E6A8",
+     "#E9D78A",
+     "#C9A35B"
+    ]
+   }
+  },
+  {
+   "id": "briam",
+   "title": "Briam",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "main",
+   "description": "Greek oven-roasted summer vegetables - potatoes, courgettes, aubergine and peppers - baked in tomato and olive oil.",
+   "story": "Briam is a classic Greek 'ladero' dish, vegetables cooked in generous olive oil. It is especially popular in summer and on fasting days, eaten with feta and crusty bread.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 75,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "healthy",
+    "make-ahead"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced 1 cm thick"
+    },
+    {
+     "id": "zucchini",
+     "qty": 3,
+     "unit": "piece",
+     "note": "thickly sliced"
+    },
+    {
+     "id": "eggplant",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut into chunks"
+    },
+    {
+     "id": "red_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 190 C.",
+     "timerSec": 600
+    },
+    {
+     "text": "Put all the vegetables in a large roasting tin."
+    },
+    {
+     "text": "Mix the grated tomato, olive oil, oregano, half the parsley, salt and pepper and pour over the vegetables; toss with your hands."
+    },
+    {
+     "text": "Spread out evenly and add 100 ml water."
+    },
+    {
+     "text": "Cover with foil and bake.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Uncover, stir gently and bake until the vegetables are soft and caramelised at the edges.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Scatter with the remaining parsley and serve warm or at room temperature."
+    }
+   ],
+   "tips": [
+    "Serve with a slab of feta for a vegetarian meal; without it, it's fully vegan."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C8582E",
+     "#E3B04B",
+     "#5F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "fava-santorinis",
+   "title": "Fava (Yellow Split Pea Purée)",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "side",
+   "description": "Silky Greek purée of yellow split peas with olive oil and lemon, topped with red onion and capers.",
+   "story": "On Santorini fava is made from a local legume grown in the volcanic soil; elsewhere in Greece yellow split peas are used. It is a taverna meze and a favourite fasting dish.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 60,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "budget",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "yellow_split_peas",
+     "qty": 250,
+     "unit": "g",
+     "note": "rinsed"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 100,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "red_onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Topping"
+    },
+    {
+     "id": "capers",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Topping"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the split peas in a pot with the water, onion, garlic and bay leaf and bring to the boil, skimming off the foam.",
+     "timerSec": 600
+    },
+    {
+     "text": "Simmer gently, stirring now and then, until the peas collapse and the mixture is thick. Add a little hot water if it dries out.",
+     "timerSec": 3000
+    },
+    {
+     "text": "Remove the bay leaf, add half the olive oil, the lemon juice and salt, and blend until completely smooth."
+    },
+    {
+     "text": "Spread on a plate while warm; it firms up as it cools."
+    },
+    {
+     "text": "Top with red onion, capers, oregano and the remaining olive oil and serve with bread."
+    }
+   ],
+   "tips": [
+    "Stir often towards the end - the purée catches easily on the bottom."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2CE5A",
+     "#7A2E4A",
+     "#E8B83A"
+    ]
+   }
+  },
+  {
+   "id": "dolmades",
+   "title": "Dolmades Yalantzi",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "snack",
+   "description": "Vine leaves rolled around lemony rice with dill, mint and spring onion, braised in olive oil.",
+   "story": "'Yalantzi' means 'false' or 'liar' - these are the meatless stuffed vine leaves, eaten cold as a meze and during the Orthodox fasting periods. Making them is often a family affair.",
+   "servings": 8,
+   "prepMin": 60,
+   "cookMin": 60,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "party",
+    "make-ahead",
+    "rice"
+   ],
+   "seasons": [
+    "everyday",
+    "easter"
+   ],
+   "ingredients": [
+    {
+     "id": "vine_leaves",
+     "qty": 45,
+     "unit": "piece",
+     "note": "brined, plus extra for lining"
+    },
+    {
+     "id": "rice",
+     "qty": 250,
+     "unit": "g",
+     "note": "medium or short grain"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 150,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "dill",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "pine_nuts",
+     "qty": 2,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 80,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml",
+     "note": "hot"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the vine leaves and blanch them in boiling water, then drain and snip off any stems.",
+     "timerSec": 120
+    },
+    {
+     "text": "Heat 5 tbsp oil and cook the onion and spring onion over medium heat until soft.",
+     "timerSec": 480
+    },
+    {
+     "text": "Off the heat stir in the uncooked rice, herbs, pine nuts, half the lemon juice, salt and pepper."
+    },
+    {
+     "text": "Lay a leaf shiny side down, put a heaped teaspoon of filling near the stem end, fold in the sides and roll up firmly but not too tightly - the rice will swell."
+    },
+    {
+     "text": "Line a wide pot with torn leaves and pack the dolmades in snugly, seam side down, in layers."
+    },
+    {
+     "text": "Pour over the remaining oil and lemon juice and enough hot water to just cover. Weigh down with an upturned plate."
+    },
+    {
+     "text": "Cover and simmer very gently until the rice is tender and most of the liquid is absorbed.",
+     "timerSec": 3000
+    },
+    {
+     "text": "Cool in the pot; serve at room temperature with lemon wedges.",
+     "timerSec": 3600
+    }
+   ],
+   "tips": [
+    "The plate on top stops the rolls unravelling while they cook."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#4F6B2C",
+     "#7A8B3A",
+     "#F2E3A8"
+    ]
+   }
+  },
+  {
+   "id": "arni-me-patates-sto-fourno",
+   "title": "Easter Roast Lamb with Lemon Potatoes",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "main",
+   "description": "Leg of lamb studded with garlic and rosemary, slow-roasted with oregano and lemony potatoes that soak up the juices.",
+   "story": "Lamb is the centrepiece of Greek Easter Sunday after the long Lenten fast. On the mainland whole lambs turn on spits outdoors, while at home a leg roasted with lemon potatoes is the classic.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 210,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "party",
+    "high-protein"
+   ],
+   "seasons": [
+    "easter",
+    "spring"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb",
+     "qty": 2200,
+     "unit": "g",
+     "note": "bone-in leg of lamb"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "cut into slivers"
+    },
+    {
+     "id": "rosemary",
+     "qty": 3,
+     "unit": "sprig"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "potato",
+     "qty": 1500,
+     "unit": "g",
+     "note": "cut into thick wedges"
+    },
+    {
+     "id": "water",
+     "qty": 250,
+     "unit": "ml",
+     "note": "hot"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Make small deep cuts all over the lamb and push in the garlic slivers and little pieces of rosemary."
+    },
+    {
+     "text": "Whisk the lemon juice, olive oil, mustard, oregano, salt and pepper; rub half over the lamb and leave to marinate, ideally overnight in the fridge.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Heat the oven to 180 C. Bring the lamb to room temperature first.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Toss the potatoes with the remaining marinade and arrange around the lamb in a large roasting tin. Pour the hot water into the tin."
+    },
+    {
+     "text": "Cover with foil and roast.",
+     "timerSec": 6300
+    },
+    {
+     "text": "Uncover, turn the potatoes and roast until the lamb is very tender and the potatoes are golden and crisp at the edges, adding a splash of water if the tin dries out.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Rest the lamb loosely covered before carving.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Carve and serve with the potatoes and the pan juices spooned over."
+    }
+   ],
+   "tips": [
+    "Greeks like their lamb well done and falling off the bone - roast longer for that, shorter for pink."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#8B4A2B",
+     "#E3B04B",
+     "#5E7A3A"
+    ]
+   }
+  },
+  {
+   "id": "baklava-greek",
+   "title": "Greek Baklava",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "dessert",
+   "description": "Crisp layers of buttery filo and spiced walnuts and almonds, soaked in honey-lemon syrup.",
+   "story": "Baklava is shared by Greece, Turkey and much of the former Ottoman world. Greek versions often use walnuts and a honey syrup, and in some regions it is made for Christmas and Easter or for weddings.",
+   "servings": 24,
+   "prepMin": 45,
+   "cookMin": 60,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "festive",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "christmas",
+    "easter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "phyllo_dough",
+     "qty": 20,
+     "unit": "piece",
+     "note": "sheets, thawed"
+    },
+    {
+     "id": "butter",
+     "qty": 200,
+     "unit": "g",
+     "note": "melted"
+    },
+    {
+     "id": "walnuts",
+     "qty": 300,
+     "unit": "g",
+     "note": "finely chopped"
+    },
+    {
+     "id": "almonds",
+     "qty": 100,
+     "unit": "g",
+     "note": "finely chopped"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cloves",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "ground"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 300,
+     "unit": "g",
+     "group": "Syrup"
+    },
+    {
+     "id": "water",
+     "qty": 250,
+     "unit": "ml",
+     "group": "Syrup"
+    },
+    {
+     "id": "honey",
+     "qty": 100,
+     "unit": "g",
+     "group": "Syrup"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peel and 1 tbsp juice",
+     "group": "Syrup"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Syrup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Make the syrup first: boil the sugar, water, lemon peel and cinnamon stick for 10 minutes, then stir in the honey and lemon juice and leave to cool completely.",
+     "timerSec": 600
+    },
+    {
+     "text": "Mix the nuts with the ground cinnamon, cloves and 2 tbsp sugar."
+    },
+    {
+     "text": "Heat the oven to 170 C. Brush a 23 x 33 cm tin with butter.",
+     "timerSec": 600
+    },
+    {
+     "text": "Lay in 8 sheets of filo, brushing each with butter. Sprinkle with a third of the nuts."
+    },
+    {
+     "text": "Add 2 buttered sheets, then another third of the nuts, 2 more sheets and the last of the nuts. Finish with the remaining sheets, buttering each, and the top generously."
+    },
+    {
+     "text": "With a sharp knife cut all the way through into diamonds."
+    },
+    {
+     "text": "Bake until deep golden and crisp all through.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Pour the cold syrup slowly over the hot baklava and leave to soak, uncovered, for several hours.",
+     "timerSec": 14400
+    }
+   ],
+   "tips": [
+    "Hot pastry and cold syrup (or the reverse) keep baklava crisp rather than soggy.",
+    "Do not cover while it soaks, or it steams and softens."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C98A2E",
+     "#E8B85A",
+     "#5E7A2E"
+    ]
+   }
+  },
+  {
+   "id": "melomakarona",
+   "title": "Melomakarona",
+   "country": "GR",
+   "cuisine": "greek",
+   "course": "dessert",
+   "description": "Soft Greek Christmas cookies scented with orange and spice, dipped in honey syrup and topped with walnuts.",
+   "story": "Melomakarona are baked in almost every Greek home at Christmas, alongside the butter cookies called kourabiedes. Made with olive oil rather than butter, they were also traditionally suitable for the Advent fast.",
+   "servings": 36,
+   "prepMin": 40,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "olive_oil",
+     "qty": 200,
+     "unit": "ml",
+     "note": "mild"
+    },
+    {
+     "id": "orange_juice",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "orange",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only"
+    },
+    {
+     "id": "sugar",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cloves",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "ground"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "semolina",
+     "qty": 100,
+     "unit": "g",
+     "note": "fine"
+    },
+    {
+     "id": "maida",
+     "qty": 450,
+     "unit": "g"
+    },
+    {
+     "id": "honey",
+     "qty": 250,
+     "unit": "g",
+     "group": "Syrup"
+    },
+    {
+     "id": "sugar",
+     "qty": 150,
+     "unit": "g",
+     "group": "Syrup"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "group": "Syrup"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Syrup"
+    },
+    {
+     "id": "walnuts",
+     "qty": 100,
+     "unit": "g",
+     "note": "finely chopped",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180 C and line two trays.",
+     "timerSec": 600
+    },
+    {
+     "text": "Whisk the olive oil, sugar, orange zest, cinnamon and cloves. Dissolve the baking soda in the orange juice (it will foam) and whisk it in."
+    },
+    {
+     "text": "Mix the semolina, flour and baking powder and add gradually, stirring, until you have a soft, oily dough that just stops sticking. Do not knead."
+    },
+    {
+     "text": "Shape into small ovals about 4 cm long, press the tops lightly with a fork and set on the trays."
+    },
+    {
+     "text": "Bake until golden brown.",
+     "timerSec": 1380
+    },
+    {
+     "text": "Meanwhile simmer the sugar, water and cinnamon stick for 5 minutes, then stir in the honey and keep the syrup warm.",
+     "timerSec": 300
+    },
+    {
+     "text": "Let the baked cookies cool for a few minutes, then drop them a few at a time into the warm syrup and leave to soak, turning once.",
+     "timerSec": 40
+    },
+    {
+     "text": "Lift onto a rack and sprinkle with walnuts while sticky. Store in a tin for up to two weeks."
+    }
+   ],
+   "tips": [
+    "Dip slightly cooled cookies in warm syrup, never hot cookies in hot syrup - this way they soak without falling apart."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#8B4A1E",
+     "#C9772F",
+     "#E8C27A"
+    ]
+   }
+  }
+ ]
+}

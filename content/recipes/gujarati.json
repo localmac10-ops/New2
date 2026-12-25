@@ -1,0 +1,2745 @@
+{
+ "cuisine": "gujarati",
+ "recipes": [
+  {
+   "id": "khaman-dhokla",
+   "title": "Khaman Dhokla",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "snack",
+   "description": "Spongy, tangy-sweet steamed gram-flour squares soaked in a sizzling mustard-seed tempering.",
+   "story": "Khaman is the quick, airy chickpea-flour cousin of the fermented rice-and-lentil dhokla. Across Gujarat it is a farsan, the savoury snack served at breakfast, tea time or alongside a festive thali, usually with green chutney and fried chillies.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "steamed",
+    "street-food",
+    "lunchbox",
+    "kid-friendly",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "besan",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "sifted"
+    },
+    {
+     "id": "water",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed to a paste"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated; omit for Jain",
+     "optional": true
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 2,
+     "unit": "sprig",
+     "group": "Tempering"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "slit",
+     "group": "Tempering"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Tempering"
+    },
+    {
+     "id": "water",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Tempering"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the besan, sugar, salt, turmeric, lemon juice, chilli paste and ginger with the water into a smooth, thick but pourable batter. Rest it for 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Bring 5 cm of water to a rolling boil in a steamer and oil an 8-inch round tin."
+    },
+    {
+     "text": "Sprinkle the baking soda over the batter with 1 tbsp water and stir briskly in one direction; it will foam and turn pale. Pour into the tin straight away."
+    },
+    {
+     "text": "Steam covered over medium-high heat for 15–18 minutes, until risen and a skewer comes out clean.",
+     "timerSec": 1020
+    },
+    {
+     "text": "Cool for 5 minutes, then cut into squares in the tin.",
+     "timerSec": 300
+    },
+    {
+     "text": "For the tempering, heat the oil on medium, add mustard seeds and let them crackle, then add sesame, curry leaves, slit chillies and asafoetida for 20 seconds."
+    },
+    {
+     "text": "Pour in the water and sugar, boil for 1 minute, and spoon slowly over the dhokla so it soaks in evenly. Scatter coriander and serve."
+    }
+   ],
+   "tips": [
+    "Add the soda only when the steamer is already boiling; the bubbles fade quickly.",
+    "For a Jain version skip the ginger; the dish is otherwise Jain-friendly."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2D04A",
+     "#3E7B27",
+     "#1E1E1E"
+    ]
+   }
+  },
+  {
+   "id": "khandvi",
+   "title": "Khandvi",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "snack",
+   "description": "Silky gram-flour and yoghurt ribbons rolled up and glossed with mustard seeds, sesame and coconut.",
+   "story": "Khandvi, also called patuli or dahivadi in parts of Gujarat and Maharashtra, is a test of a cook's touch: the batter must be stirred until just thick enough to spread paper-thin. It is a staple of Gujarati farsan counters and wedding buffets.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "party",
+    "kid-friendly",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "besan",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "curd",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "slightly sour"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "paste"
+    },
+    {
+     "id": "ginger",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "paste; omit for Jain",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1.5,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Tempering"
+    },
+    {
+     "id": "coconut",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "freshly grated",
+     "group": "Tempering"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Lightly oil the back of two large steel plates or a clean worktop."
+    },
+    {
+     "text": "Blend the besan, curd, water, turmeric, chilli, ginger and salt until completely lump-free."
+    },
+    {
+     "text": "Cook the batter in a heavy non-stick pan over medium-low heat, stirring constantly, for 8–10 minutes until it thickens like a soft dough and leaves the sides.",
+     "timerSec": 540
+    },
+    {
+     "text": "Test by spreading a spoonful thinly on a plate; if it sets in a minute and rolls without tearing, it is ready."
+    },
+    {
+     "text": "Working quickly, spread the hot batter as thinly as possible over the oiled surfaces with a spatula. Leave 5 minutes to set.",
+     "timerSec": 300
+    },
+    {
+     "text": "Cut into 5 cm wide strips and roll each one up tightly into a cylinder. Arrange on a plate."
+    },
+    {
+     "text": "Heat the oil, crackle the mustard seeds, add sesame and asafoetida, and pour over the rolls. Finish with coconut and coriander."
+    }
+   ],
+   "tips": [
+    "Undercooked batter will not roll; overcooked batter cracks. The plate test tells you exactly when to stop."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F4D35E",
+     "#FFFFFF",
+     "#2F6B2F"
+    ]
+   }
+  },
+  {
+   "id": "methi-thepla",
+   "title": "Methi Thepla",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "bread",
+   "description": "Soft, spiced whole-wheat flatbreads flecked with fresh fenugreek, built to travel.",
+   "story": "Thepla is the Gujarati travel bread: made with curd and oil, it stays soft for days, which is why families pack stacks of them for train journeys and pilgrimages. Fenugreek leaves are the classic flavouring, eaten with pickle, curd or chhundo.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "bread",
+    "lunchbox",
+    "make-ahead",
+    "breakfast"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "atta",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "besan",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fenugreek_leaves",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "curd",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for the dough"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "ajwain",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "as needed"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "for cooking",
+     "group": "To cook"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the atta, besan, fenugreek, spices, sesame, sugar, chilli and salt in a wide bowl."
+    },
+    {
+     "text": "Add the curd and 2 tbsp oil and knead, adding water a spoon at a time, into a soft, smooth dough. Cover and rest 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Divide into 12 balls. Dust with atta and roll each into a thin 15 cm circle."
+    },
+    {
+     "text": "Heat a tawa over medium heat. Cook a thepla for about 30 seconds until small bubbles appear, then flip."
+    },
+    {
+     "text": "Brush with oil, flip again and press with a spatula until golden-brown spots appear on both sides, about 1 minute in total."
+    },
+    {
+     "text": "Stack the cooked theplas in a cloth-lined box so they steam and stay soft."
+    }
+   ],
+   "tips": [
+    "Theplas keep for 3–4 days at room temperature, which is why they are a favourite for travel.",
+    "No onion, garlic or ginger, so they suit a Jain kitchen."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A55B",
+     "#4F7A28",
+     "#8B5A2B"
+    ]
+   }
+  },
+  {
+   "id": "undhiyu",
+   "title": "Undhiyu",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "main",
+   "description": "Surat's slow-cooked winter medley of beans, yams, baby aubergines and fenugreek dumplings in a green coconut masala.",
+   "story": "Undhiyu takes its name from 'undhu', upside down, because it was traditionally cooked in an earthen pot buried upside down in a fire pit. Made with winter beans and tubers, it is the centrepiece of Uttarayan, the kite festival in January.",
+   "servings": 6,
+   "prepMin": 60,
+   "cookMin": 50,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "festive",
+    "one-pot",
+    "comfort"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "besan",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Muthia"
+    },
+    {
+     "id": "atta",
+     "qty": 0.25,
+     "unit": "cup",
+     "group": "Muthia"
+    },
+    {
+     "id": "fenugreek_leaves",
+     "qty": 1,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Muthia"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Muthia"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Muthia"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Muthia"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Muthia"
+    },
+    {
+     "id": "coconut",
+     "qty": 1,
+     "unit": "cup",
+     "note": "grated",
+     "group": "Green masala"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Green masala"
+    },
+    {
+     "id": "green_chili",
+     "qty": 5,
+     "unit": "piece",
+     "group": "Green masala"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Green masala"
+    },
+    {
+     "id": "garlic",
+     "qty": 8,
+     "unit": "piece",
+     "note": "or a bunch of green garlic",
+     "group": "Green masala"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Green masala"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Green masala"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Green masala"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Green masala"
+    },
+    {
+     "id": "flat_beans",
+     "qty": 2,
+     "unit": "cup",
+     "note": "surti papdi, strings removed"
+    },
+    {
+     "id": "green_peas",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "or fresh pigeon peas (lilva tuvar)"
+    },
+    {
+     "id": "baby_potato",
+     "qty": 8,
+     "unit": "piece",
+     "note": "peeled"
+    },
+    {
+     "id": "sweet_potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thick chunks"
+    },
+    {
+     "id": "yam",
+     "qty": 1,
+     "unit": "cup",
+     "note": "purple yam, chunks"
+    },
+    {
+     "id": "small_eggplant",
+     "qty": 6,
+     "unit": "piece",
+     "note": "slit in a cross, stem on"
+    },
+    {
+     "id": "raw_banana",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thick slices"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 0.33,
+     "unit": "cup"
+    },
+    {
+     "id": "ajwain",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 0.5,
+     "unit": "cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the muthia ingredients into a stiff dough with a splash of water, shape into small finger-sized dumplings and shallow-fry in hot oil over medium heat until golden, about 6 minutes. Set aside.",
+     "timerSec": 360
+    },
+    {
+     "text": "Grind the coconut, coriander, chillies, ginger and garlic coarsely, then mix with the sugar, lemon juice, coriander powder and salt."
+    },
+    {
+     "text": "Stuff the slit aubergines and baby potatoes with a little of the green masala; toss the remaining vegetables with half of what is left."
+    },
+    {
+     "text": "Heat the oil in a wide heavy pot on medium, add ajwain and asafoetida, then spread the beans and peas in the bottom layer."
+    },
+    {
+     "text": "Layer the yam, sweet potato, potatoes, banana and aubergines on top, scatter the rest of the masala and sprinkle in the water. Do not stir."
+    },
+    {
+     "text": "Cover tightly and cook on low heat for 35–40 minutes, gently shaking the pot occasionally, until a knife slides easily into the yam.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Add the muthia, cover and cook 5 more minutes, then fold once gently and serve hot with puri.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Layering hard beans at the bottom and soft aubergine on top lets everything finish at the same time.",
+    "In Surat, green garlic and fresh pigeon peas make the winter version sing; use them if you can find them."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#4E7D2A",
+     "#7B3F6E",
+     "#C9A04B"
+    ]
+   }
+  },
+  {
+   "id": "handvo",
+   "title": "Handvo",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "snack",
+   "description": "A savoury rice-and-lentil cake with bottle gourd, crusty with sesame on the outside and soft within.",
+   "story": "Handvo is traditionally baked in a dedicated handvo cooker over the stove, but most Gujarati homes now make it in a pan or oven. The fermented batter of rice and mixed dals makes it a filling tea-time snack or light supper.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "baked",
+    "make-ahead",
+    "lunchbox",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "chana_dal",
+     "qty": 0.33,
+     "unit": "cup"
+    },
+    {
+     "id": "toor_dal",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "urad_dal",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "curd",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "bottle_gourd",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "grated, lightly squeezed"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "paste"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "paste; omit for Jain",
+     "optional": true
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 2,
+     "unit": "sprig",
+     "group": "Tempering"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the rice and the three dals together in water for 5 hours. Drain and grind coarsely, like fine semolina, with the curd.",
+     "timerSec": 18000
+    },
+    {
+     "text": "Cover and leave in a warm place for 8–10 hours to ferment until slightly sour and bubbly.",
+     "timerSec": 32400
+    },
+    {
+     "text": "Stir in the bottle gourd, chilli, ginger, spices, sugar and salt. Just before cooking, mix in the baking soda; the batter should be thick."
+    },
+    {
+     "text": "Heat the oil in a heavy 9-inch non-stick or cast-iron pan over medium heat. Crackle the mustard seeds, then add sesame, curry leaves and asafoetida."
+    },
+    {
+     "text": "Pour the batter over the tempering, level it, cover and cook on low heat for 20–25 minutes until the base is deep golden and the top is set.",
+     "timerSec": 1380
+    },
+    {
+     "text": "Slide onto a plate, flip back into the pan and cook the second side uncovered for 10–12 minutes until crusty.",
+     "timerSec": 660
+    },
+    {
+     "text": "Rest 5 minutes, cut into wedges and serve with green chutney or tea."
+    }
+   ],
+   "tips": [
+    "To bake instead, pour the tempered batter into a greased tin and bake at 180°C for about 45 minutes."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#C98B3C",
+     "#F2E2B0",
+     "#3B6E22"
+    ]
+   }
+  },
+  {
+   "id": "gujarati-dal",
+   "title": "Gujarati Dal",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "main",
+   "description": "Thin, sweet-sour toor dal with kokum, jaggery and peanuts, fragrant with cloves and curry leaves.",
+   "story": "The khatti-meethi (sour-sweet) balance of this dal is a signature of the Gujarati thali, where it is poured over rice and eaten alongside rotli, shaak and kadhi. Kokum or tamarind brings the sourness, jaggery the sweetness.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "curry",
+    "budget",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "toor_dal",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "rinsed, soaked 20 min"
+    },
+    {
+     "id": "water",
+     "qty": 4,
+     "unit": "cup"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "peanuts",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "kokum",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "jaggery",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "slit"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated; omit for Jain",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "cloves",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "group": "Tempering"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Tempering"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pressure-cook the dal with 2 cups water and the turmeric for 4–5 whistles (about 15 minutes) until completely soft.",
+     "timerSec": 900
+    },
+    {
+     "text": "Whisk the dal until smooth and add the remaining 2 cups of water to make it thin and pourable."
+    },
+    {
+     "text": "Add the peanuts, tomato, kokum, jaggery, chillies, ginger and salt. Simmer on medium-low for 12–15 minutes so the peanuts soften and the flavours blend.",
+     "timerSec": 840
+    },
+    {
+     "text": "In a small pan heat the ghee, crackle mustard and cumin, then add fenugreek, cloves, cinnamon, red chillies, curry leaves and asafoetida for 20 seconds."
+    },
+    {
+     "text": "Pour the tempering into the dal, simmer 2 minutes, taste for the sweet-sour balance and finish with coriander.",
+     "timerSec": 120
+    }
+   ],
+   "tips": [
+    "Peanuts soaked for an hour soften faster.",
+    "Adjust jaggery and kokum to taste; the dal should be clearly both sweet and sour."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E8B830",
+     "#7A1F3D",
+     "#3F7D20"
+    ]
+   }
+  },
+  {
+   "id": "gujarati-kadhi",
+   "title": "Gujarati Kadhi",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "main",
+   "description": "A light, sweetish yoghurt and gram-flour soup tempered with cloves, cinnamon and curry leaves.",
+   "story": "Unlike the thick, pakora-laden Punjabi version, Gujarati kadhi is thin, white and gently sweet. It is poured over khichdi or rice and is a fixture of everyday thalis and wedding feasts alike.",
+   "servings": 4,
+   "prepMin": 5,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "quick",
+    "soup",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "curd",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "slightly sour"
+    },
+    {
+     "id": "besan",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "sugar",
+     "qty": 1.5,
+     "unit": "tbsp",
+     "note": "or jaggery"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated; omit for Jain",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "cloves",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "group": "Tempering"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Tempering"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the curd and besan together until no lumps remain, then whisk in the water, sugar, chilli, ginger and salt."
+    },
+    {
+     "text": "Heat in a pot over medium heat, stirring constantly, until it comes to a boil; stirring stops it from splitting.",
+     "timerSec": 480
+    },
+    {
+     "text": "Lower the heat and simmer for 8–10 minutes, stirring now and then, until it lightly coats a spoon and no longer tastes of raw flour.",
+     "timerSec": 540
+    },
+    {
+     "text": "Heat the ghee in a small pan, crackle cumin and mustard, then add cloves, cinnamon, red chilli, curry leaves and asafoetida."
+    },
+    {
+     "text": "Pour the tempering into the kadhi, simmer 1 minute and garnish with coriander. Serve with khichdi or rice.",
+     "timerSec": 60
+    }
+   ],
+   "tips": [
+    "Keep stirring until the first boil; once it has boiled it will not curdle."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F7EBC8",
+     "#3D6E1E",
+     "#9B2A1A"
+    ]
+   }
+  },
+  {
+   "id": "fafda",
+   "title": "Fafda",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "snack",
+   "description": "Crisp, ajwain-scented gram-flour strips hand-stretched and fried, the classic Dussehra breakfast.",
+   "story": "Fafda with jalebi is Gujarat's most famous breakfast pairing, and on Dussehra people queue outside farsan shops from dawn to buy it. Skilled makers stretch each strip by pressing the dough along a board with the heel of the hand.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "street-food",
+    "breakfast",
+    "festive"
+   ],
+   "seasons": [
+    "navratri"
+   ],
+   "ingredients": [
+    {
+     "id": "besan",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "ajwain",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "coarsely crushed"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "in place of papad khar"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "for the dough"
+    },
+    {
+     "id": "water",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "as needed"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying",
+     "group": "To fry"
+    },
+    {
+     "id": "green_chili",
+     "qty": 6,
+     "unit": "piece",
+     "note": "fried, to serve",
+     "optional": true,
+     "group": "To fry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dissolve the baking soda and salt in the water. Mix the besan, ajwain, pepper, turmeric and 3 tbsp oil, then add the salted water gradually to make a smooth, soft dough."
+    },
+    {
+     "text": "Knead hard for 5 minutes with oiled hands until it turns slightly pale and pliable. Rest 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the frying oil to medium-hot (about 170°C)."
+    },
+    {
+     "text": "Take a marble-sized piece of dough on a wooden board. Press it with the heel of your palm and push forward in one long stroke to make a thin strip about 15 cm long."
+    },
+    {
+     "text": "Lift the strip gently with a knife and slide it into the oil. Fry 1–2 minutes, turning once, until crisp but still pale golden.",
+     "timerSec": 90
+    },
+    {
+     "text": "Drain on paper and repeat. Fry the chillies briefly with a pinch of salt and serve alongside, with jalebi and papaya sambharo if you like."
+    }
+   ],
+   "tips": [
+    "If the strips break while stretching, knead in a few more drops of water and oil.",
+    "No onion, garlic or roots: fafda is Jain-friendly."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E7C66B",
+     "#C99A3A",
+     "#3E7B27"
+    ]
+   }
+  },
+  {
+   "id": "sev-tameta-nu-shaak",
+   "title": "Sev Tameta nu Shaak",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "main",
+   "description": "A quick Kathiyawadi tomato curry, sweet-hot and tangy, topped with crunchy sev just before serving.",
+   "story": "This dish comes from the dry Kathiyawad region of Saurashtra, where pantry staples like tomatoes and gram-flour sev were turned into a fast curry for bajra rotla. Dhabas along Gujarat's highways serve it with a dollop of ghee.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "quick",
+    "curry",
+    "budget",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "tomato",
+     "qty": 5,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "kashmiri_chili_powder",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "jaggery",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "sev",
+     "qty": 1,
+     "unit": "cup",
+     "note": "thick sev, added at the table"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil on medium, crackle mustard and cumin, then add asafoetida, curry leaves and green chillies for 20 seconds."
+    },
+    {
+     "text": "Add the tomatoes, turmeric and salt. Cook covered for 6–8 minutes, mashing occasionally, until soft and pulpy.",
+     "timerSec": 420
+    },
+    {
+     "text": "Stir in the chilli powder, coriander powder and jaggery and cook 2 minutes until oil glistens on the surface.",
+     "timerSec": 120
+    },
+    {
+     "text": "Add the water and simmer 3 minutes to a loose gravy.",
+     "timerSec": 180
+    },
+    {
+     "text": "Turn off the heat, add coriander, and just before eating stir in the sev so it stays partly crunchy."
+    }
+   ],
+   "tips": [
+    "Add the sev at the very last moment; it soaks up gravy fast.",
+    "Made without onion or garlic, this is a common Jain-friendly curry."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C0392B",
+     "#E8B04A",
+     "#2E6B1F"
+    ]
+   }
+  },
+  {
+   "id": "ringan-no-olo",
+   "title": "Ringan no Olo",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "main",
+   "description": "Smoky fire-roasted aubergine mashed with green garlic, spring onion and chilli, Kathiyawadi style.",
+   "story": "Ringan no olo is the Gujarati take on roasted aubergine, eaten in winter when big purple aubergines, green garlic and spring onions fill the markets. In Saurashtra it is paired with bajra rotla, jaggery and buttermilk.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "grill",
+    "comfort",
+    "healthy"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 2,
+     "unit": "piece",
+     "note": "large"
+    },
+    {
+     "id": "groundnut_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "or green garlic, chopped"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "chopped with greens"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the aubergines with a little oil and roast directly over a gas flame, turning every few minutes, for 12–15 minutes until collapsed and charred all over.",
+     "timerSec": 840
+    },
+    {
+     "text": "Cool slightly in a covered bowl, peel off the skin and mash the flesh roughly with a fork."
+    },
+    {
+     "text": "Heat the oil in a pan on medium, add cumin, then asafoetida, garlic and chillies; fry 1 minute until the garlic smells sweet.",
+     "timerSec": 60
+    },
+    {
+     "text": "Add the spring onion and tomato and cook 4 minutes until soft.",
+     "timerSec": 240
+    },
+    {
+     "text": "Add turmeric, chilli powder, salt and the mashed aubergine. Cook on medium-low for 6–8 minutes, stirring, until thick and glossy.",
+     "timerSec": 420
+    },
+    {
+     "text": "Finish with coriander and serve with bajra rotla or rotli."
+    }
+   ],
+   "tips": [
+    "Choose light, shiny aubergines with few seeds; they roast sweeter."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#6B4A2B",
+     "#4C7A2A",
+     "#B7412E"
+    ]
+   }
+  },
+  {
+   "id": "dal-dhokli",
+   "title": "Dal Dhokli",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "main",
+   "description": "Spiced wheat-dough diamonds simmered in sweet-sour toor dal: a whole meal in one bowl.",
+   "story": "Dal dhokli is a thrifty one-pot meal in which pieces of spiced wheat dough are cooked right in the dal. It is a favourite Sunday lunch in Gujarati homes, often finished with a spoon of ghee and a squeeze of lemon.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "budget"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "atta",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Dhokli"
+    },
+    {
+     "id": "besan",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Dhokli"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Dhokli"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dhokli"
+    },
+    {
+     "id": "ajwain",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Dhokli"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Dhokli"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dhokli"
+    },
+    {
+     "id": "toor_dal",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 5,
+     "unit": "cup"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "peanuts",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "kokum",
+     "qty": 3,
+     "unit": "piece",
+     "note": "or 1 tbsp lemon juice"
+    },
+    {
+     "id": "jaggery",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "cloves",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "group": "Tempering"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Tempering"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the dhokli ingredients with about 1/3 cup water into a firm, smooth dough. Rest 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Pressure-cook the dal with 2 cups water and turmeric for 15 minutes until very soft, then whisk smooth.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the remaining 3 cups water, peanuts, tomato, kokum, jaggery, chilli powder and salt and bring to a rolling boil."
+    },
+    {
+     "text": "Roll the dough into two thin 25 cm rounds and cut into 3 cm diamonds."
+    },
+    {
+     "text": "Drop the dhokli into the boiling dal one by one, stirring so they don't stick. Simmer on medium for 15–18 minutes until cooked through and the dal has thickened.",
+     "timerSec": 1020
+    },
+    {
+     "text": "Heat the ghee, crackle mustard and cumin, add cloves, curry leaves and asafoetida, and pour over the dal. Garnish with coriander and serve hot."
+    }
+   ],
+   "tips": [
+    "The dal thickens as it stands; loosen leftovers with hot water.",
+    "Without onion, garlic or ginger, this is Jain-friendly."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E3A92B",
+     "#C5893A",
+     "#3E7B27"
+    ]
+   }
+  },
+  {
+   "id": "dudhi-muthia",
+   "title": "Dudhi Muthia",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "snack",
+   "description": "Steamed bottle-gourd and wheat dumplings, sliced and crisped in a mustard-sesame tempering.",
+   "story": "Muthia are named after the fist (muthi) used to shape the dough into logs. Bottle gourd, fenugreek or leftover rice can all go into the dough, and the steamed logs are tempered just before serving as a healthy farsan.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "steamed",
+    "healthy",
+    "lunchbox",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "bottle_gourd",
+     "qty": 2,
+     "unit": "cup",
+     "note": "grated, not squeezed"
+    },
+    {
+     "id": "atta",
+     "qty": 1,
+     "unit": "cup",
+     "note": "or coarse atta"
+    },
+    {
+     "id": "besan",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "semolina",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "curd",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "paste"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "group": "Tempering"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Tempering"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the grated gourd with the sugar, salt, chilli paste and spices and let it stand 5 minutes to release water.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the atta, besan, semolina, curd, lemon juice, oil and baking soda and bring together into a soft dough without extra water."
+    },
+    {
+     "text": "With oiled hands shape into three logs about 4 cm thick and place on an oiled steamer plate."
+    },
+    {
+     "text": "Steam over boiling water for 20–25 minutes until a knife inserted comes out clean.",
+     "timerSec": 1380
+    },
+    {
+     "text": "Cool for 10 minutes, then cut into 1 cm slices.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the oil, crackle mustard, add sesame, curry leaves and asafoetida, then toss in the slices and fry on medium for 4–5 minutes until lightly crisp. Garnish with coriander.",
+     "timerSec": 270
+    }
+   ],
+   "tips": [
+    "Let the gourd's own water bind the dough; add more flour only if it is too sticky to shape."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C7A85C",
+     "#5C8A2E",
+     "#2A2A2A"
+    ]
+   }
+  },
+  {
+   "id": "patra",
+   "title": "Patra",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "snack",
+   "description": "Colocasia leaves layered with sweet-sour spiced gram-flour paste, rolled, steamed and tempered.",
+   "story": "Patra (called alu vadi in Maharashtra) is made with the large heart-shaped leaves of the colocasia plant, which appear in markets in the monsoon. The tamarind in the paste is not only for flavour: it also tames the leaves' natural itchiness.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 30,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "steamed",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "colocasia_leaves",
+     "qty": 8,
+     "unit": "piece",
+     "note": "medium, stems and thick ribs trimmed"
+    },
+    {
+     "id": "besan",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "jaggery",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "grated"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "paste"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "approx."
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "asafoetida",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Tempering"
+    },
+    {
+     "id": "coconut",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "grated",
+     "group": "Tempering"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wash and dry the leaves. Lay them shiny side down and shave off the thick veins with a knife so they lie flat."
+    },
+    {
+     "text": "Mix the besan, tamarind, jaggery, spices, chilli paste, sesame and salt with water into a thick, spreadable paste."
+    },
+    {
+     "text": "Spread a thin layer of paste over one large leaf, place a second leaf on top pointing the opposite way, and spread again. Repeat to make a stack of four."
+    },
+    {
+     "text": "Fold in the sides about 3 cm, then roll up tightly from the bottom into a firm log, sealing with paste. Make a second roll."
+    },
+    {
+     "text": "Steam the rolls over boiling water for 25–30 minutes until a knife comes out clean and the leaves turn dark.",
+     "timerSec": 1680
+    },
+    {
+     "text": "Cool completely, then slice into 1 cm rounds.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat the oil, crackle mustard, add sesame and asafoetida and gently toss the slices for 3–4 minutes until crisp-edged. Garnish with coconut and coriander.",
+     "timerSec": 210
+    }
+   ],
+   "tips": [
+    "Always cook the leaves fully with the tamarind paste; undercooked colocasia can irritate the throat.",
+    "Slices can also be shallow-fried for a crunchier finish."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#3C4F25",
+     "#D89A3C",
+     "#F5F0E1"
+    ]
+   }
+  },
+  {
+   "id": "shrikhand",
+   "title": "Shrikhand",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "dessert",
+   "description": "Thick strained yoghurt whipped with sugar, saffron and cardamom into a cool, velvety dessert.",
+   "story": "Shrikhand is beloved in both Gujarat and Maharashtra, where it is eaten with hot puris at festive meals. It is made by hanging yoghurt in muslin until it becomes dense chakka, then sweetening it.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "no-cook",
+    "make-ahead",
+    "festive"
+   ],
+   "seasons": [
+    "summer",
+    "diwali"
+   ],
+   "ingredients": [
+    {
+     "id": "greek_yogurt",
+     "qty": 2,
+     "unit": "cup",
+     "note": "or hung curd from 1 litre curd"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "milk",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "warm"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "pistachios",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "slivered"
+    },
+    {
+     "id": "almonds",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "slivered"
+    }
+   ],
+   "steps": [
+    {
+     "text": "If making your own chakka, tie curd in muslin and hang it in the fridge for 6–8 hours until thick and dry.",
+     "timerSec": 21600
+    },
+    {
+     "text": "Soak the saffron in the warm milk for 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Beat the yoghurt and sugar with a whisk, or press through a fine sieve, until completely smooth and glossy."
+    },
+    {
+     "text": "Fold in the saffron milk and cardamom; taste and add more sugar if needed."
+    },
+    {
+     "text": "Chill for at least 1 hour, then top with pistachios and almonds.",
+     "timerSec": 3600
+    }
+   ],
+   "tips": [
+    "Passing the shrikhand through a sieve gives the classic silky texture.",
+    "Vrat- and Jain-friendly when made as written."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F6E3A1",
+     "#E8A03A",
+     "#7BA05B"
+    ]
+   }
+  },
+  {
+   "id": "mohanthal",
+   "title": "Mohanthal",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "dessert",
+   "description": "Grainy, fudge-like squares of ghee-roasted gram flour with mawa, saffron and cardamom.",
+   "story": "Mohanthal is a classic Gujarati and Rajasthani sweet, said to be named after Krishna (Mohan) and offered at temples during Janmashtami. In Gujarati homes it is a Diwali staple, cut into squares and studded with nuts.",
+   "servings": 12,
+   "prepMin": 15,
+   "cookMin": 40,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "diwali"
+   ],
+   "ingredients": [
+    {
+     "id": "besan",
+     "qty": 2,
+     "unit": "cup",
+     "note": "coarse if available"
+    },
+    {
+     "id": "ghee",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "warm, to rub into the flour"
+    },
+    {
+     "id": "milk",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 0.75,
+     "unit": "cup",
+     "group": "To roast"
+    },
+    {
+     "id": "khoya",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "crumbled",
+     "group": "To roast"
+    },
+    {
+     "id": "sugar",
+     "qty": 1.25,
+     "unit": "cup",
+     "group": "Syrup"
+    },
+    {
+     "id": "water",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Syrup"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Syrup"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Syrup"
+    },
+    {
+     "id": "almonds",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "slivered",
+     "group": "Garnish"
+    },
+    {
+     "id": "pistachios",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "slivered",
+     "group": "Garnish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the 3 tbsp warm ghee and the milk into the besan with your fingertips until it looks like damp sand. Rest 30 minutes, then push through a coarse sieve to get even granules (this is called dhaabo).",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the 3/4 cup ghee in a heavy kadhai on low heat, add the besan and roast, stirring constantly, for 20–25 minutes until deep golden and nutty-smelling.",
+     "timerSec": 1380
+    },
+    {
+     "text": "Add the khoya and roast 3 more minutes until it melts in. Take off the heat.",
+     "timerSec": 180
+    },
+    {
+     "text": "Meanwhile boil the sugar, water and saffron to a one-string syrup, about 6–7 minutes; a drop pressed between finger and thumb should pull into one thread.",
+     "timerSec": 400
+    },
+    {
+     "text": "Pour the syrup and cardamom into the besan mixture and stir briskly for 2–3 minutes until it thickens and starts to leave the sides."
+    },
+    {
+     "text": "Spread into a greased 8-inch tray, level, press on the nuts and leave to set for 2 hours before cutting into squares.",
+     "timerSec": 7200
+    }
+   ],
+   "tips": [
+    "Low and slow roasting is everything; scorched besan tastes bitter.",
+    "Keeps for about a week in an airtight tin."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C98A2E",
+     "#E7B95A",
+     "#7BA05B"
+    ]
+   }
+  },
+  {
+   "id": "sukhdi",
+   "title": "Sukhdi",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "dessert",
+   "description": "Three-ingredient Gujarati squares of ghee-roasted wheat flour and melted jaggery.",
+   "story": "Sukhdi, or gol papdi, needs only wheat flour, ghee and jaggery, and is one of the first sweets Gujarati children learn to make. It is offered as prasad in temples and made at home for travel, winter and festivals.",
+   "servings": 10,
+   "prepMin": 5,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "budget",
+    "make-ahead",
+    "festive"
+   ],
+   "seasons": [
+    "winter",
+    "diwali"
+   ],
+   "ingredients": [
+    {
+     "id": "atta",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "ghee",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "jaggery",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "grated"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.25,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "desiccated_coconut",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grease a small tray or thali with ghee."
+    },
+    {
+     "text": "Melt the ghee in a heavy pan over medium-low heat, add the atta and roast, stirring constantly, for 10–12 minutes until it turns light brown and smells nutty.",
+     "timerSec": 660
+    },
+    {
+     "text": "Turn off the heat and let it cool for 1 minute so the jaggery doesn't harden.",
+     "timerSec": 60
+    },
+    {
+     "text": "Add the jaggery (and cardamom) and stir quickly until it melts into a smooth, glossy mass."
+    },
+    {
+     "text": "Immediately spread in the tray, sprinkle with coconut, and score into diamonds while warm. Cut fully once cool."
+    }
+   ],
+   "tips": [
+    "If the jaggery is added over the flame it can turn hard and chewy; off the heat it stays melt-in-the-mouth."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#A8692A",
+     "#D9A45B",
+     "#F3E6C9"
+    ]
+   }
+  },
+  {
+   "id": "aamras",
+   "title": "Aamras",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "dessert",
+   "description": "Chilled ripe mango pulp with a whisper of dry ginger and cardamom, eaten with hot puris.",
+   "story": "In Gujarati and Maharashtrian homes the arrival of Kesar and Alphonso mangoes in summer means aamras-puri meals. A pinch of dry ginger powder is traditionally added, said to balance the richness of the fruit.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "no-cook",
+    "quick",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "mango",
+     "qty": 4,
+     "unit": "piece",
+     "note": "ripe Kesar or Alphonso"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "only if needed"
+    },
+    {
+     "id": "dry_ginger_powder",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chilled, to adjust",
+     "optional": true
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "a drop on top, traditional",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wash the mangoes, roll them gently between your palms to soften the pulp, then peel and cut the flesh off the stones."
+    },
+    {
+     "text": "Blend the flesh until smooth, or press through a sieve for the finest texture."
+    },
+    {
+     "text": "Taste, then stir in sugar only if the mangoes are not very sweet, plus the dry ginger and cardamom."
+    },
+    {
+     "text": "Loosen with chilled water if very thick, and refrigerate for 30 minutes before serving with puri.",
+     "timerSec": 1800
+    }
+   ],
+   "tips": [
+    "Fibrous mangoes are best sieved rather than blended."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F4A321",
+     "#FFD166"
+    ]
+   }
+  },
+  {
+   "id": "masala-chaas",
+   "title": "Masala Chaas",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "drink",
+   "description": "Thin, cooling spiced buttermilk with roasted cumin, black salt and fresh coriander.",
+   "story": "No Gujarati lunch is complete without a glass of chaas, the thinned, spiced buttermilk that ends the thali. In the heat of Saurashtra it is drunk through the day as a cooler.",
+   "servings": 4,
+   "prepMin": 5,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "no-cook",
+    "healthy"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "curd",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "cup",
+     "note": "chilled"
+    },
+    {
+     "id": "roasted_cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "seeded"
+    },
+    {
+     "id": "ginger",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "omit for Jain",
+     "optional": true
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Chill the curd and water for at least 30 minutes so the chaas is ice-cold without needing ice.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Blend the curd with the chilli, ginger, coriander and mint for 20 seconds until the herbs are finely chopped."
+    },
+    {
+     "text": "Add the chilled water, cumin, black salt and salt and blend again until frothy."
+    },
+    {
+     "text": "Taste and adjust the salt, then pour into glasses and serve immediately, topped with a pinch of cumin."
+    }
+   ],
+   "tips": [
+    "Use day-old, slightly sour curd for the best flavour."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#F7F5EC",
+     "#6E9E3F"
+    ]
+   }
+  },
+  {
+   "id": "farali-batata-nu-shaak",
+   "title": "Farali Batata nu Shaak",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "main",
+   "description": "Fasting-day potatoes tossed with cumin, green chilli, crushed peanuts and lemon.",
+   "story": "Farali food is what Gujaratis eat on fast days such as Ekadashi, Shravan Mondays and Navratri, avoiding grains, pulses and regular salt. This simple dry potato dish is the backbone of a farali meal with rajgira puri or sabudana khichdi.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "budget"
+   ],
+   "seasons": [
+    "navratri"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "boiled, peeled, cubed"
+    },
+    {
+     "id": "groundnut_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "or ghee"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "peanuts",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "roasted, coarsely crushed"
+    },
+    {
+     "id": "rock_salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a pan on medium and add the cumin seeds; let them sizzle for 20 seconds."
+    },
+    {
+     "text": "Add the chillies and ginger and fry 30 seconds."
+    },
+    {
+     "text": "Add the potatoes, rock salt and sugar and toss for 4–5 minutes until the edges turn lightly golden.",
+     "timerSec": 270
+    },
+    {
+     "text": "Stir in the crushed peanuts and cook 1 more minute.",
+     "timerSec": 60
+    },
+    {
+     "text": "Take off the heat, add lemon juice and coriander and toss well."
+    }
+   ],
+   "tips": [
+    "Use firm, waxy potatoes so the cubes hold their shape."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E9C46A",
+     "#B5803E",
+     "#3E7B27"
+    ]
+   }
+  },
+  {
+   "id": "bajra-no-rotlo",
+   "title": "Bajra no Rotlo",
+   "country": "IN",
+   "cuisine": "gujarati",
+   "course": "bread",
+   "description": "Thick, rustic pearl-millet flatbread patted by hand and served with ghee and jaggery.",
+   "story": "Bajra rotla are the everyday bread of rural Gujarat, especially Kathiyawad and Kutch, where pearl millet grows in dry soil. They are shaped by patting between wet palms and eaten in winter with white butter, jaggery and garlic chutney.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "bread",
+    "healthy"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "bajra_flour",
+     "qty": 2,
+     "unit": "cup",
+     "note": "fresh"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "warm, as needed"
+    },
+    {
+     "id": "ghee",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "to serve",
+     "optional": true
+    },
+    {
+     "id": "jaggery",
+     "qty": 4,
+     "unit": "piece",
+     "note": "to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead a quarter of the flour at a time with salt and warm water, pressing with the heel of your hand for 2 minutes until smooth and crack-free. Bajra has no gluten, so knead each rotlo's dough fresh."
+    },
+    {
+     "text": "Heat a clay or iron tawa over medium heat."
+    },
+    {
+     "text": "Wet your palms and pat the dough ball, rotating it, into a 15 cm round about 5 mm thick. You can also pat it out on a wet cloth."
+    },
+    {
+     "text": "Place on the tawa, sprinkle a little water on top and cook 2 minutes until the base is dry with brown spots.",
+     "timerSec": 120
+    },
+    {
+     "text": "Flip and cook another 2 minutes, then hold over an open flame with tongs for a few seconds so it puffs.",
+     "timerSec": 120
+    },
+    {
+     "text": "Make a hole in the top, spoon in ghee and serve hot with jaggery, buttermilk or ringan no olo."
+    }
+   ],
+   "tips": [
+    "Bajra flour turns bitter as it ages; buy small amounts and store in the fridge."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#7D7362",
+     "#5E5142",
+     "#E7C97A"
+    ]
+   }
+  }
+ ]
+}

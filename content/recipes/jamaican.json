@@ -1,0 +1,1053 @@
+{
+ "cuisine": "jamaican",
+ "recipes": [
+  {
+   "id": "jerk-chicken",
+   "title": "Jerk Chicken",
+   "country": "JM",
+   "cuisine": "jamaican",
+   "course": "main",
+   "description": "Chicken marinated in a fiery Scotch bonnet, allspice and thyme paste, then grilled until smoky and charred.",
+   "story": "Jerk cooking traces back to the Maroons, Africans who escaped slavery into Jamaica's mountains and slow-cooked spiced meat over pimento wood. Jerk stands are now found all over the island.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 3,
+   "tags": [
+    "grill",
+    "party",
+    "high-protein",
+    "make-ahead"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "scotch_bonnet",
+     "qty": 3,
+     "unit": "piece",
+     "note": "stemmed; seeds in for more heat",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 6,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "thyme",
+     "qty": 8,
+     "unit": "sprig",
+     "note": "leaves only",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "allspice",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "ground",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Jerk marinade"
+    },
+    {
+     "id": "chicken_drumstick",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Chicken"
+    },
+    {
+     "id": "chicken_curry_cut",
+     "qty": 6,
+     "unit": "piece",
+     "note": "bone-in thighs",
+     "group": "Chicken"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend all the marinade ingredients to a thick, slightly coarse paste. Wear gloves when handling Scotch bonnets."
+    },
+    {
+     "text": "Slash each piece of chicken to the bone 2–3 times and rub the marinade deep into the cuts."
+    },
+    {
+     "text": "Cover and refrigerate at least 6 hours, ideally overnight.",
+     "timerSec": 21600
+    },
+    {
+     "text": "Prepare a grill for two-zone cooking with hot coals on one side, or heat the oven to 200°C. Add soaked allspice berries or wood chips to the coals for smoke if available."
+    },
+    {
+     "text": "Grill the chicken over the cooler side, covered, for 30–35 minutes, turning occasionally and basting with leftover marinade.",
+     "timerSec": 1950
+    },
+    {
+     "text": "Move to the hot side for 5 minutes, turning, until charred in spots and the juices run clear (74°C inside).",
+     "timerSec": 300
+    },
+    {
+     "text": "Rest 5 minutes and serve with rice and peas, festival dumplings or hard-dough bread."
+    }
+   ],
+   "tips": [
+    "Scotch bonnets are very hot; use one if you prefer a milder jerk.",
+    "In the oven, roast 40 minutes then finish under a hot grill for char."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#5A2E16",
+     "#B5401E",
+     "#3E7A2A"
+    ]
+   }
+  },
+  {
+   "id": "ackee-and-saltfish",
+   "title": "Ackee and Saltfish",
+   "country": "JM",
+   "cuisine": "jamaican",
+   "course": "breakfast",
+   "description": "Buttery yellow ackee sautéed with flaked salt cod, peppers, onion and Scotch bonnet.",
+   "story": "Ackee and saltfish is Jamaica's national dish. Ackee trees came from West Africa in the eighteenth century, and salt cod was a long-lasting import that became a staple.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "breakfast",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "salt_cod",
+     "qty": 250,
+     "unit": "g",
+     "note": "boneless"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "seeded, finely chopped"
+    },
+    {
+     "id": "thyme",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "canned_ackee",
+     "qty": 2,
+     "unit": "cup",
+     "note": "about one 540 g can, drained"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the salt cod in cold water overnight, changing the water twice, to remove most of the salt.",
+     "timerSec": 43200
+    },
+    {
+     "text": "Drain, cover with fresh water and simmer 15 minutes. Drain, cool, then flake, removing any skin or bones.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat the oil in a wide pan over medium heat and cook the onion, garlic and spring onion 3 minutes until soft.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add the peppers, tomato, Scotch bonnet and thyme and cook 4 minutes until the peppers soften.",
+     "timerSec": 240
+    },
+    {
+     "text": "Stir in the flaked fish and black pepper and cook 2 minutes.",
+     "timerSec": 120
+    },
+    {
+     "text": "Gently fold in the drained ackee, taking care not to break it, and heat through for 2–3 minutes.",
+     "timerSec": 150
+    },
+    {
+     "text": "Serve with fried dumplings, boiled green banana, breadfruit or hard-dough bread."
+    }
+   ],
+   "tips": [
+    "Ackee is delicate; fold, do not stir, or it turns to mush.",
+    "Use only canned ackee or properly opened ripe ackee; unripe ackee is not safe to eat."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2D16B",
+     "#E8E1C8",
+     "#C9432B"
+    ]
+   }
+  },
+  {
+   "id": "curry-goat",
+   "title": "Jamaican Curry Goat",
+   "country": "JM",
+   "cuisine": "jamaican",
+   "course": "main",
+   "description": "Bone-in goat slow-simmered in a fragrant allspice-scented curry with potatoes.",
+   "story": "Curry arrived in Jamaica with indentured Indian workers in the nineteenth century, and curry goat became a centrepiece of Jamaican celebrations and Sunday dinners.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 150,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "comfort",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "mutton",
+     "qty": 1.5,
+     "unit": "kg",
+     "note": "goat, bone-in, 4 cm pieces"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "Jamaican-style, divided"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "3 cm, grated"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "thyme",
+     "qty": 4,
+     "unit": "sprig"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 1,
+     "unit": "piece",
+     "note": "whole"
+    },
+    {
+     "id": "allspice",
+     "qty": 8,
+     "unit": "piece",
+     "note": "berries"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "peeled, quartered"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the goat with 2 tbsp curry powder, salt, onion, garlic, ginger, spring onion, thyme and pepper. Marinate at least 2 hours or overnight in the fridge.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Heat the oil in a heavy pot over medium heat and toast the remaining curry powder 1 minute, stirring, until darker and fragrant.",
+     "timerSec": 60
+    },
+    {
+     "text": "Add the goat, shaking off the seasonings (keep them), and brown 8–10 minutes, turning.",
+     "timerSec": 540
+    },
+    {
+     "text": "Add the reserved seasonings, allspice berries, whole Scotch bonnet and water and bring to a boil."
+    },
+    {
+     "text": "Cover and simmer gently 1½–2 hours, stirring occasionally, until the meat is nearly tender.",
+     "timerSec": 6300
+    },
+    {
+     "text": "Add the potatoes and carrot and cook 25 minutes more until the potatoes are soft and some break down to thicken the gravy.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Remove the Scotch bonnet before it bursts unless you want extra heat. Serve with rice and peas or white rice."
+    }
+   ],
+   "tips": [
+    "Toasting the curry powder in oil, called 'burning' the curry, deepens the flavour.",
+    "Lamb shoulder or mutton can replace goat."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#C08A2A",
+     "#7A4A1E",
+     "#E3C27A"
+    ]
+   }
+  },
+  {
+   "id": "rice-and-peas",
+   "title": "Jamaican Rice and Peas",
+   "country": "JM",
+   "cuisine": "jamaican",
+   "course": "side",
+   "description": "Fluffy rice cooked in coconut milk with red kidney beans, thyme and allspice.",
+   "story": "In Jamaica the 'peas' are kidney beans or gungo peas, and rice and peas is the traditional Sunday dinner side.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 90,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "rice",
+    "one-pot",
+    "budget"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "rajma",
+     "qty": 1,
+     "unit": "cup",
+     "note": "dried red kidney beans, soaked overnight"
+    },
+    {
+     "id": "water",
+     "qty": 1.2,
+     "unit": "l"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "whole, bruised"
+    },
+    {
+     "id": "thyme",
+     "qty": 3,
+     "unit": "sprig"
+    },
+    {
+     "id": "allspice",
+     "qty": 6,
+     "unit": "piece",
+     "note": "berries"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 1,
+     "unit": "piece",
+     "note": "whole, do not pierce"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "long-grain, rinsed"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the beans hard with the garlic in the water for 10 minutes, then simmer 50 minutes until tender. Do not drain.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Measure the beans and liquid; you need about 720 ml liquid with the coconut milk added, so top up with water if needed."
+    },
+    {
+     "text": "Add coconut milk, spring onion, thyme, allspice, whole Scotch bonnet and salt and bring to a boil."
+    },
+    {
+     "text": "Stir in the rice, return to a boil, then lower the heat."
+    },
+    {
+     "text": "Cover tightly and cook 20–25 minutes on low until the liquid is absorbed and the rice is tender.",
+     "timerSec": 1350
+    },
+    {
+     "text": "Remove the thyme, spring onion and Scotch bonnet, fluff with a fork and serve."
+    }
+   ],
+   "tips": [
+    "The whole pepper perfumes the rice without much heat as long as it does not burst.",
+    "Canned kidney beans with their liquid make a quick version."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#EFE6D2",
+     "#7A2E22",
+     "#6B8E3D"
+    ]
+   }
+  },
+  {
+   "id": "jamaican-beef-patties",
+   "title": "Jamaican Beef Patties",
+   "country": "JM",
+   "cuisine": "jamaican",
+   "course": "snack",
+   "description": "Flaky golden turmeric pastry wrapped around a spicy, thyme-scented minced beef filling.",
+   "story": "The patty developed from the British Cornish pasty, transformed with Caribbean spices and Scotch bonnet. It is Jamaica's favourite grab-and-go lunch.",
+   "servings": 10,
+   "prepMin": 45,
+   "cookMin": 45,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "baked",
+    "street-food",
+    "lunchbox",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup",
+     "group": "Pastry"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Pastry"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pastry"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pastry"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 8,
+     "unit": "tbsp",
+     "note": "cold, cubed",
+     "group": "Pastry"
+    },
+    {
+     "id": "lard",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "cold",
+     "group": "Pastry"
+    },
+    {
+     "id": "water",
+     "qty": 160,
+     "unit": "ml",
+     "note": "ice-cold",
+     "group": "Pastry"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Filling"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 500,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "dried_thyme",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "allspice",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "ground",
+     "group": "Filling"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten",
+     "group": "Glaze"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, turmeric, curry powder and salt. Rub in the butter and lard until crumbly, add the ice water and press into a dough. Wrap and chill 1 hour."
+    },
+    {
+     "text": "Heat the oil in a pan over medium heat and soften the onion, spring onion, garlic and Scotch bonnet for 4 minutes.",
+     "timerSec": 240
+    },
+    {
+     "text": "Add the beef, breaking it up, and cook 6 minutes until browned. Stir in the spices, salt and water and simmer 15 minutes.",
+     "timerSec": 1260
+    },
+    {
+     "text": "Stir in the breadcrumbs until the filling is thick and moist rather than wet. Cool completely."
+    },
+    {
+     "text": "Heat the oven to 200°C. Roll the pastry 3 mm thick and cut ten 15 cm circles."
+    },
+    {
+     "text": "Spoon filling onto one half of each circle, fold over, and crimp the edges with a fork. Brush with egg."
+    },
+    {
+     "text": "Bake 25–30 minutes until golden and flaky.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Serve hot, on their own or tucked into coco bread."
+    }
+   ],
+   "tips": [
+    "Cool the filling before assembling or the pastry will melt and tear.",
+    "Unbaked patties freeze well; bake from frozen with 10 extra minutes."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E8B931",
+     "#C98A2A",
+     "#6B3A1E"
+    ]
+   }
+  },
+  {
+   "id": "escovitch-fish",
+   "title": "Escovitch Fish",
+   "country": "JM",
+   "cuisine": "jamaican",
+   "course": "main",
+   "description": "Crisp fried whole fish topped with a tangy pickle of vinegar, onions, carrots and Scotch bonnet.",
+   "story": "Escovitch is related to Spanish escabeche, fish preserved in vinegar. In Jamaica it is especially popular on Good Friday and at seaside fish shacks.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "fried",
+    "high-protein"
+   ],
+   "seasons": [
+    "easter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "snapper",
+     "qty": 4,
+     "unit": "piece",
+     "note": "whole small fish, scaled and gutted"
+    },
+    {
+     "id": "lime",
+     "qty": 2,
+     "unit": "piece",
+     "note": "for cleaning"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "maida",
+     "qty": 0.5,
+     "unit": "cup",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Pickle"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Pickle"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pickle"
+    },
+    {
+     "id": "allspice",
+     "qty": 8,
+     "unit": "piece",
+     "note": "berries",
+     "group": "Pickle"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Pickle"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "julienned",
+     "group": "Pickle"
+    },
+    {
+     "id": "chayote",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "cho-cho, julienned",
+     "optional": true,
+     "group": "Pickle"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Pickle"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Pickle"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Pickle"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the fish inside and out with cut lime, rinse and pat very dry. Cut 2–3 slashes on each side and season with salt and pepper, pressing it into the cuts."
+    },
+    {
+     "text": "Bring the vinegar, water, sugar, allspice and salt to a boil, add the vegetables and Scotch bonnet and simmer 2 minutes so they stay crunchy. Set aside.",
+     "timerSec": 120
+    },
+    {
+     "text": "Heat the oil 2 cm deep in a wide pan over medium-high heat until shimmering. Dust the fish lightly with flour if using."
+    },
+    {
+     "text": "Fry the fish 5–6 minutes per side until deep golden and crisp, turning only once.",
+     "timerSec": 660
+    },
+    {
+     "text": "Drain on paper towels and arrange on a platter."
+    },
+    {
+     "text": "Spoon the hot pickle and vegetables over the fish and let it stand at least 10 minutes before serving; it is also good at room temperature."
+    }
+   ],
+   "tips": [
+    "Make sure the fish is completely dry before frying to prevent spattering.",
+    "Fillets work too; fry 3 minutes per side."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A2A",
+     "#F2E6C7",
+     "#E86A2B"
+    ]
+   }
+  },
+  {
+   "id": "jamaican-sorrel",
+   "title": "Jamaican Sorrel Drink",
+   "country": "JM",
+   "cuisine": "jamaican",
+   "course": "drink",
+   "description": "A ruby-red, gingery hibiscus drink steeped with cloves and allspice.",
+   "story": "In Jamaica, sorrel (dried hibiscus calyces) is in season in December, and the spiced drink is an essential part of Christmas celebrations, often served with fruit cake.",
+   "servings": 8,
+   "prepMin": 10,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "make-ahead",
+    "festive",
+    "healthy"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "dried_hibiscus",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "8 cm, grated"
+    },
+    {
+     "id": "cloves",
+     "qty": 8,
+     "unit": "piece"
+    },
+    {
+     "id": "allspice",
+     "qty": 8,
+     "unit": "piece",
+     "note": "berries"
+    },
+    {
+     "id": "orange",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peel only",
+     "optional": true
+    },
+    {
+     "id": "water",
+     "qty": 2.5,
+     "unit": "l"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "cup",
+     "note": "or to taste"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "ice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the hibiscus in a colander to remove any dust."
+    },
+    {
+     "text": "Bring the water to a boil with the ginger, cloves, allspice and orange peel and boil 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Turn off the heat, add the hibiscus and stir."
+    },
+    {
+     "text": "Cover and steep at least 8 hours or overnight at room temperature for a deep colour and flavour.",
+     "timerSec": 28800
+    },
+    {
+     "text": "Strain through a fine sieve, pressing on the solids, and stir in the sugar and lime juice until dissolved."
+    },
+    {
+     "text": "Chill and serve over ice."
+    }
+   ],
+   "tips": [
+    "Many families add a splash of rum for adults.",
+    "Keeps a week in the fridge in a sealed bottle."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#8B0A2E",
+     "#B0183C",
+     "#E8A0A0"
+    ]
+   }
+  }
+ ]
+}

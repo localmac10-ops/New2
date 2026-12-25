@@ -1,0 +1,1605 @@
+{
+ "cuisine": "sichuan",
+ "recipes": [
+  {
+   "id": "mapo-tofu",
+   "title": "Mapo Tofu",
+   "country": "CN",
+   "cuisine": "sichuan",
+   "course": "main",
+   "description": "Silky tofu trembling in a glossy red sauce of chili bean paste, beef and tingling Sichuan pepper.",
+   "story": "Mapo tofu is credited to a pockmarked ('mapo') woman who ran a small eatery in Chengdu in the nineteenth century. It is the classic showcase of mala, the numbing-hot flavour of Sichuan.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 3,
+   "tags": [
+    "curry",
+    "comfort",
+    "high-protein",
+    "rice"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "silken_tofu",
+     "qty": 2,
+     "unit": "cup",
+     "note": "soft tofu, cut into 2 cm cubes"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "id": "doubanjiang",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "Pixian chili bean paste, chopped fine"
+    },
+    {
+     "id": "fermented_black_beans",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "rinsed and lightly crushed"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "mixed with 3 tbsp water"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "toasted and ground",
+     "group": "To finish"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring a pan of lightly salted water to a gentle simmer, slide in the tofu cubes and poach for 2 minutes to firm them, then lift out with a slotted spoon."
+    },
+    {
+     "text": "Heat the oil in a wok over medium-high heat and fry the beef mince, breaking it up, until browned and crisp at the edges, about 4 minutes."
+    },
+    {
+     "text": "Lower the heat to medium, add the chili bean paste and stir for 1 minute until the oil turns red and fragrant. Add the black beans, chili flakes, garlic and ginger and fry 30 seconds more."
+    },
+    {
+     "text": "Pour in the stock with the soy sauce and sugar, bring to a simmer, then gently slide in the tofu. Nudge it with the back of the spoon rather than stirring so the cubes stay whole."
+    },
+    {
+     "text": "Simmer for 5 minutes so the tofu absorbs the sauce.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the cornstarch slurry in two or three additions, swirling the wok, until the sauce turns glossy and clings to the tofu."
+    },
+    {
+     "text": "Tip into a bowl, scatter generously with ground Sichuan pepper and spring onion, and serve with plenty of steamed rice."
+    }
+   ],
+   "tips": [
+    "Poaching the tofu in salted water seasons it and keeps it from breaking.",
+    "Toast Sichuan peppercorns in a dry pan until fragrant before grinding for the best tingle."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#B8321E",
+     "#F2E6CF",
+     "#3E7D32"
+    ]
+   }
+  },
+  {
+   "id": "kung-pao-chicken",
+   "title": "Kung Pao Chicken",
+   "country": "CN",
+   "cuisine": "sichuan",
+   "course": "main",
+   "description": "Juicy diced chicken tossed with blistered chilies, roasted peanuts and a sweet-sour glaze.",
+   "story": "Gong bao ji ding is named after Ding Baozhen, a Qing-dynasty governor of Sichuan whose official title was Gongbao. The real dish balances hot, numbing, sweet and sour in a light, glossy coating.",
+   "servings": 3,
+   "prepMin": 20,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "quick",
+    "high-protein",
+    "rice"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 400,
+     "unit": "g",
+     "note": "boneless, cut into 1.5 cm dice"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 10,
+     "unit": "piece",
+     "note": "snipped in half, seeds shaken out"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "white parts cut into 1 cm lengths"
+    },
+    {
+     "id": "peanuts",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "roasted, skins off"
+    },
+    {
+     "id": "black_vinegar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the chicken with the marinade soy sauce, wine and cornstarch and leave for 15 minutes."
+    },
+    {
+     "text": "Stir the sauce ingredients together in a small bowl until the sugar dissolves."
+    },
+    {
+     "text": "Heat the oil in a wok over medium heat, add the chilies and Sichuan peppercorns and stir for 20-30 seconds until the chilies darken slightly but do not blacken."
+    },
+    {
+     "text": "Turn the heat to high, add the chicken and stir-fry for 3 minutes until the pieces turn opaque and separate."
+    },
+    {
+     "text": "Add the garlic, ginger and spring onion and toss for 1 minute until fragrant."
+    },
+    {
+     "text": "Give the sauce a stir, pour it in and toss for 30 seconds until it thickens and coats the chicken."
+    },
+    {
+     "text": "Turn off the heat, fold in the peanuts and serve at once with rice."
+    }
+   ],
+   "tips": [
+    "Add the peanuts at the very end so they stay crunchy.",
+    "If the chilies scorch, wipe out the wok and start again; burnt chili turns the whole dish bitter."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#A8461F",
+     "#E2B56B",
+     "#6E2A14"
+    ]
+   }
+  },
+  {
+   "id": "dan-dan-noodles",
+   "title": "Dan Dan Noodles",
+   "country": "CN",
+   "cuisine": "sichuan",
+   "course": "main",
+   "description": "Springy noodles over a pool of sesame, chili oil and black vinegar, crowned with crisp savoury pork.",
+   "story": "Dan dan mian takes its name from the shoulder pole (dan) that Chengdu street vendors once used to carry their noodles and sauces through the streets. Served in small bowls, it was a snack rather than a full meal.",
+   "servings": 2,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 3,
+   "tags": [
+    "noodles",
+    "street-food",
+    "quick"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "hakka_noodles",
+     "qty": 2,
+     "unit": "cup",
+     "note": "fresh thin wheat noodles"
+    },
+    {
+     "id": "pork_mince",
+     "qty": 120,
+     "unit": "g",
+     "group": "Pork topping"
+    },
+    {
+     "id": "preserved_mustard_greens",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "ya cai, chopped",
+     "group": "Pork topping"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pork topping"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pork topping"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Pork topping"
+    },
+    {
+     "id": "tahini",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "or Chinese sesame paste",
+     "group": "Sauce"
+    },
+    {
+     "id": "chili_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "with sediment",
+     "group": "Sauce"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1.5,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "black_vinegar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Sauce"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "toasted and ground",
+     "group": "Sauce"
+    },
+    {
+     "id": "bok_choy",
+     "qty": 2,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "peanuts",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "roasted and crushed",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a wok over medium-high heat, add the pork and fry for 4-5 minutes, pressing it into small pieces, until it is dry, brown and crisp."
+    },
+    {
+     "text": "Add the wine and soy sauce, then the preserved greens, and fry 1 more minute until fragrant. Set aside."
+    },
+    {
+     "text": "Divide the sauce ingredients between two serving bowls and stir each into a loose paste."
+    },
+    {
+     "text": "Boil the noodles in plenty of water according to the packet, usually 2-3 minutes, adding the bok choy for the last minute.",
+     "timerSec": 150
+    },
+    {
+     "text": "Add 2 tablespoons of the hot noodle water to each bowl to loosen the sauce."
+    },
+    {
+     "text": "Lift the noodles and greens into the bowls, spoon the pork on top and scatter with spring onion and peanuts. Toss everything together at the table."
+    }
+   ],
+   "tips": [
+    "Fry the pork until really crisp; it should rattle in the wok.",
+    "Real dan dan noodles have only a little sauce, not a soup."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C1441E",
+     "#E9D7A8",
+     "#4F7F2A"
+    ]
+   }
+  },
+  {
+   "id": "twice-cooked-pork",
+   "title": "Twice-Cooked Pork",
+   "country": "CN",
+   "cuisine": "sichuan",
+   "course": "main",
+   "description": "Tender boiled pork belly re-fried until curled and crisp-edged with chili bean paste and leeks.",
+   "story": "Hui guo rou is one of the most beloved home dishes of Sichuan; the pork was traditionally first boiled as an offering for ancestors, then sliced and stir-fried for the family meal.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "comfort",
+    "rice"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_belly",
+     "qty": 400,
+     "unit": "g",
+     "note": "one skin-on piece"
+    },
+    {
+     "id": "ginger",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "doubanjiang",
+     "qty": 1.5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fermented_black_beans",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "rinsed"
+    },
+    {
+     "id": "sweet_bean_sauce",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "leek",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut diagonally into 3 cm pieces"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut into chunks",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the pork in a pot with the ginger and whole spring onions, cover with cold water and bring to a boil. Skim, then simmer gently until a chopstick pierces it easily."
+    },
+    {
+     "text": "Simmer the pork.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Lift out the pork and cool for 15 minutes, then chill briefly so it firms. Slice across into thin slices, about 3 mm, each with skin, fat and lean."
+    },
+    {
+     "text": "Heat the oil in a wok over medium heat and lay in the pork slices. Fry for 4-5 minutes, stirring now and then, until the fat renders and the slices curl into 'lamp-dish' cups."
+    },
+    {
+     "text": "Push the pork aside, add the chili bean paste to the oil and fry 1 minute until red. Add the black beans and sweet bean sauce and stir everything together."
+    },
+    {
+     "text": "Add the wine, sugar and soy sauce, then the leeks and pepper, and stir-fry on high heat for 1-2 minutes until the leeks are just wilted but still green."
+    },
+    {
+     "text": "Serve straight away with rice."
+    }
+   ],
+   "tips": [
+    "Chilling the boiled pork makes it much easier to slice thinly.",
+    "Do not add salt; the bean pastes are salty enough."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#9E3B1E",
+     "#F0DCC0",
+     "#4E8A2E"
+    ]
+   }
+  },
+  {
+   "id": "yu-xiang-eggplant",
+   "title": "Fish-Fragrant Eggplant",
+   "country": "CN",
+   "cuisine": "sichuan",
+   "course": "main",
+   "description": "Silky eggplant in a sweet, sour and garlicky chili sauce that has nothing fishy about it.",
+   "story": "'Fish-fragrant' (yu xiang) is a classic Sichuan flavour built from pickled chilies, garlic, ginger, sugar and vinegar, seasonings once used to cook fish. This meatless version is a favourite home dish.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "rice",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 2,
+     "unit": "piece",
+     "note": "long Asian type, cut into 8 cm batons"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "doubanjiang",
+     "qty": 1.5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced, whites and greens separate"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "black_vinegar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 100,
+     "unit": "ml",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the eggplant with the salt and leave for 15 minutes, then squeeze gently and pat dry.",
+     "timerSec": 900
+    },
+    {
+     "text": "Mix the sauce ingredients in a bowl."
+    },
+    {
+     "text": "Heat 3 tablespoons of oil in a wok over medium-high heat and fry the eggplant for 6-7 minutes, turning, until golden and soft right through. Remove."
+    },
+    {
+     "text": "Add the remaining oil, lower the heat to medium and fry the chili bean paste for 1 minute until the oil reddens."
+    },
+    {
+     "text": "Add the garlic, ginger and spring onion whites and stir for 30 seconds until fragrant."
+    },
+    {
+     "text": "Return the eggplant, pour in the stirred sauce and turn gently for 1-2 minutes until the sauce is thick and glossy."
+    },
+    {
+     "text": "Scatter with the spring onion greens and serve hot with rice."
+    }
+   ],
+   "tips": [
+    "Salting draws out moisture so the eggplant soaks up less oil.",
+    "Check your chili bean paste: most are vegan, but some contain fish or shrimp."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#5B2A3C",
+     "#B5452A",
+     "#5F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "dry-fried-green-beans",
+   "title": "Dry-Fried Green Beans",
+   "country": "CN",
+   "cuisine": "sichuan",
+   "course": "side",
+   "description": "Blistered, wrinkled green beans tossed with chilies, Sichuan pepper and savoury preserved greens.",
+   "story": "Gan bian si ji dou uses the Sichuan 'dry-frying' technique, where ingredients are fried until their moisture cooks off and they become chewy and concentrated. Many cooks add minced pork; this version keeps it plant-based.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "quick",
+    "rice"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "french_beans",
+     "qty": 400,
+     "unit": "g",
+     "note": "trimmed, dried well"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 6,
+     "unit": "piece",
+     "note": "snipped"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "preserved_mustard_greens",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a wok over medium-high heat. Add the beans and fry, stirring often, until their skins blister and wrinkle and they are tender, 8-10 minutes."
+    },
+    {
+     "text": "Push the beans to the side, add the chilies and peppercorns and fry 20 seconds until fragrant."
+    },
+    {
+     "text": "Add the garlic, ginger and preserved greens and stir for 30 seconds."
+    },
+    {
+     "text": "Season with soy sauce, sugar and a pinch of salt and toss everything together for 1 minute."
+    },
+    {
+     "text": "Serve hot or warm alongside rice and other dishes."
+    }
+   ],
+   "tips": [
+    "The beans must be completely dry before frying or they will steam instead of blister."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#3D6B2A",
+     "#8E2D1A",
+     "#D9C48A"
+    ]
+   }
+  },
+  {
+   "id": "shui-zhu-niu-rou",
+   "title": "Water-Boiled Beef",
+   "country": "CN",
+   "cuisine": "sichuan",
+   "course": "main",
+   "description": "Velvety beef slices and greens in a fiery chili broth, finished with a sizzle of hot oil.",
+   "story": "Shui zhu niu rou is said to have come from the salt-mining town of Zigong, where workers cooked beef in boiling water with plenty of salt and chili. Today it arrives at the table under a crown of crackling chili oil.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 20,
+   "difficulty": 3,
+   "spice": 3,
+   "tags": [
+    "high-protein",
+    "comfort",
+    "one-pot"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "qty": 400,
+     "unit": "g",
+     "note": "flank or rump, sliced thinly across the grain"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "egg_white",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Marinade"
+    },
+    {
+     "id": "napa_cabbage",
+     "qty": 3,
+     "unit": "cup",
+     "note": "sliced"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 6,
+     "unit": "tbsp"
+    },
+    {
+     "id": "doubanjiang",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 750,
+     "unit": "ml"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 12,
+     "unit": "piece",
+     "group": "Topping"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Topping"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Topping"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the beef with the marinade ingredients until each slice is coated, and leave 15 minutes."
+    },
+    {
+     "text": "Dry-toast the topping chilies and peppercorns in a wok over low heat for 2-3 minutes until crisp and fragrant, then crush them coarsely."
+    },
+    {
+     "text": "Heat 1 tablespoon of oil in the wok over high heat and stir-fry the cabbage, sprouts and celery for 2 minutes with a pinch of salt. Pile them into a deep serving bowl."
+    },
+    {
+     "text": "Add 2 tablespoons of oil to the wok on medium heat, fry the chili bean paste 1 minute until red, then add garlic and ginger for 30 seconds. Pour in the stock and bring to a boil."
+    },
+    {
+     "text": "Lower to a simmer and drop in the beef slices one by one, stirring gently. Cook just until they lose their pinkness, about 1-2 minutes."
+    },
+    {
+     "text": "Pour the beef and broth over the vegetables. Scatter the crushed chilies, peppercorns, topping garlic and spring onion on top."
+    },
+    {
+     "text": "Heat the remaining 3 tablespoons of oil until shimmering and very hot, then pour it over the toppings so they sizzle. Serve immediately."
+    }
+   ],
+   "tips": [
+    "Slice the beef when partly frozen to get very thin slices.",
+    "Stand back when pouring the hot oil; it spits."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#B22A15",
+     "#7A3B22",
+     "#E9D9A8"
+    ]
+   }
+  },
+  {
+   "id": "kou-shui-ji",
+   "title": "Mouth-Watering Chicken",
+   "country": "CN",
+   "cuisine": "sichuan",
+   "course": "main",
+   "description": "Cool, tender poached chicken drenched in a sweet, tingly red chili oil dressing.",
+   "story": "Kou shui ji means 'saliva chicken', a name inspired by a line from the writer Guo Moruo recalling how the dish made his mouth water. It is a classic Sichuan cold dish served at banquets and family meals.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 3,
+   "tags": [
+    "make-ahead",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 4,
+     "unit": "piece",
+     "note": "bone-in, skin-on"
+    },
+    {
+     "id": "ginger",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "chili_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "with sediment",
+     "group": "Dressing"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "black_vinegar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Dressing"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "toasted and ground",
+     "group": "Dressing"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "peanuts",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "roasted, crushed",
+     "group": "To finish"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "To finish"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true,
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the chicken in a pot with the ginger, spring onions and wine and cover with water. Bring to a boil, skim, then lower to the gentlest simmer."
+    },
+    {
+     "text": "Poach for 15 minutes, then turn off the heat and leave covered for 10 minutes until the juices run clear.",
+     "timerSec": 900
+    },
+    {
+     "text": "Lift the chicken into a bowl of iced water for 5 minutes to firm the skin, then drain and pat dry."
+    },
+    {
+     "text": "Whisk all the dressing ingredients with 2 tablespoons of the poaching liquid until the sugar dissolves."
+    },
+    {
+     "text": "Remove the bones and cut the chicken into thick strips. Arrange on a plate."
+    },
+    {
+     "text": "Spoon the dressing over the chicken and scatter with peanuts, sesame seeds and coriander. Serve at room temperature."
+    }
+   ],
+   "tips": [
+    "Keep the poaching liquid at a bare simmer so the chicken stays silky.",
+    "The leftover broth makes an excellent noodle soup base."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#B5341E",
+     "#F3E3C3",
+     "#5E8B33"
+    ]
+   }
+  },
+  {
+   "id": "hong-you-chao-shou",
+   "title": "Red Oil Wontons",
+   "country": "CN",
+   "cuisine": "sichuan",
+   "course": "snack",
+   "description": "Tender pork wontons bathed in chili oil, soy and black vinegar.",
+   "story": "In Sichuan, wontons are called chao shou, 'folded hands', after the way the wrapper is crossed over like arms. Serving them in red chili oil is a Chengdu snack-shop classic.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "street-food",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_mince",
+     "qty": 250,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Filling"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Filling"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "cold",
+     "group": "Filling"
+    },
+    {
+     "id": "dumpling_wrappers",
+     "qty": 32,
+     "unit": "piece",
+     "note": "square wonton wrappers"
+    },
+    {
+     "id": "chili_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "black_vinegar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Sauce"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "ground",
+     "group": "Sauce"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the filling ingredients in one direction for 2 minutes, adding the water a spoon at a time, until the mixture is sticky and springy."
+    },
+    {
+     "text": "Place 1 teaspoon of filling in the centre of a wrapper, fold it in half into a triangle, then bring the two side corners together, overlapping and pressing with a dab of water. Repeat."
+    },
+    {
+     "text": "Mix the sauce ingredients and divide between four bowls."
+    },
+    {
+     "text": "Bring a large pot of water to a rolling boil and drop in the wontons in batches, stirring gently so they do not stick."
+    },
+    {
+     "text": "Boil until they float and the filling is cooked through, about 3-4 minutes.",
+     "timerSec": 210
+    },
+    {
+     "text": "Lift the wontons straight into the sauce bowls, toss and serve hot."
+    }
+   ],
+   "tips": [
+    "Freeze extra wontons on a tray, then bag them; cook from frozen for 1-2 minutes longer."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#B8331C",
+     "#F1E4CC",
+     "#4F7F2E"
+    ]
+   }
+  },
+  {
+   "id": "suan-la-tu-dou-si",
+   "title": "Hot and Sour Potato Shreds",
+   "country": "CN",
+   "cuisine": "sichuan",
+   "course": "side",
+   "description": "Crisp-tender matchsticks of potato flash-fried with chilies, Sichuan pepper and a splash of vinegar.",
+   "story": "Potato in China is often treated like a vegetable rather than a starch; these crunchy, tangy shreds are a standard dish in home kitchens and canteens across Sichuan and beyond.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 5,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "quick",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "large, cut into fine matchsticks"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 5,
+     "unit": "piece",
+     "note": "snipped"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 1.5,
+     "unit": "tbsp",
+     "note": "or black vinegar"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the potato shreds in cold water for 10 minutes, rinsing twice, until the water runs clear. Drain and dry well.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the oil in a wok over medium heat and fry the peppercorns and chilies for 20 seconds until fragrant."
+    },
+    {
+     "text": "Add the garlic, then turn the heat to high and add the potato. Stir-fry for 2 minutes."
+    },
+    {
+     "text": "Splash in the vinegar around the edge of the wok, add the salt and sugar and toss for 1 more minute. The shreds should be cooked but still crunchy."
+    },
+    {
+     "text": "Toss in the spring onion and serve immediately."
+    }
+   ],
+   "tips": [
+    "Rinsing off the starch is the secret to crisp, separate shreds."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F0D38A",
+     "#A93A1E",
+     "#5E8C31"
+    ]
+   }
+  },
+  {
+   "id": "sichuan-chili-oil",
+   "title": "Sichuan Chili Oil",
+   "country": "CN",
+   "cuisine": "sichuan",
+   "course": "condiment",
+   "description": "Fragrant, crimson chili oil with crunchy flakes, the backbone of countless Sichuan dishes.",
+   "story": "Red oil (hong you) is a pantry essential in Sichuan homes, spooned over noodles, dumplings and cold dishes. Cooks infuse the oil with whole spices before pouring it over chili flakes.",
+   "servings": 20,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 3,
+   "tags": [
+    "make-ahead",
+    "condiment"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "coarse"
+    },
+    {
+     "id": "gochugaru",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for colour"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "half whole, half ground"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "id": "star_anise",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "ginger",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cut in lengths"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the chili flakes, gochugaru, ground Sichuan pepper, sesame seeds and salt into a heatproof bowl."
+    },
+    {
+     "text": "Pour the oil into a small pot with the star anise, cinnamon, bay leaves, whole peppercorns, ginger and spring onion."
+    },
+    {
+     "text": "Heat over low heat, letting it bubble gently, for 12-15 minutes until the ginger and onion are golden and shrivelled.",
+     "timerSec": 840
+    },
+    {
+     "text": "Strain the oil and reheat it until it reaches about 180 °C, when a chili flake dropped in sizzles instantly."
+    },
+    {
+     "text": "Pour about one third of the oil over the flakes and stir; wait 30 seconds, then add the rest. The flakes should foam and turn red, not black."
+    },
+    {
+     "text": "Cool completely, then store in a clean jar. It is ready after a day and keeps for months in a cool cupboard."
+    }
+   ],
+   "tips": [
+    "Use a deep bowl; the oil foams up dramatically.",
+    "Always spoon some flakes with the oil."
+   ],
+   "art": {
+    "vessel": "jar",
+    "colors": [
+     "#A3170D",
+     "#6B1A0C",
+     "#E2A23A"
+    ]
+   }
+  },
+  {
+   "id": "pai-huang-gua",
+   "title": "Smashed Cucumber Salad",
+   "country": "CN",
+   "cuisine": "sichuan",
+   "course": "salad",
+   "description": "Cool cracked cucumbers dressed with garlic, black vinegar and a slick of chili oil.",
+   "story": "Smashing cucumbers with the flat of a cleaver gives rough edges that drink up dressing. Pai huang gua is a standard cold starter on Sichuan tables, especially in summer.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "no-cook",
+    "quick",
+    "healthy",
+    "salad"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "cucumber",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "black_vinegar",
+     "qty": 1.5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "chili_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Lay each cucumber on a board and whack it firmly along its length with the flat of a cleaver or a rolling pin until it cracks open."
+    },
+    {
+     "text": "Cut into bite-size chunks, toss with the salt and leave in a colander."
+    },
+    {
+     "text": "Let the cucumbers drain for 10 minutes, then shake off the liquid.",
+     "timerSec": 600
+    },
+    {
+     "text": "Stir the garlic, vinegar, soy sauce, sugar, chili oil and sesame oil together until the sugar dissolves."
+    },
+    {
+     "text": "Toss the cucumbers with the dressing, sprinkle with sesame seeds and serve within 30 minutes."
+    }
+   ],
+   "tips": [
+    "Dress just before serving so the cucumbers stay crunchy."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#5F9C47",
+     "#E3EED2",
+     "#A8301B"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,885 @@
+{
+ "cuisine": "austrian",
+ "recipes": [
+  {
+   "id": "wiener-schnitzel",
+   "title": "Wiener Schnitzel",
+   "country": "AT",
+   "cuisine": "austrian",
+   "course": "main",
+   "description": "Paper-thin veal in a puffy, golden breadcrumb coat, fried in clarified butter and served with lemon.",
+   "story": "Wiener Schnitzel is Austria's national dish, and by Austrian law a dish sold under that name must be made from veal. The crumb coat should puff up and ripple away from the meat as it fries.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "high-protein",
+    "festive"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "veal",
+     "qty": 4,
+     "unit": "piece",
+     "note": "escalopes from the leg, about 140 g each"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "maida",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "milk",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 120,
+     "unit": "g",
+     "note": "fine, dry"
+    },
+    {
+     "id": "ghee",
+     "qty": 200,
+     "unit": "ml",
+     "note": "clarified butter, or half oil"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "in wedges"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "sprig"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the veal between sheets of cling film to about 4 mm thick and season with salt."
+    },
+    {
+     "text": "Set out plates of flour, eggs beaten with the milk, and breadcrumbs."
+    },
+    {
+     "text": "Dredge each escalope in flour, dip in egg and lay in the crumbs, scattering more over the top. Do not press the crumbs on; just shake off the excess."
+    },
+    {
+     "text": "Heat the clarified butter in a wide pan to about 170 C; there should be enough fat for the schnitzel to float."
+    },
+    {
+     "text": "Fry one or two at a time, constantly swirling the pan so hot fat washes over the top, until the crust puffs and turns golden, about 2 minutes per side.",
+     "timerSec": 240
+    },
+    {
+     "text": "Drain briefly on paper and serve at once with lemon wedges, parsley and potato salad or parsley potatoes."
+    }
+   ],
+   "tips": [
+    "Swirling the pan is what makes the crust lift into golden waves."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A441",
+     "#F5E7B0",
+     "#F2D21B"
+    ]
+   }
+  },
+  {
+   "id": "tafelspitz",
+   "title": "Tafelspitz",
+   "country": "AT",
+   "cuisine": "austrian",
+   "course": "main",
+   "description": "Gently simmered beef served in its clear broth with apple-horseradish and chive sauce.",
+   "story": "Tafelspitz is a Viennese classic named after the cut of beef used, and it was famously a favourite of Emperor Franz Joseph. The broth is served first as a soup and the sliced beef follows with its sauces.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 180,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "high-protein",
+    "festive",
+    "healthy"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_brisket",
+     "qty": 1500,
+     "unit": "g",
+     "note": "Tafelspitz cut (top rump) or brisket"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "l"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "in chunks"
+    },
+    {
+     "id": "parsnip",
+     "qty": 1,
+     "unit": "piece",
+     "note": "in chunks"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "leek",
+     "qty": 1,
+     "unit": "piece",
+     "note": "in chunks"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved and charred in a dry pan"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 10,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "chives",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "snipped"
+    },
+    {
+     "id": "apple",
+     "qty": 2,
+     "unit": "piece",
+     "note": "tart, finely grated",
+     "group": "Apple horseradish"
+    },
+    {
+     "id": "horseradish",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "freshly grated",
+     "group": "Apple horseradish"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Apple horseradish"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Apple horseradish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the water to a boil, add the beef, return to a simmer and skim off the foam."
+    },
+    {
+     "text": "Add the charred onion, bay and peppercorns and simmer very gently, barely bubbling, for 2 hours.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Add the carrot, parsnip, celery, leek and salt and simmer until the beef is tender when pierced.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Meanwhile mix the grated apple with the horseradish, lemon juice and sugar."
+    },
+    {
+     "text": "Lift out the beef and slice it across the grain about 1 cm thick. Strain the broth."
+    },
+    {
+     "text": "Serve the broth first, then the sliced beef moistened with a little hot broth, topped with chives, with the vegetables, apple horseradish and roast potatoes."
+    }
+   ],
+   "tips": [
+    "Never let it boil hard; a gentle simmer gives clear broth and tender meat."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#C9A27A",
+     "#E8C26A",
+     "#4E8A3C"
+    ]
+   }
+  },
+  {
+   "id": "apfelstrudel",
+   "title": "Apfelstrudel",
+   "country": "AT",
+   "cuisine": "austrian",
+   "course": "dessert",
+   "description": "Tissue-thin hand-stretched pastry rolled around cinnamon apples, raisins and buttery crumbs.",
+   "story": "Strudel came to Vienna through the Habsburg empire, with roots in Ottoman layered pastries. A traditional saying holds that the dough should be stretched so thin you can read a newspaper through it.",
+   "servings": 8,
+   "prepMin": 60,
+   "cookMin": 40,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "festive"
+   ],
+   "seasons": [
+    "autumn",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "bread_flour",
+     "qty": 200,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 100,
+     "unit": "ml",
+     "note": "lukewarm",
+     "group": "Dough"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "plus extra for brushing",
+     "group": "Dough"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Dough"
+    },
+    {
+     "id": "apple",
+     "qty": 1200,
+     "unit": "g",
+     "note": "tart, peeled and thinly sliced",
+     "group": "Filling"
+    },
+    {
+     "id": "sugar",
+     "qty": 100,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "raisins",
+     "qty": 60,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest and juice",
+     "group": "Filling"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 80,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "butter",
+     "qty": 120,
+     "unit": "g",
+     "note": "40 g for the crumbs, 80 g melted for brushing",
+     "group": "Filling"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "to dust",
+     "group": "Filling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the flour, water, oil, vinegar and salt into a very smooth, elastic dough, about 10 minutes. Brush with oil, cover and rest in a warm place for 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Toast the breadcrumbs in 40 g of the butter over medium heat until golden. Cool.",
+     "timerSec": 300
+    },
+    {
+     "text": "Toss the apples with the sugar, cinnamon, raisins, lemon zest and juice."
+    },
+    {
+     "text": "Heat the oven to 190 C. Spread a large cloth on a table and dust with flour. Roll the dough out a little, then lift it on the backs of your hands and gently stretch from the centre outward, working around the table, until very thin and translucent."
+    },
+    {
+     "text": "Trim off the thick edges, brush the dough with melted butter and scatter the crumbs over the third nearest you, then pile the apples on top."
+    },
+    {
+     "text": "Fold the side edges in, then lift the cloth to roll the strudel up and tip it seam down onto a lined tray, curving it if needed."
+    },
+    {
+     "text": "Brush with melted butter and bake, brushing once more halfway, until crisp and golden.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Cool 15 minutes, dust with powdered sugar and serve warm with whipped cream or vanilla sauce."
+    }
+   ],
+   "tips": [
+    "Small tears do not matter; they disappear when rolled.",
+    "Store-bought filo sheets, buttered and layered, make a quick alternative."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#E3B66C",
+     "#F7F0DE",
+     "#8A5A2B"
+    ]
+   }
+  },
+  {
+   "id": "sachertorte",
+   "title": "Sachertorte",
+   "country": "AT",
+   "cuisine": "austrian",
+   "course": "dessert",
+   "description": "Dense chocolate sponge with a thin layer of apricot jam under a glossy dark chocolate glaze.",
+   "story": "Sachertorte was created in Vienna in 1832 by Franz Sacher, then a young apprentice. It is traditionally served with unsweetened whipped cream, which Austrians call Schlagobers.",
+   "servings": 12,
+   "prepMin": 45,
+   "cookMin": 55,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "festive",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "dark_chocolate",
+     "qty": 130,
+     "unit": "g",
+     "note": "chopped"
+    },
+    {
+     "id": "butter",
+     "qty": 130,
+     "unit": "g",
+     "note": "soft"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece",
+     "note": "separated"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "id": "maida",
+     "qty": 130,
+     "unit": "g"
+    },
+    {
+     "id": "fruit_jam",
+     "qty": 200,
+     "unit": "g",
+     "note": "apricot, warmed and sieved"
+    },
+    {
+     "id": "sugar",
+     "qty": 200,
+     "unit": "g",
+     "group": "Glaze"
+    },
+    {
+     "id": "water",
+     "qty": 125,
+     "unit": "ml",
+     "group": "Glaze"
+    },
+    {
+     "id": "dark_chocolate",
+     "qty": 150,
+     "unit": "g",
+     "note": "chopped",
+     "group": "Glaze"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 300,
+     "unit": "ml",
+     "note": "whipped without sugar, to serve",
+     "group": "Glaze"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 170 C and line a 24 cm springform tin. Melt the chocolate gently and cool slightly."
+    },
+    {
+     "text": "Separate the eggs. Beat the butter with the powdered sugar and vanilla until creamy, then beat in the yolks one by one, then the melted chocolate."
+    },
+    {
+     "text": "Whisk the whites to soft peaks, then gradually whisk in the sugar until glossy and firm."
+    },
+    {
+     "text": "Fold the whites into the chocolate mixture alternately with the sifted flour, gently."
+    },
+    {
+     "text": "Bake until a skewer comes out almost clean. Cool in the tin.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Cut the cake in half horizontally, spread the middle with jam and sandwich together, then brush jam over the top and sides. Let it set 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "For the glaze, boil the sugar and water for 5 minutes, cool slightly, then stir in the chocolate until smooth and slightly thickened.",
+     "timerSec": 300
+    },
+    {
+     "text": "Pour the glaze over the cake in one go and smooth it quickly with a few strokes of a palette knife. Leave to set at cool room temperature and serve with unsweetened whipped cream."
+    }
+   ],
+   "tips": [
+    "Work the glaze as little as possible; too much spreading makes it dull."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#2B160E",
+     "#5A2E1A",
+     "#F5F0E8"
+    ]
+   }
+  },
+  {
+   "id": "kaiserschmarrn",
+   "title": "Kaiserschmarrn",
+   "country": "AT",
+   "cuisine": "austrian",
+   "course": "dessert",
+   "description": "Fluffy caramelised pancake torn into pieces, dusted with sugar and served with plum compote.",
+   "story": "Kaiserschmarrn, the emperor's mess, is linked by legend to Emperor Franz Joseph. It is a favourite in Austrian mountain huts and is often eaten as a sweet main course.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "kid-friendly",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "separated"
+    },
+    {
+     "id": "milk",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "id": "maida",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "raisins",
+     "qty": 40,
+     "unit": "g",
+     "note": "soaked"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "plum",
+     "qty": 500,
+     "unit": "g",
+     "note": "halved and stoned",
+     "group": "Plum compote"
+    },
+    {
+     "id": "sugar",
+     "qty": 60,
+     "unit": "g",
+     "group": "Plum compote"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Plum compote"
+    },
+    {
+     "id": "water",
+     "qty": 50,
+     "unit": "ml",
+     "group": "Plum compote"
+    }
+   ],
+   "steps": [
+    {
+     "text": "For the compote, simmer the plums with the sugar, cinnamon and water until soft but holding their shape.",
+     "timerSec": 900
+    },
+    {
+     "text": "Separate the eggs. Whisk the yolks, milk, flour, vanilla and salt to a smooth batter."
+    },
+    {
+     "text": "Whisk the whites with the sugar to stiff peaks and fold into the batter."
+    },
+    {
+     "text": "Melt half the butter in a large ovenproof frying pan over medium heat, pour in the batter and scatter with raisins. Cook until golden underneath.",
+     "timerSec": 240
+    },
+    {
+     "text": "Flip in sections or slide into a 200 C oven until puffed and set.",
+     "timerSec": 480
+    },
+    {
+     "text": "Tear the pancake into bite-sized pieces with two forks, add the remaining butter and a spoon of powdered sugar and toss over medium heat until lightly caramelised.",
+     "timerSec": 180
+    },
+    {
+     "text": "Dust with powdered sugar and serve with the plum compote."
+    }
+   ],
+   "tips": [
+    "Apple sauce is the other classic partner."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#E3A94A",
+     "#FFFFFF",
+     "#5A1F3A"
+    ]
+   }
+  },
+  {
+   "id": "griessnockerlsuppe",
+   "title": "Grießnockerlsuppe (Semolina Dumpling Soup)",
+   "country": "AT",
+   "cuisine": "austrian",
+   "course": "soup",
+   "description": "Light, fluffy semolina dumplings in a clear beef broth with chives.",
+   "story": "Semolina dumpling soup is a staple starter of Austrian and Bavarian Sunday lunches. The fluffy oval dumplings are shaped between two spoons.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "butter",
+     "qty": 50,
+     "unit": "g",
+     "note": "soft"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "semolina",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 1500,
+     "unit": "ml",
+     "note": "clear"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "chives",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "snipped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter until creamy, then beat in the egg."
+    },
+    {
+     "text": "Stir in the semolina, salt and nutmeg to a soft paste. Cover and chill for 20 minutes so the semolina swells.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Bring a wide pan of salted water to a gentle simmer."
+    },
+    {
+     "text": "With two wet teaspoons shape oval dumplings and slide them into the water."
+    },
+    {
+     "text": "Simmer gently for 5 minutes, then cover, turn off the heat and let them steep until doubled in size and fluffy.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Meanwhile simmer the carrot in the stock until tender. Transfer the dumplings to the stock and serve with chives."
+    }
+   ],
+   "tips": [
+    "Cooking them in water first keeps the broth clear."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E9D7A3",
+     "#F6E7C4",
+     "#4E8A3C"
+    ]
+   }
+  },
+  {
+   "id": "vanillekipferl",
+   "title": "Vanillekipferl",
+   "country": "AT",
+   "cuisine": "austrian",
+   "course": "dessert",
+   "description": "Melt-in-the-mouth crescent cookies of butter and ground almonds, rolled in vanilla sugar.",
+   "story": "Vanillekipferl are among the most loved Austrian Christmas biscuits, and their crescent shape is often linked to Viennese baking traditions. Families bake them in large batches in Advent.",
+   "servings": 40,
+   "prepMin": 30,
+   "cookMin": 12,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "sweet",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "id": "almond_flour",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "id": "butter",
+     "qty": 200,
+     "unit": "g",
+     "note": "cold, cubed"
+    },
+    {
+     "id": "sugar",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 80,
+     "unit": "g",
+     "group": "Coating"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Coating"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the butter into the flour, almonds, sugar and salt, then knead quickly with the yolks and vanilla to a smooth dough. Wrap and chill 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Heat the oven to 175 C and line two trays."
+    },
+    {
+     "text": "Roll the dough into finger-thick ropes, cut into 5 cm pieces, roll each with tapered ends and bend into a crescent."
+    },
+    {
+     "text": "Bake until just pale golden at the tips.",
+     "timerSec": 720
+    },
+    {
+     "text": "Mix the powdered sugar with the vanilla, rubbing it in with your fingers."
+    },
+    {
+     "text": "Let the biscuits cool on the tray for 5 minutes, then carefully roll them in the vanilla sugar while still warm."
+    }
+   ],
+   "tips": [
+    "They are very fragile while warm; handle gently.",
+    "Keep in a tin for up to three weeks."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F5EBD5",
+     "#E8D3A6",
+     "#FFFFFF"
+    ]
+   }
+  }
+ ]
+}

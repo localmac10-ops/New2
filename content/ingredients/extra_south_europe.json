@@ -1,0 +1,240 @@
+[
+ {
+  "id": "sage",
+  "name": "Sage (fresh)",
+  "aka": [
+   "salvia",
+   "fresh sage leaves",
+   "sauge"
+  ],
+  "aisle": "herbs",
+  "tags": [
+   "herb"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 60,
+   "protein": 3.1,
+   "carbs": 9.5,
+   "fat": 1.4,
+   "fiber": 6.0,
+   "sugar": 1.5,
+   "sodium_mg": 11
+  },
+  "gramsPer": {
+   "piece": 0.7,
+   "sprig": 3,
+   "handful": 8,
+   "tbsp": 2
+  },
+  "price": {
+   "INR": 2500,
+   "USD": 40
+  },
+  "staple": false
+ },
+ {
+  "id": "dried_porcini",
+  "name": "Dried porcini mushrooms",
+  "aka": [
+   "porcini secchi",
+   "cèpes",
+   "ceps",
+   "boletus"
+  ],
+  "aisle": "international",
+  "tags": [
+   "mushroom"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 300,
+   "protein": 30,
+   "carbs": 40,
+   "fat": 3,
+   "fiber": 20,
+   "sugar": 5,
+   "sodium_mg": 30
+  },
+  "gramsPer": {
+   "handful": 10,
+   "tbsp": 2.5,
+   "cup": 30
+  },
+  "price": {
+   "INR": 12000,
+   "USD": 80
+  },
+  "staple": false
+ },
+ {
+  "id": "bomba_rice",
+  "name": "Paella rice (bomba)",
+  "aka": [
+   "bomba",
+   "calasparra rice",
+   "arroz redondo",
+   "paella rice"
+  ],
+  "aisle": "grains",
+  "tags": [
+   "grain"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 355,
+   "protein": 6.5,
+   "carbs": 79,
+   "fat": 0.6,
+   "fiber": 1.0,
+   "sugar": 0.1,
+   "sodium_mg": 1
+  },
+  "gramsPer": {
+   "cup": 200,
+   "tbsp": 12.5
+  },
+  "price": {
+   "INR": 500,
+   "USD": 8
+  },
+  "staple": false
+ },
+ {
+  "id": "lard",
+  "name": "Lard",
+  "aka": [
+   "manteca de cerdo",
+   "banha",
+   "saindo",
+   "strutto",
+   "pork fat"
+  ],
+  "aisle": "oils",
+  "tags": [
+   "fat",
+   "meat",
+   "pork"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 902,
+   "protein": 0,
+   "carbs": 0,
+   "fat": 100,
+   "fiber": 0,
+   "sugar": 0,
+   "sodium_mg": 0
+  },
+  "gramsPer": {
+   "tbsp": 12.8,
+   "tsp": 4.3,
+   "cup": 205
+  },
+  "price": {
+   "INR": 500,
+   "USD": 6
+  },
+  "staple": false
+ },
+ {
+  "id": "vine_leaves",
+  "name": "Vine leaves (brined)",
+  "aka": [
+   "grape leaves",
+   "ambelofylla",
+   "yaprak",
+   "dolma leaves"
+  ],
+  "aisle": "canned",
+  "tags": [
+   "vegetable",
+   "leafy"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 70,
+   "protein": 4.3,
+   "carbs": 11.7,
+   "fat": 2.0,
+   "fiber": 6.7,
+   "sugar": 0.5,
+   "sodium_mg": 2800
+  },
+  "gramsPer": {
+   "piece": 4,
+   "cup": 60
+  },
+  "price": {
+   "INR": 1500,
+   "USD": 12
+  },
+  "staple": false
+ },
+ {
+  "id": "sherry_vinegar",
+  "name": "Sherry vinegar",
+  "aka": [
+   "vinagre de Jerez",
+   "Jerez vinegar"
+  ],
+  "aisle": "condiments",
+  "tags": [
+   "liquid",
+   "fermented"
+  ],
+  "allergens": [
+   "sulphite"
+  ],
+  "nutrition": {
+   "kcal": 15,
+   "protein": 0.1,
+   "carbs": 0.9,
+   "fat": 0,
+   "fiber": 0,
+   "sugar": 0.5,
+   "sodium_mg": 8
+  },
+  "gramsPer": {
+   "ml": 1.01
+  },
+  "price": {
+   "INR": 900,
+   "USD": 10
+  },
+  "staple": false
+ },
+ {
+  "id": "ricotta_salata",
+  "name": "Ricotta salata",
+  "aka": [
+   "salted ricotta",
+   "dry ricotta"
+  ],
+  "aisle": "dairy",
+  "tags": [
+   "dairy"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "nutrition": {
+   "kcal": 270,
+   "protein": 20,
+   "carbs": 3,
+   "fat": 20,
+   "fiber": 0,
+   "sugar": 1.5,
+   "sodium_mg": 900
+  },
+  "gramsPer": {
+   "cup": 100,
+   "tbsp": 6
+  },
+  "price": {
+   "INR": 2500,
+   "USD": 22
+  },
+  "staple": false
+ }
+]

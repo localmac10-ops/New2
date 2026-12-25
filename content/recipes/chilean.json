@@ -1,0 +1,717 @@
+{
+ "cuisine": "chilean",
+ "recipes": [
+  {
+   "id": "pastel-de-choclo",
+   "title": "Pastel de Choclo",
+   "country": "CL",
+   "cuisine": "chilean",
+   "course": "main",
+   "description": "A savoury beef, chicken and olive filling baked under a sweet, basil-scented fresh corn crust with a sugary top.",
+   "story": "Pastel de choclo is a beloved Chilean summer dish made when fresh corn is plentiful, traditionally baked and served in individual clay bowls.",
+   "servings": 6,
+   "prepMin": 45,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "comfort",
+    "festive"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "vegetable_oil",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Pino filling"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Pino filling"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 500,
+     "unit": "g",
+     "group": "Pino filling"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pino filling"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Pino filling"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pino filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Pino filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Pino filling"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Pino filling"
+    },
+    {
+     "id": "chicken_breast",
+     "qty": 1,
+     "unit": "piece",
+     "note": "poached and shredded",
+     "group": "Pino filling"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "hard-boiled, quartered",
+     "group": "Pino filling"
+    },
+    {
+     "id": "olives",
+     "qty": 12,
+     "unit": "piece",
+     "note": "black",
+     "group": "Pino filling"
+    },
+    {
+     "id": "raisins",
+     "qty": 3,
+     "unit": "tbsp",
+     "optional": true,
+     "group": "Pino filling"
+    },
+    {
+     "id": "sweet_corn",
+     "qty": 8,
+     "unit": "cup",
+     "note": "fresh kernels, about 10 ears",
+     "group": "Corn topping"
+    },
+    {
+     "id": "basil",
+     "qty": 1,
+     "unit": "handful",
+     "group": "Corn topping"
+    },
+    {
+     "id": "milk",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Corn topping"
+    },
+    {
+     "id": "butter",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Corn topping"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Corn topping"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for the top",
+     "group": "Corn topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a pan over medium-low heat and cook the onions 15 minutes until very soft and sweet.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the beef, spices, salt and pepper, breaking it up, and cook 10 minutes. Add the stock and simmer 5 minutes until moist but not wet.",
+     "timerSec": 900
+    },
+    {
+     "text": "Blend the corn kernels with the basil until creamy but still slightly textured."
+    },
+    {
+     "text": "Melt the butter in a pot, add the corn purée and salt and cook over medium heat, stirring constantly, 10–15 minutes while adding the milk gradually, until thick like polenta.",
+     "timerSec": 780
+    },
+    {
+     "text": "Heat the oven to 200°C. Spread the beef in a baking dish (or six clay bowls) and top with chicken, egg, olives and raisins."
+    },
+    {
+     "text": "Spread the corn mixture evenly over the top and sprinkle with sugar."
+    },
+    {
+     "text": "Bake 30–35 minutes until golden and caramelised on top. Finish under the grill for a few minutes if needed.",
+     "timerSec": 1950
+    },
+    {
+     "text": "Rest 10 minutes before serving.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Use sweet, milky fresh corn; frozen corn works with a little extra milk.",
+    "Serve with a simple Chilean tomato and onion salad."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#F2C94C",
+     "#C68B4E",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "empanadas-de-pino",
+   "title": "Empanadas de Pino",
+   "country": "CL",
+   "cuisine": "chilean",
+   "course": "snack",
+   "description": "Large baked Chilean pastries filled with juicy onion-rich beef, egg, olive and raisin.",
+   "story": "Empanadas de pino are Chile's most traditional empanada and are eaten everywhere during the Fiestas Patrias independence celebrations in September.",
+   "servings": 10,
+   "prepMin": 60,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "spring",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "vegetable_oil",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Pino"
+    },
+    {
+     "id": "onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Pino"
+    },
+    {
+     "id": "beef_steak",
+     "qty": 500,
+     "unit": "g",
+     "note": "finely diced, or coarse mince",
+     "group": "Pino"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Pino"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pino"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Pino"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Pino"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Pino"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Pino"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Pino"
+    },
+    {
+     "id": "maida",
+     "qty": 4,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "lard",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "melted, or butter",
+     "group": "Dough"
+    },
+    {
+     "id": "milk",
+     "qty": 240,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Dough"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "hard-boiled, quartered",
+     "group": "Filling extras"
+    },
+    {
+     "id": "olives",
+     "qty": 10,
+     "unit": "piece",
+     "note": "black",
+     "group": "Filling extras"
+    },
+    {
+     "id": "raisins",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling extras"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten",
+     "group": "Glaze"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the onions in the oil over medium heat 10 minutes until soft. Add the beef and cook 5 minutes until no longer pink.",
+     "timerSec": 900
+    },
+    {
+     "text": "Stir in the spices, salt, pepper and flour, then the stock, and simmer 5 minutes until juicy and thick. Cool and refrigerate overnight so the pino firms up.",
+     "timerSec": 300
+    },
+    {
+     "text": "Mix the flour and salt, add the melted lard and warm milk and knead to a smooth, elastic dough. Rest covered 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the oven to 200°C. Divide the dough into 10 balls and roll each into an 18 cm circle."
+    },
+    {
+     "text": "Put 3 tbsp pino in the centre of each, add a quarter of a hard-boiled egg (boil the 3 eggs for 10 minutes, cool and peel first), an olive and a few raisins."
+    },
+    {
+     "text": "Fold the top edge down over the filling and the sides in to form the classic rectangular envelope, then press to seal. Brush with egg."
+    },
+    {
+     "text": "Bake 25–30 minutes until deep golden. Rest 5 minutes before eating.",
+     "timerSec": 1650
+    }
+   ],
+   "tips": [
+    "Chilling the pino overnight is traditional and makes assembly much easier.",
+    "Warn guests: the olive is usually left with its stone in Chile."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#D9A55B",
+     "#8B4A2B",
+     "#F3EEDC"
+    ]
+   }
+  },
+  {
+   "id": "cazuela-de-vacuno",
+   "title": "Cazuela de Vacuno",
+   "country": "CL",
+   "cuisine": "chilean",
+   "course": "soup",
+   "description": "A clear, hearty beef soup with whole pieces of potato, pumpkin, corn and a little rice.",
+   "story": "Cazuela is Chile's great home-style soup, served with a large piece of meat and whole vegetables in each bowl; its roots blend Spanish stews with Mapuche cooking.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 120,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "healthy",
+    "soup"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 1,
+     "unit": "kg",
+     "note": "osso buco or bone-in stewing beef, 6 pieces"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "l"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "in strips"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "in sticks"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "potato",
+     "qty": 6,
+     "unit": "piece",
+     "note": "small, peeled, whole"
+    },
+    {
+     "id": "pumpkin",
+     "qty": 5,
+     "unit": "cup",
+     "note": "in 6 large chunks"
+    },
+    {
+     "id": "sweet_corn",
+     "qty": 2,
+     "unit": "piece",
+     "note": "ears, cut in thirds"
+    },
+    {
+     "id": "french_beans",
+     "qty": 1,
+     "unit": "cup",
+     "note": "halved"
+    },
+    {
+     "id": "rice",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the beef in a little oil in a large pot over high heat, then add the water and bring to a boil, skimming off the foam.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the onion, carrot, garlic, oregano, cumin, paprika and salt, and simmer partly covered 1 hour until the beef is nearly tender.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Add the potatoes and pumpkin and simmer 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the corn, beans and rice and simmer 15–20 minutes more, until the vegetables and rice are tender.",
+     "timerSec": 1050
+    },
+    {
+     "text": "Taste for salt, sprinkle with cilantro and serve each bowl with a piece of beef, a potato, pumpkin and corn."
+    }
+   ],
+   "tips": [
+    "Cut the pumpkin into large pieces so they hold their shape.",
+    "A spoon of pebre on top adds freshness."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E8A33B",
+     "#C49A6C",
+     "#6BA34A"
+    ]
+   }
+  },
+  {
+   "id": "pebre",
+   "title": "Pebre",
+   "country": "CL",
+   "cuisine": "chilean",
+   "course": "condiment",
+   "description": "A fresh Chilean salsa of tomato, onion, cilantro, chile and garlic with a splash of vinegar.",
+   "story": "Pebre is always on the Chilean table, served with bread, empanadas and grilled meats.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "no-cook",
+    "quick",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "or ají verde, minced"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 10,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the diced onion in a sieve under hot water to mellow it, then drain well."
+    },
+    {
+     "text": "Mix the tomato, onion, cilantro, chile and garlic in a bowl."
+    },
+    {
+     "text": "Add the oil, vinegar, lemon juice and salt and stir."
+    },
+    {
+     "text": "Leave 15 minutes for the flavours to blend. Serve with bread, sopaipillas or grilled meat.",
+     "timerSec": 900
+    }
+   ],
+   "tips": [
+    "Chop everything very finely by hand.",
+    "A spoon of ají paste makes a spicier, redder pebre."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D64933",
+     "#4F8F3A",
+     "#F3EEDC"
+    ]
+   }
+  },
+  {
+   "id": "sopaipillas-chilenas",
+   "title": "Chilean Sopaipillas",
+   "country": "CL",
+   "cuisine": "chilean",
+   "course": "bread",
+   "description": "Soft, puffy fried pumpkin breads, eaten hot with pebre or drenched in spiced syrup.",
+   "story": "Chilean sopaipillas are made with zapallo, a local squash. On rainy winter days they are traditionally served 'pasadas', soaked in a dark sugar syrup.",
+   "servings": 16,
+   "prepMin": 25,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "bread",
+    "street-food",
+    "budget"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pumpkin",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "cooked and mashed, cooled"
+    },
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "melted"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "as needed"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Steam or boil the pumpkin 15 minutes until soft, drain well and mash smooth. Cool.",
+     "timerSec": 900
+    },
+    {
+     "text": "Mix the flour, baking powder and salt. Add the pumpkin and melted butter and knead, adding water only if needed, to a soft, smooth dough."
+    },
+    {
+     "text": "Cover and rest 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Roll the dough 5 mm thick and cut 8–10 cm circles. Prick each a few times with a fork so they don't balloon."
+    },
+    {
+     "text": "Heat the oil to 180°C and fry the rounds 1–2 minutes per side until puffed and golden.",
+     "timerSec": 150
+    },
+    {
+     "text": "Drain on paper towels and serve hot with pebre, or soak briefly in warm brown-sugar syrup with cinnamon and orange peel."
+    }
+   ],
+   "tips": [
+    "Lard is the traditional fat in the dough and gives a richer flavour.",
+    "Butternut squash makes a good substitute for Chilean zapallo."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#E8A33B",
+     "#D97B29",
+     "#F3DDB0"
+    ]
+   }
+  }
+ ]
+}

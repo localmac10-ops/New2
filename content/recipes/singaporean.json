@@ -1,0 +1,1218 @@
+{
+ "cuisine": "singaporean",
+ "recipes": [
+  {
+   "id": "hainanese-chicken-rice",
+   "title": "Hainanese Chicken Rice",
+   "country": "SG",
+   "cuisine": "singaporean",
+   "course": "main",
+   "description": "Silky poached chicken with fragrant rice cooked in its broth, chili-lime sauce and ginger dip.",
+   "story": "Brought to Singapore by immigrants from Hainan island, chicken rice has become the city's best-known hawker dish; the rice, cooked in chicken fat and stock, is often considered the true star.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_whole",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 1.3 kg"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "ginger",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 3000,
+     "unit": "ml"
+    },
+    {
+     "id": "ice",
+     "qty": 4,
+     "unit": "cup"
+    },
+    {
+     "id": "jasmine_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "rinsed and drained",
+     "group": "Rice"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "or rendered chicken fat",
+     "group": "Rice"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Rice"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "minced",
+     "group": "Rice"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 3,
+     "unit": "piece",
+     "note": "knotted",
+     "group": "Rice"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Chili sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Chili sauce"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Chili sauce"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 30,
+     "unit": "ml",
+     "note": "or calamansi",
+     "group": "Chili sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Chili sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Chili sauce"
+    },
+    {
+     "id": "ginger",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "finely grated",
+     "group": "Ginger dip"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "hot",
+     "group": "Ginger dip"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "with a drop of sesame oil, to drizzle"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the chicken all over with salt to clean the skin, rinse, and stuff with the sliced ginger and spring onions."
+    },
+    {
+     "text": "Bring the water to a boil, lower in the chicken breast-side down, return to a boil, then reduce to the barest simmer."
+    },
+    {
+     "text": "Poach for 35-40 minutes at a bare simmer until the thigh juices run clear.",
+     "timerSec": 2250
+    },
+    {
+     "text": "Plunge the chicken into iced water for 10 minutes to firm the skin. Keep the stock."
+    },
+    {
+     "text": "Fry the rice garlic and ginger in the oil over medium heat for 2 minutes, add the rice and stir 2 minutes, then add 500 ml of the chicken stock, the pandan and a pinch of salt."
+    },
+    {
+     "text": "Bring to a boil, cover and cook on the lowest heat for 15 minutes, then rest 10 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Blend the chili sauce ingredients with 2 tablespoons of stock. Mix the grated ginger with a pinch of salt and pour the hot oil over it."
+    },
+    {
+     "text": "Chop the chicken, drizzle with the soy sauce and serve with the rice, cucumber, coriander, sauces and a bowl of the hot broth."
+    }
+   ],
+   "tips": [
+    "The ice bath gives the smooth, gelatinous skin prized in Singapore.",
+    "Use the leftover stock as a clear soup alongside."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3E6C2",
+     "#C2361E",
+     "#5E8C33"
+    ]
+   }
+  },
+  {
+   "id": "chilli-crab",
+   "title": "Chilli Crab",
+   "country": "SG",
+   "cuisine": "singaporean",
+   "course": "main",
+   "description": "Crab stir-fried in a thick, sweet, tangy and gently spicy tomato-chili sauce swirled with egg.",
+   "story": "Chilli crab is said to have been created by a Singaporean cook in the 1950s who sold it from a pushcart; it is now one of Singapore's signature dishes, eaten with fried or steamed buns to mop up the sauce.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 25,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "crab",
+     "qty": 2,
+     "unit": "piece",
+     "note": "live mud crabs, about 1 kg each, cleaned and quartered"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Paste"
+    },
+    {
+     "id": "shallot",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Paste"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "group": "Paste"
+    },
+    {
+     "id": "ginger",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Paste"
+    },
+    {
+     "id": "shrimp_paste",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "toasted",
+     "optional": true,
+     "group": "Paste"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 5,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sweet_chili_sauce",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 400,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1.5,
+     "unit": "tbsp",
+     "note": "mixed with 3 tbsp water"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Crack the claws with the back of a cleaver so the sauce can get in."
+    },
+    {
+     "text": "Blend the paste ingredients until smooth."
+    },
+    {
+     "text": "Heat the oil in a large wok over medium heat and fry the paste for 5 minutes until fragrant and the oil turns red."
+    },
+    {
+     "text": "Add the crab pieces and toss for 2 minutes to coat."
+    },
+    {
+     "text": "Add the ketchup, chili sauce, sugar, salt, vinegar and water, cover and cook over medium-high heat."
+    },
+    {
+     "text": "Cook covered for 8-10 minutes, tossing halfway, until the crab shells are bright orange and the meat is opaque.",
+     "timerSec": 540
+    },
+    {
+     "text": "Stir in the cornstarch slurry and simmer until thickened. Turn off the heat and drizzle in the egg in a thin stream, stirring gently to form ribbons."
+    },
+    {
+     "text": "Scatter with spring onion and coriander and serve with fried or steamed buns for dipping."
+    }
+   ],
+   "tips": [
+    "Buy live crabs and cook them the same day for the sweetest meat.",
+    "Provide finger bowls and plenty of napkins."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9431E",
+     "#F28A2E",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "kaya-toast",
+   "title": "Kaya Toast with Soft-Boiled Eggs",
+   "country": "SG",
+   "cuisine": "singaporean",
+   "course": "breakfast",
+   "description": "Crisp toast with cold butter and homemade pandan coconut jam, with soft eggs seasoned with soy and pepper.",
+   "story": "Kaya toast is the classic Singapore kopitiam breakfast, a legacy of Hainanese cooks who worked on British ships and in households, eaten with runny eggs and strong local coffee.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "breakfast",
+    "sweet",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Kaya"
+    },
+    {
+     "id": "sugar",
+     "qty": 100,
+     "unit": "g",
+     "group": "Kaya"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 200,
+     "unit": "ml",
+     "note": "thick",
+     "group": "Kaya"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 4,
+     "unit": "piece",
+     "note": "knotted",
+     "group": "Kaya"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Kaya"
+    },
+    {
+     "id": "white_bread",
+     "qty": 8,
+     "unit": "slice"
+    },
+    {
+     "id": "butter",
+     "qty": 60,
+     "unit": "g",
+     "note": "cold, thinly sliced"
+    },
+    {
+     "id": "egg",
+     "qty": 8,
+     "unit": "piece",
+     "note": "room temperature",
+     "group": "Soft-boiled eggs"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Soft-boiled eggs"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Soft-boiled eggs"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the 3 eggs and sugar in a heatproof bowl until the sugar dissolves, then whisk in the coconut milk and salt and add the pandan."
+    },
+    {
+     "text": "Set the bowl over a pot of barely simmering water."
+    },
+    {
+     "text": "Cook, stirring every few minutes and constantly towards the end, for 30-40 minutes until thick like custard and coats a spoon.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Remove the pandan, blend or whisk until smooth, and cool. Store refrigerated."
+    },
+    {
+     "text": "For the eggs, put them in a pot, pour over boiling water to cover, put the lid on and leave off the heat."
+    },
+    {
+     "text": "Leave the eggs in the hot water for 6-7 minutes, then crack into small bowls; whites should be just barely set.",
+     "timerSec": 390
+    },
+    {
+     "text": "Toast the bread until crisp, spread thickly with kaya, add slices of cold butter and sandwich together."
+    },
+    {
+     "text": "Season the eggs with soy sauce and white pepper and dip the toast into them."
+    }
+   ],
+   "tips": [
+    "Keep the water below a simmer or the kaya will scramble.",
+    "For a darker kaya, caramelise 2 tbsp of the sugar first and stir it in."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A85B",
+     "#5E9C47",
+     "#F5CE4A"
+    ]
+   }
+  },
+  {
+   "id": "bak-kut-teh",
+   "title": "Bak Kut Teh",
+   "country": "SG",
+   "cuisine": "singaporean",
+   "course": "soup",
+   "description": "Tender pork ribs simmered in a clear, intensely peppery garlic broth.",
+   "story": "Bak kut teh, 'meat bone tea', was a hearty breakfast for Chinese immigrant labourers at the docks. Singapore's Teochew style is clear and peppery, while Malaysian Hokkien versions are darker and herbal; the name refers to the strong tea drunk alongside.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 120,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "soup",
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_ribs",
+     "qty": 1000,
+     "unit": "g",
+     "note": "meaty spare ribs, cut into pieces"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "whole bulbs, unpeeled",
+     "group": "Broth"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "coarsely crushed white peppercorns",
+     "group": "Broth"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "crushed",
+     "group": "Broth"
+    },
+    {
+     "id": "water",
+     "qty": 2500,
+     "unit": "ml"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "for dipping",
+     "group": "To serve"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "jasmine_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cooked",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the ribs in a pot of cold water, bring to a boil for 5 minutes, then drain and rinse to remove scum."
+    },
+    {
+     "text": "Tie the crushed peppercorns in a small muslin bag."
+    },
+    {
+     "text": "Put the ribs, whole garlic bulbs and pepper bag in a clean pot with the 2.5 litres of water and bring to a boil."
+    },
+    {
+     "text": "Lower the heat and simmer gently, partly covered, for 1½ to 2 hours until the meat is tender but not falling off the bone.",
+     "timerSec": 6300
+    },
+    {
+     "text": "Season with soy sauce, salt and sugar. Taste: it should be peppery and savoury. Add more pepper if you like."
+    },
+    {
+     "text": "Serve the ribs and broth in bowls with rice and soy sauce with chili for dipping. Top up the broth as you eat, as is the custom."
+    }
+   ],
+   "tips": [
+    "Squeeze the soft, sweet garlic cloves into your soup or onto rice."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E8D8B0",
+     "#8A5A3A",
+     "#C2361E"
+    ]
+   }
+  },
+  {
+   "id": "hokkien-prawn-mee",
+   "title": "Hokkien Prawn Mee",
+   "country": "SG",
+   "cuisine": "singaporean",
+   "course": "main",
+   "description": "Yellow noodles and vermicelli braised in a rich prawn stock with squid, pork belly, egg and lime.",
+   "story": "Singapore's Hokkien mee is said to have been created by Hokkien sailors after the Second World War, frying leftover noodles from the factories. The key is a deep stock made from prawn heads and shells.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 60,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "noodles",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "prawns",
+     "qty": 400,
+     "unit": "g",
+     "note": "whole, shell-on"
+    },
+    {
+     "id": "pork_belly",
+     "qty": 200,
+     "unit": "g",
+     "note": "one piece"
+    },
+    {
+     "id": "water",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "squid",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cleaned, sliced into rings"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "or lard"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "egg_noodles",
+     "qty": 3,
+     "unit": "cup",
+     "note": "yellow noodles"
+    },
+    {
+     "id": "rice_vermicelli",
+     "qty": 2,
+     "unit": "cup",
+     "note": "soaked"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "chives",
+     "qty": 1,
+     "unit": "handful",
+     "note": "cut in lengths"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "lime",
+     "qty": 2,
+     "unit": "piece",
+     "note": "calamansi or lime, halved"
+    },
+    {
+     "id": "sambal_oelek",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel the prawns, keeping heads and shells. Fry the heads and shells in 1 tablespoon oil over high heat for 4 minutes, pressing, until red and fragrant."
+    },
+    {
+     "text": "Add the water and pork belly and bring to a boil."
+    },
+    {
+     "text": "Simmer for 40 minutes, then remove the pork and strain the stock, pressing the shells.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Slice the pork thinly. Poach the prawns and squid in the stock for 1-2 minutes until just cooked; lift out."
+    },
+    {
+     "text": "Heat the remaining oil in a wok over high heat, fry the garlic 10 seconds, crack in the eggs and scramble briefly."
+    },
+    {
+     "text": "Add both noodles and toss for 1 minute, then add 2 ladles of stock, fish sauce, soy and pepper. Cover for 1 minute so the noodles absorb the stock."
+    },
+    {
+     "text": "Toss, add more stock as it is absorbed, until the noodles are moist and saucy. Add bean sprouts, chives, prawns, squid and pork and toss 1 minute."
+    },
+    {
+     "text": "Serve with a lime half and a spoonful of sambal."
+    }
+   ],
+   "tips": [
+    "Freeze prawn heads and shells whenever you cook prawns to build up enough for the stock."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8C27A",
+     "#E86A3E",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "chai-tow-kway",
+   "title": "Fried Carrot Cake (Chai Tow Kway)",
+   "country": "SG",
+   "cuisine": "singaporean",
+   "course": "breakfast",
+   "description": "Cubes of soft radish cake fried until crisp-edged with egg, garlic and preserved radish.",
+   "story": "Despite the name, Singapore's 'carrot cake' contains no carrot: it is made from white radish, which in Teochew is called 'white carrot'. Hawkers sell it 'white', or 'black' with sweet dark soy.",
+   "servings": 3,
+   "prepMin": 20,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "street-food",
+    "breakfast",
+    "steamed"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "radish",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 600 g, coarsely grated",
+     "group": "Radish cake"
+    },
+    {
+     "id": "rice_flour",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Radish cake"
+    },
+    {
+     "id": "tapioca_starch",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Radish cake"
+    },
+    {
+     "id": "water",
+     "qty": 350,
+     "unit": "ml",
+     "group": "Radish cake"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Radish cake"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Radish cake"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "preserved_radish",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "rinsed and chopped"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "kecap_manis",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "for the black version",
+     "optional": true
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "sambal_oelek",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the grated radish with 100 ml of the water in a pan for 8 minutes until soft."
+    },
+    {
+     "text": "Whisk the rice flour, tapioca starch, salt, pepper and remaining water smooth, stir into the hot radish off the heat until thick, then press into an oiled 20 cm tin."
+    },
+    {
+     "text": "Steam over high heat for 45 minutes until firm.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Cool completely, ideally chill for a few hours, then cut into 2 cm cubes.",
+     "timerSec": 10800
+    },
+    {
+     "text": "Heat 3 tablespoons of oil in a wide pan or wok over medium-high heat and fry the cubes for 6-8 minutes, turning occasionally, until golden on several sides."
+    },
+    {
+     "text": "Push aside, add the remaining oil, garlic and preserved radish and fry 1 minute until fragrant."
+    },
+    {
+     "text": "Pour the egg over the cubes, let it set for 1 minute, then flip in sections and fry until crisp. Season with soy sauce, or kecap manis for the black version."
+    },
+    {
+     "text": "Scatter with spring onion and serve with sambal."
+    }
+   ],
+   "tips": [
+    "Crisp the radish cake well before adding the egg; it should not be mushy."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2E3B0",
+     "#E8B84A",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "yu-sheng",
+   "title": "Yu Sheng (Prosperity Toss Salad)",
+   "country": "SG",
+   "cuisine": "singaporean",
+   "course": "salad",
+   "description": "A colourful raw fish salad of shredded vegetables, crackers and sweet plum dressing, tossed high for luck.",
+   "story": "Yu sheng in its modern form was created in Singapore in the 1960s and is eaten on the seventh day of Lunar New Year. Everyone tosses it high with chopsticks while calling out wishes for the year.",
+   "servings": 8,
+   "prepMin": 40,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "no-cook",
+    "festive",
+    "party",
+    "salad"
+   ],
+   "seasons": [
+    "lunar-new-year"
+   ],
+   "ingredients": [
+    {
+     "id": "salmon",
+     "qty": 200,
+     "unit": "g",
+     "note": "sashimi-grade, very thinly sliced"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely shredded"
+    },
+    {
+     "id": "radish",
+     "qty": 1,
+     "unit": "piece",
+     "note": "white, finely shredded"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely shredded"
+    },
+    {
+     "id": "orange",
+     "qty": 1,
+     "unit": "piece",
+     "note": "segmented, or pomelo"
+    },
+    {
+     "id": "pickled_ginger",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "shredded"
+    },
+    {
+     "id": "dumpling_wrappers",
+     "qty": 12,
+     "unit": "piece",
+     "note": "cut in strips and fried crisp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 250,
+     "unit": "ml",
+     "note": "for frying the crackers"
+    },
+    {
+     "id": "peanuts",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "roasted, crushed"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "toasted"
+    },
+    {
+     "id": "five_spice_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "plum_sauce",
+     "qty": 5,
+     "unit": "tbsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "honey",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Dressing"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the wonton strips in hot oil for 30-60 seconds until golden and crisp. Drain."
+    },
+    {
+     "text": "Squeeze the shredded radish, carrot and cucumber in a cloth to remove excess water so the salad stays crisp."
+    },
+    {
+     "text": "Arrange the vegetables, orange and pickled ginger in neat, colourful mounds around a large platter. Chill until ready."
+    },
+    {
+     "text": "Mix the dressing ingredients until smooth."
+    },
+    {
+     "text": "At the table, lay the salmon in the centre and squeeze lime over it for good luck."
+    },
+    {
+     "text": "Add the pepper and five-spice, drizzle over the oil and dressing, then scatter the peanuts, sesame seeds and crackers, saying an auspicious wish with each."
+    },
+    {
+     "text": "Everyone stands and tosses the salad high with chopsticks, the higher the better, before eating."
+    }
+   ],
+   "tips": [
+    "Prepare all the components in advance; assembly at the table should be quick and joyful."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F08A5D",
+     "#E07A2E",
+     "#5E9C47"
+    ]
+   }
+  },
+  {
+   "id": "rojak-singapore",
+   "title": "Rojak",
+   "country": "SG",
+   "cuisine": "singaporean",
+   "course": "salad",
+   "description": "Crunchy fruit and vegetables tossed in a thick, sweet and funky shrimp paste dressing with peanuts.",
+   "story": "Rojak means 'mixture' in Malay, and the dish is a much-loved hawker salad in Singapore and Malaysia, combining tart fruit, crisp vegetables and fried dough in a dark prawn paste sauce.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 5,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "salad",
+    "street-food",
+    "no-cook"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pineapple",
+     "qty": 1,
+     "unit": "cup",
+     "note": "bite-size chunks"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chunks"
+    },
+    {
+     "id": "raw_mango",
+     "qty": 1,
+     "unit": "piece",
+     "note": "green, sliced"
+    },
+    {
+     "id": "apple",
+     "qty": 1,
+     "unit": "piece",
+     "note": "green, chunks"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 1,
+     "unit": "cup",
+     "note": "blanched"
+    },
+    {
+     "id": "tofu",
+     "qty": 150,
+     "unit": "g",
+     "note": "firm, fried until puffy and cut up"
+    },
+    {
+     "id": "shrimp_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "or black prawn paste (hae ko)",
+     "group": "Dressing"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Dressing"
+    },
+    {
+     "id": "sambal_oelek",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "hoisin_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "peanuts",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "roasted, crushed"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the shrimp paste in a dry pan for 2 minutes until fragrant."
+    },
+    {
+     "text": "Mix it in a large bowl with the palm sugar, tamarind, lime juice, sambal, hoisin and water until thick and glossy."
+    },
+    {
+     "text": "Add the fruit, cucumber, bean sprouts and tofu and toss until everything is well coated."
+    },
+    {
+     "text": "Add most of the peanuts and toss again."
+    },
+    {
+     "text": "Serve immediately, sprinkled with the remaining peanuts and sesame seeds."
+    }
+   ],
+   "tips": [
+    "Toss just before serving so the fruit stays crisp."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#4A2A18",
+     "#F2C14E",
+     "#7FB55C"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+[
+  {"id": "green_tea_leaves", "name": "Green tea (leaves)", "aka": ["kahwa patti", "bombay chai (Kashmiri)", "sabz chai", "loose green tea"], "aisle": "beverages", "tags": ["vrat_ok"], "allergens": [], "nutrition": {"kcal": 1, "protein": 0.2, "carbs": 0, "fat": 0, "fiber": 0, "sugar": 0, "sodium_mg": 1}, "gramsPer": {"tsp": 2, "tbsp": 6}, "price": {"INR": 1200, "USD": 30}, "staple": false},
+  {"id": "chaat_papdi", "name": "Papdi (flat chaat crisps)", "aka": ["papri", "papdi (chaat)", "sev puri puris", "flat puri"], "aisle": "bakery", "tags": ["grain", "gluten"], "allergens": ["gluten"], "nutrition": {"kcal": 480, "protein": 8, "carbs": 58, "fat": 24, "fiber": 2.5, "sugar": 1.5, "sodium_mg": 650}, "gramsPer": {"piece": 3, "cup": 40}, "price": {"INR": 350, "USD": 9}, "staple": false}
+]

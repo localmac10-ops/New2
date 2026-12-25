@@ -1,0 +1,800 @@
+{
+ "cuisine": "belgian",
+ "recipes": [
+  {
+   "id": "moules-frites",
+   "title": "Moules-Frites",
+   "country": "BE",
+   "cuisine": "belgian",
+   "course": "main",
+   "description": "A pot of mussels steamed in white wine with shallots and celery, served with twice-fried chips.",
+   "story": "Mussels with fries is Belgium's best-known dish, served in a big pot with the lid used as a bowl for empty shells. Belgians fry their chips twice, traditionally in beef fat, for an extra-crisp finish.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "high-protein",
+    "comfort"
+   ],
+   "seasons": [
+    "autumn",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "mussels",
+     "qty": 2,
+     "unit": "kg",
+     "note": "scrubbed and debearded"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "id": "shallot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "white_wine",
+     "qty": 250,
+     "unit": "ml",
+     "note": "dry"
+    },
+    {
+     "id": "thyme",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "parsley",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "potato",
+     "qty": 1200,
+     "unit": "g",
+     "note": "floury, cut into 1 cm sticks",
+     "group": "Frites"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "l",
+     "note": "for frying",
+     "group": "Frites"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Frites"
+    },
+    {
+     "id": "mayonnaise",
+     "qty": 6,
+     "unit": "tbsp",
+     "note": "to serve",
+     "group": "Frites"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Discard any mussels that are cracked or stay open when tapped."
+    },
+    {
+     "text": "Rinse and dry the potato sticks well. Fry them in oil at 150 C in batches until soft but pale, then drain and rest at least 15 minutes.",
+     "timerSec": 360
+    },
+    {
+     "text": "Melt the butter in a large pot over medium heat and soften the shallots and celery for 4 minutes, then add the garlic for 1 minute.",
+     "timerSec": 240
+    },
+    {
+     "text": "Add the wine, thyme and bay and bring to a rapid boil."
+    },
+    {
+     "text": "Tip in the mussels, cover tightly and steam over high heat, shaking the pot once or twice, until they have opened.",
+     "timerSec": 300
+    },
+    {
+     "text": "Meanwhile reheat the oil to 180 C and fry the chips again until crisp and golden. Drain and salt.",
+     "timerSec": 180
+    },
+    {
+     "text": "Discard any mussels that have not opened, scatter with parsley and pepper and serve in the pot with the frites and mayonnaise."
+    }
+   ],
+   "tips": [
+    "Use the broth at the bottom of the pot to dunk chips or bread."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#1E2A3A",
+     "#E8A64A",
+     "#F2D58A"
+    ]
+   }
+  },
+  {
+   "id": "carbonade-flamande",
+   "title": "Carbonade Flamande",
+   "country": "BE",
+   "cuisine": "belgian",
+   "course": "main",
+   "description": "Beef braised in dark Belgian ale with sweet caramelised onions and a mustard-spread bread slice.",
+   "story": "Carbonade flamande is the Flemish beef and beer stew, the cousin of French beef in wine. A slice of bread spread with mustard melts into the sauce and thickens it, and it is classically served with frites.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 180,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "make-ahead",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 1200,
+     "unit": "g",
+     "note": "chuck, in large cubes"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "id": "onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "beer",
+     "qty": 660,
+     "unit": "ml",
+     "note": "dark Belgian brown ale"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "thyme",
+     "qty": 3,
+     "unit": "sprig"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "white_bread",
+     "qty": 2,
+     "unit": "slice",
+     "note": "or gingerbread"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "apple_cider_vinegar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Season the beef and toss in the flour."
+    },
+    {
+     "text": "Melt half the butter in a heavy casserole over medium-high heat and brown the beef in batches until well coloured. Lift out.",
+     "timerSec": 720
+    },
+    {
+     "text": "Add the remaining butter and onions, lower the heat and cook until soft and golden, then stir in the sugar and cook 5 minutes more to caramelise.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Return the beef, pour in the beer and stock, scraping up the browned bits, and add the thyme and bay."
+    },
+    {
+     "text": "Spread the bread thickly with mustard and lay it on top, mustard side down."
+    },
+    {
+     "text": "Cover and simmer very gently, stirring occasionally once the bread has dissolved, until the beef is very tender.",
+     "timerSec": 9000
+    },
+    {
+     "text": "Stir in the vinegar, season and serve with frites or boiled potatoes."
+    }
+   ],
+   "tips": [
+    "Choose a malty brown ale rather than a very bitter one, or the sauce can turn harsh."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#4A2A1C",
+     "#8A5A2B",
+     "#C9A66B"
+    ]
+   }
+  },
+  {
+   "id": "gaufres-de-liege",
+   "title": "Liège Waffles",
+   "country": "BE",
+   "cuisine": "belgian",
+   "course": "snack",
+   "description": "Dense, chewy brioche waffles studded with pearl sugar that caramelises in the iron.",
+   "story": "Liège waffles are sold warm from street stands across Belgium and are eaten plain, held in a paper napkin. Unlike Brussels waffles, they are made from a yeasted dough with chunks of pearl sugar.",
+   "servings": 10,
+   "prepMin": 30,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "street-food",
+    "sweet",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "id": "milk",
+     "qty": 180,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 250,
+     "unit": "g",
+     "note": "very soft"
+    },
+    {
+     "id": "sugar",
+     "qty": 200,
+     "unit": "g",
+     "note": "Belgian pearl sugar, or sugar cubes crushed into small chunks",
+     "group": "Pearl sugar"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the yeast into the warm milk and leave 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Mix with the flour, eggs, 30 g sugar, salt, vanilla and cinnamon into a sticky dough."
+    },
+    {
+     "text": "Knead in the soft butter a little at a time until the dough is smooth and glossy, about 10 minutes."
+    },
+    {
+     "text": "Cover and rise until doubled.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Knead in the pearl sugar, divide into 10 balls and rest 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat a waffle iron to medium. Cook each ball until deep golden and the sugar has caramelised, about 3 to 4 minutes.",
+     "timerSec": 210
+    },
+    {
+     "text": "Cool a minute on a rack before eating; the caramel is very hot."
+    }
+   ],
+   "tips": [
+    "Medium heat lets the sugar caramelise without burning; wipe the iron between batches."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A2E",
+     "#F3D99A",
+     "#7A4A1E"
+    ]
+   }
+  },
+  {
+   "id": "gentse-waterzooi",
+   "title": "Gentse Waterzooi",
+   "country": "BE",
+   "cuisine": "belgian",
+   "course": "soup",
+   "description": "A creamy, delicate chicken and vegetable stew from Ghent, finished with egg yolk and cream.",
+   "story": "Waterzooi is a speciality of Ghent and was originally made with river fish before chicken became the usual choice. It sits somewhere between a soup and a stew and is eaten with bread or boiled potatoes.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1200,
+     "unit": "g",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "id": "leek",
+     "qty": 2,
+     "unit": "piece",
+     "note": "white part, in strips"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "in thin strips"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece",
+     "note": "in thin strips"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "potato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "small, peeled and halved"
+    },
+    {
+     "id": "thyme",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "parsley",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the chicken, stock, thyme and bay in a pot, bring to a simmer, skim and poach gently until tender.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Lift out the chicken, pull the meat into large pieces and strain the broth."
+    },
+    {
+     "text": "Melt the butter in the pot over medium-low heat and soften the leek, carrot, celery and onion for 8 minutes without browning.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the broth and potatoes and simmer until the potatoes are tender.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Return the chicken. Whisk the cream and yolks, stir in a ladle of hot broth, then stir into the pot over low heat until slightly thickened; do not boil."
+    },
+    {
+     "text": "Season with salt and white pepper and serve in deep plates sprinkled with parsley."
+    }
+   ],
+   "tips": [
+    "Cut the vegetables into neat julienne; it is part of the dish's charm."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2E8C8",
+     "#E07B39",
+     "#4F8A3A"
+    ]
+   }
+  },
+  {
+   "id": "chicons-au-gratin",
+   "title": "Chicons au Gratin",
+   "country": "BE",
+   "cuisine": "belgian",
+   "course": "main",
+   "description": "Braised Belgian endives wrapped in ham and baked under a cheesy béchamel.",
+   "story": "Belgian endive, called chicon in Wallonia and witloof in Flanders, was developed in Belgium in the nineteenth century by growing chicory roots in the dark. Wrapped in ham under cheese sauce, it is a classic family winter meal.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 45,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "comfort"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "belgian_endive",
+     "qty": 8,
+     "unit": "piece",
+     "note": "trimmed"
+    },
+    {
+     "id": "butter",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "ham",
+     "qty": 8,
+     "unit": "slice"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g",
+     "group": "Cheese sauce"
+    },
+    {
+     "id": "maida",
+     "qty": 40,
+     "unit": "g",
+     "group": "Cheese sauce"
+    },
+    {
+     "id": "milk",
+     "qty": 600,
+     "unit": "ml",
+     "group": "Cheese sauce"
+    },
+    {
+     "id": "gruyere",
+     "qty": 120,
+     "unit": "g",
+     "note": "grated",
+     "group": "Cheese sauce"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Cheese sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Cheese sauce"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Cheese sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut a small cone out of the base of each endive to remove some bitterness."
+    },
+    {
+     "text": "Melt the butter in a pan, add the endives, lemon juice, sugar and a splash of water, cover and braise over low heat until tender, turning once.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Drain the endives well on a cloth and squeeze gently; they release a lot of liquid."
+    },
+    {
+     "text": "For the sauce, melt the butter, stir in the flour for 1 minute, then whisk in the milk and simmer until thick. Stir in two-thirds of the cheese and season with nutmeg, salt and pepper.",
+     "timerSec": 300
+    },
+    {
+     "text": "Heat the oven to 200 C. Wrap each endive in a slice of ham and lay in a buttered dish."
+    },
+    {
+     "text": "Pour over the sauce, scatter with the remaining cheese and bake until golden and bubbling.",
+     "timerSec": 1200
+    }
+   ],
+   "tips": [
+    "Serve with mashed potatoes to soak up the sauce."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E9C46A",
+     "#F5EEDA",
+     "#D98A8A"
+    ]
+   }
+  },
+  {
+   "id": "speculoos",
+   "title": "Speculoos",
+   "country": "BE",
+   "cuisine": "belgian",
+   "course": "dessert",
+   "description": "Thin, crisp caramelised spice biscuits, traditionally pressed into carved wooden moulds.",
+   "story": "Speculoos are baked in Belgium and the Netherlands for the feast of Saint Nicholas on 6 December. The dough was traditionally pressed into carved wooden moulds depicting the saint and other figures.",
+   "servings": 40,
+   "prepMin": 25,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "sweet",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 175,
+     "unit": "g",
+     "note": "dark"
+    },
+    {
+     "id": "butter",
+     "qty": 125,
+     "unit": "g",
+     "note": "soft"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "milk",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cloves",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "ground"
+    },
+    {
+     "id": "dry_ginger_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "almonds",
+     "qty": 30,
+     "unit": "g",
+     "note": "flaked, for topping",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the butter and brown sugar until creamy."
+    },
+    {
+     "text": "Mix in the flour, baking soda, spices, salt and milk to a firm dough. Wrap and chill overnight so the spices develop."
+    },
+    {
+     "text": "Heat the oven to 180 C."
+    },
+    {
+     "text": "Roll the dough 3 mm thick on a floured surface, or press into floured wooden moulds, and cut into rectangles or shapes."
+    },
+    {
+     "text": "Set on lined trays, press a few almond flakes on top if you like, and bake until firm and deep golden at the edges.",
+     "timerSec": 720
+    },
+    {
+     "text": "Cool on the tray; they crisp up as they cool. Store in an airtight tin."
+    }
+   ],
+   "tips": [
+    "Resting the dough overnight gives a deeper, rounder spice flavour."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#A0612E",
+     "#6B3A1E",
+     "#E8C79A"
+    ]
+   }
+  }
+ ]
+}

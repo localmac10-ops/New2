@@ -1,0 +1,2240 @@
+{
+ "cuisine": "thai",
+ "recipes": [
+  {
+   "id": "pad-thai",
+   "title": "Pad Thai",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "main",
+   "description": "Chewy rice noodles stir-fried with prawns, tofu and egg in a sweet-sour tamarind sauce, showered with peanuts and lime.",
+   "story": "Pad Thai was promoted as a national dish in the late 1930s and 1940s under Prime Minister Plaek Phibunsongkhram, as part of a campaign to build Thai identity and encourage rice-noodle eating. It is now sold from street woks across the country.",
+   "servings": 2,
+   "prepMin": 25,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "noodles",
+    "street-food",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_noodles",
+     "qty": 200,
+     "unit": "g",
+     "note": "flat 3-5 mm (sen lek), soaked in warm water 30 min"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 2.5,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Sauce"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tiger_prawns",
+     "qty": 8,
+     "unit": "piece",
+     "note": "peeled, tails on"
+    },
+    {
+     "id": "tofu",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "firm, small cubes"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "rinsed"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 1.5,
+     "unit": "cup"
+    },
+    {
+     "id": "chives",
+     "qty": 1,
+     "unit": "handful",
+     "note": "garlic chives, cut in 4 cm lengths"
+    },
+    {
+     "id": "peanuts",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "roasted, crushed"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Gently heat the tamarind, palm sugar and fish sauce in a small pan, stirring, until the sugar melts. Taste: it should be sour, sweet and salty in balance."
+    },
+    {
+     "text": "Heat the oil in a wok over high heat. Fry the tofu for 2 minutes until golden, then add the shallot, garlic and dried shrimp and stir 30 seconds."
+    },
+    {
+     "text": "Add the prawns and cook 1-2 minutes until just pink; push everything to one side."
+    },
+    {
+     "text": "Add the drained noodles and 3 tbsp of water and toss for 2 minutes until they soften. Pour in the sauce and toss until absorbed and the noodles are chewy-tender.",
+     "timerSec": 120
+    },
+    {
+     "text": "Push the noodles aside, crack in the eggs, scramble until half set, then fold through the noodles."
+    },
+    {
+     "text": "Add most of the bean sprouts and chives and toss for 30 seconds."
+    },
+    {
+     "text": "Serve at once with the remaining sprouts, peanuts, chilli flakes and lime on the side."
+    }
+   ],
+   "tips": [
+    "Cook in batches of two portions so the wok stays hot.",
+    "If the noodles are still hard, add a splash of water rather than more sauce."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8B46A",
+     "#E8734A",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "tom-yum-goong",
+   "title": "Tom Yum Goong",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "soup",
+   "description": "Hot and sour prawn soup fragrant with lemongrass, galangal and kaffir lime leaves.",
+   "story": "Tom yum is one of Thailand's most famous dishes: 'tom' means to boil and 'yum' refers to a spicy, sour mix. This clear version is called tom yum nam sai; a creamy version with milk or chilli paste is also popular.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 3,
+   "tags": [
+    "soup",
+    "quick",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "tiger_prawns",
+     "qty": 12,
+     "unit": "piece",
+     "note": "shell-on"
+    },
+    {
+     "id": "water",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 3,
+     "unit": "piece",
+     "note": "bruised, cut in 5 cm lengths"
+    },
+    {
+     "id": "galangal",
+     "qty": 6,
+     "unit": "piece",
+     "note": "thin slices"
+    },
+    {
+     "id": "kaffir_lime_leaves",
+     "qty": 6,
+     "unit": "piece",
+     "note": "torn"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 6,
+     "unit": "piece",
+     "note": "bruised"
+    },
+    {
+     "id": "shallot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "oyster_mushroom",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "torn"
+    },
+    {
+     "id": "cherry_tomato",
+     "qty": 6,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel and devein the prawns, keeping the tails. Simmer the heads and shells in the water for 10 minutes, then strain to make a quick stock.",
+     "timerSec": 600
+    },
+    {
+     "text": "Bring the stock back to a boil and add the lemongrass, galangal, lime leaves, chillies and shallots. Simmer 3 minutes until fragrant.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add the mushrooms and tomatoes and simmer 2 minutes.",
+     "timerSec": 120
+    },
+    {
+     "text": "Add the prawns and cook for 1-2 minutes, just until they curl and turn pink.",
+     "timerSec": 90
+    },
+    {
+     "text": "Turn off the heat, then season with fish sauce, sugar and lime juice; adding lime off the heat keeps it fresh."
+    },
+    {
+     "text": "Taste for a sharp sour-salty-spicy balance, scatter with coriander and serve with rice."
+    }
+   ],
+   "tips": [
+    "The lemongrass, galangal and leaves flavour the soup but are not eaten.",
+    "Stir in 3 tbsp evaporated milk for the creamy nam khon version."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E8734A",
+     "#F2E6C9",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "gaeng-keow-wan-gai",
+   "title": "Green Curry with Chicken (Gaeng Keow Wan Gai)",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "main",
+   "description": "Chicken and Thai eggplant simmered in coconut milk with green curry paste, kaffir lime leaves and Thai basil.",
+   "story": "Gaeng keow wan means 'sweet green curry', the 'sweet' referring to its soft green colour rather than sugar. The paste gets its colour from fresh green chillies, and it is one of the central Thai curries of the Bangkok region.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "one-pot",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "coconut_cream",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "green_curry_paste",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "chicken_thigh",
+     "qty": 500,
+     "unit": "g",
+     "note": "boneless, thinly sliced"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "small_eggplant",
+     "qty": 6,
+     "unit": "piece",
+     "note": "Thai round eggplants, quartered"
+    },
+    {
+     "id": "kaffir_lime_leaves",
+     "qty": 5,
+     "unit": "piece",
+     "note": "torn"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced diagonally"
+    },
+    {
+     "id": "thai_basil",
+     "qty": 1,
+     "unit": "handful",
+     "note": "leaves"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the coconut cream in a wok or pot over medium heat, stirring, for 4-5 minutes until it bubbles and the oil begins to separate.",
+     "timerSec": 270
+    },
+    {
+     "text": "Add the curry paste and fry for 2 minutes, stirring, until very fragrant."
+    },
+    {
+     "text": "Add the chicken and stir to coat in the paste for 2 minutes."
+    },
+    {
+     "text": "Pour in the coconut milk, add the eggplants and lime leaves and bring to a gentle simmer. Cook for 10-12 minutes until the chicken is cooked and the eggplant is just tender.",
+     "timerSec": 660
+    },
+    {
+     "text": "Season with palm sugar and fish sauce, tasting for a balance of salty, sweet and spicy."
+    },
+    {
+     "text": "Stir in the red chilli and basil just before serving with jasmine rice."
+    }
+   ],
+   "tips": [
+    "Frying the paste in separated coconut cream is the key to a fragrant curry.",
+    "Pea eggplants or courgette can replace Thai eggplant."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#B5C46A",
+     "#F2EEDC",
+     "#3E7B2A"
+    ]
+   }
+  },
+  {
+   "id": "massaman-beef",
+   "title": "Massaman Beef Curry",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "main",
+   "description": "A mild, rich curry of slow-braised beef, potatoes and peanuts in coconut milk with warm spices and tamarind.",
+   "story": "Massaman curry reflects the influence of Persian and Muslim traders in the old Siamese court, using dry spices like cinnamon, cardamom and cloves that are unusual in other Thai curries. It is especially associated with southern Thailand's Muslim communities.",
+   "servings": 5,
+   "prepMin": 20,
+   "cookMin": 150,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "curry",
+    "comfort",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 800,
+     "unit": "g",
+     "note": "chuck, 4 cm cubes"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 800,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "coconut_cream",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "massaman_curry_paste",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "waxy, large chunks"
+    },
+    {
+     "id": "shallot",
+     "qty": 8,
+     "unit": "piece",
+     "note": "peeled, whole"
+    },
+    {
+     "id": "peanuts",
+     "qty": 0.33,
+     "unit": "cup",
+     "note": "roasted"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 30,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the beef, 600 ml coconut milk, the water, cinnamon, cardamom and bay leaves in a heavy pot. Bring to a simmer, cover and cook gently for 1½ hours until the beef is tender.",
+     "timerSec": 5400
+    },
+    {
+     "text": "In a wok, heat the coconut cream over medium heat for 4 minutes until the oil separates, then fry the curry paste for 2-3 minutes until dark and fragrant.",
+     "timerSec": 390
+    },
+    {
+     "text": "Stir the fried paste into the beef pot with the remaining coconut milk."
+    },
+    {
+     "text": "Add the potatoes, shallots and peanuts and simmer uncovered for 30-35 minutes until the potatoes are tender and the sauce thick.",
+     "timerSec": 2000
+    },
+    {
+     "text": "Season with tamarind, palm sugar and fish sauce; it should be gently sweet, salty and slightly sour."
+    },
+    {
+     "text": "Rest 10 minutes and serve with jasmine rice.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Like most braises, massaman is even better the next day.",
+    "Chicken legs work well with 40 minutes' braising."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#A65A2A",
+     "#D9A441",
+     "#F3E2C0"
+    ]
+   }
+  },
+  {
+   "id": "som-tam",
+   "title": "Som Tam (Green Papaya Salad)",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "salad",
+   "description": "Crunchy shredded green papaya pounded with chilli, garlic, lime, fish sauce, tomatoes and peanuts.",
+   "story": "Som tam comes from Isan in northeastern Thailand and Laos, where it is eaten with sticky rice and grilled chicken. The name refers to sourness and the pounding in a clay mortar (krok).",
+   "servings": 2,
+   "prepMin": 20,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 3,
+   "tags": [
+    "salad",
+    "no-cook",
+    "healthy",
+    "street-food",
+    "quick"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "raw_papaya",
+     "qty": 2,
+     "unit": "cup",
+     "note": "peeled, coarsely shredded"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "yardlong_beans",
+     "qty": 3,
+     "unit": "piece",
+     "note": "cut in 4 cm lengths"
+    },
+    {
+     "id": "cherry_tomato",
+     "qty": 6,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 22,
+     "unit": "ml"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "peanuts",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "roasted"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the garlic and chillies in a large mortar to a rough paste."
+    },
+    {
+     "text": "Add the palm sugar and dried shrimp and pound until the sugar dissolves."
+    },
+    {
+     "text": "Add the beans and lightly bruise them, then add the tomatoes and press gently to release their juice."
+    },
+    {
+     "text": "Add the papaya, fish sauce and lime juice. Pound lightly while turning the mixture with a spoon for 1 minute, just to bruise the papaya and mix in the dressing."
+    },
+    {
+     "text": "Taste for a bold sour-salty-sweet-hot balance, add the peanuts, toss and serve with sticky rice."
+    }
+   ],
+   "tips": [
+    "Without a large mortar, bruise the aromatics in a small one and toss everything in a bowl with a rolling pin bash.",
+    "Use 1 chilli for mild, 5 or more for Isan heat."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C6D98F",
+     "#E8734A",
+     "#7A4A24"
+    ]
+   }
+  },
+  {
+   "id": "pad-kra-pao-gai",
+   "title": "Pad Kra Pao Gai",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "main",
+   "description": "Chopped chicken stir-fried with holy basil, garlic and chillies, served on rice under a crisp fried egg.",
+   "story": "Pad kra pao is one of Thailand's most-ordered street dishes, the go-to quick lunch in Bangkok. Holy basil (kra pao) has a peppery, clove-like flavour quite different from Thai sweet basil.",
+   "servings": 2,
+   "prepMin": 10,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 3,
+   "tags": [
+    "quick",
+    "street-food",
+    "high-protein",
+    "rice"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 350,
+     "unit": "g",
+     "note": "boneless, finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "oyster_sauce",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 10,
+     "unit": "ml"
+    },
+    {
+     "id": "dark_soy_sauce",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "thai_basil",
+     "qty": 1,
+     "unit": "cup",
+     "note": "holy basil leaves"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "jasmine_rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "cooked, hot"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the garlic and chillies to a coarse paste."
+    },
+    {
+     "text": "Heat 2 tbsp oil in a small pan over medium-high heat and fry the eggs, spooning hot oil over them, for 2 minutes until the edges are crisp and lacy but the yolks are still runny. Set aside."
+    },
+    {
+     "text": "Heat the remaining oil in a wok over high heat and fry the garlic-chilli paste for 20 seconds until fragrant (stand back from the fumes)."
+    },
+    {
+     "text": "Add the chicken and stir-fry for 3 minutes until cooked and slightly caramelised.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add the oyster sauce, both soy sauces, fish sauce, sugar and water and toss for 1 minute until glossy."
+    },
+    {
+     "text": "Turn off the heat, add the basil and toss until just wilted. Serve over rice topped with the fried eggs."
+    }
+   ],
+   "tips": [
+    "Chopping the chicken by hand gives a better texture than ready mince.",
+    "Sweet Thai basil is a common substitute if holy basil is unavailable."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A4A24",
+     "#3E7B2A",
+     "#F2B705"
+    ]
+   }
+  },
+  {
+   "id": "tom-kha-gai",
+   "title": "Tom Kha Gai",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "soup",
+   "description": "A creamy coconut chicken soup scented with galangal, lemongrass and lime leaves, balanced with lime and fish sauce.",
+   "story": "Tom kha means 'boiled galangal', the root that defines this soup. It is milder than tom yum and a favourite comfort dish across central Thailand.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "soup",
+    "quick",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 400,
+     "unit": "g",
+     "note": "boneless, sliced"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "id": "galangal",
+     "qty": 10,
+     "unit": "piece",
+     "note": "thin slices"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 2,
+     "unit": "piece",
+     "note": "bruised, cut in lengths"
+    },
+    {
+     "id": "kaffir_lime_leaves",
+     "qty": 5,
+     "unit": "piece",
+     "note": "torn"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "oyster_mushroom",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "torn"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "bruised"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the coconut milk and stock to a gentle simmer with the galangal, lemongrass, lime leaves and shallots. Simmer 5 minutes to infuse.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the chicken and mushrooms and simmer gently for 8-10 minutes until the chicken is cooked through; do not let it boil hard or the coconut milk may split.",
+     "timerSec": 540
+    },
+    {
+     "text": "Add the chillies, fish sauce and palm sugar."
+    },
+    {
+     "text": "Turn off the heat and stir in the lime juice. Taste for a creamy, salty-sour balance."
+    },
+    {
+     "text": "Serve topped with coriander, with jasmine rice."
+    }
+   ],
+   "tips": [
+    "Use the youngest, pinkest galangal you can find; it is more fragrant.",
+    "Swap chicken for tofu and use soy sauce for a vegetarian version."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F3EEDC",
+     "#E8B04B",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "khao-pad",
+   "title": "Khao Pad (Thai Fried Rice)",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "main",
+   "description": "Day-old jasmine rice wok-fried with egg, chicken, onion and tomato, served with cucumber and lime.",
+   "story": "Khao pad is everyday Thai street food and home cooking, a way to use up yesterday's rice. It is always served with lime wedges, cucumber and a little dish of fish sauce with chillies (prik nam pla).",
+   "servings": 2,
+   "prepMin": 10,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "quick",
+    "leftover-friendly",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "jasmine_rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "cooked, chilled overnight"
+    },
+    {
+     "id": "chicken_breast",
+     "qty": 200,
+     "unit": "g",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 10,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "cucumber",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced, in 1 tbsp fish sauce",
+     "optional": true,
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Break up the cold rice with your fingers so there are no clumps."
+    },
+    {
+     "text": "Heat the oil in a wok over high heat. Fry the garlic for 15 seconds, then add the chicken and stir-fry for 3 minutes until cooked.",
+     "timerSec": 180
+    },
+    {
+     "text": "Push to the side, crack in the eggs and scramble until just set."
+    },
+    {
+     "text": "Add the onion and rice and toss over high heat for 3 minutes until the rice is hot and slightly toasty.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add the fish sauce, soy sauce, sugar, pepper and tomato and toss for 1 more minute. Fold in the spring onion."
+    },
+    {
+     "text": "Serve with cucumber, lime and chilli fish sauce on the side."
+    }
+   ],
+   "tips": [
+    "Freshly cooked rice turns mushy; spread it on a tray to dry if you have no leftovers."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F0D9A0",
+     "#E8734A",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "larb-gai",
+   "title": "Larb Gai",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "salad",
+   "description": "A warm Isan salad of minced chicken with lime, fish sauce, chilli, toasted rice powder and a mass of fresh herbs.",
+   "story": "Larb is a dish of Laos and northeastern Thailand (Isan), eaten with sticky rice and raw vegetables. The toasted rice powder, khao khua, gives it a nutty aroma and absorbs the dressing.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "salad",
+    "quick",
+    "healthy",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "glutinous_rice",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "uncooked, for the toasted rice powder"
+    },
+    {
+     "id": "chicken_mince",
+     "qty": 2,
+     "unit": "cup",
+     "note": "about 450 g"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "shallot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "lettuce",
+     "qty": 1,
+     "unit": "piece",
+     "note": "leaves, to serve",
+     "group": "To serve"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the glutinous rice in a dry pan over medium heat, shaking, for 6-8 minutes until deep golden. Cool and grind to a coarse powder.",
+     "timerSec": 420
+    },
+    {
+     "text": "Put the chicken and water in a pan over medium heat and cook, breaking it up, for 5-6 minutes until just cooked through. Take off the heat.",
+     "timerSec": 330
+    },
+    {
+     "text": "While warm, stir in the fish sauce, lime juice, chilli flakes and sugar."
+    },
+    {
+     "text": "Add the shallots, spring onion, most of the mint and coriander and 1½ tbsp of the rice powder and toss."
+    },
+    {
+     "text": "Taste for sour, salty and spicy, then serve sprinkled with the remaining rice powder and herbs, with lettuce, cucumber and sticky rice."
+    }
+   ],
+   "tips": [
+    "Make extra toasted rice powder; it keeps for weeks in a jar.",
+    "Pork mince makes the equally classic larb moo."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9C39A",
+     "#3E7B2A",
+     "#C0392B"
+    ]
+   }
+  },
+  {
+   "id": "mango-sticky-rice",
+   "title": "Mango Sticky Rice (Khao Niao Mamuang)",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "dessert",
+   "description": "Sweet, salty coconut-soaked sticky rice with ripe mango and a drizzle of coconut cream.",
+   "story": "Khao niao mamuang is Thailand's favourite hot-season dessert, sold everywhere when mangoes ripen from March to May. Nam dok mai and ok rong are the prized mango varieties for it.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "steamed"
+   ],
+   "seasons": [
+    "summer",
+    "spring"
+   ],
+   "ingredients": [
+    {
+     "id": "glutinous_rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "soaked 4 hours or overnight"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.33,
+     "unit": "cup"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 1,
+     "unit": "piece",
+     "note": "knotted",
+     "optional": true
+    },
+    {
+     "id": "coconut_cream",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Topping"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Topping"
+    },
+    {
+     "id": "rice_flour",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Topping"
+    },
+    {
+     "id": "mango",
+     "qty": 2,
+     "unit": "piece",
+     "note": "ripe, peeled and sliced"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "toasted",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the soaked rice and steam it in a muslin-lined steamer over boiling water for 20-25 minutes until translucent and tender.",
+     "timerSec": 1350
+    },
+    {
+     "text": "Meanwhile warm the coconut milk with the sugar, ½ tsp salt and pandan until the sugar dissolves; do not boil."
+    },
+    {
+     "text": "Tip the hot rice into a bowl, pour over the warm coconut milk and stir gently. Cover and leave 20 minutes to absorb.",
+     "timerSec": 1200
+    },
+    {
+     "text": "For the topping, heat the coconut cream with the sugar, remaining salt and rice flour, stirring, for 2 minutes until slightly thickened."
+    },
+    {
+     "text": "Serve mounds of rice with mango slices, spoon over the topping and sprinkle with sesame seeds."
+    }
+   ],
+   "tips": [
+    "Glutinous rice must be steamed, not boiled, to keep its chewy texture.",
+    "Toasted split mung beans are the traditional crunchy topping."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F6B93B",
+     "#F7F3E8",
+     "#F2E1B0"
+    ]
+   }
+  },
+  {
+   "id": "pad-see-ew",
+   "title": "Pad See Ew",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "main",
+   "description": "Wide rice noodles seared in a hot wok with dark soy, egg, Chinese broccoli and pork until smoky and caramelised.",
+   "story": "Pad see ew, 'stir-fried with soy sauce', comes from Thailand's Chinese-Thai community and is a staple of noodle stalls. The smoky char from a very hot wok is part of the dish.",
+   "servings": 2,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "noodles",
+    "quick",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_noodles",
+     "qty": 300,
+     "unit": "g",
+     "note": "fresh wide noodles (sen yai), separated"
+    },
+    {
+     "id": "pork",
+     "qty": 200,
+     "unit": "g",
+     "note": "loin, thinly sliced"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 10,
+     "unit": "ml",
+     "note": "for marinating"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "gai_lan",
+     "qty": 2,
+     "unit": "cup",
+     "note": "Chinese broccoli, stems sliced, leaves cut"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "dark_soy_sauce",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "oyster_sauce",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the pork with 2 tsp soy sauce. Mix the sauce ingredients in a small bowl."
+    },
+    {
+     "text": "Heat the oil in a wok over high heat until smoking. Fry the garlic 10 seconds, add the pork and stir-fry 2 minutes until just cooked."
+    },
+    {
+     "text": "Add the gai lan stems and cook 1 minute, then the leaves until wilted."
+    },
+    {
+     "text": "Push everything aside, crack in the eggs and scramble until almost set."
+    },
+    {
+     "text": "Add the noodles and sauce. Spread them out and let them sit for 30 seconds to char, then toss; repeat 3-4 times over 2-3 minutes until the noodles are dark, glossy and slightly smoky.",
+     "timerSec": 150
+    },
+    {
+     "text": "Serve immediately, with chilli vinegar and sugar on the table for seasoning."
+    }
+   ],
+   "tips": [
+    "Use dried wide rice noodles soaked until pliable if fresh are unavailable.",
+    "Do not stir constantly; letting the noodles sit is what gives the char."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6E4423",
+     "#3E7B2A",
+     "#F2C94C"
+    ]
+   }
+  },
+  {
+   "id": "khao-soi",
+   "title": "Khao Soi",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "main",
+   "description": "Chiang Mai's coconut curry noodle soup with tender chicken drumsticks, soft and crispy egg noodles, shallots and lime.",
+   "story": "Khao soi is the signature dish of northern Thailand, influenced by Chinese Muslim (Chin Haw) traders who travelled the caravan routes from Yunnan. It is served with pickled mustard greens, shallots, lime and roasted chilli paste.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "noodles",
+    "soup",
+    "curry",
+    "comfort"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_drumstick",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "coconut_cream",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "red_curry_paste",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "egg_noodles",
+     "qty": 400,
+     "unit": "g",
+     "note": "fresh, divided"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 250,
+     "unit": "ml",
+     "note": "for frying the noodle topping",
+     "group": "Crispy noodles"
+    },
+    {
+     "id": "shallot",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "lime",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "chili_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "optional": true,
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the coconut cream in a pot over medium heat for 4 minutes until the oil separates. Fry the curry paste, curry powder and turmeric for 2 minutes until fragrant.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the drumsticks and turn to coat for 2 minutes, then pour in the coconut milk and stock."
+    },
+    {
+     "text": "Simmer gently, partly covered, for 35-40 minutes until the chicken is tender.",
+     "timerSec": 2250
+    },
+    {
+     "text": "Season with palm sugar, fish sauce and soy sauce."
+    },
+    {
+     "text": "Heat the oil in a small pan to 180°C and fry a quarter of the noodles in small nests for 1 minute until crisp. Drain."
+    },
+    {
+     "text": "Boil the remaining noodles for 2-3 minutes until tender and divide between bowls.",
+     "timerSec": 150
+    },
+    {
+     "text": "Ladle the curry and a drumstick over each bowl and top with crispy noodles. Serve with shallots, lime, coriander and chilli oil."
+    }
+   ],
+   "tips": [
+    "Pickled mustard greens on the side are traditional and cut through the richness."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E09A3A",
+     "#F2D49B",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "moo-ping",
+   "title": "Moo Ping",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "breakfast",
+   "description": "Sweet-savoury grilled pork skewers basted with coconut milk, Bangkok's favourite grab-and-go breakfast.",
+   "story": "Moo ping vendors fan their charcoal grills on Bangkok pavements from early morning; commuters buy a few skewers with a bag of sticky rice to eat on the way to work.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "grill",
+    "street-food",
+    "breakfast",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork",
+     "qty": 600,
+     "unit": "g",
+     "note": "shoulder with some fat, thinly sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "stems and roots"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "palm_sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "oyster_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 120,
+     "unit": "ml",
+     "note": "for marinating and basting"
+    },
+    {
+     "id": "glutinous_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "steamed, to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the garlic, coriander stems and white pepper into a paste."
+    },
+    {
+     "text": "Mix the paste with palm sugar, fish sauce, oyster sauce, soy sauce, oil and half the coconut milk. Add the pork, massage well and marinate at least 2 hours or overnight in the fridge.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Soak bamboo skewers in water for 30 minutes. Thread the pork in tight, flat folds onto the skewers.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Grill over medium charcoal or a grill pan, turning every 2 minutes and basting with the remaining coconut milk, for 10-12 minutes until cooked through and caramelised at the edges.",
+     "timerSec": 660
+    },
+    {
+     "text": "Serve hot with sticky rice."
+    }
+   ],
+   "tips": [
+    "Medium heat matters: the sugar burns before the pork cooks if the fire is too hot."
+   ],
+   "art": {
+    "vessel": "skewer",
+    "colors": [
+     "#9C4A1E",
+     "#D98A3A",
+     "#F7F3E8"
+    ]
+   }
+  },
+  {
+   "id": "cha-yen",
+   "title": "Cha Yen (Thai Iced Tea)",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "drink",
+   "description": "Strong spiced black tea sweetened with condensed milk, poured over ice and topped with a creamy float of milk.",
+   "story": "Cha yen is sold by drink vendors throughout Thailand, often in a plastic bag with a straw. Commercial Thai tea mixes give its famous orange colour; brewing your own with whole spices gives a natural amber.",
+   "servings": 4,
+   "prepMin": 5,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "make-ahead",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "tea_leaves",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "strong black tea"
+    },
+    {
+     "id": "star_anise",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "water",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "condensed_milk",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "evaporated_milk",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "ice",
+     "qty": 4,
+     "unit": "cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the water to a boil with the star anise and cardamom, then simmer 2 minutes."
+    },
+    {
+     "text": "Turn off the heat, add the tea leaves and steep for 5 minutes until very strong and dark.",
+     "timerSec": 300
+    },
+    {
+     "text": "Strain, then stir in the sugar and condensed milk until dissolved. Cool completely.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Fill tall glasses with ice, pour in the tea, and top each glass with 2 tbsp evaporated milk so it swirls down through the tea."
+    }
+   ],
+   "tips": [
+    "Make the tea concentrate a day ahead and keep it chilled."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#C66A2A",
+     "#F2D7B0",
+     "#FFFFFF"
+    ]
+   }
+  },
+  {
+   "id": "pad-pak-boong",
+   "title": "Pad Pak Boong Fai Daeng",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "side",
+   "description": "Morning glory flash-fried in a blazing wok with garlic, chilli and soy until bright green and crunchy.",
+   "story": "Pad pak boong fai daeng means 'morning glory stir-fried on red fire'. Thai street cooks are famous for the flame that leaps from the wok when the greens go in, and some even toss the vegetables through the air to customers.",
+   "servings": 3,
+   "prepMin": 10,
+   "cookMin": 3,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "quick",
+    "healthy",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "water_spinach",
+     "qty": 4,
+     "unit": "cup",
+     "note": "cut into 8 cm lengths"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "note": "lightly crushed"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "bruised"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "oyster_sauce",
+     "qty": 15,
+     "unit": "ml",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the morning glory in a bowl with the garlic and chillies on top. Mix the soy sauce, sugar, water and oyster sauce if using, and pour over."
+    },
+    {
+     "text": "Heat the oil in a wok over the highest heat until it smokes."
+    },
+    {
+     "text": "Tip in the whole bowl at once (it will sizzle and may flare) and toss quickly for 45-60 seconds until the leaves just wilt but the stems are still crunchy."
+    },
+    {
+     "text": "Serve immediately with rice."
+    }
+   ],
+   "tips": [
+    "Have everything ready before heating the wok; the cooking takes under a minute.",
+    "Without oyster sauce, the dish is vegan."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#2E7D32",
+     "#8DB255",
+     "#C0392B"
+    ]
+   }
+  },
+  {
+   "id": "yum-woon-sen",
+   "title": "Yum Woon Sen",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "salad",
+   "description": "A tangy, spicy glass-noodle salad with prawns, minced pork, celery, onion and tomato.",
+   "story": "Yum woon sen is a classic Thai 'yum', a salad built on a sour-salty-spicy dressing. Light and quick, it is often served at parties and as part of a shared meal.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "salad",
+    "quick",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "glass_noodles",
+     "qty": 100,
+     "unit": "g",
+     "note": "soaked 10 min, cut into lengths"
+    },
+    {
+     "id": "pork_mince",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "id": "prawns",
+     "qty": 12,
+     "unit": "piece",
+     "note": "peeled"
+    },
+    {
+     "id": "red_onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "celery",
+     "qty": 1,
+     "unit": "piece",
+     "note": "stalk with leaves, sliced"
+    },
+    {
+     "id": "cherry_tomato",
+     "qty": 8,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "wood_ear_mushroom",
+     "qty": 1,
+     "unit": "handful",
+     "note": "soaked, sliced",
+     "optional": true
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Dressing"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Dressing"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Dressing"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Dressing"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "peanuts",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "roasted"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the garlic and chillies, then mix with the fish sauce, lime juice and sugar until the sugar dissolves."
+    },
+    {
+     "text": "Boil a pot of water. Blanch the noodles for 1 minute until clear, then lift out and drain.",
+     "timerSec": 60
+    },
+    {
+     "text": "In the same water cook the prawns for 1-2 minutes until pink, then the mushrooms for 1 minute. Drain.",
+     "timerSec": 90
+    },
+    {
+     "text": "Cook the pork mince in a dry pan with 2 tbsp water, breaking it up, for 3-4 minutes until cooked.",
+     "timerSec": 210
+    },
+    {
+     "text": "While everything is still warm, toss the noodles, prawns, pork and mushrooms with the dressing."
+    },
+    {
+     "text": "Add the onion, celery, tomato and coriander, toss again, top with peanuts and serve."
+    }
+   ],
+   "tips": [
+    "Dress the noodles warm so they absorb the flavour.",
+    "Chinese celery is more aromatic than regular celery if you can find it."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#EFE6D2",
+     "#E8734A",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "kai-jeow",
+   "title": "Kai Jeow (Thai Omelette)",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "main",
+   "description": "A puffy, crisp-edged Thai omelette deep-fried in hot oil and served over rice with chilli sauce.",
+   "story": "Kai jeow is the ultimate Thai comfort food, cheap and quick, and many Thais grew up eating it over rice with sriracha. The trick is pouring the beaten eggs from a height into very hot oil so they puff up.",
+   "servings": 1,
+   "prepMin": 5,
+   "cookMin": 5,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "kid-friendly",
+    "budget",
+    "fried"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 5,
+     "unit": "ml",
+     "note": "or fish sauce"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 2,
+     "unit": "ml",
+     "note": "a few drops"
+    },
+    {
+     "id": "rice_flour",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "optional": true
+    },
+    {
+     "id": "jasmine_rice",
+     "qty": 1,
+     "unit": "cup",
+     "note": "cooked, hot"
+    },
+    {
+     "id": "sriracha",
+     "qty": 15,
+     "unit": "ml",
+     "note": "to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the eggs with the soy sauce, lime juice and rice flour with a fork for 1 minute until very frothy."
+    },
+    {
+     "text": "Heat the oil in a small wok over high heat until it just begins to smoke."
+    },
+    {
+     "text": "Hold the bowl about 30 cm above the wok and pour the eggs in a stream into the centre. They will puff dramatically."
+    },
+    {
+     "text": "After 30-40 seconds, when the bottom is golden, flip with a spatula and cook 20-30 seconds more until crisp and golden all over."
+    },
+    {
+     "text": "Drain briefly and slide onto the rice. Serve with sriracha and spring onion."
+    }
+   ],
+   "tips": [
+    "The few drops of lime help the eggs puff up and stay fluffy."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2B705",
+     "#C98A2B",
+     "#F7F3E8"
+    ]
+   }
+  },
+  {
+   "id": "tub-tim-krob",
+   "title": "Tub Tim Krob",
+   "country": "TH",
+   "cuisine": "thai",
+   "course": "dessert",
+   "description": "Crunchy ruby-red water chestnut 'pomegranate seeds' in a chilled, lightly salted coconut syrup over crushed ice.",
+   "story": "Tub tim krob means 'crispy rubies'. The water chestnuts are coated in tapioca starch and boiled so they turn jewel-like and chewy outside while staying crunchy inside, a refreshing hot-season sweet.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "party"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "water_chestnut",
+     "qty": 1,
+     "unit": "cup",
+     "note": "peeled, diced 1 cm"
+    },
+    {
+     "id": "beetroot",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "grated, squeezed for juice"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "for colouring"
+    },
+    {
+     "id": "tapioca_starch",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 1500,
+     "unit": "ml",
+     "note": "for boiling",
+     "group": "For cooking"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.33,
+     "unit": "cup"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 2,
+     "unit": "piece",
+     "note": "knotted",
+     "optional": true
+    },
+    {
+     "id": "ice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "crushed"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the beetroot juice with the water and soak the water chestnut cubes for 20 minutes until deep pink.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Warm the coconut milk with the sugar, salt and pandan until the sugar dissolves. Chill."
+    },
+    {
+     "text": "Drain the water chestnuts, toss in the tapioca starch until thickly coated, then shake in a sieve to remove the excess."
+    },
+    {
+     "text": "Bring the water to a rolling boil. Add the coated chestnuts and cook for 2-3 minutes until they float and the coating turns translucent.",
+     "timerSec": 150
+    },
+    {
+     "text": "Lift into a bowl of iced water to cool and firm, then drain."
+    },
+    {
+     "text": "Spoon the rubies into bowls, add crushed ice and pour over the cold coconut syrup."
+    }
+   ],
+   "tips": [
+    "Add the chestnuts to the boiling water a few at a time so they do not stick together.",
+    "Canned water chestnuts work well; drain and pat dry."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C2185B",
+     "#F7F3E8",
+     "#E8A0B4"
+    ]
+   }
+  }
+ ]
+}

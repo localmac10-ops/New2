@@ -1,0 +1,1112 @@
+{
+ "cuisine": "polish",
+ "recipes": [
+  {
+   "id": "pierogi-ruskie",
+   "title": "Pierogi Ruskie",
+   "country": "PL",
+   "cuisine": "polish",
+   "course": "main",
+   "description": "Soft half-moon dumplings filled with potato, farmer's cheese and fried onion, topped with more onion.",
+   "story": "Pierogi ruskie are Poland's most popular dumplings; the name refers to the historic region of Red Ruthenia rather than to Russia. They are boiled, then often fried in butter with onions.",
+   "servings": 4,
+   "prepMin": 60,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "make-ahead",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 400,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Dough"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "potato",
+     "qty": 500,
+     "unit": "g",
+     "note": "floury, peeled",
+     "group": "Filling"
+    },
+    {
+     "id": "cottage_cheese",
+     "qty": 250,
+     "unit": "g",
+     "note": "dry farmer's cheese (twaróg)",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 150,
+     "unit": "g",
+     "optional": true,
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes in salted water until soft, drain and mash, then cool.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Fry the onions in the butter over medium heat until golden, about 12 minutes.",
+     "timerSec": 720
+    },
+    {
+     "text": "Mix the potato with the crumbled cheese, half the onions, salt and plenty of pepper."
+    },
+    {
+     "text": "Knead the flour, warm water, oil and salt into a smooth, elastic dough, about 6 minutes. Cover and rest 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Roll the dough thinly on a floured surface and cut 7 cm rounds."
+    },
+    {
+     "text": "Put a teaspoon of filling on each round, fold over and pinch the edges firmly to seal."
+    },
+    {
+     "text": "Cook in batches in a large pot of gently boiling salted water; once they float, cook 2 minutes more.",
+     "timerSec": 120
+    },
+    {
+     "text": "Lift out with a slotted spoon and serve topped with the remaining onions in their butter, with sour cream."
+    }
+   ],
+   "tips": [
+    "Leftover boiled pierogi are excellent fried in butter until crisp the next day."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2E6C8",
+     "#C98A3A",
+     "#FFFFFF"
+    ]
+   }
+  },
+  {
+   "id": "bigos",
+   "title": "Bigos (Hunter's Stew)",
+   "country": "PL",
+   "cuisine": "polish",
+   "course": "main",
+   "description": "A deep, smoky stew of sauerkraut, fresh cabbage, pork, sausage, mushrooms and prunes.",
+   "story": "Bigos is often called Poland's national dish. It is reheated over several days, which deepens its flavour, and is a fixture of winter gatherings and the days around Christmas and New Year.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 180,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "make-ahead",
+    "comfort",
+    "festive"
+   ],
+   "seasons": [
+    "winter",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "sauerkraut",
+     "qty": 1,
+     "unit": "kg",
+     "note": "drained, roughly chopped"
+    },
+    {
+     "id": "cabbage",
+     "qty": 500,
+     "unit": "g",
+     "note": "shredded"
+    },
+    {
+     "id": "pork",
+     "qty": 500,
+     "unit": "g",
+     "note": "shoulder, diced"
+    },
+    {
+     "id": "smoked_sausage",
+     "qty": 300,
+     "unit": "g",
+     "note": "kielbasa, sliced"
+    },
+    {
+     "id": "bacon",
+     "qty": 150,
+     "unit": "g",
+     "note": "diced"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "dried_porcini",
+     "qty": 1,
+     "unit": "handful",
+     "note": "soaked in 250 ml hot water"
+    },
+    {
+     "id": "prunes",
+     "qty": 10,
+     "unit": "piece",
+     "note": "pitted, chopped"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "red_wine",
+     "qty": 200,
+     "unit": "ml",
+     "note": "dry"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "allspice",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "juniper_berries",
+     "qty": 5,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "dried_marjoram",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the sauerkraut and fresh cabbage in a large pot with 500 ml water, bay, allspice and juniper and simmer covered for 40 minutes.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Meanwhile fry the bacon in a heavy pan until the fat runs, then brown the pork in it over medium-high heat. Add to the cabbage pot."
+    },
+    {
+     "text": "Fry the onions and sausage in the same pan until golden and add them too."
+    },
+    {
+     "text": "Chop the soaked mushrooms and add them with their strained soaking water, the prunes, tomato paste and wine."
+    },
+    {
+     "text": "Simmer very gently, partly covered, stirring often and adding water if it catches, until dark and thick.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Season with marjoram, salt and pepper. Cool, refrigerate overnight and reheat the next day before serving with rye bread."
+    }
+   ],
+   "tips": [
+    "Bigos is traditionally reheated two or three times; it improves each time."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#7A5A2E",
+     "#B88A4A",
+     "#4A2E1E"
+    ]
+   }
+  },
+  {
+   "id": "zurek",
+   "title": "Żurek (Sour Rye Soup)",
+   "country": "PL",
+   "cuisine": "polish",
+   "course": "soup",
+   "description": "A tangy, garlicky soup soured with fermented rye, served with sausage and hard-boiled egg.",
+   "story": "Żurek gets its distinctive sourness from a homemade fermented rye starter. It is a traditional Easter soup in Poland, served with white sausage and halved eggs, sometimes in a bread bowl.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "fermented"
+   ],
+   "seasons": [
+    "easter",
+    "spring"
+   ],
+   "ingredients": [
+    {
+     "id": "rye_flour",
+     "qty": 5,
+     "unit": "tbsp",
+     "group": "Rye starter (make 3 days ahead)"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml",
+     "note": "lukewarm, boiled and cooled",
+     "group": "Rye starter (make 3 days ahead)"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "halved",
+     "group": "Rye starter (make 3 days ahead)"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Rye starter (make 3 days ahead)"
+    },
+    {
+     "id": "pork_sausage",
+     "qty": 400,
+     "unit": "g",
+     "note": "white sausage (biała kiełbasa)",
+     "group": "Soup"
+    },
+    {
+     "id": "smoked_sausage",
+     "qty": 150,
+     "unit": "g",
+     "note": "diced",
+     "group": "Soup"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Soup"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Soup"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "diced",
+     "group": "Soup"
+    },
+    {
+     "id": "water",
+     "qty": 1200,
+     "unit": "ml",
+     "group": "Soup"
+    },
+    {
+     "id": "dried_marjoram",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Soup"
+    },
+    {
+     "id": "allspice",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Soup"
+    },
+    {
+     "id": "horseradish",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "grated",
+     "optional": true,
+     "group": "Soup"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 100,
+     "unit": "g",
+     "optional": true,
+     "group": "Soup"
+    },
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece",
+     "note": "hard-boiled, halved",
+     "group": "Soup"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Soup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "For the starter, stir the rye flour into the water in a clean jar, add the garlic and bay, cover with a cloth and leave in a warm place until pleasantly sour-smelling, at least 2 days and up to 4. Stir once a day.",
+     "timerSec": 172800
+    },
+    {
+     "text": "Simmer the white sausages in the 1.2 litres of water for 15 minutes; lift them out and keep the broth.",
+     "timerSec": 900
+    },
+    {
+     "text": "In a pot, fry the smoked sausage and onion until golden, then add the sausage broth, potatoes, allspice and garlic. Simmer until the potatoes are tender.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Stir the starter well, discard the garlic and bay, and pour about 400 ml into the soup while stirring. Simmer 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add marjoram, horseradish and sour cream if using, and taste for sourness and salt, adding more starter if needed."
+    },
+    {
+     "text": "Slice the white sausage, return it to the pot to warm through and serve with halved eggs in each bowl."
+    }
+   ],
+   "tips": [
+    "If your kitchen is cool, the starter needs longer; it is ready when it smells tangy and has a few bubbles."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#EFE6D2",
+     "#C6A46B",
+     "#F6D55C"
+    ]
+   }
+  },
+  {
+   "id": "golabki",
+   "title": "Gołąbki (Stuffed Cabbage Rolls)",
+   "country": "PL",
+   "cuisine": "polish",
+   "course": "main",
+   "description": "Tender cabbage leaves wrapped around seasoned meat and rice, baked in tomato sauce.",
+   "story": "Gołąbki, meaning little pigeons, are a Polish family favourite served at weddings, holidays and Sunday dinners. Each region and household has its own sauce, with tomato and mushroom being the most common.",
+   "servings": 6,
+   "prepMin": 45,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "make-ahead",
+    "baked"
+   ],
+   "seasons": [
+    "autumn",
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "cabbage",
+     "qty": 1,
+     "unit": "piece",
+     "note": "large white cabbage"
+    },
+    {
+     "id": "rice",
+     "qty": 150,
+     "unit": "g",
+     "note": "rinsed"
+    },
+    {
+     "id": "pork_mince",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "dried_marjoram",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "tomato_puree",
+     "qty": 500,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 300,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 100,
+     "unit": "g",
+     "optional": true,
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut out the cabbage core and lower the whole head into a large pot of boiling salted water. Peel off the outer leaves as they soften, about 3 minutes each, until you have 12 to 14 leaves.",
+     "timerSec": 180
+    },
+    {
+     "text": "Shave down the thick central rib of each leaf with a knife so it rolls easily."
+    },
+    {
+     "text": "Parboil the rice in salted water for 8 minutes and drain. Fry the onion in the oil until soft.",
+     "timerSec": 480
+    },
+    {
+     "text": "Mix the meats, rice, onion, egg, marjoram, salt and pepper."
+    },
+    {
+     "text": "Place a portion of filling at the stem end of each leaf, fold in the sides and roll up firmly."
+    },
+    {
+     "text": "Heat the oven to 180 C. Line a casserole with leftover leaves and pack the rolls in seam side down."
+    },
+    {
+     "text": "Mix the passata, stock and sugar, pour over the rolls, cover and bake until the cabbage is very tender.",
+     "timerSec": 4500
+    },
+    {
+     "text": "Stir a little of the hot sauce into the sour cream if using, then into the dish, and serve."
+    }
+   ],
+   "tips": [
+    "Freezing the whole cabbage overnight and thawing it softens the leaves without boiling."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#B8432A",
+     "#D8E3B5",
+     "#F4E6C8"
+    ]
+   }
+  },
+  {
+   "id": "kotlet-schabowy",
+   "title": "Kotlet Schabowy",
+   "country": "PL",
+   "cuisine": "polish",
+   "course": "main",
+   "description": "Thin pork loin cutlets in a crisp golden breadcrumb coat, Polish Sunday style.",
+   "story": "Kotlet schabowy is a fixture of the Polish Sunday dinner, served with boiled potatoes sprinkled with dill and a cabbage or cucumber salad. It is a close cousin of the Viennese schnitzel.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "kid-friendly",
+    "quick",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_chops",
+     "qty": 4,
+     "unit": "piece",
+     "note": "boneless loin, about 150 g each"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "maida",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml",
+     "note": "or lard"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "in wedges"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the pork between sheets of cling film to about 5 mm thick. Season both sides."
+    },
+    {
+     "text": "Set out three plates: flour, beaten eggs with a pinch of salt, and breadcrumbs."
+    },
+    {
+     "text": "Coat each cutlet in flour, shake off the excess, dip in egg, then press into the breadcrumbs."
+    },
+    {
+     "text": "Heat the oil in a large frying pan over medium-high heat until a crumb sizzles immediately."
+    },
+    {
+     "text": "Fry the cutlets until deep golden on both sides and cooked through, 3 to 4 minutes per side.",
+     "timerSec": 420
+    },
+    {
+     "text": "Drain on paper and serve with lemon, dill potatoes and mizeria."
+    }
+   ],
+   "tips": [
+    "Coat the cutlets just before frying so the crumbs stay crisp."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C9822E",
+     "#E8B65A",
+     "#F6E3B1"
+    ]
+   }
+  },
+  {
+   "id": "barszcz-wigilijny",
+   "title": "Barszcz Wigilijny (Christmas Eve Beet Soup)",
+   "country": "PL",
+   "cuisine": "polish",
+   "course": "soup",
+   "description": "A clear, ruby-red beetroot broth, sweet-sour and earthy with dried mushrooms.",
+   "story": "Clear red barszcz is one of the twelve meatless dishes of Wigilia, the Polish Christmas Eve supper. It is traditionally served with tiny mushroom dumplings called uszka.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 70,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "healthy",
+    "soup"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "beetroot",
+     "qty": 1,
+     "unit": "kg",
+     "note": "peeled and thinly sliced"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "parsnip",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "celery",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved and charred in a dry pan"
+    },
+    {
+     "id": "dried_porcini",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "allspice",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the dried mushrooms in 250 ml hot water for 30 minutes, then simmer them in their water for 20 minutes. Strain, keeping the liquid.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Put the carrot, parsnip, celery, charred onion, bay, allspice and peppercorns in a pot with the water and simmer 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Add the beetroot and simmer gently until it has given up its colour, about 30 minutes; do not boil hard or the colour dulls.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Strain through a fine sieve, add the mushroom liquid and the garlic and leave 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Strain again, then season with lemon juice, sugar and salt until it tastes clearly sweet, sour and savoury."
+    },
+    {
+     "text": "Reheat without boiling and serve in cups or bowls."
+    }
+   ],
+   "tips": [
+    "Use the cooked mushrooms to fill uszka dumplings.",
+    "A spoonful of lemon at the end brightens the colour."
+   ],
+   "art": {
+    "vessel": "cup",
+    "colors": [
+     "#8E1B2E",
+     "#B0283F",
+     "#5A1020"
+    ]
+   }
+  },
+  {
+   "id": "mizeria",
+   "title": "Mizeria (Cucumber Salad)",
+   "country": "PL",
+   "cuisine": "polish",
+   "course": "salad",
+   "description": "Thin cucumber slices in a cool dill and sour cream dressing.",
+   "story": "Mizeria is the most common Polish side salad, served with Sunday cutlets and new potatoes. The dressing can be sour cream or simply vinegar and sugar.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "no-cook",
+    "salad"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "cucumber",
+     "qty": 2,
+     "unit": "piece",
+     "note": "very thinly sliced"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "id": "dill",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the cucumber slices with the salt and leave 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Squeeze gently and pour off the liquid."
+    },
+    {
+     "text": "Stir together the sour cream, dill, lemon juice, sugar and pepper."
+    },
+    {
+     "text": "Fold the dressing through the cucumber and chill briefly before serving."
+    }
+   ],
+   "tips": [
+    "Dress just before serving so the salad stays crisp."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#DDEBC8",
+     "#F7F6EE",
+     "#5C8F3A"
+    ]
+   }
+  },
+  {
+   "id": "makowiec",
+   "title": "Makowiec (Poppy Seed Roll)",
+   "country": "PL",
+   "cuisine": "polish",
+   "course": "dessert",
+   "description": "A soft yeasted roll spiralled with a dark, sweet filling of poppy seeds, honey, raisins and nuts.",
+   "story": "Makowiec is baked in Poland for Christmas Eve and Easter, and poppy seeds have long been linked to plenty and good fortune in Central European traditions.",
+   "servings": 12,
+   "prepMin": 60,
+   "cookMin": 50,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "sweet",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas",
+    "easter"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 450,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 7,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "milk",
+     "qty": 180,
+     "unit": "ml",
+     "note": "lukewarm",
+     "group": "Dough"
+    },
+    {
+     "id": "sugar",
+     "qty": 70,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Dough"
+    },
+    {
+     "id": "butter",
+     "qty": 80,
+     "unit": "g",
+     "note": "melted",
+     "group": "Dough"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Dough"
+    },
+    {
+     "id": "poppy_seeds",
+     "qty": 250,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "milk",
+     "qty": 400,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "honey",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "sugar",
+     "qty": 80,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "raisins",
+     "qty": 60,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "walnuts",
+     "qty": 50,
+     "unit": "g",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "candied_peel",
+     "qty": 40,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "egg_white",
+     "qty": 2,
+     "unit": "piece",
+     "note": "whisked to soft peaks",
+     "group": "Filling"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 100,
+     "unit": "g",
+     "group": "Glaze"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Glaze"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the poppy seeds in the milk for 15 minutes, cover and leave 1 hour, then drain well and grind twice in a food processor or grinder.",
+     "timerSec": 900
+    },
+    {
+     "text": "Cook the ground poppy seeds with the butter, honey and sugar in a pan over low heat for 10 minutes, stirring. Stir in the raisins, walnuts and peel and cool.",
+     "timerSec": 600
+    },
+    {
+     "text": "Dissolve the yeast in the warm milk with a spoon of the sugar, then knead with the flour, remaining sugar, yolks, melted butter, zest and salt to a soft, smooth dough. Rise until doubled.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Fold the whisked egg whites into the cooled filling."
+    },
+    {
+     "text": "Roll the dough into a 30 x 35 cm rectangle, spread with the filling, leaving a 2 cm border, and roll up tightly from the long side."
+    },
+    {
+     "text": "Wrap loosely in buttered baking paper, set on a tray seam down and rise 30 minutes. Heat the oven to 180 C.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Bake until deep golden and hollow-sounding.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Cool completely, then drizzle with the powdered sugar mixed with lemon juice."
+    }
+   ],
+   "tips": [
+    "The baking paper wrap stops the roll cracking as it bakes."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#2E2A2B",
+     "#E6C27A",
+     "#F7F3EA"
+    ]
+   }
+  }
+ ]
+}

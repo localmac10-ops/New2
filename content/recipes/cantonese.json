@@ -1,0 +1,1450 @@
+{
+ "cuisine": "cantonese",
+ "recipes": [
+  {
+   "id": "char-siu",
+   "title": "Char Siu (Cantonese Barbecue Pork)",
+   "country": "CN",
+   "cuisine": "cantonese",
+   "course": "main",
+   "description": "Sticky, lacquered roast pork with caramelised edges and a sweet five-spice glaze.",
+   "story": "Char siu means 'fork roast', from the old practice of roasting long strips of seasoned pork on forks over a fire. It hangs in the windows of Cantonese roast-meat shops alongside roast duck and crispy pork.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "party",
+    "make-ahead",
+    "rice"
+   ],
+   "seasons": [
+    "everyday",
+    "lunar-new-year"
+   ],
+   "ingredients": [
+    {
+     "id": "pork",
+     "qty": 700,
+     "unit": "g",
+     "note": "boneless shoulder, cut into long strips 5 cm thick"
+    },
+    {
+     "id": "hoisin_sauce",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "dark_soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "five_spice_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Marinade"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "honey",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "for glazing"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the marinade ingredients, coat the pork thoroughly, cover and refrigerate."
+    },
+    {
+     "text": "Marinate for at least 8 hours or overnight.",
+     "timerSec": 28800
+    },
+    {
+     "text": "Heat the oven to 200 °C. Line a roasting tin with foil, add 1 cm of water and set a rack over it. Lay the pork on the rack, keeping the leftover marinade."
+    },
+    {
+     "text": "Roast for 25 minutes.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Stir the honey into the reserved marinade with 1 tablespoon of hot water. Brush it over the pork, turn the strips, brush again and roast 15 minutes more."
+    },
+    {
+     "text": "Roast the glazed pork.",
+     "timerSec": 900
+    },
+    {
+     "text": "Brush once more and turn the oven to its highest setting or grill for 5-8 minutes, watching closely, until the edges char and blister in spots."
+    },
+    {
+     "text": "Rest for 10 minutes, then slice thickly across the grain.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "The water in the tin stops drips from burning and keeps the meat moist.",
+    "Choose shoulder with some fat marbling; lean loin turns dry."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#9C2A1E",
+     "#5A1A12",
+     "#E8B07A"
+    ]
+   }
+  },
+  {
+   "id": "steamed-whole-fish-cantonese",
+   "title": "Steamed Whole Fish with Ginger and Spring Onion",
+   "country": "CN",
+   "cuisine": "cantonese",
+   "course": "main",
+   "description": "A whole fish steamed until just flaking, then showered with ginger, spring onion and sizzling oil.",
+   "story": "Steaming is the Cantonese way to show off truly fresh fish. At Lunar New Year a whole fish is served because the word for fish, yu, sounds like the word for abundance.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 12,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "steamed",
+    "healthy",
+    "high-protein",
+    "festive"
+   ],
+   "seasons": [
+    "lunar-new-year",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "snapper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "whole, about 700 g, cleaned and scaled"
+    },
+    {
+     "id": "ginger",
+     "qty": 3,
+     "unit": "piece",
+     "note": "half sliced, half cut into fine shreds"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "2 whole, 2 cut into fine shreds"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the fish dry, make two diagonal slashes on each side down to the bone and rub lightly with salt and the wine."
+    },
+    {
+     "text": "Lay the sliced ginger and whole spring onions on a heatproof plate and set the fish on top so steam can circulate underneath."
+    },
+    {
+     "text": "Steam over rapidly boiling water, covered, for 8-12 minutes until the flesh at the thickest part flakes and is white to the bone.",
+     "timerSec": 600
+    },
+    {
+     "text": "Meanwhile warm the soy sauce, sugar and water in a small pan until the sugar dissolves."
+    },
+    {
+     "text": "Lift off the fish onto a clean platter, discarding the cooking ginger, onion and liquid. Pile the shredded ginger and spring onion on top."
+    },
+    {
+     "text": "Heat the oil until smoking hot and pour it over the shreds so they sizzle. Pour the warm soy mixture around the fish and top with coriander."
+    }
+   ],
+   "tips": [
+    "Do not oversteam: the fish keeps cooking on the platter.",
+    "Discarding the steaming liquid removes any fishy taste."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E9E2D0",
+     "#5E8C34",
+     "#7A4A1E"
+    ]
+   }
+  },
+  {
+   "id": "white-cut-chicken",
+   "title": "White Cut Chicken with Ginger-Scallion Oil",
+   "country": "CN",
+   "cuisine": "cantonese",
+   "course": "main",
+   "description": "Silky, gently poached chicken served cool with a punchy ginger and spring onion oil.",
+   "story": "Bai qie ji is a pillar of Cantonese cooking, a test of a cook's skill in poaching chicken so the skin is smooth and the meat just set. A whole chicken is a must on the table for Lunar New Year and family celebrations.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "high-protein",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "lunar-new-year",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_whole",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 1.3 kg"
+    },
+    {
+     "id": "ginger",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "ice",
+     "qty": 4,
+     "unit": "cup"
+    },
+    {
+     "id": "ginger",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "very finely minced",
+     "group": "Ginger-scallion oil"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 6,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Ginger-scallion oil"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Ginger-scallion oil"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 5,
+     "unit": "tbsp",
+     "group": "Ginger-scallion oil"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring a large pot of water, enough to cover the chicken, to a boil with the sliced ginger, whole spring onions and salt."
+    },
+    {
+     "text": "Holding the chicken by the wings, dip it in and out of the boiling water three times to let hot water fill and drain the cavity, then submerge it fully."
+    },
+    {
+     "text": "Return to a boil, then immediately lower the heat to the barest simmer, cover and cook."
+    },
+    {
+     "text": "Poach at a bare simmer for 20 minutes, then turn off the heat and leave covered for 20 minutes more.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Check that the juices at the thigh run clear, then plunge the chicken into a large bowl of iced water for 15 minutes to tighten the skin."
+    },
+    {
+     "text": "For the oil, mix the minced ginger, chopped spring onion and salt in a heatproof bowl. Heat the oil until shimmering and pour it over; it should sizzle."
+    },
+    {
+     "text": "Drain the chicken, rub the skin with a little of the oil, chop into pieces through the bone and serve with the ginger-scallion oil."
+    }
+   ],
+   "tips": [
+    "The ice bath gives the classic springy, gelatinous skin.",
+    "Save the poaching stock for congee or rice."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3E6C2",
+     "#4F8A2F",
+     "#D8B26A"
+    ]
+   }
+  },
+  {
+   "id": "sliced-fish-congee",
+   "title": "Sliced Fish Congee",
+   "country": "CN",
+   "cuisine": "cantonese",
+   "course": "breakfast",
+   "description": "Velvety rice porridge cooked until creamy, poured over thin slices of fish with ginger and spring onion.",
+   "story": "Congee (juk) is the Cantonese comfort food, eaten for breakfast, late at night or when unwell. The rice is cooked until the grains break down completely into a smooth, silky porridge.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 90,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "breakfast",
+    "rice",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "jasmine_rice",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 2000,
+     "unit": "ml"
+    },
+    {
+     "id": "ginger",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "cod",
+     "qty": 300,
+     "unit": "g",
+     "note": "white fish fillet, sliced thinly"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "For the fish"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "For the fish"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "For the fish"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "fine shreds",
+     "group": "To finish"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To finish"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the drained rice with the oil and a pinch of salt and leave 20 minutes; this helps the grains break down."
+    },
+    {
+     "text": "Bring the water to a rolling boil, add the rice and sliced ginger, return to a boil and stir well so nothing sticks."
+    },
+    {
+     "text": "Simmer partly covered over low heat for about 1½ hours, stirring every 15 minutes, until the rice dissolves into a thick, creamy porridge.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Meanwhile mix the fish with the soy sauce, white pepper and cornstarch."
+    },
+    {
+     "text": "Season the congee with the remaining salt and remove the ginger slices. Divide the raw fish between bowls."
+    },
+    {
+     "text": "Ladle the boiling congee over the fish; the heat cooks the slices in a minute or two. Top with ginger shreds, spring onion and a few drops of sesame oil."
+    }
+   ],
+   "tips": [
+    "Add more boiling water if the congee becomes too thick; it should flow slowly from the ladle."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F4EEDC",
+     "#5F8E3A",
+     "#E6C9A0"
+    ]
+   }
+  },
+  {
+   "id": "wonton-noodle-soup",
+   "title": "Wonton Noodle Soup",
+   "country": "CN",
+   "cuisine": "cantonese",
+   "course": "main",
+   "description": "Plump shrimp and pork wontons with springy egg noodles in a clear, savoury broth.",
+   "story": "Wonton noodles are a signature of Guangzhou and Hong Kong noodle shops, where thin, springy egg noodles are served al dente beside delicate shrimp-filled wontons.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "noodles",
+    "soup",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "prawns",
+     "qty": 200,
+     "unit": "g",
+     "note": "peeled, deveined, roughly chopped",
+     "group": "Wontons"
+    },
+    {
+     "id": "pork_mince",
+     "qty": 150,
+     "unit": "g",
+     "group": "Wontons"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Wontons"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Wontons"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Wontons"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Wontons"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Wontons"
+    },
+    {
+     "id": "dumpling_wrappers",
+     "qty": 28,
+     "unit": "piece",
+     "note": "thin square wonton wrappers",
+     "group": "Wontons"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 1500,
+     "unit": "ml",
+     "group": "Broth"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Broth"
+    },
+    {
+     "id": "ginger",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Broth"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Broth"
+    },
+    {
+     "id": "salt",
+     "qty": 0,
+     "unit": "to_taste",
+     "group": "Broth"
+    },
+    {
+     "id": "egg_noodles",
+     "qty": 3,
+     "unit": "cup",
+     "note": "thin wonton noodles"
+    },
+    {
+     "id": "gai_lan",
+     "qty": 2,
+     "unit": "cup",
+     "note": "or choy sum"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the stock with the dried shrimp and ginger for 20 minutes, then season with soy sauce and salt. Keep hot."
+    },
+    {
+     "text": "Mix the prawns, pork, soy sauce, sesame oil, pepper, salt and cornstarch and stir hard in one direction until sticky."
+    },
+    {
+     "text": "Put a heaped teaspoon of filling in the centre of each wrapper, gather the edges up around it and pinch at the neck so it looks like a small purse with a frilly top."
+    },
+    {
+     "text": "Bring a large pot of water to a boil. Blanch the greens for 1 minute and lift out."
+    },
+    {
+     "text": "Cook the noodles for about 1 minute until just tender, then rinse briefly under cold water to keep them springy and divide between bowls.",
+     "timerSec": 60
+    },
+    {
+     "text": "Boil the wontons until they float and the filling is pink and firm, about 3 minutes.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add wontons and greens to the bowls, ladle the hot broth over and top with spring onion."
+    }
+   ],
+   "tips": [
+    "Cooking the noodles and wontons in separate water keeps the broth clear."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E7C77C",
+     "#F2E8D6",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "beef-chow-fun",
+   "title": "Beef Chow Fun",
+   "country": "CN",
+   "cuisine": "cantonese",
+   "course": "main",
+   "description": "Wide rice noodles smoky from a blazing wok, tossed with tender beef, bean sprouts and soy.",
+   "story": "Gon chow ngau ho, dry-fried beef with flat rice noodles, is a Cantonese test of wok skill: the noodles must take on 'wok hei', the breath of the wok, without breaking or turning greasy.",
+   "servings": 2,
+   "prepMin": 20,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "noodles",
+    "quick",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_noodles",
+     "qty": 3,
+     "unit": "cup",
+     "note": "fresh wide ho fun, separated"
+    },
+    {
+     "id": "beef_steak",
+     "qty": 200,
+     "unit": "g",
+     "note": "flank, thinly sliced against the grain"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Marinade"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "cut into 5 cm lengths"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "dark_soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the beef with the marinade and 1 teaspoon of oil; leave 15 minutes. Stir the sauce ingredients together."
+    },
+    {
+     "text": "Heat 1 tablespoon of oil in a wok over high heat until smoking. Sear the beef in one layer for 1 minute, flip, cook 30 seconds and remove while still slightly pink."
+    },
+    {
+     "text": "Add another tablespoon of oil, fry the onion for 1 minute, then add the noodles and spread them out. Leave untouched for 30 seconds to char lightly."
+    },
+    {
+     "text": "Pour the sauce over and toss with a lifting motion, rather than stirring, so the noodles stay whole, for 1-2 minutes until evenly brown."
+    },
+    {
+     "text": "Return the beef with the bean sprouts and spring onions and toss for 1 minute until the sprouts are just wilted."
+    },
+    {
+     "text": "Serve immediately while smoky and hot."
+    }
+   ],
+   "tips": [
+    "If using refrigerated noodles, microwave them briefly so they separate without tearing.",
+    "Cook in two batches if your wok or burner is small."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6B3A1E",
+     "#E8D7B0",
+     "#5C8C33"
+    ]
+   }
+  },
+  {
+   "id": "sweet-and-sour-pork-cantonese",
+   "title": "Sweet and Sour Pork",
+   "country": "CN",
+   "cuisine": "cantonese",
+   "course": "main",
+   "description": "Crisp-fried pork, pineapple and peppers tossed in a bright, tangy glaze.",
+   "story": "Goo lou yuk is an old Cantonese dish, and its tangy sauce travelled around the world with Cantonese emigrants to become a Chinese restaurant staple.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "party",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork",
+     "qty": 450,
+     "unit": "g",
+     "note": "shoulder, cut into 2.5 cm cubes"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Marinade"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Marinade"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "for coating"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for deep frying"
+    },
+    {
+     "id": "pineapple",
+     "qty": 1,
+     "unit": "cup",
+     "note": "chunks"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chunks"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chunks"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chunks"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the pork with soy sauce, wine and the egg and marinate 15 minutes."
+    },
+    {
+     "text": "Toss the pork in the cornstarch, pressing so each piece is well coated."
+    },
+    {
+     "text": "Heat the oil to 170 °C and fry the pork in batches for 4-5 minutes until golden and cooked through. Drain.",
+     "timerSec": 270
+    },
+    {
+     "text": "Reheat the oil to 190 °C and fry all the pork again for 1 minute until deeply crisp. Drain on paper."
+    },
+    {
+     "text": "Pour off all but 1 tablespoon of oil. Stir-fry the onion and peppers over high heat for 1 minute, then add the pineapple."
+    },
+    {
+     "text": "Stir the sauce ingredients, pour in and bubble for 30 seconds until thick and glossy."
+    },
+    {
+     "text": "Add the pork, toss quickly to coat and serve at once while still crisp."
+    }
+   ],
+   "tips": [
+    "The second, hotter fry is what keeps the coating crunchy under the sauce."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9542B",
+     "#F2C14E",
+     "#4E8A2F"
+    ]
+   }
+  },
+  {
+   "id": "lo-bak-go",
+   "title": "Turnip Cake (Lo Bak Go)",
+   "country": "CN",
+   "cuisine": "cantonese",
+   "course": "snack",
+   "description": "Savoury steamed radish cake studded with sausage, mushrooms and dried shrimp, pan-fried until golden.",
+   "story": "Lo bak go is a dim sum favourite and a Lunar New Year essential in Cantonese homes; 'go' (cake) sounds like the word for rising, wishing for a better year ahead.",
+   "servings": 10,
+   "prepMin": 30,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "steamed",
+    "festive",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "lunar-new-year",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "radish",
+     "qty": 1,
+     "unit": "piece",
+     "note": "large daikon, about 900 g, peeled and coarsely grated"
+    },
+    {
+     "id": "rice_flour",
+     "qty": 1.5,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "id": "chinese_sausage",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "dried_shiitake",
+     "qty": 4,
+     "unit": "piece",
+     "note": "soaked, diced"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "soaked, chopped"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "oyster_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "optional": true,
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat 1 tablespoon of oil in a wok over medium heat and fry the sausage, mushrooms, dried shrimp and shallot for 3 minutes until fragrant. Set aside."
+    },
+    {
+     "text": "Put the grated radish and its juices in the wok with salt, sugar and pepper and cook over medium heat, stirring, for 8-10 minutes until soft and translucent."
+    },
+    {
+     "text": "Whisk the rice flour with the water until smooth. Turn off the heat and stir the batter into the radish until it becomes a thick paste, then fold in the fried mixture."
+    },
+    {
+     "text": "Scrape into an oiled 20 cm square tin and smooth the top."
+    },
+    {
+     "text": "Steam over high heat for 50-60 minutes, topping up the water, until a chopstick inserted comes out clean.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Cool completely, then chill for at least 4 hours so it sets firmly enough to slice.",
+     "timerSec": 14400
+    },
+    {
+     "text": "Cut into 1.5 cm slices and pan-fry in the remaining oil over medium heat for 3 minutes per side until crisp and golden. Serve with spring onion and oyster sauce."
+    }
+   ],
+   "tips": [
+    "The cake slices far more neatly when cold.",
+    "Steamed cakes keep a week in the fridge; fry slices as needed."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8D3A8",
+     "#B5652F",
+     "#C2362B"
+    ]
+   }
+  },
+  {
+   "id": "hong-kong-egg-tarts",
+   "title": "Hong Kong Egg Tarts",
+   "country": "CN",
+   "cuisine": "cantonese",
+   "course": "dessert",
+   "description": "Buttery short pastry cups filled with a just-set, glossy egg custard.",
+   "story": "Dan tat became a fixture of Hong Kong bakeries and tea restaurants in the mid-twentieth century, drawing on British custard tarts; Cantonese bakers made them their own with a smooth, wobbly filling.",
+   "servings": 12,
+   "prepMin": 40,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Pastry"
+    },
+    {
+     "id": "butter",
+     "qty": 115,
+     "unit": "g",
+     "note": "cold, diced",
+     "group": "Pastry"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Pastry"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten",
+     "group": "Pastry"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Custard"
+    },
+    {
+     "id": "sugar",
+     "qty": 80,
+     "unit": "g",
+     "group": "Custard"
+    },
+    {
+     "id": "water",
+     "qty": 180,
+     "unit": "ml",
+     "note": "hot",
+     "group": "Custard"
+    },
+    {
+     "id": "evaporated_milk",
+     "qty": 90,
+     "unit": "ml",
+     "group": "Custard"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true,
+     "group": "Custard"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the butter into the flour and powdered sugar until it looks like breadcrumbs, then mix in the beaten egg to form a soft dough. Wrap and chill 30 minutes."
+    },
+    {
+     "text": "Dissolve the sugar in the hot water and cool to lukewarm. Whisk in the eggs, evaporated milk and vanilla gently without making bubbles, then strain twice."
+    },
+    {
+     "text": "Heat the oven to 200 °C. Roll the pastry 3 mm thick, cut rounds and press them into a 12-hole tart or muffin tin so the pastry rises slightly above the rim."
+    },
+    {
+     "text": "Fill each case about nine-tenths full with custard."
+    },
+    {
+     "text": "Bake for 10 minutes, then lower to 175 °C.",
+     "timerSec": 600
+    },
+    {
+     "text": "Bake 10-15 minutes more until the custard is just set with a slight wobble in the centre.",
+     "timerSec": 720
+    },
+    {
+     "text": "Cool in the tin for 10 minutes before lifting out. Best eaten warm."
+    }
+   ],
+   "tips": [
+    "Prop the oven door open a crack if the custard starts to puff; puffing makes it crack.",
+    "Straining the custard gives the mirror-smooth surface."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#F2C14E",
+     "#D9A35B",
+     "#F8E7B0"
+    ]
+   }
+  },
+  {
+   "id": "ginger-milk-curd",
+   "title": "Ginger Milk Curd",
+   "country": "CN",
+   "cuisine": "cantonese",
+   "course": "dessert",
+   "description": "Warm milk set into a silky pudding by nothing but fresh ginger juice.",
+   "story": "Geung jap pong naai comes from Shawan in Guangdong's Panyu district. Enzymes in fresh ginger juice set hot sweetened milk at just the right temperature, a bit of kitchen magic.",
+   "servings": 2,
+   "prepMin": 10,
+   "cookMin": 5,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "quick"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "ginger",
+     "qty": 60,
+     "unit": "g",
+     "note": "mature, fibrous root, peeled"
+    },
+    {
+     "id": "milk",
+     "qty": 300,
+     "unit": "ml",
+     "note": "full-fat"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grate the ginger finely and squeeze it through a cloth to get about 2 tablespoons of juice. Divide the juice between two bowls and stir each."
+    },
+    {
+     "text": "Warm the milk and sugar in a pan over medium heat, stirring, until the sugar dissolves and the milk reaches about 70-75 °C: small bubbles at the edge, steaming but not boiling."
+    },
+    {
+     "text": "Pour the milk from a height of about 15 cm, quickly and in one go, into each bowl. Do not stir."
+    },
+    {
+     "text": "Leave undisturbed for 5-10 minutes until set like soft tofu.",
+     "timerSec": 420
+    },
+    {
+     "text": "Serve warm; the curd should hold when a spoon is pressed against it."
+    }
+   ],
+   "tips": [
+    "If it does not set, the milk was too hot or too cool, or the ginger too young; old, fibrous ginger works best.",
+    "Stir the ginger juice just before pouring, as the starch settles."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F7F1E1",
+     "#E8D9A8"
+    ]
+   }
+  },
+  {
+   "id": "nin-gou",
+   "title": "Cantonese New Year Cake (Nin Gou)",
+   "country": "CN",
+   "cuisine": "cantonese",
+   "course": "dessert",
+   "description": "A chewy, brown-sugar glutinous rice cake, steamed and then sliced and pan-fried until crisp outside.",
+   "story": "Nin gou (nian gao) is made for Lunar New Year because its name sounds like 'higher each year'. Cantonese families steam it in advance and fry slices to offer visitors.",
+   "servings": 10,
+   "prepMin": 15,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "steamed",
+    "sweet",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "lunar-new-year"
+   ],
+   "ingredients": [
+    {
+     "id": "brown_sugar",
+     "qty": 200,
+     "unit": "g",
+     "note": "or slab sugar"
+    },
+    {
+     "id": "water",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "id": "glutinous_rice_flour",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten, for frying slices",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dissolve the brown sugar in the water over low heat, then cool until just warm."
+    },
+    {
+     "text": "Pour the syrup gradually into the rice flour, stirring, to make a smooth, thick batter with no lumps. Stir in the oil."
+    },
+    {
+     "text": "Pour into an oiled 15-18 cm round heatproof dish or cake tin lined with oiled baking paper. Sprinkle with sesame seeds."
+    },
+    {
+     "text": "Steam over medium-high heat, covered, for about 1½ hours, topping up the water, until the cake is deep brown and translucent all through.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Cool completely; it firms as it cools and is best sliced the next day."
+    },
+    {
+     "text": "To serve, cut into 1 cm slices, dip in beaten egg if you like, and pan-fry in a little oil over medium heat for 2-3 minutes per side until crisp and soft inside."
+    }
+   ],
+   "tips": [
+    "Oil your knife to slice the sticky cake cleanly."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A4A1F",
+     "#B07636",
+     "#E9D5A6"
+    ]
+   }
+  },
+  {
+   "id": "gai-lan-garlic",
+   "title": "Stir-Fried Gai Lan with Garlic",
+   "country": "CN",
+   "cuisine": "cantonese",
+   "course": "side",
+   "description": "Bright green Chinese broccoli, blanched and tossed with golden garlic.",
+   "story": "Gai lan is one of the most loved greens in Cantonese cooking, prized for its crunchy stems. Simple, clean preparations let the vegetable's slight bitterness shine.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 5,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "healthy",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "gai_lan",
+     "qty": 400,
+     "unit": "g",
+     "note": "trimmed, thick stems halved"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1.5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "mixed with 2 tbsp water"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring a large pot of water to a boil with a pinch of salt and a few drops of oil."
+    },
+    {
+     "text": "Blanch the gai lan for 1-2 minutes until the stems are bright green and just tender, then drain well.",
+     "timerSec": 90
+    },
+    {
+     "text": "Heat the oil in a wok over medium heat and fry the garlic for 30 seconds until pale gold."
+    },
+    {
+     "text": "Turn the heat to high, add the gai lan and the wine and toss for 30 seconds."
+    },
+    {
+     "text": "Add the soy sauce, sugar and cornstarch slurry and toss until lightly glazed. Serve at once."
+    }
+   ],
+   "tips": [
+    "A drop of oil in the blanching water keeps the greens glossy."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#2F7A3A",
+     "#7FB55C",
+     "#E6D19A"
+    ]
+   }
+  }
+ ]
+}

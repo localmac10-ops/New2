@@ -1,0 +1,289 @@
+{"cuisine": "northeast-indian", "recipes": [
+{
+ "id": "masor-tenga", "title": "Masor Tenga", "country": "IN", "cuisine": "northeast-indian", "course": "main",
+ "description": "Assam's light, tangy fish curry soured with tomato and lemon, finished with fresh coriander.",
+ "story": "Masor tenga, 'sour fish', is a summer staple in Assam, where meals often end with a light sour dish thought to refresh the palate. The sourness can come from tomatoes, lemon, or the local outenga (elephant apple).",
+ "servings": 4, "prepMin": 15, "cookMin": 25, "difficulty": 1, "spice": 1,
+ "tags": ["curry", "healthy", "quick"], "seasons": ["summer", "everyday"],
+ "ingredients": [
+  {"id": "rohu", "qty": 6, "unit": "piece", "note": "steaks, about 500 g"},
+  {"id": "turmeric_powder", "qty": 0.75, "unit": "tsp"},
+  {"id": "salt", "qty": 1.25, "unit": "tsp"},
+  {"id": "mustard_oil", "qty": 3, "unit": "tbsp"},
+  {"id": "fenugreek_seeds", "qty": 0.25, "unit": "tsp"},
+  {"id": "green_chili", "qty": 3, "unit": "piece", "note": "slit"},
+  {"id": "tomato", "qty": 4, "unit": "piece", "note": "ripe, chopped"},
+  {"id": "water", "qty": 2, "unit": "cup"},
+  {"id": "lemon_juice", "qty": 1, "unit": "tbsp"},
+  {"id": "coriander_leaves", "qty": 3, "unit": "tbsp", "note": "chopped"}
+ ],
+ "steps": [
+  {"text": "Rub the fish with half the turmeric and 1/2 tsp salt and leave 10 minutes.", "timerSec": 600},
+  {"text": "Heat the mustard oil until it smokes lightly, then fry the fish on medium for 2 minutes per side until lightly golden. Set aside.", "timerSec": 240},
+  {"text": "Add the fenugreek seeds to the same oil and let them turn reddish-brown, about 20 seconds, then add the green chillies."},
+  {"text": "Add the tomatoes, remaining turmeric and salt and cook 6–8 minutes, mashing, until completely soft.", "timerSec": 420},
+  {"text": "Pour in the water and bring to a boil, then add the fish and simmer 6–8 minutes until cooked.", "timerSec": 420},
+  {"text": "Turn off the heat, stir in the lemon juice and coriander and serve with plain rice."}
+ ],
+ "tips": ["Use very ripe tomatoes for a naturally thick, bright broth.", "Don't brown the fenugreek too far or it turns bitter."],
+ "art": {"vessel": "bowl", "colors": ["#D9482B", "#F2A65A", "#3E7B27"]}
+},
+{
+ "id": "aloo-pitika", "title": "Aloo Pitika", "country": "IN", "cuisine": "northeast-indian", "course": "side",
+ "description": "Assamese mashed potatoes with raw mustard oil, onion, green chilli and coriander.",
+ "story": "Pitika means mashed, and Assamese meals often begin with one or two pitikas of potato, aubergine or roasted fish. Aloo pitika, sharp with raw mustard oil, is the simplest and most loved, eaten with rice and dal.",
+ "servings": 4, "prepMin": 10, "cookMin": 20, "difficulty": 1, "spice": 1,
+ "tags": ["quick", "budget", "comfort"], "seasons": ["everyday"],
+ "ingredients": [
+  {"id": "potato", "qty": 3, "unit": "piece"},
+  {"id": "mustard_oil", "qty": 1.5, "unit": "tbsp", "note": "raw"},
+  {"id": "onion", "qty": 1, "unit": "piece", "note": "small, finely chopped"},
+  {"id": "green_chili", "qty": 2, "unit": "piece", "note": "finely chopped"},
+  {"id": "coriander_leaves", "qty": 2, "unit": "tbsp"},
+  {"id": "salt", "qty": 0.75, "unit": "tsp"}
+ ],
+ "steps": [
+  {"text": "Boil the potatoes in salted water for 15–20 minutes until a knife slides in easily.", "timerSec": 1080},
+  {"text": "Drain, peel while warm and mash roughly with your hands or a fork."},
+  {"text": "Add the onion, chillies, coriander, salt and raw mustard oil."},
+  {"text": "Mix and squeeze with your fingers until well combined, and serve at room temperature with rice and dal."}
+ ],
+ "tips": ["A boiled egg mashed in, or a roasted dried red chilli crushed over the top, are both common Assamese variations."],
+ "art": {"vessel": "bowl", "colors": ["#EAD69A", "#3E7B27", "#B88A4A"]}
+},
+{
+ "id": "omita-khar", "title": "Omita Khar", "country": "IN", "cuisine": "northeast-indian", "course": "main",
+ "description": "Assamese raw papaya cooked with a little alkaline 'khar', garlic and mustard oil: mild, soft and earthy.",
+ "story": "Khar is a distinctive Assamese preparation made with an alkaline liquid traditionally filtered through the ash of dried banana peels. A khar dish, here with raw papaya, is customarily eaten at the start of an Assamese meal.",
+ "servings": 4, "prepMin": 15, "cookMin": 20, "difficulty": 1, "spice": 1,
+ "tags": ["healthy", "budget", "comfort"], "seasons": ["everyday"],
+ "ingredients": [
+  {"id": "raw_papaya", "qty": 3, "unit": "cup", "note": "peeled, 1 cm cubes"},
+  {"id": "moong_dal", "qty": 2, "unit": "tbsp", "note": "soaked 30 minutes", "optional": true},
+  {"id": "mustard_oil", "qty": 1.5, "unit": "tbsp"},
+  {"id": "panch_phoron", "qty": 0.5, "unit": "tsp"},
+  {"id": "garlic", "qty": 4, "unit": "piece", "note": "crushed"},
+  {"id": "green_chili", "qty": 2, "unit": "piece", "note": "slit"},
+  {"id": "baking_soda", "qty": 0.25, "unit": "tsp", "note": "or 2 tbsp traditional khar liquid"},
+  {"id": "salt", "qty": 0.75, "unit": "tsp"},
+  {"id": "water", "qty": 1, "unit": "cup"}
+ ],
+ "steps": [
+  {"text": "Heat the mustard oil in a pot until it smokes lightly, then lower the heat and add the panch phoron and garlic; fry until the garlic is golden."},
+  {"text": "Add the papaya, dal and green chillies and stir for 2 minutes.", "timerSec": 120},
+  {"text": "Add the water, salt and baking soda (or khar), cover and cook on medium-low for 12–15 minutes until the papaya is soft enough to mash.", "timerSec": 840},
+  {"text": "Mash about half the papaya with the back of the spoon and simmer uncovered 2 minutes until thick and porridge-like.", "timerSec": 120},
+  {"text": "Serve warm in small portions as the first course of the meal, with rice."}
+ ],
+ "tips": ["Use the baking soda sparingly: too much makes the dish taste soapy.", "Pumpkin or raw banana are also cooked as khar."],
+ "art": {"vessel": "bowl", "colors": ["#C9D79A", "#EFE6C8", "#4C7A2A"]}
+},
+{
+ "id": "til-pitha", "title": "Til Pitha", "country": "IN", "cuisine": "northeast-indian", "course": "dessert",
+ "description": "Thin Assamese sticky-rice crêpes rolled around black sesame and jaggery, made for Bihu.",
+ "story": "Til pitha is the signature sweet of Magh Bihu, the Assamese harvest festival in January, when families gather to make pithas in the days before. The rice flour is ground fresh from soaked bora (sticky) rice and stays slightly damp.",
+ "servings": 6, "prepMin": 20, "cookMin": 30, "difficulty": 3, "spice": 0,
+ "tags": ["sweet", "festive"], "seasons": ["winter"],
+ "ingredients": [
+  {"id": "glutinous_rice_flour", "qty": 2, "unit": "cup", "note": "ideally freshly ground from soaked bora rice"},
+  {"id": "salt", "qty": 1, "unit": "pinch"},
+  {"id": "water", "qty": 3, "unit": "tbsp", "note": "only to dampen the flour"},
+  {"id": "black_sesame_seeds", "qty": 0.5, "unit": "cup", "note": "dry-roasted and coarsely ground", "group": "Filling"},
+  {"id": "jaggery", "qty": 0.5, "unit": "cup", "note": "grated", "group": "Filling"},
+  {"id": "cardamom_powder", "qty": 0.25, "unit": "tsp", "optional": true, "group": "Filling"}
+ ],
+ "steps": [
+  {"text": "Sprinkle the water and salt over the rice flour and rub it in until the flour feels like damp sand and holds when pressed. Sieve to remove lumps."},
+  {"text": "Mix the ground sesame with the jaggery (and cardamom)."},
+  {"text": "Heat a flat pan over low-medium heat (no oil). Spread 2 tbsp of flour in a thin 12 cm round with a spoon."},
+  {"text": "As soon as the flour sets into a sheet, about 30 seconds, put a line of filling across the centre."},
+  {"text": "Roll the sheet over the filling with a spatula into a cigar, cook 20 seconds more and lift off. The jaggery will melt inside.", "timerSec": 20},
+  {"text": "Repeat with the rest, wiping the pan between pithas. Cool before storing; they keep for several days."}
+ ],
+ "tips": ["If the flour does not stick together into a sheet it is too dry; sprinkle a few more drops of water.", "Vegan and Jain-friendly."],
+ "art": {"vessel": "plate", "colors": ["#F6F1E4", "#2A2A2A", "#9A6A2E"]}
+},
+{
+ "id": "naga-pork-bamboo-shoot", "title": "Naga Pork with Bamboo Shoot", "country": "IN", "cuisine": "northeast-indian", "course": "main",
+ "description": "Fatty pork slow-cooked with fermented bamboo shoot, ginger and fiery king chillies, Nagaland style.",
+ "story": "Pork is central to Naga feasting, and fermented bamboo shoot gives many Naga dishes their sour, funky depth. Naga cooking uses little oil or spice beyond ginger, garlic and the infamous king chilli, letting the pork and bamboo speak.",
+ "servings": 4, "prepMin": 15, "cookMin": 60, "difficulty": 2, "spice": 3,
+ "tags": ["one-pot", "high-protein", "comfort"], "seasons": ["winter", "everyday"],
+ "ingredients": [
+  {"id": "pork_belly", "qty": 800, "unit": "g", "note": "with skin and fat, 3 cm pieces"},
+  {"id": "bamboo_shoot", "qty": 1, "unit": "cup", "note": "fermented, shredded"},
+  {"id": "ginger", "qty": 2, "unit": "piece", "note": "crushed"},
+  {"id": "garlic", "qty": 8, "unit": "piece", "note": "crushed"},
+  {"id": "king_chili", "qty": 1, "unit": "piece", "note": "or 4 dried red chillies; adjust to taste"},
+  {"id": "tomato", "qty": 1, "unit": "piece", "note": "chopped", "optional": true},
+  {"id": "salt", "qty": 1.5, "unit": "tsp"},
+  {"id": "water", "qty": 1.5, "unit": "cup"}
+ ],
+ "steps": [
+  {"text": "Put the pork in a heavy pot with the salt and half the ginger and garlic, cover and cook on medium for 10 minutes until it releases fat and juices.", "timerSec": 600},
+  {"text": "Uncover and cook 5 more minutes, stirring, until the pieces start to brown in their own fat.", "timerSec": 300},
+  {"text": "Crush the king chilli with the remaining ginger and garlic (wear gloves) and add to the pot with the bamboo shoot and tomato."},
+  {"text": "Add the water, cover and simmer on low for 35–40 minutes until the pork is tender and the bamboo shoot has softened.", "timerSec": 2280},
+  {"text": "Uncover and cook until the liquid has reduced to a thick, glossy gravy. Serve with plain rice."}
+ ],
+ "tips": ["King chilli is one of the hottest chillies in the world: start with a small piece.", "Rinse fermented bamboo shoot if it is very pungent."],
+ "art": {"vessel": "pot", "colors": ["#8A4A22", "#E3C98A", "#B71C1C"]}
+},
+{
+ "id": "jadoh", "title": "Jadoh", "country": "IN", "cuisine": "northeast-indian", "course": "main",
+ "description": "Meghalaya's Khasi rice cooked with pork, turmeric, ginger and black pepper into a savoury, golden one-pot meal.",
+ "story": "Jadoh is the signature dish of the Khasi people of Meghalaya, sold in small eateries around Shillong, often at breakfast. The rice is cooked in pork fat and broth and coloured with turmeric.",
+ "servings": 4, "prepMin": 15, "cookMin": 45, "difficulty": 2, "spice": 1,
+ "tags": ["one-pot", "rice", "comfort"], "seasons": ["everyday", "winter"],
+ "ingredients": [
+  {"id": "red_rice", "qty": 1.5, "unit": "cup", "note": "or short-grain rice, soaked 20 minutes"},
+  {"id": "pork", "qty": 500, "unit": "g", "note": "with some fat, small pieces"},
+  {"id": "vegetable_oil", "qty": 1, "unit": "tbsp"},
+  {"id": "onion", "qty": 2, "unit": "piece", "note": "chopped"},
+  {"id": "ginger", "qty": 1, "unit": "tbsp", "note": "paste"},
+  {"id": "garlic", "qty": 5, "unit": "piece", "note": "paste"},
+  {"id": "turmeric_powder", "qty": 1, "unit": "tsp"},
+  {"id": "black_pepper", "qty": 1, "unit": "tsp"},
+  {"id": "bay_leaf", "qty": 2, "unit": "piece"},
+  {"id": "salt", "qty": 1.5, "unit": "tsp"},
+  {"id": "water", "qty": 3.5, "unit": "cup", "note": "hot"}
+ ],
+ "steps": [
+  {"text": "Heat the oil in a heavy pot and add the pork. Cook on medium for 10–12 minutes, stirring, until the fat renders and the meat browns.", "timerSec": 660},
+  {"text": "Add the onion and bay leaves and fry 5 minutes until soft.", "timerSec": 300},
+  {"text": "Stir in the ginger, garlic, turmeric and pepper and cook 2 minutes.", "timerSec": 120},
+  {"text": "Add 1 cup hot water and the salt, cover and simmer 15 minutes until the pork is nearly tender.", "timerSec": 900},
+  {"text": "Add the drained rice and remaining water, bring to a boil, cover tightly and cook on the lowest heat for 15–20 minutes until the rice is soft and the water absorbed.", "timerSec": 1080},
+  {"text": "Rest covered for 5 minutes and serve with chutney and a fresh salad.", "timerSec": 300}
+ ],
+ "tips": ["Red rice may need an extra half cup of water and 5–10 more minutes."],
+ "art": {"vessel": "pot", "colors": ["#D9A12A", "#8A4A22", "#F2E0B0"]}
+},
+{
+ "id": "chak-hao-kheer", "title": "Chak-hao Kheer", "country": "IN", "cuisine": "northeast-indian", "course": "dessert",
+ "description": "Manipuri black rice pudding: purple, nutty and creamy, scented with cardamom.",
+ "story": "Chak-hao, Manipur's aromatic black rice, turns a deep purple when cooked and is made into a kheer called chak-hao amubi for feasts and ceremonies. The rice has a Geographical Indication tag as Manipur Black Rice.",
+ "servings": 6, "prepMin": 10, "cookMin": 60, "difficulty": 1, "spice": 0,
+ "tags": ["sweet", "festive", "comfort"], "seasons": ["everyday", "winter"],
+ "ingredients": [
+  {"id": "black_rice", "qty": 0.5, "unit": "cup", "note": "soaked 4 hours or overnight"},
+  {"id": "water", "qty": 1.5, "unit": "cup"},
+  {"id": "milk", "qty": 1000, "unit": "ml", "note": "full-fat"},
+  {"id": "sugar", "qty": 0.5, "unit": "cup"},
+  {"id": "bay_leaf", "qty": 1, "unit": "piece"},
+  {"id": "green_cardamom", "qty": 3, "unit": "piece", "note": "crushed"},
+  {"id": "cashews", "qty": 2, "unit": "tbsp"},
+  {"id": "raisins", "qty": 1, "unit": "tbsp"}
+ ],
+ "steps": [
+  {"text": "Drain the soaked rice and simmer with the water in a heavy pot for 20 minutes until the grains begin to split and the water is mostly absorbed.", "timerSec": 1200},
+  {"text": "Add the milk, bay leaf and cardamom and bring to a boil."},
+  {"text": "Simmer on low for 30–35 minutes, stirring often and scraping the bottom, until the rice is soft and the pudding is thick and deep purple.", "timerSec": 1980},
+  {"text": "Stir in the sugar, cashews and raisins and cook 5 minutes more.", "timerSec": 300},
+  {"text": "Serve warm or chilled; it thickens as it cools."}
+ ],
+ "tips": ["Black rice stays slightly chewy even when fully cooked; that texture is part of its charm."],
+ "art": {"vessel": "bowl", "colors": ["#4A1F3D", "#8E5A7A", "#F2E6D8"]}
+},
+{
+ "id": "singju", "title": "Singju", "country": "IN", "cuisine": "northeast-indian", "course": "salad",
+ "description": "A crunchy Manipuri salad of shredded cabbage and lotus stem tossed with roasted chilli, toasted gram flour and herbs.",
+ "story": "Singju is Manipur's favourite salad and evening snack, sold by women vendors at Imphal's markets. Its crunch comes from raw vegetables such as cabbage, lotus stem and banana flower, bound with roasted pea or gram flour, and it is often seasoned with ngari, fermented fish.",
+ "servings": 4, "prepMin": 20, "cookMin": 5, "difficulty": 1, "spice": 2,
+ "tags": ["salad", "no-cook", "healthy", "quick"], "seasons": ["everyday", "summer"],
+ "ingredients": [
+  {"id": "cabbage", "qty": 3, "unit": "cup", "note": "very finely shredded"},
+  {"id": "lotus_stem", "qty": 0.5, "unit": "piece", "note": "thinly sliced, soaked in water"},
+  {"id": "red_onion", "qty": 0.5, "unit": "piece", "note": "thinly sliced"},
+  {"id": "coriander_leaves", "qty": 0.5, "unit": "cup", "note": "with stems"},
+  {"id": "mint_leaves", "qty": 2, "unit": "tbsp", "optional": true},
+  {"id": "besan", "qty": 3, "unit": "tbsp", "note": "dry-roasted until nutty"},
+  {"id": "dried_red_chili", "qty": 4, "unit": "piece", "note": "roasted and crushed"},
+  {"id": "sesame_seeds", "qty": 1, "unit": "tbsp", "note": "toasted, in place of perilla seeds"},
+  {"id": "dried_fish", "qty": 1, "unit": "piece", "note": "roasted and crumbled, in place of ngari", "optional": true},
+  {"id": "salt", "qty": 0.75, "unit": "tsp"},
+  {"id": "lemon_juice", "qty": 1, "unit": "tbsp", "optional": true}
+ ],
+ "steps": [
+  {"text": "Dry-roast the besan in a pan over low heat for 4–5 minutes, stirring, until light brown and fragrant. Cool.", "timerSec": 270},
+  {"text": "Roast the dried chillies (and dried fish, if using) for 1 minute and crush them with the salt.", "timerSec": 60},
+  {"text": "Drain the lotus stem slices and combine with the cabbage, onion, coriander and mint in a large bowl."},
+  {"text": "Add the roasted besan, chilli mixture, sesame and lemon juice, and toss with your hands, squeezing lightly so the flour coats everything. Serve immediately."}
+ ],
+ "tips": ["Shred the cabbage as thin as possible; that is the secret of a good singju."],
+ "art": {"vessel": "bowl", "colors": ["#C9DDA0", "#3E7B27", "#C0392B"]}
+},
+{
+ "id": "sikkimese-veg-momo", "title": "Sikkimese Veg Momos with Tomato Achar", "country": "IN", "cuisine": "northeast-indian", "course": "snack",
+ "description": "Pleated steamed dumplings filled with cabbage, carrot and onion, served with a fiery roasted tomato and timur chutney.",
+ "story": "Momos came to Sikkim with Tibetan settlers and are now the everyday snack of Sikkim and Darjeeling, sold in every market. They are always served with a hot tomato achar, often sharpened with timur, the local Sichuan pepper.",
+ "servings": 4, "prepMin": 50, "cookMin": 25, "difficulty": 3, "spice": 2,
+ "tags": ["steamed", "street-food", "party"], "seasons": ["everyday", "winter", "monsoon"],
+ "ingredients": [
+  {"id": "maida", "qty": 2, "unit": "cup", "group": "Dough"},
+  {"id": "salt", "qty": 0.5, "unit": "tsp", "group": "Dough"},
+  {"id": "water", "qty": 0.67, "unit": "cup", "group": "Dough"},
+  {"id": "cabbage", "qty": 2.5, "unit": "cup", "note": "finely chopped", "group": "Filling"},
+  {"id": "carrot", "qty": 1, "unit": "piece", "note": "grated", "group": "Filling"},
+  {"id": "onion", "qty": 1, "unit": "piece", "note": "finely chopped", "group": "Filling"},
+  {"id": "spring_onion", "qty": 3, "unit": "piece", "note": "chopped", "group": "Filling"},
+  {"id": "garlic", "qty": 4, "unit": "piece", "note": "minced", "group": "Filling"},
+  {"id": "ginger", "qty": 1, "unit": "tsp", "note": "grated", "group": "Filling"},
+  {"id": "vegetable_oil", "qty": 2, "unit": "tbsp", "group": "Filling"},
+  {"id": "salt", "qty": 0.75, "unit": "tsp", "group": "Filling"},
+  {"id": "black_pepper", "qty": 0.5, "unit": "tsp", "group": "Filling"},
+  {"id": "tomato", "qty": 3, "unit": "piece", "group": "Tomato achar"},
+  {"id": "dried_red_chili", "qty": 6, "unit": "piece", "note": "soaked", "group": "Tomato achar"},
+  {"id": "garlic", "qty": 3, "unit": "piece", "group": "Tomato achar"},
+  {"id": "sichuan_peppercorns", "qty": 0.5, "unit": "tsp", "note": "timur, toasted", "group": "Tomato achar"},
+  {"id": "coriander_leaves", "qty": 2, "unit": "tbsp", "group": "Tomato achar"},
+  {"id": "salt", "qty": 0.5, "unit": "tsp", "group": "Tomato achar"}
+ ],
+ "steps": [
+  {"text": "Knead the maida, salt and water into a smooth, firm dough. Cover and rest 30 minutes.", "timerSec": 1800},
+  {"text": "Mix all the filling ingredients raw; the oil keeps the filling juicy. Add the salt just before filling so the cabbage doesn't weep."},
+  {"text": "For the achar, char the tomatoes over a flame or in a dry pan until blistered, about 8 minutes. Blend with the chillies, garlic, timur, coriander and salt to a coarse sauce.", "timerSec": 480},
+  {"text": "Roll the dough thin and cut 8 cm circles, or roll small balls into thin rounds with thicker centres."},
+  {"text": "Place a spoon of filling in each, then pleat the edge all the way round and twist shut at the top, or fold into half-moons."},
+  {"text": "Arrange on an oiled steamer tray with space between and steam over rapidly boiling water for 10–12 minutes until the wrappers look translucent.", "timerSec": 660},
+  {"text": "Serve hot with the tomato achar."}
+ ],
+ "tips": ["Keep the wrappers covered as you work so the edges stay soft enough to pleat.", "Add crumbled paneer to the filling for a richer version."],
+ "art": {"vessel": "basket", "colors": ["#F4EFE2", "#C0392B", "#6E9E3F"]}
+},
+{
+ "id": "sikkimese-thukpa", "title": "Sikkimese Thukpa", "country": "IN", "cuisine": "northeast-indian", "course": "soup",
+ "description": "A warming noodle soup with vegetables in a ginger-garlic broth, as served in Sikkim's hill towns.",
+ "story": "Thukpa is a Tibetan noodle soup that has become a staple of Sikkim, Darjeeling and Arunachal Pradesh, especially on cold evenings. Each cook adds local touches such as tomatoes, chilli and fresh greens.",
+ "servings": 4, "prepMin": 15, "cookMin": 25, "difficulty": 1, "spice": 1,
+ "tags": ["soup", "noodles", "one-pot", "comfort"], "seasons": ["winter", "monsoon"],
+ "ingredients": [
+  {"id": "hakka_noodles", "qty": 2, "unit": "cup", "note": "or fresh wheat noodles"},
+  {"id": "vegetable_oil", "qty": 2, "unit": "tbsp"},
+  {"id": "onion", "qty": 1, "unit": "piece", "note": "sliced"},
+  {"id": "garlic", "qty": 5, "unit": "piece", "note": "minced"},
+  {"id": "ginger", "qty": 1, "unit": "tbsp", "note": "grated"},
+  {"id": "tomato", "qty": 2, "unit": "piece", "note": "chopped"},
+  {"id": "carrot", "qty": 1, "unit": "piece", "note": "julienned"},
+  {"id": "cabbage", "qty": 1, "unit": "cup", "note": "shredded"},
+  {"id": "spinach", "qty": 1, "unit": "cup", "note": "or mustard greens"},
+  {"id": "vegetable_stock", "qty": 1500, "unit": "ml"},
+  {"id": "soy_sauce", "qty": 1, "unit": "tbsp"},
+  {"id": "red_chili_powder", "qty": 0.5, "unit": "tsp"},
+  {"id": "turmeric_powder", "qty": 1, "unit": "pinch"},
+  {"id": "salt", "qty": 1, "unit": "tsp"},
+  {"id": "spring_onion", "qty": 2, "unit": "piece", "note": "sliced"},
+  {"id": "coriander_leaves", "qty": 2, "unit": "tbsp"}
+ ],
+ "steps": [
+  {"text": "Cook the noodles in boiling water until just tender, drain and rinse under cold water.", "timerSec": 240},
+  {"text": "Heat the oil in a large pot on medium and fry the onion 3 minutes until soft, then add garlic and ginger for 1 minute.", "timerSec": 240},
+  {"text": "Add the tomatoes, chilli powder and turmeric and cook 4 minutes until pulpy.", "timerSec": 240},
+  {"text": "Add the carrot and cabbage, stir, then pour in the stock with the soy sauce and salt. Simmer 8 minutes.", "timerSec": 480},
+  {"text": "Add the spinach and simmer 2 minutes until wilted.", "timerSec": 120},
+  {"text": "Divide the noodles between bowls, ladle the hot soup over and top with spring onion and coriander."}
+ ],
+ "tips": ["Add shredded cooked chicken or a boiled egg for a heartier bowl."],
+ "art": {"vessel": "bowl", "colors": ["#E8A04A", "#4C7A2A", "#F3E6C4"]}
+}
+]}

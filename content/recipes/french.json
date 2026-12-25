@@ -1,0 +1,2867 @@
+{
+ "cuisine": "french",
+ "recipes": [
+  {
+   "id": "boeuf-bourguignon",
+   "title": "Boeuf Bourguignon",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "main",
+   "description": "Burgundy's slow-braised beef in red wine with bacon, mushrooms and little onions.",
+   "story": "A farmhouse dish from Burgundy, where tough cuts of beef were simmered for hours in the region's red wine. It became one of the emblems of French home cooking and is traditionally made a day ahead.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 210,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "make-ahead",
+    "one-pot",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 1200,
+     "unit": "g",
+     "note": "chuck, cut into 5 cm chunks"
+    },
+    {
+     "id": "red_wine",
+     "qty": 750,
+     "unit": "ml",
+     "note": "dry, such as Pinot Noir"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "bacon",
+     "qty": 150,
+     "unit": "g",
+     "note": "thick lardons"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "thickly sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "id": "thyme",
+     "qty": 4,
+     "unit": "sprig"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g",
+     "group": "Garnish"
+    },
+    {
+     "id": "shallot",
+     "qty": 12,
+     "unit": "piece",
+     "note": "small whole, peeled",
+     "group": "Garnish"
+    },
+    {
+     "id": "mushroom",
+     "qty": 250,
+     "unit": "g",
+     "note": "button, halved",
+     "group": "Garnish"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Garnish"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the beef very dry and season with salt and pepper. Heat the oven to 160 C."
+    },
+    {
+     "text": "In a heavy casserole cook the lardons in the oil over medium heat until golden; lift out and keep."
+    },
+    {
+     "text": "Raise the heat and brown the beef in batches in the fat, not crowding the pot, until well coloured on all sides.",
+     "timerSec": 900
+    },
+    {
+     "text": "Lower the heat, add the onion and carrot and cook 5 minutes; stir in the garlic, tomato paste and flour for 1 minute."
+    },
+    {
+     "text": "Pour in the wine, scraping up the browned bits, then add the stock, herbs, beef and bacon. Bring to a simmer."
+    },
+    {
+     "text": "Cover and braise in the oven until the beef is tender enough to cut with a spoon.",
+     "timerSec": 10800
+    },
+    {
+     "text": "Meanwhile brown the small onions in the butter over medium heat, add a splash of water, cover and cook until tender; add the mushrooms and saute until golden.",
+     "timerSec": 900
+    },
+    {
+     "text": "Stir the onions and mushrooms into the stew. If the sauce is thin, simmer uncovered on the hob until it coats a spoon."
+    },
+    {
+     "text": "Season, scatter with parsley and serve with boiled potatoes or crusty bread."
+    }
+   ],
+   "tips": [
+    "Even better the next day: cool, refrigerate and reheat gently.",
+    "Use a wine you would happily drink."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#5A1E1A",
+     "#8C4A2F",
+     "#C9A66B"
+    ]
+   }
+  },
+  {
+   "id": "coq-au-vin",
+   "title": "Coq au Vin",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "main",
+   "description": "Chicken braised in red wine with lardons, mushrooms and shallots until rich and glossy.",
+   "story": "Originally a rustic way to tenderise an old rooster by long cooking in wine, coq au vin is associated above all with Burgundy, though many French regions make their own version with local wine.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1500,
+     "unit": "g",
+     "note": "bone-in thighs and drumsticks"
+    },
+    {
+     "id": "red_wine",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "bacon",
+     "qty": 120,
+     "unit": "g",
+     "note": "lardons"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "id": "shallot",
+     "qty": 10,
+     "unit": "piece",
+     "note": "peeled whole"
+    },
+    {
+     "id": "mushroom",
+     "qty": 200,
+     "unit": "g",
+     "note": "quartered"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "id": "thyme",
+     "qty": 3,
+     "unit": "sprig"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Season the chicken. In a casserole cook the lardons in the oil over medium heat until golden; remove."
+    },
+    {
+     "text": "Brown the chicken skin side down in the fat over medium-high heat until deeply golden, then turn and brown briefly. Remove.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the butter, shallots and mushrooms and cook until lightly browned, about 6 minutes; remove and set aside with the bacon."
+    },
+    {
+     "text": "Stir the garlic, tomato paste and flour into the fat for 1 minute, then whisk in the wine and stock."
+    },
+    {
+     "text": "Return the chicken with the thyme and bay, cover and simmer gently over low heat.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Add the bacon, shallots and mushrooms and simmer uncovered until the chicken is very tender and the sauce coats a spoon.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Season, scatter with parsley and serve with buttery mashed potatoes or bread."
+    }
+   ],
+   "tips": [
+    "Marinating the chicken in the wine overnight deepens the flavour and colour."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#5B1F2B",
+     "#A0522D",
+     "#D9B98A"
+    ]
+   }
+  },
+  {
+   "id": "ratatouille",
+   "title": "Ratatouille",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "main",
+   "description": "Provençal summer vegetable stew of aubergine, courgette, peppers and tomato slowly melded in olive oil.",
+   "story": "A peasant dish from Nice and Provence made when summer gardens overflow. Careful cooks fry each vegetable separately before combining them, so each keeps its own taste.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "make-ahead",
+    "one-pot"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut into 2 cm cubes"
+    },
+    {
+     "id": "zucchini",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cut into 2 cm cubes"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut into squares"
+    },
+    {
+     "id": "yellow_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut into squares"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 5,
+     "unit": "piece",
+     "note": "ripe, peeled and chopped"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 6,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "thyme",
+     "qty": 3,
+     "unit": "sprig"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "basil",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat 2 tbsp oil in a large frying pan over medium-high heat and fry the aubergine with a pinch of salt until golden and soft. Remove.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add 1 tbsp oil and fry the courgette until lightly golden; remove.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add 1 tbsp oil and cook the peppers until soft and slightly charred; remove.",
+     "timerSec": 420
+    },
+    {
+     "text": "In a heavy pot heat the remaining oil and cook the onion over medium heat until soft, then add the garlic for 1 minute.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the tomatoes, thyme and bay and simmer until thick and jammy.",
+     "timerSec": 600
+    },
+    {
+     "text": "Fold in all the vegetables, cover and cook very gently, stirring carefully now and then.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Season, remove the herb stems, tear in the basil and serve warm or at room temperature."
+    }
+   ],
+   "tips": [
+    "Ratatouille is even better the next day, and is excellent cold with a fried egg."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#B83A26",
+     "#E3A72F",
+     "#4E6B2C"
+    ]
+   }
+  },
+  {
+   "id": "soupe-a-l-oignon",
+   "title": "Soupe à l'Oignon Gratinée",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "soup",
+   "description": "Deeply caramelised onion soup under a lid of toasted bread and bubbling melted cheese.",
+   "story": "Onion soup was famously the late-night restorative of the old Les Halles market in Paris, served to market porters and night owls alike. The trick is patience: the onions need nearly an hour to turn deep brown.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "baked"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "onion",
+     "qty": 1000,
+     "unit": "g",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "white_wine",
+     "qty": 150,
+     "unit": "ml",
+     "note": "dry"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "thyme",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "baguette",
+     "qty": 8,
+     "unit": "slice"
+    },
+    {
+     "id": "gruyere",
+     "qty": 150,
+     "unit": "g",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter with the oil in a heavy pot over medium heat, add the onions and a pinch of salt and cook, covered, until soft and collapsed.",
+     "timerSec": 900
+    },
+    {
+     "text": "Uncover and cook over medium-low heat, stirring every few minutes and scraping the bottom, until the onions are a deep mahogany brown.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Sprinkle in the flour and stir for 1 minute, then pour in the wine and scrape up the sticky base."
+    },
+    {
+     "text": "Add the stock, thyme and bay, bring to a simmer and cook gently; season.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Meanwhile toast the baguette slices in the oven until dry and crisp.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the grill. Ladle the soup into ovenproof bowls, float 2 toasts on each and cover thickly with cheese."
+    },
+    {
+     "text": "Grill until the cheese is bubbling and browned in spots.",
+     "timerSec": 240
+    }
+   ],
+   "tips": [
+    "If the onions start to catch, add a splash of water and scrape - that brown crust is pure flavour."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#7A4A21",
+     "#E2B65C",
+     "#3E2614"
+    ]
+   }
+  },
+  {
+   "id": "quiche-lorraine",
+   "title": "Quiche Lorraine",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "main",
+   "description": "Crisp butter pastry filled with smoky bacon and a just-set savoury custard.",
+   "story": "Quiche comes from Lorraine in north-eastern France. The original was a simple custard of eggs and cream with smoked bacon; cheese is a later and, for purists, unwelcome addition.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 55,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "lunchbox",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 200,
+     "unit": "g",
+     "group": "Pastry"
+    },
+    {
+     "id": "butter",
+     "qty": 100,
+     "unit": "g",
+     "note": "cold, diced",
+     "group": "Pastry"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Pastry"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "ice cold",
+     "group": "Pastry"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Pastry"
+    },
+    {
+     "id": "bacon",
+     "qty": 200,
+     "unit": "g",
+     "note": "smoked lardons",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Filling"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Filling"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 300,
+     "unit": "ml",
+     "note": "or crème fraîche",
+     "group": "Filling"
+    },
+    {
+     "id": "milk",
+     "qty": 100,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Filling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the butter into the flour and salt until it looks like breadcrumbs, then mix in the yolk and water and press into a dough. Do not knead."
+    },
+    {
+     "text": "Wrap and chill.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the oven to 190 C. Roll out the pastry and line a 23 cm tart tin; prick the base and chill again.",
+     "timerSec": 900
+    },
+    {
+     "text": "Line with paper and baking beans and bake blind for 15 minutes, then remove the beans and bake until the base looks dry.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Meanwhile fry the lardons in a dry pan over medium heat until lightly golden; drain on paper."
+    },
+    {
+     "text": "Whisk the eggs, extra yolk, cream, milk, nutmeg and pepper. Salt lightly - the bacon is salty."
+    },
+    {
+     "text": "Scatter the bacon over the pastry and pour in the custard. Lower the oven to 180 C."
+    },
+    {
+     "text": "Bake until puffed, golden and just set with a slight wobble in the centre.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Rest before slicing; serve warm or at room temperature with a green salad.",
+     "timerSec": 900
+    }
+   ],
+   "tips": [
+    "Pull the quiche out while the centre still wobbles - it finishes setting as it cools."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E8C46A",
+     "#B9783F",
+     "#F4E2B0"
+    ]
+   }
+  },
+  {
+   "id": "croque-monsieur",
+   "title": "Croque-Monsieur",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "snack",
+   "description": "The Parisian café toastie: ham and Gruyère sandwich topped with béchamel and grilled until bubbling.",
+   "story": "The croque-monsieur appeared on Paris café menus in the early twentieth century. Topped with a fried egg it becomes a croque-madame.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "comfort",
+    "kid-friendly",
+    "baked"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "butter",
+     "qty": 20,
+     "unit": "g",
+     "group": "Béchamel"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Béchamel"
+    },
+    {
+     "id": "milk",
+     "qty": 250,
+     "unit": "ml",
+     "group": "Béchamel"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Béchamel"
+    },
+    {
+     "id": "white_bread",
+     "qty": 8,
+     "unit": "slice",
+     "note": "good sandwich bread"
+    },
+    {
+     "id": "butter",
+     "qty": 20,
+     "unit": "g",
+     "note": "soft, for the bread"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "Dijon"
+    },
+    {
+     "id": "ham",
+     "qty": 4,
+     "unit": "slice",
+     "note": "cooked ham"
+    },
+    {
+     "id": "gruyere",
+     "qty": 150,
+     "unit": "g",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter in a small pan over medium heat, stir in the flour for 1 minute, then whisk in the milk gradually."
+    },
+    {
+     "text": "Simmer, whisking, until thick and smooth; season with nutmeg, salt and pepper.",
+     "timerSec": 240
+    },
+    {
+     "text": "Heat the oven to 220 C or the grill to high.",
+     "timerSec": 600
+    },
+    {
+     "text": "Butter one side of each slice of bread. Lay 4 slices butter side down on a tray, spread with mustard, add ham and half the cheese, then top with the other slices, butter side up."
+    },
+    {
+     "text": "Bake until the bread is golden underneath.",
+     "timerSec": 300
+    },
+    {
+     "text": "Spread the béchamel thickly over the tops and cover with the remaining cheese."
+    },
+    {
+     "text": "Bake or grill until bubbling and browned in patches.",
+     "timerSec": 420
+    }
+   ],
+   "tips": [
+    "Add a fried egg on top for a croque-madame."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E6B45A",
+     "#F2E2BE",
+     "#C77C4A"
+    ]
+   }
+  },
+  {
+   "id": "crepes",
+   "title": "Crêpes Sucrées",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "dessert",
+   "description": "Lacy, paper-thin French pancakes served simply with butter, sugar and lemon.",
+   "story": "Crêpes are especially associated with Brittany. All over France they are made on 2 February for Candlemas (la Chandeleur), when tradition says you flip one while holding a coin for good luck in the year ahead.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "kid-friendly",
+    "sweet",
+    "breakfast"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "milk",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g",
+     "note": "melted, plus extra for the pan"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "sugar",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "to serve",
+     "group": "To serve"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut into wedges",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour, sugar and salt in a bowl, make a well and add the eggs."
+    },
+    {
+     "text": "Gradually whisk in the milk until you have a smooth batter like thin cream, then stir in the melted butter."
+    },
+    {
+     "text": "Rest the batter so the flour hydrates and the crêpes are tender.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat a 24 cm crêpe pan or non-stick frying pan over medium-high heat and wipe with a little butter."
+    },
+    {
+     "text": "Pour in a small ladle of batter, tilting the pan quickly so it coats the base thinly."
+    },
+    {
+     "text": "Cook until the edges lift and the underside is golden, then flip and cook the other side briefly.",
+     "timerSec": 75
+    },
+    {
+     "text": "Stack on a plate and serve warm, sprinkled with sugar and a squeeze of lemon, then folded into quarters."
+    }
+   ],
+   "tips": [
+    "The first crêpe is traditionally a test - adjust the heat and batter thickness after it."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F1D08A",
+     "#D9A25A",
+     "#F7EFD8"
+    ]
+   }
+  },
+  {
+   "id": "salade-nicoise",
+   "title": "Salade Niçoise",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "salad",
+   "description": "Nice's composed salad of ripe tomatoes, eggs, tuna, anchovies, olives and crisp raw vegetables.",
+   "story": "In Nice the salad is made mostly with raw vegetables; locals often insist that boiled potatoes and green beans do not belong. It is dressed simply with olive oil, the pride of the region.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "high-protein",
+    "no-cook"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "ripe, cut into wedges"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "canned_tuna",
+     "qty": 200,
+     "unit": "g",
+     "note": "good tuna in olive oil, drained"
+    },
+    {
+     "id": "anchovy_fillets",
+     "qty": 8,
+     "unit": "piece"
+    },
+    {
+     "id": "olives",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "small black olives"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "green, thinly sliced"
+    },
+    {
+     "id": "radish",
+     "qty": 6,
+     "unit": "piece",
+     "note": "sliced",
+     "optional": true
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "cucumber",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "basil",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Lower the eggs into boiling water and cook for 9 minutes, then cool in cold water and peel.",
+     "timerSec": 540
+    },
+    {
+     "text": "Salt the tomato wedges and leave in a colander for 10 minutes to drain."
+    },
+    {
+     "text": "Rub a wide salad bowl or platter with the cut garlic."
+    },
+    {
+     "text": "Arrange the tomatoes, pepper, cucumber, radishes and spring onions in the bowl."
+    },
+    {
+     "text": "Top with flakes of tuna, quartered eggs, anchovy fillets and olives."
+    },
+    {
+     "text": "Whisk the oil with the vinegar if using, salt and pepper, drizzle over, scatter with basil and serve at once."
+    }
+   ],
+   "tips": [
+    "Many home cooks add boiled new potatoes and green beans for a heartier meal."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9452C",
+     "#F2D04A",
+     "#4E7A2E"
+    ]
+   }
+  },
+  {
+   "id": "gratin-dauphinois",
+   "title": "Gratin Dauphinois",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "side",
+   "description": "Thinly sliced potatoes baked slowly in garlic-scented cream and milk until meltingly tender.",
+   "story": "From the Dauphiné region in the French Alps. The classic version uses only potatoes, milk, cream and garlic - no cheese - and relies on potato starch to thicken the cream.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 80,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "comfort",
+    "party"
+   ],
+   "seasons": [
+    "winter",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 1000,
+     "unit": "g",
+     "note": "waxy or all-purpose, peeled"
+    },
+    {
+     "id": "milk",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "1 halved, 1 crushed"
+    },
+    {
+     "id": "butter",
+     "qty": 20,
+     "unit": "g",
+     "note": "soft"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 160 C.",
+     "timerSec": 600
+    },
+    {
+     "text": "Rub a 20 x 30 cm gratin dish with the cut garlic, then butter it generously."
+    },
+    {
+     "text": "Slice the potatoes 3 mm thick; do not rinse them, the starch thickens the sauce."
+    },
+    {
+     "text": "Put the potatoes in a pan with the milk, cream, crushed garlic, salt, pepper and nutmeg. Bring to a gentle simmer over medium heat, stirring carefully, until the liquid thickens slightly.",
+     "timerSec": 600
+    },
+    {
+     "text": "Tip into the dish and level the top so the potatoes are just covered."
+    },
+    {
+     "text": "Bake until the top is golden and a knife slides through without resistance.",
+     "timerSec": 4200
+    },
+    {
+     "text": "Rest before serving.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "A classic partner for roast lamb or a festive roast."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#EBC778",
+     "#F6EAD0",
+     "#B98A43"
+    ]
+   }
+  },
+  {
+   "id": "omelette-aux-fines-herbes",
+   "title": "Omelette aux Fines Herbes",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "breakfast",
+   "description": "Soft, pale-gold French omelette rolled around a buttery centre and freckled with fresh herbs.",
+   "story": "A French omelette is a test of technique: barely coloured on the outside and soft inside. Fines herbes is the classic French mix of delicate herbs - parsley, chives, tarragon and chervil.",
+   "servings": 1,
+   "prepMin": 5,
+   "cookMin": 3,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "butter",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "id": "chives",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "finely snipped"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "finely chopped"
+    },
+    {
+     "id": "tarragon",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "chopped",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the eggs with salt and pepper until fully blended but not foamy, then stir in most of the herbs."
+    },
+    {
+     "text": "Heat a 20 cm non-stick pan over medium-high heat and add the butter; when it foams but before it browns, pour in the eggs."
+    },
+    {
+     "text": "Stir quickly with a fork or spatula while shaking the pan, until the eggs form soft, creamy curds.",
+     "timerSec": 40
+    },
+    {
+     "text": "Stop stirring, smooth the surface and let the base set for a few seconds - the top should still be slightly runny."
+    },
+    {
+     "text": "Tilt the pan and roll the omelette over itself towards the edge, then turn it onto a warm plate seam side down."
+    },
+    {
+     "text": "Rub the top with a little butter, sprinkle with the remaining herbs and eat immediately."
+    }
+   ],
+   "tips": [
+    "The whole cooking takes under a minute - have the plate ready before you start."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F4D86A",
+     "#5E9B3A",
+     "#FBEFC2"
+    ]
+   }
+  },
+  {
+   "id": "moules-marinieres",
+   "title": "Moules Marinières",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "main",
+   "description": "Mussels steamed open in white wine, shallots, garlic and butter, with plenty of juice for dipping bread.",
+   "story": "Mussels are farmed along France's Atlantic and Channel coasts, often on wooden posts called bouchots. Cooked 'à la marinière' - sailor's style - they are a staple of seaside bistros, frequently served with chips.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "one-pot",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "mussels",
+     "qty": 2000,
+     "unit": "g",
+     "note": "live, scrubbed and debearded"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "id": "shallot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "white_wine",
+     "qty": 200,
+     "unit": "ml",
+     "note": "dry"
+    },
+    {
+     "id": "thyme",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "baguette",
+     "qty": 1,
+     "unit": "piece",
+     "note": "to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the mussels in cold water. Discard any with broken shells or that stay open when tapped."
+    },
+    {
+     "text": "Melt the butter in a large wide pot over medium heat and soften the shallots and garlic without browning.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add the wine, thyme and bay and bring to a rolling boil."
+    },
+    {
+     "text": "Tip in the mussels, cover tightly and cook over high heat, shaking the pot once or twice, until the shells have opened.",
+     "timerSec": 300
+    },
+    {
+     "text": "Discard any mussels that stay closed. Season with pepper and toss with the parsley."
+    },
+    {
+     "text": "Serve in deep bowls with the cooking juices poured over and bread or chips for mopping."
+    }
+   ],
+   "tips": [
+    "Don't add salt: mussels release their own briny liquor."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#1F2A44",
+     "#E9A65A",
+     "#6D9B3B"
+    ]
+   }
+  },
+  {
+   "id": "hachis-parmentier",
+   "title": "Hachis Parmentier",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "main",
+   "description": "French cottage pie of savoury minced beef under fluffy buttered mash with a golden cheese crust.",
+   "story": "Named after Antoine-Augustin Parmentier, the eighteenth-century pharmacist who campaigned to make the potato accepted as food in France. It is classic family cooking and a good way to use leftover braised meat.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 55,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "comfort",
+    "kid-friendly",
+    "leftover-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 1200,
+     "unit": "g",
+     "note": "floury, peeled and halved",
+     "group": "Mash"
+    },
+    {
+     "id": "butter",
+     "qty": 50,
+     "unit": "g",
+     "group": "Mash"
+    },
+    {
+     "id": "milk",
+     "qty": 200,
+     "unit": "ml",
+     "note": "hot",
+     "group": "Mash"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Mash"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "thyme",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "gruyere",
+     "qty": 60,
+     "unit": "g",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes in salted water until very tender.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Drain, mash with the butter, hot milk, nutmeg, salt and pepper until smooth."
+    },
+    {
+     "text": "Meanwhile heat the oil in a frying pan over medium heat and cook the onion and carrot until soft.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the garlic and beef, raise the heat and cook, breaking up the meat, until browned.",
+     "timerSec": 480
+    },
+    {
+     "text": "Stir in the tomato paste, stock and thyme and simmer until most of the liquid has gone; season and add the parsley.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the oven to 200 C.",
+     "timerSec": 600
+    },
+    {
+     "text": "Spread the meat in a baking dish, cover with the mash, rough up the surface with a fork and scatter with cheese."
+    },
+    {
+     "text": "Bake until golden and bubbling at the edges.",
+     "timerSec": 1500
+    }
+   ],
+   "tips": [
+    "Leftover pot-au-feu or roast beef, finely chopped, makes the most traditional filling."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E2B862",
+     "#7A4A2A",
+     "#F3E1B5"
+    ]
+   }
+  },
+  {
+   "id": "cassoulet",
+   "title": "Cassoulet",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "main",
+   "description": "Languedoc's slow-baked white beans with duck, pork and garlicky sausage under a golden crust.",
+   "story": "Castelnaudary, Carcassonne and Toulouse each claim the 'true' cassoulet. The dish takes its name from the cassole, the glazed earthenware pot it is baked in, and its crust is traditionally broken and pushed back into the beans several times.",
+   "servings": 8,
+   "prepMin": 40,
+   "cookMin": 240,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "comfort",
+    "make-ahead",
+    "party",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "white_beans",
+     "qty": 500,
+     "unit": "g",
+     "note": "haricot or lingot beans, soaked overnight"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved, studded with the cloves"
+    },
+    {
+     "id": "cloves",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "thyme",
+     "qty": 4,
+     "unit": "sprig"
+    },
+    {
+     "id": "duck",
+     "qty": 800,
+     "unit": "g",
+     "note": "4 duck legs, confit if available"
+    },
+    {
+     "id": "pork_belly",
+     "qty": 400,
+     "unit": "g",
+     "note": "cut into large pieces"
+    },
+    {
+     "id": "pork_sausage",
+     "qty": 400,
+     "unit": "g",
+     "note": "coarse garlic sausage, such as Toulouse"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the beans, cover with fresh water, bring to the boil and boil 5 minutes; drain.",
+     "timerSec": 300
+    },
+    {
+     "text": "Return the beans to the pot with the stock, onion with cloves, carrot, half the garlic, bay and thyme. Simmer gently until just tender but holding their shape.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Meanwhile, if using fresh duck legs, brown them skin side down in a dry pan over medium heat until much of the fat has run and the skin is golden; set aside. (Confit legs just need warming to release their fat.)"
+    },
+    {
+     "text": "In the duck fat brown the pork belly and then the sausages over medium-high heat; cut the sausages into chunks.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat the oven to 160 C.",
+     "timerSec": 600
+    },
+    {
+     "text": "Remove the onion, carrot and herb stalks from the beans, stir in the tomato paste and remaining garlic, and season."
+    },
+    {
+     "text": "In a deep earthenware or heavy ovenproof dish layer beans, meats and more beans, finishing with beans. Pour in enough cooking liquid to just cover."
+    },
+    {
+     "text": "Bake uncovered; each time a crust forms (about every 45 minutes), break it with a spoon and push it under, adding liquid if it looks dry.",
+     "timerSec": 9000
+    },
+    {
+     "text": "Let the final crust become deep golden, then rest 15 minutes and serve from the dish."
+    }
+   ],
+   "tips": [
+    "Cassoulet is best cooked over two days - flavours meld and the crust deepens on reheating.",
+    "Purists add no breadcrumbs; the crust forms from the beans and fat alone."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#B9783F",
+     "#EAD7B0",
+     "#6B3A24"
+    ]
+   }
+  },
+  {
+   "id": "soupe-au-pistou",
+   "title": "Soupe au Pistou",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "soup",
+   "description": "Provençal summer vegetable and bean soup swirled with a pungent basil and garlic pistou.",
+   "story": "Provence's cousin of the Genoese minestrone. Pistou is the Provençal relative of pesto, pounded from basil, garlic and olive oil - usually without pine nuts - and stirred into the soup at the table.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 60,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "one-pot",
+    "budget"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "white_beans",
+     "qty": 150,
+     "unit": "g",
+     "note": "soaked overnight, or a mix of white and red beans"
+    },
+    {
+     "id": "water",
+     "qty": 2000,
+     "unit": "ml"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "zucchini",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "french_beans",
+     "qty": 150,
+     "unit": "g",
+     "note": "cut short"
+    },
+    {
+     "id": "short_pasta",
+     "qty": 100,
+     "unit": "g",
+     "note": "small macaroni"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "basil",
+     "qty": 40,
+     "unit": "g",
+     "group": "Pistou"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Pistou"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 80,
+     "unit": "ml",
+     "group": "Pistou"
+    },
+    {
+     "id": "parmesan",
+     "qty": 40,
+     "unit": "g",
+     "note": "grated",
+     "optional": true,
+     "group": "Pistou"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the soaked beans in the water until almost tender.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Meanwhile soften the onion in the oil in a frying pan over medium heat, then add to the beans with the carrots, potatoes and tomatoes. Salt and simmer.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the courgettes and green beans and simmer until all the vegetables are tender.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the pasta and cook until tender.",
+     "timerSec": 600
+    },
+    {
+     "text": "For the pistou, pound the garlic with a pinch of salt in a mortar, add the basil and pound to a paste, then work in the olive oil (and cheese if using)."
+    },
+    {
+     "text": "Take the soup off the heat and stir in half the pistou; serve the rest at the table to swirl in."
+    }
+   ],
+   "tips": [
+    "Make it vegan by leaving out the cheese - the pistou is plenty punchy."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#7FA33A",
+     "#E3C47B",
+     "#C0532E"
+    ]
+   }
+  },
+  {
+   "id": "tarte-tatin",
+   "title": "Tarte Tatin",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "dessert",
+   "description": "Upside-down apple tart of deeply caramelised apples on a crisp pastry base.",
+   "story": "The tart is linked to the Tatin sisters, who ran a hotel in Lamotte-Beuvron in the Sologne in the late nineteenth century. A popular legend says it was born of a kitchen mistake, with the pastry put on top of the apples.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "party"
+   ],
+   "seasons": [
+    "autumn",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "apple",
+     "qty": 7,
+     "unit": "piece",
+     "note": "firm, tart apples, peeled, quartered and cored"
+    },
+    {
+     "id": "sugar",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "id": "butter",
+     "qty": 80,
+     "unit": "g",
+     "note": "cut into pieces"
+    },
+    {
+     "id": "puff_pastry",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 250 g, or shortcrust"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200 C.",
+     "timerSec": 600
+    },
+    {
+     "text": "In a 24 cm ovenproof frying pan melt the sugar over medium heat without stirring, swirling the pan, until it becomes an amber caramel.",
+     "timerSec": 420
+    },
+    {
+     "text": "Off the heat add the butter and salt and swirl until smooth (careful, it spits)."
+    },
+    {
+     "text": "Pack the apple quarters tightly in circles in the caramel, rounded side down."
+    },
+    {
+     "text": "Return to medium heat and cook until the apples begin to soften and the caramel bubbles up and darkens.",
+     "timerSec": 900
+    },
+    {
+     "text": "Roll the pastry 3 mm thick into a circle slightly larger than the pan. Lay it over the apples and tuck the edges down inside the pan."
+    },
+    {
+     "text": "Bake until the pastry is puffed and deep golden.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Rest for 5 minutes, then put a plate over the pan and invert carefully in one movement.",
+     "timerSec": 300
+    },
+    {
+     "text": "Serve warm with crème fraîche or vanilla ice cream."
+    }
+   ],
+   "tips": [
+    "Use apples that keep their shape when cooked, such as Granny Smith or Reinette types."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#B8651E",
+     "#E7A84A",
+     "#F2D58C"
+    ]
+   }
+  },
+  {
+   "id": "creme-brulee",
+   "title": "Crème Brûlée",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "dessert",
+   "description": "Chilled vanilla custard beneath a thin glassy shell of caramelised sugar.",
+   "story": "Burnt-cream desserts have long histories in several countries - England and Catalonia both have their own - but crème brûlée became a signature of French restaurants, cracked open at the table with a spoon.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "make-ahead",
+    "sweet",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "heavy_cream",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "or 1 vanilla pod, split"
+    },
+    {
+     "id": "sugar",
+     "qty": 6,
+     "unit": "tbsp",
+     "note": "for the topping",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 150 C and put 6 shallow ramekins in a deep roasting tin.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the cream (with the vanilla pod if using) over medium heat until steaming, then remove from the heat."
+    },
+    {
+     "text": "Whisk the yolks and sugar until just combined, then slowly whisk in the hot cream. Add vanilla extract if using."
+    },
+    {
+     "text": "Strain into a jug, skim off any foam and pour into the ramekins."
+    },
+    {
+     "text": "Pour hot water into the tin to come halfway up the ramekins and bake until the custards are set at the edges but still wobble in the centre.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Cool, then chill.",
+     "timerSec": 14400
+    },
+    {
+     "text": "Just before serving, sprinkle each with 1 tbsp sugar and caramelise with a kitchen torch (or under a very hot grill) until amber."
+    },
+    {
+     "text": "Leave for a couple of minutes so the caramel hardens.",
+     "timerSec": 120
+    }
+   ],
+   "tips": [
+    "Caramelise just before serving, or the crust softens in the fridge."
+   ],
+   "art": {
+    "vessel": "cup",
+    "colors": [
+     "#F3DFA2",
+     "#B8732A",
+     "#FBF1D3"
+    ]
+   }
+  },
+  {
+   "id": "mousse-au-chocolat",
+   "title": "Mousse au Chocolat",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "dessert",
+   "description": "Airy, intense dark chocolate mousse made with nothing more than chocolate, eggs and a little sugar.",
+   "story": "A fixture of French bistro dessert menus and family tables alike. The classic home version needs no cream: whipped egg whites alone give it lightness.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 5,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "make-ahead",
+    "party",
+    "sweet"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "dark_chocolate",
+     "qty": 200,
+     "unit": "g",
+     "note": "about 70% cocoa, chopped"
+    },
+    {
+     "id": "butter",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece",
+     "note": "very fresh, separated"
+    },
+    {
+     "id": "sugar",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the chocolate and butter in a bowl set over barely simmering water, stirring until smooth. Cool until just warm.",
+     "timerSec": 300
+    },
+    {
+     "text": "Stir the egg yolks into the chocolate one at a time."
+    },
+    {
+     "text": "In a clean bowl whisk the whites with the salt until foamy, then add the sugar and whisk to soft, glossy peaks."
+    },
+    {
+     "text": "Stir a large spoonful of whites into the chocolate to loosen it, then gently fold in the rest until no white streaks remain."
+    },
+    {
+     "text": "Spoon into a serving bowl or individual glasses."
+    },
+    {
+     "text": "Chill until set.",
+     "timerSec": 14400
+    }
+   ],
+   "tips": [
+    "Use pasteurised eggs for anyone vulnerable.",
+    "The chocolate must be just warm when the whites go in - too hot and it deflates them, too cold and it seizes."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#3B2216",
+     "#5A3424",
+     "#C9A27A"
+    ]
+   }
+  },
+  {
+   "id": "madeleines",
+   "title": "Madeleines",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "snack",
+   "description": "Little shell-shaped butter sponge cakes with a crisp edge and a characteristic hump.",
+   "story": "Madeleines are linked to the town of Commercy in Lorraine. They are famous in literature thanks to Marcel Proust, whose narrator in 'In Search of Lost Time' is flooded with childhood memories after tasting one dipped in tea.",
+   "servings": 24,
+   "prepMin": 20,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 130,
+     "unit": "g"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only"
+    },
+    {
+     "id": "honey",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "maida",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 130,
+     "unit": "g",
+     "note": "melted and cooled, plus extra for the tin"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the eggs, sugar, zest, honey and salt until pale and slightly thickened, about 3 minutes."
+    },
+    {
+     "text": "Sift in the flour and baking powder and fold in, then fold in the cooled melted butter."
+    },
+    {
+     "text": "Cover and chill the batter - the cold batter hitting a hot oven creates the hump.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Brush a madeleine tin with melted butter and dust with flour, tapping out the excess."
+    },
+    {
+     "text": "Heat the oven to 220 C.",
+     "timerSec": 600
+    },
+    {
+     "text": "Spoon the batter into the moulds until three-quarters full; do not spread it."
+    },
+    {
+     "text": "Bake for 4 minutes, then lower the oven to 190 C and bake until risen, domed and golden at the edges.",
+     "timerSec": 540
+    },
+    {
+     "text": "Turn out immediately onto a rack. They are best eaten the same day."
+    }
+   ],
+   "tips": [
+    "Chilling the tin too helps the batter rise into a pronounced bump."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8B85A",
+     "#D18F34",
+     "#F6E2A8"
+    ]
+   }
+  },
+  {
+   "id": "pain-perdu",
+   "title": "Pain Perdu",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "breakfast",
+   "description": "French toast the French way: stale bread soaked in vanilla custard and fried in butter until caramelised.",
+   "story": "'Pain perdu' means 'lost bread' - a thrifty way to rescue stale bread that would otherwise be thrown away. It is eaten for breakfast, as a snack or as a simple dessert.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "kid-friendly",
+    "sweet",
+    "leftover-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "baguette",
+     "qty": 8,
+     "unit": "slice",
+     "note": "stale, or brioche, 2 cm thick"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "milk",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "plus extra for sprinkling"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "pinch",
+     "optional": true
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the eggs, milk, sugar, vanilla and cinnamon in a shallow dish."
+    },
+    {
+     "text": "Soak the bread slices in the custard, turning once, until soaked through but not falling apart.",
+     "timerSec": 120
+    },
+    {
+     "text": "Melt a third of the butter in a frying pan over medium heat until foaming."
+    },
+    {
+     "text": "Fry the slices in batches until deep golden and caramelised, turning once.",
+     "timerSec": 240
+    },
+    {
+     "text": "Sprinkle with a little sugar in the last moment so it melts into a crust, adding more butter for each batch."
+    },
+    {
+     "text": "Serve hot with fruit, jam or a drizzle of honey."
+    }
+   ],
+   "tips": [
+    "The staler the bread, the more custard it can absorb without collapsing."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A3B",
+     "#F1D18A",
+     "#8B5A2B"
+    ]
+   }
+  },
+  {
+   "id": "tapenade",
+   "title": "Tapenade",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "condiment",
+   "description": "Punchy Provençal spread of black olives, capers, anchovies and olive oil.",
+   "story": "The name comes from 'tapeno', the Provençal word for capers. In Provence tapenade is spread on toast with an aperitif or served with raw vegetables.",
+   "servings": 8,
+   "prepMin": 10,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "no-cook",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "olives",
+     "qty": 250,
+     "unit": "g",
+     "note": "black olives, pitted"
+    },
+    {
+     "id": "capers",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "rinsed"
+    },
+    {
+     "id": "anchovy_fillets",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "thyme",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "leaves",
+     "optional": true
+    },
+    {
+     "id": "olive_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the garlic, anchovies and capers in a mortar, or pulse in a small food processor."
+    },
+    {
+     "text": "Add the olives and thyme and pound or pulse to a coarse paste."
+    },
+    {
+     "text": "Work in the lemon juice, then the olive oil in a thin stream until you have a thick, spreadable texture."
+    },
+    {
+     "text": "Season with pepper (it rarely needs salt) and serve with toasted bread or crudités."
+    }
+   ],
+   "tips": [
+    "Keeps for a week in the fridge under a thin film of olive oil."
+   ],
+   "art": {
+    "vessel": "jar",
+    "colors": [
+     "#2E2A26",
+     "#4A4A3A",
+     "#7A6E4A"
+    ]
+   }
+  },
+  {
+   "id": "pissaladiere",
+   "title": "Pissaladière",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "snack",
+   "description": "Niçoise flatbread topped with meltingly slow-cooked onions, anchovies and black olives.",
+   "story": "A speciality of Nice sold by the slice in bakeries. Its name comes from 'pissalat', a fermented anchovy paste once spread on it; today anchovy fillets are laid in a lattice on top.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 80,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "party",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "bread_flour",
+     "qty": 250,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 150,
+     "unit": "ml",
+     "note": "lukewarm",
+     "group": "Dough"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "onion",
+     "qty": 1000,
+     "unit": "g",
+     "note": "thinly sliced",
+     "group": "Topping"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Topping"
+    },
+    {
+     "id": "thyme",
+     "qty": 3,
+     "unit": "sprig",
+     "group": "Topping"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Topping"
+    },
+    {
+     "id": "anchovy_fillets",
+     "qty": 12,
+     "unit": "piece",
+     "group": "Topping"
+    },
+    {
+     "id": "olives",
+     "qty": 16,
+     "unit": "piece",
+     "note": "small black olives",
+     "group": "Topping"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, yeast, water, oil and salt and knead until smooth, about 8 minutes."
+    },
+    {
+     "text": "Cover and leave to rise until doubled.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Meanwhile cook the onions in the oil with the thyme and bay in a covered pan over low heat, stirring now and then, until very soft, sweet and pale gold - not browned.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Remove the herbs and season with pepper; cool slightly."
+    },
+    {
+     "text": "Heat the oven to 220 C.",
+     "timerSec": 600
+    },
+    {
+     "text": "Roll or press the dough into an oiled 25 x 35 cm tray. Spread the onions on top, leaving a thin border."
+    },
+    {
+     "text": "Lay the anchovies in a diamond lattice and put an olive in the centre of each diamond."
+    },
+    {
+     "text": "Bake until the edges are golden and crisp.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Serve warm or at room temperature, cut into squares."
+    }
+   ],
+   "tips": [
+    "The onions should taste almost jammy; take your time over them."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E3C27A",
+     "#5B3A22",
+     "#2E2A26"
+    ]
+   }
+  },
+  {
+   "id": "buche-de-noel",
+   "title": "Bûche de Noël",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "dessert",
+   "description": "Chocolate Christmas log: a rolled sponge filled with whipped cream and covered in bark-textured ganache.",
+   "story": "The Christmas log cake recalls the old custom of burning a great yule log through the holidays. It became a French Christmas staple from the nineteenth century, when pastry shops began shaping cakes like logs.",
+   "servings": 10,
+   "prepMin": 45,
+   "cookMin": 15,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "party",
+    "sweet",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "separated",
+     "group": "Sponge"
+    },
+    {
+     "id": "sugar",
+     "qty": 100,
+     "unit": "g",
+     "group": "Sponge"
+    },
+    {
+     "id": "maida",
+     "qty": 70,
+     "unit": "g",
+     "group": "Sponge"
+    },
+    {
+     "id": "cocoa_powder",
+     "qty": 20,
+     "unit": "g",
+     "group": "Sponge"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Sponge"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 250,
+     "unit": "ml",
+     "note": "cold",
+     "group": "Filling"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "dark_chocolate",
+     "qty": 200,
+     "unit": "g",
+     "note": "chopped",
+     "group": "Ganache"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 200,
+     "unit": "ml",
+     "group": "Ganache"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "for dusting",
+     "optional": true,
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200 C and line a 30 x 40 cm baking tray with paper.",
+     "timerSec": 600
+    },
+    {
+     "text": "Whisk the yolks with half the sugar until pale and thick. Whisk the whites with the salt to soft peaks, add the remaining sugar and whisk until glossy."
+    },
+    {
+     "text": "Fold a third of the whites into the yolks, then sift over the flour and cocoa and fold in with the remaining whites until smooth."
+    },
+    {
+     "text": "Spread evenly on the tray and bake until the sponge springs back when touched.",
+     "timerSec": 540
+    },
+    {
+     "text": "Turn onto a clean tea towel dusted with sugar, peel off the paper and roll up loosely from a short side with the towel inside. Leave to cool rolled.",
+     "timerSec": 1800
+    },
+    {
+     "text": "For the ganache, bring the cream to a simmer, pour over the chocolate, wait 2 minutes, then stir smooth. Leave to thicken to a spreadable consistency."
+    },
+    {
+     "text": "Whip the filling cream with the sugar and vanilla to soft peaks. Unroll the sponge, spread with the cream and roll up again tightly without the towel."
+    },
+    {
+     "text": "Cut a short diagonal piece off one end and set it against the side as a branch. Cover the log with ganache and drag a fork along it to look like bark."
+    },
+    {
+     "text": "Chill to set, then dust with powdered sugar 'snow' before serving.",
+     "timerSec": 7200
+    }
+   ],
+   "tips": [
+    "Roll the sponge while warm - once cool it cracks."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#3B2216",
+     "#F4EDE0",
+     "#6B3E26"
+    ]
+   }
+  },
+  {
+   "id": "salade-de-lentilles-du-puy",
+   "title": "Salade de Lentilles du Puy",
+   "country": "FR",
+   "cuisine": "french",
+   "course": "salad",
+   "description": "Warm green lentils dressed in a sharp mustard vinaigrette with shallot, carrot and parsley.",
+   "story": "Small green lentils from Le Puy in the Auvergne hold their shape when cooked and were the first lentils in France to receive a protected designation of origin. A lentil salad is a bistro staple.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "make-ahead",
+    "lunchbox",
+    "budget"
+   ],
+   "seasons": [
+    "everyday",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "brown_lentils",
+     "qty": 250,
+     "unit": "g",
+     "note": "green Puy lentils, rinsed"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "thyme",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "water",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Vinaigrette"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "Dijon",
+     "group": "Vinaigrette"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Vinaigrette"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 5,
+     "unit": "tbsp",
+     "group": "Vinaigrette"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the lentils, carrot, bay and thyme in a pan with the cold water, bring to the boil and simmer gently until tender but still holding their shape.",
+     "timerSec": 1320
+    },
+    {
+     "text": "Meanwhile whisk the mustard, vinegar and a pinch of salt, then whisk in the oil and stir in the shallots."
+    },
+    {
+     "text": "Drain the lentils well and remove the herbs."
+    },
+    {
+     "text": "Toss the warm lentils with the vinaigrette so they absorb it, then season with salt and pepper."
+    },
+    {
+     "text": "Stir in the parsley and serve warm or at room temperature."
+    }
+   ],
+   "tips": [
+    "Salt the lentils only after cooking, or their skins can stay tough."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#4A4A2E",
+     "#C9772F",
+     "#5E8B3A"
+    ]
+   }
+  }
+ ]
+}

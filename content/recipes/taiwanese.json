@@ -1,0 +1,1097 @@
+{
+ "cuisine": "taiwanese",
+ "recipes": [
+  {
+   "id": "lu-rou-fan",
+   "title": "Lu Rou Fan (Braised Pork Rice)",
+   "country": "TW",
+   "cuisine": "taiwanese",
+   "course": "main",
+   "description": "Melting cubes of pork belly braised in soy, rice wine and five-spice, spooned over steamed rice.",
+   "story": "Lu rou fan is Taiwan's ultimate comfort food, served in small bowls at humble eateries across the island. The pork is cut into small pieces so a little meat stretches over a lot of rice.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "rice",
+    "make-ahead",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_belly",
+     "qty": 600,
+     "unit": "g",
+     "note": "skin-on, cut into 1 cm dice"
+    },
+    {
+     "id": "shallot",
+     "qty": 8,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 60,
+     "unit": "ml",
+     "note": "or rice wine"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dark_soy_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "or rock sugar"
+    },
+    {
+     "id": "five_spice_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "hard-boiled and peeled",
+     "optional": true
+    },
+    {
+     "id": "jasmine_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cooked"
+    },
+    {
+     "id": "pickled_ginger",
+     "qty": 2,
+     "unit": "tbsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the shallots in the oil in a heavy pot over medium-low heat for 8-10 minutes, stirring, until evenly golden and crisp. Lift out half for garnish."
+    },
+    {
+     "text": "Turn the heat to medium-high, add the pork and fry for 5 minutes until the fat starts to render and the edges turn pale gold."
+    },
+    {
+     "text": "Add the garlic, then pour in the wine and let it bubble for 1 minute."
+    },
+    {
+     "text": "Add the soy sauces, sugar, five-spice, pepper, water and boiled eggs, and bring to a boil."
+    },
+    {
+     "text": "Cover and simmer very gently for 1 to 1½ hours, stirring now and then, until the pork is meltingly tender and the sauce is thick and glossy.",
+     "timerSec": 4800
+    },
+    {
+     "text": "Stir in the reserved crispy shallots. Spoon the pork and sauce over bowls of rice with a halved egg and a little pickled ginger."
+    }
+   ],
+   "tips": [
+    "The sauce should coat the back of a spoon; uncover for the last 15 minutes if too thin.",
+    "It tastes even better reheated the next day."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#5A2A16",
+     "#F4EEDF",
+     "#C98A3E"
+    ]
+   }
+  },
+  {
+   "id": "san-bei-ji",
+   "title": "Three Cup Chicken",
+   "country": "TW",
+   "cuisine": "taiwanese",
+   "course": "main",
+   "description": "Chicken braised with sesame oil, rice wine and soy until sticky, finished with a fistful of basil.",
+   "story": "San bei ji takes its name from the traditional measures of one cup each of sesame oil, rice wine and soy sauce. Originally from Jiangxi, it became a Taiwanese signature with the addition of Thai basil.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "rice",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 700,
+     "unit": "g",
+     "note": "bone-in, chopped into pieces, or boneless thighs"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "ginger",
+     "qty": 8,
+     "unit": "piece",
+     "note": "thick slices, unpeeled"
+    },
+    {
+     "id": "garlic",
+     "qty": 12,
+     "unit": "piece",
+     "note": "whole, peeled"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 3,
+     "unit": "piece",
+     "optional": true
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 80,
+     "unit": "ml",
+     "note": "or rice wine"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dark_soy_sauce",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "or rock sugar"
+    },
+    {
+     "id": "thai_basil",
+     "qty": 2,
+     "unit": "handful",
+     "note": "leaves picked"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the sesame oil in a clay pot or wok over medium-low heat and fry the ginger slices for 3-4 minutes until they curl and brown at the edges."
+    },
+    {
+     "text": "Add the garlic cloves and chilies and fry 2 minutes until the garlic is golden."
+    },
+    {
+     "text": "Turn the heat to medium-high, add the chicken and fry for 5 minutes until browned on all sides."
+    },
+    {
+     "text": "Pour in the wine, soy sauces and sugar and bring to a boil."
+    },
+    {
+     "text": "Cover and simmer over medium-low heat for 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Uncover, turn up the heat and reduce for 3-5 minutes, stirring, until the sauce is thick and sticky and clings to the chicken."
+    },
+    {
+     "text": "Toss in the basil, cover for 30 seconds until wilted, and serve straight from the pot."
+    }
+   ],
+   "tips": [
+    "Use dark toasted sesame oil; it is the main flavour.",
+    "Add the basil only at the very end."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#5E2A14",
+     "#8A4A20",
+     "#3E7D32"
+    ]
+   }
+  },
+  {
+   "id": "niu-rou-mian",
+   "title": "Taiwanese Beef Noodle Soup",
+   "country": "TW",
+   "cuisine": "taiwanese",
+   "course": "main",
+   "description": "A deep, spicy, star-anise scented broth with tender braised beef shank and thick wheat noodles.",
+   "story": "Hong shao niu rou mian is often called Taiwan's national dish. It developed after 1949 among mainland Chinese veterans in Taiwan, especially those linked to Sichuan, and Taipei now holds an annual beef noodle festival.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 180,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "noodles",
+    "soup",
+    "comfort",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 1000,
+     "unit": "g",
+     "note": "shank or chuck, cut into large chunks"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "ginger",
+     "qty": 5,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 8,
+     "unit": "piece",
+     "note": "smashed"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "cut in lengths"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "doubanjiang",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "id": "dark_soy_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "or rock sugar"
+    },
+    {
+     "id": "star_anise",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 2500,
+     "unit": "ml"
+    },
+    {
+     "id": "udon",
+     "qty": 6,
+     "unit": "cup",
+     "note": "thick wheat noodles"
+    },
+    {
+     "id": "bok_choy",
+     "qty": 6,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "preserved_mustard_greens",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped, to serve",
+     "optional": true
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the beef in a pot of cold water, bring to a boil for 5 minutes, then drain and rinse to remove scum."
+    },
+    {
+     "text": "Heat the oil in a large pot over medium heat and fry the ginger, garlic, spring onion and onion for 4 minutes until browned."
+    },
+    {
+     "text": "Add the chili bean paste and fry 1 minute, then add the tomatoes and cook 3 minutes until soft."
+    },
+    {
+     "text": "Return the beef, add the wine, soy sauces and sugar and toss for 2 minutes."
+    },
+    {
+     "text": "Add the water and the whole spices tied in a muslin bag, and bring to a boil."
+    },
+    {
+     "text": "Simmer gently, partly covered, for 2½ to 3 hours until the beef is very tender.",
+     "timerSec": 9900
+    },
+    {
+     "text": "Remove the spice bag and skim off excess fat. Taste and adjust with soy sauce or salt."
+    },
+    {
+     "text": "Boil the noodles until tender, about 4-6 minutes, adding the bok choy for the last minute.",
+     "timerSec": 300
+    },
+    {
+     "text": "Put noodles and greens in large bowls, add beef chunks, ladle over the hot broth and top with preserved greens, spring onion and coriander."
+    }
+   ],
+   "tips": [
+    "Blanching the beef first gives a clean, clear broth.",
+    "Make the broth a day ahead; the fat sets on top and is easy to remove."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#7A2E16",
+     "#E8D2A0",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "oyster-omelette-taiwanese",
+   "title": "Oyster Omelette (O-a-chian)",
+   "country": "TW",
+   "cuisine": "taiwanese",
+   "course": "snack",
+   "description": "Plump oysters and greens set in a chewy starch batter and egg, topped with sweet-savoury red sauce.",
+   "story": "O-a-chian is one of the most famous dishes of Taiwan's night markets. It began as a frugal dish on the southwest coast, where oysters were plentiful and sweet potato starch stretched them further.",
+   "servings": 2,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "street-food",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "oysters",
+     "qty": 12,
+     "unit": "piece",
+     "note": "small, shucked and drained"
+    },
+    {
+     "id": "tapioca_starch",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "or sweet potato starch"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "bok_choy",
+     "qty": 2,
+     "unit": "piece",
+     "note": "or garland chrysanthemum, chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "hoisin_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 80,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "sriracha",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true,
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the oysters gently in salted water and pat dry."
+    },
+    {
+     "text": "Simmer the sauce ingredients in a small pan for 1-2 minutes until thick and glossy."
+    },
+    {
+     "text": "Whisk the starch, water and salt into a smooth, thin slurry."
+    },
+    {
+     "text": "Heat the oil in a frying pan over high heat. Add the oysters and cook 30 seconds."
+    },
+    {
+     "text": "Stir the slurry and pour it over the oysters. Cook 1 minute until it turns translucent at the edges."
+    },
+    {
+     "text": "Pour the egg over the top, scatter on the greens and cook 1 minute, then flip in sections and cook 1-2 minutes more until the batter is clear and chewy and the egg is set."
+    },
+    {
+     "text": "Slide onto a plate and spoon the sauce over. Serve hot."
+    }
+   ],
+   "tips": [
+    "Stir the starch slurry just before pouring; it settles quickly."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8C86A",
+     "#D9432B",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "yan-su-ji",
+   "title": "Taiwanese Popcorn Chicken",
+   "country": "TW",
+   "cuisine": "taiwanese",
+   "course": "snack",
+   "description": "Bite-size chicken with a craggy, crunchy crust, tossed with fried basil and five-spice salt.",
+   "story": "Yan su ji, salty crispy chicken, is a staple of Taiwanese night markets and fried chicken stands, recognisable by its jagged coating of sweet potato starch and the fried basil tossed through.",
+   "servings": 3,
+   "prepMin": 40,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "fried",
+    "street-food",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 500,
+     "unit": "g",
+     "note": "boneless, bite-size pieces"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "five_spice_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "tapioca_starch",
+     "qty": 1,
+     "unit": "cup",
+     "note": "or coarse sweet potato starch"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "thai_basil",
+     "qty": 1,
+     "unit": "handful",
+     "note": "leaves, very dry"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Seasoning salt"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Seasoning salt"
+    },
+    {
+     "id": "five_spice_powder",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Seasoning salt"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true,
+     "group": "Seasoning salt"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the chicken with soy sauce, wine, garlic, five-spice, white pepper, sugar and egg."
+    },
+    {
+     "text": "Marinate for 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Toss the chicken pieces in the starch, pressing so it clumps into a rough coating. Rest 5 minutes until the coating looks damp."
+    },
+    {
+     "text": "Heat the oil to 170 °C and fry in batches for 4 minutes until pale gold. Drain.",
+     "timerSec": 240
+    },
+    {
+     "text": "Raise the oil to 190 °C and fry all the chicken again for 1 minute until deep golden and very crisp."
+    },
+    {
+     "text": "Drop the basil leaves into the hot oil for 5-10 seconds until translucent and crisp; stand back as they spit."
+    },
+    {
+     "text": "Toss the chicken and basil with the seasoning salt and serve hot."
+    }
+   ],
+   "tips": [
+    "Basil must be completely dry before frying or it will spatter violently."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#C98A3E",
+     "#2E5A22",
+     "#E8B864"
+    ]
+   }
+  },
+  {
+   "id": "cha-ye-dan",
+   "title": "Tea Eggs",
+   "country": "TW",
+   "cuisine": "taiwanese",
+   "course": "snack",
+   "description": "Marbled eggs steeped in a fragrant broth of tea, soy and spices.",
+   "story": "Tea eggs are sold from simmering pots in every Taiwanese convenience store, filling the air with the scent of star anise. Cracking the shells lets the brew stain the whites in a marbled pattern.",
+   "servings": 8,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "make-ahead",
+    "lunchbox",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "egg",
+     "qty": 8,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "id": "tea_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "black tea"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "dark_soy_sauce",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "star_anise",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the eggs in a pot of cold water, bring to a boil and simmer 8 minutes. Cool in cold water.",
+     "timerSec": 480
+    },
+    {
+     "text": "Tap each egg all over with the back of a spoon so the shell cracks in a fine web but stays on."
+    },
+    {
+     "text": "Bring the 1 litre of water to a boil with all the remaining ingredients."
+    },
+    {
+     "text": "Add the cracked eggs and simmer gently for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Turn off the heat and leave the eggs to steep in the liquid, refrigerated, for at least 12 hours.",
+     "timerSec": 43200
+    },
+    {
+     "text": "Peel to reveal the marbling and serve warm or cold."
+    }
+   ],
+   "tips": [
+    "The longer they steep, the darker and more flavourful they become; up to 3 days."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#6A4A2E",
+     "#C9A46A",
+     "#F2E6CE"
+    ]
+   }
+  },
+  {
+   "id": "brown-sugar-bubble-tea",
+   "title": "Brown Sugar Bubble Milk Tea",
+   "country": "TW",
+   "cuisine": "taiwanese",
+   "course": "drink",
+   "description": "Chewy homemade tapioca pearls in dark brown sugar syrup, swirled with cold milk tea.",
+   "story": "Bubble tea (zhen zhu nai cha) was created in Taiwan in the 1980s; tea shops in Taichung and Tainan both claim to have first added tapioca pearls. The brown sugar style with tiger stripes became a craze in the late 2010s.",
+   "servings": 2,
+   "prepMin": 30,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "tapioca_starch",
+     "qty": 0.75,
+     "unit": "cup",
+     "group": "Pearls"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Pearls"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "boiling",
+     "group": "Pearls"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Syrup"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Syrup"
+    },
+    {
+     "id": "tea_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "strong black tea",
+     "group": "Milk tea"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "note": "hot",
+     "group": "Milk tea"
+    },
+    {
+     "id": "milk",
+     "qty": 300,
+     "unit": "ml",
+     "note": "cold",
+     "group": "Milk tea"
+    },
+    {
+     "id": "ice",
+     "qty": 1,
+     "unit": "cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "For the pearls, dissolve 3 tablespoons of brown sugar in the boiling water in a small pan, bring back to a boil and immediately pour onto two-thirds of the starch. Stir, then add the rest of the starch and knead into a smooth dough."
+    },
+    {
+     "text": "Roll the dough into thin ropes and cut into small pieces, rolling each into a 1 cm ball. Dust with starch."
+    },
+    {
+     "text": "Boil the pearls in plenty of water for 20 minutes, stirring at first so they do not stick, until no white centre remains.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Meanwhile brew the tea in the hot water for 5 minutes, strain and cool."
+    },
+    {
+     "text": "Simmer the syrup sugar and water for 3 minutes until slightly thick. Drain the pearls and simmer them in the syrup for 3-5 minutes until glossy."
+    },
+    {
+     "text": "Spoon pearls and syrup into tall glasses, tilting so the syrup streaks the sides. Add ice, then the milk and tea. Serve with wide straws."
+    }
+   ],
+   "tips": [
+    "The dough must be made with boiling liquid or it will crumble.",
+    "Pearls are best within a few hours; they harden in the fridge."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#5A2E14",
+     "#D8B48A",
+     "#F4EEDF"
+    ]
+   }
+  },
+  {
+   "id": "pineapple-cake",
+   "title": "Taiwanese Pineapple Cakes",
+   "country": "TW",
+   "cuisine": "taiwanese",
+   "course": "dessert",
+   "description": "Buttery, crumbly pastry squares filled with a chewy, tangy pineapple jam.",
+   "story": "Feng li su are Taiwan's most famous gift pastry. The word for pineapple in Taiwanese sounds like 'prosperity arrives', so boxes of them are exchanged at Lunar New Year and weddings.",
+   "servings": 16,
+   "prepMin": 60,
+   "cookMin": 90,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "lunar-new-year"
+   ],
+   "ingredients": [
+    {
+     "id": "pineapple",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peeled, cored, about 900 g flesh",
+     "group": "Filling"
+    },
+    {
+     "id": "sugar",
+     "qty": 100,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 150,
+     "unit": "g",
+     "note": "softened",
+     "group": "Pastry"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 50,
+     "unit": "g",
+     "group": "Pastry"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Pastry"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten",
+     "group": "Pastry"
+    },
+    {
+     "id": "maida",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Pastry"
+    },
+    {
+     "id": "milk_powder",
+     "qty": 0.33,
+     "unit": "cup",
+     "group": "Pastry"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Pastry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Finely chop or pulse the pineapple and drain in a sieve, pressing to remove most of the juice; keep 4 tablespoons of juice."
+    },
+    {
+     "text": "Cook the pineapple, reserved juice, sugars and lemon juice in a wide pan over medium-low heat, stirring often, for 60-80 minutes until it is a thick, sticky, golden paste that holds its shape.",
+     "timerSec": 4200
+    },
+    {
+     "text": "Cool the filling, then divide into 16 balls of about 20 g."
+    },
+    {
+     "text": "Beat the butter, powdered sugar and salt until pale, then beat in the egg. Sift in the flour, milk powder and cornstarch and mix into a soft dough. Chill 20 minutes."
+    },
+    {
+     "text": "Heat the oven to 180 °C. Divide the dough into 16 pieces of about 25 g. Flatten each, wrap around a filling ball and seal."
+    },
+    {
+     "text": "Press each into a small square mould on a lined tray, or shape into neat rectangles by hand."
+    },
+    {
+     "text": "Bake 10 minutes, flip the cakes (still in moulds) and bake 8-10 minutes more until light golden on both sides.",
+     "timerSec": 1140
+    },
+    {
+     "text": "Cool completely, then store in an airtight box for a day before eating; the pastry softens and the flavours meld."
+    }
+   ],
+   "tips": [
+    "Cook the filling patiently until very dry, or it will leak.",
+    "Traditional bakers often mix in winter melon for a smoother filling."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E2B45A",
+     "#C98A2E",
+     "#F5E3A6"
+    ]
+   }
+  }
+ ]
+}

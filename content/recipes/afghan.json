@@ -1,0 +1,1129 @@
+{
+ "cuisine": "afghan",
+ "recipes": [
+  {
+   "id": "kabuli-palaw",
+   "title": "Kabuli Palaw",
+   "country": "AF",
+   "cuisine": "afghan",
+   "course": "main",
+   "description": "Afghanistan's national dish: lamb buried in caramel-tinted rice, crowned with sweet carrot strips, raisins and almonds.",
+   "story": "Kabuli palaw is the dish Afghan families serve to honour guests and at weddings and Eid. The rice gets its brown colour from caramelised sugar and onion-rich lamb broth, and it is baked so every grain stays separate.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 120,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "rice",
+    "festive",
+    "party"
+   ],
+   "seasons": [
+    "eid",
+    "nowruz"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb",
+     "qty": 1000,
+     "unit": "g",
+     "note": "bone-in shoulder or shank pieces"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "water",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "basmati_rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "aged, soaked 1 hour"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "for colouring"
+    },
+    {
+     "id": "carrot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "cut into fine matchsticks"
+    },
+    {
+     "id": "raisins",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "dark or golden"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "for the carrots",
+     "group": "Topping"
+    },
+    {
+     "id": "almonds",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "slivered",
+     "group": "Topping"
+    },
+    {
+     "id": "pistachios",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "slivered",
+     "optional": true,
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat 4 tbsp oil in a heavy pot over medium heat and fry the onions for 12 minutes until dark golden. Add the lamb and brown it for 8 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Add 2 tsp salt and the water, bring to a boil, cover and simmer for 1 hour until the lamb is tender. Lift out the lamb and measure 3½ cups of the broth.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Melt 1 tbsp sugar in 1 tbsp oil in a small pan until dark amber, then carefully pour in a ladle of broth and stir; add this back to the measured broth with the cumin, cardamom, pepper and remaining salt."
+    },
+    {
+     "text": "Meanwhile, fry the carrots in 3 tbsp oil over medium heat for 5 minutes until soft, sprinkle with 1 tbsp sugar, add the raisins and cook until they plump. Lift out. Toast the almonds and pistachios briefly in the same oil.",
+     "timerSec": 300
+    },
+    {
+     "text": "Boil the drained rice in plenty of salted water for 5 minutes until half cooked, then drain.",
+     "timerSec": 300
+    },
+    {
+     "text": "Put the rice in a deep ovenproof pot, pour the spiced broth over and bury the lamb in it. Top with the carrots and raisins, then cover tightly with foil and a lid."
+    },
+    {
+     "text": "Bake at 160°C for 45 minutes, until the rice is tender, fluffy and has absorbed the broth.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Spoon the rice onto a large platter, place the lamb on top or hidden inside, and finish with the carrots, raisins and nuts."
+    }
+   ],
+   "tips": [
+    "Aged basmati is essential; new-crop rice turns sticky.",
+    "The pot can also be finished on the hob on the lowest heat for 40 minutes."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#B07A45",
+     "#E67E22",
+     "#5A3A1E"
+    ]
+   }
+  },
+  {
+   "id": "mantu",
+   "title": "Mantu",
+   "country": "AF",
+   "cuisine": "afghan",
+   "course": "main",
+   "description": "Delicate steamed beef-and-onion dumplings topped with garlic yogurt, a tomato split-pea sauce and dried mint.",
+   "story": "Mantu likely travelled along the Silk Road with Turkic and Uzbek peoples and became a prized Afghan party dish. Folding dozens of dumplings is usually a family affair before weddings and Eid.",
+   "servings": 6,
+   "prepMin": 60,
+   "cookMin": 40,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "steamed",
+    "festive",
+    "party",
+    "high-protein"
+   ],
+   "seasons": [
+    "eid",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "dumpling_wrappers",
+     "qty": 40,
+     "unit": "piece",
+     "note": "square wonton type"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 500,
+     "unit": "g",
+     "note": "not too lean"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "very finely chopped, squeezed dry"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "yellow_split_peas",
+     "qty": 0.33,
+     "unit": "cup",
+     "note": "soaked 1 hour",
+     "group": "Sauce"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Sauce"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 360,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "greek_yogurt",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Yogurt"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Yogurt"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Yogurt"
+    },
+    {
+     "id": "dried_mint",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "To finish"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true,
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the mince with the squeezed onion, coriander, pepper and salt until well combined."
+    },
+    {
+     "text": "For the sauce, boil the drained split peas in water for 20 minutes until just tender; drain. Heat the oil, fry the garlic 30 seconds, add the tomato paste and chilli and fry 1 minute, then add the peas, water and salt and simmer 10 minutes until saucy.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Lay out the wrappers, put a heaped teaspoon of filling in the centre, bring two opposite corners up to meet, then pinch the other two corners up to form a little envelope, leaving small openings at the sides."
+    },
+    {
+     "text": "Arrange the dumplings on an oiled steamer tray without touching and steam over boiling water for 25-30 minutes until the filling is cooked through.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Mix the yogurt with crushed garlic and salt."
+    },
+    {
+     "text": "Spread half the yogurt on a platter, arrange the hot mantu on top, spoon over the tomato split-pea sauce and the remaining yogurt, and sprinkle with dried mint and chilli flakes."
+    }
+   ],
+   "tips": [
+    "Squeeze the onions very well, otherwise the filling becomes watery and tears the wrappers.",
+    "Lamb mince works just as well as beef."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2EEE3",
+     "#C0392B",
+     "#6A994E"
+    ]
+   }
+  },
+  {
+   "id": "bolani",
+   "title": "Bolani",
+   "country": "AF",
+   "cuisine": "afghan",
+   "course": "bread",
+   "description": "Thin, crisp-fried flatbreads stuffed with spiced mashed potato and leek, served with yogurt chutney.",
+   "story": "Bolani are sold hot from street stalls across Kabul and are a favourite during Ramadan iftar and family picnics. Fillings vary with the season: potato, leek (gandana), pumpkin or lentils.",
+   "servings": 6,
+   "prepMin": 45,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "bread",
+    "street-food",
+    "fried",
+    "lunchbox"
+   ],
+   "seasons": [
+    "ramadan",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "for the dough"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for the dough"
+    },
+    {
+     "id": "water",
+     "qty": 250,
+     "unit": "ml",
+     "note": "approximately"
+    },
+    {
+     "id": "potato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "boiled and peeled",
+     "group": "Filling"
+    },
+    {
+     "id": "leek",
+     "qty": 1,
+     "unit": "piece",
+     "note": "green and white parts, finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml",
+     "note": "for frying",
+     "group": "For frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, salt and oil, then add water gradually and knead for 8 minutes into a soft, smooth dough. Cover and rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Mash the potatoes and mix with the leek, spring onion, coriander, chilli, salt and pepper."
+    },
+    {
+     "text": "Divide the dough into 6 balls. Roll each very thinly into a 25 cm circle on a lightly floured surface."
+    },
+    {
+     "text": "Spread a thin layer of filling over one half, leaving a 1 cm border, fold over into a half-moon and press the edges firmly to seal. Prick a few times with a fork."
+    },
+    {
+     "text": "Heat 2 tbsp oil in a large frying pan over medium-high heat. Fry each bolani for 2-3 minutes per side until golden and crisp, adding oil as needed.",
+     "timerSec": 300
+    },
+    {
+     "text": "Cut into wedges and serve hot with yogurt mixed with mint, or a green chutney."
+    }
+   ],
+   "tips": [
+    "Roll thin enough that you can almost see through the dough; it should be crisp, not bready.",
+    "Spread the filling thinly, or the bolani will tear."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E3B567",
+     "#F3E5C0",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "ashak",
+   "title": "Ashak",
+   "country": "AF",
+   "cuisine": "afghan",
+   "course": "main",
+   "description": "Leek-filled dumplings blanketed in garlic yogurt and a tomato split-pea sauce, finished with dried mint.",
+   "story": "Ashak are delicate boiled dumplings stuffed with gandana, a leek-like Afghan herb, and are made for Eid, weddings and other special days. They are usually topped with either a meat sauce or a yellow split pea sauce, as here.",
+   "servings": 6,
+   "prepMin": 60,
+   "cookMin": 30,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "festive",
+    "party",
+    "high-protein"
+   ],
+   "seasons": [
+    "eid",
+    "nowruz"
+   ],
+   "ingredients": [
+    {
+     "id": "dumpling_wrappers",
+     "qty": 40,
+     "unit": "piece",
+     "note": "round or square"
+    },
+    {
+     "id": "leek",
+     "qty": 3,
+     "unit": "piece",
+     "note": "green and white parts, very finely chopped"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "yellow_split_peas",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "soaked 1 hour",
+     "group": "Split pea sauce"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Split pea sauce"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Split pea sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Split pea sauce"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Split pea sauce"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Split pea sauce"
+    },
+    {
+     "id": "water",
+     "qty": 400,
+     "unit": "ml",
+     "group": "Split pea sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Split pea sauce"
+    },
+    {
+     "id": "greek_yogurt",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Yogurt"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Yogurt"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Yogurt"
+    },
+    {
+     "id": "dried_mint",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "To finish"
+    },
+    {
+     "id": "water",
+     "qty": 3000,
+     "unit": "ml",
+     "note": "for boiling the dumplings",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Sprinkle the chopped leeks and spring onions with salt, rub with your hands for a minute and leave 10 minutes. Squeeze out all the liquid, then mix with the chilli and oil.",
+     "timerSec": 600
+    },
+    {
+     "text": "For the sauce, boil the split peas for 20 minutes until tender, then drain. Fry the onion in oil for 8 minutes until golden, add garlic, tomato paste and coriander for 1 minute, then add the peas, water and salt and simmer 10 minutes until thick.",
+     "timerSec": 2280
+    },
+    {
+     "text": "Put a teaspoon of leek filling on each wrapper, moisten the edges with water and fold into half-moons, pressing out the air and sealing firmly."
+    },
+    {
+     "text": "Bring the water to a boil with a pinch of salt. Cook the dumplings in batches for 4-5 minutes until they float and the wrappers are tender. Lift out with a slotted spoon.",
+     "timerSec": 270
+    },
+    {
+     "text": "Mix the yogurt with the crushed garlic and salt. Spread half on a warm platter."
+    },
+    {
+     "text": "Lay the dumplings on the yogurt, spoon over the split-pea sauce and remaining yogurt, and sprinkle with dried mint. Serve at once."
+    }
+   ],
+   "tips": [
+    "Squeezing the leeks dry keeps the dumplings from bursting.",
+    "Garlic chives are the closest match to Afghan gandana."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F4F1E8",
+     "#C0392B",
+     "#3E8E41"
+    ]
+   }
+  },
+  {
+   "id": "borani-banjan",
+   "title": "Borani Banjan",
+   "country": "AF",
+   "cuisine": "afghan",
+   "course": "side",
+   "description": "Fried eggplant slices simmered in a garlicky tomato sauce and served over cool garlic yogurt with dried mint.",
+   "story": "Borani refers to dishes of vegetables served with yogurt, and borani banjan is one of the most loved Afghan vegetable dishes. It is served with naan as part of a family spread or as a main dish for vegetarians.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "curry",
+    "comfort",
+    "make-ahead"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 2,
+     "unit": "piece",
+     "note": "about 700 g, sliced into 1 cm rounds"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "slit",
+     "optional": true
+    },
+    {
+     "id": "greek_yogurt",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Yogurt"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "crushed",
+     "group": "Yogurt"
+    },
+    {
+     "id": "dried_mint",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Yogurt"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Sprinkle the eggplant slices with 1 tsp salt and leave 20 minutes. Pat dry.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Heat the oil in a wide pan over medium-high heat and fry the eggplant in batches for 2-3 minutes per side until golden. Drain on paper.",
+     "timerSec": 300
+    },
+    {
+     "text": "Pour off all but 2 tbsp oil. Fry the onion for 6 minutes until golden, then add the garlic for 30 seconds.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the tomatoes, tomato paste, turmeric, chilli, pepper and remaining salt and cook for 6 minutes until saucy.",
+     "timerSec": 360
+    },
+    {
+     "text": "Layer the eggplant into the sauce, add the water and green chillies, cover and simmer on low heat for 15 minutes until very soft.",
+     "timerSec": 900
+    },
+    {
+     "text": "Mix the yogurt with the garlic. Spread on a plate, spoon the eggplant and sauce over it, sprinkle with dried mint and serve with naan."
+    }
+   ],
+   "tips": [
+    "Baking the eggplant slices brushed with oil at 220°C for 20 minutes uses much less oil."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6B2D3C",
+     "#C0392B",
+     "#F4F1E8"
+    ]
+   }
+  },
+  {
+   "id": "afghan-shorwa",
+   "title": "Shorwa",
+   "country": "AF",
+   "cuisine": "afghan",
+   "course": "soup",
+   "description": "A clear, gently spiced lamb soup with potatoes, chickpeas and tomato, eaten with torn naan.",
+   "story": "Shorwa is everyday Afghan comfort food, simmered slowly in homes and in the chaikhanas (teahouses). Diners often tear naan into the bowl to soak up the broth.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 120,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "soup",
+    "comfort",
+    "one-pot"
+   ],
+   "seasons": [
+    "winter",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb",
+     "qty": 800,
+     "unit": "g",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 2500,
+     "unit": "ml"
+    },
+    {
+     "id": "chickpeas",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "peeled, quartered"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chunked"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a large pot over medium heat and fry the onions for 8 minutes until golden.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the lamb and garlic and brown for 5 minutes, then stir in the tomatoes, turmeric, coriander and pepper and cook 3 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the water, salt and chickpeas. Bring to a boil, skim, then cover and simmer for 1½ hours until the lamb is tender and the chickpeas soft.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Add the potatoes and carrots and simmer for 20-25 minutes until tender.",
+     "timerSec": 1350
+    },
+    {
+     "text": "Taste for salt, scatter coriander and serve in deep bowls with naan for tearing into the broth."
+    }
+   ],
+   "tips": [
+    "Cool and lift off the fat from the top for a lighter soup.",
+    "Beef shin can replace lamb with a slightly longer simmer."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C8873A",
+     "#E8D7A0",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "firni-afghan",
+   "title": "Firni",
+   "country": "AF",
+   "cuisine": "afghan",
+   "course": "dessert",
+   "description": "A smooth, chilled milk pudding thickened with cornflour, scented with cardamom and rose water and topped with pistachios.",
+   "story": "Firni is served across Afghanistan at Eid, Nowruz and weddings, poured into shallow dishes and decorated with ground pistachios. It is a lighter, cornflour-based cousin of rice puddings found from Iran to India.",
+   "servings": 6,
+   "prepMin": 5,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "make-ahead",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "eid",
+    "nowruz"
+   ],
+   "ingredients": [
+    {
+     "id": "milk",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "rose_water",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "pistachios",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "finely chopped"
+    },
+    {
+     "id": "almonds",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "slivered",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the cornflour into 1 cup of the cold milk until completely smooth."
+    },
+    {
+     "text": "Heat the remaining milk with the sugar and cardamom in a heavy pan over medium heat, stirring, until it starts to steam."
+    },
+    {
+     "text": "Pour in the cornflour mixture while whisking constantly. Keep stirring for 8-10 minutes until the mixture bubbles and thickens like custard.",
+     "timerSec": 540
+    },
+    {
+     "text": "Take off the heat and stir in the rose water."
+    },
+    {
+     "text": "Pour into a shallow dish or small bowls, sprinkle with pistachios and almonds, and chill for at least 3 hours until set.",
+     "timerSec": 10800
+    }
+   ],
+   "tips": [
+    "Stir constantly with a whisk once the cornflour goes in to avoid lumps."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F7F3E8",
+     "#8DB255",
+     "#E8C6C0"
+    ]
+   }
+  },
+  {
+   "id": "naan-e-afghani",
+   "title": "Naan-e Afghani",
+   "country": "AF",
+   "cuisine": "afghan",
+   "course": "bread",
+   "description": "Long, oval Afghan flatbread with grooved tops, chewy inside and golden outside, sprinkled with nigella and sesame.",
+   "story": "Afghan naan is baked in tandoors at neighbourhood bakeries and bought fresh several times a day; it accompanies almost every meal. Its long oval shape and finger-pressed grooves make it easy to tear and share.",
+   "servings": 4,
+   "prepMin": 120,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "bread",
+    "baked",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "atta",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 260,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "nigella_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dissolve the yeast and sugar in the lukewarm water and leave 10 minutes until foamy.",
+     "timerSec": 600
+    },
+    {
+     "text": "Mix both flours and the salt, add the yeast water and oil and knead for 10 minutes until smooth and elastic. Cover and leave to rise for 1½ hours until doubled.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Heat the oven to its highest setting (250°C) with a heavy baking tray or stone inside for at least 20 minutes."
+    },
+    {
+     "text": "Divide the dough into 4 pieces. Stretch each into a long oval about 35 x 15 cm and 1 cm thick."
+    },
+    {
+     "text": "Wet your fingertips and press long parallel grooves down the length of each naan. Brush with water and sprinkle with nigella and sesame seeds."
+    },
+    {
+     "text": "Bake on the hot tray for 7-9 minutes until golden with darker spots.",
+     "timerSec": 480
+    },
+    {
+     "text": "Wrap in a clean cloth to keep soft and serve warm."
+    }
+   ],
+   "tips": [
+    "A very hot oven gives the closest result to a tandoor.",
+    "Leftover naan revives in a hot dry pan for 1 minute."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#D9A75B",
+     "#8B5A2B",
+     "#F3E5C0"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,6938 @@
+{
+ "ingredients": {
+  "milk": {
+   "name": "दूध (फुल क्रीम)",
+   "aka": [
+    "doodh",
+    "dudh",
+    "दूध"
+   ]
+  },
+  "condensed_milk": {
+   "name": "कंडेंस्ड मिल्क",
+   "aka": [
+    "condensed milk",
+    "मिल्कमेड"
+   ]
+  },
+  "evaporated_milk": {
+   "name": "इवैपोरेटेड मिल्क",
+   "aka": [
+    "evaporated milk"
+   ]
+  },
+  "milk_powder": {
+   "name": "मिल्क पाउडर",
+   "aka": [
+    "doodh powder",
+    "दूध पाउडर",
+    "milk powder"
+   ]
+  },
+  "curd": {
+   "name": "दही",
+   "aka": [
+    "dahi",
+    "dahee"
+   ]
+  },
+  "greek_yogurt": {
+   "name": "हंग कर्ड (गाढ़ा दही)",
+   "aka": [
+    "hung curd",
+    "टंगा दही",
+    "chakka",
+    "greek yogurt",
+    "हंग कर्ड (गाढा दही)"
+   ]
+  },
+  "labneh": {
+   "name": "लबनेह",
+   "aka": [
+    "labneh"
+   ]
+  },
+  "buttermilk": {
+   "name": "छाछ",
+   "aka": [
+    "chaas",
+    "chhachh",
+    "mattha",
+    "मट्ठा",
+    "lassi"
+   ]
+  },
+  "kefir": {
+   "name": "केफ़िर",
+   "aka": [
+    "kefir",
+    "केफिर"
+   ]
+  },
+  "paneer": {
+   "name": "पनीर",
+   "aka": [
+    "paneer",
+    "panir"
+   ]
+  },
+  "chhena": {
+   "name": "छेना",
+   "aka": [
+    "chhena",
+    "chenna"
+   ]
+  },
+  "khoya": {
+   "name": "खोया (मावा)",
+   "aka": [
+    "khoya",
+    "khoa",
+    "mawa",
+    "मावा"
+   ]
+  },
+  "ghee": {
+   "name": "घी",
+   "aka": [
+    "ghee",
+    "ghi",
+    "desi ghee",
+    "देसी घी"
+   ]
+  },
+  "butter": {
+   "name": "मक्खन",
+   "aka": [
+    "makhan",
+    "makkhan",
+    "butter",
+    "बटर"
+   ]
+  },
+  "unsalted_butter": {
+   "name": "अनसाल्टेड मक्खन (सफ़ेद मक्खन)",
+   "aka": [
+    "safed makkhan",
+    "white butter",
+    "unsalted butter",
+    "अनसाल्टेड मक्खन (सफेद मक्खन)"
+   ]
+  },
+  "fresh_cream": {
+   "name": "फ्रेश क्रीम (मलाई)",
+   "aka": [
+    "malai",
+    "मलाई",
+    "fresh cream"
+   ]
+  },
+  "heavy_cream": {
+   "name": "हैवी क्रीम (व्हिपिंग क्रीम)",
+   "aka": [
+    "whipping cream",
+    "heavy cream",
+    "व्हिपिंग क्रीम"
+   ]
+  },
+  "sour_cream": {
+   "name": "सावर क्रीम",
+   "aka": [
+    "sour cream"
+   ]
+  },
+  "cream_cheese": {
+   "name": "क्रीम चीज़",
+   "aka": [
+    "cream cheese",
+    "क्रीम चीज"
+   ]
+  },
+  "cheddar": {
+   "name": "चेडर चीज़",
+   "aka": [
+    "cheddar",
+    "cheese",
+    "चीज़",
+    "चेडर चीज",
+    "चीज"
+   ]
+  },
+  "processed_cheese": {
+   "name": "प्रोसेस्ड चीज़ (चीज़ स्लाइस)",
+   "aka": [
+    "cheese slice",
+    "चीज़ क्यूब",
+    "processed cheese",
+    "प्रोसेस्ड चीज (चीज स्लाइस)",
+    "चीज क्यूब"
+   ]
+  },
+  "mozzarella": {
+   "name": "मोज़रेला चीज़",
+   "aka": [
+    "mozzarella",
+    "pizza cheese",
+    "पिज़्ज़ा चीज़",
+    "मोजरेला चीज",
+    "पिज्जा चीज"
+   ]
+  },
+  "parmesan": {
+   "name": "पार्मेज़ान चीज़",
+   "aka": [
+    "parmesan",
+    "पार्मेजान चीज"
+   ]
+  },
+  "pecorino": {
+   "name": "पेकोरिनो चीज़",
+   "aka": [
+    "pecorino",
+    "पेकोरिनो चीज"
+   ]
+  },
+  "feta": {
+   "name": "फ़ेटा चीज़",
+   "aka": [
+    "feta",
+    "फेटा चीज"
+   ]
+  },
+  "halloumi": {
+   "name": "हलूमी चीज़",
+   "aka": [
+    "halloumi",
+    "हलूमी चीज"
+   ]
+  },
+  "queso_fresco": {
+   "name": "केसो फ्रेस्को (ताज़ा सफ़ेद चीज़)",
+   "aka": [
+    "queso fresco",
+    "केसो फ्रेस्को (ताजा सफेद चीज)"
+   ]
+  },
+  "gruyere": {
+   "name": "ग्रुयेर चीज़",
+   "aka": [
+    "gruyere",
+    "ग्रुयेर चीज"
+   ]
+  },
+  "emmental": {
+   "name": "एमेंटल चीज़ (स्विस चीज़)",
+   "aka": [
+    "emmental",
+    "swiss cheese",
+    "एमेंटल चीज (स्विस चीज)"
+   ]
+  },
+  "gouda": {
+   "name": "गौडा चीज़",
+   "aka": [
+    "gouda",
+    "गौडा चीज"
+   ]
+  },
+  "manchego": {
+   "name": "मानचेगो चीज़",
+   "aka": [
+    "manchego",
+    "मानचेगो चीज"
+   ]
+  },
+  "ricotta": {
+   "name": "रिकोटा चीज़",
+   "aka": [
+    "ricotta",
+    "रिकोटा चीज"
+   ]
+  },
+  "mascarpone": {
+   "name": "मस्कारपोने चीज़",
+   "aka": [
+    "mascarpone",
+    "मस्कारपोने चीज"
+   ]
+  },
+  "cottage_cheese": {
+   "name": "कॉटेज चीज़",
+   "aka": [
+    "cottage cheese",
+    "कॉटेज चीज"
+   ]
+  },
+  "goat_cheese": {
+   "name": "बकरी के दूध का चीज़",
+   "aka": [
+    "goat cheese",
+    "बकरी के दूध का चीज"
+   ]
+  },
+  "cheese_curds": {
+   "name": "चीज़ कर्ड्स",
+   "aka": [
+    "cheese curds",
+    "चीज कर्ड्स"
+   ]
+  },
+  "dulce_de_leche": {
+   "name": "दुल्से दे लेचे",
+   "aka": [
+    "dulce de leche"
+   ]
+  },
+  "vanilla_ice_cream": {
+   "name": "वनीला आइसक्रीम",
+   "aka": [
+    "ice cream",
+    "आइसक्रीम"
+   ]
+  },
+  "egg": {
+   "name": "अंडा",
+   "aka": [
+    "anda",
+    "ande",
+    "अंडे",
+    "egg"
+   ]
+  },
+  "egg_white": {
+   "name": "अंडे की सफ़ेदी",
+   "aka": [
+    "ande ki safedi",
+    "egg white",
+    "अंडे की सफेदी"
+   ]
+  },
+  "egg_yolk": {
+   "name": "अंडे की ज़र्दी",
+   "aka": [
+    "ande ki zardi",
+    "egg yolk",
+    "पीला भाग",
+    "अंडे की जर्दी"
+   ]
+  },
+  "graham_crackers": {
+   "name": "ग्राहम क्रैकर्स",
+   "aka": [
+    "graham crackers",
+    "डाइजेस्टिव बिस्किट"
+   ]
+  },
+  "soda_crackers": {
+   "name": "सोडा क्रैकर्स",
+   "aka": [
+    "soda crackers",
+    "saltine"
+   ]
+  },
+  "beef_heart": {
+   "name": "बीफ़ हार्ट (गाय का दिल)",
+   "aka": [
+    "beef heart",
+    "बीफ हार्ट (गाय का दिल)"
+   ]
+  },
+  "aji_panca_paste": {
+   "name": "आही पांका पेस्ट (पेरू की लाल मिर्च)",
+   "aka": [
+    "aji panca"
+   ]
+  },
+  "purple_corn": {
+   "name": "सूखी बैंगनी मक्का",
+   "aka": [
+    "purple corn",
+    "maiz morado"
+   ]
+  },
+  "pasilla_chili": {
+   "name": "पासिया मिर्च (सूखी)",
+   "aka": [
+    "pasilla"
+   ]
+  },
+  "mulato_chili": {
+   "name": "मुलातो मिर्च (सूखी)",
+   "aka": [
+    "mulato"
+   ]
+  },
+  "hominy": {
+   "name": "होमिनी (उबली मक्का)",
+   "aka": [
+    "hominy"
+   ]
+  },
+  "corn_husks": {
+   "name": "सूखे भुट्टे के छिलके",
+   "aka": [
+    "corn husks"
+   ]
+  },
+  "grits": {
+   "name": "ग्रिट्स (दरदरी मक्का)",
+   "aka": [
+    "grits"
+   ]
+  },
+  "cranberries": {
+   "name": "क्रैनबेरी",
+   "aka": [
+    "cranberry"
+   ]
+  },
+  "blue_cheese": {
+   "name": "ब्लू चीज़",
+   "aka": [
+    "blue cheese",
+    "ब्लू चीज"
+   ]
+  },
+  "preserved_mustard_greens": {
+   "name": "अचारी सरसों का साग (चाइनीज़)",
+   "aka": [
+    "preserved mustard greens",
+    "अचारी सरसों का साग (चाइनीज)"
+   ]
+  },
+  "preserved_radish": {
+   "name": "नमकीन सूखी मूली (चाइनीज़)",
+   "aka": [
+    "preserved radish",
+    "नमकीन सूखी मूली (चाइनीज)"
+   ]
+  },
+  "sweet_bean_sauce": {
+   "name": "स्वीट बीन सॉस",
+   "aka": [
+    "sweet bean sauce"
+   ]
+  },
+  "oysters": {
+   "name": "ऑयस्टर (सीप)",
+   "aka": [
+    "oysters",
+    "सीप"
+   ]
+  },
+  "plum_sauce": {
+   "name": "प्लम सॉस",
+   "aka": [
+    "plum sauce"
+   ]
+  },
+  "pickled_ginger": {
+   "name": "अचारी अदरक (सुशी अदरक)",
+   "aka": [
+    "pickled ginger",
+    "gari"
+   ]
+  },
+  "fish_cake": {
+   "name": "फ़िश केक",
+   "aka": [
+    "fish cake",
+    "फिश केक"
+   ]
+  },
+  "kashk": {
+   "name": "कश्क (ईरानी मट्ठा)",
+   "aka": [
+    "kashk"
+   ]
+  },
+  "jameed": {
+   "name": "जमीद (सूखा नमकीन दही)",
+   "aka": [
+    "jameed"
+   ]
+  },
+  "mahlab": {
+   "name": "महलब",
+   "aka": [
+    "mahlab"
+   ]
+  },
+  "pepper_paste": {
+   "name": "लाल शिमला मिर्च पेस्ट (तुर्की)",
+   "aka": [
+    "pepper paste",
+    "biber salcasi"
+   ]
+  },
+  "pepper_soup_spice": {
+   "name": "पेपर सूप मसाला",
+   "aka": [
+    "pepper soup spice"
+   ]
+  },
+  "anise_seeds": {
+   "name": "विलायती सौंफ (ऐनीज़)",
+   "aka": [
+    "anise",
+    "vilayati saunf",
+    "विलायती सौंफ (ऐनीज)"
+   ]
+  },
+  "wheat_berries": {
+   "name": "साबुत गेहूँ",
+   "aka": [
+    "sabut gehun",
+    "gehun",
+    "wheat berries"
+   ]
+  },
+  "rye_flour": {
+   "name": "राई का आटा (राई अनाज)",
+   "aka": [
+    "rye flour"
+   ]
+  },
+  "red_cabbage": {
+   "name": "लाल पत्ता गोभी",
+   "aka": [
+    "lal patta gobhi",
+    "red cabbage"
+   ]
+  },
+  "horseradish": {
+   "name": "हॉर्सरैडिश",
+   "aka": [
+    "horseradish"
+   ]
+  },
+  "belgian_endive": {
+   "name": "बेल्जियन एंडिव",
+   "aka": [
+    "endive"
+   ]
+  },
+  "candied_peel": {
+   "name": "कैंडीड संतरे का छिलका",
+   "aka": [
+    "candied peel",
+    "tutti frutti"
+   ]
+  },
+  "prunes": {
+   "name": "सूखा आलूबुख़ारा",
+   "aka": [
+    "aloo bukhara",
+    "prunes",
+    "आलूबुखारा",
+    "सूखा आलूबुखारा"
+   ]
+  },
+  "hazelnuts": {
+   "name": "हेज़लनट",
+   "aka": [
+    "hazelnut",
+    "हेजलनट"
+   ]
+  },
+  "green_tea_leaves": {
+   "name": "ग्रीन टी (पत्ती)",
+   "aka": [
+    "green tea",
+    "kahwa patti",
+    "कहवा"
+   ]
+  },
+  "chaat_papdi": {
+   "name": "पापड़ी (चाट वाली)",
+   "aka": [
+    "papdi",
+    "papri",
+    "पापड़ी",
+    "पापडी (चाट वाली)",
+    "पापडी"
+   ]
+  },
+  "sage": {
+   "name": "सेज (ताज़ी पत्ती)",
+   "aka": [
+    "sage",
+    "सेज (ताजी पत्ती)"
+   ]
+  },
+  "dried_porcini": {
+   "name": "सूखे पोर्चीनी मशरूम",
+   "aka": [
+    "porcini"
+   ]
+  },
+  "bomba_rice": {
+   "name": "पाएया चावल (बोम्बा)",
+   "aka": [
+    "paella rice",
+    "bomba"
+   ]
+  },
+  "lard": {
+   "name": "सूअर की चर्बी (लार्ड)",
+   "aka": [
+    "lard"
+   ]
+  },
+  "vine_leaves": {
+   "name": "अंगूर के पत्ते (नमकीन पानी में)",
+   "aka": [
+    "grape leaves",
+    "vine leaves"
+   ]
+  },
+  "sherry_vinegar": {
+   "name": "शेरी विनेगर",
+   "aka": [
+    "sherry vinegar"
+   ]
+  },
+  "ricotta_salata": {
+   "name": "रिकोटा सलाटा (नमकीन सूखा रिकोटा)",
+   "aka": [
+    "ricotta salata"
+   ]
+  },
+  "rice_ada": {
+   "name": "चावल की अडा (पायसम वाली)",
+   "aka": [
+    "ada",
+    "rice ada"
+   ]
+  },
+  "fermented_tea_leaves": {
+   "name": "ख़मीर उठी चाय पत्ती (लाफेत)",
+   "aka": [
+    "laphet",
+    "खमीर उठी चाय पत्ती (लाफेत)"
+   ]
+  },
+  "gotu_kola": {
+   "name": "गोटू कोला (ब्राह्मी)",
+   "aka": [
+    "gotu kola",
+    "brahmi",
+    "मंडूकपर्णी"
+   ]
+  },
+  "fermented_fish_paste": {
+   "name": "ख़मीर उठा मछली का पेस्ट",
+   "aka": [
+    "fermented fish paste",
+    "खमीर उठा मछली का पेस्ट"
+   ]
+  },
+  "massaman_curry_paste": {
+   "name": "मसामन करी पेस्ट",
+   "aka": [
+    "massaman curry paste"
+   ]
+  },
+  "gundruk": {
+   "name": "गुंद्रुक (ख़मीर उठा सूखा साग)",
+   "aka": [
+    "gundruk",
+    "गुंद्रुक (खमीर उठा सूखा साग)"
+   ]
+  },
+  "potato_salli": {
+   "name": "आलू की सल्ली (आलू लच्छा)",
+   "aka": [
+    "salli",
+    "aloo lachha",
+    "आलू लच्छा"
+   ]
+  },
+  "king_chili": {
+   "name": "भूत जोलोकिया (राजा मिर्च)",
+   "aka": [
+    "bhut jolokia",
+    "raja mircha",
+    "naga mircha",
+    "नागा मिर्च"
+   ]
+  },
+  "basmati_rice": {
+   "name": "बासमती चावल",
+   "aka": [
+    "basmati",
+    "basmati chawal"
+   ]
+  },
+  "rice": {
+   "name": "चावल",
+   "aka": [
+    "chawal",
+    "chaval",
+    "bhaat",
+    "भात"
+   ]
+  },
+  "sona_masoori_rice": {
+   "name": "सोना मसूरी चावल",
+   "aka": [
+    "sona masoori",
+    "sona masuri"
+   ]
+  },
+  "idli_rice": {
+   "name": "उसना चावल (इडली चावल)",
+   "aka": [
+    "usna chawal",
+    "ukda chawal",
+    "idli rice",
+    "sela chawal",
+    "सेला चावल"
+   ]
+  },
+  "red_rice": {
+   "name": "लाल चावल (केरल मट्टा)",
+   "aka": [
+    "lal chawal",
+    "matta rice"
+   ]
+  },
+  "short_grain_aromatic_rice": {
+   "name": "छोटे दाने का ख़ुशबूदार चावल (गोबिंदभोग)",
+   "aka": [
+    "gobindobhog",
+    "kalijeera",
+    "छोटे दाने का खुशबूदार चावल (गोबिंदभोग)"
+   ]
+  },
+  "jasmine_rice": {
+   "name": "जैस्मिन चावल",
+   "aka": [
+    "jasmine rice"
+   ]
+  },
+  "sushi_rice": {
+   "name": "सुशी चावल (जापानी छोटा चावल)",
+   "aka": [
+    "sushi rice"
+   ]
+  },
+  "arborio_rice": {
+   "name": "आर्बोरियो चावल (रिसोट्टो चावल)",
+   "aka": [
+    "arborio",
+    "risotto rice"
+   ]
+  },
+  "glutinous_rice": {
+   "name": "चिपचिपा चावल (स्टिकी राइस)",
+   "aka": [
+    "sticky rice",
+    "glutinous rice"
+   ]
+  },
+  "brown_rice": {
+   "name": "ब्राउन राइस",
+   "aka": [
+    "brown rice",
+    "हाथकुटा चावल"
+   ]
+  },
+  "black_rice": {
+   "name": "काला चावल (चक-हाओ)",
+   "aka": [
+    "kala chawal",
+    "black rice",
+    "chakhao"
+   ]
+  },
+  "puffed_rice": {
+   "name": "मुरमुरे",
+   "aka": [
+    "murmura",
+    "kurmura",
+    "muri",
+    "मुरी",
+    "लाई"
+   ]
+  },
+  "flattened_rice": {
+   "name": "पोहा",
+   "aka": [
+    "poha",
+    "chivda",
+    "चिवड़ा",
+    "chura",
+    "चूड़ा",
+    "चिवडा",
+    "चूडा"
+   ]
+  },
+  "rice_flour": {
+   "name": "चावल का आटा",
+   "aka": [
+    "chawal ka atta",
+    "rice flour"
+   ]
+  },
+  "glutinous_rice_flour": {
+   "name": "चिपचिपे चावल का आटा",
+   "aka": [
+    "glutinous rice flour",
+    "mochiko"
+   ]
+  },
+  "rice_cakes": {
+   "name": "कोरियाई राइस केक (तोक)",
+   "aka": [
+    "tteok",
+    "rice cakes"
+   ]
+  },
+  "atta": {
+   "name": "गेहूँ का आटा",
+   "aka": [
+    "atta",
+    "aata",
+    "gehun ka atta",
+    "आटा"
+   ]
+  },
+  "maida": {
+   "name": "मैदा",
+   "aka": [
+    "maida"
+   ]
+  },
+  "bread_flour": {
+   "name": "ब्रेड फ़्लोर",
+   "aka": [
+    "bread flour",
+    "ब्रेड फ्लोर"
+   ]
+  },
+  "semolina": {
+   "name": "सूजी (रवा)",
+   "aka": [
+    "sooji",
+    "suji",
+    "rava",
+    "rawa",
+    "रवा"
+   ]
+  },
+  "broken_wheat": {
+   "name": "दलिया",
+   "aka": [
+    "dalia",
+    "daliya",
+    "lapsi",
+    "लापसी"
+   ]
+  },
+  "bulgur": {
+   "name": "बुलगुर",
+   "aka": [
+    "bulgur"
+   ]
+  },
+  "freekeh": {
+   "name": "फ़्रीका (हरा गेहूँ)",
+   "aka": [
+    "freekeh",
+    "फ्रीका (हरा गेहूँ)"
+   ]
+  },
+  "couscous": {
+   "name": "कुसकुस",
+   "aka": [
+    "couscous"
+   ]
+  },
+  "pearl_barley": {
+   "name": "जौ",
+   "aka": [
+    "jau",
+    "barley"
+   ]
+  },
+  "rolled_oats": {
+   "name": "ओट्स (जई)",
+   "aka": [
+    "oats",
+    "jai",
+    "जई"
+   ]
+  },
+  "cornmeal": {
+   "name": "मक्की का आटा",
+   "aka": [
+    "makki ka atta",
+    "makki atta",
+    "makka atta",
+    "मक्का आटा"
+   ]
+  },
+  "masa_harina": {
+   "name": "मासा हरीना (मक्का आटा)",
+   "aka": [
+    "masa harina"
+   ]
+  },
+  "masarepa": {
+   "name": "मासारेपा (पका मक्का आटा)",
+   "aka": [
+    "masarepa"
+   ]
+  },
+  "ragi_flour": {
+   "name": "रागी का आटा (मंडुआ)",
+   "aka": [
+    "ragi",
+    "nachni",
+    "mandua",
+    "मंडुआ",
+    "नाचनी"
+   ]
+  },
+  "jowar_flour": {
+   "name": "ज्वार का आटा",
+   "aka": [
+    "jowar",
+    "jowar atta"
+   ]
+  },
+  "bajra_flour": {
+   "name": "बाजरे का आटा",
+   "aka": [
+    "bajra",
+    "bajra atta",
+    "bajri"
+   ]
+  },
+  "foxtail_millet": {
+   "name": "कंगनी",
+   "aka": [
+    "kangni",
+    "kakum",
+    "kaon"
+   ]
+  },
+  "teff_flour": {
+   "name": "टेफ़ आटा",
+   "aka": [
+    "teff",
+    "टेफ आटा"
+   ]
+  },
+  "kuttu_atta": {
+   "name": "कुट्टू का आटा",
+   "aka": [
+    "kuttu",
+    "kuttu ka atta",
+    "kotu"
+   ]
+  },
+  "buckwheat_groats": {
+   "name": "साबुत कुट्टू",
+   "aka": [
+    "kuttu giri",
+    "kuttu dana",
+    "kasha"
+   ]
+  },
+  "singhara_atta": {
+   "name": "सिंघाड़े का आटा",
+   "aka": [
+    "singhara atta",
+    "singhade ka atta",
+    "सिंघाडे का आटा"
+   ]
+  },
+  "rajgira_atta": {
+   "name": "राजगिरा आटा (रामदाना)",
+   "aka": [
+    "rajgira",
+    "ramdana",
+    "chaulai",
+    "चौलाई"
+   ]
+  },
+  "samak_rice": {
+   "name": "सामक चावल (समा के चावल)",
+   "aka": [
+    "samak",
+    "sama ke chawal",
+    "vrat ke chawal",
+    "मोरधन"
+   ]
+  },
+  "sabudana": {
+   "name": "साबूदाना",
+   "aka": [
+    "sabudana",
+    "sago"
+   ]
+  },
+  "quinoa": {
+   "name": "किनोआ",
+   "aka": [
+    "quinoa",
+    "kinwa"
+   ]
+  },
+  "gari": {
+   "name": "गारी (कसावा दाने)",
+   "aka": [
+    "gari",
+    "garri"
+   ]
+  },
+  "spaghetti": {
+   "name": "स्पेगेटी",
+   "aka": [
+    "spaghetti",
+    "pasta",
+    "पास्ता"
+   ]
+  },
+  "short_pasta": {
+   "name": "पास्ता (पेने/मैकरोनी)",
+   "aka": [
+    "pasta",
+    "macaroni",
+    "penne",
+    "मैकरोनी"
+   ]
+  },
+  "lasagne_sheets": {
+   "name": "लज़ान्या शीट्स",
+   "aka": [
+    "lasagne",
+    "lasagna",
+    "लजान्या शीट्स"
+   ]
+  },
+  "egg_noodles": {
+   "name": "एग नूडल्स",
+   "aka": [
+    "egg noodles",
+    "noodles"
+   ]
+  },
+  "hakka_noodles": {
+   "name": "हक्का नूडल्स",
+   "aka": [
+    "hakka noodles",
+    "chowmein",
+    "चाउमीन",
+    "noodles"
+   ]
+  },
+  "ramen_noodles": {
+   "name": "रामेन नूडल्स",
+   "aka": [
+    "ramen"
+   ]
+  },
+  "udon": {
+   "name": "उडोन नूडल्स",
+   "aka": [
+    "udon"
+   ]
+  },
+  "soba": {
+   "name": "सोबा नूडल्स",
+   "aka": [
+    "soba"
+   ]
+  },
+  "rice_noodles": {
+   "name": "चपटे राइस नूडल्स",
+   "aka": [
+    "rice noodles"
+   ]
+  },
+  "rice_vermicelli": {
+   "name": "चावल की सेंवई",
+   "aka": [
+    "rice vermicelli",
+    "chawal sevai"
+   ]
+  },
+  "glass_noodles": {
+   "name": "ग्लास नूडल्स",
+   "aka": [
+    "glass noodles"
+   ]
+  },
+  "wheat_vermicelli": {
+   "name": "सेंवई",
+   "aka": [
+    "seviyan",
+    "sevaiyan",
+    "sewai",
+    "सेवइयाँ",
+    "vermicelli"
+   ]
+  },
+  "rice_paper": {
+   "name": "राइस पेपर (रैपर)",
+   "aka": [
+    "rice paper"
+   ]
+  },
+  "dumpling_wrappers": {
+   "name": "मोमो रैपर (डम्पलिंग शीट)",
+   "aka": [
+    "momo wrapper",
+    "dumpling wrappers"
+   ]
+  },
+  "spring_roll_wrappers": {
+   "name": "स्प्रिंग रोल शीट (समोसा पट्टी)",
+   "aka": [
+    "samosa patti",
+    "spring roll sheets"
+   ]
+  },
+  "phyllo_dough": {
+   "name": "फ़िलो पेस्ट्री",
+   "aka": [
+    "filo",
+    "phyllo",
+    "फिलो पेस्ट्री"
+   ]
+  },
+  "puff_pastry": {
+   "name": "पफ़ पेस्ट्री",
+   "aka": [
+    "puff pastry",
+    "khari",
+    "पफ पेस्ट्री"
+   ]
+  },
+  "white_bread": {
+   "name": "ब्रेड (सफ़ेद)",
+   "aka": [
+    "bread",
+    "double roti",
+    "डबल रोटी",
+    "ब्रेड (सफेद)"
+   ]
+  },
+  "whole_wheat_bread": {
+   "name": "ब्राउन ब्रेड (आटा ब्रेड)",
+   "aka": [
+    "brown bread",
+    "atta bread"
+   ]
+  },
+  "pav": {
+   "name": "पाव",
+   "aka": [
+    "pav",
+    "pao",
+    "ladi pav",
+    "बन"
+   ]
+  },
+  "burger_buns": {
+   "name": "बर्गर बन",
+   "aka": [
+    "burger bun"
+   ]
+  },
+  "baguette": {
+   "name": "बैगेट (फ़्रेंच ब्रेड)",
+   "aka": [
+    "baguette",
+    "french bread",
+    "बैगेट (फ्रेंच ब्रेड)"
+   ]
+  },
+  "rye_bread": {
+   "name": "राई ब्रेड",
+   "aka": [
+    "rye bread"
+   ]
+  },
+  "pita_bread": {
+   "name": "पीटा ब्रेड",
+   "aka": [
+    "pita",
+    "khubz"
+   ]
+  },
+  "flour_tortillas": {
+   "name": "मैदे की टॉर्टिया",
+   "aka": [
+    "tortilla",
+    "wraps",
+    "रैप"
+   ]
+  },
+  "corn_tortillas": {
+   "name": "मक्की की टॉर्टिया",
+   "aka": [
+    "corn tortilla"
+   ]
+  },
+  "breadcrumbs": {
+   "name": "ब्रेडक्रम्ब्स",
+   "aka": [
+    "breadcrumbs",
+    "panko",
+    "ब्रेड का चूरा"
+   ]
+  },
+  "ladyfingers": {
+   "name": "लेडीफ़िंगर बिस्किट",
+   "aka": [
+    "ladyfingers",
+    "savoiardi",
+    "लेडीफिंगर बिस्किट"
+   ]
+  },
+  "puri_shells": {
+   "name": "गोलगप्पे की पूरी",
+   "aka": [
+    "golgappa",
+    "pani puri",
+    "puchka",
+    "पानी पूरी",
+    "पुचका"
+   ]
+  },
+  "toor_dal": {
+   "name": "अरहर दाल (तूर दाल)",
+   "aka": [
+    "arhar",
+    "toor",
+    "tuvar",
+    "tur dal",
+    "तुअर दाल"
+   ]
+  },
+  "moong_dal": {
+   "name": "मूंग दाल (धुली)",
+   "aka": [
+    "moong dal",
+    "dhuli moong",
+    "peeli moong",
+    "मूँग दाल"
+   ]
+  },
+  "green_moong": {
+   "name": "साबुत हरी मूंग",
+   "aka": [
+    "sabut moong",
+    "hari moong",
+    "मूँग"
+   ]
+  },
+  "masoor_dal": {
+   "name": "मसूर दाल (लाल)",
+   "aka": [
+    "masoor",
+    "lal masoor",
+    "masur"
+   ]
+  },
+  "brown_lentils": {
+   "name": "साबुत मसूर",
+   "aka": [
+    "sabut masoor",
+    "kali masoor"
+   ]
+  },
+  "urad_dal": {
+   "name": "उड़द दाल (धुली)",
+   "aka": [
+    "urad dal",
+    "dhuli urad",
+    "उरद दाल",
+    "उडद दाल (धुली)"
+   ]
+  },
+  "whole_urad": {
+   "name": "साबुत काली उड़द",
+   "aka": [
+    "sabut urad",
+    "kali dal",
+    "maa ki dal",
+    "माँ की दाल",
+    "साबुत काली उडद"
+   ]
+  },
+  "chana_dal": {
+   "name": "चना दाल",
+   "aka": [
+    "chana dal",
+    "chane ki dal"
+   ]
+  },
+  "kala_chana": {
+   "name": "काला चना",
+   "aka": [
+    "kala chana",
+    "desi chana",
+    "काले चने"
+   ]
+  },
+  "chickpeas": {
+   "name": "काबुली चना (छोले)",
+   "aka": [
+    "kabuli chana",
+    "chole",
+    "chhole",
+    "safed chana",
+    "छोले"
+   ]
+  },
+  "canned_chickpeas": {
+   "name": "डिब्बाबंद काबुली चना",
+   "aka": [
+    "canned chickpeas",
+    "उबले छोले"
+   ]
+  },
+  "rajma": {
+   "name": "राजमा",
+   "aka": [
+    "rajma",
+    "rajmah"
+   ]
+  },
+  "black_beans": {
+   "name": "काली राजमा (ब्लैक बीन्स)",
+   "aka": [
+    "black beans"
+   ]
+  },
+  "canned_black_beans": {
+   "name": "डिब्बाबंद ब्लैक बीन्स",
+   "aka": [
+    "canned black beans"
+   ]
+  },
+  "pinto_beans": {
+   "name": "पिंटो बीन्स (चित्रा राजमा)",
+   "aka": [
+    "pinto beans",
+    "chitra rajma"
+   ]
+  },
+  "white_beans": {
+   "name": "सफ़ेद राजमा (व्हाइट बीन्स)",
+   "aka": [
+    "safed rajma",
+    "white beans",
+    "सफेद राजमा (व्हाइट बीन्स)"
+   ]
+  },
+  "baked_beans": {
+   "name": "बेक्ड बीन्स (डिब्बाबंद)",
+   "aka": [
+    "baked beans"
+   ]
+  },
+  "black_eyed_peas": {
+   "name": "लोबिया",
+   "aka": [
+    "lobia",
+    "chawli",
+    "rongi",
+    "चौली",
+    "रोंगी"
+   ]
+  },
+  "fava_beans": {
+   "name": "सूखी बाकला (फ़ावा बीन्स)",
+   "aka": [
+    "bakla",
+    "fava beans",
+    "ful",
+    "सूखी बाकला (फावा बीन्स)"
+   ]
+  },
+  "yellow_split_peas": {
+   "name": "पीली मटर दाल",
+   "aka": [
+    "matar dal",
+    "peeli matar"
+   ]
+  },
+  "dried_white_peas": {
+   "name": "सफ़ेद मटर (सूखी)",
+   "aka": [
+    "safed matar",
+    "safed vatana",
+    "sukhe matar",
+    "ragda",
+    "सूखी मटर",
+    "सफेद मटर (सूखी)"
+   ]
+  },
+  "moth_beans": {
+   "name": "मोठ",
+   "aka": [
+    "moth",
+    "matki",
+    "मटकी"
+   ]
+  },
+  "horse_gram": {
+   "name": "कुलथी",
+   "aka": [
+    "kulthi",
+    "gahat",
+    "गहत"
+   ]
+  },
+  "adzuki_beans": {
+   "name": "अदुकी बीन्स (लाल चौली)",
+   "aka": [
+    "adzuki",
+    "red beans"
+   ]
+  },
+  "soybeans": {
+   "name": "सोयाबीन (सूखी)",
+   "aka": [
+    "soyabean",
+    "soybean",
+    "bhatmas"
+   ]
+  },
+  "soya_chunks": {
+   "name": "सोया चंक्स (सोया बड़ी)",
+   "aka": [
+    "soya chunks",
+    "soya badi",
+    "nutrela",
+    "न्यूट्रेला",
+    "सोया चंक्स (सोया बडी)"
+   ]
+  },
+  "tofu": {
+   "name": "टोफ़ू",
+   "aka": [
+    "tofu",
+    "टोफू"
+   ]
+  },
+  "silken_tofu": {
+   "name": "सिल्कन टोफ़ू (नरम टोफ़ू)",
+   "aka": [
+    "silken tofu",
+    "soft tofu",
+    "सिल्कन टोफू (नरम टोफू)"
+   ]
+  },
+  "tempeh": {
+   "name": "टेम्पे",
+   "aka": [
+    "tempeh"
+   ]
+  },
+  "besan": {
+   "name": "बेसन",
+   "aka": [
+    "besan",
+    "chane ka atta",
+    "gram flour"
+   ]
+  },
+  "sattu": {
+   "name": "सत्तू",
+   "aka": [
+    "sattu",
+    "chane ka sattu"
+   ]
+  },
+  "roasted_chana_dal": {
+   "name": "भुने चने (दालिया)",
+   "aka": [
+    "bhuna chana",
+    "bhune chane",
+    "daliya chana",
+    "फुटाना"
+   ]
+  },
+  "papad": {
+   "name": "पापड़",
+   "aka": [
+    "papad",
+    "papar",
+    "पापड"
+   ]
+  },
+  "sev": {
+   "name": "सेव (भुजिया)",
+   "aka": [
+    "sev",
+    "bhujia",
+    "भुजिया"
+   ]
+  },
+  "boondi": {
+   "name": "बूंदी",
+   "aka": [
+    "boondi",
+    "bundi",
+    "बूँदी"
+   ]
+  },
+  "chicken_whole": {
+   "name": "पूरा चिकन",
+   "aka": [
+    "murgi",
+    "murga",
+    "chicken",
+    "मुर्गा"
+   ]
+  },
+  "chicken_curry_cut": {
+   "name": "चिकन करी कट (हड्डी वाला)",
+   "aka": [
+    "chicken",
+    "murgh",
+    "murga",
+    "मुर्गा"
+   ]
+  },
+  "chicken_breast": {
+   "name": "चिकन ब्रेस्ट (बोनलेस)",
+   "aka": [
+    "boneless chicken",
+    "chicken breast"
+   ]
+  },
+  "chicken_thigh": {
+   "name": "चिकन थाई (बोनलेस)",
+   "aka": [
+    "chicken thigh",
+    "boneless thigh"
+   ]
+  },
+  "chicken_drumstick": {
+   "name": "चिकन ड्रमस्टिक (टंगड़ी)",
+   "aka": [
+    "tangdi",
+    "tangri",
+    "drumstick",
+    "टंगड़ी",
+    "चिकन ड्रमस्टिक (टंगडी)",
+    "टंगडी"
+   ]
+  },
+  "chicken_wings": {
+   "name": "चिकन विंग्स",
+   "aka": [
+    "chicken wings",
+    "lollipop"
+   ]
+  },
+  "chicken_mince": {
+   "name": "चिकन कीमा",
+   "aka": [
+    "chicken keema",
+    "chicken mince"
+   ]
+  },
+  "chicken_liver": {
+   "name": "चिकन कलेजी",
+   "aka": [
+    "kaleji",
+    "chicken liver",
+    "कलेजी"
+   ]
+  },
+  "duck": {
+   "name": "बत्तख़",
+   "aka": [
+    "batakh",
+    "duck",
+    "बतख",
+    "बत्तख"
+   ]
+  },
+  "turkey": {
+   "name": "टर्की (पूरा)",
+   "aka": [
+    "turkey"
+   ]
+  },
+  "mutton": {
+   "name": "मटन (करी कट)",
+   "aka": [
+    "mutton",
+    "gosht",
+    "bakre ka gosht",
+    "गोश्त"
+   ]
+  },
+  "mutton_boneless": {
+   "name": "मटन (बोनलेस)",
+   "aka": [
+    "boneless mutton",
+    "boti",
+    "pasanda",
+    "बोटी"
+   ]
+  },
+  "mutton_mince": {
+   "name": "मटन कीमा",
+   "aka": [
+    "keema",
+    "qeema",
+    "kheema",
+    "कीमा"
+   ]
+  },
+  "goat_trotters": {
+   "name": "पाये",
+   "aka": [
+    "paya",
+    "paye",
+    "पाया"
+   ]
+  },
+  "lamb": {
+   "name": "भेड़ का गोश्त (लैम्ब)",
+   "aka": [
+    "lamb",
+    "bhed ka gosht",
+    "भेड का गोश्त (लैम्ब)"
+   ]
+  },
+  "lamb_mince": {
+   "name": "लैम्ब कीमा",
+   "aka": [
+    "lamb mince",
+    "keema"
+   ]
+  },
+  "lamb_chops": {
+   "name": "लैम्ब चॉप्स",
+   "aka": [
+    "lamb chops",
+    "mutton chops",
+    "मटन चॉप"
+   ]
+  },
+  "lamb_shank": {
+   "name": "नल्ली (लैम्ब शैंक)",
+   "aka": [
+    "nalli",
+    "lamb shank"
+   ]
+  },
+  "beef": {
+   "name": "बीफ़ (स्ट्यू कट)",
+   "aka": [
+    "beef",
+    "bade ka gosht",
+    "buff",
+    "बीफ (स्ट्यू कट)"
+   ]
+  },
+  "beef_steak": {
+   "name": "बीफ़ स्टेक",
+   "aka": [
+    "steak",
+    "beef steak",
+    "बीफ स्टेक"
+   ]
+  },
+  "beef_mince": {
+   "name": "बीफ़ कीमा",
+   "aka": [
+    "beef keema",
+    "beef mince",
+    "बीफ कीमा"
+   ]
+  },
+  "beef_brisket": {
+   "name": "बीफ़ ब्रिस्केट",
+   "aka": [
+    "brisket",
+    "बीफ ब्रिस्केट"
+   ]
+  },
+  "beef_short_ribs": {
+   "name": "बीफ़ शॉर्ट रिब्स",
+   "aka": [
+    "short ribs",
+    "बीफ शॉर्ट रिब्स"
+   ]
+  },
+  "oxtail": {
+   "name": "ऑक्सटेल (बैल की पूँछ)",
+   "aka": [
+    "oxtail"
+   ]
+  },
+  "corned_beef": {
+   "name": "कॉर्न्ड बीफ़",
+   "aka": [
+    "corned beef",
+    "कॉर्न्ड बीफ"
+   ]
+  },
+  "veal": {
+   "name": "वील कटलेट",
+   "aka": [
+    "veal"
+   ]
+  },
+  "pork": {
+   "name": "पोर्क (सूअर का गोश्त)",
+   "aka": [
+    "pork",
+    "suar ka gosht"
+   ]
+  },
+  "pork_belly": {
+   "name": "पोर्क बेली",
+   "aka": [
+    "pork belly"
+   ]
+  },
+  "pork_mince": {
+   "name": "पोर्क कीमा",
+   "aka": [
+    "pork mince"
+   ]
+  },
+  "pork_chops": {
+   "name": "पोर्क चॉप्स",
+   "aka": [
+    "pork chops"
+   ]
+  },
+  "pork_ribs": {
+   "name": "पोर्क रिब्स",
+   "aka": [
+    "pork ribs"
+   ]
+  },
+  "bacon": {
+   "name": "बेकन",
+   "aka": [
+    "bacon"
+   ]
+  },
+  "ham": {
+   "name": "हैम",
+   "aka": [
+    "ham"
+   ]
+  },
+  "prosciutto": {
+   "name": "प्रोशूतो (सूखा हैम)",
+   "aka": [
+    "prosciutto"
+   ]
+  },
+  "chorizo": {
+   "name": "चोरिज़ो सॉसेज",
+   "aka": [
+    "chorizo",
+    "चोरिजो सॉसेज"
+   ]
+  },
+  "pork_sausage": {
+   "name": "पोर्क सॉसेज",
+   "aka": [
+    "sausage",
+    "सॉसेज"
+   ]
+  },
+  "smoked_sausage": {
+   "name": "स्मोक्ड सॉसेज",
+   "aka": [
+    "smoked sausage"
+   ]
+  },
+  "frankfurter": {
+   "name": "फ़्रैंकफ़र्टर (हॉट डॉग सॉसेज)",
+   "aka": [
+    "hot dog",
+    "frankfurter",
+    "फ्रैंकफर्टर (हॉट डॉग सॉसेज)"
+   ]
+  },
+  "pepperoni": {
+   "name": "पेपरोनी",
+   "aka": [
+    "pepperoni",
+    "salami",
+    "सलामी"
+   ]
+  },
+  "chinese_sausage": {
+   "name": "चाइनीज़ सॉसेज (लाप चोंग)",
+   "aka": [
+    "chinese sausage",
+    "चाइनीज सॉसेज (लाप चोंग)"
+   ]
+  },
+  "rohu": {
+   "name": "रोहू मछली",
+   "aka": [
+    "rohu",
+    "rui",
+    "रोहू"
+   ]
+  },
+  "hilsa": {
+   "name": "हिल्सा (इलिश)",
+   "aka": [
+    "hilsa",
+    "ilish",
+    "इलिश"
+   ]
+  },
+  "pomfret": {
+   "name": "पॉमफ़्रेट (पापलेट)",
+   "aka": [
+    "pomfret",
+    "paplet",
+    "पापलेट",
+    "पॉमफ्रेट (पापलेट)"
+   ]
+  },
+  "surmai": {
+   "name": "सुरमई",
+   "aka": [
+    "surmai",
+    "seer fish",
+    "kingfish"
+   ]
+  },
+  "mackerel": {
+   "name": "बांगड़ा (मैकरल)",
+   "aka": [
+    "bangda",
+    "mackerel",
+    "बांगडा",
+    "बांगडा (मैकरल)"
+   ]
+  },
+  "sardines": {
+   "name": "सार्डिन (ताज़ी)",
+   "aka": [
+    "sardine",
+    "tarli",
+    "mathi",
+    "सार्डिन (ताजी)"
+   ]
+  },
+  "basa": {
+   "name": "बासा मछली",
+   "aka": [
+    "basa"
+   ]
+  },
+  "barramundi": {
+   "name": "भेटकी मछली",
+   "aka": [
+    "bhetki",
+    "bekti",
+    "भेकटी"
+   ]
+  },
+  "salmon": {
+   "name": "सैल्मन मछली",
+   "aka": [
+    "salmon"
+   ]
+  },
+  "smoked_salmon": {
+   "name": "स्मोक्ड सैल्मन",
+   "aka": [
+    "smoked salmon"
+   ]
+  },
+  "tuna": {
+   "name": "टूना मछली (ताज़ी)",
+   "aka": [
+    "tuna",
+    "टूना मछली (ताजी)"
+   ]
+  },
+  "canned_tuna": {
+   "name": "डिब्बाबंद टूना",
+   "aka": [
+    "canned tuna"
+   ]
+  },
+  "cod": {
+   "name": "कॉड (सफ़ेद मछली)",
+   "aka": [
+    "cod",
+    "white fish",
+    "कॉड (सफेद मछली)"
+   ]
+  },
+  "tilapia": {
+   "name": "तिलापिया मछली",
+   "aka": [
+    "tilapia"
+   ]
+  },
+  "catfish": {
+   "name": "मांगुर मछली (कैटफ़िश)",
+   "aka": [
+    "magur",
+    "singhi",
+    "catfish",
+    "सिंघी",
+    "मांगुर मछली (कैटफिश)"
+   ]
+  },
+  "snapper": {
+   "name": "रेड स्नैपर मछली",
+   "aka": [
+    "snapper"
+   ]
+  },
+  "herring": {
+   "name": "हेरिंग मछली",
+   "aka": [
+    "herring"
+   ]
+  },
+  "anchovies": {
+   "name": "एंचोवी (ताज़ी नेत्तली)",
+   "aka": [
+    "anchovies",
+    "nethili",
+    "एंचोवी (ताजी नेत्तली)"
+   ]
+  },
+  "anchovy_fillets": {
+   "name": "एंचोवी फ़िले (तेल में)",
+   "aka": [
+    "anchovy",
+    "एंचोवी फिले (तेल में)"
+   ]
+  },
+  "dried_anchovies": {
+   "name": "सूखी एंचोवी",
+   "aka": [
+    "dried anchovies"
+   ]
+  },
+  "dried_fish": {
+   "name": "सूखी नमकीन मछली",
+   "aka": [
+    "sukhi machhi",
+    "sukha bombil",
+    "सूखी मछली"
+   ]
+  },
+  "salt_cod": {
+   "name": "नमकीन कॉड मछली",
+   "aka": [
+    "salt cod",
+    "bacalhau"
+   ]
+  },
+  "prawns": {
+   "name": "झींगा",
+   "aka": [
+    "jhinga",
+    "jheenga",
+    "prawns",
+    "shrimp",
+    "झींगे"
+   ]
+  },
+  "tiger_prawns": {
+   "name": "बड़े झींगे (टाइगर प्रॉन)",
+   "aka": [
+    "tiger prawns",
+    "jumbo prawns",
+    "golda chingri",
+    "बडे झींगे (टाइगर प्रॉन)"
+   ]
+  },
+  "dried_shrimp": {
+   "name": "सूखे झींगे",
+   "aka": [
+    "sukka jhinga",
+    "dried shrimp",
+    "sukhat"
+   ]
+  },
+  "crab": {
+   "name": "केकड़ा",
+   "aka": [
+    "kekda",
+    "crab",
+    "केकडा"
+   ]
+  },
+  "lobster": {
+   "name": "लॉबस्टर",
+   "aka": [
+    "lobster"
+   ]
+  },
+  "squid": {
+   "name": "स्क्विड (कैलामारी)",
+   "aka": [
+    "squid",
+    "calamari"
+   ]
+  },
+  "octopus": {
+   "name": "ऑक्टोपस",
+   "aka": [
+    "octopus"
+   ]
+  },
+  "mussels": {
+   "name": "मसल्स (सीपी)",
+   "aka": [
+    "mussels",
+    "सीपी"
+   ]
+  },
+  "clams": {
+   "name": "सीप (क्लैम्स)",
+   "aka": [
+    "clams",
+    "tisrya"
+   ]
+  },
+  "vegetable_oil": {
+   "name": "रिफ़ाइंड तेल",
+   "aka": [
+    "refined oil",
+    "tel",
+    "cooking oil",
+    "तेल",
+    "सूरजमुखी तेल",
+    "रिफाइंड तेल"
+   ]
+  },
+  "mustard_oil": {
+   "name": "सरसों का तेल",
+   "aka": [
+    "sarson ka tel",
+    "sarso tel",
+    "kachi ghani"
+   ]
+  },
+  "coconut_oil": {
+   "name": "नारियल तेल",
+   "aka": [
+    "nariyal tel",
+    "coconut oil"
+   ]
+  },
+  "groundnut_oil": {
+   "name": "मूंगफली का तेल",
+   "aka": [
+    "moongphali ka tel",
+    "groundnut oil",
+    "peanut oil"
+   ]
+  },
+  "sesame_oil": {
+   "name": "तिल का तेल",
+   "aka": [
+    "til ka tel",
+    "gingelly oil"
+   ]
+  },
+  "toasted_sesame_oil": {
+   "name": "भुने तिल का तेल",
+   "aka": [
+    "toasted sesame oil"
+   ]
+  },
+  "olive_oil": {
+   "name": "ज़ैतून का तेल (ऑलिव ऑयल)",
+   "aka": [
+    "olive oil",
+    "zaitoon ka tel",
+    "जैतून तेल",
+    "जैतून का तेल (ऑलिव ऑयल)"
+   ]
+  },
+  "red_palm_oil": {
+   "name": "लाल पाम ऑयल",
+   "aka": [
+    "palm oil"
+   ]
+  },
+  "chili_oil": {
+   "name": "चिली ऑयल (मिर्च का तेल)",
+   "aka": [
+    "chili oil",
+    "chilli oil"
+   ]
+  },
+  "white_vinegar": {
+   "name": "सिरका",
+   "aka": [
+    "sirka",
+    "vinegar",
+    "सफ़ेद सिरका",
+    "सफेद सिरका"
+   ]
+  },
+  "apple_cider_vinegar": {
+   "name": "सेब का सिरका",
+   "aka": [
+    "apple cider vinegar",
+    "seb ka sirka"
+   ]
+  },
+  "rice_vinegar": {
+   "name": "चावल का सिरका",
+   "aka": [
+    "rice vinegar"
+   ]
+  },
+  "red_wine_vinegar": {
+   "name": "रेड वाइन विनेगर",
+   "aka": [
+    "red wine vinegar"
+   ]
+  },
+  "balsamic_vinegar": {
+   "name": "बाल्सेमिक विनेगर",
+   "aka": [
+    "balsamic"
+   ]
+  },
+  "malt_vinegar": {
+   "name": "माल्ट विनेगर",
+   "aka": [
+    "malt vinegar"
+   ]
+  },
+  "black_vinegar": {
+   "name": "चाइनीज़ काला सिरका",
+   "aka": [
+    "black vinegar",
+    "चाइनीज काला सिरका"
+   ]
+  },
+  "soy_sauce": {
+   "name": "सोया सॉस",
+   "aka": [
+    "soy sauce",
+    "soya sauce"
+   ]
+  },
+  "dark_soy_sauce": {
+   "name": "डार्क सोया सॉस",
+   "aka": [
+    "dark soy sauce"
+   ]
+  },
+  "kecap_manis": {
+   "name": "मीठा सोया सॉस (केचाप मानिस)",
+   "aka": [
+    "kecap manis",
+    "sweet soy"
+   ]
+  },
+  "fish_sauce": {
+   "name": "फ़िश सॉस",
+   "aka": [
+    "fish sauce",
+    "फिश सॉस"
+   ]
+  },
+  "oyster_sauce": {
+   "name": "ऑयस्टर सॉस",
+   "aka": [
+    "oyster sauce"
+   ]
+  },
+  "hoisin_sauce": {
+   "name": "होइसिन सॉस",
+   "aka": [
+    "hoisin"
+   ]
+  },
+  "doubanjiang": {
+   "name": "चिली बीन पेस्ट (दोबानजियांग)",
+   "aka": [
+    "doubanjiang",
+    "chili bean paste"
+   ]
+  },
+  "fermented_black_beans": {
+   "name": "ख़मीर वाली काली सोयाबीन (डौची)",
+   "aka": [
+    "douchi",
+    "fermented black beans",
+    "खमीर वाली काली सोयाबीन (डौची)"
+   ]
+  },
+  "gochujang": {
+   "name": "गोचुजांग (कोरियाई मिर्च पेस्ट)",
+   "aka": [
+    "gochujang"
+   ]
+  },
+  "doenjang": {
+   "name": "दोएनजांग (कोरियाई सोयाबीन पेस्ट)",
+   "aka": [
+    "doenjang"
+   ]
+  },
+  "miso": {
+   "name": "मिसो पेस्ट",
+   "aka": [
+    "miso"
+   ]
+  },
+  "mirin": {
+   "name": "मिरिन",
+   "aka": [
+    "mirin"
+   ]
+  },
+  "sake": {
+   "name": "साके (कुकिंग राइस वाइन)",
+   "aka": [
+    "sake",
+    "rice wine"
+   ]
+  },
+  "shaoxing_wine": {
+   "name": "शाओशिंग वाइन",
+   "aka": [
+    "shaoxing wine"
+   ]
+  },
+  "sweet_chili_sauce": {
+   "name": "स्वीट चिली सॉस",
+   "aka": [
+    "sweet chili sauce"
+   ]
+  },
+  "sriracha": {
+   "name": "रेड चिली सॉस",
+   "aka": [
+    "red chilli sauce",
+    "chilli sauce",
+    "sriracha",
+    "लाल मिर्च सॉस"
+   ]
+  },
+  "green_chili_sauce": {
+   "name": "ग्रीन चिली सॉस",
+   "aka": [
+    "green chilli sauce",
+    "hari mirch sauce",
+    "हरी मिर्च सॉस"
+   ]
+  },
+  "hot_sauce": {
+   "name": "हॉट सॉस",
+   "aka": [
+    "hot sauce",
+    "tabasco"
+   ]
+  },
+  "sambal_oelek": {
+   "name": "सम्बल (मिर्च पेस्ट)",
+   "aka": [
+    "sambal",
+    "chili paste"
+   ]
+  },
+  "shrimp_paste": {
+   "name": "झींगा पेस्ट (बेलाकन)",
+   "aka": [
+    "shrimp paste",
+    "belacan"
+   ]
+  },
+  "red_curry_paste": {
+   "name": "थाई रेड करी पेस्ट",
+   "aka": [
+    "red curry paste"
+   ]
+  },
+  "green_curry_paste": {
+   "name": "थाई ग्रीन करी पेस्ट",
+   "aka": [
+    "green curry paste"
+   ]
+  },
+  "japanese_curry_roux": {
+   "name": "जापानी करी रू (करी क्यूब)",
+   "aka": [
+    "japanese curry",
+    "curry roux"
+   ]
+  },
+  "dashi": {
+   "name": "दाशी (जापानी स्टॉक)",
+   "aka": [
+    "dashi"
+   ]
+  },
+  "bonito_flakes": {
+   "name": "बोनिटो फ़्लेक्स (कात्सुओबुशी)",
+   "aka": [
+    "bonito",
+    "katsuobushi",
+    "बोनिटो फ्लेक्स (कात्सुओबुशी)"
+   ]
+  },
+  "kombu": {
+   "name": "कोम्बु (सूखा समुद्री शैवाल)",
+   "aka": [
+    "kombu",
+    "kelp"
+   ]
+  },
+  "nori": {
+   "name": "नोरी शीट (समुद्री शैवाल)",
+   "aka": [
+    "nori",
+    "seaweed"
+   ]
+  },
+  "wakame": {
+   "name": "वाकामे (सूखा समुद्री शैवाल)",
+   "aka": [
+    "wakame",
+    "seaweed"
+   ]
+  },
+  "worcestershire_sauce": {
+   "name": "वूस्टरशायर सॉस",
+   "aka": [
+    "worcestershire sauce"
+   ]
+  },
+  "tomato_ketchup": {
+   "name": "टमाटर केचप (टोमैटो सॉस)",
+   "aka": [
+    "ketchup",
+    "tomato sauce",
+    "टोमैटो सॉस",
+    "sauce"
+   ]
+  },
+  "bbq_sauce": {
+   "name": "बारबेक्यू सॉस",
+   "aka": [
+    "bbq sauce"
+   ]
+  },
+  "mayonnaise": {
+   "name": "मेयोनेज़",
+   "aka": [
+    "mayo",
+    "mayonnaise",
+    "मेयो",
+    "मेयोनेज"
+   ]
+  },
+  "prepared_mustard": {
+   "name": "मस्टर्ड सॉस (राई का सॉस)",
+   "aka": [
+    "mustard sauce",
+    "kasundi",
+    "कसुंदी"
+   ]
+  },
+  "harissa": {
+   "name": "हरीसा",
+   "aka": [
+    "harissa"
+   ]
+  },
+  "chipotle_in_adobo": {
+   "name": "अडोबो में चिपोटले मिर्च",
+   "aka": [
+    "chipotle"
+   ]
+  },
+  "aji_amarillo_paste": {
+   "name": "आही अमारियो पेस्ट (पीली मिर्च)",
+   "aka": [
+    "aji amarillo"
+   ]
+  },
+  "tahini": {
+   "name": "ताहिनी (तिल का पेस्ट)",
+   "aka": [
+    "tahini",
+    "til paste"
+   ]
+  },
+  "peanut_butter": {
+   "name": "पीनट बटर",
+   "aka": [
+    "peanut butter",
+    "moongphali makhan"
+   ]
+  },
+  "pomegranate_molasses": {
+   "name": "अनार का शीरा",
+   "aka": [
+    "anar sheera",
+    "pomegranate molasses"
+   ]
+  },
+  "tamarind": {
+   "name": "इमली",
+   "aka": [
+    "imli",
+    "imlee"
+   ]
+  },
+  "tamarind_paste": {
+   "name": "इमली का पेस्ट",
+   "aka": [
+    "imli paste",
+    "imli ka gooda",
+    "इमली गूदा"
+   ]
+  },
+  "ginger_garlic_paste": {
+   "name": "अदरक-लहसुन पेस्ट",
+   "aka": [
+    "adrak lehsun paste",
+    "ginger garlic paste",
+    "अदरक लहसुन"
+   ]
+  },
+  "fried_onions": {
+   "name": "तले प्याज़ (बिरिस्ता)",
+   "aka": [
+    "birista",
+    "barista",
+    "tale pyaz",
+    "तला प्याज",
+    "तले प्याज (बिरिस्ता)"
+   ]
+  },
+  "mango_pickle": {
+   "name": "आम का अचार",
+   "aka": [
+    "aam ka achar",
+    "achar",
+    "आचार"
+   ]
+  },
+  "kimchi": {
+   "name": "किमची",
+   "aka": [
+    "kimchi"
+   ]
+  },
+  "sauerkraut": {
+   "name": "सॉवरक्राउट (खट्टी पत्ता गोभी)",
+   "aka": [
+    "sauerkraut"
+   ]
+  },
+  "dill_pickles": {
+   "name": "खीरे का अचार (गर्किन)",
+   "aka": [
+    "gherkins",
+    "pickle"
+   ]
+  },
+  "preserved_lemon": {
+   "name": "नमक में रखे नींबू",
+   "aka": [
+    "preserved lemon",
+    "नींबू अचार"
+   ]
+  },
+  "olives": {
+   "name": "ज़ैतून (ऑलिव)",
+   "aka": [
+    "olives",
+    "zaitoon",
+    "जैतून",
+    "जैतून (ऑलिव)"
+   ]
+  },
+  "capers": {
+   "name": "केपर्स",
+   "aka": [
+    "capers"
+   ]
+  },
+  "canned_ackee": {
+   "name": "एकी (डिब्बाबंद)",
+   "aka": [
+    "ackee"
+   ]
+  },
+  "canned_tomatoes": {
+   "name": "डिब्बाबंद टमाटर",
+   "aka": [
+    "canned tomatoes"
+   ]
+  },
+  "tomato_puree": {
+   "name": "टमाटर प्यूरी",
+   "aka": [
+    "tamatar puree",
+    "tomato puree"
+   ]
+  },
+  "tomato_paste": {
+   "name": "टमाटर पेस्ट",
+   "aka": [
+    "tomato paste"
+   ]
+  },
+  "chicken_stock": {
+   "name": "चिकन स्टॉक (यख़नी)",
+   "aka": [
+    "yakhni",
+    "chicken stock",
+    "यखनी",
+    "चिकन स्टॉक (यखनी)"
+   ]
+  },
+  "beef_stock": {
+   "name": "बीफ़ स्टॉक",
+   "aka": [
+    "beef stock",
+    "बीफ स्टॉक"
+   ]
+  },
+  "vegetable_stock": {
+   "name": "वेजिटेबल स्टॉक (सब्ज़ी का पानी)",
+   "aka": [
+    "veg stock",
+    "vegetable stock",
+    "वेजिटेबल स्टॉक (सब्जी का पानी)"
+   ]
+  },
+  "stock_cube": {
+   "name": "स्टॉक क्यूब (मैगी क्यूब)",
+   "aka": [
+    "stock cube",
+    "maggi cube",
+    "bouillon"
+   ]
+  },
+  "coconut_milk": {
+   "name": "नारियल का दूध",
+   "aka": [
+    "nariyal ka doodh",
+    "coconut milk"
+   ]
+  },
+  "coconut_cream": {
+   "name": "नारियल क्रीम (गाढ़ा नारियल दूध)",
+   "aka": [
+    "coconut cream",
+    "नारियल क्रीम (गाढा नारियल दूध)"
+   ]
+  },
+  "desiccated_coconut": {
+   "name": "सूखा नारियल (बुरादा)",
+   "aka": [
+    "sukha nariyal",
+    "khopra",
+    "copra",
+    "nariyal burada",
+    "खोपरा",
+    "गोला"
+   ]
+  },
+  "coconut_water": {
+   "name": "नारियल पानी",
+   "aka": [
+    "nariyal pani",
+    "coconut water"
+   ]
+  },
+  "sugar": {
+   "name": "चीनी",
+   "aka": [
+    "chini",
+    "cheeni",
+    "shakkar",
+    "शक्कर"
+   ]
+  },
+  "brown_sugar": {
+   "name": "ब्राउन शुगर",
+   "aka": [
+    "brown sugar",
+    "demerara"
+   ]
+  },
+  "powdered_sugar": {
+   "name": "पिसी चीनी",
+   "aka": [
+    "pisi chini",
+    "bura",
+    "icing sugar",
+    "बूरा"
+   ]
+  },
+  "jaggery": {
+   "name": "गुड़",
+   "aka": [
+    "gur",
+    "gud",
+    "गुड"
+   ]
+  },
+  "palm_sugar": {
+   "name": "ताड़ का गुड़ (नलेन गुड़)",
+   "aka": [
+    "nolen gur",
+    "palm jaggery",
+    "palm sugar",
+    "khajur gur",
+    "ताड का गुड (नलेन गुड)"
+   ]
+  },
+  "honey": {
+   "name": "शहद",
+   "aka": [
+    "shahad",
+    "shahed",
+    "madhu",
+    "मधु"
+   ]
+  },
+  "maple_syrup": {
+   "name": "मेपल सिरप",
+   "aka": [
+    "maple syrup"
+   ]
+  },
+  "golden_syrup": {
+   "name": "गोल्डन सिरप",
+   "aka": [
+    "golden syrup"
+   ]
+  },
+  "rose_syrup": {
+   "name": "गुलाब शरबत",
+   "aka": [
+    "gulab sharbat",
+    "rooh afza",
+    "रूह अफ़ज़ा",
+    "रूह अफजा"
+   ]
+  },
+  "gulkand": {
+   "name": "गुलकंद",
+   "aka": [
+    "gulkand",
+    "gulqand"
+   ]
+  },
+  "fruit_jam": {
+   "name": "फ्रूट जैम",
+   "aka": [
+    "jam",
+    "जैम"
+   ]
+  },
+  "dates": {
+   "name": "खजूर",
+   "aka": [
+    "khajur",
+    "khajoor"
+   ]
+  },
+  "baking_soda": {
+   "name": "मीठा सोडा (खाने का सोडा)",
+   "aka": [
+    "meetha soda",
+    "khane ka soda",
+    "baking soda",
+    "soda"
+   ]
+  },
+  "baking_powder": {
+   "name": "बेकिंग पाउडर",
+   "aka": [
+    "baking powder"
+   ]
+  },
+  "dry_yeast": {
+   "name": "ड्राई यीस्ट (ख़मीर)",
+   "aka": [
+    "yeast",
+    "khameer",
+    "खमीर",
+    "ड्राई यीस्ट (खमीर)"
+   ]
+  },
+  "cocoa_powder": {
+   "name": "कोको पाउडर",
+   "aka": [
+    "cocoa",
+    "cocoa powder"
+   ]
+  },
+  "dark_chocolate": {
+   "name": "डार्क चॉकलेट",
+   "aka": [
+    "dark chocolate",
+    "chocolate",
+    "चॉकलेट"
+   ]
+  },
+  "vanilla_extract": {
+   "name": "वनीला एसेंस",
+   "aka": [
+    "vanilla essence",
+    "vanilla"
+   ]
+  },
+  "gelatin": {
+   "name": "जिलेटिन",
+   "aka": [
+    "gelatin"
+   ]
+  },
+  "agar_agar": {
+   "name": "अगर-अगर (चाइना ग्रास)",
+   "aka": [
+    "china grass",
+    "agar agar"
+   ]
+  },
+  "cornstarch": {
+   "name": "कॉर्नफ़्लोर (मक्के का स्टार्च)",
+   "aka": [
+    "cornflour",
+    "corn flour",
+    "cornstarch",
+    "कॉर्न फ्लोर",
+    "कॉर्नफ्लोर (मक्के का स्टार्च)"
+   ]
+  },
+  "tapioca_starch": {
+   "name": "टैपिओका स्टार्च (साबूदाना आटा)",
+   "aka": [
+    "tapioca starch",
+    "sabudana atta"
+   ]
+  },
+  "custard_powder": {
+   "name": "कस्टर्ड पाउडर",
+   "aka": [
+    "custard powder"
+   ]
+  },
+  "saffron": {
+   "name": "केसर",
+   "aka": [
+    "kesar",
+    "zafran",
+    "ज़ाफ़रान",
+    "जाफरान"
+   ]
+  },
+  "rose_water": {
+   "name": "गुलाब जल",
+   "aka": [
+    "gulab jal",
+    "rose water"
+   ]
+  },
+  "kewra_water": {
+   "name": "केवड़ा जल",
+   "aka": [
+    "kewra",
+    "kewda",
+    "केवड़ा",
+    "केवडा जल",
+    "केवडा"
+   ]
+  },
+  "orange_blossom_water": {
+   "name": "संतरे के फूल का पानी",
+   "aka": [
+    "orange blossom water"
+   ]
+  },
+  "dried_hibiscus": {
+   "name": "सूखे गुड़हल के फूल",
+   "aka": [
+    "gudhal",
+    "hibiscus",
+    "सूखे गुडहल के फूल"
+   ]
+  },
+  "peanuts": {
+   "name": "मूंगफली",
+   "aka": [
+    "moongphali",
+    "mungfali",
+    "mungphali",
+    "मूँगफली"
+   ]
+  },
+  "cashews": {
+   "name": "काजू",
+   "aka": [
+    "kaju",
+    "cashew"
+   ]
+  },
+  "almonds": {
+   "name": "बादाम",
+   "aka": [
+    "badam",
+    "almond"
+   ]
+  },
+  "almond_flour": {
+   "name": "बादाम का आटा",
+   "aka": [
+    "badam atta",
+    "almond flour",
+    "badam powder"
+   ]
+  },
+  "pistachios": {
+   "name": "पिस्ता",
+   "aka": [
+    "pista",
+    "pistachio"
+   ]
+  },
+  "walnuts": {
+   "name": "अखरोट",
+   "aka": [
+    "akhrot",
+    "walnut"
+   ]
+  },
+  "pine_nuts": {
+   "name": "चिलगोज़ा",
+   "aka": [
+    "chilgoza",
+    "pine nuts",
+    "चिलगोजा"
+   ]
+  },
+  "pecans": {
+   "name": "पीकन नट्स",
+   "aka": [
+    "pecan"
+   ]
+  },
+  "candlenuts": {
+   "name": "कैंडलनट (केमिरी)",
+   "aka": [
+    "candlenut",
+    "kemiri"
+   ]
+  },
+  "chironji": {
+   "name": "चिरौंजी",
+   "aka": [
+    "chironji",
+    "charoli",
+    "चारोली"
+   ]
+  },
+  "makhana": {
+   "name": "मखाना",
+   "aka": [
+    "makhana",
+    "phool makhana",
+    "मखाने"
+   ]
+  },
+  "sesame_seeds": {
+   "name": "तिल (सफ़ेद)",
+   "aka": [
+    "til",
+    "safed til",
+    "तिल (सफेद)"
+   ]
+  },
+  "black_sesame_seeds": {
+   "name": "काले तिल",
+   "aka": [
+    "kala til",
+    "black til"
+   ]
+  },
+  "poppy_seeds": {
+   "name": "खसखस",
+   "aka": [
+    "khus khus",
+    "khaskhas",
+    "posto",
+    "पोस्तो"
+   ]
+  },
+  "melon_seeds": {
+   "name": "मगज़ (खरबूजे के बीज)",
+   "aka": [
+    "magaz",
+    "char magaz",
+    "kharbuja beej",
+    "मगज",
+    "मगज (खरबूजे के बीज)"
+   ]
+  },
+  "egusi": {
+   "name": "एगुसी (पिसे खरबूजे के बीज)",
+   "aka": [
+    "egusi"
+   ]
+  },
+  "pumpkin_seeds": {
+   "name": "कद्दू के बीज",
+   "aka": [
+    "kaddu ke beej",
+    "pumpkin seeds"
+   ]
+  },
+  "chia_seeds": {
+   "name": "चिया सीड्स",
+   "aka": [
+    "chia",
+    "chia seeds"
+   ]
+  },
+  "basil_seeds": {
+   "name": "सब्जा (तुकमरिया)",
+   "aka": [
+    "sabja",
+    "tukmaria",
+    "falooda seeds",
+    "तुकमलंगा"
+   ]
+  },
+  "raisins": {
+   "name": "किशमिश",
+   "aka": [
+    "kishmish",
+    "kismis",
+    "munakka",
+    "मुनक्का"
+   ]
+  },
+  "dried_apricots": {
+   "name": "सूखी ख़ुबानी",
+   "aka": [
+    "khubani",
+    "jardalu",
+    "खुबानी",
+    "सूखी खुबानी"
+   ]
+  },
+  "dried_figs": {
+   "name": "अंजीर",
+   "aka": [
+    "anjeer",
+    "anjir"
+   ]
+  },
+  "dried_barberries": {
+   "name": "ज़रिश्क (सूखी बारबेरी)",
+   "aka": [
+    "zereshk",
+    "barberries",
+    "जरिश्क (सूखी बारबेरी)"
+   ]
+  },
+  "ker_sangri": {
+   "name": "केर सांगरी",
+   "aka": [
+    "ker sangri",
+    "ker",
+    "sangri"
+   ]
+  },
+  "water": {
+   "name": "पानी",
+   "aka": [
+    "pani",
+    "paani",
+    "jal",
+    "जल"
+   ]
+  },
+  "ice": {
+   "name": "बर्फ़",
+   "aka": [
+    "barf",
+    "ice",
+    "बर्फ"
+   ]
+  },
+  "soda_water": {
+   "name": "सोडा वाटर",
+   "aka": [
+    "soda",
+    "soda water"
+   ]
+  },
+  "orange_juice": {
+   "name": "संतरे का जूस",
+   "aka": [
+    "santre ka ras",
+    "orange juice",
+    "संतरा जूस"
+   ]
+  },
+  "tea_leaves": {
+   "name": "चाय पत्ती",
+   "aka": [
+    "chai patti",
+    "chai",
+    "tea",
+    "चाय"
+   ]
+  },
+  "coffee_powder": {
+   "name": "कॉफ़ी पाउडर (फ़िल्टर कॉफ़ी)",
+   "aka": [
+    "coffee",
+    "filter coffee",
+    "कॉफी",
+    "कॉफी पाउडर (फिल्टर कॉफी)"
+   ]
+  },
+  "instant_coffee": {
+   "name": "इंस्टेंट कॉफ़ी",
+   "aka": [
+    "instant coffee",
+    "nescafe",
+    "कॉफी",
+    "इंस्टेंट कॉफी"
+   ]
+  },
+  "red_wine": {
+   "name": "रेड वाइन",
+   "aka": [
+    "red wine"
+   ]
+  },
+  "white_wine": {
+   "name": "व्हाइट वाइन",
+   "aka": [
+    "white wine"
+   ]
+  },
+  "beer": {
+   "name": "बीयर",
+   "aka": [
+    "beer"
+   ]
+  },
+  "onion": {
+   "name": "प्याज़",
+   "aka": [
+    "pyaz",
+    "pyaaz",
+    "kanda",
+    "प्याज",
+    "कांदा"
+   ]
+  },
+  "red_onion": {
+   "name": "लाल प्याज़",
+   "aka": [
+    "lal pyaz",
+    "red onion",
+    "प्याज",
+    "लाल प्याज"
+   ]
+  },
+  "shallot": {
+   "name": "छोटे प्याज़ (सांभर प्याज़)",
+   "aka": [
+    "chhote pyaz",
+    "sambar onion",
+    "shallots",
+    "छोटे प्याज (सांभर प्याज)"
+   ]
+  },
+  "spring_onion": {
+   "name": "हरा प्याज़",
+   "aka": [
+    "hara pyaz",
+    "spring onion",
+    "हरा प्याज"
+   ]
+  },
+  "leek": {
+   "name": "लीक (विलायती हरा प्याज़)",
+   "aka": [
+    "leek",
+    "लीक (विलायती हरा प्याज)"
+   ]
+  },
+  "chives": {
+   "name": "चाइव्स (हरा लहसुन)",
+   "aka": [
+    "chives",
+    "hara lehsun"
+   ]
+  },
+  "garlic": {
+   "name": "लहसुन",
+   "aka": [
+    "lehsun",
+    "lahsun",
+    "lasun",
+    "garlic"
+   ]
+  },
+  "ginger": {
+   "name": "अदरक",
+   "aka": [
+    "adrak",
+    "adrakh"
+   ]
+  },
+  "fresh_turmeric": {
+   "name": "कच्ची हल्दी",
+   "aka": [
+    "kachi haldi",
+    "haldi gaanth"
+   ]
+  },
+  "galangal": {
+   "name": "गैलंगल (थाई अदरक)",
+   "aka": [
+    "galangal"
+   ]
+  },
+  "potato": {
+   "name": "आलू",
+   "aka": [
+    "aloo",
+    "alu",
+    "batata"
+   ]
+  },
+  "baby_potato": {
+   "name": "छोटे आलू",
+   "aka": [
+    "chhote aloo",
+    "baby potato",
+    "dum aloo"
+   ]
+  },
+  "sweet_potato": {
+   "name": "शकरकंद",
+   "aka": [
+    "shakarkandi",
+    "shakarkand",
+    "शकरकंदी"
+   ]
+  },
+  "carrot": {
+   "name": "गाजर",
+   "aka": [
+    "gajar"
+   ]
+  },
+  "beetroot": {
+   "name": "चुकंदर",
+   "aka": [
+    "chukandar",
+    "beetroot"
+   ]
+  },
+  "radish": {
+   "name": "मूली",
+   "aka": [
+    "mooli",
+    "muli"
+   ]
+  },
+  "turnip": {
+   "name": "शलगम",
+   "aka": [
+    "shalgam",
+    "shaljam"
+   ]
+  },
+  "parsnip": {
+   "name": "पार्सनिप (सफ़ेद गाजर)",
+   "aka": [
+    "parsnip",
+    "पार्सनिप (सफेद गाजर)"
+   ]
+  },
+  "colocasia": {
+   "name": "अरबी",
+   "aka": [
+    "arbi",
+    "arvi",
+    "घुइयाँ"
+   ]
+  },
+  "elephant_yam": {
+   "name": "ज़िमीकंद (सूरन)",
+   "aka": [
+    "suran",
+    "jimikand",
+    "oal",
+    "सूरन",
+    "जिमीकंद",
+    "जिमीकंद (सूरन)"
+   ]
+  },
+  "yam": {
+   "name": "रतालू",
+   "aka": [
+    "ratalu",
+    "kand",
+    "yam"
+   ]
+  },
+  "cassava": {
+   "name": "कसावा (टैपिओका)",
+   "aka": [
+    "cassava",
+    "tapioca",
+    "kappa"
+   ]
+  },
+  "lotus_stem": {
+   "name": "कमल ककड़ी",
+   "aka": [
+    "kamal kakdi",
+    "nadru",
+    "bhe",
+    "भें",
+    "कमल ककडी"
+   ]
+  },
+  "water_chestnut": {
+   "name": "सिंघाड़ा",
+   "aka": [
+    "singhara",
+    "singhada",
+    "सिंघाडा"
+   ]
+  },
+  "tomato": {
+   "name": "टमाटर",
+   "aka": [
+    "tamatar",
+    "tomato"
+   ]
+  },
+  "cherry_tomato": {
+   "name": "चेरी टमाटर",
+   "aka": [
+    "cherry tomato"
+   ]
+  },
+  "tomatillo": {
+   "name": "टोमाटीयो (हरा भूसी वाला टमाटर)",
+   "aka": [
+    "tomatillo"
+   ]
+  },
+  "eggplant": {
+   "name": "बैंगन (बड़ा, भर्ते वाला)",
+   "aka": [
+    "baingan",
+    "bharta baingan",
+    "brinjal",
+    "बैंगन",
+    "बैंगन (बडा, भर्ते वाला)"
+   ]
+  },
+  "small_eggplant": {
+   "name": "छोटे बैंगन",
+   "aka": [
+    "chhote baingan",
+    "baby baingan",
+    "brinjal"
+   ]
+  },
+  "okra": {
+   "name": "भिंडी",
+   "aka": [
+    "bhindi",
+    "bhendi",
+    "ladies finger"
+   ]
+  },
+  "bell_pepper": {
+   "name": "शिमला मिर्च",
+   "aka": [
+    "shimla mirch",
+    "capsicum"
+   ]
+  },
+  "red_bell_pepper": {
+   "name": "लाल शिमला मिर्च",
+   "aka": [
+    "lal shimla mirch",
+    "red capsicum"
+   ]
+  },
+  "yellow_bell_pepper": {
+   "name": "पीली शिमला मिर्च",
+   "aka": [
+    "peeli shimla mirch",
+    "yellow capsicum"
+   ]
+  },
+  "green_chili": {
+   "name": "हरी मिर्च",
+   "aka": [
+    "hari mirch",
+    "mirchi",
+    "हरी मिर्ची"
+   ]
+  },
+  "fresh_red_chili": {
+   "name": "ताज़ी लाल मिर्च",
+   "aka": [
+    "lal mirch",
+    "taza lal mirch",
+    "ताजी लाल मिर्च"
+   ]
+  },
+  "bird_eye_chili": {
+   "name": "छोटी तीखी मिर्च (बर्ड्स आई)",
+   "aka": [
+    "dhani lanka",
+    "bird eye chili",
+    "thai chili"
+   ]
+  },
+  "bhavnagri_chili": {
+   "name": "भावनगरी मिर्च (पकौड़े वाली)",
+   "aka": [
+    "bhavnagri mirch",
+    "bajji mirchi",
+    "moti mirch",
+    "मोटी मिर्च",
+    "भावनगरी मिर्च (पकौडे वाली)"
+   ]
+  },
+  "jalapeno": {
+   "name": "हलापेनो मिर्च",
+   "aka": [
+    "jalapeno"
+   ]
+  },
+  "poblano": {
+   "name": "पोब्लानो मिर्च",
+   "aka": [
+    "poblano"
+   ]
+  },
+  "scotch_bonnet": {
+   "name": "स्कॉच बोनट मिर्च",
+   "aka": [
+    "scotch bonnet",
+    "habanero"
+   ]
+  },
+  "cucumber": {
+   "name": "खीरा",
+   "aka": [
+    "kheera",
+    "khira",
+    "kakdi",
+    "ककड़ी",
+    "ककडी"
+   ]
+  },
+  "zucchini": {
+   "name": "ज़ुकिनी",
+   "aka": [
+    "zucchini",
+    "तोरी",
+    "जुकिनी"
+   ]
+  },
+  "pumpkin": {
+   "name": "कद्दू (लाल/सीताफल)",
+   "aka": [
+    "kaddu",
+    "sitaphal",
+    "kashiphal",
+    "सीताफल"
+   ]
+  },
+  "butternut_squash": {
+   "name": "बटरनट स्क्वैश",
+   "aka": [
+    "butternut"
+   ]
+  },
+  "bottle_gourd": {
+   "name": "लौकी (घीया)",
+   "aka": [
+    "lauki",
+    "ghiya",
+    "doodhi",
+    "घिया"
+   ]
+  },
+  "ridge_gourd": {
+   "name": "तुरई",
+   "aka": [
+    "turai",
+    "tori",
+    "तोरई"
+   ]
+  },
+  "bitter_gourd": {
+   "name": "करेला",
+   "aka": [
+    "karela"
+   ]
+  },
+  "snake_gourd": {
+   "name": "चिचिंडा",
+   "aka": [
+    "chichinda",
+    "padwal",
+    "चचिंडा"
+   ]
+  },
+  "ash_gourd": {
+   "name": "पेठा (सफ़ेद कद्दू)",
+   "aka": [
+    "petha",
+    "ash gourd",
+    "पेठा (सफेद कद्दू)"
+   ]
+  },
+  "ivy_gourd": {
+   "name": "कुंदरू (टिंडोरा)",
+   "aka": [
+    "kundru",
+    "tindora",
+    "tendli"
+   ]
+  },
+  "pointed_gourd": {
+   "name": "परवल",
+   "aka": [
+    "parwal",
+    "parval"
+   ]
+  },
+  "chayote": {
+   "name": "चाउ-चाउ (इस्कुस)",
+   "aka": [
+    "chow chow",
+    "iskus",
+    "squash",
+    "स्क्वॉश"
+   ]
+  },
+  "drumstick": {
+   "name": "सहजन की फली",
+   "aka": [
+    "sahjan",
+    "drumstick",
+    "saijan",
+    "सहजन"
+   ]
+  },
+  "raw_banana": {
+   "name": "कच्चा केला",
+   "aka": [
+    "kacha kela",
+    "kachcha kela"
+   ]
+  },
+  "plantain": {
+   "name": "पका प्लांटेन (बड़ा केला)",
+   "aka": [
+    "plantain",
+    "पका प्लांटेन (बडा केला)"
+   ]
+  },
+  "banana_flower": {
+   "name": "केले का फूल",
+   "aka": [
+    "kele ka phool",
+    "mocha"
+   ]
+  },
+  "raw_jackfruit": {
+   "name": "कच्चा कटहल",
+   "aka": [
+    "kathal",
+    "kathhal",
+    "कटहल"
+   ]
+  },
+  "bamboo_shoot": {
+   "name": "बाँस की कोंपल",
+   "aka": [
+    "baans",
+    "bamboo shoot",
+    "बांस"
+   ]
+  },
+  "sweet_corn": {
+   "name": "स्वीट कॉर्न (भुट्टा)",
+   "aka": [
+    "bhutta",
+    "makai",
+    "sweet corn",
+    "मक्का",
+    "मक्के के दाने"
+   ]
+  },
+  "baby_corn": {
+   "name": "बेबी कॉर्न",
+   "aka": [
+    "baby corn"
+   ]
+  },
+  "cauliflower": {
+   "name": "फूलगोभी",
+   "aka": [
+    "phool gobhi",
+    "gobhi",
+    "gobi",
+    "फूल गोभी"
+   ]
+  },
+  "cabbage": {
+   "name": "पत्ता गोभी",
+   "aka": [
+    "patta gobhi",
+    "band gobhi",
+    "bandh gobi",
+    "बंद गोभी"
+   ]
+  },
+  "napa_cabbage": {
+   "name": "चाइनीज़ पत्ता गोभी",
+   "aka": [
+    "chinese cabbage",
+    "napa cabbage",
+    "चाइनीज पत्ता गोभी"
+   ]
+  },
+  "bok_choy": {
+   "name": "बोक चॉय",
+   "aka": [
+    "bok choy",
+    "pak choi"
+   ]
+  },
+  "gai_lan": {
+   "name": "चाइनीज़ ब्रोकली (काई लान)",
+   "aka": [
+    "chinese broccoli",
+    "gai lan",
+    "चाइनीज ब्रोकली (काई लान)"
+   ]
+  },
+  "broccoli": {
+   "name": "ब्रोकली",
+   "aka": [
+    "broccoli",
+    "hari gobhi"
+   ]
+  },
+  "kohlrabi": {
+   "name": "गांठ गोभी",
+   "aka": [
+    "ganth gobhi",
+    "knol khol",
+    "monji"
+   ]
+  },
+  "green_peas": {
+   "name": "हरी मटर",
+   "aka": [
+    "matar",
+    "hara matar",
+    "मटर"
+   ]
+  },
+  "french_beans": {
+   "name": "फ्रेंच बीन्स",
+   "aka": [
+    "beans",
+    "french beans",
+    "फलियाँ"
+   ]
+  },
+  "flat_beans": {
+   "name": "सेम (पापड़ी)",
+   "aka": [
+    "sem",
+    "papdi",
+    "valor",
+    "सेम की फली",
+    "सेम (पापडी)"
+   ]
+  },
+  "cluster_beans": {
+   "name": "ग्वार फली",
+   "aka": [
+    "gawar",
+    "guar phali",
+    "gavar",
+    "ग्वार"
+   ]
+  },
+  "yardlong_beans": {
+   "name": "लंबी बीन्स (बरबटी)",
+   "aka": [
+    "barbati",
+    "lobia phali",
+    "long beans",
+    "बोड़ा",
+    "बोडा"
+   ]
+  },
+  "bean_sprouts": {
+   "name": "अंकुरित मूंग (स्प्राउट्स)",
+   "aka": [
+    "sprouts",
+    "ankurit moong",
+    "moong sprouts"
+   ]
+  },
+  "mushroom": {
+   "name": "मशरूम (खुंभी)",
+   "aka": [
+    "mushroom",
+    "khumb",
+    "khumbi",
+    "खुम्ब"
+   ]
+  },
+  "shiitake": {
+   "name": "शिटाके मशरूम (ताज़े)",
+   "aka": [
+    "shiitake",
+    "शिटाके मशरूम (ताजे)"
+   ]
+  },
+  "dried_shiitake": {
+   "name": "सूखे शिटाके मशरूम",
+   "aka": [
+    "dried shiitake"
+   ]
+  },
+  "oyster_mushroom": {
+   "name": "ढींगरी मशरूम (ऑयस्टर)",
+   "aka": [
+    "dhingri",
+    "oyster mushroom"
+   ]
+  },
+  "wood_ear_mushroom": {
+   "name": "वुड ईयर मशरूम (सूखे)",
+   "aka": [
+    "black fungus",
+    "wood ear"
+   ]
+  },
+  "celery": {
+   "name": "सेलेरी (अजमोद)",
+   "aka": [
+    "celery",
+    "ajmoda"
+   ]
+  },
+  "fennel_bulb": {
+   "name": "सौंफ की गांठ (फ़ेनेल बल्ब)",
+   "aka": [
+    "fennel bulb",
+    "सौंफ की गांठ (फेनेल बल्ब)"
+   ]
+  },
+  "asparagus": {
+   "name": "एस्पैरेगस (शतावरी)",
+   "aka": [
+    "asparagus",
+    "shatavari"
+   ]
+  },
+  "spinach": {
+   "name": "पालक",
+   "aka": [
+    "palak",
+    "saag"
+   ]
+  },
+  "fenugreek_leaves": {
+   "name": "हरी मेथी",
+   "aka": [
+    "methi",
+    "methi saag",
+    "methi ke patte",
+    "मेथी"
+   ]
+  },
+  "mustard_greens": {
+   "name": "सरसों का साग",
+   "aka": [
+    "sarson",
+    "sarson ka saag",
+    "sarso"
+   ]
+  },
+  "bathua": {
+   "name": "बथुआ",
+   "aka": [
+    "bathua",
+    "bathuwa"
+   ]
+  },
+  "amaranth_leaves": {
+   "name": "चौलाई का साग (लाल साग)",
+   "aka": [
+    "chaulai",
+    "lal saag"
+   ]
+  },
+  "colocasia_leaves": {
+   "name": "अरबी के पत्ते",
+   "aka": [
+    "arbi ke patte",
+    "patra",
+    "पत्रा"
+   ]
+  },
+  "sorrel_leaves": {
+   "name": "गोंगुरा (अंबाड़ी)",
+   "aka": [
+    "gongura",
+    "ambadi",
+    "पितवा",
+    "गोंगुरा (अंबाडी)"
+   ]
+  },
+  "moringa_leaves": {
+   "name": "सहजन के पत्ते",
+   "aka": [
+    "sahjan patta",
+    "moringa leaves",
+    "मोरिंगा"
+   ]
+  },
+  "water_spinach": {
+   "name": "कलमी साग",
+   "aka": [
+    "kalmi saag",
+    "water spinach"
+   ]
+  },
+  "jute_leaves": {
+   "name": "पटसन के पत्ते (नालिता साग)",
+   "aka": [
+    "jute leaves",
+    "nalita saag",
+    "molokhia"
+   ]
+  },
+  "ugu_leaves": {
+   "name": "उगु पत्ते (अफ़्रीकी कद्दू के पत्ते)",
+   "aka": [
+    "ugu",
+    "उगु पत्ते (अफ्रीकी कद्दू के पत्ते)"
+   ]
+  },
+  "collard_greens": {
+   "name": "हाक साग (कोलार्ड)",
+   "aka": [
+    "haak",
+    "haakh",
+    "collard greens",
+    "हाख"
+   ]
+  },
+  "kale": {
+   "name": "केल",
+   "aka": [
+    "kale"
+   ]
+  },
+  "lettuce": {
+   "name": "सलाद पत्ता (आइसबर्ग)",
+   "aka": [
+    "salad patta",
+    "lettuce",
+    "iceberg"
+   ]
+  },
+  "romaine": {
+   "name": "रोमेन सलाद पत्ता",
+   "aka": [
+    "romaine",
+    "lettuce"
+   ]
+  },
+  "arugula": {
+   "name": "रॉकेट पत्ते (अरुगुला)",
+   "aka": [
+    "rocket",
+    "arugula",
+    "tara mira",
+    "तारामीरा"
+   ]
+  },
+  "betel_leaves": {
+   "name": "पान का पत्ता",
+   "aka": [
+    "paan",
+    "pan",
+    "पान"
+   ]
+  },
+  "banana_leaf": {
+   "name": "केले का पत्ता",
+   "aka": [
+    "kele ka patta",
+    "banana leaf"
+   ]
+  },
+  "coriander_leaves": {
+   "name": "हरा धनिया",
+   "aka": [
+    "dhaniya",
+    "dhania",
+    "hara dhaniya",
+    "dhaniya patta",
+    "धनिया",
+    "cilantro"
+   ]
+  },
+  "mint_leaves": {
+   "name": "पुदीना",
+   "aka": [
+    "pudina",
+    "pudeena",
+    "phudina",
+    "mint"
+   ]
+  },
+  "curry_leaves": {
+   "name": "करी पत्ता",
+   "aka": [
+    "kadi patta",
+    "kari patta",
+    "curry patta",
+    "meetha neem",
+    "मीठा नीम",
+    "कढ़ी पत्ता",
+    "कढी पत्ता"
+   ]
+  },
+  "dill": {
+   "name": "सोया (सुआ) पत्ती",
+   "aka": [
+    "sowa",
+    "suva",
+    "soya saag",
+    "dill",
+    "सुआ"
+   ]
+  },
+  "basil": {
+   "name": "बेसिल (तुलसी जैसी इटालियन पत्ती)",
+   "aka": [
+    "basil",
+    "italian basil"
+   ]
+  },
+  "thai_basil": {
+   "name": "थाई बेसिल",
+   "aka": [
+    "thai basil",
+    "tulsi"
+   ]
+  },
+  "parsley": {
+   "name": "पार्सले",
+   "aka": [
+    "parsley",
+    "ajmood patta"
+   ]
+  },
+  "rosemary": {
+   "name": "रोज़मेरी (ताज़ी)",
+   "aka": [
+    "rosemary",
+    "रोजमेरी (ताजी)"
+   ]
+  },
+  "thyme": {
+   "name": "थाइम (ताज़ी)",
+   "aka": [
+    "thyme",
+    "थाइम (ताजी)"
+   ]
+  },
+  "tarragon": {
+   "name": "टैरागन (ताज़ा)",
+   "aka": [
+    "tarragon",
+    "टैरागन (ताजा)"
+   ]
+  },
+  "lemongrass": {
+   "name": "लेमनग्रास (हरी चाय)",
+   "aka": [
+    "lemongrass",
+    "hari chai",
+    "gavati chaha",
+    "हरी चाय पत्ती"
+   ]
+  },
+  "kaffir_lime_leaves": {
+   "name": "काफ़िर लाइम पत्ते",
+   "aka": [
+    "kaffir lime leaves",
+    "lime leaves",
+    "काफिर लाइम पत्ते"
+   ]
+  },
+  "pandan_leaves": {
+   "name": "पांडन पत्ते (केवड़ा पत्ता)",
+   "aka": [
+    "pandan",
+    "kewra patta",
+    "पांडन पत्ते (केवडा पत्ता)"
+   ]
+  },
+  "lemon": {
+   "name": "नींबू",
+   "aka": [
+    "nimbu",
+    "nimboo",
+    "lemon",
+    "निम्बू"
+   ]
+  },
+  "lemon_juice": {
+   "name": "नींबू का रस",
+   "aka": [
+    "nimbu ka ras",
+    "nimbu ras",
+    "lemon juice"
+   ]
+  },
+  "lime": {
+   "name": "कागज़ी नींबू",
+   "aka": [
+    "kagzi nimbu",
+    "nimbu",
+    "lime",
+    "गंधराज नींबू",
+    "कागजी नींबू"
+   ]
+  },
+  "lime_juice": {
+   "name": "कागज़ी नींबू का रस",
+   "aka": [
+    "nimbu ka ras",
+    "lime juice",
+    "कागजी नींबू का रस"
+   ]
+  },
+  "orange": {
+   "name": "संतरा",
+   "aka": [
+    "santra",
+    "narangi",
+    "संतरे"
+   ]
+  },
+  "raw_mango": {
+   "name": "कच्चा आम (कैरी)",
+   "aka": [
+    "kacha aam",
+    "kairi",
+    "keri",
+    "कैरी",
+    "अंबिया"
+   ]
+  },
+  "mango": {
+   "name": "आम (पका)",
+   "aka": [
+    "aam",
+    "mango"
+   ]
+  },
+  "banana": {
+   "name": "केला",
+   "aka": [
+    "kela",
+    "banana"
+   ]
+  },
+  "apple": {
+   "name": "सेब",
+   "aka": [
+    "seb",
+    "saeb",
+    "apple"
+   ]
+  },
+  "pear": {
+   "name": "नाशपाती",
+   "aka": [
+    "nashpati",
+    "naspati"
+   ]
+  },
+  "pineapple": {
+   "name": "अनानास",
+   "aka": [
+    "ananas",
+    "pineapple"
+   ]
+  },
+  "papaya": {
+   "name": "पपीता (पका)",
+   "aka": [
+    "papita",
+    "papaya"
+   ]
+  },
+  "raw_papaya": {
+   "name": "कच्चा पपीता",
+   "aka": [
+    "kacha papita",
+    "raw papaya"
+   ]
+  },
+  "pomegranate": {
+   "name": "अनार",
+   "aka": [
+    "anar",
+    "anaar"
+   ]
+  },
+  "grapes": {
+   "name": "अंगूर",
+   "aka": [
+    "angoor",
+    "angur"
+   ]
+  },
+  "watermelon": {
+   "name": "तरबूज़",
+   "aka": [
+    "tarbooz",
+    "tarbuj",
+    "तरबूज"
+   ]
+  },
+  "muskmelon": {
+   "name": "ख़रबूज़ा",
+   "aka": [
+    "kharbuja",
+    "kharbooja",
+    "खरबूजा"
+   ]
+  },
+  "strawberry": {
+   "name": "स्ट्रॉबेरी",
+   "aka": [
+    "strawberry"
+   ]
+  },
+  "blueberries": {
+   "name": "ब्लूबेरी",
+   "aka": [
+    "blueberry"
+   ]
+  },
+  "cherries": {
+   "name": "चेरी",
+   "aka": [
+    "cherry",
+    "gilas"
+   ]
+  },
+  "peach": {
+   "name": "आड़ू",
+   "aka": [
+    "aadoo",
+    "aadu",
+    "peach",
+    "आडू"
+   ]
+  },
+  "plum": {
+   "name": "आलूबुख़ारा (ताज़ा)",
+   "aka": [
+    "aloo bukhara",
+    "alubukhara",
+    "plum",
+    "आलूबुखारा",
+    "आलूबुखारा (ताजा)"
+   ]
+  },
+  "guava": {
+   "name": "अमरूद",
+   "aka": [
+    "amrood",
+    "amrud",
+    "guava"
+   ]
+  },
+  "kiwi": {
+   "name": "कीवी",
+   "aka": [
+    "kiwi"
+   ]
+  },
+  "passion_fruit": {
+   "name": "पैशन फ्रूट",
+   "aka": [
+    "passion fruit"
+   ]
+  },
+  "ripe_jackfruit": {
+   "name": "पका कटहल",
+   "aka": [
+    "pakka kathal",
+    "kathal"
+   ]
+  },
+  "amla": {
+   "name": "आंवला",
+   "aka": [
+    "amla",
+    "aonla",
+    "आँवला"
+   ]
+  },
+  "avocado": {
+   "name": "एवोकाडो (बटर फ्रूट)",
+   "aka": [
+    "avocado",
+    "butter fruit"
+   ]
+  },
+  "breadfruit": {
+   "name": "ब्रेडफ्रूट (बड़हल)",
+   "aka": [
+    "breadfruit",
+    "ब्रेडफ्रूट (बडहल)"
+   ]
+  },
+  "coconut": {
+   "name": "ताज़ा नारियल (कसा हुआ)",
+   "aka": [
+    "nariyal",
+    "kasa nariyal",
+    "coconut",
+    "नारियल",
+    "ताजा नारियल (कसा हुआ)"
+   ]
+  },
+  "salt": {
+   "name": "नमक",
+   "aka": [
+    "namak",
+    "salt"
+   ]
+  },
+  "rock_salt": {
+   "name": "सेंधा नमक",
+   "aka": [
+    "sendha namak",
+    "vrat ka namak",
+    "pink salt",
+    "lahori namak"
+   ]
+  },
+  "black_salt": {
+   "name": "काला नमक",
+   "aka": [
+    "kala namak",
+    "sanchal",
+    "संचल"
+   ]
+  },
+  "turmeric_powder": {
+   "name": "हल्दी",
+   "aka": [
+    "haldi",
+    "haldi powder",
+    "हल्दी पाउडर"
+   ]
+  },
+  "red_chili_powder": {
+   "name": "लाल मिर्च पाउडर",
+   "aka": [
+    "lal mirch",
+    "lal mirch powder",
+    "mirchi powder",
+    "लाल मिर्च"
+   ]
+  },
+  "kashmiri_chili_powder": {
+   "name": "कश्मीरी लाल मिर्च पाउडर",
+   "aka": [
+    "kashmiri lal mirch",
+    "kashmiri mirch",
+    "deggi mirch",
+    "देगी मिर्च"
+   ]
+  },
+  "paprika": {
+   "name": "पपरिका (मीठी)",
+   "aka": [
+    "paprika"
+   ]
+  },
+  "smoked_paprika": {
+   "name": "स्मोक्ड पपरिका",
+   "aka": [
+    "smoked paprika"
+   ]
+  },
+  "chili_flakes": {
+   "name": "कुटी लाल मिर्च (चिली फ़्लेक्स)",
+   "aka": [
+    "kuti lal mirch",
+    "chilli flakes",
+    "chili flakes",
+    "कुटी लाल मिर्च (चिली फ्लेक्स)"
+   ]
+  },
+  "gochugaru": {
+   "name": "गोचुगारू (कोरियाई मिर्च फ़्लेक्स)",
+   "aka": [
+    "gochugaru",
+    "गोचुगारू (कोरियाई मिर्च फ्लेक्स)"
+   ]
+  },
+  "aleppo_pepper": {
+   "name": "अलेप्पो मिर्च",
+   "aka": [
+    "aleppo pepper",
+    "pul biber"
+   ]
+  },
+  "chili_powder_blend": {
+   "name": "अमेरिकन चिली पाउडर (मसाला मिश्रण)",
+   "aka": [
+    "chili powder",
+    "chili seasoning"
+   ]
+  },
+  "dried_red_chili": {
+   "name": "साबुत सूखी लाल मिर्च",
+   "aka": [
+    "sukhi lal mirch",
+    "sabut lal mirch",
+    "lal mirch",
+    "सूखी मिर्च"
+   ]
+  },
+  "kashmiri_dried_chili": {
+   "name": "साबुत कश्मीरी लाल मिर्च",
+   "aka": [
+    "kashmiri mirch",
+    "sabut kashmiri mirch"
+   ]
+  },
+  "ancho_chili": {
+   "name": "आंचो मिर्च (सूखी)",
+   "aka": [
+    "ancho"
+   ]
+  },
+  "guajillo_chili": {
+   "name": "ग्वाहियो मिर्च (सूखी)",
+   "aka": [
+    "guajillo"
+   ]
+  },
+  "sichuan_peppercorns": {
+   "name": "सिचुआन काली मिर्च (टिमुर)",
+   "aka": [
+    "timur",
+    "sichuan pepper",
+    "टिमूर"
+   ]
+  },
+  "tirphal": {
+   "name": "तिरफल",
+   "aka": [
+    "tirphal",
+    "teppal"
+   ]
+  },
+  "cumin_seeds": {
+   "name": "जीरा",
+   "aka": [
+    "jeera",
+    "zeera",
+    "jira",
+    "cumin"
+   ]
+  },
+  "cumin_powder": {
+   "name": "जीरा पाउडर",
+   "aka": [
+    "jeera powder",
+    "pisa jeera",
+    "पिसा जीरा"
+   ]
+  },
+  "roasted_cumin_powder": {
+   "name": "भुना जीरा पाउडर",
+   "aka": [
+    "bhuna jeera",
+    "bhuna jeera powder",
+    "भुना जीरा"
+   ]
+  },
+  "coriander_seeds": {
+   "name": "साबुत धनिया",
+   "aka": [
+    "sabut dhaniya",
+    "dhaniya beej",
+    "धनिया बीज"
+   ]
+  },
+  "coriander_powder": {
+   "name": "धनिया पाउडर",
+   "aka": [
+    "dhaniya powder",
+    "dhania powder",
+    "पिसा धनिया"
+   ]
+  },
+  "fennel_seeds": {
+   "name": "सौंफ",
+   "aka": [
+    "saunf",
+    "sounf",
+    "sonf"
+   ]
+  },
+  "fennel_powder": {
+   "name": "सौंफ पाउडर",
+   "aka": [
+    "saunf powder",
+    "पिसी सौंफ"
+   ]
+  },
+  "fenugreek_seeds": {
+   "name": "मेथी दाना",
+   "aka": [
+    "methi dana",
+    "methi seeds",
+    "मेथी"
+   ]
+  },
+  "kasuri_methi": {
+   "name": "कसूरी मेथी",
+   "aka": [
+    "kasuri methi",
+    "kasoori methi"
+   ]
+  },
+  "mustard_seeds": {
+   "name": "राई (काली सरसों)",
+   "aka": [
+    "rai",
+    "sarson",
+    "mohri",
+    "सरसों दाना"
+   ]
+  },
+  "yellow_mustard_seeds": {
+   "name": "पीली सरसों",
+   "aka": [
+    "peeli sarson",
+    "yellow mustard"
+   ]
+  },
+  "mustard_powder": {
+   "name": "राई पाउडर (सरसों पाउडर)",
+   "aka": [
+    "rai powder",
+    "mustard powder"
+   ]
+  },
+  "nigella_seeds": {
+   "name": "कलौंजी",
+   "aka": [
+    "kalonji",
+    "mangrail",
+    "कलोंजी",
+    "मंगरैल"
+   ]
+  },
+  "ajwain": {
+   "name": "अजवाइन",
+   "aka": [
+    "ajwain",
+    "ajwayan",
+    "ajvain"
+   ]
+  },
+  "shahi_jeera": {
+   "name": "शाही जीरा (काला जीरा)",
+   "aka": [
+    "shahi jeera",
+    "kala jeera"
+   ]
+  },
+  "caraway_seeds": {
+   "name": "कैरावे बीज (विलायती ज़ीरा)",
+   "aka": [
+    "caraway",
+    "karvi",
+    "कैरावे बीज (विलायती जीरा)"
+   ]
+  },
+  "annatto_seeds": {
+   "name": "सिंदूरी बीज (अनाट्टो)",
+   "aka": [
+    "annatto",
+    "sindoor seeds",
+    "achiote"
+   ]
+  },
+  "juniper_berries": {
+   "name": "जुनिपर बेरी (हाउबेर)",
+   "aka": [
+    "juniper"
+   ]
+  },
+  "black_peppercorns": {
+   "name": "साबुत काली मिर्च",
+   "aka": [
+    "kali mirch",
+    "sabut kali mirch",
+    "gol mirch",
+    "गोल मिर्च"
+   ]
+  },
+  "black_pepper": {
+   "name": "काली मिर्च पाउडर",
+   "aka": [
+    "kali mirch powder",
+    "pisi kali mirch",
+    "kali mirch",
+    "black pepper"
+   ]
+  },
+  "white_pepper": {
+   "name": "सफ़ेद मिर्च पाउडर",
+   "aka": [
+    "safed mirch",
+    "white pepper",
+    "सफेद मिर्च पाउडर"
+   ]
+  },
+  "green_cardamom": {
+   "name": "छोटी इलायची",
+   "aka": [
+    "elaichi",
+    "choti elaichi",
+    "hari elaichi",
+    "इलायची"
+   ]
+  },
+  "cardamom_powder": {
+   "name": "इलायची पाउडर",
+   "aka": [
+    "elaichi powder",
+    "पिसी इलायची"
+   ]
+  },
+  "black_cardamom": {
+   "name": "बड़ी इलायची",
+   "aka": [
+    "badi elaichi",
+    "kali elaichi",
+    "moti elaichi",
+    "काली इलायची",
+    "बडी इलायची"
+   ]
+  },
+  "cloves": {
+   "name": "लौंग",
+   "aka": [
+    "laung",
+    "lavang",
+    "long"
+   ]
+  },
+  "cinnamon_stick": {
+   "name": "दालचीनी",
+   "aka": [
+    "dalchini",
+    "darchini"
+   ]
+  },
+  "cinnamon_powder": {
+   "name": "दालचीनी पाउडर",
+   "aka": [
+    "dalchini powder"
+   ]
+  },
+  "bay_leaf": {
+   "name": "तेज पत्ता",
+   "aka": [
+    "tej patta",
+    "tejpatta"
+   ]
+  },
+  "star_anise": {
+   "name": "चक्र फूल (स्टार ऐनीज़)",
+   "aka": [
+    "chakra phool",
+    "badiyan",
+    "star anise",
+    "बादियान",
+    "चक्र फूल (स्टार ऐनीज)"
+   ]
+  },
+  "mace": {
+   "name": "जावित्री",
+   "aka": [
+    "javitri",
+    "japatri"
+   ]
+  },
+  "nutmeg": {
+   "name": "जायफल",
+   "aka": [
+    "jaiphal",
+    "jayphal"
+   ]
+  },
+  "allspice": {
+   "name": "ऑलस्पाइस (कबाब चीनी जैसा)",
+   "aka": [
+    "allspice",
+    "kebab chini"
+   ]
+  },
+  "dried_rose_petals": {
+   "name": "सूखी गुलाब की पंखुड़ियाँ",
+   "aka": [
+    "gulab ki pankhudi",
+    "gulab patti",
+    "rose petals",
+    "सूखी गुलाब की पंखुडियाँ"
+   ]
+  },
+  "stone_flower": {
+   "name": "पत्थर का फूल (दगड़ फूल)",
+   "aka": [
+    "patthar ka phool",
+    "dagad phool",
+    "kalpasi",
+    "छरीला",
+    "पत्थर का फूल (दगड फूल)"
+   ]
+  },
+  "dried_lime": {
+   "name": "सूखा नींबू (लूमी)",
+   "aka": [
+    "loomi",
+    "black lime",
+    "sukha nimbu"
+   ]
+  },
+  "kokum": {
+   "name": "कोकम",
+   "aka": [
+    "kokum",
+    "amsul"
+   ]
+  },
+  "kudampuli": {
+   "name": "कुदमपुली (मालाबार इमली)",
+   "aka": [
+    "kudampuli",
+    "malabar tamarind"
+   ]
+  },
+  "amchur": {
+   "name": "अमचूर",
+   "aka": [
+    "amchur",
+    "aamchur",
+    "amchoor",
+    "आमचूर"
+   ]
+  },
+  "anardana": {
+   "name": "अनारदाना",
+   "aka": [
+    "anardana",
+    "anar dana"
+   ]
+  },
+  "sumac": {
+   "name": "सुमाक",
+   "aka": [
+    "sumac"
+   ]
+  },
+  "dry_ginger_powder": {
+   "name": "सोंठ",
+   "aka": [
+    "saunth",
+    "sonth",
+    "सौंठ",
+    "dry ginger"
+   ]
+  },
+  "asafoetida": {
+   "name": "हींग",
+   "aka": [
+    "hing",
+    "heeng"
+   ]
+  },
+  "garlic_powder": {
+   "name": "लहसुन पाउडर",
+   "aka": [
+    "lehsun powder",
+    "garlic powder"
+   ]
+  },
+  "onion_powder": {
+   "name": "प्याज़ पाउडर",
+   "aka": [
+    "pyaz powder",
+    "onion powder",
+    "प्याज पाउडर"
+   ]
+  },
+  "dried_oregano": {
+   "name": "ओरेगैनो",
+   "aka": [
+    "oregano"
+   ]
+  },
+  "dried_thyme": {
+   "name": "सूखा थाइम",
+   "aka": [
+    "thyme"
+   ]
+  },
+  "dried_rosemary": {
+   "name": "सूखी रोज़मेरी",
+   "aka": [
+    "rosemary",
+    "सूखी रोजमेरी"
+   ]
+  },
+  "dried_basil": {
+   "name": "सूखी बेसिल",
+   "aka": [
+    "basil"
+   ]
+  },
+  "dried_mint": {
+   "name": "सूखा पुदीना",
+   "aka": [
+    "sukha pudina",
+    "pudina powder"
+   ]
+  },
+  "dried_sage": {
+   "name": "सूखी सेज",
+   "aka": [
+    "sage"
+   ]
+  },
+  "dried_marjoram": {
+   "name": "सूखा मरजोरम",
+   "aka": [
+    "marjoram"
+   ]
+  },
+  "dried_dill": {
+   "name": "सूखा सोया",
+   "aka": [
+    "sukha suva",
+    "dried dill"
+   ]
+  },
+  "herbes_de_provence": {
+   "name": "एर्ब द प्रोवांस (फ़्रेंच हर्ब मिक्स)",
+   "aka": [
+    "herbes de provence",
+    "herb mix",
+    "एर्ब द प्रोवांस (फ्रेंच हर्ब मिक्स)"
+   ]
+  },
+  "italian_seasoning": {
+   "name": "इटालियन सीज़निंग (मिक्स्ड हर्ब्स)",
+   "aka": [
+    "mixed herbs",
+    "italian seasoning",
+    "pizza seasoning",
+    "पिज़्ज़ा सीज़निंग",
+    "इटालियन सीजनिंग (मिक्स्ड हर्ब्स)",
+    "पिज्जा सीजनिंग"
+   ]
+  },
+  "garam_masala": {
+   "name": "गरम मसाला",
+   "aka": [
+    "garam masala"
+   ]
+  },
+  "chaat_masala": {
+   "name": "चाट मसाला",
+   "aka": [
+    "chaat masala",
+    "chat masala"
+   ]
+  },
+  "sambar_powder": {
+   "name": "सांभर मसाला",
+   "aka": [
+    "sambar masala",
+    "sambhar masala",
+    "sambar powder"
+   ]
+  },
+  "rasam_powder": {
+   "name": "रसम पाउडर",
+   "aka": [
+    "rasam powder",
+    "rasam masala"
+   ]
+  },
+  "goda_masala": {
+   "name": "गोडा मसाला",
+   "aka": [
+    "goda masala",
+    "kala masala"
+   ]
+  },
+  "pav_bhaji_masala": {
+   "name": "पाव भाजी मसाला",
+   "aka": [
+    "pav bhaji masala"
+   ]
+  },
+  "chole_masala": {
+   "name": "छोले मसाला",
+   "aka": [
+    "chole masala",
+    "chana masala"
+   ]
+  },
+  "biryani_masala": {
+   "name": "बिरयानी मसाला",
+   "aka": [
+    "biryani masala"
+   ]
+  },
+  "tandoori_masala": {
+   "name": "तंदूरी मसाला",
+   "aka": [
+    "tandoori masala",
+    "tikka masala"
+   ]
+  },
+  "meat_masala": {
+   "name": "मीट मसाला",
+   "aka": [
+    "meat masala",
+    "mutton masala",
+    "chicken masala",
+    "चिकन मसाला"
+   ]
+  },
+  "panch_phoron": {
+   "name": "पंच फोरन",
+   "aka": [
+    "panch phoron",
+    "panch phoran",
+    "पाँच फोड़न",
+    "पाँच फोडन"
+   ]
+  },
+  "curry_powder": {
+   "name": "करी पाउडर",
+   "aka": [
+    "curry powder"
+   ]
+  },
+  "five_spice_powder": {
+   "name": "चाइनीज़ फ़ाइव स्पाइस पाउडर",
+   "aka": [
+    "five spice",
+    "चाइनीज फाइव स्पाइस पाउडर"
+   ]
+  },
+  "ras_el_hanout": {
+   "name": "रास अल हानूत (मोरक्को मसाला)",
+   "aka": [
+    "ras el hanout"
+   ]
+  },
+  "zaatar": {
+   "name": "ज़ातर",
+   "aka": [
+    "zaatar",
+    "za'atar",
+    "जातर"
+   ]
+  },
+  "baharat": {
+   "name": "बहारात (सात मसाला)",
+   "aka": [
+    "baharat"
+   ]
+  },
+  "berbere": {
+   "name": "बरबेरे (इथियोपियाई मसाला)",
+   "aka": [
+    "berbere"
+   ]
+  },
+  "mitmita": {
+   "name": "मितमिता (इथियोपियाई तीखा मसाला)",
+   "aka": [
+    "mitmita"
+   ]
+  },
+  "hawaij": {
+   "name": "हवाइज (यमनी मसाला)",
+   "aka": [
+    "hawaij"
+   ]
+  },
+  "advieh": {
+   "name": "अद्विये (ईरानी मसाला)",
+   "aka": [
+    "advieh"
+   ]
+  },
+  "khmeli_suneli": {
+   "name": "ख्मेली सुनेली (जॉर्जियाई मसाला)",
+   "aka": [
+    "khmeli suneli"
+   ]
+  },
+  "shichimi_togarashi": {
+   "name": "शिचिमी तोगाराशी (जापानी मिर्च मसाला)",
+   "aka": [
+    "togarashi",
+    "shichimi"
+   ]
+  },
+  "cajun_seasoning": {
+   "name": "केजन सीज़निंग",
+   "aka": [
+    "cajun",
+    "केजन सीजनिंग"
+   ]
+  },
+  "suya_spice": {
+   "name": "सूया मसाला (याजी)",
+   "aka": [
+    "suya",
+    "yaji"
+   ]
+  }
+ },
+ "countries": {
+  "IN": {
+   "name": "भारत",
+   "story": "भारत में मसालों को परत-दर-परत डालकर खाना बनाया जाता है, और गरम घी या तेल में तड़का लगाकर उनकी ख़ुशबू जगाई जाती है। हर इलाक़े की अपनी ख़ास चीज़ें हैं: उत्तर में गेहूँ की रोटियाँ और मलाईदार करी, तो दक्षिण में चावल, दाल और नारियल। शाकाहारी खाना ख़ास तौर पर भरपूर है, और खाने के साथ अक्सर अचार, चटनी और कुछ मीठा परोसा जाता है।"
+  },
+  "PK": {
+   "name": "पाकिस्तान",
+   "story": "पाकिस्तानी खाना दिल खोलकर और भरपेट बनता है, जिसमें गेहूँ की रोटियाँ, धीमी आँच पर पका गोश्त और ख़ुशबूदार चावल ख़ास हैं। कोयले की आँच पर कबाब और टिक्का सेंके जाते हैं, और कड़ाही वाले पकवान गहरी कड़ाही में फटाफट बनते हैं। खाने के बाद अक्सर मीठी दूध वाली चाय या कोई गाढ़ी मिठाई होती है।"
+  },
+  "BD": {
+   "name": "बांग्लादेश",
+   "story": "बांग्लादेश में चावल और मछली खाने की जान हैं, जिन पर देश की अनगिनत नदियों की छाप है। सरसों का तेल, सरसों का पेस्ट और पंच फोरन पकवानों को तीखा और गरमाहट भरा स्वाद देते हैं। दाल, हरी सब्ज़ियाँ और दूध से बनी तरह-तरह की मिठाइयाँ रोज़ के खाने को पूरा करती हैं।"
+  },
+  "LK": {
+   "name": "श्रीलंका",
+   "story": "श्रीलंका में चावल के साथ कई तरह की करी, सम्बल और मल्लुम परोसे जाते हैं, जिनमें नारियल, मिर्च और करी पत्ते की ताज़गी होती है। भूना हुआ करी पाउडर गहरा, सिंका हुआ स्वाद देता है। ख़मीर उठे चावल के घोल से बने हॉपर्स और स्ट्रिंग हॉपर्स नाश्ते में बहुत पसंद किए जाते हैं।"
+  },
+  "NP": {
+   "name": "नेपाल",
+   "story": "नेपाली खाना दाल-भात के इर्द-गिर्द घूमता है: चावल के साथ दाल, सब्ज़ी और चटपटा अचार। पहाड़ों का असर मोमो, गरम सूप और टिमूर जैसे मसालों में दिखता है, जो सिचुआन मिर्च का नींबू जैसी ख़ुशबू वाला रिश्तेदार है। खाना सादा, पौष्टिक और लंबे दिन की ताक़त देने वाला होता है।"
+  },
+  "AF": {
+   "name": "अफ़ग़ानिस्तान",
+   "story": "अफ़ग़ानी खाने में मसाले हल्के होते हैं और ख़ुशबूदार पुलाव इसका केंद्र है, जिस पर अक्सर गाजर, किशमिश और मेवे डाले जाते हैं। नान, सींक कबाब और मंतू व आशक जैसे भरवाँ पकौड़े पसंदीदा हैं। दही, ताज़ी हरी पत्तियाँ और सूखे मेवे लगभग हर जगह दिखते हैं।"
+  },
+  "CN": {
+   "name": "चीन",
+   "story": "चीन की खाना बनाने की परंपराएँ बहुत बड़ी हैं: सिचुआन के तीखे, जीभ सुन्न करने वाले पकवानों से लेकर कैंटोनीज़ भाप वाले हल्के खाने और उत्तर के नूडल्स व डम्पलिंग तक। वोक (कड़ाही) सबसे अहम बर्तन है, जिसमें तलना, पकाना और भाप देना सब होता है। हर खाने में स्वाद, बनावट और रंग का संतुलन ज़रूरी माना जाता है।"
+  },
+  "JP": {
+   "name": "जापान",
+   "story": "जापानी खाना मौसम और चीज़ों के असली स्वाद का जश्न है। समुद्री शैवाल और बोनिटो से बना दाशी शोरबा सूप, पकवानों और नूडल्स को गहरा स्वाद देता है। चावल खाने की नींव है, जिसके साथ अचार, मिसो सूप और ध्यान से बनी मछली या सब्ज़ियाँ होती हैं।"
+  },
+  "KR": {
+   "name": "दक्षिण कोरिया",
+   "story": "कोरियाई खाने में चावल, सूप और बहुत सारे रंग-बिरंगे साइड डिश (बानचान) एक साथ परोसे जाते हैं। ख़मीर उठाना हर जगह है, किमची से लेकर गोचुजांग मिर्च पेस्ट और दोएनजांग सोयाबीन पेस्ट तक। ग्रिल किया मांस, गाढ़े स्ट्यू और मिक्स चावल के बाउल यहाँ का पसंदीदा खाना हैं।"
+  },
+  "TW": {
+   "name": "ताइवान",
+   "story": "ताइवान अपने नाइट मार्केट के लिए मशहूर है, जहाँ हरे प्याज़ के पराठे, पोर्क वाले चावल और फ़्राइड चिकन तुरंत बनाकर दिए जाते हैं। यहाँ के खाने में दक्षिणी चीन की जड़ें और स्थानीय सब्ज़ियाँ व समुद्री खाना मिलते हैं। बीफ़ नूडल सूप और बबल टी पूरे देश के पसंदीदा बन चुके हैं।"
+  },
+  "TH": {
+   "name": "थाईलैंड",
+   "story": "थाई खाने में लगभग हर पकवान में मीठा, खट्टा, नमकीन और तीखा संतुलन में होता है। लेमनग्रास, गैलंगल, थाई बेसिल और काफ़िर लाइम के पत्ते करी, सूप और सलाद को ख़ुशबू देते हैं। सड़क के ठेले हों या घर की रसोई, हर जगह स्टर-फ़्राई, नूडल्स और चिपचिपे चावल बनते हैं।"
+  },
+  "VN": {
+   "name": "वियतनाम",
+   "story": "वियतनामी खाना हल्का और ताज़ा होता है, जिसमें हरी पत्तियाँ, नींबू और फ़िश सॉस भरपूर होते हैं। फ़ो जैसे सूप और ठंडे सलाद में राइस नूडल्स मुख्य हैं, और बैगेट सैंडविच में फ़्रांसीसी असर आज भी दिखता है। खाने के साथ अक्सर हरी पत्तियों की टोकरी और डुबाने वाली चटनी आती है।"
+  },
+  "ID": {
+   "name": "इंडोनेशिया",
+   "story": "हज़ारों द्वीपों में फैला इंडोनेशियाई खाना मिर्च, छोटे प्याज़, लहसुन और ख़ुशबूदार मसाला पेस्ट से भरपूर होता है। चावल केंद्र में है, जिसके साथ सम्बल, सटे और रेंडांग जैसे धीमी आँच पर पके पकवान परोसे जाते हैं। मूंगफली की चटनी, नारियल का दूध और टेम्पे जैसी ख़मीर वाली सोया चीज़ें स्वाद को गहरा करती हैं।"
+  },
+  "MY": {
+   "name": "मलेशिया",
+   "story": "मलेशियाई खाने में मलय, चीनी और भारतीय परंपराएँ एक ही थाली में मिलती हैं। नारियल वाले चावल नासी लेमक, तीखा लक्सा नूडल सूप और सटे रोज़ के पसंदीदा हैं। तेज़ गंध वाला झींगा पेस्ट, इमली और पांडन इस खाने को अलग पहचान देते हैं।"
+  },
+  "SG": {
+   "name": "सिंगापुर",
+   "story": "सिंगापुर के हॉकर सेंटरों में मलय, चीनी, भारतीय और पेरानाकन खाना एक ही छत के नीचे मिलता है। चिकन राइस, चिली क्रैब, लक्सा और रोटी प्राटा सबके चहेते हैं। बाहर खाना यहाँ की जीवनशैली है और खाना पूरे देश का साझा शौक़ है।"
+  },
+  "PH": {
+   "name": "फ़िलीपींस",
+   "story": "फ़िलीपीनी खाने में खट्टे, नमकीन और मीठे का मेल पसंद किया जाता है, अक्सर सिरका, कालामांसी और सोया सॉस से। अडोबो, सिनिगांग और पांसित घर-घर में बनते हैं, और लगभग हर खाने के साथ चावल होता है। स्पेनी, चीनी और अमेरिकी असर द्वीपों की परंपराओं में घुल-मिल गए हैं।"
+  },
+  "MM": {
+   "name": "म्यांमार",
+   "story": "बर्मी खाना दक्षिण और दक्षिण-पूर्व एशिया के चौराहे पर है। करी को प्याज़, लहसुन और अदरक के साथ तेल में धीमी आँच पर पकाया जाता है, और चाय पत्ती वाला सलाद कुरकुरा, खट्टा और चटपटा होता है। मोहिंगा, यानी मछली और चावल के नूडल्स का सूप, नाश्ते में बहुत प्यारा है।"
+  },
+  "KH": {
+   "name": "कंबोडिया",
+   "story": "कंबोडियाई खाना चावल, मछली और ताज़ी हरी पत्तियों पर टिका है, और स्वाद तीखे के बजाय संतुलित होते हैं। लेमनग्रास, गैलंगल और हल्दी से बना ख़ुशबूदार पेस्ट क्रोएउंग कई पकवानों में डलता है। अमोक, यानी भाप में पकी नारियल वाली मछली करी, यहाँ की ख़ास पहचान है।"
+  },
+  "LB": {
+   "name": "लेबनान",
+   "story": "लेबनानी खाने में ज़ैतून का तेल, नींबू, लहसुन और मुट्ठी भर ताज़ी हरी पत्तियाँ चमकती हैं। खाना अक्सर मेज़े से शुरू होता है: हम्मस, तबूले, बाबा गनूश और गरम रोटी। उसके बाद ग्रिल किया मांस, भरवाँ सब्ज़ियाँ और चाशनी वाली मिठाइयाँ आती हैं।"
+  },
+  "TR": {
+   "name": "तुर्की",
+   "story": "तुर्की खाना सदियों पुरानी शाही रसोइयों और गाँव के खाने दोनों से बना है। कबाब, भरवाँ सब्ज़ियाँ, नमकीन पेस्ट्री और दही वाले पकवान रोज़ का खाना हैं। नाश्ता बहुत भरपूर होता है, और खाने के बाद अक्सर कड़क चाय या कॉफ़ी के साथ कुछ मीठा होता है।"
+  },
+  "IR": {
+   "name": "ईरान",
+   "story": "ईरानी (फ़ारसी) खाना अपने ख़ुशबूदार चावल के लिए मशहूर है, जिसके नीचे सुनहरी कुरकुरी परत ताहदीग बनती है। धीमी आँच पर पके स्ट्यू, यानी ख़ोरेश, में मांस के साथ हरी पत्तियाँ, फल और मेवे हल्के खट्टे-मीठे स्वाद में मिलते हैं। केसर, सूखा नींबू, अनार और गुलाब जल इस खाने को नज़ाकत देते हैं।"
+  },
+  "SY": {
+   "name": "सीरिया",
+   "story": "सीरियाई खाना लेवांत की भरपूर परंपरा का हिस्सा है, जिसमें मेज़े, ग्रिल किया मांस और ख़ुशबूदार चावल के पकवान हैं। अलेप्पो मिर्च, अनार का शीरा और सुमाक गरमाहट और खटास लाते हैं। तरह-तरह के किब्बे यहाँ की ख़ास पसंद हैं।"
+  },
+  "IQ": {
+   "name": "इराक़",
+   "story": "इराक़ी खाना भरपेट और दिल को सुकून देने वाला है, जिसकी जड़ें दो बड़ी नदियों के बीच की उपजाऊ ज़मीन में हैं। धीमी आँच पर पके स्ट्यू के साथ चावल, भरवाँ सब्ज़ियाँ यानी दोल्मा, और ग्रिल की मछली यहाँ के ख़ास पकवान हैं। खजूर, सूखा नींबू और गरम मसालों का मिश्रण हर जगह मिलता है।"
+  },
+  "JO": {
+   "name": "जॉर्डन",
+   "story": "जॉर्डन के खाने में बद्दू मेहमाननवाज़ी और लेवांत के स्वाद दिखते हैं। मनसफ़, यानी सूखे ख़मीर वाले दही में पका मेमना जो चावल पर परोसा जाता है, यहाँ का राष्ट्रीय पकवान है। मेज़े, रोटियाँ, ज़ैतून का तेल और ज़ातर रोज़ के खाने का हिस्सा हैं।"
+  },
+  "YE": {
+   "name": "यमन",
+   "story": "यमनी खाना ख़ुशबूदार और गरमाहट भरा होता है, जहाँ हवाइज जैसा मसाला सूप और कॉफ़ी दोनों में डलता है। धीमी आँच पर पका मांस और चावल, तीखी हरी मिर्च की चटनी ज़ूग, और मिट्टी के तंदूर में बनी रोटियाँ यहाँ के मुख्य खाने हैं। सल्ताह, यानी ऊपर मेथी के झाग वाला उबलता स्ट्यू, दोपहर का पसंदीदा खाना है।"
+  },
+  "AE": {
+   "name": "संयुक्त अरब अमीरात",
+   "story": "अमीराती खाने में बद्दू और समुद्री तट की परंपराएँ मिलती हैं, साथ में वे मसाले जो सदियों के व्यापार से यहाँ आए। मचबूस जैसे चावल के पकवानों में सूखा नींबू, केसर और गरम मसाले डलते हैं। खजूर, इलायची वाली कॉफ़ी और मीठे पकौड़े लुक़ैमात मेहमाननवाज़ी की निशानी हैं।"
+  },
+  "MA": {
+   "name": "मोरक्को",
+   "story": "मोरक्को का खाना ख़ुशबूदार और परतदार होता है, जहाँ धीमी आँच पर पके ताजीन में मांस के साथ फल, ज़ैतून या नमक वाले नींबू मिलते हैं। कुसकुस सबके साथ बाँटकर खाया जाने वाला प्यारा पकवान है, और रास अल हानूत जैसा मसाला गरमाहट लाता है। ऊँचाई से डाली जाने वाली पुदीने की चाय स्वागत की निशानी है।"
+  },
+  "EG": {
+   "name": "मिस्र",
+   "story": "मिस्र का खाना भरपेट होता है और ज़्यादातर शाकाहारी चीज़ों पर टिका है: बीन्स, दाल, चावल और रोटी। फ़ूल मेदामेस और कुशरी रोज़ के पसंदीदा हैं, और बाकला से बनी फ़लाफ़ेल यानी तामेया सड़क का चहेता नाश्ता है। लहसुन, जीरा, धनिया और नींबू कई पकवानों का स्वाद बनाते हैं।"
+  },
+  "TN": {
+   "name": "ट्यूनीशिया",
+   "story": "ट्यूनीशियाई खाना अपने तीखेपन के लिए जाना जाता है, जहाँ हरीसा मिर्च पेस्ट स्ट्यू, कुसकुस और अंडों में आग भर देता है। ज़ैतून का तेल, समुद्री खाना और नमक वाले नींबू भूमध्य सागर के तट की याद दिलाते हैं। शक्शुका, ब्रिक पेस्ट्री और मसालेदार कुसकुस लोकप्रिय पकवान हैं।"
+  },
+  "ET": {
+   "name": "इथियोपिया",
+   "story": "इथियोपिया में खाना इंजेरा पर परोसा जाता है, जो टेफ़ से बनी स्पंजी, खट्टी रोटी है और चम्मच का काम भी करती है। वट नाम के स्ट्यू बरबेरे मसाले से भरपूर होते हैं और मसालेदार घी में धीरे-धीरे पकते हैं। व्रत की लंबी परंपरा की वजह से कई पकवान पूरी तरह शाकाहारी (वीगन) होते हैं।"
+  },
+  "NG": {
+   "name": "नाइजीरिया",
+   "story": "नाइजीरियाई खाना तीखा और भरपेट होता है, जिसमें टमाटर, मिर्च और पाम ऑयल कई पकवानों की नींव हैं। जोलोफ़ राइस, पेपर सूप और कुटे हुए रतालू जैसी चीज़ों के साथ खाए जाने वाले गाढ़े स्ट्यू रोज़ का खाना हैं। सूया, यानी मसालेदार ग्रिल किया मांस, सड़क का चहेता खाना है।"
+  },
+  "GH": {
+   "name": "घाना",
+   "story": "घाना का खाना गरमाहट भरा और सुकून देने वाला है, जो कसावा, प्लांटेन, रतालू और मक्के जैसी चीज़ों पर टिका है। मूंगफली का सूप और लाइट सूप जैसे गाढ़े सूप फ़ूफ़ू या बांकू के साथ परोसे जाते हैं। जोलोफ़ राइस और केलेवेले, यानी मसालेदार तला प्लांटेन, पूरे देश के पसंदीदा हैं।"
+  },
+  "SN": {
+   "name": "सेनेगल",
+   "story": "सेनेगल का खाना अपने ख़ुशबूदार चावल और मछली के पकवानों के लिए मशहूर है, ख़ासकर थिएबूदिएन। प्याज़, नींबू और सरसों यासा को स्वाद देते हैं, और मूंगफली वाला माफ़े स्ट्यू गाढ़ा और सुकून भरा है। खाना अक्सर एक बड़ी थाली से सब मिलकर खाते हैं।"
+  },
+  "KE": {
+   "name": "केन्या",
+   "story": "केन्या का खाना सादा और पेट भरने वाला है, जहाँ उगाली, यानी मक्के का गाढ़ा दलिया, स्ट्यू और साग के साथ परोसा जाता है। न्यामा चोमा, यानी ग्रिल किया मांस, मिल-बैठकर खाने का पसंदीदा पकवान है। तटीय रसोइयों में नारियल, मसाले और सदियों के हिंद महासागर व्यापार का असर दिखता है।"
+  },
+  "ZA": {
+   "name": "दक्षिण अफ़्रीका",
+   "story": "दक्षिण अफ़्रीकी खाने में अफ़्रीकी, डच, मलय और भारतीय परंपराएँ मिली हैं। ब्राई, यानी खुले में ग्रिल करना, एक सामाजिक रस्म है, जबकि बोबोटी, बनी चाउ और चकलाका देश की मिली-जुली विरासत दिखाते हैं। मक्के का दलिया पाप हर जगह खाया जाता है।"
+  },
+  "IT": {
+   "name": "इटली",
+   "story": "इटालियन खाना इलाक़े और मौसम के हिसाब से बनता है, कुछ बेहतरीन चीज़ों को सादगी से पकाकर। पास्ता, रिसोट्टो, पोलेंटा और ब्रेड इसकी नींव हैं, और ज़ैतून का तेल, टमाटर, चीज़ और हर्ब्स स्वाद लाते हैं। हर इलाक़ा अपनी रेसिपी और परंपराओं को सँभालकर रखता है।"
+  },
+  "FR": {
+   "name": "फ़्रांस",
+   "story": "फ़्रांसीसी खाने ने पूरी दुनिया में खाना बनाने की तकनीकों को आकार दिया है, बुनियादी सॉस से लेकर पेस्ट्री तक। इलाक़ाई पकवान नॉर्मंडी के मक्खन वाले खाने से लेकर प्रोवांस की हर्ब्स और ज़ैतून के तेल तक फैले हैं। ब्रेड, चीज़ और वाइन रोज़ की ज़िंदगी का हिस्सा हैं।"
+  },
+  "ES": {
+   "name": "स्पेन",
+   "story": "स्पेनी खाना ज़िंदादिल और मिलनसार है, जहाँ टापास बाँटकर खाए जाते हैं और परिवार के साथ लंबा खाना चलता है। ज़ैतून का तेल, लहसुन, पपरिका और केसर पाएया, तोर्तिया और स्ट्यू जैसे पकवानों का स्वाद बनाते हैं। हर इलाक़े की अपनी ख़ासियत है, बास्क के समुद्री खाने से लेकर अंदालूसिया के ठंडे सूप तक।"
+  },
+  "PT": {
+   "name": "पुर्तगाल",
+   "story": "पुर्तगाली खाना समुद्र का जश्न है, जिसमें नमकीन कॉड मछली, सार्डिन और समुद्री खाने के स्ट्यू मुख्य हैं। ज़ैतून का तेल, लहसुन, पेरी-पेरी और स्मोक्ड सॉसेज स्वाद बढ़ाते हैं। कस्टर्ड टार्ट और अंडे से भरपूर मिठाइयाँ सबको प्यारी हैं।"
+  },
+  "GR": {
+   "name": "ग्रीस",
+   "story": "ग्रीक खाने की जड़ें ज़ैतून के तेल, ताज़ी सब्ज़ियों, हर्ब्स, दालों और समुद्री खाने में हैं। मुसाका, सुवलाकी, स्पानकोपिता और फ़ेटा चीज़ वाला सादा सलाद यहाँ के ख़ास पकवान हैं। खाना आराम से, सबके साथ बाँटकर खाया जाता है, अक्सर ढेर सारे मेज़ेदेस के साथ।"
+  },
+  "DE": {
+   "name": "जर्मनी",
+   "story": "जर्मन खाना भरपेट और सुकून देने वाला है, जिसमें रोस्ट, सॉसेज, आलू और पत्ता गोभी मुख्य हैं। ब्रेड बनाना यहाँ की गर्व की परंपरा है, राई और गेहूँ की अनगिनत ब्रेड और बन के साथ। इलाक़ाई पकवान, डम्पलिंग और त्योहारों की बेकिंग इसमें विविधता लाते हैं।"
+  },
+  "GB": {
+   "name": "ब्रिटेन",
+   "story": "ब्रिटिश खाना रोस्ट, पाई, पुडिंग और मौसमी सब्ज़ियों पर टिका है। फ़िश एंड चिप्स, संडे रोस्ट और स्कोन के साथ दोपहर की चाय प्यारी परंपराएँ हैं। करी हाउस और दुनिया भर के स्वाद भी अब रोज़ के खाने का हिस्सा बन चुके हैं।"
+  },
+  "IE": {
+   "name": "आयरलैंड",
+   "story": "आयरिश खाना सादा और पौष्टिक है, जो आलू, दूध-मक्खन, मेमने और समुद्री खाने पर टिका है। स्ट्यू, सोडा ब्रेड और कोलकैनन सुकून देने वाले रोज़ के खाने हैं। घास चरने वाली गायों का गाढ़ा मक्खन और ताज़ा दूध यहाँ के गर्व की चीज़ हैं।"
+  },
+  "HU": {
+   "name": "हंगरी",
+   "story": "हंगेरियन खाने की पहचान पपरिका है, जो मीठी और तीखी दोनों तरह की इस्तेमाल होती है। गूलाश, पपरिकाश और भरवाँ पत्ता गोभी भरपेट क्लासिक पकवान हैं, जो अक्सर डम्पलिंग या नूडल्स के साथ परोसे जाते हैं। पेस्ट्री और परतदार केक यहाँ की गर्व की परंपरा हैं।"
+  },
+  "PL": {
+   "name": "पोलैंड",
+   "story": "पोलिश खाना सुकून देने वाला और भरपूर है, जिसमें पिएरोगी डम्पलिंग, गाढ़े सूप और पत्ता गोभी के पकवान हैं। ख़मीर उठी पत्ता गोभी, अचार और खट्टी राई से आने वाली खटास इसकी पहचान है। राई ब्रेड, सॉसेज और त्योहारों की बेकिंग जश्न का अहम हिस्सा हैं।"
+  },
+  "RU": {
+   "name": "रूस",
+   "story": "रूसी खाना लंबी सर्दियों के लिए बना है, जिसमें गाढ़े सूप, डम्पलिंग और सँभालकर रखी चीज़ें हैं। बोर्श्ट, पेल्मेनी और ब्लिनी क्लासिक पकवान हैं, जो अक्सर सावर क्रीम और सोया (डिल) के साथ परोसे जाते हैं। अचारी सब्ज़ियाँ, कुट्टू और गहरी राई ब्रेड रोज़ का खाना हैं।"
+  },
+  "UA": {
+   "name": "यूक्रेन",
+   "story": "यूक्रेनी खाने में अनाज, चुकंदर, पत्ता गोभी और आलू भरपूर होते हैं। बोर्श्ट, वारेनिकी डम्पलिंग और होलुबत्सी यानी भरवाँ पत्ता गोभी बहुत पसंद किए जाते हैं। ब्रेड का ख़ास स्थान है, ख़ासकर त्योहारों और मेहमानों के स्वागत में।"
+  },
+  "GE": {
+   "name": "जॉर्जिया",
+   "story": "जॉर्जियाई खाना अपनी भरपूर दावतों, यानी सुप्रा, के लिए मशहूर है। ख़ाचापुरी चीज़ ब्रेड, ख़िंकाली डम्पलिंग और अखरोट वाली चटनियाँ यहाँ की पहचान हैं। ताज़ी हर्ब्स, अनार और मसालों के मिश्रण खाने को चटक, अलग स्वाद देते हैं।"
+  },
+  "SE": {
+   "name": "स्वीडन",
+   "story": "स्वीडिश और नॉर्डिक खाना छोटे मौसमों का पूरा फ़ायदा उठाता है, चीज़ों को सँभालकर, नमक लगाकर और धुआँ देकर। नमक में रखी सैल्मन, अचारी हेरिंग, मीटबॉल और कुरकुरी राई ब्रेड पारंपरिक हैं। इलायची और दालचीनी वाले बन कॉफ़ी ब्रेक में खाए जाते हैं।"
+  },
+  "NL": {
+   "name": "नीदरलैंड्स",
+   "story": "डच खाना व्यावहारिक और भरपेट है, जिसमें मसली सब्ज़ियों वाला स्टैम्पपॉट, मटर का सूप और चीज़ ख़ास हैं। बेकरी और ठेलों पर स्ट्रूपवाफ़ल, पॉफ़र्टयेस और तले हुए नाश्ते मिलते हैं। व्यापार के इतिहास ने मसाले और इंडोनेशियाई पकवान रोज़ के डच खाने में पहुँचा दिए।"
+  },
+  "BE": {
+   "name": "बेल्जियम",
+   "story": "बेल्जियन खाने में फ़्रांसीसी नज़ाकत और उत्तर के भरपेट पकवान मिलते हैं। फ़्राइज़ के साथ मसल्स, बीयर में पका बीफ़ और वाफ़ल बहुत पसंद किए जाते हैं। चॉकलेट बनाना और बीयर बनाने की गहरी परंपरा यहाँ के गर्व की बात है।"
+  },
+  "AT": {
+   "name": "ऑस्ट्रिया",
+   "story": "ऑस्ट्रियाई खाना अपने कॉफ़ी हाउस और नफ़ीस पेस्ट्री के लिए मशहूर है। वीनर श्नित्ज़ेल, गूलाश और डम्पलिंग भरपेट रोज़ के पकवान हैं। स्ट्रूडल, टोर्टे और मीठी ख़मीरी ब्रेड लंबी बेकिंग परंपरा दिखाते हैं।"
+  },
+  "CH": {
+   "name": "स्विट्ज़रलैंड",
+   "story": "स्विस खाने में पहाड़ों का माहौल और जर्मन, फ़्रांसीसी व इटालियन इलाक़ों का असर दिखता है। चीज़ केंद्र में है, फ़ॉन्ड्यू और रैकलेट में पिघलाकर या ग्रैटिन में बेक करके। रॉस्टी (आलू का पराठा जैसा केक), म्यूज़ली और चॉकलेट यहाँ की मशहूर देन हैं।"
+  },
+  "US": {
+   "name": "अमेरिका",
+   "story": "अमेरिकी खाना इलाक़ाई परंपराओं और बाहर से आए लोगों के खानों का मेल है। बारबेक्यू, बर्गर, पाई और घर जैसा खाना दक्षिणी, टेक्स-मेक्स और केजन पकवानों के साथ मिलता है। डाइनर, बाहर की कुकआउट पार्टियाँ और त्योहारों की दावतें इसकी खाने की संस्कृति का केंद्र हैं।"
+  },
+  "CA": {
+   "name": "कनाडा",
+   "story": "कनाडाई खाने में मूल निवासियों, फ़्रांसीसी, ब्रिटिश और बाहर से आए लोगों की परंपराएँ हैं। मेपल सिरप, जंगली मछली, शिकार का मांस और पूटीन व तूर्तियेर जैसे भरपेट पकवान इसकी पहचान हैं। हर प्रांत अपने मौसमी ख़ास पकवान जोड़ता है।"
+  },
+  "MX": {
+   "name": "मेक्सिको",
+   "story": "मेक्सिकन खाना मक्के, बीन्स और मिर्चों पर टिका है, जहाँ चूने के पानी में पकाए मक्के का मासा टॉर्टिया और टमाले बनाता है। मोले जैसी गाढ़ी चटनियाँ, ताज़ा साल्सा और धीमी आँच पर पका मांस इसकी पहचान हैं। टाको से लेकर भुट्टे (एलोते) तक, सड़क का खाना रोज़ की ज़िंदगी का रंगीन हिस्सा है।"
+  },
+  "CU": {
+   "name": "क्यूबा",
+   "story": "क्यूबा के खाने में स्पेनी, अफ़्रीकी और कैरिबियाई असर मिलकर गरमाहट भरा, चटपटा घर जैसा खाना बनाते हैं। काली राजमा और चावल, धीमी आँच पर पका रेशेदार बीफ़ और खट्टे फलों के मसाले में भुना पोर्क क्लासिक हैं। प्याज़, लहसुन और शिमला मिर्च का सोफ़्रितो कई पकवानों की नींव है।"
+  },
+  "JM": {
+   "name": "जमैका",
+   "story": "जमैका का खाना तीखा और मसालेदार है, जिसके दिल में ऑलस्पाइस और स्कॉच बोनट मिर्च हैं। जर्क चिकन, एकी और नमकीन मछली, और करी गोट यहाँ के मशहूर पकवान हैं। नारियल के दूध में पका राइस एंड पीज़ (राजमा-चावल) रोज़ का खाना है।"
+  },
+  "PE": {
+   "name": "पेरू",
+   "story": "पेरू के खाने में एंडीज़, स्पेनी, अफ़्रीकी, चीनी और जापानी असर एक साथ मिलते हैं। सेविचे, लोमो साल्ताडो और आलू के पकवान स्थानीय चीज़ों को सामने लाते हैं। आही नाम की देसी मिर्चें कई पकवानों को चटक, फल जैसा तीखापन देती हैं।"
+  },
+  "BR": {
+   "name": "ब्राज़ील",
+   "story": "ब्राज़ीली खाने में मूल निवासियों, पुर्तगाली और अफ़्रीकी जड़ें दिखती हैं। फ़ेजोआदा (काली बीन्स का स्ट्यू), चुरास्को (ग्रिल किया मांस) और चीज़ ब्रेड पूरे देश के पसंदीदा हैं। उष्णकटिबंधीय फल, कसावा और नारियल ख़ूब इस्तेमाल होते हैं, ख़ासकर उत्तर और उत्तर-पूर्व में।"
+  },
+  "AR": {
+   "name": "अर्जेंटीना",
+   "story": "अर्जेंटीना का खाना असादो के लिए मशहूर है, यानी लकड़ी की आग पर ग्रिल किया बीफ़ जो परिवार और दोस्तों के साथ खाया जाता है। चिमीचुर्री, एम्पानादा और इटालियन असर वाला पास्ता और पिज़्ज़ा रोज़ के पसंदीदा हैं। दुल्से दे लेचे कई मिठाइयों को मीठा करता है।"
+  },
+  "CO": {
+   "name": "कोलंबिया",
+   "story": "कोलंबिया का खाना तट से पहाड़ों तक बदलता है, पर हर जगह भरपेट होता है। अरेपा, अहियाको जैसे गाढ़े सूप और भरी-पूरी बांदेहा पाइसा थाली क्लासिक हैं। उष्णकटिबंधीय फल, प्लांटेन और ताज़े जूस हर जगह मिलते हैं।"
+  },
+  "CL": {
+   "name": "चिली",
+   "story": "चिली के खाने को लंबे समुद्री तट और उपजाऊ घाटियों का फ़ायदा मिलता है। समुद्री खाने के स्ट्यू, एम्पानादा और मक्के वाला पास्तेल दे चोक्लो बहुत पसंद किए जाते हैं। पेब्रे जैसा ताज़ा साल्सा कई खानों के साथ परोसा जाता है।"
+  },
+  "VE": {
+   "name": "वेनेज़ुएला",
+   "story": "वेनेज़ुएला के खाने का केंद्र अरेपा है, यानी तवे पर सेंकी मक्के की टिकिया जिसे चीरकर तरह-तरह की भरावन भरी जाती है। पाबेयोन क्रियोयो, जिसमें रेशेदार बीफ़, काली बीन्स, चावल और तला प्लांटेन होता है, राष्ट्रीय पकवान है। प्लांटेन के पत्तों में लिपटे आयाकास त्योहारों की परंपरा हैं।"
+  },
+  "AU": {
+   "name": "ऑस्ट्रेलिया",
+   "story": "ऑस्ट्रेलियाई खाने में ब्रिटिश जड़ें, मूल निवासियों की चीज़ें और भूमध्य सागरीय व एशियाई असर मिलते हैं। बारबेक्यू, ताज़ा समुद्री खाना और कैफ़े संस्कृति रोज़ की ज़िंदगी का केंद्र हैं। मीट पाई, लैमिंगटन और पावलोवा बहुत प्यारे क्लासिक हैं।"
+  },
+  "NZ": {
+   "name": "न्यूज़ीलैंड",
+   "story": "न्यूज़ीलैंड का खाना अपने खेतों और तटों से आने वाले मेमने, समुद्री खाने और ताज़ी सब्ज़ियों का जश्न है। माओरी हांगी, यानी ज़मीन के अंदर बने चूल्हे में पकी दावत, एक प्यारी परंपरा है। पावलोवा, मीट पाई और कीवी वाली मिठाइयाँ लोकप्रिय हैं।"
+  },
+  "FJ": {
+   "name": "फ़िजी",
+   "story": "फ़िजी के खाने में द्वीपों की परंपराएँ और भारतीय असर दोनों हैं। कोकोडा, यानी नींबू और नारियल के दूध में मैरिनेट की कच्ची मछली, यहाँ की पहचान है। अरबी और कसावा जैसे कंद, साथ में करी और रोटी, रोज़ का खाना हैं।"
+  },
+  "NO": {
+   "name": "नॉर्वे",
+   "story": "नॉर्वे का घरेलू खाना फ़्योर्ड, खेतों और लंबी सर्दियों से बना है: नमकीन और सूखी मछली, मेमना, जड़ वाली सब्ज़ियाँ और दूध से बनी चीज़ें। फ़ोरिकोल, यानी मटन और पत्ता गोभी का धीमी आँच पर पका पकवान, इतना प्यारा है कि इसे राष्ट्रीय पकवान कहा जाता है।"
+  },
+  "FI": {
+   "name": "फ़िनलैंड",
+   "story": "फ़िनिश खाना सादा और मौसमी है, जो राई, आलू, बेरी, मशरूम और झील की मछली पर टिका है। करेलियन राई पाई और मलाईदार सैल्मन सूप रोज़ के पसंदीदा हैं, और जंगल में खाने की चीज़ें बीनना पूरे देश का शौक़ है।"
+  },
+  "DK": {
+   "name": "डेनमार्क",
+   "story": "डेनिश खाना खुले राई सैंडविच, पोर्क रोस्ट और भरपूर पेस्ट्री के लिए जाना जाता है। क्रिसमस पर परिवार खाने के अंत में रिसालामांडे खाते हैं, एक ठंडी चावल की खीर जिसमें एक साबुत बादाम छिपा होता है, और जिसे वह मिले उसे इनाम मिलता है।"
+  }
+ },
+ "cuisines": {
+  "punjabi": {
+   "name": "पंजाबी",
+   "description": "उत्तर के गेहूँ के खेतों से आया दमदार, मक्खन से भरपूर खाना, जिसमें तंदूरी रोटियाँ, मलाईदार दालें और टमाटर वाली गाढ़ी सब्ज़ियाँ हैं। दाल मखनी, मक्की की रोटी के साथ सरसों का साग, और छोले भटूरे सोचिए।"
+  },
+  "mughlai": {
+   "name": "मुग़लई",
+   "description": "शाही दरबारों का भरपूर खाना, जिसमें मांस को दही, क्रीम, मेवों और केसर में धीमी आँच पर पकाया जाता है। कोरमा, निहारी, कबाब और परतदार बिरयानी इसकी पहचान हैं।"
+  },
+  "awadhi": {
+   "name": "अवधी",
+   "description": "लखनऊ का नफ़ीस खाना, जो दम के लिए मशहूर है, यानी बंद बर्तन में धीमी आँच पर पकाना जिससे ख़ुशबुएँ आपस में घुल जाती हैं। मुलायम गलौटी कबाब, हल्के कोरमे और ख़ुशबूदार पुलाव इसकी पहचान हैं।"
+  },
+  "rajasthani": {
+   "name": "राजस्थानी",
+   "description": "रेगिस्तान का खाना, जो दाल, बेसन, सूखी फलियों और घी से ऐसे पकवान बनाता है जो लंबे समय तक चलें और स्वाद से भरे हों। दाल बाटी चूरमा, गट्टे की सब्ज़ी और तीखा लाल मांस क्लासिक हैं।"
+  },
+  "gujarati": {
+   "name": "गुजराती",
+   "description": "ज़्यादातर शाकाहारी खाना, जिसमें गुड़ और कोकम से हल्का मीठा, खट्टा और तीखा संतुलन होता है। ढोकला और खांडवी जैसे भाप वाले नाश्ते दाल, कढ़ी और भरपूर थाली के साथ मिलते हैं।"
+  },
+  "maharashtrian": {
+   "name": "महाराष्ट्रीयन",
+   "description": "हल्के घरेलू वरण-भात से लेकर तीखी कोल्हापुरी करी तक का खाना, जिसमें अक्सर गोडा मसाला और मूंगफली पड़ती है। मिसल पाव, वड़ा पाव और पूरन पोली सबके चहेते हैं।"
+  },
+  "goan": {
+   "name": "गोवा का",
+   "description": "तटीय खाना, जहाँ नारियल, कोकम और सिरका पुर्तगाली असर से मिलते हैं। चटपटा विंदालू, शकुती, फ़िश करी राइस और परतदार मिठाई बेबिंका इसकी पहचान हैं।"
+  },
+  "bengali": {
+   "name": "बंगाली",
+   "description": "सरसों के तेल, सरसों के पेस्ट और पंच फोरन पर बना हल्का, परतदार खाना, जिसके दिल में नदी की मछली है। सरसों इलिश, कोशा मांगशो और रसगुल्ला व मिष्टी दोई जैसी दूध की मिठाइयाँ बहुत प्यारी हैं।"
+  },
+  "odia": {
+   "name": "ओड़िया",
+   "description": "कम तेल और हल्के मसालों वाला खाना, जो चावल, दाल, सब्ज़ियों और समुद्री खाने पर टिका है। दालमा, पखाल भात और छेना पोड़ा (सेंका हुआ छेने का मीठा) इसकी पहचान हैं।"
+  },
+  "bihari": {
+   "name": "बिहारी",
+   "description": "मिट्टी की ख़ुशबू वाला देसी खाना, जिसमें सत्तू और सरसों का तेल भरपूर इस्तेमाल होता है। लिट्टी चोखा, सत्तू पराठा और ठेकुआ क्लासिक पकवान हैं।"
+  },
+  "kashmiri": {
+   "name": "कश्मीरी",
+   "description": "ख़ुशबूदार खाना, जिसमें सौंफ, सोंठ और गहरी लाल कश्मीरी मिर्च रंग के लिए डलती है, तीखेपन के लिए नहीं। रोगन जोश, यख़नी और दम आलू यहाँ की त्योहारी दावत वाज़वान की पहचान हैं।"
+  },
+  "hyderabadi": {
+   "name": "हैदराबादी",
+   "description": "मुग़लई शाही स्वाद और दक्कन के मसालों का मेल, जो अपनी परतदार दम बिरयानी के लिए मशहूर है। हलीम, मिर्ची का सालन और डबल का मीठा यहाँ के ख़ास पकवान हैं।"
+  },
+  "andhra": {
+   "name": "आंध्र",
+   "description": "भारत का सबसे तीखा खाना, जिसमें लाल और हरी मिर्च, इमली और तिल की चमक होती है। गोंगुरा अचार, पेसरट्टू और तीखी पप्पू (दाल) यहाँ की पहचान हैं।"
+  },
+  "tamil": {
+   "name": "तमिल",
+   "description": "चावल पर आधारित खाना, जिसमें इमली, दाल, करी पत्ता और राई का तड़का भरपूर होता है। सांभर, रसम, इडली, डोसा और पोंगल रोज़ के क्लासिक हैं।"
+  },
+  "chettinad": {
+   "name": "चेट्टिनाड",
+   "description": "चेट्टियार समुदाय का तीखा, काली मिर्च से भरपूर खाना, जिसमें चक्र फूल, पत्थर का फूल और काली मिर्च जैसे ताज़ा भुने-पिसे मसाले पड़ते हैं। चेट्टिनाड चिकन और कुज़म्बु करी इसके सबसे मशहूर पकवान हैं।"
+  },
+  "kerala": {
+   "name": "केरल",
+   "description": "नारियल से भरपूर तटीय खाना, जिसमें करी पत्ता, काली मिर्च और नारियल तेल है। स्टू के साथ अप्पम, फ़िश मोली, अवियल और केले के पत्ते पर परोसी जाने वाली त्योहारी दावत सद्या इसकी पहचान हैं।"
+  },
+  "udupi": {
+   "name": "उडुपी और कर्नाटक",
+   "description": "तटीय कर्नाटक के मंदिरों से निकला शाकाहारी खाना, साथ में पूरे राज्य के पकवान। कुरकुरे डोसे, रसम, बिसी बेले भात और नारियल वाली करी इसकी पहचान हैं।"
+  },
+  "northeast-indian": {
+   "name": "पूर्वोत्तर भारतीय",
+   "description": "हल्का, हरी पत्तियों वाला खाना, जिसमें ख़मीर उठी बाँस की कोंपल, धुएँ में पका मांस और तीखी देसी मिर्चें हैं। भाप वाले मोमो, थुकपा, असमिया मछली टेंगा और नागा पोर्क के पकवान इसकी पहचान हैं।"
+  },
+  "sindhi": {
+   "name": "सिंधी",
+   "description": "सिंधी समुदाय का भरपेट घरेलू खाना, जिसमें बेसन, इमली और तली हुई रोटियाँ पसंद की जाती हैं। सिंधी कढ़ी, साई भाजी और दाल पकवान बहुत प्यारे हैं।"
+  },
+  "parsi": {
+   "name": "पारसी",
+   "description": "सुकून देने वाला खाना, जिसमें फ़ारसी जड़ें गुजराती और तटीय भारतीय स्वादों से मिलती हैं, अक्सर खट्टे-मीठे संतुलन के साथ। धानसाक, पात्रा नी मच्छी और अकूरी जैसे अंडे के पकवान इसकी पहचान हैं।"
+  },
+  "indo-chinese": {
+   "name": "इंडो-चाइनीज़",
+   "description": "चाइनीज़ खाने का तीखा देसी रूप, जिसमें सोया सॉस, मिर्च, लहसुन और सिरका तेज़ आँच पर डाला जाता है। चिली चिकन, गोभी मंचूरियन और हक्का नूडल्स सबके पसंदीदा हैं।"
+  },
+  "indian-street": {
+   "name": "भारतीय स्ट्रीट फ़ूड",
+   "description": "पूरे देश में ठेलों और खोमचों पर मिलने वाले चटपटे, कुरकुरे, तीखे नाश्ते। पानी पूरी, भेल पूरी, पाव भाजी, समोसा और चटनियों से सजी चाट इसकी पहचान हैं।"
+  },
+  "pakistani": {
+   "name": "पाकिस्तानी",
+   "description": "गेहूँ की रोटियों, धीमी आँच पर पकी मांस की करी और ख़ुशबूदार चावल पर बना भरपेट खाना। बिरयानी, कड़ाही, निहारी और कोयले पर सिंके सीख कबाब इसकी पहचान हैं।"
+  },
+  "bangladeshi": {
+   "name": "बांग्लादेशी",
+   "description": "चावल और मछली का खाना, जिसमें सरसों का तेल, हरी मिर्च और पंच फोरन पड़ते हैं। भुना करी, भर्ता और त्योहारों की कच्ची बिरयानी बहुत पसंद की जाती हैं।"
+  },
+  "sri-lankan": {
+   "name": "श्रीलंकाई",
+   "description": "नारियल से भरपूर, तीखा खाना, जिसमें गहरा भुना करी पाउडर, करी पत्ता और पांडन है। राइस एंड करी, हॉपर्स, कोत्तु रोटी और पोल सम्बल क्लासिक हैं।"
+  },
+  "nepali": {
+   "name": "नेपाली",
+   "description": "हिमालय का पौष्टिक खाना, जिसके केंद्र में दाल-भात, सब्ज़ी और चटपटा अचार है। मोमो, थुकपा और टिमूर मिर्च वाले पकवान इसकी पहचान हैं।"
+  },
+  "afghan": {
+   "name": "अफ़ग़ानी",
+   "description": "हल्के मसालों वाला खाना, जो ख़ुशबूदार चावल और भरवाँ डम्पलिंग के लिए जाना जाता है। गाजर-किशमिश वाला काबुली पुलाव, मंतू, बोलानी रोटी और कबाब क्लासिक हैं।"
+  },
+  "sichuan": {
+   "name": "सिचुआन",
+   "description": "तीखा, आग जैसा खाना, जो सिचुआन मिर्च और सूखी लाल मिर्च के सुन्न करने वाले तीखे \"माला\" स्वाद के लिए मशहूर है। मापो टोफ़ू, कुंग पाओ चिकन और दान दान नूडल्स इसकी पहचान हैं।"
+  },
+  "cantonese": {
+   "name": "कैंटोनीज़",
+   "description": "हल्का खाना, जो ताज़गी को महत्व देता है और भाप व फटाफट स्टर-फ़्राई से असली स्वाद बचाता है। डिम सम, चार सिउ, भाप वाली मछली और वॉनटन नूडल सूप इसकी पहचान हैं।"
+  },
+  "northern-chinese": {
+   "name": "उत्तरी चाइनीज़",
+   "description": "गेहूँ पर आधारित खाना, जिसमें हाथ से खींचे नूडल्स, डम्पलिंग और भाप वाले बन हैं। जियाओज़ी, रोस्ट डक, हरे प्याज़ के पराठे और गाढ़े पकवान क्लासिक हैं।"
+  },
+  "japanese": {
+   "name": "जापानी",
+   "description": "मौसमी, बारीकी से बना खाना, जो चावल, दाशी शोरबे, सोया सॉस और मिसो पर टिका है। सुशी, रामेन, टेम्पुरा, तेरियाकी और सुकून देने वाले डोनबुरी बाउल इसकी पहचान हैं।"
+  },
+  "korean": {
+   "name": "कोरियाई",
+   "description": "किमची, गोचुजांग और दोएनजांग से आने वाले तेज़ ख़मीरी स्वाद, चावल और ढेर सारे साइड डिश के साथ। बिबिम्बाप, बुलगोगी, किमची जिगे और तोकबोकी सबके पसंदीदा हैं।"
+  },
+  "taiwanese": {
+   "name": "ताइवानी",
+   "description": "नाइट मार्केट का खाना, जिसमें सोया में पका मांस, नूडल्स और कुरकुरे नाश्ते भरपूर हैं। बीफ़ नूडल सूप, पोर्क वाले चावल, हरे प्याज़ के पराठे और पॉपकॉर्न चिकन इसकी पहचान हैं।"
+  },
+  "thai": {
+   "name": "थाई",
+   "description": "चटक खाना, जो फ़िश सॉस, नींबू, ताड़ के गुड़ और मिर्च से मीठा, खट्टा, नमकीन और तीखा संतुलित करता है। ग्रीन करी, टॉम यम, पैड थाई और सोम टैम पपीता सलाद इसकी पहचान हैं।"
+  },
+  "vietnamese": {
+   "name": "वियतनामी",
+   "description": "ताज़ा, हरी पत्तियों से भरा खाना, जिसमें फ़िश सॉस, नींबू और राइस नूडल्स हैं। फ़ो, बान मी, ताज़े स्प्रिंग रोल और बुन चा क्लासिक हैं।"
+  },
+  "indonesian": {
+   "name": "इंडोनेशियाई",
+   "description": "मसाला पेस्ट वाला खाना, जिसमें मिर्च, छोटे प्याज़, नारियल और मूंगफली भरपूर हैं। नासी गोरेंग, मूंगफली की चटनी के साथ सटे, गाडो-गाडो और धीमी आँच पर पका रेंडांग इसकी पहचान हैं।"
+  },
+  "malaysian": {
+   "name": "मलेशियाई",
+   "description": "मलय, चीनी और भारतीय स्वादों का मेल, जिसमें नारियल, झींगा पेस्ट, इमली और पांडन पड़ते हैं। नासी लेमक, लक्सा, सटे और रोटी चनाई सबके पसंदीदा हैं।"
+  },
+  "singaporean": {
+   "name": "सिंगापुरी",
+   "description": "हॉकर सेंटर का खाना, जिसमें चीनी, मलय, भारतीय और पेरानाकन परंपराएँ मिलती हैं। हैनानीज़ चिकन राइस, चिली क्रैब, लक्सा और चार क्वे तियाओ इसकी पहचान हैं।"
+  },
+  "filipino": {
+   "name": "फ़िलीपीनी",
+   "description": "खट्टा-नमकीन-मीठा खाना, जो सिरके, सोया सॉस और कालामांसी पर टिका है। अडोबो, सिनिगांग, पांसित और लुम्पिया घर-घर के क्लासिक हैं।"
+  },
+  "burmese": {
+   "name": "बर्मी",
+   "description": "तेल वाली करी और चटक सलाद, जिनमें फ़िश सॉस, हल्दी और ख़मीर उठी चाय पत्ती पड़ती है। मोहिंगा, चाय पत्ती सलाद और नारियल वाला नूडल सूप ओन नो खाओ स्वे (खाउसुए) इसकी पहचान हैं।"
+  },
+  "cambodian": {
+   "name": "कंबोडियाई",
+   "description": "संतुलित स्वाद वाला खाना, जिसमें क्रोएउंग हर्ब पेस्ट, प्राहोक और ताज़ी हरी पत्तियाँ पड़ती हैं। फ़िश अमोक, लोक लाक और कुय तेव नूडल सूप क्लासिक हैं।"
+  },
+  "lebanese": {
+   "name": "लेबनानी",
+   "description": "ज़ैतून के तेल, नींबू, लहसुन, सुमाक और ताज़ी हर्ब्स से भरा चटक खाना, जो अक्सर मेज़े के रूप में बाँटकर खाया जाता है। हम्मस, तबूले, फ़त्तूश, किब्बे और शावरमा इसकी पहचान हैं।"
+  },
+  "turkish": {
+   "name": "तुर्की",
+   "description": "तरह-तरह का खाना, कोयले पर सिंके कबाब से लेकर ज़ैतून के तेल वाली सब्ज़ियों और परतदार पेस्ट्री तक। डोनर, कोफ़्ते, लहमाजुन, मेनेमेन और बकलावा सबके पसंदीदा हैं।"
+  },
+  "persian": {
+   "name": "ईरानी (फ़ारसी)",
+   "description": "नफ़ीस खाना, जिसमें केसर, सूखा नींबू, अनार और ताज़ी हर्ब्स खट्टे-मीठे संतुलन में मिलते हैं। ताहदीग चावल, घोरमेह सब्ज़ी, फ़ेसेनजान और कबाब कूबिदेह इसकी पहचान हैं।"
+  },
+  "syrian": {
+   "name": "सीरियाई",
+   "description": "लेवांत का खाना, जिसमें अलेप्पो मिर्च, अनार का शीरा और गरम मसाले भरपूर हैं। किब्बे, मुहम्मरा, फ़त्तेत हम्मस और शीश बरक क्लासिक हैं।"
+  },
+  "iraqi": {
+   "name": "इराक़ी",
+   "description": "भरपेट खाना, जिसमें चावल, धीमी आँच पर पके स्ट्यू, सूखा नींबू और खजूर हैं। मसगूफ़ (ग्रिल की मछली), दोल्मा, कुब्बा और चावल के साथ क़ूज़ी इसकी पहचान हैं।"
+  },
+  "jordanian": {
+   "name": "जॉर्डनियन",
+   "description": "बद्दू जड़ों वाला लेवांत का खाना, जिसमें मेमना, दही, ज़ैतून का तेल और ज़ातर है। मनसफ़, मक़लूबा और सुमाक वाले प्याज़ के साथ मुसख़्ख़न रोटी क्लासिक हैं।"
+  },
+  "yemeni": {
+   "name": "यमनी",
+   "description": "ख़ुशबूदार खाना, जिसमें हवाइज मसाला और तीखी ज़ूग चटनी पड़ती है। मंदी चावल, सल्ताह स्ट्यू, फ़हसा और शहद में डूबी बिंत अल सहन इसकी पहचान हैं।"
+  },
+  "emirati": {
+   "name": "अमीराती",
+   "description": "खाड़ी का खाना, जो चावल और मांस को केसर, इलायची और सूखे नींबू से महकाता है। मचबूस, हरीस, बलालीत और लुक़ैमात पारंपरिक पसंदीदा हैं।"
+  },
+  "moroccan": {
+   "name": "मोरक्कन",
+   "description": "रास अल हानूत जैसे मसालों, नमक वाले नींबू और धीमी आँच पर बना ख़ुशबूदार खाना। ताजीन, कुसकुस, हरीरा सूप और पस्तीला इसकी पहचान हैं।"
+  },
+  "egyptian": {
+   "name": "मिस्री",
+   "description": "भरपेट, ज़्यादातर शाकाहारी खाना, जिसमें बाकला, दाल, चावल और लहसुन है। कुशरी, फ़ूल मेदामेस, तामेया और मुलूख़िया क्लासिक हैं।"
+  },
+  "tunisian": {
+   "name": "ट्यूनीशियाई",
+   "description": "जोशीला भूमध्यसागरीय खाना, जिसे हरीसा, कैरावे और ज़ैतून का तेल तीखा बनाते हैं। शक्शुका, लबलाबी (छोले का सूप), ब्रिक पेस्ट्री और मछली वाला कुसकुस इसकी पहचान हैं।"
+  },
+  "ethiopian": {
+   "name": "इथियोपियाई",
+   "description": "बरबेरे और निटर किब्बे (मसालेदार घी) वाले भरपूर मसालेदार स्ट्यू, खट्टी टेफ़ इंजेरा पर परोसे जाते हैं। डोरो वट, मिसिर वट और शिरो क्लासिक हैं, साथ में व्रत के कई वीगन पकवान।"
+  },
+  "nigerian": {
+   "name": "नाइजीरियाई",
+   "description": "टमाटर-मिर्च के बेस, पाम ऑयल और धुएँदार मसालों वाला तीखा खाना। जोलोफ़ राइस, एगुसी सूप, पेपर सूप और सूया सबके पसंदीदा हैं।"
+  },
+  "ghanaian": {
+   "name": "घानाई",
+   "description": "कसावा, प्लांटेन, रतालू और मूंगफली वाले सूप पर बना सुकून भरा खाना। फ़ूफ़ू के साथ मूंगफली का सूप, रेड-रेड बीन्स स्ट्यू, वाकये और केलेवेले इसकी पहचान हैं।"
+  },
+  "senegalese": {
+   "name": "सेनेगली",
+   "description": "पश्चिम अफ़्रीका का ख़ुशबूदार खाना, जिसमें मछली, चावल, प्याज़ और मूंगफली हैं। थिएबूदिएन, चिकन यासा और मूंगफली वाला माफ़े पूरे देश के पसंदीदा हैं।"
+  },
+  "kenyan": {
+   "name": "केन्याई",
+   "description": "मक्के, साग और ग्रिल किए मांस पर बना सादा, पेट भरने वाला खाना, साथ में स्वाहिली तट के मसाले। सुकुमा विकी के साथ उगाली, न्यामा चोमा और पिलाउ क्लासिक हैं।"
+  },
+  "south-african": {
+   "name": "दक्षिण अफ़्रीकी",
+   "description": "अफ़्रीकी, केप मलय, डच और भारतीय असर मिलाकर बना रंग-बिरंगा खाना। बोबोटी, बनी चाउ, चकलाका और पाप के साथ ब्राई का मांस इसकी पहचान हैं।"
+  },
+  "italian": {
+   "name": "इटालियन",
+   "description": "इलाक़ाई खाना, जो बढ़िया चीज़ों को चमकने देता है, ज़ैतून के तेल और टमाटर से लेकर पुराने चीज़ तक। पास्ता, रिसोट्टो, पिज़्ज़ा, मिनेस्ट्रोने और तिरामिसु प्यारे क्लासिक हैं।"
+  },
+  "french": {
+   "name": "फ़्रेंच",
+   "description": "तकनीक पर टिका खाना, जो मक्खन, वाइन, हर्ब्स और ध्यान से बने सॉस पर बना है। कॉक ओ वैं, रैटाटूई, कीश, क्रेप और क्रेम ब्रूले इसकी पहचान हैं।"
+  },
+  "spanish": {
+   "name": "स्पेनिश",
+   "description": "मिलनसार खाना, जिसमें ज़ैतून का तेल, लहसुन, स्मोक्ड पपरिका और केसर है। पाएया, स्पेनिश तोर्तिया, गाज़पाचो और बाँटकर खाए जाने वाले टापास क्लासिक हैं।"
+  },
+  "portuguese": {
+   "name": "पुर्तगाली",
+   "description": "समुद्र केंद्रित खाना, जिसमें नमकीन कॉड, ज़ैतून का तेल, लहसुन और पेरी-पेरी है। बकाल्याउ के पकवान, काल्दो वेर्दे सूप और पास्तेइश दे नाता इसकी पहचान हैं।"
+  },
+  "greek": {
+   "name": "ग्रीक",
+   "description": "भूमध्यसागरीय खाना, जिसमें ज़ैतून का तेल, नींबू, ओरेगैनो, फ़ेटा और ढेर सारी सब्ज़ियाँ हैं। मुसाका, सुवलाकी, स्पानकोपिता और होरियातिकी सलाद क्लासिक हैं।"
+  },
+  "german": {
+   "name": "जर्मन",
+   "description": "रोस्ट, सॉसेज, आलू, पत्ता गोभी और डम्पलिंग का भरपेट खाना, साथ में बेकिंग की गर्व भरी परंपरा। श्नित्ज़ेल, ज़ावरब्राटेन, श्पेत्ज़ले और प्रेट्ज़ेल सबके पसंदीदा हैं।"
+  },
+  "british": {
+   "name": "ब्रिटिश",
+   "description": "रोस्ट, पाई, पुडिंग और चाय के समय की बेकिंग वाला सुकून भरा खाना। फ़िश एंड चिप्स, शेफ़र्ड्स पाई, संडे रोस्ट और स्कोन इसकी पहचान हैं।"
+  },
+  "irish": {
+   "name": "आयरिश",
+   "description": "पौष्टिक खाना, जो आलू, मक्खन, मेमने और समुद्री खाने का जश्न मनाता है। आयरिश स्ट्यू, कोलकैनन, बॉक्सटी और सोडा ब्रेड क्लासिक हैं।"
+  },
+  "hungarian": {
+   "name": "हंगेरियन",
+   "description": "पपरिका, प्याज़ और चर्बी या तेल पर बना भरपेट खाना। गूलाश, चिकन पपरिकाश, लांगोश और परतदार केक इसकी पहचान हैं।"
+  },
+  "polish": {
+   "name": "पोलिश",
+   "description": "डम्पलिंग, पत्ता गोभी, आलू और ख़मीरी खटास वाला सुकून भरा खाना। पिएरोगी, बिगोस, ज़ुरेक सूप और गोवोम्बकी सबके पसंदीदा हैं।"
+  },
+  "russian": {
+   "name": "रूसी",
+   "description": "ठंडे मौसम का भरपेट खाना, जिसमें चुकंदर, पत्ता गोभी, कुट्टू, सोया (डिल) और सावर क्रीम है। बोर्श्ट, पेल्मेनी, ब्लिनी और बीफ़ स्ट्रोगनॉफ़ क्लासिक हैं।"
+  },
+  "ukrainian": {
+   "name": "यूक्रेनी",
+   "description": "चुकंदर, अनाज, पत्ता गोभी और आलू का भरपूर घरेलू खाना। बोर्श्ट, वारेनिकी, होलुबत्सी और सिरनिकी बहुत प्यारे हैं।"
+  },
+  "georgian": {
+   "name": "जॉर्जियाई",
+   "description": "दावतों वाला खाना, जो अखरोट, ताज़ी हर्ब्स, अनार और ख्मेली सुनेली जैसे मसालों के लिए जाना जाता है। ख़ाचापुरी, ख़िंकाली, फ़्खाली और बद्रिजानी इसकी पहचान हैं।"
+  },
+  "nordic": {
+   "name": "नॉर्डिक",
+   "description": "मौसमी स्कैंडिनेवियाई खाना, जो मछली, राई, जड़ वाली सब्ज़ियों और नमक, धुएँ व अचार से चीज़ें सँभालने पर टिका है। ग्रावलाक्स, मीटबॉल, खुले सैंडविच और इलायची बन क्लासिक हैं।"
+  },
+  "dutch": {
+   "name": "डच",
+   "description": "आलू, चीज़ और सुकून भरे स्ट्यू वाला व्यावहारिक, भरपेट खाना। स्टैम्पपॉट, एर्वतेनसूप, पॉफ़र्टयेस और स्ट्रूपवाफ़ल सबके पसंदीदा हैं।"
+  },
+  "belgian": {
+   "name": "बेल्जियन",
+   "description": "फ़्रांसीसी नज़ाकत वाला भरपेट खाना, जिसमें स्ट्यू में अक्सर बीयर डलती है। मूल-फ़्रीट (मसल्स और फ़्राइज़), कार्बोनाड फ़्लामांड, वाफ़ल और बढ़िया चॉकलेट इसकी पहचान हैं।"
+  },
+  "austrian": {
+   "name": "ऑस्ट्रियाई",
+   "description": "कॉफ़ी हाउस का खाना, जो ब्रेडक्रम्ब में लिपटे मांस, डम्पलिंग और शानदार पेस्ट्री के लिए मशहूर है। वीनर श्नित्ज़ेल, टाफ़ेलश्पित्ज़, एप्पल स्ट्रूडल और ज़ाख़र टोर्टे क्लासिक हैं।"
+  },
+  "swiss": {
+   "name": "स्विस",
+   "description": "आल्प्स पहाड़ों का खाना, जो चीज़, आलू और दूध की चीज़ों पर टिका है। फ़ॉन्ड्यू, रैकलेट, रॉस्टी और बिर्खर म्यूज़ली इसकी पहचान हैं।"
+  },
+  "american": {
+   "name": "अमेरिकन",
+   "description": "घर जैसे सुकून भरे खाने और इलाक़ाई परंपराओं का मेल। बर्गर, मैक एंड चीज़, पैनकेक, चिली और एप्पल पाई क्लासिक हैं।"
+  },
+  "southern-us": {
+   "name": "अमेरिका का दक्षिणी खाना",
+   "description": "दिल से बना खाना, जिसमें धीमी आँच पर पका साग, मक्की का आटा, छाछ और धुएँदार बारबेक्यू है। फ़्राइड चिकन, ग्रेवी के साथ बिस्किट, कॉर्नब्रेड और पीच कॉबलर इसकी पहचान हैं।"
+  },
+  "cajun-creole": {
+   "name": "केजन और क्रियोल",
+   "description": "लुइज़ियाना का खाना, जो गहरे भुने रू और प्याज़, सेलेरी व शिमला मिर्च की \"होली ट्रिनिटी\" पर बना है। गम्बो, जम्बालाया, एतूफ़े और राजमा-चावल (रेड बीन्स एंड राइस) क्लासिक हैं।"
+  },
+  "canadian": {
+   "name": "कनाडाई",
+   "description": "फ़्रांसीसी, ब्रिटिश और मूल निवासियों की जड़ों और मेपल के प्यार से बना भरपेट खाना। पूटीन, तूर्तियेर, बटर टार्ट और नानाइमो बार सबके पसंदीदा हैं।"
+  },
+  "mexican": {
+   "name": "मेक्सिकन",
+   "description": "मक्के के मासा, बीन्स और ताज़ी व सूखी मिर्चों की दुनिया पर बना चटक खाना। टाको, एनचिलाडा, मोले, टमाले और पोज़ोले इसकी पहचान हैं।"
+  },
+  "cuban": {
+   "name": "क्यूबन",
+   "description": "सोफ़्रितो, जीरा, खट्टे फलों और लहसुन पर बना चटपटा कैरिबियाई खाना। रोपा विएहा, काली बीन्स और चावल, लेचोन असादो और क्यूबन सैंडविच क्लासिक हैं।"
+  },
+  "jamaican": {
+   "name": "जमैकन",
+   "description": "स्कॉच बोनट मिर्च, ऑलस्पाइस और थाइम से तीखा बना द्वीप का खाना। जर्क चिकन, एकी और नमकीन मछली, करी गोट और राइस एंड पीज़ इसकी पहचान हैं।"
+  },
+  "peruvian": {
+   "name": "पेरूवियन",
+   "description": "विविध खाना, जो एंडीज़ की चीज़ों को स्पेनी, चीनी और जापानी असर से मिलाता है, आही मिर्च और नींबू की चमक के साथ। सेविचे, लोमो साल्ताडो, आही दे गायीना और काउसा क्लासिक हैं।"
+  },
+  "brazilian": {
+   "name": "ब्राज़ीलियन",
+   "description": "मूल निवासियों, पुर्तगाली और अफ़्रीकी परंपराओं से जुड़ा भरपूर खाना, जिसमें काली बीन्स, कसावा और नारियल है। फ़ेजोआदा, पाउं दे केज़ो, मोकेका और ब्रिगादेइरो सबके पसंदीदा हैं।"
+  },
+  "argentine": {
+   "name": "अर्जेंटीनी",
+   "description": "ग्रिल पर केंद्रित खाना, जो लकड़ी की आग पर सिंके बीफ़ और हर्ब्स वाली चिमीचुर्री के लिए मशहूर है। असादो, एम्पानादा, मिलानेसा और दुल्से दे लेचे की मिठाइयाँ इसकी पहचान हैं।"
+  },
+  "colombian": {
+   "name": "कोलंबियन",
+   "description": "मक्का, प्लांटेन, बीन्स और उष्णकटिबंधीय फलों का भरपेट खाना। अरेपा, अहियाको, बांदेहा पाइसा और एम्पानादा क्लासिक हैं।"
+  },
+  "chilean": {
+   "name": "चिलीयन",
+   "description": "तट और घाटियों का खाना, जिसमें समुद्री खाना, मक्का और ताज़ा साल्सा है। पास्तेल दे चोक्लो, एम्पानादास दे पीनो, कासुएला और पेब्रे सबके पसंदीदा हैं।"
+  },
+  "venezuelan": {
+   "name": "वेनेज़ुएलन",
+   "description": "मक्के पर आधारित खाना, जिसका केंद्र तवे पर सिंका अरेपा है। पाबेयोन क्रियोयो, काचापा, तेकेन्योस और त्योहारों के आयाकास इसकी पहचान हैं।"
+  },
+  "australian": {
+   "name": "ऑस्ट्रेलियन",
+   "description": "आरामदायक खाना, जो ब्रिटिश जड़ों को भूमध्यसागरीय और एशियाई स्वादों और ढेर सारे बारबेक्यू से मिलाता है। मीट पाई, लैमिंगटन, पावलोवा और ग्रिल किया समुद्री खाना सबके पसंदीदा हैं।"
+  },
+  "new-zealand": {
+   "name": "न्यूज़ीलैंड का",
+   "description": "मेमने, समुद्री खाने और दूध की चीज़ों वाला ताज़ा खाना, साथ में माओरी ज़मीनी चूल्हे की परंपराएँ। हांगी, रोस्ट लैम्ब, पावलोवा और होकी पोकी आइसक्रीम क्लासिक हैं।"
+  },
+  "fijian": {
+   "name": "फ़िजियन",
+   "description": "नारियल, कंद और ताज़ी मछली वाला द्वीप का खाना, जिस पर भारतीय-फ़िजी करी का गहरा असर है। कोकोडा, लोवो (ज़मीनी चूल्हे की दावत) और करी के साथ रोटी इसकी पहचान हैं।"
+  }
+ },
+ "substitutions": {
+  "sub_curd": {
+   "options": [
+    "हंग कर्ड या ग्रीक योगर्ट में थोड़ा पानी या दूध मिलाकर पतला कर लें।",
+    "मैरिनेड के लिए: 1 कप दूध + 1 बड़ा चम्मच नींबू का रस, 10 मिनट रखा रहने दें।",
+    "बिना डेयरी: गाढ़ा नारियल का दूध और थोड़ा नींबू का रस।"
+   ]
+  },
+  "sub_greek_yogurt": {
+   "options": [
+    "सादे दही को मलमल के कपड़े में 2-3 घंटे टाँग दें ताकि पानी निकल जाए।"
+   ]
+  },
+  "sub_ghee": {
+   "options": [
+    "अनसाल्टेड मक्खन: धीमी आँच पर तब तक पकाएँ जब तक झाग बनना बंद न हो, स्वाद सौंधा आएगा।",
+    "तड़के के लिए कोई भी रिफ़ाइंड तेल चलेगा; स्वाद थोड़ा हल्का होगा।",
+    "वीगन: नारियल तेल, ख़ासकर दक्षिण भारतीय पकवानों में।"
+   ]
+  },
+  "sub_butter": {
+   "options": [
+    "मक्खन की जगह उसका 3/4 हिस्सा घी लें।",
+    "भूनने के लिए: ज़ैतून का तेल या रिफ़ाइंड तेल।"
+   ]
+  },
+  "sub_unsalted_butter": {
+   "options": [
+    "नमक वाला मक्खन लें, और हर 50 ग्राम पर रेसिपी के नमक में एक चुटकी कम कर दें।"
+   ]
+  },
+  "sub_fresh_cream": {
+   "options": [
+    "हर 1/4 कप क्रीम के लिए 2 बड़े चम्मच काजू गरम पानी में भिगोकर 3 बड़े चम्मच दूध के साथ पीस लें।",
+    "बिना डेयरी करी के लिए गाढ़ी नारियल क्रीम।",
+    "3 बड़े चम्मच दूध में 1 बड़ा चम्मच पिघला मक्खन फेंट लें (फेंटकर फुलाने के लिए नहीं)।"
+   ]
+  },
+  "sub_heavy_cream": {
+   "options": [
+    "पकाने में फ्रेश क्रीम चल जाएगी; फेंटने के लिए कम से कम 30% फ़ैट चाहिए।",
+    "सॉस के लिए 1 हिस्सा पिघला मक्खन और 3 हिस्से दूध मिलाकर ब्लेंड करें।"
+   ]
+  },
+  "sub_coconut_milk": {
+   "options": [
+    "1 कप कसा नारियल 1 कप गुनगुने पानी के साथ पीसकर छान लें।",
+    "1 बड़ा चम्मच सूखा नारियल 1/2 कप गरम पानी के साथ पीसकर छान लें।",
+    "अगर वीगन ज़रूरी नहीं: दूध में थोड़ी क्रीम; स्वाद बदल जाएगा।"
+   ]
+  },
+  "sub_coconut_cream": {
+   "options": [
+    "नारियल के दूध का डिब्बा फ्रिज में ठंडा करें और ऊपर की गाढ़ी परत चम्मच से निकाल लें।"
+   ]
+  },
+  "sub_coconut": {
+   "options": [
+    "सूखा नारियल (बुरादा) 10 मिनट गुनगुने पानी में भिगो दें।"
+   ]
+  },
+  "sub_desiccated_coconut": {
+   "options": [
+    "ताज़ा कसा नारियल सूखी कड़ाही में धीमी आँच पर सुखा लें।"
+   ]
+  },
+  "sub_paneer": {
+   "options": [
+    "टोफ़ू (सख़्त वाला), 20 मिनट दबाकर पानी निकाला हुआ (वीगन)।",
+    "घर पर बनाएँ: 1 लीटर दूध उबालें, 2 बड़े चम्मच नींबू का रस डालें, छानकर 1 घंटे दबाकर रखें।"
+   ]
+  },
+  "sub_chhena": {
+   "options": [
+    "ताज़ा पनीर मसलकर तब तक गूँधें जब तक चिकना न हो जाए।"
+   ]
+  },
+  "sub_khoya": {
+   "options": [
+    "1 कप मिल्क पाउडर, 1/4 कप दूध और 1 बड़ा चम्मच घी को तब तक पकाएँ जब तक आटे जैसा न बन जाए।",
+    "कंडेंस्ड मिल्क को कड़ाही में गाढ़ा होने तक पकाएँ (ऊपर से डाली जाने वाली चीनी कम करें)।"
+   ]
+  },
+  "sub_condensed_milk": {
+   "options": [
+    "2 कप दूध में 1/2 कप चीनी डालकर तब तक उबालें जब तक लगभग 3/4 कप न रह जाए।"
+   ]
+  },
+  "sub_evaporated_milk": {
+   "options": [
+    "दूध को तब तक उबालें जब तक लगभग आधा न रह जाए।"
+   ]
+  },
+  "sub_feta": {
+   "options": [
+    "मसला हुआ पनीर, एक चुटकी नमक और थोड़ा नींबू का रस।"
+   ]
+  },
+  "sub_ricotta": {
+   "options": [
+    "ताज़ा मसला पनीर या छेना।"
+   ]
+  },
+  "sub_cream_cheese": {
+   "options": [
+    "टंगा दही (हंग कर्ड) एक चुटकी नमक के साथ चिकना फेंट लें।"
+   ]
+  },
+  "sub_mozzarella": {
+   "options": [
+    "प्रोसेस्ड चीज़ भी वैसे ही पिघलता है; स्वाद थोड़ा ज़्यादा नमकीन होगा।"
+   ]
+  },
+  "sub_egg": {
+   "options": [
+    "बाँधने के लिए: हर अंडे की जगह 1 बड़ा चम्मच पिसी अलसी या बेसन + 3 बड़े चम्मच पानी।",
+    "बेकिंग के लिए: हर अंडे की जगह 1/4 कप दही।",
+    "मीठी बेकिंग के लिए: हर अंडे की जगह 1/4 कप मसला पका केला।"
+   ]
+  },
+  "sub_egg_yolk": {
+   "options": [
+    "कस्टर्ड गाढ़ा करने के लिए 1 बड़ा चम्मच कॉर्नफ़्लोर + 1 बड़ा चम्मच फ्रेश क्रीम।"
+   ]
+  },
+  "sub_mayonnaise": {
+   "options": [
+    "गाढ़ा टंगा दही, एक चुटकी नमक, सरसों और नींबू के साथ।"
+   ]
+  },
+  "sub_milk": {
+   "options": [
+    "बिना डेयरी: पतला नारियल का दूध या सोया मिल्क।",
+    "पानी में एक चम्मच क्रीम।"
+   ]
+  },
+  "sub_onion": {
+   "options": [
+    "छोटे प्याज़ (सांभर प्याज़), एक प्याज़ की जगह लगभग 3; स्वाद थोड़ा मीठा।",
+    "जैन/व्रत: भराव के लिए कसी पत्ता गोभी या कच्चा पपीता, स्वाद के लिए एक चुटकी हींग।"
+   ]
+  },
+  "sub_red_onion": {
+   "options": [
+    "सलाद के लिए सादा प्याज़ 10 मिनट ठंडे पानी में भिगो दें।"
+   ]
+  },
+  "sub_shallot": {
+   "options": [
+    "प्याज़, हर 3 छोटे प्याज़ की जगह लगभग 1 छोटा प्याज़।"
+   ]
+  },
+  "sub_spring_onion": {
+   "options": [
+    "सजाने के लिए चाइव्स।",
+    "पकाने के लिए बारीक कटा प्याज़।"
+   ]
+  },
+  "sub_leek": {
+   "options": [
+    "हरा प्याज़, सफ़ेद और हल्का हरा हिस्सा।"
+   ]
+  },
+  "sub_garlic": {
+   "options": [
+    "जैन/बिना लहसुन: गरम तेल में एक चुटकी हींग चटका लें।",
+    "हर कली की जगह 1/8 छोटा चम्मच लहसुन पाउडर।"
+   ]
+  },
+  "sub_ginger": {
+   "options": [
+    "हर इंच ताज़ा अदरक की जगह 1/4 छोटा चम्मच सोंठ।"
+   ]
+  },
+  "sub_ginger_garlic_paste": {
+   "options": [
+    "बराबर मात्रा में अदरक और लहसुन थोड़े पानी के साथ पीस लें।"
+   ]
+  },
+  "sub_dry_ginger_powder": {
+   "options": [
+    "बारीक कसा ताज़ा अदरक, हर 1/4 छोटा चम्मच सोंठ की जगह 1 छोटा चम्मच।"
+   ]
+  },
+  "sub_galangal": {
+   "options": [
+    "ताज़ा अदरक और थोड़ा नींबू का रस।"
+   ]
+  },
+  "sub_lemongrass": {
+   "options": [
+    "नींबू का कसा छिलका और थोड़ा नींबू का रस।"
+   ]
+  },
+  "sub_kaffir_lime_leaves": {
+   "options": [
+    "नींबू का कसा छिलका, हर 2 पत्तों की जगह 1/2 छोटा चम्मच।",
+    "एक तेज पत्ता और नींबू का कसा छिलका।"
+   ]
+  },
+  "sub_tomato": {
+   "options": [
+    "टमाटर पेस्ट, हर मध्यम टमाटर की जगह 1 बड़ा चम्मच और थोड़ा पानी।",
+    "बिना टमाटर के खट्टा बेस: दही या इमली।"
+   ]
+  },
+  "sub_tomato_paste": {
+   "options": [
+    "3 कटे टमाटर को तब तक पकाएँ जब तक गाढ़े और गहरे रंग के न हो जाएँ।"
+   ]
+  },
+  "sub_cherry_tomato": {
+   "options": [
+    "सादे टमाटर, फाँकों में कटे।"
+   ]
+  },
+  "sub_tomato_ketchup": {
+   "options": [
+    "टमाटर पेस्ट में थोड़ी चीनी और सिरका।"
+   ]
+  },
+  "sub_green_chili": {
+   "options": [
+    "हर मिर्च की जगह 1/4 छोटा चम्मच लाल मिर्च पाउडर।",
+    "हलापेनो, कम तीखी और ज़्यादा गूदेदार।"
+   ]
+  },
+  "sub_bird_eye_chili": {
+   "options": [
+    "हरी मिर्च; उतने ही तीखेपन के लिए ज़्यादा डालें।"
+   ]
+  },
+  "sub_jalapeno": {
+   "options": [
+    "बीज निकाली हुई हरी मिर्च।"
+   ]
+  },
+  "sub_fresh_red_chili": {
+   "options": [
+    "सूखी लाल मिर्च गरम पानी में भिगोकर।"
+   ]
+  },
+  "sub_dried_red_chili": {
+   "options": [
+    "हर मिर्च की जगह 1/4 छोटा चम्मच कुटी लाल मिर्च।"
+   ]
+  },
+  "sub_kashmiri_chili_powder": {
+   "options": [
+    "3 हिस्से पपरिका + 1 हिस्सा लाल मिर्च पाउडर, ताकि रंग आए पर तीखापन कम रहे।"
+   ]
+  },
+  "sub_kashmiri_dried_chili": {
+   "options": [
+    "ब्याडगी या कोई भी कम तीखी सूखी मिर्च।",
+    "रंग के लिए पपरिका।"
+   ]
+  },
+  "sub_red_chili_powder": {
+   "options": [
+    "कुटी लाल मिर्च को बारीक पीस लें।",
+    "हल्के रंग के लिए पपरिका।"
+   ]
+  },
+  "sub_paprika": {
+   "options": [
+    "कश्मीरी लाल मिर्च पाउडर।"
+   ]
+  },
+  "sub_aleppo_pepper": {
+   "options": [
+    "पपरिका में एक चुटकी कुटी लाल मिर्च मिलाएँ।"
+   ]
+  },
+  "sub_gochugaru": {
+   "options": [
+    "कश्मीरी लाल मिर्च पाउडर और एक चुटकी कुटी लाल मिर्च।"
+   ]
+  },
+  "sub_gochujang": {
+   "options": [
+    "मिसो या दोएनजांग में लाल मिर्च पाउडर और थोड़ी चीनी मिलाएँ।"
+   ]
+  },
+  "sub_sriracha": {
+   "options": [
+    "चिली गार्लिक सॉस, या लाल मिर्च को लहसुन, सिरका और चीनी के साथ पीस लें।"
+   ]
+  },
+  "sub_chili_oil": {
+   "options": [
+    "1/2 कप तेल गरम करें और 2 बड़े चम्मच कुटी लाल मिर्च व एक कुटी लहसुन की कली पर डाल दें।"
+   ]
+  },
+  "sub_garam_masala": {
+   "options": [
+    "1 दालचीनी, 6 लौंग, 6 छोटी इलायची, 1 छोटा चम्मच जीरा और 1 छोटा चम्मच साबुत काली मिर्च पीस लें।"
+   ]
+  },
+  "sub_cumin_powder": {
+   "options": [
+    "जीरा सूखा भूनकर पीस लें।"
+   ]
+  },
+  "sub_roasted_cumin_powder": {
+   "options": [
+    "जीरे को गहरा होने तक सूखा भूनें, फिर पीस लें।"
+   ]
+  },
+  "sub_coriander_powder": {
+   "options": [
+    "साबुत धनिया पीस लें।"
+   ]
+  },
+  "sub_cardamom_powder": {
+   "options": [
+    "छोटी इलायची के दाने थोड़ी चीनी के साथ कूट लें।"
+   ]
+  },
+  "sub_green_cardamom": {
+   "options": [
+    "हर 3 इलायची की जगह 1/4 छोटा चम्मच इलायची पाउडर।"
+   ]
+  },
+  "sub_cinnamon_powder": {
+   "options": [
+    "दालचीनी पीस लें।"
+   ]
+  },
+  "sub_cinnamon_stick": {
+   "options": [
+    "हर टुकड़े की जगह 1/2 छोटा चम्मच दालचीनी पाउडर, पकाने में बाद में डालें।"
+   ]
+  },
+  "sub_fennel_powder": {
+   "options": [
+    "सौंफ पीस लें।"
+   ]
+  },
+  "sub_black_pepper": {
+   "options": [
+    "साबुत काली मिर्च कूट लें।",
+    "सफ़ेद मिर्च, थोड़ी कम।"
+   ]
+  },
+  "sub_white_pepper": {
+   "options": [
+    "काली मिर्च; काले दाने दिखेंगे।"
+   ]
+  },
+  "sub_asafoetida": {
+   "options": [
+    "छोड़ दें; अगर चलता हो तो थोड़ा ज़्यादा लहसुन या प्याज़ डालें।"
+   ]
+  },
+  "sub_amchur": {
+   "options": [
+    "अंत में नींबू का रस डालें, हर 1/2 छोटा चम्मच अमचूर की जगह 1 छोटा चम्मच।",
+    "थोड़ा सा इमली का पेस्ट।"
+   ]
+  },
+  "sub_anardana": {
+   "options": [
+    "अमचूर, आधी मात्रा।",
+    "अनार का शीरा, कुछ बूँदें।"
+   ]
+  },
+  "sub_chaat_masala": {
+   "options": [
+    "अमचूर, भुना जीरा पाउडर, काला नमक और एक चुटकी काली मिर्च मिला लें।"
+   ]
+  },
+  "sub_black_salt": {
+   "options": [
+    "सादा नमक; गंधक वाली ख़ास ख़ुशबू नहीं आएगी।"
+   ]
+  },
+  "sub_rock_salt": {
+   "options": [
+    "सादा नमक (पर व्रत के लिए नहीं)।"
+   ]
+  },
+  "sub_kasuri_methi": {
+   "options": [
+    "ताज़ी हरी मेथी, एक छोटी मुट्ठी।",
+    "एक चुटकी मेथी दाना, भूनकर कुटा हुआ।"
+   ]
+  },
+  "sub_fenugreek_leaves": {
+   "options": [
+    "कसूरी मेथी, हर कप ताज़ी पत्तियों की जगह 1 बड़ा चम्मच।",
+    "पालक और एक चुटकी मेथी दाना।"
+   ]
+  },
+  "sub_curry_leaves": {
+   "options": [
+    "इसका कोई असली विकल्प नहीं; छोड़ दें या एक तेज पत्ता और नींबू का कसा छिलका डालें।"
+   ]
+  },
+  "sub_coriander_leaves": {
+   "options": [
+    "रंग के लिए पार्सले।",
+    "पुदीना, थोड़ा कम।"
+   ]
+  },
+  "sub_parsley": {
+   "options": [
+    "हरा धनिया।"
+   ]
+  },
+  "sub_mint_leaves": {
+   "options": [
+    "सूखा पुदीना, हर 1/4 कप ताज़े पुदीने की जगह 1 छोटा चम्मच।"
+   ]
+  },
+  "sub_dried_mint": {
+   "options": [
+    "ताज़ा पुदीना, 3 गुना मात्रा।"
+   ]
+  },
+  "sub_thai_basil": {
+   "options": [
+    "पुदीना और हरा धनिया।"
+   ]
+  },
+  "sub_dill": {
+   "options": [
+    "सौंफ की हरी पत्तियाँ या एक चुटकी सौंफ।"
+   ]
+  },
+  "sub_sumac": {
+   "options": [
+    "नींबू का कसा छिलका और एक चुटकी नमक।",
+    "थोड़ा सा अमचूर।"
+   ]
+  },
+  "sub_zaatar": {
+   "options": [
+    "सूखा पुदीना, तिल, सुमाक और नमक मिला लें।"
+   ]
+  },
+  "sub_baharat": {
+   "options": [
+    "काली मिर्च, जीरा, धनिया, दालचीनी, लौंग और पपरिका मिला लें।"
+   ]
+  },
+  "sub_five_spice_powder": {
+   "options": [
+    "चक्र फूल, लौंग, दालचीनी, सौंफ और सिचुआन या काली मिर्च पीस लें।"
+   ]
+  },
+  "sub_sichuan_peppercorns": {
+   "options": [
+    "साबुत काली मिर्च और नींबू का कसा छिलका; जीभ सुन्न करने वाला असर नहीं आएगा।"
+   ]
+  },
+  "sub_saffron": {
+   "options": [
+    "रंग के लिए एक चुटकी हल्दी (स्वाद अलग होगा)।"
+   ]
+  },
+  "sub_kewra_water": {
+   "options": [
+    "गुलाब जल, आधी मात्रा।"
+   ]
+  },
+  "sub_rose_water": {
+   "options": [
+    "केवड़ा जल, आधी मात्रा।",
+    "ख़ुशबू के लिए इलायची पाउडर।"
+   ]
+  },
+  "sub_orange_blossom_water": {
+   "options": [
+    "गुलाब जल, आधी मात्रा।"
+   ]
+  },
+  "sub_vanilla_extract": {
+   "options": [
+    "एक चुटकी इलायची पाउडर।"
+   ]
+  },
+  "sub_lemon_juice": {
+   "options": [
+    "कागज़ी नींबू का रस।",
+    "सफ़ेद सिरका, आधी मात्रा।"
+   ]
+  },
+  "sub_lime_juice": {
+   "options": [
+    "नींबू का रस।"
+   ]
+  },
+  "sub_lemon": {
+   "options": [
+    "कागज़ी नींबू।"
+   ]
+  },
+  "sub_lime": {
+   "options": [
+    "बड़ा नींबू।"
+   ]
+  },
+  "sub_tamarind_paste": {
+   "options": [
+    "नींबू के आकार की इमली 1/2 कप गरम पानी में भिगोएँ, मसलकर छान लें।",
+    "नींबू का रस और एक चुटकी गुड़।"
+   ]
+  },
+  "sub_tamarind": {
+   "options": [
+    "इमली का पेस्ट, नींबू के आकार की इमली की जगह 1 बड़ा चम्मच।"
+   ]
+  },
+  "sub_kokum": {
+   "options": [
+    "थोड़ा सा इमली का पेस्ट।",
+    "अमचूर।"
+   ]
+  },
+  "sub_kudampuli": {
+   "options": [
+    "इमली का पेस्ट।",
+    "कोकम।"
+   ]
+  },
+  "sub_raw_mango": {
+   "options": [
+    "खटास के लिए अमचूर और थोड़ी इमली।"
+   ]
+  },
+  "sub_pomegranate_molasses": {
+   "options": [
+    "इमली का पेस्ट और थोड़ा शहद।"
+   ]
+  },
+  "sub_white_vinegar": {
+   "options": [
+    "चावल का सिरका।",
+    "नींबू का रस।"
+   ]
+  },
+  "sub_rice_vinegar": {
+   "options": [
+    "सफ़ेद सिरका, थोड़े पानी और एक चुटकी चीनी के साथ पतला किया हुआ।"
+   ]
+  },
+  "sub_black_vinegar": {
+   "options": [
+    "चावल का सिरका, कुछ बूँदें सोया सॉस और एक चुटकी चीनी।"
+   ]
+  },
+  "sub_mirin": {
+   "options": [
+    "चावल का सिरका और चीनी, हर बड़े चम्मच मिरिन की जगह 1 बड़ा चम्मच + 1 छोटा चम्मच।"
+   ]
+  },
+  "sub_sake": {
+   "options": [
+    "शाओशिंग वाइन, या पानी में एक चुटकी चीनी।"
+   ]
+  },
+  "sub_shaoxing_wine": {
+   "options": [
+    "छोड़ दें और थोड़ा स्टॉक व एक चुटकी चीनी डालें (बिना अल्कोहल)।",
+    "साके।"
+   ]
+  },
+  "sub_soy_sauce": {
+   "options": [
+    "ग्लूटेन-फ़्री: तमारी।",
+    "नमक और रंग के लिए थोड़ा डार्क सोया सॉस।"
+   ]
+  },
+  "sub_dark_soy_sauce": {
+   "options": [
+    "सोया सॉस और थोड़ी ब्राउन शुगर।"
+   ]
+  },
+  "sub_fish_sauce": {
+   "options": [
+    "शाकाहारी: सोया सॉस और एक चुटकी नमक।"
+   ]
+  },
+  "sub_oyster_sauce": {
+   "options": [
+    "शाकाहारी: होइसिन या सोया सॉस और थोड़ी चीनी।"
+   ]
+  },
+  "sub_hoisin_sauce": {
+   "options": [
+    "सोया सॉस, शहद, लहसुन और थोड़ा पीनट बटर।"
+   ]
+  },
+  "sub_doubanjiang": {
+   "options": [
+    "मिसो और कुटी लाल मिर्च।"
+   ]
+  },
+  "sub_doenjang": {
+   "options": [
+    "मिसो।"
+   ]
+  },
+  "sub_miso": {
+   "options": [
+    "दोएनजांग।"
+   ]
+  },
+  "sub_shrimp_paste": {
+   "options": [
+    "थोड़ा सा फ़िश सॉस।"
+   ]
+  },
+  "sub_dashi": {
+   "options": [
+    "कोम्बु और बोनिटो फ़्लेक्स को गरम पानी में 10 मिनट भिगोकर रखें।",
+    "शाकाहारी: कोम्बु और सूखे शिटाके मशरूम पानी में भिगोकर।"
+   ]
+  },
+  "sub_chicken_stock": {
+   "options": [
+    "वेजिटेबल स्टॉक।",
+    "पानी में एक चुटकी नमक और भुना प्याज़।"
+   ]
+  },
+  "sub_vegetable_stock": {
+   "options": [
+    "प्याज़, गाजर, सेलेरी और एक तेज पत्ता पानी में 30 मिनट उबालें।"
+   ]
+  },
+  "sub_sesame_oil": {
+   "options": [
+    "रिफ़ाइंड तेल में थोड़ा भुने तिल का पेस्ट।"
+   ]
+  },
+  "sub_toasted_sesame_oil": {
+   "options": [
+    "तिल भूनकर रिफ़ाइंड तेल के साथ पीस लें।"
+   ]
+  },
+  "sub_mustard_oil": {
+   "options": [
+    "रिफ़ाइंड तेल में एक चुटकी राई पाउडर।"
+   ]
+  },
+  "sub_coconut_oil": {
+   "options": [
+    "रिफ़ाइंड तेल; दक्षिण भारतीय पकवानों की ख़ुशबू थोड़ी कम होगी।"
+   ]
+  },
+  "sub_olive_oil": {
+   "options": [
+    "रिफ़ाइंड तेल।"
+   ]
+  },
+  "sub_groundnut_oil": {
+   "options": [
+    "रिफ़ाइंड तेल।"
+   ]
+  },
+  "sub_tahini": {
+   "options": [
+    "भुने तिल थोड़े तेल के साथ पीस लें।"
+   ]
+  },
+  "sub_peanut_butter": {
+   "options": [
+    "भुनी मूंगफली एक चुटकी नमक के साथ पीस लें।"
+   ]
+  },
+  "sub_jaggery": {
+   "options": [
+    "ब्राउन शुगर।",
+    "ताड़ का गुड़।"
+   ]
+  },
+  "sub_palm_sugar": {
+   "options": [
+    "गुड़।",
+    "ब्राउन शुगर।"
+   ]
+  },
+  "sub_brown_sugar": {
+   "options": [
+    "चीनी और थोड़ा गुड़।"
+   ]
+  },
+  "sub_powdered_sugar": {
+   "options": [
+    "हर कप चीनी में 1 छोटा चम्मच कॉर्नफ़्लोर डालकर पीस लें।"
+   ]
+  },
+  "sub_honey": {
+   "options": [
+    "गुड़ की चाशनी: थोड़े पानी के साथ गुड़ पिघला लें।"
+   ]
+  },
+  "sub_maida": {
+   "options": [
+    "गेहूँ का आटा, पर बनावट थोड़ी भारी होगी।"
+   ]
+  },
+  "sub_atta": {
+   "options": [
+    "आधा मैदा, आधा आटा।"
+   ]
+  },
+  "sub_besan": {
+   "options": [
+    "भुनी चना दाल बारीक पीस लें।"
+   ]
+  },
+  "sub_rice_flour": {
+   "options": [
+    "चावल भिगोकर सुखा लें और बारीक पीस लें।"
+   ]
+  },
+  "sub_semolina": {
+   "options": [
+    "दलिया, थोड़ा पीसकर।"
+   ]
+  },
+  "sub_cornstarch": {
+   "options": [
+    "चावल का आटा या टैपिओका स्टार्च।",
+    "मैदा, दोगुनी मात्रा।"
+   ]
+  },
+  "sub_tapioca_starch": {
+   "options": [
+    "कॉर्नफ़्लोर।"
+   ]
+  },
+  "sub_baking_soda": {
+   "options": [
+    "बेकिंग पाउडर, तीन गुना मात्रा।"
+   ]
+  },
+  "sub_baking_powder": {
+   "options": [
+    "हर 1 छोटे चम्मच की जगह 1/4 छोटा चम्मच मीठा सोडा + 1/2 छोटा चम्मच नींबू का रस।"
+   ]
+  },
+  "sub_dry_yeast": {
+   "options": [
+    "रोटी-नान के लिए: दही और एक चुटकी मीठा सोडा।"
+   ]
+  },
+  "sub_breadcrumbs": {
+   "options": [
+    "सफ़ेद ब्रेड सेंककर चूरा कर लें।",
+    "कुरकुरी परत के लिए सूजी।"
+   ]
+  },
+  "sub_basmati_rice": {
+   "options": [
+    "कोई भी लंबे दाने का चावल।",
+    "जैस्मिन चावल, थोड़ा नरम बनेगा।"
+   ]
+  },
+  "sub_jasmine_rice": {
+   "options": [
+    "बासमती चावल।"
+   ]
+  },
+  "sub_sushi_rice": {
+   "options": [
+    "छोटे दाने का ख़ुशबूदार चावल।"
+   ]
+  },
+  "sub_sona_masoori_rice": {
+   "options": [
+    "कोई भी मध्यम दाने का चावल।"
+   ]
+  },
+  "sub_idli_rice": {
+   "options": [
+    "कोई भी उसना (सेला) चावल।"
+   ]
+  },
+  "sub_rice_noodles": {
+   "options": [
+    "चावल की सेंवई।",
+    "ग्लास नूडल्स।"
+   ]
+  },
+  "sub_hakka_noodles": {
+   "options": [
+    "एग नूडल्स।"
+   ]
+  },
+  "sub_egg_noodles": {
+   "options": [
+    "हक्का नूडल्स (बिना अंडे के)।"
+   ]
+  },
+  "sub_toor_dal": {
+   "options": [
+    "मसूर दाल, जल्दी पकती है।",
+    "मूंग दाल।"
+   ]
+  },
+  "sub_masoor_dal": {
+   "options": [
+    "अरहर दाल, देर से पकती है।"
+   ]
+  },
+  "sub_chana_dal": {
+   "options": [
+    "पीली मटर दाल।"
+   ]
+  },
+  "sub_chickpeas": {
+   "options": [
+    "डिब्बाबंद काबुली चना, पानी निकालकर।"
+   ]
+  },
+  "sub_canned_chickpeas": {
+   "options": [
+    "सूखे काबुली चने रात भर भिगोकर कुकर में पका लें।"
+   ]
+  },
+  "sub_rajma": {
+   "options": [
+    "लोबिया।"
+   ]
+  },
+  "sub_pav": {
+   "options": [
+    "बर्गर बन।",
+    "सफ़ेद ब्रेड।"
+   ]
+  },
+  "sub_burger_buns": {
+   "options": [
+    "नरम पाव।"
+   ]
+  },
+  "sub_pita_bread": {
+   "options": [
+    "नरम रोटियाँ।"
+   ]
+  },
+  "sub_chicken_thigh": {
+   "options": [
+    "चिकन ब्रेस्ट; थोड़ा कम पकाएँ।"
+   ]
+  },
+  "sub_chicken_breast": {
+   "options": [
+    "चिकन थाई; ज़्यादा रसीला बनेगा।"
+   ]
+  },
+  "sub_mutton": {
+   "options": [
+    "लैम्ब (भेड़ का गोश्त)।",
+    "शाकाहारी: कच्चा कटहल या मशरूम।"
+   ]
+  },
+  "sub_lamb": {
+   "options": [
+    "मटन, ज़्यादा देर पकाएँ।"
+   ]
+  },
+  "sub_mutton_mince": {
+   "options": [
+    "लैम्ब कीमा।"
+   ]
+  },
+  "sub_lamb_mince": {
+   "options": [
+    "मटन कीमा।",
+    "चिकन कीमा।"
+   ]
+  },
+  "sub_beef_mince": {
+   "options": [
+    "लैम्ब कीमा।",
+    "चिकन कीमा।"
+   ]
+  },
+  "sub_pork_mince": {
+   "options": [
+    "चिकन कीमा और थोड़ा तेल।"
+   ]
+  },
+  "sub_pork_belly": {
+   "options": [
+    "छिलके वाली चिकन थाई।"
+   ]
+  },
+  "sub_prawns": {
+   "options": [
+    "सख़्त सफ़ेद मछली के टुकड़े।",
+    "शाकाहारी: पनीर या टोफ़ू।"
+   ]
+  },
+  "sub_surmai": {
+   "options": [
+    "कोई भी सख़्त मछली, जैसे बांगड़ा या कॉड।"
+   ]
+  },
+  "sub_rohu": {
+   "options": [
+    "मांगुर या कोई भी मीठे पानी की मछली।"
+   ]
+  },
+  "sub_pomfret": {
+   "options": [
+    "रेड स्नैपर।"
+   ]
+  },
+  "sub_hilsa": {
+   "options": [
+    "बांगड़ा (मैकरल)।"
+   ]
+  },
+  "sub_tofu": {
+   "options": [
+    "पनीर।"
+   ]
+  },
+  "sub_silken_tofu": {
+   "options": [
+    "सादा टोफ़ू, पीसकर।"
+   ]
+  },
+  "sub_eggplant": {
+   "options": [
+    "ज़ुकिनी।"
+   ]
+  },
+  "sub_bottle_gourd": {
+   "options": [
+    "ज़ुकिनी।",
+    "पेठा (सफ़ेद कद्दू)।"
+   ]
+  },
+  "sub_raw_papaya": {
+   "options": [
+    "पत्ता गोभी या लौकी।"
+   ]
+  },
+  "sub_raw_banana": {
+   "options": [
+    "आलू।",
+    "प्लांटेन।"
+   ]
+  },
+  "sub_plantain": {
+   "options": [
+    "कच्चा केला।"
+   ]
+  },
+  "sub_sweet_potato": {
+   "options": [
+    "कद्दू।"
+   ]
+  },
+  "sub_spinach": {
+   "options": [
+    "चौलाई का साग।"
+   ]
+  },
+  "sub_gai_lan": {
+   "options": [
+    "ब्रोकली के डंठल या बोक चॉय।"
+   ]
+  },
+  "sub_napa_cabbage": {
+   "options": [
+    "सादी पत्ता गोभी।"
+   ]
+  },
+  "sub_shiitake": {
+   "options": [
+    "मशरूम।"
+   ]
+  },
+  "sub_dried_shiitake": {
+   "options": [
+    "ताज़े शिटाके मशरूम।"
+   ]
+  },
+  "sub_bean_sprouts": {
+   "options": [
+    "अंकुरित हरी मूंग।"
+   ]
+  },
+  "sub_kimchi": {
+   "options": [
+    "झटपट अचार: चाइनीज़ पत्ता गोभी, गोचुगारू, लहसुन, नमक और सिरका।"
+   ]
+  },
+  "sub_bulgur": {
+   "options": [
+    "दलिया।"
+   ]
+  },
+  "sub_broken_wheat": {
+   "options": [
+    "बुलगुर।"
+   ]
+  },
+  "sub_phyllo_dough": {
+   "options": [
+    "मैदे की बहुत पतली बेली हुई लोई।"
+   ]
+  },
+  "sub_cashews": {
+   "options": [
+    "बादाम, भिगोकर छिले हुए।",
+    "मगज़ (खरबूजे के बीज)।"
+   ]
+  },
+  "sub_almonds": {
+   "options": [
+    "काजू।"
+   ]
+  },
+  "sub_pistachios": {
+   "options": [
+    "बादाम।"
+   ]
+  },
+  "sub_pine_nuts": {
+   "options": [
+    "चिरौंजी या सूरजमुखी के बीज।"
+   ]
+  },
+  "sub_chironji": {
+   "options": [
+    "कटे बादाम।"
+   ]
+  },
+  "sub_poppy_seeds": {
+   "options": [
+    "मगज़ या काजू का पेस्ट।"
+   ]
+  },
+  "sub_melon_seeds": {
+   "options": [
+    "काजू।"
+   ]
+  },
+  "sub_walnuts": {
+   "options": [
+    "पीकन या बादाम।"
+   ]
+  },
+  "sub_raisins": {
+   "options": [
+    "कटे खजूर।"
+   ]
+  },
+  "sub_dates": {
+   "options": [
+    "किशमिश।"
+   ]
+  },
+  "sub_sabudana": {
+   "options": [
+    "व्रत के लिए कोई पास का विकल्प नहीं; टैपिओका पर्ल्स और साबूदाना एक ही चीज़ हैं।"
+   ]
+  },
+  "sub_biryani_masala": {
+   "options": [
+    "गरम मसाला, साथ में थोड़ी ज़्यादा जावित्री और जायफल।"
+   ]
+  },
+  "sub_sambar_powder": {
+   "options": [
+    "साबुत धनिया, चना दाल, सूखी लाल मिर्च, मेथी दाना और करी पत्ता भूनकर पीस लें।"
+   ]
+  },
+  "sub_rasam_powder": {
+   "options": [
+    "साबुत धनिया, जीरा, साबुत काली मिर्च और सूखी लाल मिर्च भूनकर पीस लें।"
+   ]
+  },
+  "sub_pav_bhaji_masala": {
+   "options": [
+    "गरम मसाला, अमचूर और कश्मीरी लाल मिर्च पाउडर।"
+   ]
+  },
+  "sub_chole_masala": {
+   "options": [
+    "गरम मसाला, अमचूर और अनारदाना।"
+   ]
+  },
+  "sub_curry_powder": {
+   "options": [
+    "हल्दी, धनिया, जीरा और लाल मिर्च पाउडर मिला लें।"
+   ]
+  },
+  "sub_japanese_curry_roux": {
+   "options": [
+    "2 बड़े चम्मच मक्खन में 2 बड़े चम्मच मैदा और 1 बड़ा चम्मच करी पाउडर भून लें।"
+   ]
+  },
+  "sub_green_curry_paste": {
+   "options": [
+    "हरी मिर्च, लेमनग्रास, लहसुन, छोटा प्याज़, हरा धनिया और अदरक पीस लें।"
+   ]
+  },
+  "sub_red_curry_paste": {
+   "options": [
+    "भिगोई सूखी लाल मिर्च, लेमनग्रास, लहसुन, छोटा प्याज़ और अदरक पीस लें।"
+   ]
+  },
+  "sub_panch_phoron": {
+   "options": [
+    "जीरा, सौंफ, राई, कलौंजी और मेथी दाना बराबर मात्रा में मिला लें।"
+   ]
+  },
+  "sub_pandan_leaves": {
+   "options": [
+    "वनीला एसेंस की कुछ बूँदें।"
+   ]
+  },
+  "sub_banana_leaf": {
+   "options": [
+    "लपेटने के लिए बटर पेपर या फ़ॉइल।"
+   ]
+  },
+  "sub_bamboo_shoot": {
+   "options": [
+    "कुरकुरेपन के लिए सिंघाड़ा।"
+   ]
+  },
+  "sub_water_chestnut": {
+   "options": [
+    "मूली, छोटे टुकड़ों में कटी।"
+   ]
+  },
+  "sub_worcestershire_sauce": {
+   "options": [
+    "सोया सॉस, इमली का पेस्ट और थोड़ी चीनी।"
+   ]
+  },
+  "sub_agar_agar": {
+   "options": [
+    "नरम जमने वाली पुडिंग के लिए कॉर्नफ़्लोर (सख़्त नहीं जमेगी)।"
+   ]
+  },
+  "sub_sweet_bean_sauce": {
+   "options": [
+    "होइसिन सॉस।"
+   ]
+  },
+  "sub_mango_pickle": {
+   "options": [
+    "नींबू का अचार या कोई भी मसालेदार अचार।"
+   ]
+  }
+ },
+ "collections": {
+  "diwali": {
+   "title": "दिवाली की दावत",
+   "description": "रोशनी के त्योहार के लिए मिठाइयाँ, नमकीन और ज़ायकेदार सब्ज़ियाँ।"
+  },
+  "holi": {
+   "title": "होली के पकवान",
+   "description": "बसंत के त्योहार के लिए ठंडाई, गुझिया और रंग-बिरंगे नाश्ते।"
+  },
+  "navratri": {
+   "title": "नवरात्रि व्रत",
+   "description": "नौ रातों के लिए बिना अनाज, बिना प्याज़ वाले पकवान।"
+  },
+  "ramadan": {
+   "title": "इफ़्तार का दस्तरख़्वान",
+   "description": "रमज़ान में रोज़ा खोलने के पकवान।"
+  },
+  "eid": {
+   "title": "ईद की दावत",
+   "description": "ईद के जश्न के लिए बिरयानी, कबाब और मिठाइयाँ।"
+  },
+  "lunar-new-year": {
+   "title": "चीनी नया साल",
+   "description": "नए साल के लिए डम्पलिंग, नूडल्स और शुभ पकवान।"
+  },
+  "christmas": {
+   "title": "क्रिसमस की दावत",
+   "description": "रोस्ट, केक और त्योहारी बेकिंग।"
+  },
+  "nowruz": {
+   "title": "नौरोज़",
+   "description": "फ़ारसी नए साल के लिए हरी पत्तियों से भरे पकवान।"
+  },
+  "onam": {
+   "title": "ओणम सद्या",
+   "description": "केरल की फ़सल की दावत के पकवान, केले के पत्ते पर।"
+  },
+  "durga-puja": {
+   "title": "दुर्गा पूजा",
+   "description": "भोग से लेकर मिठाइयों तक, बंगाली त्योहार के पसंदीदा पकवान।"
+  },
+  "ganesh-chaturthi": {
+   "title": "गणेश चतुर्थी",
+   "description": "गणपति बप्पा के लिए मोदक और भोग।"
+  },
+  "raksha-bandhan": {
+   "title": "रक्षाबंधन",
+   "description": "भाई-बहन के साथ बाँटने के लिए मिठाइयाँ।"
+  },
+  "easter": {
+   "title": "ईस्टर",
+   "description": "बसंत की बेकिंग और त्योहारी पकवान।"
+  },
+  "thanksgiving": {
+   "title": "थैंक्सगिविंग",
+   "description": "सबके साथ बैठकर खाने के लिए सुकून भरे पकवान।"
+  },
+  "winter": {
+   "title": "सर्दियों के पकवान",
+   "description": "ठंडे दिनों के लिए भरपेट, गरमाहट देने वाले पकवान।"
+  },
+  "summer": {
+   "title": "गर्मियों की ठंडक",
+   "description": "गरम दिनों के लिए हल्के, ठंडक देने वाले पकवान।"
+  },
+  "monsoon": {
+   "title": "बारिश के चटकारे",
+   "description": "बरसात के दिनों के लिए पकौड़े, चाय के साथ नाश्ते और सुकून भरे बाउल।"
+  },
+  "quick-weeknight": {
+   "title": "झटपट रोज़ का खाना",
+   "description": "30 मिनट या उससे कम में तैयार।"
+  },
+  "budget": {
+   "title": "कम ख़र्च में",
+   "description": "सस्ती, रोज़ की चीज़ों से भरपूर स्वाद।"
+  },
+  "street-food": {
+   "title": "स्ट्रीट फ़ूड",
+   "description": "दुनिया भर के ठेलों और खोमचों के नाश्ते।"
+  },
+  "one-pot": {
+   "title": "एक बर्तन में",
+   "description": "कम बर्तन धोने पड़ेंगे।"
+  },
+  "lunchbox": {
+   "title": "टिफ़िन बॉक्स",
+   "description": "डिब्बे में अच्छे से पैक होते हैं और ठंडे होकर भी स्वादिष्ट लगते हैं।"
+  },
+  "breakfast": {
+   "title": "दुनिया के नाश्ते",
+   "description": "दुनिया अपने दिन की शुरुआत कैसे करती है।"
+  },
+  "soups": {
+   "title": "सूप",
+   "description": "हर कोने से सुकून भरे सूप के कटोरे।"
+  },
+  "no-cook": {
+   "title": "बिना पकाए",
+   "description": "सलाद, ड्रिंक्स और ऐसे पकवान जिनमें चूल्हा नहीं जलाना।"
+  },
+  "kid-friendly": {
+   "title": "बच्चों के पसंदीदा",
+   "description": "कम तीखे, मज़ेदार पकवान जो बच्चों को अच्छे लगते हैं।"
+  },
+  "party": {
+   "title": "पार्टी का खाना",
+   "description": "ढेर सारे मेहमानों के साथ बाँटने के लिए बने पकवान।"
+  },
+  "make-ahead": {
+   "title": "पहले से बनाकर रखें",
+   "description": "एक बार पकाएँ, बाद में आराम से खाएँ।"
+  }
+ },
+ "badges": {
+  "countries-1": {
+   "title": "पहली मुहर",
+   "description": "किसी भी देश का एक पकवान बनाएँ।"
+  },
+  "countries-5": {
+   "title": "पासपोर्ट तैयार",
+   "description": "5 देशों के पकवान बनाएँ।"
+  },
+  "countries-10": {
+   "title": "दुनिया का मुसाफ़िर",
+   "description": "10 देशों के पकवान बनाएँ।"
+  },
+  "countries-20": {
+   "title": "उड़ता शेफ़",
+   "description": "20 देशों के पकवान बनाएँ।"
+  },
+  "countries-35": {
+   "title": "नक़्शा बनाने वाला",
+   "description": "35 देशों के पकवान बनाएँ।"
+  },
+  "countries-50": {
+   "title": "थाली में दुनिया",
+   "description": "50 देशों के पकवान बनाएँ।"
+  },
+  "cooks-1": {
+   "title": "पहला निवाला",
+   "description": "अपनी पहली रेसिपी बनाएँ।"
+  },
+  "cooks-10": {
+   "title": "घर का रसोइया",
+   "description": "10 रेसिपी बनाएँ।"
+  },
+  "cooks-25": {
+   "title": "रसोई का पक्का साथी",
+   "description": "25 रेसिपी बनाएँ।"
+  },
+  "cooks-50": {
+   "title": "सू शेफ़",
+   "description": "50 रेसिपी बनाएँ।"
+  },
+  "cooks-100": {
+   "title": "हेड शेफ़",
+   "description": "100 रेसिपी बनाएँ।"
+  },
+  "cooks-250": {
+   "title": "चूल्हे का उस्ताद",
+   "description": "250 रेसिपी बनाएँ।"
+  },
+  "region-africa": {
+   "title": "सफ़ारी डिनर",
+   "description": "3 अफ़्रीकी देशों के पकवान बनाएँ।"
+  },
+  "region-americas": {
+   "title": "अमेरिका महाद्वीप की कड़ाही",
+   "description": "अमेरिका महाद्वीप के 3 देशों के पकवान बनाएँ।"
+  },
+  "region-asia": {
+   "title": "रेशम मार्ग का चम्मच",
+   "description": "3 एशियाई देशों के पकवान बनाएँ।"
+  },
+  "region-europe": {
+   "title": "यूरोप की सैर",
+   "description": "3 यूरोपीय देशों के पकवान बनाएँ।"
+  },
+  "region-middle-east": {
+   "title": "मसालों की राह",
+   "description": "मध्य पूर्व के 3 देशों के पकवान बनाएँ।"
+  },
+  "region-oceania": {
+   "title": "टापू-टापू की सैर",
+   "description": "ओशिनिया के 3 देशों के पकवान बनाएँ।"
+  },
+  "streak-3": {
+   "title": "लगातार जारी",
+   "description": "लगातार 3 दिन खाना बनाएँ।"
+  },
+  "streak-7": {
+   "title": "स्वाद भरा हफ़्ता",
+   "description": "लगातार 7 दिन खाना बनाएँ।"
+  },
+  "streak-14": {
+   "title": "पखवाड़े की दावत",
+   "description": "लगातार 14 दिन खाना बनाएँ।"
+  },
+  "streak-30": {
+   "title": "न रुकने वाला शेफ़",
+   "description": "लगातार 30 दिन खाना बनाएँ।"
+  },
+  "cuisines-5": {
+   "title": "स्वाद परखने वाला",
+   "description": "5 अलग-अलग खानपान शैलियों के पकवान बनाएँ।"
+  },
+  "cuisines-15": {
+   "title": "स्वादों का संग्रहकर्ता",
+   "description": "15 अलग-अलग खानपान शैलियों के पकवान बनाएँ।"
+  },
+  "cuisines-30": {
+   "title": "खानपान का पारखी",
+   "description": "30 अलग-अलग खानपान शैलियों के पकवान बनाएँ।"
+  },
+  "diet-vegan-10": {
+   "title": "पौधों की ताक़त",
+   "description": "10 वीगन रेसिपी बनाएँ।"
+  },
+  "diet-jain-10": {
+   "title": "बिना जड़ का कमाल",
+   "description": "जैन खाने के लायक 10 रेसिपी बनाएँ।"
+  },
+  "diet-vrat-10": {
+   "title": "व्रत की दावत",
+   "description": "व्रत में खाने लायक 10 रेसिपी बनाएँ।"
+  },
+  "course-dessert-10": {
+   "title": "मीठे का शौक़ीन",
+   "description": "10 मिठाइयाँ बनाएँ।"
+  },
+  "course-bread-10": {
+   "title": "रोटी का राजा",
+   "description": "10 तरह की रोटी या ब्रेड बनाएँ।"
+  },
+  "course-soup-10": {
+   "title": "सूप का उस्ताद",
+   "description": "10 सूप बनाएँ।"
+  },
+  "course-breakfast-10": {
+   "title": "उठो और खाओ",
+   "description": "10 नाश्ते बनाएँ।"
+  },
+  "favorites-10": {
+   "title": "दिलों का संग्रह",
+   "description": "10 रेसिपी अपनी पसंदीदा में सहेजें।"
+  },
+  "favorites-25": {
+   "title": "ख़ज़ाने का संदूक",
+   "description": "25 रेसिपी अपनी पसंदीदा में सहेजें।"
+  },
+  "quiz-10": {
+   "title": "क्विज़ का होशियार",
+   "description": "खाने के क्विज़ के 10 सवालों के सही जवाब दें।"
+  },
+  "quiz-50": {
+   "title": "खाने का विद्वान",
+   "description": "खाने के क्विज़ के 50 सवालों के सही जवाब दें।"
+  }
+ }
+}

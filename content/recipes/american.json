@@ -1,0 +1,1872 @@
+{
+ "cuisine": "american",
+ "recipes": [
+  {
+   "id": "roast-turkey-with-gravy",
+   "title": "Roast Turkey with Pan Gravy",
+   "country": "US",
+   "cuisine": "american",
+   "course": "main",
+   "description": "A golden, herb-buttered roast turkey with a silky gravy made from the pan drippings.",
+   "story": "Roast turkey is the centrepiece of the American Thanksgiving table, a holiday meal celebrated on the fourth Thursday of November. Families often serve it with stuffing, cranberry sauce and mashed potatoes.",
+   "servings": 10,
+   "prepMin": 30,
+   "cookMin": 210,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "baked",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "thanksgiving",
+    "christmas",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "turkey",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 5–6 kg, thawed, giblets removed"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 8,
+     "unit": "tbsp",
+     "note": "softened"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "thyme",
+     "qty": 6,
+     "unit": "sprig"
+    },
+    {
+     "id": "rosemary",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "sage",
+     "qty": 6,
+     "unit": "piece",
+     "note": "leaves, chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chunked"
+    },
+    {
+     "id": "celery",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chunked"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "maida",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Gravy"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 750,
+     "unit": "ml",
+     "group": "Gravy"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Gravy"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Gravy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the turkey dry inside and out. Mix the butter with garlic, chopped leaves from half the thyme, rosemary and sage, plus the salt and pepper."
+    },
+    {
+     "text": "Loosen the breast skin with your fingers and push half the butter underneath; rub the rest over the outside. Rest the bird at room temperature for 45 minutes while the oven heats to 220°C."
+    },
+    {
+     "text": "Stuff the cavity with the lemon and remaining herbs. Scatter the onion, carrot and celery in a roasting pan, set the turkey on top and add 250 ml water to the pan."
+    },
+    {
+     "text": "Roast for 30 minutes until the skin starts to colour.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Lower the oven to 165°C and roast about 2½ hours more, basting every 45 minutes, until a thermometer in the thickest part of the thigh reads 74°C and the juices run clear. Tent with foil if the breast browns too fast.",
+     "timerSec": 9000
+    },
+    {
+     "text": "Lift the turkey onto a board, cover loosely with foil and rest for 30 minutes so the juices settle.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Strain the pan juices into a jug and spoon off the fat, keeping 4 tbsp of it. Heat that fat in the roasting pan over medium heat, whisk in the flour and cook 2 minutes until light brown."
+    },
+    {
+     "text": "Whisk in the defatted juices and stock a little at a time, scraping up the browned bits, then simmer 5–8 minutes until it coats a spoon. Season and strain.",
+     "timerSec": 420
+    },
+    {
+     "text": "Carve the turkey and serve with the hot gravy."
+    }
+   ],
+   "tips": [
+    "Thaw a frozen turkey in the fridge, allowing roughly a day per 2 kg.",
+    "Leftover meat makes excellent sandwiches and soup; simmer the carcass for stock."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#B5662B",
+     "#E2B26B",
+     "#6B8E3D"
+    ]
+   }
+  },
+  {
+   "id": "cranberry-sauce",
+   "title": "Cranberry Sauce",
+   "country": "US",
+   "cuisine": "american",
+   "course": "condiment",
+   "description": "Glossy, tart-sweet cranberries simmered with orange until they burst into a jammy sauce.",
+   "story": "Cranberries are native to North American bogs, and a sweet-tart cranberry sauce has long been a fixture beside the Thanksgiving turkey.",
+   "servings": 8,
+   "prepMin": 5,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "make-ahead",
+    "sweet"
+   ],
+   "seasons": [
+    "thanksgiving",
+    "christmas",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "cranberries",
+     "qty": 3,
+     "unit": "cup",
+     "note": "fresh or frozen, about 340 g"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "orange_juice",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "orange",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the cranberries and pick out any soft or shrivelled ones."
+    },
+    {
+     "text": "Combine sugar, orange juice and water in a saucepan over medium heat and stir until the sugar dissolves."
+    },
+    {
+     "text": "Add the cranberries, cinnamon and salt, bring to a boil, then simmer 10 minutes, stirring now and then, until most berries have popped and the sauce thickens.",
+     "timerSec": 600
+    },
+    {
+     "text": "Stir in the orange zest and remove the cinnamon stick."
+    },
+    {
+     "text": "Cool to room temperature; it will set further as it cools. Chill until serving."
+    }
+   ],
+   "tips": [
+    "Make it up to 5 days ahead; the flavour improves overnight.",
+    "For a chunkier sauce, stop cooking as soon as half the berries have burst."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#9B1B30",
+     "#C8324A",
+     "#F28C28"
+    ]
+   }
+  },
+  {
+   "id": "pumpkin-pie",
+   "title": "Pumpkin Pie",
+   "country": "US",
+   "cuisine": "american",
+   "course": "dessert",
+   "description": "A smooth, gently spiced pumpkin custard baked in a flaky butter crust.",
+   "story": "Pumpkin pie has been part of American harvest celebrations since colonial times and remains the classic Thanksgiving dessert.",
+   "servings": 8,
+   "prepMin": 40,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "sweet",
+    "make-ahead"
+   ],
+   "seasons": [
+    "thanksgiving",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 1.25,
+     "unit": "cup",
+     "group": "Crust"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Crust"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Crust"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 8,
+     "unit": "tbsp",
+     "note": "very cold, cubed",
+     "group": "Crust"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "ice-cold",
+     "group": "Crust"
+    },
+    {
+     "id": "pumpkin",
+     "qty": 3,
+     "unit": "cup",
+     "note": "peeled, cubed (or butternut squash)",
+     "group": "Filling"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 0.75,
+     "unit": "cup",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Filling"
+    },
+    {
+     "id": "evaporated_milk",
+     "qty": 350,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "dry_ginger_powder",
+     "qty": 0.75,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "grated",
+     "group": "Filling"
+    },
+    {
+     "id": "cloves",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "ground",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix flour, salt and sugar. Rub in the cold butter until pea-sized pieces remain, then sprinkle in ice water and press into a dough. Flatten into a disc, wrap and chill 1 hour."
+    },
+    {
+     "text": "Steam the pumpkin cubes for 15 minutes until very tender, drain well and blend to a smooth purée. Measure 2 cups and let it cool.",
+     "timerSec": 900
+    },
+    {
+     "text": "Roll the dough into a 30 cm circle, fit it into a 23 cm pie dish and crimp the edge. Chill while the oven heats to 220°C."
+    },
+    {
+     "text": "Line the crust with paper and baking beans and bake 15 minutes; remove the paper and bake 5 minutes more until pale golden.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Whisk the pumpkin purée, brown sugar, eggs, evaporated milk, spices and salt until smooth. Lower the oven to 175°C."
+    },
+    {
+     "text": "Pour the filling into the warm crust and bake 45–50 minutes, until the edges are set and the centre still wobbles slightly.",
+     "timerSec": 2850
+    },
+    {
+     "text": "Cool on a rack for at least 2 hours so the custard sets before slicing.",
+     "timerSec": 7200
+    }
+   ],
+   "tips": [
+    "Drain homemade purée in a sieve for 30 minutes if it looks watery; excess moisture makes a soggy pie.",
+    "Serve with lightly sweetened whipped cream."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9822B",
+     "#C26A1F",
+     "#F1D9A6"
+    ]
+   }
+  },
+  {
+   "id": "apple-pie",
+   "title": "Apple Pie",
+   "country": "US",
+   "cuisine": "american",
+   "course": "dessert",
+   "description": "A double-crust pie packed with cinnamon-scented apples and a crisp, sugary top.",
+   "story": "Apples arrived with European settlers, and apple pie became so woven into American life that 'as American as apple pie' is a common saying. It appears at Thanksgiving and summer fairs alike.",
+   "servings": 8,
+   "prepMin": 45,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "festive"
+   ],
+   "seasons": [
+    "thanksgiving",
+    "autumn",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2.5,
+     "unit": "cup",
+     "group": "Pastry"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pastry"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Pastry"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 16,
+     "unit": "tbsp",
+     "note": "very cold, cubed",
+     "group": "Pastry"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml",
+     "note": "ice-cold",
+     "group": "Pastry"
+    },
+    {
+     "id": "apple",
+     "qty": 7,
+     "unit": "piece",
+     "note": "tart and sweet mixed, peeled, sliced",
+     "group": "Filling"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Filling"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 0.25,
+     "unit": "cup",
+     "group": "Filling"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "grated",
+     "group": "Filling"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten",
+     "group": "To finish"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix flour, salt and sugar, rub in the cold butter until pea-sized, then add ice water a little at a time until the dough holds. Divide in two discs, wrap and chill 1 hour."
+    },
+    {
+     "text": "Toss the apple slices with both sugars, cinnamon, nutmeg, lemon juice, cornstarch and salt; let stand 15 minutes while you roll the pastry."
+    },
+    {
+     "text": "Roll one disc to line a 23 cm pie dish. Pile in the apples, mounding them in the centre, leaving most of the liquid behind."
+    },
+    {
+     "text": "Roll the second disc, lay it over the top, trim, fold and crimp the edges to seal. Cut 4–5 steam vents, brush with egg and sprinkle with sugar."
+    },
+    {
+     "text": "Bake at 220°C for 20 minutes until the pastry sets and begins to colour.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Lower to 190°C and bake 40 minutes more, until the crust is deep golden and thick juices bubble through the vents.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Cool at least 3 hours before slicing so the filling thickens.",
+     "timerSec": 10800
+    }
+   ],
+   "tips": [
+    "Use a mix of firm tart and sweet apples for the best flavour and texture.",
+    "Put a tray on the rack below to catch drips."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D4A15A",
+     "#8C5A2B",
+     "#F3E1B6"
+    ]
+   }
+  },
+  {
+   "id": "green-bean-casserole",
+   "title": "Green Bean Casserole",
+   "country": "US",
+   "cuisine": "american",
+   "course": "side",
+   "description": "Tender green beans baked in a creamy mushroom sauce under a crunchy layer of fried onions.",
+   "story": "This casserole became a Thanksgiving staple in the mid-twentieth century; this version makes the mushroom sauce from scratch instead of using canned soup.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "comfort",
+    "festive"
+   ],
+   "seasons": [
+    "thanksgiving",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "french_beans",
+     "qty": 500,
+     "unit": "g",
+     "note": "trimmed, halved"
+    },
+    {
+     "id": "butter",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mushroom",
+     "qty": 250,
+     "unit": "g",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "vegetable_stock",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "milk",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "fried_onions",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "crispy fried onions, divided"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the beans in salted water for 5 minutes until bright green and just tender, then drain and plunge into cold water.",
+     "timerSec": 300
+    },
+    {
+     "text": "Melt the butter in a pan over medium-high heat and cook the mushrooms 6–7 minutes until their liquid evaporates and they brown. Add garlic for 30 seconds.",
+     "timerSec": 420
+    },
+    {
+     "text": "Sprinkle in the flour and stir for 1 minute, then slowly whisk in the stock and milk."
+    },
+    {
+     "text": "Simmer 4–5 minutes until thick and creamy; season with salt, pepper and nutmeg.",
+     "timerSec": 270
+    },
+    {
+     "text": "Heat the oven to 190°C. Fold the drained beans and half the fried onions into the sauce and spread in a baking dish."
+    },
+    {
+     "text": "Bake 20 minutes until bubbling, then top with the remaining onions and bake 5 minutes more until they are deep golden.",
+     "timerSec": 1500
+    }
+   ],
+   "tips": [
+    "Assemble a day ahead and keep the topping separate until baking.",
+    "Frozen green beans work; thaw and pat dry first."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#5E8C3A",
+     "#D9C7A3",
+     "#B07A3B"
+    ]
+   }
+  },
+  {
+   "id": "classic-cheeseburger",
+   "title": "Classic Cheeseburger",
+   "country": "US",
+   "cuisine": "american",
+   "course": "main",
+   "description": "Juicy griddled beef patties with melting cheese, crisp lettuce and tomato in a toasted bun.",
+   "story": "The hamburger grew up in American diners and lunch counters in the early twentieth century, and the cheeseburger soon followed as a menu favourite.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "grill",
+    "kid-friendly",
+    "party",
+    "high-protein"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_mince",
+     "qty": 600,
+     "unit": "g",
+     "note": "about 20% fat, cold"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "processed_cheese",
+     "qty": 4,
+     "unit": "slice"
+    },
+    {
+     "id": "burger_buns",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "for the buns"
+    },
+    {
+     "id": "lettuce",
+     "qty": 4,
+     "unit": "piece",
+     "note": "leaves"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "dill_pickles",
+     "qty": 8,
+     "unit": "slice"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 1,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Divide the cold mince into 4 portions and gently shape each into a patty slightly wider than the bun and about 1.5 cm thick. Press a shallow dimple in the centre so it stays flat."
+    },
+    {
+     "text": "Butter the cut sides of the buns and toast them in a hot skillet for 1 minute until golden. Set aside."
+    },
+    {
+     "text": "Heat a heavy skillet or grill over high heat until very hot. Season the patties generously on both sides with salt and pepper."
+    },
+    {
+     "text": "Cook the patties 3 minutes without moving until a dark crust forms.",
+     "timerSec": 180
+    },
+    {
+     "text": "Flip, lay a cheese slice on each and cook 2–3 minutes more for medium, covering the pan briefly to melt the cheese.",
+     "timerSec": 150
+    },
+    {
+     "text": "Build the burgers: ketchup and mustard on the buns, then lettuce, patty, tomato, onion and pickles. Serve at once."
+    }
+   ],
+   "tips": [
+    "Handle the meat as little as possible for tender burgers.",
+    "Salt only just before cooking; salting early makes the patties dense."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A4A2A",
+     "#F2C14E",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "baked-mac-and-cheese",
+   "title": "Baked Macaroni and Cheese",
+   "country": "US",
+   "cuisine": "american",
+   "course": "main",
+   "description": "Elbow pasta folded into a sharp cheddar sauce and baked under buttery crumbs.",
+   "story": "Macaroni baked with cheese has been on American tables since the 1800s and is now a classic of potlucks, holiday buffets and family dinners.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "comfort",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "thanksgiving",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "short_pasta",
+     "qty": 350,
+     "unit": "g",
+     "note": "elbow macaroni"
+    },
+    {
+     "id": "butter",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "maida",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "milk",
+     "qty": 700,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "mustard_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cheddar",
+     "qty": 3,
+     "unit": "cup",
+     "note": "sharp, grated, divided"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Topping"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "melted",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 190°C. Boil the pasta in well-salted water 2 minutes less than the packet time, then drain.",
+     "timerSec": 420
+    },
+    {
+     "text": "Melt the butter in a large pan over medium heat, whisk in the flour and cook 1 minute without browning."
+    },
+    {
+     "text": "Gradually whisk in the warm milk and simmer 5 minutes, stirring, until it thickens enough to coat a spoon.",
+     "timerSec": 300
+    },
+    {
+     "text": "Take off the heat, add mustard, paprika, salt, pepper and 2½ cups of the cheese, and stir until smooth."
+    },
+    {
+     "text": "Fold in the pasta, tip into a buttered baking dish and scatter with the remaining cheese."
+    },
+    {
+     "text": "Toss the breadcrumbs with the melted butter and sprinkle over the top."
+    },
+    {
+     "text": "Bake 20–25 minutes until bubbling at the edges and golden on top. Rest 5 minutes before serving.",
+     "timerSec": 1350
+    }
+   ],
+   "tips": [
+    "Grate cheese from a block; pre-grated cheese can make the sauce grainy.",
+    "Undercooking the pasta keeps it from turning soft in the oven."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#F2B33D",
+     "#D98E2B",
+     "#F7E3A3"
+    ]
+   }
+  },
+  {
+   "id": "buttermilk-pancakes",
+   "title": "Buttermilk Pancakes",
+   "country": "US",
+   "cuisine": "american",
+   "course": "breakfast",
+   "description": "Fluffy, golden pancakes with a tender crumb, stacked high and drizzled with maple syrup.",
+   "story": "Griddle cakes have been an American breakfast staple since colonial days, and buttermilk gives the diner-style version its lift and tang.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "kid-friendly",
+    "breakfast",
+    "sweet"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "buttermilk",
+     "qty": 480,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "butter",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "melted, plus extra for the pan"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "maple_syrup",
+     "qty": 120,
+     "unit": "ml",
+     "note": "to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk flour, sugar, baking powder, baking soda and salt in a large bowl."
+    },
+    {
+     "text": "In another bowl whisk the buttermilk, eggs, melted butter and vanilla."
+    },
+    {
+     "text": "Pour the wet mix into the dry and stir just until no dry flour remains; small lumps are fine. Rest the batter 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Heat a griddle or non-stick pan over medium heat and brush lightly with butter."
+    },
+    {
+     "text": "Pour ¼ cup batter per pancake and cook about 2 minutes, until bubbles form and pop on the surface and the edges look set.",
+     "timerSec": 120
+    },
+    {
+     "text": "Flip and cook 1–2 minutes more until golden and springy. Keep warm in a low oven while you cook the rest.",
+     "timerSec": 90
+    },
+    {
+     "text": "Serve in stacks with butter and maple syrup."
+    }
+   ],
+   "tips": [
+    "Overmixing develops gluten and makes the pancakes tough.",
+    "Fold blueberries into the batter for a classic variation."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E3A857",
+     "#F5DFA8",
+     "#7A3E12"
+    ]
+   }
+  },
+  {
+   "id": "beef-chili",
+   "title": "Beef and Bean Chili",
+   "country": "US",
+   "cuisine": "american",
+   "course": "main",
+   "description": "A thick, smoky pot of beef, beans and tomatoes simmered with chili spices.",
+   "story": "Chili con carne took shape in Texas in the 1800s, and versions with beans became a beloved American home-cooking and cook-off favourite.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 120,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "high-protein",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "autumn",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "vegetable_oil",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "beef",
+     "qty": 900,
+     "unit": "g",
+     "note": "chuck, cut in 2 cm cubes"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "jalapeno",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "ancho_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "stemmed, seeded, soaked and blended",
+     "optional": true
+    },
+    {
+     "id": "chili_powder_blend",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "smoked_paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "canned_tomatoes",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "rajma",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cooked kidney beans, drained"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cheddar",
+     "qty": 1,
+     "unit": "cup",
+     "note": "grated",
+     "group": "To serve"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "To serve"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a heavy pot over high heat and brown the beef in two batches, 5 minutes each, until well coloured. Set aside.",
+     "timerSec": 600
+    },
+    {
+     "text": "Lower the heat to medium, add the onions and cook 6 minutes until soft. Add garlic and jalapeño for 1 minute.",
+     "timerSec": 420
+    },
+    {
+     "text": "Stir in chili powder, cumin, oregano, paprika and tomato paste and cook 1 minute until fragrant and brick red."
+    },
+    {
+     "text": "Return the beef with the tomatoes, stock, ancho purée if using and salt. Bring to a boil."
+    },
+    {
+     "text": "Cover partly and simmer gently 1½ hours, stirring occasionally, until the beef is very tender.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Add the beans and simmer uncovered 20 minutes more until thick. Taste and adjust the salt.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Serve in bowls topped with cheese, sour cream and spring onions."
+    }
+   ],
+   "tips": [
+    "Chili tastes even better the next day.",
+    "Use beef mince for a quicker weeknight version; simmer 40 minutes in total."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#8B2E1A",
+     "#C2502A",
+     "#F2C14E"
+    ]
+   }
+  },
+  {
+   "id": "new-england-clam-chowder",
+   "title": "New England Clam Chowder",
+   "country": "US",
+   "cuisine": "american",
+   "course": "soup",
+   "description": "A creamy, comforting soup of tender clams, potatoes and smoky bacon.",
+   "story": "Chowder came to New England with fishing communities, and the creamy clam version is the signature soup of coastal Massachusetts and Maine.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "soup"
+   ],
+   "seasons": [
+    "winter",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "clams",
+     "qty": 1.5,
+     "unit": "kg",
+     "note": "scrubbed"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "bacon",
+     "qty": 4,
+     "unit": "slice",
+     "note": "diced"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "waxy, 1.5 cm dice"
+    },
+    {
+     "id": "thyme",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "milk",
+     "qty": 360,
+     "unit": "ml"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "soda_crackers",
+     "qty": 1,
+     "unit": "cup",
+     "note": "oyster crackers, to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the clams and water in a large pot, cover and steam over high heat 6–8 minutes until they open. Discard any that stay shut.",
+     "timerSec": 420
+    },
+    {
+     "text": "Lift out the clams, remove the meat and chop it. Strain the cooking liquid through a fine sieve to remove grit; you should have about 600 ml."
+    },
+    {
+     "text": "In the cleaned pot, cook the bacon over medium heat 5 minutes until crisp. Add butter, onion and celery and soften 5 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Stir in the flour for 1 minute, then whisk in the clam liquid until smooth."
+    },
+    {
+     "text": "Add potatoes, thyme and bay, cover and simmer 12–15 minutes until the potatoes are tender.",
+     "timerSec": 840
+    },
+    {
+     "text": "Pour in the milk and cream and heat until steaming but not boiling. Add the clams and warm for 1 minute only so they stay tender."
+    },
+    {
+     "text": "Season with pepper and salt if needed, remove the herbs, and serve topped with parsley and crackers."
+    }
+   ],
+   "tips": [
+    "Do not boil after adding dairy or the soup may curdle.",
+    "Canned clams with their juice make a quick substitute."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F1EAD7",
+     "#C9B79C",
+     "#7A9E5A"
+    ]
+   }
+  },
+  {
+   "id": "buffalo-wings",
+   "title": "Buffalo Wings",
+   "country": "US",
+   "cuisine": "american",
+   "course": "snack",
+   "description": "Crisp baked chicken wings tossed in a buttery hot sauce, with celery and blue cheese dip.",
+   "story": "Buffalo wings were first served in Buffalo, New York, in the 1960s and became a fixture of American bars and game-day parties.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 50,
+   "difficulty": 1,
+   "spice": 3,
+   "tags": [
+    "party",
+    "baked",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_wings",
+     "qty": 1,
+     "unit": "kg",
+     "note": "split at the joints, tips removed"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "hot_sauce",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "butter",
+     "qty": 5,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 5,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "blue_cheese",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "crumbled",
+     "group": "Blue cheese dip"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Blue cheese dip"
+    },
+    {
+     "id": "mayonnaise",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Blue cheese dip"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 10,
+     "unit": "ml",
+     "group": "Blue cheese dip"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Blue cheese dip"
+    },
+    {
+     "id": "celery",
+     "qty": 4,
+     "unit": "piece",
+     "note": "cut into sticks",
+     "group": "To serve"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cut into sticks",
+     "optional": true,
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the wings very dry. Toss with baking powder, salt and garlic powder until evenly coated; this helps the skin blister and crisp."
+    },
+    {
+     "text": "Heat the oven to 230°C and set a rack over a foil-lined tray. Arrange the wings in one layer on the rack."
+    },
+    {
+     "text": "Bake 25 minutes, flip, and bake 20–25 minutes more until deep golden and crackly.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Meanwhile mash the blue cheese with sour cream, mayonnaise, lemon juice and pepper to make the dip; chill."
+    },
+    {
+     "text": "Melt the butter with the hot sauce and vinegar in a small pan over low heat, whisking until glossy."
+    },
+    {
+     "text": "Toss the hot wings in the sauce in a large bowl and serve at once with celery and carrot sticks and the dip."
+    }
+   ],
+   "tips": [
+    "Baking powder, not baking soda, gives crisp skin without frying.",
+    "For milder wings, add more butter to the sauce."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C1440E",
+     "#E87A2C",
+     "#DDE6C8"
+    ]
+   }
+  },
+  {
+   "id": "chocolate-chip-cookies",
+   "title": "Chocolate Chip Cookies",
+   "country": "US",
+   "cuisine": "american",
+   "course": "dessert",
+   "description": "Chewy-centred cookies with crisp edges and pools of melted chocolate.",
+   "story": "The chocolate chip cookie was invented in Massachusetts in the 1930s and quickly became America's favourite homemade cookie.",
+   "servings": 24,
+   "prepMin": 15,
+   "cookMin": 12,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "kid-friendly",
+    "lunchbox"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "unsalted_butter",
+     "qty": 16,
+     "unit": "tbsp",
+     "note": "softened"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "packed"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "maida",
+     "qty": 2.25,
+     "unit": "cup"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "dark_chocolate",
+     "qty": 2,
+     "unit": "cup",
+     "note": "chips or chopped"
+    },
+    {
+     "id": "walnuts",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180°C and line two trays with baking paper."
+    },
+    {
+     "text": "Beat the butter with both sugars for 3 minutes until pale and fluffy. Beat in the eggs one at a time, then the vanilla.",
+     "timerSec": 180
+    },
+    {
+     "text": "Whisk the flour, baking soda and salt, then mix into the butter on low speed just until combined. Stir in the chocolate and nuts."
+    },
+    {
+     "text": "Scoop rounded tablespoons of dough 5 cm apart onto the trays."
+    },
+    {
+     "text": "Bake one tray at a time for 10–12 minutes, until the edges are golden but the centres look slightly underdone.",
+     "timerSec": 660
+    },
+    {
+     "text": "Cool on the tray 5 minutes to firm up, then move to a rack.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Chilling the dough overnight deepens the toffee flavour and gives thicker cookies.",
+    "A pinch of flaky salt on top before baking balances the sweetness."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C68B4E",
+     "#4A2C1A",
+     "#F0D2A0"
+    ]
+   }
+  },
+  {
+   "id": "new-york-cheesecake",
+   "title": "New York Cheesecake",
+   "country": "US",
+   "cuisine": "american",
+   "course": "dessert",
+   "description": "A tall, dense and creamy cheesecake on a buttery graham-cracker crust.",
+   "story": "New York delis made this rich, cream-cheese style famous in the early twentieth century, and it remains the city's signature dessert.",
+   "servings": 12,
+   "prepMin": 30,
+   "cookMin": 75,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "graham_crackers",
+     "qty": 1.75,
+     "unit": "cup",
+     "note": "fine crumbs",
+     "group": "Crust"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Crust"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 6,
+     "unit": "tbsp",
+     "note": "melted",
+     "group": "Crust"
+    },
+    {
+     "id": "cream_cheese",
+     "qty": 900,
+     "unit": "g",
+     "note": "room temperature",
+     "group": "Filling"
+    },
+    {
+     "id": "sugar",
+     "qty": 1.25,
+     "unit": "cup",
+     "group": "Filling"
+    },
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "room temperature",
+     "group": "Filling"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Filling"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest and 1 tbsp juice",
+     "group": "Filling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 175°C. Mix crumbs, sugar and butter and press firmly over the base of a 23 cm springform tin."
+    },
+    {
+     "text": "Bake the crust 10 minutes until fragrant, then cool. Lower the oven to 160°C and wrap the outside of the tin in foil.",
+     "timerSec": 600
+    },
+    {
+     "text": "Beat the cream cheese on low for 2 minutes until completely smooth, scraping the bowl. Add sugar and flour and beat until silky.",
+     "timerSec": 120
+    },
+    {
+     "text": "Beat in the eggs one at a time on low speed, then the sour cream, vanilla, zest and juice; avoid whipping in air."
+    },
+    {
+     "text": "Pour onto the crust, set the tin in a roasting pan and pour in hot water to come 2–3 cm up the sides."
+    },
+    {
+     "text": "Bake about 70 minutes, until the edges are set and the centre jiggles slightly like set jelly.",
+     "timerSec": 4200
+    },
+    {
+     "text": "Turn off the oven, prop the door open and leave the cake inside for 1 hour to cool slowly and prevent cracks.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Run a knife around the edge and chill at least 6 hours or overnight before unmoulding.",
+     "timerSec": 21600
+    }
+   ],
+   "tips": [
+    "Room-temperature ingredients are the key to a lump-free filling.",
+    "Wipe the knife with a hot damp cloth between slices for clean cuts."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F6EBD2",
+     "#C99A5B",
+     "#B22234"
+    ]
+   }
+  },
+  {
+   "id": "eggnog",
+   "title": "Homemade Eggnog",
+   "country": "US",
+   "cuisine": "american",
+   "course": "drink",
+   "description": "A rich, cooked custard drink of milk, cream and eggs, warmed with nutmeg and vanilla.",
+   "story": "Eggnog descends from British milk-and-egg punches and has been a Christmas and New Year's drink in America since colonial times.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "sweet",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "egg_yolk",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.66,
+     "unit": "cup"
+    },
+    {
+     "id": "milk",
+     "qty": 720,
+     "unit": "ml"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "freshly grated, plus extra"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the yolks and sugar in a bowl for 2 minutes until pale and thick."
+    },
+    {
+     "text": "Heat the milk, half the cream, nutmeg, cinnamon and salt in a saucepan over medium heat until steaming with small bubbles at the edge."
+    },
+    {
+     "text": "Slowly pour about a cup of the hot milk into the yolks while whisking, then pour the mixture back into the pan."
+    },
+    {
+     "text": "Cook over low heat, stirring constantly, 4–6 minutes until it thickens enough to coat the back of a spoon (about 75°C). Do not boil.",
+     "timerSec": 300
+    },
+    {
+     "text": "Strain into a jug, stir in the remaining cream and vanilla, and cool."
+    },
+    {
+     "text": "Chill at least 4 hours until cold and thick. Serve dusted with nutmeg.",
+     "timerSec": 14400
+    }
+   ],
+   "tips": [
+    "Cooking the custard gently makes it safe and silky.",
+    "Many adults stir in a splash of bourbon, rum or brandy just before serving."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#F3E5B5",
+     "#E8D49A",
+     "#8B5A2B"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1070 @@
+{
+ "cuisine": "cajun-creole",
+ "recipes": [
+  {
+   "id": "chicken-andouille-gumbo",
+   "title": "Chicken and Andouille Gumbo",
+   "country": "US",
+   "cuisine": "cajun-creole",
+   "course": "soup",
+   "description": "A deep, dark-roux stew of chicken, smoky sausage and the holy trinity, ladled over rice.",
+   "story": "Gumbo blends West African, French, Spanish and Native American influences; its name is often traced to a West African word for okra. Dark roux chicken-and-sausage gumbo is a Cajun country classic.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 150,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "rice",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "autumn",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "vegetable_oil",
+     "qty": 180,
+     "unit": "ml"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "celery",
+     "qty": 3,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "chicken_thigh",
+     "qty": 1,
+     "unit": "kg",
+     "note": "boneless, bite-size pieces"
+    },
+    {
+     "id": "cajun_seasoning",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "smoked_sausage",
+     "qty": 450,
+     "unit": "g",
+     "note": "andouille, sliced"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 2,
+     "unit": "l",
+     "note": "warm"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "dried_thyme",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "okra",
+     "qty": 1,
+     "unit": "cup",
+     "note": "sliced",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cooked separately, to serve"
+    },
+    {
+     "id": "hot_sauce",
+     "qty": 1,
+     "unit": "to_taste",
+     "note": "to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Season the chicken with 1 tbsp Cajun seasoning. Brown the chicken, then the sausage, in a splash of the oil in a large heavy pot; set aside."
+    },
+    {
+     "text": "Add the remaining oil and the flour to the pot and stir over medium heat with a wooden spoon or flat whisk, never leaving it."
+    },
+    {
+     "text": "Keep stirring 30–40 minutes as the roux moves from blond to peanut butter to the colour of milk chocolate. Lower the heat if it smokes; black specks mean it has burned.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Add the onion, pepper and celery all at once (it will hiss) and stir 5 minutes until soft. Add the garlic for 1 minute.",
+     "timerSec": 360
+    },
+    {
+     "text": "Slowly ladle in the warm stock, stirring constantly so the roux dissolves smoothly. Add bay, thyme, remaining Cajun seasoning, chicken and sausage."
+    },
+    {
+     "text": "Bring to a boil, then simmer uncovered 1 hour, skimming off fat. Add okra for the last 20 minutes if using.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Season with salt, stir in the spring onions and parsley, and remove the bay leaves."
+    },
+    {
+     "text": "Serve in bowls over a scoop of rice with hot sauce at the table."
+    }
+   ],
+   "tips": [
+    "Have the vegetables chopped before starting the roux; it cannot be left once it gets dark.",
+    "Gumbo tastes even better made a day ahead."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#5B3416",
+     "#8A5A2B",
+     "#6B8E3D"
+    ]
+   }
+  },
+  {
+   "id": "jambalaya",
+   "title": "Creole Jambalaya",
+   "country": "US",
+   "cuisine": "cajun-creole",
+   "course": "main",
+   "description": "One-pot red rice cooked with chicken, smoked sausage, shrimp and a peppery tomato base.",
+   "story": "Jambalaya is a Louisiana rice dish related to Spanish paella; the Creole version of New Orleans includes tomatoes, while Cajun country versions are usually brown.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "one-pot",
+    "rice",
+    "party",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "vegetable_oil",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "chicken_thigh",
+     "qty": 500,
+     "unit": "g",
+     "note": "boneless, cubed"
+    },
+    {
+     "id": "smoked_sausage",
+     "qty": 300,
+     "unit": "g",
+     "note": "andouille, sliced"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "cajun_seasoning",
+     "qty": 1.5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dried_thyme",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "canned_tomatoes",
+     "qty": 400,
+     "unit": "g",
+     "note": "chopped"
+    },
+    {
+     "id": "rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "long-grain, rinsed"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 720,
+     "unit": "ml"
+    },
+    {
+     "id": "prawns",
+     "qty": 400,
+     "unit": "g",
+     "note": "peeled"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "hot_sauce",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a heavy pot over medium-high heat. Brown the sausage 4 minutes, then the chicken 5 minutes; set aside.",
+     "timerSec": 540
+    },
+    {
+     "text": "Add the onion, pepper and celery and cook 6 minutes until soft, scraping up browned bits. Add garlic, Cajun seasoning and thyme for 1 minute.",
+     "timerSec": 420
+    },
+    {
+     "text": "Add tomatoes, bay leaves, stock, chicken and sausage, and bring to a boil. Taste the liquid and add salt so it is well seasoned."
+    },
+    {
+     "text": "Stir in the rice, return to a simmer, then cover and cook on low for 20 minutes without lifting the lid.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Scatter the shrimp over the top, cover again and cook 8 minutes until the shrimp are pink and the rice is tender.",
+     "timerSec": 480
+    },
+    {
+     "text": "Turn off the heat and rest covered 5 minutes. Fluff gently, fold in the spring onions and serve with hot sauce.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Avoid stirring after the rice goes in, or it turns mushy.",
+    "Crawfish tails can replace the shrimp in season."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#C0502D",
+     "#8B3A1E",
+     "#6B8E3D"
+    ]
+   }
+  },
+  {
+   "id": "shrimp-etouffee",
+   "title": "Shrimp Étouffée",
+   "country": "US",
+   "cuisine": "cajun-creole",
+   "course": "main",
+   "description": "Plump shrimp 'smothered' in a buttery blond-roux sauce with the holy trinity, served over rice.",
+   "story": "Étouffée, from the French word for smothered, developed in Louisiana's Cajun crawfish country around Breaux Bridge; shrimp is a common year-round version.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "rice",
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "butter",
+     "qty": 6,
+     "unit": "tbsp"
+    },
+    {
+     "id": "maida",
+     "qty": 0.33,
+     "unit": "cup"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "cajun_seasoning",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 480,
+     "unit": "ml",
+     "note": "or shrimp stock"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "prawns",
+     "qty": 700,
+     "unit": "g",
+     "note": "peeled, deveined"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 10,
+     "unit": "ml"
+    },
+    {
+     "id": "worcestershire_sauce",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "cooked separately, to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter in a heavy pan over medium heat, whisk in the flour and stir 8–10 minutes until the roux is the colour of peanut butter.",
+     "timerSec": 540
+    },
+    {
+     "text": "Add the onion, pepper and celery and cook 6 minutes until very soft. Stir in the garlic, tomato paste and Cajun seasoning for 1 minute.",
+     "timerSec": 420
+    },
+    {
+     "text": "Gradually whisk in the stock until smooth, add the bay leaf and bring to a simmer."
+    },
+    {
+     "text": "Simmer gently 15 minutes until thick enough to coat a spoon.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the shrimp, lemon juice and Worcestershire and cook 4–5 minutes until the shrimp are just pink and firm.",
+     "timerSec": 270
+    },
+    {
+     "text": "Season with salt, stir in the spring onions and parsley, and serve over hot rice."
+    }
+   ],
+   "tips": [
+    "Simmer the shrimp shells in water for 20 minutes to make a quick, flavourful stock.",
+    "Do not overcook the shrimp or they turn rubbery."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9783A",
+     "#B5532A",
+     "#F3E9D2"
+    ]
+   }
+  },
+  {
+   "id": "red-beans-and-rice",
+   "title": "Red Beans and Rice",
+   "country": "US",
+   "cuisine": "cajun-creole",
+   "course": "main",
+   "description": "Creamy, slow-cooked red kidney beans with smoked sausage and spices over fluffy rice.",
+   "story": "In New Orleans, red beans and rice is traditionally a Monday meal: the pot simmered unattended while the week's washing was done, often using the Sunday ham bone.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 180,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "budget",
+    "rice",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "rajma",
+     "qty": 450,
+     "unit": "g",
+     "note": "dried red kidney beans, soaked overnight"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "smoked_sausage",
+     "qty": 350,
+     "unit": "g",
+     "note": "sliced"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "ham",
+     "qty": 1,
+     "unit": "cup",
+     "note": "smoked, diced"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "dried_thyme",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cajun_seasoning",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cooked, to serve"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "hot_sauce",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain and rinse the soaked beans."
+    },
+    {
+     "text": "Brown the sausage in the oil in a large pot over medium heat for 5 minutes; set aside. Cook the onion, pepper and celery in the fat for 6 minutes, then add the garlic for 1 minute.",
+     "timerSec": 720
+    },
+    {
+     "text": "Add the beans, ham, bay, thyme, Cajun seasoning and water. Bring to a hard boil for 10 minutes."
+    },
+    {
+     "text": "Lower the heat and simmer partly covered 2–2½ hours, stirring now and then, until the beans are very soft. Add water if it gets too thick.",
+     "timerSec": 8100
+    },
+    {
+     "text": "Mash about a quarter of the beans against the side of the pot to make the gravy creamy. Return the sausage and simmer 20 minutes more."
+    },
+    {
+     "text": "Season with salt, remove the bay leaves and serve over rice with spring onions and hot sauce."
+    }
+   ],
+   "tips": [
+    "Dried kidney beans must boil hard for at least 10 minutes before simmering.",
+    "A ham hock in the pot adds traditional smoky depth."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#7A2E22",
+     "#B04A32",
+     "#F3EEDC"
+    ]
+   }
+  },
+  {
+   "id": "beignets",
+   "title": "New Orleans Beignets",
+   "country": "US",
+   "cuisine": "cajun-creole",
+   "course": "dessert",
+   "description": "Pillowy squares of fried yeast dough buried under a snowfall of powdered sugar.",
+   "story": "Beignets came to Louisiana with French settlers and became the city's signature treat, traditionally eaten with café au lait in the French Quarter.",
+   "servings": 24,
+   "prepMin": 30,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "sweet",
+    "street-food",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "water",
+     "qty": 180,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 2.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "evaporated_milk",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "melted"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "maida",
+     "qty": 3.5,
+     "unit": "cup"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "l",
+     "note": "for frying"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 1,
+     "unit": "cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the yeast and a pinch of the sugar into the warm water and leave 5 minutes until foamy.",
+     "timerSec": 300
+    },
+    {
+     "text": "Beat in the remaining sugar, evaporated milk, egg, butter and salt, then add the flour gradually to make a soft, slightly sticky dough."
+    },
+    {
+     "text": "Knead 5 minutes until smooth, place in an oiled bowl, cover and leave to rise 1–2 hours until doubled.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Roll the dough 5 mm thick on a floured surface and cut into 5 cm squares."
+    },
+    {
+     "text": "Heat the oil to 180°C in a deep pot."
+    },
+    {
+     "text": "Fry a few squares at a time for about 1 minute per side, until puffed and golden brown.",
+     "timerSec": 120
+    },
+    {
+     "text": "Drain on paper towels and immediately shower thickly with powdered sugar. Serve hot."
+    }
+   ],
+   "tips": [
+    "The dough can rise overnight in the fridge for a morning fry.",
+    "Shake the beignets in a paper bag with the sugar for even coating."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F6F1E6",
+     "#D9A55B",
+     "#B8782E"
+    ]
+   }
+  },
+  {
+   "id": "shrimp-po-boy",
+   "title": "Fried Shrimp Po' Boy",
+   "country": "US",
+   "cuisine": "cajun-creole",
+   "course": "main",
+   "description": "Crunchy cornmeal-fried shrimp piled into crusty bread with lettuce, tomato and tangy remoulade.",
+   "story": "The po' boy sandwich is credited to a New Orleans restaurant that fed striking streetcar workers, the 'poor boys', during a 1929 strike.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "fried",
+    "street-food",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "mayonnaise",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Remoulade"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "Creole or wholegrain",
+     "group": "Remoulade"
+    },
+    {
+     "id": "hot_sauce",
+     "qty": 5,
+     "unit": "ml",
+     "group": "Remoulade"
+    },
+    {
+     "id": "paprika",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Remoulade"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Remoulade"
+    },
+    {
+     "id": "capers",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Remoulade"
+    },
+    {
+     "id": "dill_pickles",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Remoulade"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 5,
+     "unit": "ml",
+     "group": "Remoulade"
+    },
+    {
+     "id": "prawns",
+     "qty": 600,
+     "unit": "g",
+     "note": "peeled, deveined",
+     "group": "Shrimp"
+    },
+    {
+     "id": "buttermilk",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Shrimp"
+    },
+    {
+     "id": "cornmeal",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "fine",
+     "group": "Shrimp"
+    },
+    {
+     "id": "maida",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Shrimp"
+    },
+    {
+     "id": "cajun_seasoning",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Shrimp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying",
+     "group": "Shrimp"
+    },
+    {
+     "id": "baguette",
+     "qty": 2,
+     "unit": "piece",
+     "note": "soft French bread, halved",
+     "group": "To assemble"
+    },
+    {
+     "id": "lettuce",
+     "qty": 2,
+     "unit": "cup",
+     "note": "shredded",
+     "group": "To assemble"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To assemble"
+    },
+    {
+     "id": "dill_pickles",
+     "qty": 8,
+     "unit": "slice",
+     "group": "To assemble"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir all the remoulade ingredients together and chill."
+    },
+    {
+     "text": "Soak the shrimp in the buttermilk for 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Mix the cornmeal, flour and Cajun seasoning. Lift the shrimp from the buttermilk and toss them in the coating until well covered."
+    },
+    {
+     "text": "Heat the oil 3 cm deep to 180°C."
+    },
+    {
+     "text": "Fry the shrimp in batches 2–3 minutes until golden and crisp, then drain on paper towels.",
+     "timerSec": 150
+    },
+    {
+     "text": "Warm the bread briefly in the oven, split it lengthwise and spread both sides with remoulade."
+    },
+    {
+     "text": "Layer lettuce, tomato and pickles, pile on the hot shrimp and close. Cut each loaf in half and serve."
+    }
+   ],
+   "tips": [
+    "The bread should be crisp outside and very soft inside; avoid dense baguettes.",
+    "Fried oysters are the other classic filling."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#D9A55B",
+     "#F2E6C7",
+     "#6E9E3A"
+    ]
+   }
+  },
+  {
+   "id": "maque-choux",
+   "title": "Maque Choux",
+   "country": "US",
+   "cuisine": "cajun-creole",
+   "course": "side",
+   "description": "Sweet fresh corn braised with peppers, onion, tomato and a touch of cream.",
+   "story": "Maque choux is a Cajun corn dish believed to draw on Native American and French Acadian cooking in southern Louisiana.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "healthy"
+   ],
+   "seasons": [
+    "summer",
+    "thanksgiving"
+   ],
+   "ingredients": [
+    {
+     "id": "sweet_corn",
+     "qty": 6,
+     "unit": "piece",
+     "note": "ears, kernels cut off and cobs scraped"
+    },
+    {
+     "id": "butter",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "celery",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "seeded, diced"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "cayenne"
+    },
+    {
+     "id": "dried_thyme",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut the kernels off the cobs into a bowl, then scrape each cob with the back of the knife to collect the sweet 'milk'."
+    },
+    {
+     "text": "Melt the butter in a wide skillet over medium heat and cook the onion, peppers and celery 6 minutes until soft. Add the garlic for 1 minute.",
+     "timerSec": 420
+    },
+    {
+     "text": "Add the corn and its milk, tomato, cayenne and thyme, and cook 10 minutes, stirring, until the corn is tender and lightly caramelised in spots.",
+     "timerSec": 600
+    },
+    {
+     "text": "Stir in the cream and simmer 3 minutes until it thickens and coats the corn.",
+     "timerSec": 180
+    },
+    {
+     "text": "Season with salt and pepper, fold in the spring onions and serve warm."
+    }
+   ],
+   "tips": [
+    "Frozen corn works out of season; add 1 tsp sugar for sweetness.",
+    "Some cooks add diced bacon or crawfish tails to make it a main."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2C94C",
+     "#D64933",
+     "#6BA34A"
+    ]
+   }
+  }
+ ]
+}

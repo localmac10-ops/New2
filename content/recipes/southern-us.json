@@ -1,0 +1,1122 @@
+{
+ "cuisine": "southern-us",
+ "recipes": [
+  {
+   "id": "southern-fried-chicken",
+   "title": "Buttermilk Fried Chicken",
+   "country": "US",
+   "cuisine": "southern-us",
+   "course": "main",
+   "description": "Crackling, well-seasoned crust over juicy buttermilk-soaked chicken.",
+   "story": "Fried chicken is a cornerstone of Southern cooking, shaped greatly by African American cooks who perfected the seasoned, skillet-fried style served at Sunday dinners and church suppers.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "fried",
+    "comfort",
+    "party",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_whole",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 1.5 kg, cut into 8 pieces"
+    },
+    {
+     "id": "buttermilk",
+     "qty": 480,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 2.5,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "hot_sauce",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic_powder",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "onion_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "cayenne"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "l",
+     "note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the buttermilk, 1½ tsp salt and hot sauce, add the chicken and turn to coat. Cover and refrigerate at least 4 hours or overnight.",
+     "timerSec": 14400
+    },
+    {
+     "text": "Whisk the flour, cornstarch, remaining salt and all the spices in a wide dish."
+    },
+    {
+     "text": "Lift the chicken from the buttermilk, let excess drip off, then press each piece firmly into the flour. Drizzle a few spoons of buttermilk into the flour and rub it in to make craggy bits, then dredge each piece again."
+    },
+    {
+     "text": "Rest the coated chicken on a rack for 15 minutes so the coating sets.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat oil 2–3 cm deep in a heavy cast-iron skillet to 165°C."
+    },
+    {
+     "text": "Fry dark meat first, skin side down, without crowding, 6–7 minutes per side, until deep golden and the internal temperature reaches 74°C (thighs to 80°C). Breasts take 5–6 minutes per side.",
+     "timerSec": 780
+    },
+    {
+     "text": "Drain on a rack set over a tray and keep warm in a low oven while you fry the rest. Rest 5 minutes before serving."
+    }
+   ],
+   "tips": [
+    "Keep the oil between 150°C and 165°C; too hot and the crust burns before the meat cooks.",
+    "Use one hand for wet and one for dry when dredging to avoid clumpy fingers."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#B8732E",
+     "#E3A857",
+     "#6E3B1A"
+    ]
+   }
+  },
+  {
+   "id": "biscuits-and-sausage-gravy",
+   "title": "Biscuits and Sausage Gravy",
+   "country": "US",
+   "cuisine": "southern-us",
+   "course": "breakfast",
+   "description": "Tall, flaky buttermilk biscuits smothered in peppery cream gravy with crumbled sausage.",
+   "story": "Biscuits and gravy is a hearty Southern breakfast that grew from frugal Appalachian and farm kitchens, using pan drippings, flour and milk to stretch a little meat.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "breakfast",
+    "comfort",
+    "baked"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2.5,
+     "unit": "cup",
+     "group": "Biscuits"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Biscuits"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Biscuits"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Biscuits"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Biscuits"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 8,
+     "unit": "tbsp",
+     "note": "frozen, grated",
+     "group": "Biscuits"
+    },
+    {
+     "id": "buttermilk",
+     "qty": 240,
+     "unit": "ml",
+     "note": "cold",
+     "group": "Biscuits"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "melted",
+     "group": "Biscuits"
+    },
+    {
+     "id": "pork_sausage",
+     "qty": 450,
+     "unit": "g",
+     "note": "casings removed",
+     "group": "Gravy"
+    },
+    {
+     "id": "maida",
+     "qty": 0.33,
+     "unit": "cup",
+     "group": "Gravy"
+    },
+    {
+     "id": "milk",
+     "qty": 720,
+     "unit": "ml",
+     "group": "Gravy"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Gravy"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Gravy"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Gravy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 230°C. Whisk the flour, baking powder, baking soda, salt and sugar, then toss in the grated frozen butter until coated."
+    },
+    {
+     "text": "Stir in the cold buttermilk with a fork just until a shaggy dough forms. Turn out, pat into a rectangle, fold in thirds, and repeat the pat and fold twice for flaky layers."
+    },
+    {
+     "text": "Pat 2.5 cm thick and cut out rounds with a floured cutter, pressing straight down without twisting. Set them touching on a lined tray."
+    },
+    {
+     "text": "Bake 13–15 minutes until tall and golden, then brush with melted butter.",
+     "timerSec": 840
+    },
+    {
+     "text": "Meanwhile brown the sausage in a large skillet over medium heat for 8 minutes, breaking it into small crumbles. Do not drain the fat.",
+     "timerSec": 480
+    },
+    {
+     "text": "Sprinkle the flour over the sausage and stir for 2 minutes to cook out the raw taste."
+    },
+    {
+     "text": "Gradually pour in the milk, stirring, and simmer 5–7 minutes until thick and creamy. Season well with black pepper, salt and a pinch of cayenne.",
+     "timerSec": 360
+    },
+    {
+     "text": "Split the warm biscuits and ladle the gravy over the top."
+    }
+   ],
+   "tips": [
+    "Cold butter and minimal handling are what make biscuits flaky.",
+    "Gravy thickens as it stands; loosen with a splash of milk."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8D9B5",
+     "#C48A4A",
+     "#8A8A8A"
+    ]
+   }
+  },
+  {
+   "id": "skillet-cornbread",
+   "title": "Skillet Cornbread",
+   "country": "US",
+   "cuisine": "southern-us",
+   "course": "bread",
+   "description": "Crisp-edged, golden cornbread baked in a sizzling cast-iron pan.",
+   "story": "Cornbread comes from Native American cornmeal cooking adopted across the South, where it is often baked in cast iron and served with greens, beans or chili.",
+   "servings": 8,
+   "prepMin": 10,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "bread",
+    "budget",
+    "quick"
+   ],
+   "seasons": [
+    "everyday",
+    "thanksgiving"
+   ],
+   "ingredients": [
+    {
+     "id": "cornmeal",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "medium-ground"
+    },
+    {
+     "id": "maida",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "buttermilk",
+     "qty": 360,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "butter",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "melted, divided"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put a 25 cm cast-iron skillet in the oven and heat both to 220°C."
+    },
+    {
+     "text": "Whisk the cornmeal, flour, baking powder, baking soda, salt and sugar in a bowl."
+    },
+    {
+     "text": "Whisk the buttermilk and eggs, then stir into the dry ingredients with 3 tbsp of the melted butter until just combined."
+    },
+    {
+     "text": "Carefully take out the hot skillet, add the remaining butter and swirl to coat; it should sizzle."
+    },
+    {
+     "text": "Pour in the batter, which should sizzle at the edges, and bake 20–22 minutes until golden and a skewer comes out clean.",
+     "timerSec": 1260
+    },
+    {
+     "text": "Cool 5 minutes in the pan, then cut into wedges and serve warm with butter.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Bacon drippings in the hot pan give a traditional savoury flavour.",
+    "Leftover cornbread makes excellent stuffing."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#E9B949",
+     "#C68A2E",
+     "#F6E3A1"
+    ]
+   }
+  },
+  {
+   "id": "shrimp-and-grits",
+   "title": "Shrimp and Grits",
+   "country": "US",
+   "cuisine": "southern-us",
+   "course": "main",
+   "description": "Creamy cheddar grits topped with garlicky shrimp, bacon and a splash of lemon.",
+   "story": "Grits, made from ground hominy corn, have long been a breakfast staple of the Lowcountry; shrimp and grits began as a fishermen's meal around Charleston and became a celebrated restaurant dish.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "water",
+     "qty": 480,
+     "unit": "ml",
+     "group": "Grits"
+    },
+    {
+     "id": "milk",
+     "qty": 480,
+     "unit": "ml",
+     "group": "Grits"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Grits"
+    },
+    {
+     "id": "grits",
+     "qty": 1,
+     "unit": "cup",
+     "note": "stone-ground",
+     "group": "Grits"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Grits"
+    },
+    {
+     "id": "cheddar",
+     "qty": 1,
+     "unit": "cup",
+     "note": "sharp, grated",
+     "group": "Grits"
+    },
+    {
+     "id": "bacon",
+     "qty": 4,
+     "unit": "slice",
+     "note": "diced",
+     "group": "Shrimp"
+    },
+    {
+     "id": "prawns",
+     "qty": 500,
+     "unit": "g",
+     "note": "peeled, deveined",
+     "group": "Shrimp"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Shrimp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "cayenne",
+     "group": "Shrimp"
+    },
+    {
+     "id": "paprika",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Shrimp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Shrimp"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Shrimp"
+    },
+    {
+     "id": "hot_sauce",
+     "qty": 5,
+     "unit": "ml",
+     "optional": true,
+     "group": "Shrimp"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Shrimp"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Shrimp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the water, milk and salt to a boil in a heavy saucepan, then slowly whisk in the grits."
+    },
+    {
+     "text": "Reduce to low, cover and cook 25–30 minutes, whisking every 5 minutes, until thick and creamy and the grains are tender. Stir in the butter and cheese.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Meanwhile cook the bacon in a skillet over medium heat 5 minutes until crisp; remove, leaving the fat in the pan.",
+     "timerSec": 300
+    },
+    {
+     "text": "Toss the shrimp with cayenne and paprika."
+    },
+    {
+     "text": "Raise the heat to medium-high, add the shrimp in one layer and cook 1½ minutes per side until pink and curled. Add the garlic for the last 30 seconds.",
+     "timerSec": 180
+    },
+    {
+     "text": "Pour in the stock, lemon juice and hot sauce, scraping the pan, and bubble 1 minute to make a quick sauce. Stir in the bacon and spring onions.",
+     "timerSec": 60
+    },
+    {
+     "text": "Spoon the grits into bowls and top with the shrimp and pan sauce. Scatter with parsley."
+    }
+   ],
+   "tips": [
+    "Instant grits cook in 5 minutes but stone-ground grits have far better flavour.",
+    "Add a splash of hot water if the grits get too stiff."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F4E3B0",
+     "#F08A5D",
+     "#5A8A3C"
+    ]
+   }
+  },
+  {
+   "id": "southern-collard-greens",
+   "title": "Southern Collard Greens",
+   "country": "US",
+   "cuisine": "southern-us",
+   "course": "side",
+   "description": "Silky, slow-simmered collards with smoky bacon, a little heat and a splash of vinegar.",
+   "story": "Long-cooked greens are central to Southern and African American foodways; the savoury cooking broth, called pot liquor, is traditionally soaked up with cornbread.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 75,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "healthy"
+   ],
+   "seasons": [
+    "winter",
+    "everyday",
+    "thanksgiving"
+   ],
+   "ingredients": [
+    {
+     "id": "collard_greens",
+     "qty": 1,
+     "unit": "kg",
+     "note": "stems removed, leaves sliced"
+    },
+    {
+     "id": "bacon",
+     "qty": 4,
+     "unit": "slice",
+     "note": "chopped"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "apple_cider_vinegar",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "hot_sauce",
+     "qty": 5,
+     "unit": "ml",
+     "note": "to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wash the collards in several changes of cold water until no grit remains, then stack, roll and slice into 2 cm ribbons."
+    },
+    {
+     "text": "Cook the bacon in a large pot over medium heat 5 minutes until the fat renders. Add the onion and cook 5 minutes until soft, then the garlic for 1 minute.",
+     "timerSec": 660
+    },
+    {
+     "text": "Add the stock, chili flakes, vinegar and sugar and bring to a boil."
+    },
+    {
+     "text": "Add the greens a few handfuls at a time, stirring so they wilt down into the pot."
+    },
+    {
+     "text": "Cover and simmer gently 60 minutes, stirring occasionally, until the greens are silky and tender.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Season with salt and pepper and serve with some of the pot liquor and hot sauce on the side."
+    }
+   ],
+   "tips": [
+    "A smoked ham hock or smoked turkey wing simmered in the pot gives the classic deep flavour.",
+    "Kale or mustard greens can be cooked the same way, in less time."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#2F5D2A",
+     "#4C7A34",
+     "#8B5A2B"
+    ]
+   }
+  },
+  {
+   "id": "carolina-pulled-pork",
+   "title": "Carolina Pulled Pork",
+   "country": "US",
+   "cuisine": "southern-us",
+   "course": "main",
+   "description": "Slow-roasted spice-rubbed pork shoulder shredded and tossed in a tangy vinegar-pepper sauce.",
+   "story": "Pit-cooked pork barbecue is a proud tradition across the Carolinas, where the eastern style is dressed with a thin, sharp vinegar sauce rather than a thick sweet one.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 360,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "make-ahead",
+    "party",
+    "high-protein",
+    "grill"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "brown_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Rub"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Rub"
+    },
+    {
+     "id": "smoked_paprika",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Rub"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Rub"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Rub"
+    },
+    {
+     "id": "garlic_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Rub"
+    },
+    {
+     "id": "onion_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Rub"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "cayenne",
+     "group": "Rub"
+    },
+    {
+     "id": "pork",
+     "qty": 2.5,
+     "unit": "kg",
+     "note": "bone-in shoulder",
+     "group": "Pork"
+    },
+    {
+     "id": "apple_cider_vinegar",
+     "qty": 60,
+     "unit": "ml",
+     "note": "for the pan",
+     "group": "Pork"
+    },
+    {
+     "id": "apple_cider_vinegar",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Vinegar sauce"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Vinegar sauce"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Vinegar sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Vinegar sauce"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 2,
+     "unit": "tbsp",
+     "optional": true,
+     "group": "Vinegar sauce"
+    },
+    {
+     "id": "burger_buns",
+     "qty": 8,
+     "unit": "piece",
+     "group": "To serve"
+    },
+    {
+     "id": "cabbage",
+     "qty": 3,
+     "unit": "cup",
+     "note": "shredded, for slaw",
+     "optional": true,
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the rub and massage it all over the pork. Wrap and refrigerate at least 4 hours or overnight."
+    },
+    {
+     "text": "Heat the oven to 150°C. Put the pork fat side up in a roasting pan with the 60 ml vinegar and 120 ml water, and cover tightly with foil."
+    },
+    {
+     "text": "Roast 5 hours, then uncover and roast 1 hour more until the bark is dark and a fork twists easily in the meat (about 92°C inside).",
+     "timerSec": 21600
+    },
+    {
+     "text": "Shake the sauce ingredients in a jar until the sugar dissolves."
+    },
+    {
+     "text": "Rest the pork 20 minutes, then pull it into shreds with two forks, discarding bone and fatty bits.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Toss the meat with the pan juices and about half the sauce. Pile onto buns, top with slaw, and pass the remaining sauce."
+    }
+   ],
+   "tips": [
+    "If you have a smoker, cook at 110–120°C over hickory for 10–12 hours for authentic flavour.",
+    "The vinegar sauce keeps for weeks in the fridge."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#8B4A2B",
+     "#C27C46",
+     "#E5D6A8"
+    ]
+   }
+  },
+  {
+   "id": "peach-cobbler",
+   "title": "Peach Cobbler",
+   "country": "US",
+   "cuisine": "southern-us",
+   "course": "dessert",
+   "description": "Juicy cinnamon-spiced peaches baked under a golden, buttery batter crust.",
+   "story": "Cobblers were a practical pioneer dessert, and peach cobbler became a summertime favourite across the South, especially in peach-growing Georgia.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 50,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "comfort"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "peach",
+     "qty": 8,
+     "unit": "piece",
+     "note": "ripe, peeled and sliced"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "for the fruit"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 8,
+     "unit": "tbsp",
+     "group": "Batter"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Batter"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.75,
+     "unit": "cup",
+     "group": "Batter"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Batter"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Batter"
+    },
+    {
+     "id": "milk",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Batter"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Batter"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180°C. Toss the peaches with sugar, cinnamon, nutmeg, lemon juice and cornstarch."
+    },
+    {
+     "text": "Simmer the peaches in a saucepan over medium heat for 5 minutes until juicy and slightly thickened.",
+     "timerSec": 300
+    },
+    {
+     "text": "Put the butter in a 23×33 cm baking dish and place it in the oven for 5 minutes until melted.",
+     "timerSec": 300
+    },
+    {
+     "text": "Whisk the flour, sugar, baking powder and salt, then stir in the milk and vanilla to a smooth batter."
+    },
+    {
+     "text": "Pour the batter over the melted butter without stirring, then spoon the peaches and juices evenly on top."
+    },
+    {
+     "text": "Bake 40–45 minutes until the batter rises around the fruit and turns deep golden.",
+     "timerSec": 2580
+    },
+    {
+     "text": "Cool 15 minutes and serve warm, ideally with vanilla ice cream."
+    }
+   ],
+   "tips": [
+    "Drop peaches into boiling water for 30 seconds and the skins slip off.",
+    "Frozen sliced peaches work out of season."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#F2A65A",
+     "#D97B29",
+     "#F7DFA8"
+    ]
+   }
+  },
+  {
+   "id": "pecan-pie",
+   "title": "Pecan Pie",
+   "country": "US",
+   "cuisine": "southern-us",
+   "course": "dessert",
+   "description": "Toasted pecans set in a rich, caramel-like filling in a flaky crust.",
+   "story": "Pecans are native to the American South, and pecan pie became a classic holiday dessert there, especially at Thanksgiving and Christmas.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "festive"
+   ],
+   "seasons": [
+    "thanksgiving",
+    "christmas",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 1.25,
+     "unit": "cup",
+     "group": "Crust"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Crust"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 8,
+     "unit": "tbsp",
+     "note": "cold, cubed",
+     "group": "Crust"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "ice-cold",
+     "group": "Crust"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Filling"
+    },
+    {
+     "id": "golden_syrup",
+     "qty": 240,
+     "unit": "ml",
+     "note": "or light corn syrup",
+     "group": "Filling"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Filling"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "melted",
+     "group": "Filling"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "pecans",
+     "qty": 2,
+     "unit": "cup",
+     "note": "halves",
+     "group": "Filling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the butter into the flour and salt until pea-sized, add ice water to bring it together, flatten into a disc and chill 1 hour."
+    },
+    {
+     "text": "Roll the pastry and line a 23 cm pie dish, crimp the edge and chill 15 minutes. Heat the oven to 175°C."
+    },
+    {
+     "text": "Toast the pecans on a tray for 8 minutes until fragrant, then cool.",
+     "timerSec": 480
+    },
+    {
+     "text": "Whisk the eggs, syrup, brown sugar, melted butter, vanilla and salt until smooth."
+    },
+    {
+     "text": "Scatter the pecans in the crust and pour the filling over them; the nuts will float to the top."
+    },
+    {
+     "text": "Bake 50–60 minutes until the filling is set at the edges and only slightly wobbly in the centre. Cover the crust edge with foil if it darkens too fast.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Cool at least 2 hours before slicing.",
+     "timerSec": 7200
+    }
+   ],
+   "tips": [
+    "Toasting the pecans makes a big difference to the flavour.",
+    "Serve with lightly whipped cream to balance the sweetness."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A4520",
+     "#B8742F",
+     "#E8C48A"
+    ]
+   }
+  }
+ ]
+}

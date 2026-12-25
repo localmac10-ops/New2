@@ -1,0 +1,883 @@
+{
+ "cuisine": "ethiopian",
+ "recipes": [
+  {
+   "id": "injera",
+   "title": "Injera",
+   "country": "ET",
+   "cuisine": "ethiopian",
+   "course": "bread",
+   "description": "Spongy, tangy fermented teff flatbread, the plate and spoon of Ethiopian meals.",
+   "story": "Injera is the foundation of every Ethiopian meal: stews are spooned onto it and torn pieces are used to scoop them up. Teff, a tiny grain native to the Ethiopian highlands, gives it its sour flavour.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 30,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "bread",
+    "healthy",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "teff_flour",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 900,
+     "unit": "ml",
+     "note": "lukewarm, plus extra"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "optional starter boost",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "for the pan"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the teff flour with 720 ml lukewarm water (and the yeast if using) into a smooth batter. Cover loosely with a cloth."
+    },
+    {
+     "text": "Leave at warm room temperature for 2-3 days until bubbly and pleasantly sour, stirring once a day. A layer of liquid on top is normal.",
+     "timerSec": 172800
+    },
+    {
+     "text": "Pour off any dark liquid, stir in the salt and enough water to make a thin batter like crêpe batter."
+    },
+    {
+     "text": "Heat a large non-stick pan over medium heat and wipe with a little oil."
+    },
+    {
+     "text": "Pour batter in a spiral from the outside in to cover the pan thinly. Cook until holes appear all over the surface, about 1 minute.",
+     "timerSec": 60
+    },
+    {
+     "text": "Cover and cook until the top is dry and the edges lift, 1-2 minutes more; do not flip.",
+     "timerSec": 90
+    },
+    {
+     "text": "Slide onto a cloth to cool and repeat, stacking the injera once cool."
+    }
+   ],
+   "tips": [
+    "The fermentation time depends on warmth; trust the sour smell and bubbles.",
+    "Use teff flour alone for a gluten-free injera."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#8C6A4A",
+     "#B89A78"
+    ]
+   }
+  },
+  {
+   "id": "doro-wat",
+   "title": "Doro Wat",
+   "country": "ET",
+   "cuisine": "ethiopian",
+   "course": "main",
+   "description": "Rich, deep-red chicken stew of slow-cooked onions, berbere and spiced butter, with whole eggs.",
+   "story": "Doro wat is Ethiopia's most celebrated dish, prepared for the feasts of Genna (Christmas) and Fasika (Easter) that end long fasts. The onions are cooked down for hours without oil at first.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 120,
+   "difficulty": 3,
+   "spice": 3,
+   "tags": [
+    "festive",
+    "curry",
+    "high-protein"
+   ],
+   "seasons": [
+    "christmas",
+    "easter"
+   ],
+   "ingredients": [
+    {
+     "id": "onion",
+     "qty": 5,
+     "unit": "piece",
+     "note": "large, very finely chopped"
+    },
+    {
+     "id": "ghee",
+     "qty": 120,
+     "unit": "g",
+     "note": "niter kibbeh (spiced clarified butter)"
+    },
+    {
+     "id": "berbere",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "grated"
+    },
+    {
+     "id": "chicken_drumstick",
+     "qty": 10,
+     "unit": "piece",
+     "note": "skinned, scored"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 480,
+     "unit": "ml"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece",
+     "note": "hard-boiled and peeled"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the chicken with lemon juice and 1 tsp salt and leave 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Cook the onions in a dry heavy pot over medium-low heat, stirring often, until they soften and turn deep brown and jammy, about 30 minutes; add a splash of water if they catch.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Add the ghee and berbere and cook, stirring, for 10 minutes until deep red and fragrant.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the garlic and ginger for 2 minutes, then the water and remaining salt and simmer to a thick sauce, 10 minutes.",
+     "timerSec": 720
+    },
+    {
+     "text": "Add the chicken, cover and simmer on low until very tender, 40-45 minutes, stirring occasionally.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Score the eggs lightly, add them with the cardamom and simmer 10 minutes so they absorb the sauce.",
+     "timerSec": 600
+    },
+    {
+     "text": "Serve on injera, each portion with a whole egg, with ayib cheese on the side."
+    }
+   ],
+   "tips": [
+    "The long, slow onion cooking is the soul of the dish; do not hurry it.",
+    "Use less berbere for a milder stew."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#7A1E12",
+     "#B5401F",
+     "#F4E3B8"
+    ]
+   }
+  },
+  {
+   "id": "misir-wat",
+   "title": "Misir Wat",
+   "country": "ET",
+   "cuisine": "ethiopian",
+   "course": "main",
+   "description": "Spicy red lentil stew with berbere, onions and garlic.",
+   "story": "Misir wat is one of the most popular dishes of the Ethiopian fasting table, eaten on Wednesdays, Fridays and during Lent when Orthodox Christians avoid animal products.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 40,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "healthy",
+    "budget",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday",
+    "easter"
+   ],
+   "ingredients": [
+    {
+     "id": "masoor_dal",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "very finely chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "berbere",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 900,
+     "unit": "ml",
+     "note": "hot"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the onions in a dry pot over medium heat, stirring, until soft and starting to colour, 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the oil and berbere and fry 3 minutes, stirring, until fragrant and dark red.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add the garlic, ginger and tomato paste for 2 minutes.",
+     "timerSec": 120
+    },
+    {
+     "text": "Add the lentils and hot water, bring to a boil and simmer, stirring often, until the lentils collapse into a thick stew, 25 minutes.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Season with salt and serve with injera."
+    }
+   ],
+   "tips": [
+    "Add more water if you prefer a looser wat.",
+    "Niter kibbeh can replace the oil on non-fasting days."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#B5401F",
+     "#7A2A15"
+    ]
+   }
+  },
+  {
+   "id": "shiro-wat",
+   "title": "Shiro Wat",
+   "country": "ET",
+   "cuisine": "ethiopian",
+   "course": "main",
+   "description": "Silky spiced chickpea-flour stew, simmered until smooth and rich.",
+   "story": "Shiro is a humble, everyday Ethiopian stew made from powdered legumes and spices, eaten by every household and especially on fasting days. It is often served bubbling in a small clay pot.",
+   "servings": 4,
+   "prepMin": 5,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "quick",
+    "budget",
+    "curry",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday",
+    "easter"
+   ],
+   "ingredients": [
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "very finely chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "berbere",
+     "qty": 1.5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "besan",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "or ready-mixed shiro powder"
+    },
+    {
+     "id": "water",
+     "qty": 720,
+     "unit": "ml",
+     "note": "hot"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "slit, to finish",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the onion in the oil over medium heat until soft, 5 minutes, then add the garlic, tomato and berbere and cook 3 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the hot water and bring to a simmer."
+    },
+    {
+     "text": "Whisk in the chickpea flour gradually, stirring constantly to avoid lumps."
+    },
+    {
+     "text": "Simmer on low, stirring often, until thick, smooth and glossy, 12-15 minutes. Add water if it gets too thick.",
+     "timerSec": 840
+    },
+    {
+     "text": "Season, add the chili and serve hot with injera."
+    }
+   ],
+   "tips": [
+    "Whisk the flour in slowly; lumps are hard to remove later.",
+    "Ethiopian shiro powder already contains spices: reduce the berbere if using it."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#C2702E",
+     "#8C3A1E"
+    ]
+   }
+  },
+  {
+   "id": "gomen",
+   "title": "Gomen",
+   "country": "ET",
+   "cuisine": "ethiopian",
+   "course": "side",
+   "description": "Collard greens gently braised with garlic, ginger and green chili.",
+   "story": "Gomen is a standard part of the beyaynetu, the colourful platter of fasting dishes arranged on injera. Its mild flavour balances fiery red stews.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "healthy",
+    "budget"
+   ],
+   "seasons": [
+    "everyday",
+    "easter"
+   ],
+   "ingredients": [
+    {
+     "id": "collard_greens",
+     "qty": 8,
+     "unit": "cup",
+     "note": "chopped (about 2 bunches)"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "slit"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blanch the greens in boiling water for 3 minutes, drain and squeeze out excess water.",
+     "timerSec": 180
+    },
+    {
+     "text": "Cook the onion in the oil over medium heat until soft, 6 minutes.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the garlic, ginger and chilies and stir 1 minute.",
+     "timerSec": 60
+    },
+    {
+     "text": "Add the greens, water and salt, cover and cook on low until very tender, 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Season with pepper and serve warm or at room temperature with injera."
+    }
+   ],
+   "tips": [
+    "Kale works well if collards are hard to find.",
+    "A spoon of niter kibbeh at the end makes it richer on non-fasting days."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#2F5A1E",
+     "#6E9B3A"
+    ]
+   }
+  },
+  {
+   "id": "atakilt-wat",
+   "title": "Atakilt Wat",
+   "country": "ET",
+   "cuisine": "ethiopian",
+   "course": "side",
+   "description": "Mild turmeric-spiced cabbage, potato and carrot stew.",
+   "story": "Atakilt wat, meaning 'vegetable stew', is a gentle yellow dish on the vegan fasting platter that complements the spicy red wats.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "budget",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday",
+    "easter"
+   ],
+   "ingredients": [
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "carrot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "cubed"
+    },
+    {
+     "id": "cabbage",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "slit",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the onion in the oil until soft, 5 minutes, then add the garlic, ginger, turmeric and cumin for 1 minute.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the carrots and potatoes with the water and salt, cover and cook 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the cabbage and chili, stir, cover and cook until everything is tender, 12-15 minutes, stirring occasionally.",
+     "timerSec": 840
+    },
+    {
+     "text": "Uncover and cook off any extra liquid. Serve with injera."
+    }
+   ],
+   "tips": [
+    "Cut the potatoes small so they cook at the same pace as the cabbage.",
+    "It reheats well and is good cold."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E3B23A",
+     "#E5771E",
+     "#C9D88A"
+    ]
+   }
+  },
+  {
+   "id": "kik-alicha",
+   "title": "Kik Alicha",
+   "country": "ET",
+   "cuisine": "ethiopian",
+   "course": "main",
+   "description": "Golden split pea stew, mild and fragrant with turmeric and garlic.",
+   "story": "Alicha dishes are the mild, turmeric-based stews of Ethiopian cooking. Kik alicha, with split peas, is a staple of fasting days and loved by children.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 45,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "budget",
+    "curry",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "easter"
+   ],
+   "ingredients": [
+    {
+     "id": "yellow_split_peas",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "rinsed, soaked 1 hour"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 900,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "slit",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the onion in the oil over medium heat until soft, 6 minutes.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the garlic, ginger and turmeric and stir 1 minute.",
+     "timerSec": 60
+    },
+    {
+     "text": "Add the drained split peas and water, bring to a boil and simmer, stirring occasionally, until soft and thick, 35-40 minutes.",
+     "timerSec": 2250
+    },
+    {
+     "text": "Season with salt, add the chili for the last 5 minutes and serve with injera.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Mash some of the peas against the pot for a creamier stew.",
+    "Pair with misir wat for a red and yellow contrast."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#E8B83A",
+     "#C9902A"
+    ]
+   }
+  },
+  {
+   "id": "beef-tibs",
+   "title": "Beef Tibs",
+   "country": "ET",
+   "cuisine": "ethiopian",
+   "course": "main",
+   "description": "Sizzling sautéed beef with onions, rosemary, chili and spiced butter.",
+   "story": "Tibs, quick-fried meat, are served to honour guests and at celebrations in Ethiopia. They often arrive at the table still sizzling in a clay dish over coals.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "quick",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "qty": 600,
+     "unit": "g",
+     "note": "sirloin, 2 cm cubes"
+    },
+    {
+     "id": "ghee",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "niter kibbeh"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "optional": true
+    },
+    {
+     "id": "rosemary",
+     "qty": 2,
+     "unit": "sprig"
+    },
+    {
+     "id": "berbere",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "mitmita",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat a heavy pan over high heat and sear the beef in a single layer, without stirring, for 2 minutes, then toss until browned, 2 minutes more.",
+     "timerSec": 240
+    },
+    {
+     "text": "Push the beef aside, add the ghee, onion, garlic and chili and fry 3 minutes.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add the tomato, rosemary, berbere and salt and toss everything together for 2-3 minutes until the beef is cooked to your liking.",
+     "timerSec": 150
+    },
+    {
+     "text": "Sprinkle with mitmita and serve sizzling with injera."
+    }
+   ],
+   "tips": [
+    "Do not crowd the pan or the beef will steam instead of sear.",
+    "Lamb tibs are made exactly the same way."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#6B2E1A",
+     "#C2401E",
+     "#5B8C2A"
+    ]
+   }
+  }
+ ]
+}

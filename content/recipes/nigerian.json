@@ -1,0 +1,890 @@
+{
+ "cuisine": "nigerian",
+ "recipes": [
+  {
+   "id": "jollof-rice",
+   "title": "Nigerian Jollof Rice",
+   "country": "NG",
+   "cuisine": "nigerian",
+   "course": "main",
+   "description": "Smoky, deep-orange rice cooked in a rich tomato and pepper base.",
+   "story": "Jollof rice is the star of every Nigerian party, wedding and Christmas table, and the subject of a friendly rivalry with Ghana. The slightly smoky 'party' flavour comes from letting the bottom catch a little.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "one-pot",
+    "rice",
+    "festive",
+    "party"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "red_bell_pepper",
+     "qty": 3,
+     "unit": "piece",
+     "note": "roughly chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "roughly chopped"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "one chopped for blending, one sliced"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_thyme",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "stock_cube",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 720,
+     "unit": "ml"
+    },
+    {
+     "id": "rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "long-grain parboiled, rinsed"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blend the peppers, tomatoes, scotch bonnets and chopped onion until smooth. Boil the puree in a pot until reduced by about half, 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat the oil in a heavy pot and fry the sliced onion for 3 minutes, then add the tomato paste and fry, stirring, until it darkens, 5 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the reduced pepper base, curry powder, thyme, bay leaves and crumbled stock cubes and fry until the oil rises to the top, 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the stock and salt, bring to a boil and stir in the rice. The liquid should just cover it."
+    },
+    {
+     "text": "Cover with foil and a tight lid and cook on low heat for 30 minutes without stirring.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Check the rice; if still firm, sprinkle with a little water and cook 5-10 minutes more. Let the bottom toast slightly for the smoky party flavour, then stir in the butter.",
+     "timerSec": 600
+    },
+    {
+     "text": "Serve with fried plantain, chicken and coleslaw."
+    }
+   ],
+   "tips": [
+    "Frying the pepper base well removes the raw sour taste.",
+    "Avoid stirring while steaming or the rice turns mushy."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#D9531E",
+     "#B5401F",
+     "#F4E3B8"
+    ]
+   }
+  },
+  {
+   "id": "egusi-soup",
+   "title": "Egusi Soup",
+   "country": "NG",
+   "cuisine": "nigerian",
+   "course": "main",
+   "description": "Thick, nutty melon-seed stew with leafy greens, palm oil and meat.",
+   "story": "Egusi soup is eaten across Nigeria, especially among the Yoruba and Igbo, with swallows such as pounded yam or eba. The ground melon seeds cook into soft curds.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 600,
+     "unit": "g",
+     "note": "cubed"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped, divided"
+    },
+    {
+     "id": "stock_cube",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 720,
+     "unit": "ml"
+    },
+    {
+     "id": "egusi",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "ground"
+    },
+    {
+     "id": "red_palm_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 2,
+     "unit": "piece",
+     "note": "blended with the scotch bonnets"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "ground crayfish"
+    },
+    {
+     "id": "dried_fish",
+     "qty": 1,
+     "unit": "cup",
+     "note": "smoked fish or stockfish, flaked",
+     "optional": true
+    },
+    {
+     "id": "ugu_leaves",
+     "qty": 4,
+     "unit": "cup",
+     "note": "chopped (or spinach)"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the beef with half the onion, the stock cubes, salt and water until tender, 40 minutes. Keep the broth.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Mix the ground egusi with a little water and the remaining onion into a thick paste."
+    },
+    {
+     "text": "Heat the palm oil in a pot over medium heat for 2 minutes (do not let it smoke), add the peppers, blended to a rough purée, and fry 8 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Drop in spoonfuls of the egusi paste, leave undisturbed for 5 minutes to form curds, then stir gently and fry 5 minutes more.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the beef, broth, dried shrimp and fish, cover and simmer 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Stir in the greens and cook 3-5 minutes until just wilted. Serve with pounded yam, eba or rice.",
+     "timerSec": 240
+    }
+   ],
+   "tips": [
+    "Leaving the egusi undisturbed at first gives the classic lumpy texture.",
+    "Add the greens last so they stay bright."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#D9A62E",
+     "#C2401E",
+     "#3E6B22"
+    ]
+   }
+  },
+  {
+   "id": "suya",
+   "title": "Suya",
+   "country": "NG",
+   "cuisine": "nigerian",
+   "course": "snack",
+   "description": "Thin beef skewers coated in smoky peanut-chili spice and grilled over fire.",
+   "story": "Suya is northern Nigeria's famous street food, grilled at night by Hausa suya men and wrapped in newspaper with sliced onions and tomatoes.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 3,
+   "tags": [
+    "grill",
+    "street-food",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "qty": 700,
+     "unit": "g",
+     "note": "sirloin or flank, very thinly sliced"
+    },
+    {
+     "id": "suya_spice",
+     "qty": 6,
+     "unit": "tbsp",
+     "note": "yaji, divided"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Thread the beef slices onto soaked skewers, folding them like ribbons."
+    },
+    {
+     "text": "Mix 4 tbsp suya spice with the oil and salt and rub thickly over the meat. Marinate 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Grill over hot charcoal or under a very hot grill, turning, until charred at the edges and cooked through, 8-10 minutes.",
+     "timerSec": 540
+    },
+    {
+     "text": "Dust with more suya spice as soon as they come off the grill."
+    },
+    {
+     "text": "Serve with sliced onion, tomato, cucumber and extra spice for dipping."
+    }
+   ],
+   "tips": [
+    "Partly freeze the beef for 30 minutes so it is easy to slice thin.",
+    "Suya spice contains ground peanuts; avoid for peanut allergies."
+   ],
+   "art": {
+    "vessel": "skewer",
+    "colors": [
+     "#7A3E1E",
+     "#C2702E",
+     "#D7322B"
+    ]
+   }
+  },
+  {
+   "id": "goat-meat-pepper-soup",
+   "title": "Goat Meat Pepper Soup",
+   "country": "NG",
+   "cuisine": "nigerian",
+   "course": "soup",
+   "description": "Hot, aromatic goat broth fragrant with pepper soup spices and herbs.",
+   "story": "Pepper soup is served at bars, celebrations and to new mothers across Nigeria. The spice blend includes local seeds such as calabash nutmeg and grains of selim.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 90,
+   "difficulty": 1,
+   "spice": 3,
+   "tags": [
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "mutton",
+     "qty": 1,
+     "unit": "kg",
+     "note": "goat meat on the bone, small pieces"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 2,
+     "unit": "piece",
+     "note": "pounded"
+    },
+    {
+     "id": "pepper_soup_spice",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "stock_cube",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "ground crayfish",
+     "optional": true
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l"
+    },
+    {
+     "id": "basil",
+     "qty": 1,
+     "unit": "handful",
+     "note": "scent leaf or basil, chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wash the goat meat and put in a pot with the onion, ginger, garlic, salt and stock cubes. Cover and steam in its own juices over medium heat for 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the water, bring to a boil and simmer until the meat is tender, 60-75 minutes.",
+     "timerSec": 4200
+    },
+    {
+     "text": "Stir in the pepper soup spice, scotch bonnets and dried shrimp and simmer 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the basil, simmer 2 minutes and adjust the salt. Serve hot on its own or with boiled yam.",
+     "timerSec": 120
+    }
+   ],
+   "tips": [
+    "Steaming the meat first draws out its flavour into the broth.",
+    "Catfish pepper soup is made the same way with a shorter cooking time."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#8C5A2B",
+     "#3E6B22",
+     "#D7322B"
+    ]
+   }
+  },
+  {
+   "id": "moi-moi",
+   "title": "Moi Moi",
+   "country": "NG",
+   "cuisine": "nigerian",
+   "course": "side",
+   "description": "Silky steamed pudding of blended black-eyed peas, peppers and palm oil.",
+   "story": "Moi moi is a party favourite served alongside jollof rice, steamed traditionally in folded leaves and now often in tins or bowls.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "steamed",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "black_eyed_peas",
+     "qty": 2,
+     "unit": "cup",
+     "note": "soaked 1 hour and skins rubbed off"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 80,
+     "unit": "ml",
+     "note": "or palm oil"
+    },
+    {
+     "id": "stock_cube",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "ground crayfish",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 360,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "hard-boiled, sliced",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the soaked beans between your palms and wash off the skins until the beans are white."
+    },
+    {
+     "text": "Blend the beans with the peppers, scotch bonnet, onion and half the water until very smooth."
+    },
+    {
+     "text": "Whisk in the oil, crumbled stock cubes, dried shrimp, salt and enough warm water to make a thick pourable batter."
+    },
+    {
+     "text": "Pour into greased ramekins or foil cups, tucking a slice of egg into each, and cover with foil."
+    },
+    {
+     "text": "Steam over simmering water until set and a skewer comes out clean, 45-60 minutes, topping up the water as needed.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Cool for 5 minutes before unmoulding. Serve warm.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Removing the skins is essential for a smooth texture.",
+    "Whisk the batter well to incorporate air for a lighter result."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9822E",
+     "#F4D35E"
+    ]
+   }
+  },
+  {
+   "id": "akara",
+   "title": "Akara",
+   "country": "NG",
+   "cuisine": "nigerian",
+   "course": "breakfast",
+   "description": "Fluffy, crisp black-eyed pea fritters with onion and chili.",
+   "story": "Akara are fried at dawn by roadside vendors and eaten with pap or bread for breakfast. The same fritter crossed the Atlantic as acarajé in Brazil.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "fried",
+    "street-food",
+    "breakfast"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "black_eyed_peas",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "soaked 1 hour and skins removed"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "half blended, half chopped"
+    },
+    {
+     "id": "scotch_bonnet",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub off and wash away the bean skins, then blend the beans with half the onion and just enough water to make a thick, smooth paste."
+    },
+    {
+     "text": "Whisk the paste vigorously for 5 minutes with a wooden spoon or mixer until light and fluffy.",
+     "timerSec": 300
+    },
+    {
+     "text": "Fold in the chopped onion, scotch bonnet and salt."
+    },
+    {
+     "text": "Heat the oil to 175°C and drop in spoonfuls of batter."
+    },
+    {
+     "text": "Fry, turning, until golden brown and crisp, 4-5 minutes.",
+     "timerSec": 270
+    },
+    {
+     "text": "Drain and serve hot with pap, custard or bread."
+    }
+   ],
+   "tips": [
+    "Use as little water as possible so the batter holds its shape.",
+    "Whisking in air is what makes akara light."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C8862E",
+     "#7A4A1E"
+    ]
+   }
+  },
+  {
+   "id": "puff-puff",
+   "title": "Puff-Puff",
+   "country": "NG",
+   "cuisine": "nigerian",
+   "course": "dessert",
+   "description": "Soft, sweet fried dough balls with a hint of nutmeg.",
+   "story": "Puff-puff is a beloved snack sold on street corners and served at every Nigerian party. Similar doughnuts are made across West and Central Africa.",
+   "servings": 8,
+   "prepMin": 10,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "sweet",
+    "kid-friendly",
+    "party",
+    "street-food"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 360,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "l",
+     "note": "for frying"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "to dust",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, sugar, yeast, nutmeg and salt, then beat in the water to a thick, smooth, stretchy batter."
+    },
+    {
+     "text": "Cover and leave in a warm place until doubled and bubbly, about 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Heat the oil to 170°C."
+    },
+    {
+     "text": "Scoop up batter with your hand and squeeze it out between thumb and forefinger, dropping balls into the oil."
+    },
+    {
+     "text": "Fry, turning, until puffed and evenly golden, 3-4 minutes per batch.",
+     "timerSec": 210
+    },
+    {
+     "text": "Drain and serve warm, dusted with sugar if you like."
+    }
+   ],
+   "tips": [
+    "If the balls are raw in the middle, lower the oil temperature.",
+    "Wet your hand with water to stop the batter sticking."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C8862E",
+     "#F1D48A"
+    ]
+   }
+  },
+  {
+   "id": "zobo",
+   "title": "Zobo",
+   "country": "NG",
+   "cuisine": "nigerian",
+   "course": "drink",
+   "description": "Chilled hibiscus drink spiced with ginger, cloves and pineapple.",
+   "story": "Zobo is Nigeria's ruby-red hibiscus drink, sold chilled in bottles from roadside coolers and served at parties, especially around Christmas.",
+   "servings": 8,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "dried_hibiscus",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 2.5,
+     "unit": "l"
+    },
+    {
+     "id": "pineapple",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "peel and core, plus some flesh"
+    },
+    {
+     "id": "ginger",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "sliced"
+    },
+    {
+     "id": "cloves",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "or to taste"
+    },
+    {
+     "id": "ice",
+     "qty": 1,
+     "unit": "cup",
+     "note": "to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the hibiscus and put it in a large pot with the water, pineapple, ginger and cloves."
+    },
+    {
+     "text": "Bring to a boil and simmer 20 minutes until deep red.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Cool, then strain through a fine sieve, pressing on the solids."
+    },
+    {
+     "text": "Sweeten to taste, chill well and serve over ice."
+    }
+   ],
+   "tips": [
+    "Add sugar only after cooling so you can judge the sweetness.",
+    "Keeps for 4 days in the fridge."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#7A0E2A",
+     "#B0182A"
+    ]
+   }
+  }
+ ]
+}

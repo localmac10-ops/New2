@@ -1,0 +1,2145 @@
+{
+ "cuisine": "korean",
+ "recipes": [
+  {
+   "id": "baechu-kimchi",
+   "title": "Baechu Kimchi (Napa Cabbage Kimchi)",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "condiment",
+   "description": "Salted napa cabbage rubbed with a fiery garlic, ginger and chili paste and left to ferment.",
+   "story": "Kimchi is eaten at nearly every Korean meal. Families traditionally gather each late autumn for gimjang, making large batches to last the winter, a practice recognised by UNESCO.",
+   "servings": 20,
+   "prepMin": 60,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "make-ahead",
+    "healthy"
+   ],
+   "seasons": [
+    "winter",
+    "autumn",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "napa_cabbage",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 1.5 kg"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "coarse sea salt"
+    },
+    {
+     "id": "glutinous_rice_flour",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Paste"
+    },
+    {
+     "id": "water",
+     "qty": 250,
+     "unit": "ml",
+     "group": "Paste"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Paste"
+    },
+    {
+     "id": "gochugaru",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Seasoning"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Seasoning"
+    },
+    {
+     "id": "garlic",
+     "qty": 10,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Seasoning"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "minced",
+     "group": "Seasoning"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Seasoning"
+    },
+    {
+     "id": "radish",
+     "qty": 1,
+     "unit": "cup",
+     "note": "matchsticks",
+     "group": "Seasoning"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "cut in 3 cm lengths",
+     "group": "Seasoning"
+    },
+    {
+     "id": "carrot",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "matchsticks",
+     "optional": true,
+     "group": "Seasoning"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Quarter the cabbage lengthwise. Sprinkle salt between every leaf, concentrating on the thick stems, and leave in a bowl."
+    },
+    {
+     "text": "Salt for 2 hours, turning every 30 minutes, until the stems bend without snapping.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Rinse the cabbage three times in cold water and drain cut-side down for 30 minutes."
+    },
+    {
+     "text": "Meanwhile whisk the rice flour into the water and cook over medium heat, stirring, for 3-4 minutes into a thin porridge. Stir in the sugar and cool."
+    },
+    {
+     "text": "Mix the cooled paste with gochugaru, fish sauce, garlic, ginger and onion, then fold in the radish, spring onion and carrot."
+    },
+    {
+     "text": "Wearing gloves, rub the seasoning between each leaf, then fold each quarter in half and pack tightly into a clean jar, pressing out air. Leave 3 cm of space at the top."
+    },
+    {
+     "text": "Leave at room temperature for 1-2 days until it smells sour and bubbles appear.",
+     "timerSec": 129600
+    },
+    {
+     "text": "Refrigerate. It is good to eat now and grows more sour over the following weeks."
+    }
+   ],
+   "tips": [
+    "Press the kimchi down under its juices after each use to stop it drying out.",
+    "Very sour old kimchi is perfect for stew and fried rice."
+   ],
+   "art": {
+    "vessel": "jar",
+    "colors": [
+     "#C8361E",
+     "#F2E6C2",
+     "#5E8C33"
+    ]
+   }
+  },
+  {
+   "id": "kimchi-jjigae",
+   "title": "Kimchi Jjigae",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "soup",
+   "description": "A bubbling, tangy-spicy stew of well-fermented kimchi, pork and tofu.",
+   "story": "Kimchi jjigae is one of Korea's most common home dishes, a clever way to use up kimchi that has grown too sour to eat on its own.",
+   "servings": 3,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "soup"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "kimchi",
+     "qty": 2,
+     "unit": "cup",
+     "note": "well-fermented, chopped, plus 4 tbsp juice"
+    },
+    {
+     "id": "pork_belly",
+     "qty": 200,
+     "unit": "g",
+     "note": "sliced"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "gochugaru",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "gochujang",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 600,
+     "unit": "ml",
+     "note": "or anchovy stock"
+    },
+    {
+     "id": "tofu",
+     "qty": 200,
+     "unit": "g",
+     "note": "sliced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the pork, kimchi and onion in a pot over medium heat and fry for 5 minutes until the pork fat renders and the kimchi softens."
+    },
+    {
+     "text": "Stir in the gochugaru, gochujang, garlic, soy sauce and sugar and fry 1 minute."
+    },
+    {
+     "text": "Add the water and kimchi juice, bring to a boil, then lower to a steady simmer."
+    },
+    {
+     "text": "Simmer for 20 minutes, partly covered, until the kimchi is very soft and the broth is rich.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Lay the tofu on top and simmer 5 minutes more."
+    },
+    {
+     "text": "Scatter with spring onion, drizzle with sesame oil and serve bubbling with rice."
+    }
+   ],
+   "tips": [
+    "The older and more sour the kimchi, the better the stew."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#C23A1E",
+     "#F2E6CE",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "bibimbap",
+   "title": "Bibimbap",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "main",
+   "description": "Warm rice topped with seasoned vegetables, savoury beef, a fried egg and gochujang sauce, mixed at the table.",
+   "story": "Bibimbap means 'mixed rice'. Jeonju in North Jeolla is especially famous for it, and the colourful arrangement of toppings reflects the Korean ideal of balance.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "healthy",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sushi_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cooked"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced, divided"
+    },
+    {
+     "id": "spinach",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "matchsticks"
+    },
+    {
+     "id": "zucchini",
+     "qty": 1,
+     "unit": "piece",
+     "note": "matchsticks"
+    },
+    {
+     "id": "shiitake",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "gochujang",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "rice_vinegar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the beef with 1 tablespoon soy sauce, the sugar, a little garlic and a teaspoon of sesame oil."
+    },
+    {
+     "text": "Blanch the bean sprouts in boiling salted water for 3 minutes, drain and season with salt, garlic and sesame oil.",
+     "timerSec": 180
+    },
+    {
+     "text": "Blanch the spinach for 30 seconds, rinse cold, squeeze dry and season with soy sauce, garlic, sesame oil and sesame seeds.",
+     "timerSec": 30
+    },
+    {
+     "text": "Stir-fry the carrot, zucchini and shiitake separately in a little oil over medium-high heat for 1-2 minutes each, seasoning with a pinch of salt."
+    },
+    {
+     "text": "Stir-fry the beef for 3-4 minutes until browned and cooked."
+    },
+    {
+     "text": "Fry the eggs sunny-side up so the yolks stay runny. Stir the sauce ingredients together."
+    },
+    {
+     "text": "Put rice in each bowl, arrange the vegetables and beef in sections on top and crown with an egg."
+    },
+    {
+     "text": "Serve with the sauce; each person adds as much as they like and mixes everything together."
+    }
+   ],
+   "tips": [
+    "Use a hot stone bowl (dolsot) brushed with sesame oil for a crisp rice crust."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E07A2E",
+     "#2F6B2A",
+     "#F5C842"
+    ]
+   }
+  },
+  {
+   "id": "bulgogi",
+   "title": "Bulgogi",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "main",
+   "description": "Thin slices of beef marinated in sweet soy, pear and garlic, seared until caramelised.",
+   "story": "Bulgogi, 'fire meat', has roots going back to the Goguryeo era, when skewered meat was grilled over fire. It is one of Korea's most loved dishes, eaten wrapped in lettuce with rice.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "grill",
+    "high-protein",
+    "kid-friendly",
+    "rice"
+   ],
+   "seasons": [
+    "everyday",
+    "lunar-new-year"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "qty": 600,
+     "unit": "g",
+     "note": "ribeye or sirloin, sliced very thinly"
+    },
+    {
+     "id": "pear",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "half grated, half sliced"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "lettuce",
+     "qty": 1,
+     "unit": "piece",
+     "note": "leaves separated, to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the grated pear, grated onion, soy sauce, sugar, garlic, ginger, sesame oil and pepper."
+    },
+    {
+     "text": "Add the beef, sliced onion and half the spring onion and massage the marinade in."
+    },
+    {
+     "text": "Marinate in the fridge for at least 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Heat a heavy pan or grill over high heat until very hot."
+    },
+    {
+     "text": "Cook the beef in batches in a single layer for 1-2 minutes per side until browned and lightly caramelised at the edges."
+    },
+    {
+     "text": "Sprinkle with sesame seeds and the remaining spring onion and serve with lettuce leaves and rice for wrapping."
+    }
+   ],
+   "tips": [
+    "Pear contains enzymes that tenderise the beef; do not marinate more than a day or it turns mushy."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6A3A1E",
+     "#C98A3E",
+     "#5E8C33"
+    ]
+   }
+  },
+  {
+   "id": "japchae",
+   "title": "Japchae",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "main",
+   "description": "Glossy sweet potato noodles stir-fried with beef, mushrooms and colourful vegetables.",
+   "story": "Japchae was first created for a royal banquet in the seventeenth century, originally without noodles. Today it is an essential festive dish at Seollal (Lunar New Year), Chuseok, birthdays and weddings.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "noodles",
+    "festive",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "lunar-new-year",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "glass_noodles",
+     "qty": 3,
+     "unit": "cup",
+     "note": "sweet potato noodles (dangmyeon)"
+    },
+    {
+     "id": "beef_steak",
+     "qty": 200,
+     "unit": "g",
+     "note": "cut into thin strips"
+    },
+    {
+     "id": "shiitake",
+     "qty": 5,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "spinach",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "matchsticks"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "strips"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "yolks and whites separated"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 5,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the sauce. Toss the beef and mushrooms with 2 tablespoons of it and half the garlic."
+    },
+    {
+     "text": "Fry the beaten yolks and whites separately as thin sheets in a lightly oiled pan over low heat, then cut into thin strips."
+    },
+    {
+     "text": "Blanch the spinach for 30 seconds, rinse cold, squeeze dry and season with a pinch of salt and remaining garlic.",
+     "timerSec": 30
+    },
+    {
+     "text": "Stir-fry the onion, carrot and pepper one at a time in a little oil over medium-high heat for 1-2 minutes each with a pinch of salt, keeping them crisp. Then stir-fry the beef and mushrooms for 3 minutes."
+    },
+    {
+     "text": "Boil the noodles for 6-7 minutes until soft and chewy, drain and cut a few times with scissors.",
+     "timerSec": 390
+    },
+    {
+     "text": "Toss the hot noodles in a large bowl with the remaining sauce until glossy, then add all the vegetables and beef and mix with your hands."
+    },
+    {
+     "text": "Top with the egg strips and serve warm or at room temperature."
+    }
+   ],
+   "tips": [
+    "Cooking each vegetable separately keeps their colours bright."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6A4A30",
+     "#E07A2E",
+     "#2F6B2A"
+    ]
+   }
+  },
+  {
+   "id": "tteokbokki",
+   "title": "Tteokbokki",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "snack",
+   "description": "Chewy rice cakes and fish cakes simmered in a sticky, sweet and fiery gochujang sauce.",
+   "story": "Today's red, gochujang-based tteokbokki became a hugely popular Seoul street food after the 1950s; an older royal-court version was stir-fried with soy sauce and beef.",
+   "servings": 3,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "street-food",
+    "comfort",
+    "budget"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_cakes",
+     "qty": 3,
+     "unit": "cup",
+     "note": "cylinder tteok, soaked if hard"
+    },
+    {
+     "id": "fish_cake",
+     "qty": 3,
+     "unit": "piece",
+     "note": "cut into triangles"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml",
+     "note": "or anchovy stock"
+    },
+    {
+     "id": "gochujang",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "gochugaru",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "cabbage",
+     "qty": 1,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "cut into 5 cm lengths"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "hard-boiled and peeled",
+     "optional": true
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "If the rice cakes are refrigerated and hard, soak them in warm water for 15 minutes."
+    },
+    {
+     "text": "Stir the gochujang, gochugaru, sugar, soy sauce and garlic into the water in a wide pan and bring to a boil."
+    },
+    {
+     "text": "Add the rice cakes and cabbage and simmer over medium heat for 8 minutes, stirring often so they do not stick.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the fish cakes, eggs and spring onion and simmer 5 minutes more until the sauce is thick and glossy and the rice cakes are soft.",
+     "timerSec": 300
+    },
+    {
+     "text": "Sprinkle with sesame seeds and serve hot."
+    }
+   ],
+   "tips": [
+    "Keep stirring; the starch from the rice cakes thickens the sauce and can catch on the bottom."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D6331E",
+     "#F2E6CE",
+     "#5E8C33"
+    ]
+   }
+  },
+  {
+   "id": "sundubu-jjigae",
+   "title": "Sundubu Jjigae",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "soup",
+   "description": "Silky soft tofu stew in a spicy seafood broth with an egg cracked in at the end.",
+   "story": "Sundubu jjigae is served boiling hot in individual earthenware pots. The village of Chodang in Gangneung is famous for its soft tofu made with seawater.",
+   "servings": 2,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "soup",
+    "quick",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "silken_tofu",
+     "qty": 2,
+     "unit": "cup",
+     "note": "soft tofu"
+    },
+    {
+     "id": "clams",
+     "qty": 8,
+     "unit": "piece",
+     "note": "scrubbed",
+     "optional": true
+    },
+    {
+     "id": "prawns",
+     "qty": 6,
+     "unit": "piece",
+     "note": "peeled"
+    },
+    {
+     "id": "pork_mince",
+     "qty": 80,
+     "unit": "g",
+     "optional": true
+    },
+    {
+     "id": "onion",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "gochugaru",
+     "qty": 1.5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 400,
+     "unit": "ml",
+     "note": "or anchovy stock"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "zucchini",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "diced",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat both oils in a small pot over low heat and fry the gochugaru, garlic and onion for 1 minute to make a red chili oil, without burning."
+    },
+    {
+     "text": "Add the pork and fry 2 minutes, then pour in the water and bring to a boil."
+    },
+    {
+     "text": "Add the zucchini, clams and prawns and season with fish sauce and soy sauce."
+    },
+    {
+     "text": "Spoon the soft tofu in large chunks into the pot."
+    },
+    {
+     "text": "Simmer 5 minutes until the clams open and the prawns are pink.",
+     "timerSec": 300
+    },
+    {
+     "text": "Crack the eggs into the bubbling stew, add spring onion and serve immediately, while the egg cooks in the heat."
+    }
+   ],
+   "tips": [
+    "Spoon the tofu in large pieces; it breaks up naturally as you eat."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#C42E1A",
+     "#F4EEDF",
+     "#F5C842"
+    ]
+   }
+  },
+  {
+   "id": "doenjang-jjigae",
+   "title": "Doenjang Jjigae",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "soup",
+   "description": "A hearty, earthy soybean paste stew with tofu, zucchini, potato and mushrooms.",
+   "story": "Doenjang jjigae is one of the most everyday dishes in Korea, built on doenjang, a fermented soybean paste that families traditionally made at home in large earthenware jars.",
+   "servings": 3,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "soup",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "dried_anchovies",
+     "qty": 1,
+     "unit": "handful",
+     "note": "heads and guts removed",
+     "group": "Stock"
+    },
+    {
+     "id": "kombu",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Stock"
+    },
+    {
+     "id": "water",
+     "qty": 700,
+     "unit": "ml",
+     "group": "Stock"
+    },
+    {
+     "id": "doenjang",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "gochujang",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small dice"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "zucchini",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "mushroom",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "tofu",
+     "qty": 200,
+     "unit": "g",
+     "note": "cubed"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the anchovies and kombu in the water for 10 minutes, then strain.",
+     "timerSec": 600
+    },
+    {
+     "text": "Stir the doenjang and gochujang into the stock in a pot through a sieve so there are no lumps."
+    },
+    {
+     "text": "Add the potato, onion and garlic and simmer for 7 minutes.",
+     "timerSec": 420
+    },
+    {
+     "text": "Add the zucchini, mushrooms and tofu and simmer 5 minutes more until the potato is tender.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the green chili and spring onion, simmer 1 minute and serve bubbling with rice."
+    }
+   ],
+   "tips": [
+    "Doenjang varies in saltiness; start with less and add more to taste."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#8A6A30",
+     "#E8D8A6",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "pajeon",
+   "title": "Pajeon (Spring Onion Pancake)",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "snack",
+   "description": "A crisp-edged savoury pancake packed with whole spring onions, served with soy-vinegar dip.",
+   "story": "In Korea, rainy days are traditionally associated with eating jeon and drinking makgeolli; some say the sizzling of the pancake sounds like falling rain.",
+   "servings": 2,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "budget",
+    "party",
+    "quick"
+   ],
+   "seasons": [
+    "monsoon",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "rice_flour",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 180,
+     "unit": "ml",
+     "note": "ice-cold"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 10,
+     "unit": "piece",
+     "note": "cut to pan length, whites halved"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dip"
+    },
+    {
+     "id": "rice_vinegar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Dip"
+    },
+    {
+     "id": "gochugaru",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dip"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dip"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flours, salt and ice-cold water into a thin, smooth batter."
+    },
+    {
+     "text": "Heat 2 tablespoons of oil in a large frying pan over medium-high heat. Lay the spring onions side by side in the pan."
+    },
+    {
+     "text": "Pour the batter evenly over the onions just to bind them, and scatter with chili."
+    },
+    {
+     "text": "Beat the egg and drizzle it over the top."
+    },
+    {
+     "text": "Fry for 4 minutes until the base is golden and crisp.",
+     "timerSec": 240
+    },
+    {
+     "text": "Flip, drizzle the remaining oil around the edge and press down. Fry 3-4 minutes more until crisp.",
+     "timerSec": 210
+    },
+    {
+     "text": "Cut into squares and serve hot with the dipping sauce."
+    }
+   ],
+   "tips": [
+    "Ice-cold batter and plenty of oil make a crisper pancake."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D8A64E",
+     "#4F8A2E",
+     "#F2E6C2"
+    ]
+   }
+  },
+  {
+   "id": "kimchi-bokkeumbap",
+   "title": "Kimchi Fried Rice",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "main",
+   "description": "Tangy, spicy fried rice with sour kimchi, crowned with a runny fried egg.",
+   "story": "Kimchi bokkeumbap is a classic Korean home meal for using up leftover rice and old kimchi, quick enough for students and busy parents alike.",
+   "servings": 2,
+   "prepMin": 5,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "quick",
+    "rice",
+    "budget",
+    "leftover-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sushi_rice",
+     "qty": 1,
+     "unit": "cup",
+     "note": "cooked a day ahead, about 2 bowls"
+    },
+    {
+     "id": "kimchi",
+     "qty": 1,
+     "unit": "cup",
+     "note": "chopped, plus 2 tbsp juice"
+    },
+    {
+     "id": "bacon",
+     "qty": 3,
+     "unit": "slice",
+     "note": "or spam, diced"
+    },
+    {
+     "id": "onion",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "gochujang",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "nori",
+     "qty": 1,
+     "unit": "piece",
+     "note": "crumbled",
+     "optional": true
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a wok over medium-high heat and fry the bacon and onion for 2-3 minutes until lightly browned."
+    },
+    {
+     "text": "Add the kimchi and fry 3 minutes until it softens and caramelises a little."
+    },
+    {
+     "text": "Stir in the gochujang, soy sauce and sugar, then add the rice and kimchi juice."
+    },
+    {
+     "text": "Toss and press the rice for 3-4 minutes until every grain is red and some bits crisp up. Drizzle with sesame oil."
+    },
+    {
+     "text": "Fry the eggs sunny-side up in a separate pan."
+    },
+    {
+     "text": "Divide the rice between plates, top each with an egg, nori and sesame seeds."
+    }
+   ],
+   "tips": [
+    "Cold day-old rice fries without clumping."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C2401E",
+     "#F5C842",
+     "#1F2A22"
+    ]
+   }
+  },
+  {
+   "id": "yangnyeom-chicken",
+   "title": "Yangnyeom Chicken",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "snack",
+   "description": "Double-fried crunchy chicken coated in a sticky, sweet and spicy gochujang glaze.",
+   "story": "Korean fried chicken boomed from the 1970s, and yangnyeom (seasoned) chicken, glazed with a sweet chili sauce, was created in the early 1980s. Chicken with beer, 'chimaek', is now a national pastime.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "fried",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_wings",
+     "qty": 12,
+     "unit": "piece",
+     "note": "or drumettes"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "maida",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 100,
+     "unit": "ml",
+     "note": "cold"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "gochujang",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Glaze"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Glaze"
+    },
+    {
+     "id": "honey",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Glaze"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Glaze"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Glaze"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Glaze"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Glaze"
+    },
+    {
+     "id": "peanuts",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "crushed",
+     "optional": true,
+     "group": "Glaze"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Glaze"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Season the chicken with salt, pepper and ginger and leave 15 minutes."
+    },
+    {
+     "text": "Whisk the cornstarch, flour and cold water into a thin batter and coat the chicken."
+    },
+    {
+     "text": "Heat the oil to 170 °C and fry the chicken in batches for 8-10 minutes until cooked through and lightly golden. Rest on a rack.",
+     "timerSec": 540
+    },
+    {
+     "text": "Reheat the oil to 185 °C and fry again for 2-3 minutes until deep golden and very crunchy.",
+     "timerSec": 150
+    },
+    {
+     "text": "In a wide pan, simmer all the glaze ingredients over medium heat for 2 minutes until bubbling and slightly thick."
+    },
+    {
+     "text": "Toss the hot chicken in the glaze until coated, then sprinkle with peanuts and sesame seeds. Serve immediately."
+    }
+   ],
+   "tips": [
+    "Toss in the sauce just before eating to keep the crust crisp."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#B5281A",
+     "#E07A2E",
+     "#F2E3B0"
+    ]
+   }
+  },
+  {
+   "id": "gyeran-mari",
+   "title": "Gyeran Mari (Rolled Omelette)",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "side",
+   "description": "A soft, savoury rolled omelette flecked with carrot and spring onion.",
+   "story": "Gyeran mari is a familiar banchan and lunchbox side in Korea. It is more savoury than Japanese tamagoyaki and often studded with finely chopped vegetables.",
+   "servings": 2,
+   "prepMin": 10,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "kid-friendly",
+    "lunchbox",
+    "breakfast"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "egg",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "very finely chopped"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the eggs with the salt until smooth, then stir in the carrot and spring onion."
+    },
+    {
+     "text": "Heat a frying pan over medium-low heat and wipe it with oil. Pour in about a third of the egg and swirl to a thin layer."
+    },
+    {
+     "text": "When the bottom is set but the top is still slightly wet, roll it from one end into a log."
+    },
+    {
+     "text": "Push the roll to one side, pour in more egg so it joins the roll, and roll it back when nearly set. Repeat until the egg is used."
+    },
+    {
+     "text": "Cook the log 1 minute on each side to set, then rest on a board for 3 minutes and slice."
+    }
+   ],
+   "tips": [
+    "Low heat keeps the omelette yellow and tender rather than brown."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F4CB45",
+     "#E07A2E",
+     "#5E8C33"
+    ]
+   }
+  },
+  {
+   "id": "gimbap",
+   "title": "Gimbap",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "snack",
+   "description": "Sesame-scented rice and colourful fillings rolled in seaweed and sliced into rounds.",
+   "story": "Gimbap is Korea's favourite picnic and school-trip food. Unlike Japanese sushi, the rice is seasoned with sesame oil and salt rather than vinegar.",
+   "servings": 4,
+   "prepMin": 45,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "lunchbox",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "spring"
+   ],
+   "ingredients": [
+    {
+     "id": "sushi_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "nori",
+     "qty": 4,
+     "unit": "piece",
+     "note": "full sheets"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 150,
+     "unit": "g",
+     "group": "Fillings"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Fillings"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Fillings"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Fillings"
+    },
+    {
+     "id": "spinach",
+     "qty": 150,
+     "unit": "g",
+     "group": "Fillings"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "matchsticks",
+     "group": "Fillings"
+    },
+    {
+     "id": "radish",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "cut into long batons",
+     "group": "Fillings"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "for the radish",
+     "group": "Fillings"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "pinch",
+     "note": "for the radish",
+     "optional": true,
+     "group": "Fillings"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "long strips, seeds removed",
+     "group": "Fillings"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice in the water: boil, cover and simmer on the lowest heat for 13 minutes, then rest 10 minutes. Mix in 1 tablespoon sesame oil and ½ teaspoon salt.",
+     "timerSec": 780
+    },
+    {
+     "text": "Toss the radish with vinegar, 1 tablespoon sugar, a pinch each of salt and turmeric and leave 30 minutes as a quick pickle; drain.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Fry the beef with soy sauce and sugar until dry. Beat the eggs with a pinch of salt and cook as a thick omelette; cut into long strips."
+    },
+    {
+     "text": "Blanch the spinach 30 seconds, squeeze dry and season with salt and sesame oil. Stir-fry the carrot 1 minute with a pinch of salt. Cut the cucumber into long strips."
+    },
+    {
+     "text": "Lay a nori sheet shiny side down on a bamboo mat. Spread a thin layer of rice over two-thirds of it, leaving a strip at the far edge."
+    },
+    {
+     "text": "Line up the fillings across the middle of the rice."
+    },
+    {
+     "text": "Roll firmly away from you using the mat, pressing as you go, and seal with a few grains of rice."
+    },
+    {
+     "text": "Brush the roll with sesame oil and sprinkle with sesame seeds. Slice with a wet, sharp knife into 1.5 cm rounds."
+    }
+   ],
+   "tips": [
+    "Wipe the knife with a damp cloth between cuts for clean slices."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#1F2A22",
+     "#F5F2EA",
+     "#F4CB45"
+    ]
+   }
+  },
+  {
+   "id": "miyeok-guk",
+   "title": "Miyeok-guk (Seaweed Soup)",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "soup",
+   "description": "A light, savoury soup of silky seaweed and beef flavoured with sesame oil and garlic.",
+   "story": "Koreans traditionally eat miyeok-guk on their birthdays and mothers eat it after giving birth, as seaweed is valued as nourishing food.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "soup",
+    "healthy",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "wakame",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "dried miyeok"
+    },
+    {
+     "id": "beef",
+     "qty": 200,
+     "unit": "g",
+     "note": "brisket or chuck, thinly sliced"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1.5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "water",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 0,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the seaweed in cold water for 20 minutes until fully expanded. Drain, squeeze, and cut into bite-size pieces.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Heat the sesame oil in a pot over medium heat and fry the beef for 2-3 minutes until it loses its colour."
+    },
+    {
+     "text": "Add the seaweed and garlic and stir-fry for 2 minutes until fragrant."
+    },
+    {
+     "text": "Add 1 tablespoon soy sauce and the water and bring to a boil."
+    },
+    {
+     "text": "Simmer for 30 minutes so the broth becomes milky and rich.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Season with the remaining soy sauce, fish sauce and salt, and serve hot with rice."
+    }
+   ],
+   "tips": [
+    "The longer it simmers, the deeper the flavour."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#2E4A2A",
+     "#7A5A3A",
+     "#E9E2C8"
+    ]
+   }
+  },
+  {
+   "id": "tteokguk",
+   "title": "Tteokguk (Rice Cake Soup)",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "soup",
+   "description": "Tender oval rice cakes in a clear beef broth, topped with egg ribbons and seaweed.",
+   "story": "Eating tteokguk on Seollal, the Korean Lunar New Year, is a key tradition: finishing a bowl is said to make you one year older, and the white rice cakes symbolise a clean start.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "soup",
+    "festive",
+    "comfort"
+   ],
+   "seasons": [
+    "lunar-new-year",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_cakes",
+     "qty": 4,
+     "unit": "cup",
+     "note": "sliced oval tteok"
+    },
+    {
+     "id": "beef",
+     "qty": 250,
+     "unit": "g",
+     "note": "brisket"
+    },
+    {
+     "id": "water",
+     "qty": 2000,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "yolks and whites separated"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "nori",
+     "qty": 1,
+     "unit": "piece",
+     "note": "toasted and crumbled"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the rice cakes in cold water for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Simmer the beef in the water for 50 minutes, skimming, until tender.",
+     "timerSec": 3000
+    },
+    {
+     "text": "Lift out the beef, shred it and season with garlic, 1 teaspoon soy sauce and the sesame oil."
+    },
+    {
+     "text": "Fry the yolks and whites separately as thin sheets in a lightly oiled pan over low heat and cut into fine strips."
+    },
+    {
+     "text": "Season the broth with soy sauce, fish sauce and salt; bring to a boil and add the drained rice cakes."
+    },
+    {
+     "text": "Boil for 3-5 minutes until the rice cakes float and are soft.",
+     "timerSec": 240
+    },
+    {
+     "text": "Ladle into bowls and top with the shredded beef, egg strips, spring onion, nori and a pinch of pepper."
+    }
+   ],
+   "tips": [
+    "Do not overcook the rice cakes; they turn mushy quickly."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F4EEDF",
+     "#F4CB45",
+     "#1F2A22"
+    ]
+   }
+  },
+  {
+   "id": "hotteok",
+   "title": "Hotteok (Sweet Filled Pancakes)",
+   "country": "KR",
+   "cuisine": "korean",
+   "course": "dessert",
+   "description": "Chewy yeasted pancakes oozing molten brown sugar, cinnamon and nuts.",
+   "story": "Hotteok is a beloved Korean winter street snack, thought to have been introduced by Chinese merchants in the late nineteenth century and later filled with sweet syrup.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "street-food",
+    "sweet",
+    "fried"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "glutinous_rice_flour",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "plus more for frying"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Filling"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "walnuts",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "or mixed nuts, chopped",
+     "group": "Filling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flours, yeast, sugar and salt, then stir in the warm water and oil to make a soft, sticky dough."
+    },
+    {
+     "text": "Cover and leave until doubled, about 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Mix the filling: brown sugar, cinnamon and nuts."
+    },
+    {
+     "text": "Oil your hands, punch down the dough and divide into 8. Flatten each piece in your palm, add a spoonful of filling, and pinch closed into a ball."
+    },
+    {
+     "text": "Heat 1 tablespoon of oil in a frying pan over medium heat. Put a ball seam-side down and fry 1 minute."
+    },
+    {
+     "text": "Flip and press flat with an oiled spatula into a 10 cm round. Fry 2 minutes until golden."
+    },
+    {
+     "text": "Flip again, lower the heat, cover and cook 1-2 minutes more until the sugar melts. Serve warm, carefully."
+    }
+   ],
+   "tips": [
+    "The filling becomes molten and very hot; let them cool a minute before biting."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A3E",
+     "#6A3A1E",
+     "#F2D08A"
+    ]
+   }
+  }
+ ]
+}

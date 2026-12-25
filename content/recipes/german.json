@@ -1,0 +1,1672 @@
+{
+ "cuisine": "german",
+ "recipes": [
+  {
+   "id": "sauerbraten",
+   "title": "Sauerbraten",
+   "country": "DE",
+   "cuisine": "german",
+   "course": "main",
+   "description": "Beef marinated for days in spiced wine vinegar, braised tender and served in a sweet-sour raisin gravy.",
+   "story": "Sauerbraten is one of Germany's best-known Sunday roasts, with regional styles across the country. The Rhineland version sweetens the gravy with raisins and is often served with red cabbage and potato dumplings.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 180,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "make-ahead",
+    "festive",
+    "high-protein"
+   ],
+   "seasons": [
+    "autumn",
+    "winter",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 1200,
+     "unit": "g",
+     "note": "topside or silverside, in one piece"
+    },
+    {
+     "id": "red_wine",
+     "qty": 300,
+     "unit": "ml",
+     "note": "dry",
+     "group": "Marinade"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 200,
+     "unit": "ml",
+     "group": "Marinade"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "group": "Marinade"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Marinade"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Marinade"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Marinade"
+    },
+    {
+     "id": "juniper_berries",
+     "qty": 6,
+     "unit": "piece",
+     "note": "lightly crushed",
+     "group": "Marinade"
+    },
+    {
+     "id": "cloves",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Marinade"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 10,
+     "unit": "piece",
+     "group": "Marinade"
+    },
+    {
+     "id": "allspice",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Marinade"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Braise and gravy"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Braise and gravy"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Braise and gravy"
+    },
+    {
+     "id": "raisins",
+     "qty": 60,
+     "unit": "g",
+     "group": "Braise and gravy"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Braise and gravy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring all the marinade ingredients to a boil, then cool completely."
+    },
+    {
+     "text": "Put the beef in a snug non-metallic dish, pour over the cold marinade so it is covered, and refrigerate for 2 to 3 days, turning the meat once a day.",
+     "timerSec": 172800
+    },
+    {
+     "text": "Lift out the beef, pat it very dry and strain the marinade, keeping both the liquid and the vegetables."
+    },
+    {
+     "text": "Heat the oil in a heavy casserole over medium-high heat and brown the beef well on all sides, about 10 minutes. Add the marinated vegetables and fry 3 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Pour in about 500 ml of the strained marinade, bring to a simmer, cover and braise on low heat until a skewer slides in easily.",
+     "timerSec": 9000
+    },
+    {
+     "text": "Lift out the beef and rest it under foil. Strain the braising liquid, pressing the vegetables, and return it to the pot."
+    },
+    {
+     "text": "Whisk the flour with a little cold water, stir it into the simmering liquid with the brown sugar and raisins, and cook until glossy and lightly thickened.",
+     "timerSec": 600
+    },
+    {
+     "text": "Taste and balance with salt, sugar or a splash of marinade. Slice the beef thickly across the grain and serve with the gravy."
+    }
+   ],
+   "tips": [
+    "In the Rhineland a few crushed gingerbread biscuits are stirred into the gravy instead of flour.",
+    "Serve with red cabbage and potato dumplings or boiled potatoes."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#5B2E1E",
+     "#8A4B2A",
+     "#3E2A1F"
+    ]
+   }
+  },
+  {
+   "id": "kasespatzle",
+   "title": "Käsespätzle",
+   "country": "DE",
+   "cuisine": "german",
+   "course": "main",
+   "description": "Soft egg noodles layered with melting mountain cheese and crowned with sweet fried onions.",
+   "story": "Spätzle are the everyday egg noodles of Swabia and the Allgäu, traditionally scraped from a board straight into boiling water. Baked with cheese and onions they become Käsespätzle, the region's answer to macaroni cheese.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "baked",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch",
+     "note": "freshly grated"
+    },
+    {
+     "id": "emmental",
+     "qty": 150,
+     "unit": "g",
+     "note": "grated"
+    },
+    {
+     "id": "gruyere",
+     "qty": 100,
+     "unit": "g",
+     "note": "grated, or Bergkäse"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "thinly sliced into rings",
+     "group": "Onions"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g",
+     "group": "Onions"
+    },
+    {
+     "id": "chives",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "snipped",
+     "group": "Onions"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the flour, eggs, water, salt and nutmeg with a wooden spoon until the batter is thick, smooth and starts to blister, about 3 minutes. Rest 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Meanwhile melt the butter in a wide pan over medium-low heat and cook the onions, stirring now and then, until deep golden and soft.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Bring a large pot of salted water to a rolling boil and heat the oven to 180 C."
+    },
+    {
+     "text": "Press the batter through a spätzle maker or scrape thin strips off a wet board into the water in batches. When the noodles float, cook 1 more minute and lift out with a slotted spoon."
+    },
+    {
+     "text": "Layer the hot spätzle in a buttered baking dish with the grated cheeses, finishing with cheese."
+    },
+    {
+     "text": "Bake until the cheese has melted and bubbles at the edges.",
+     "timerSec": 600
+    },
+    {
+     "text": "Pile the fried onions on top, scatter with chives and serve straight away."
+    }
+   ],
+   "tips": [
+    "The batter is right when it drops slowly off a spoon in thick ribbons.",
+    "A green salad with a sharp vinaigrette cuts the richness."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#F2D27A",
+     "#B8782E",
+     "#5C8A3A"
+    ]
+   }
+  },
+  {
+   "id": "rotkohl",
+   "title": "Rotkohl (Braised Red Cabbage)",
+   "country": "DE",
+   "cuisine": "german",
+   "course": "side",
+   "description": "Glossy sweet-sour red cabbage braised with apple, onion and warm spices.",
+   "story": "Braised red cabbage, called Rotkohl in the north and Blaukraut in the south, is the standard partner for roast goose, duck and Sauerbraten. It is a fixture of the German Christmas table and tastes even better reheated.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 75,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "make-ahead",
+    "festive",
+    "budget"
+   ],
+   "seasons": [
+    "winter",
+    "christmas",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "red_cabbage",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 1 kg, cored and finely shredded"
+    },
+    {
+     "id": "apple",
+     "qty": 2,
+     "unit": "piece",
+     "note": "tart, peeled and diced"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "cloves",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "juniper_berries",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a large heavy pot over medium heat and soften the onion for 5 minutes."
+    },
+    {
+     "text": "Sprinkle in the sugar and let it melt and turn light golden, stirring."
+    },
+    {
+     "text": "Add the cabbage, apple, vinegar, water, salt and the spices and toss well; the vinegar keeps the colour a bright purple-red."
+    },
+    {
+     "text": "Cover and braise on low heat, stirring every 15 minutes and adding a splash of water if it catches, until the cabbage is silky and tender.",
+     "timerSec": 4200
+    },
+    {
+     "text": "Fish out the bay leaves and whole spices, then taste and balance with more sugar, vinegar or salt."
+    }
+   ],
+   "tips": [
+    "Make it a day ahead; the flavour deepens overnight.",
+    "A spoonful of redcurrant jelly stirred in at the end adds shine."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#6A1B4D",
+     "#9B2C5E",
+     "#C79A3E"
+    ]
+   }
+  },
+  {
+   "id": "schwabischer-kartoffelsalat",
+   "title": "Swabian Potato Salad",
+   "country": "DE",
+   "cuisine": "german",
+   "course": "side",
+   "description": "Silky warm potato salad dressed with stock, vinegar and onion instead of mayonnaise.",
+   "story": "In southern Germany potato salad is dressed while warm with hot stock and vinegar, so the slices soak up the liquid and turn creamy without any mayonnaise. It is the classic partner for schnitzel and sausages.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "budget",
+    "make-ahead",
+    "lunchbox"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 900,
+     "unit": "g",
+     "note": "waxy, scrubbed"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "very finely chopped"
+    },
+    {
+     "id": "vegetable_stock",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "chives",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "snipped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes in their skins in salted water until just tender to a knife.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Drain, peel while still hot and slice thinly into a wide bowl."
+    },
+    {
+     "text": "Bring the stock to a boil with the onion, vinegar, mustard, sugar, salt and pepper and simmer 2 minutes.",
+     "timerSec": 120
+    },
+    {
+     "text": "Pour the hot dressing over the warm potatoes and fold gently; it will look too wet at first."
+    },
+    {
+     "text": "Leave to stand for 30 minutes, folding once or twice, until the potatoes have drunk up most of the liquid and look creamy.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Fold in the oil and chives, adjust the seasoning and serve lukewarm."
+    }
+   ],
+   "tips": [
+    "Waxy potatoes hold their slices; floury ones turn to mash.",
+    "Thinly sliced cucumber folded in makes it fresher in summer."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E9D48A",
+     "#F5ECC8",
+     "#4E8A3C"
+    ]
+   }
+  },
+  {
+   "id": "laugenbrezeln",
+   "title": "Soft Pretzels (Brezeln)",
+   "country": "DE",
+   "cuisine": "german",
+   "course": "bread",
+   "description": "Chewy bakery-style pretzels with a deep mahogany crust and coarse salt.",
+   "story": "The pretzel is the symbol of German bakeries, especially in Bavaria and Swabia, where it is eaten at breakfast or with white sausages and beer. Its dark, shiny crust comes from dipping the dough in an alkaline bath before baking.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "bread",
+    "party",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "bread_flour",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "l",
+     "group": "Bath and topping"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "baked at 120 C for 1 hour",
+     "group": "Bath and topping"
+    },
+    {
+     "id": "rock_salt",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "coarse, for sprinkling",
+     "group": "Bath and topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the flour, yeast, warm water, sugar, oil and salt into a smooth, firm dough, about 8 minutes. Cover and rise until puffy.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Divide into 8 pieces and roll each into a rope about 50 cm long, thick in the middle and tapered at the ends."
+    },
+    {
+     "text": "Form a U, twist the ends together twice and press them onto the thick belly. Set on a tray and chill uncovered for 20 minutes so the skin firms.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Heat the oven to 220 C. Bring the 1 litre of bath water to a simmer in a wide pan and carefully stir in the pre-baked baking soda; it will foam."
+    },
+    {
+     "text": "Lower each pretzel into the bath for 30 seconds, lift out with a slotted spatula and set on a parchment-lined tray."
+    },
+    {
+     "text": "Sprinkle with coarse salt and cut a slit across the thick part with a sharp knife."
+    },
+    {
+     "text": "Bake until deep brown and shiny.",
+     "timerSec": 900
+    },
+    {
+     "text": "Cool on a rack for 10 minutes before eating."
+    }
+   ],
+   "tips": [
+    "Baking the soda turns it more alkaline, giving a darker, more authentic crust; wear gloves when handling the bath.",
+    "Best eaten the day they are baked, split and spread with butter."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#6B3A1A",
+     "#A0612E",
+     "#F4EEE0"
+    ]
+   }
+  },
+  {
+   "id": "rinderrouladen",
+   "title": "Rinderrouladen (Beef Rolls)",
+   "country": "DE",
+   "cuisine": "german",
+   "course": "main",
+   "description": "Thin beef slices rolled around mustard, bacon, onion and pickle, braised in a rich dark gravy.",
+   "story": "Rouladen are a beloved Sunday and holiday dish across Germany, made from thin slices of beef rolled around a savoury filling. They are traditionally served with red cabbage and potato dumplings or mash.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 110,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "festive",
+    "high-protein",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "christmas",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "qty": 4,
+     "unit": "piece",
+     "note": "thin topside slices, about 160 g each, beaten flat"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "medium-hot"
+    },
+    {
+     "id": "bacon",
+     "qty": 4,
+     "unit": "slice"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "1 thinly sliced for filling, 1 chopped"
+    },
+    {
+     "id": "dill_pickles",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cut into strips"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "red_wine",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Lay the beef slices flat, season with salt and pepper and spread each with mustard."
+    },
+    {
+     "text": "Lay a bacon slice, some sliced onion and pickle strips across the short end, fold in the long sides and roll up tightly. Secure with toothpicks or kitchen string."
+    },
+    {
+     "text": "Heat the oil in a heavy pot over medium-high heat and brown the rolls well on all sides, about 8 minutes. Lift out.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the chopped onion and carrot and fry until browned, then stir in the tomato paste for 1 minute."
+    },
+    {
+     "text": "Pour in the wine and let it bubble for 2 minutes, scraping the bottom, then add the stock and bay leaf."
+    },
+    {
+     "text": "Return the rolls, cover and braise on low heat until tender, turning once.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Lift out the rolls. Blend or strain the sauce, return it to the pot and thicken with the flour whisked into a little cold water; simmer 3 minutes.",
+     "timerSec": 180
+    },
+    {
+     "text": "Remove the toothpicks or string and serve the rolls with plenty of gravy."
+    }
+   ],
+   "tips": [
+    "Ask the butcher for Rouladen slices; they should be about 5 mm thick.",
+    "Rouladen reheat beautifully in their sauce the next day."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#4A2A1C",
+     "#7C4A2B",
+     "#6B8E3A"
+    ]
+   }
+  },
+  {
+   "id": "currywurst",
+   "title": "Currywurst",
+   "country": "DE",
+   "cuisine": "german",
+   "course": "snack",
+   "description": "Sliced grilled sausage drowned in a warm, sweet curry-spiced tomato sauce.",
+   "story": "Currywurst became Berlin's signature street snack in the years after the Second World War, served from snack stands with fries or a bread roll. A dusting of curry powder on top is part of the ritual.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "street-food",
+    "quick",
+    "kid-friendly",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_sausage",
+     "qty": 4,
+     "unit": "piece",
+     "note": "bratwurst"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Sauce"
+    },
+    {
+     "id": "tomato_puree",
+     "qty": 400,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "plus extra to dust",
+     "group": "Sauce"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "apple_cider_vinegar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "worcestershire_sauce",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "For the sauce, warm a little oil in a saucepan over medium heat and soften the onion for 5 minutes."
+    },
+    {
+     "text": "Stir in the curry powder and paprika for 30 seconds until fragrant, then add the tomato paste."
+    },
+    {
+     "text": "Add the passata, sugar, vinegar, Worcestershire and salt and simmer gently, stirring, until thick and glossy.",
+     "timerSec": 900
+    },
+    {
+     "text": "Blend smooth if you like, then keep warm."
+    },
+    {
+     "text": "Fry or grill the sausages over medium heat, turning, until browned and cooked through.",
+     "timerSec": 720
+    },
+    {
+     "text": "Slice the sausages into thick rounds, spoon over the hot sauce and dust with a little more curry powder. Serve with fries or a roll."
+    }
+   ],
+   "tips": [
+    "Add a pinch of chili or cayenne to the sauce for a spicier stand-style version."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#B23A1E",
+     "#8C5A2B",
+     "#D9A441"
+    ]
+   }
+  },
+  {
+   "id": "linseneintopf",
+   "title": "Linseneintopf (Lentil Stew)",
+   "country": "DE",
+   "cuisine": "german",
+   "course": "soup",
+   "description": "A thick, warming lentil and root-vegetable stew sharpened with a splash of vinegar.",
+   "story": "Thick one-pot stews called Eintopf are classic German weekday food. Swabian lentils are traditionally finished with vinegar, and many families add sliced sausage at the end.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 50,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "budget",
+    "healthy",
+    "comfort",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "autumn",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "brown_lentils",
+     "qty": 300,
+     "unit": "g",
+     "note": "rinsed"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "leek",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "vegetable_stock",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "dried_marjoram",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "smoked_sausage",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced, added at the end",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a large pot over medium heat and cook the onion, carrot, celery and leek until softened, about 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Stir in the tomato paste for 1 minute."
+    },
+    {
+     "text": "Add the lentils, stock, bay leaves and marjoram, bring to a boil, then simmer partly covered for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Add the potatoes and simmer until both lentils and potatoes are tender and the stew has thickened.",
+     "timerSec": 1200
+    },
+    {
+     "text": "If using sausage, add the slices and heat through for 5 minutes."
+    },
+    {
+     "text": "Stir in the vinegar, season well and serve sprinkled with parsley."
+    }
+   ],
+   "tips": [
+    "The vinegar is essential: add it at the end and taste, it lifts the earthy lentils."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#6E4A2A",
+     "#C2702E",
+     "#4F7A35"
+    ]
+   }
+  },
+  {
+   "id": "schwarzwalder-kirschtorte",
+   "title": "Black Forest Cake",
+   "country": "DE",
+   "cuisine": "german",
+   "course": "dessert",
+   "description": "Chocolate sponge layered with sour cherries and clouds of whipped cream, topped with chocolate curls.",
+   "story": "Schwarzwälder Kirschtorte takes its name from the Black Forest region, famous for its cherry brandy, kirsch. Since the mid-twentieth century it has become one of Germany's most famous cakes.",
+   "servings": 12,
+   "prepMin": 60,
+   "cookMin": 35,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "party",
+    "sweet"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece",
+     "note": "room temperature",
+     "group": "Sponge"
+    },
+    {
+     "id": "sugar",
+     "qty": 180,
+     "unit": "g",
+     "group": "Sponge"
+    },
+    {
+     "id": "maida",
+     "qty": 100,
+     "unit": "g",
+     "group": "Sponge"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 40,
+     "unit": "g",
+     "group": "Sponge"
+    },
+    {
+     "id": "cocoa_powder",
+     "qty": 30,
+     "unit": "g",
+     "group": "Sponge"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sponge"
+    },
+    {
+     "id": "butter",
+     "qty": 50,
+     "unit": "g",
+     "note": "melted and cooled",
+     "group": "Sponge"
+    },
+    {
+     "id": "cherries",
+     "qty": 600,
+     "unit": "g",
+     "note": "pitted sour cherries, jarred with juice",
+     "group": "Cherries"
+    },
+    {
+     "id": "sugar",
+     "qty": 40,
+     "unit": "g",
+     "group": "Cherries"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Cherries"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 800,
+     "unit": "ml",
+     "note": "well chilled",
+     "group": "Cream"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 60,
+     "unit": "g",
+     "group": "Cream"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Cream"
+    },
+    {
+     "id": "dark_chocolate",
+     "qty": 80,
+     "unit": "g",
+     "note": "for curls",
+     "group": "Cream"
+    },
+    {
+     "id": "cherries",
+     "qty": 12,
+     "unit": "piece",
+     "note": "fresh or jarred, for the top",
+     "group": "Cream"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 175 C and line the base of a 26 cm springform tin."
+    },
+    {
+     "text": "Whisk the eggs and sugar with an electric mixer for 8 to 10 minutes until pale, thick and tripled in volume.",
+     "timerSec": 540
+    },
+    {
+     "text": "Sift the flour, cornstarch, cocoa and baking powder over the eggs and fold in gently, then fold in the cooled butter."
+    },
+    {
+     "text": "Pour into the tin and bake until springy and a skewer comes out clean. Cool completely in the tin, then cut into three layers.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Drain the cherries, keeping 250 ml of juice. Simmer the juice with the sugar, thicken with the cornstarch mixed with a little water, stir in the cherries and cool."
+    },
+    {
+     "text": "Whip the cream with the powdered sugar and vanilla to firm peaks."
+    },
+    {
+     "text": "Put the bottom layer on a plate, spread with a ring of cream and fill the centre with the cherries. Top with the second layer and a thick layer of cream, then the third layer."
+    },
+    {
+     "text": "Cover the whole cake with cream, pipe rosettes on top and set a cherry on each. Press chocolate curls onto the sides and centre."
+    },
+    {
+     "text": "Chill at least 2 hours before slicing.",
+     "timerSec": 7200
+    }
+   ],
+   "tips": [
+    "Traditionally each sponge layer is sprinkled with a few tablespoons of kirsch; brush with cherry juice for an alcohol-free version.",
+    "Make chocolate curls by drawing a vegetable peeler along a room-temperature bar."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#3B1E14",
+     "#F5F0E8",
+     "#9E1B32"
+    ]
+   }
+  },
+  {
+   "id": "christstollen",
+   "title": "Christstollen",
+   "country": "DE",
+   "cuisine": "german",
+   "course": "bread",
+   "description": "Buttery yeasted fruit loaf studded with raisins, peel and almonds under a snowy sugar coat.",
+   "story": "Stollen has been baked in Saxony for centuries, and Dresden is especially famous for it. Its folded shape is said to recall a swaddled infant, and families bake it weeks ahead of Christmas so the flavours can mature.",
+   "servings": 16,
+   "prepMin": 45,
+   "cookMin": 55,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "make-ahead",
+    "sweet"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "raisins",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "candied_peel",
+     "qty": 80,
+     "unit": "g",
+     "note": "finely chopped"
+    },
+    {
+     "id": "orange_juice",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "maida",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "id": "milk",
+     "qty": 150,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "sugar",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "butter",
+     "qty": 200,
+     "unit": "g",
+     "note": "soft"
+    },
+    {
+     "id": "almonds",
+     "qty": 80,
+     "unit": "g",
+     "note": "blanched, chopped"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 80,
+     "unit": "g",
+     "note": "melted",
+     "group": "Coating"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 100,
+     "unit": "g",
+     "group": "Coating"
+    }
+   ],
+   "steps": [
+    {
+     "text": "The night before, soak the raisins and peel in the orange juice, covered."
+    },
+    {
+     "text": "Dissolve the yeast in the warm milk with a pinch of the sugar and leave 10 minutes until foamy.",
+     "timerSec": 600
+    },
+    {
+     "text": "Knead the flour, yeast milk, remaining sugar, egg, soft butter, lemon zest, spices and salt into a smooth, soft dough, about 10 minutes."
+    },
+    {
+     "text": "Knead in the soaked fruit and almonds by hand just until evenly spread. Cover and rise in a warm place until noticeably puffy.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Heat the oven to 180 C. Pat the dough into an oval about 2 cm thick, press a groove along the length with a rolling pin and fold one long side over, not quite to the edge, to make the classic hump."
+    },
+    {
+     "text": "Bake on a lined tray until deep golden and hollow-sounding. Cover with foil if it browns too fast.",
+     "timerSec": 3300
+    },
+    {
+     "text": "While still hot, brush generously with melted butter and sift over a thick layer of powdered sugar. Repeat once more when cool."
+    },
+    {
+     "text": "Wrap tightly and leave in a cool place for at least a week before slicing."
+    }
+   ],
+   "tips": [
+    "A log of marzipan pressed into the fold before baking makes Marzipanstollen.",
+    "Well wrapped, stollen keeps for several weeks and only gets better."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#F7F3EA",
+     "#D9A75A",
+     "#7A3E1E"
+    ]
+   }
+  },
+  {
+   "id": "zwetschgenkuchen",
+   "title": "Zwetschgenkuchen (Plum Sheet Cake)",
+   "country": "DE",
+   "cuisine": "german",
+   "course": "dessert",
+   "description": "A tray of yeasted dough packed with rows of late-summer plums and dusted with cinnamon sugar.",
+   "story": "When damson-type plums ripen in late summer, German home bakers fill trays with this simple yeast cake. In Bavaria it is called Zwetschgendatschi and is eaten with whipped cream at afternoon coffee.",
+   "servings": 12,
+   "prepMin": 30,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "id": "milk",
+     "qty": 200,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "sugar",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "butter",
+     "qty": 60,
+     "unit": "g",
+     "note": "soft"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "plum",
+     "qty": 1500,
+     "unit": "g",
+     "note": "small dark plums, halved and stoned"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Topping"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Topping"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 200,
+     "unit": "ml",
+     "note": "whipped, to serve",
+     "optional": true,
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the yeast into the warm milk with a pinch of the sugar and leave 10 minutes until foamy.",
+     "timerSec": 600
+    },
+    {
+     "text": "Knead with the flour, sugar, egg, butter and salt to a smooth, soft dough, about 8 minutes. Cover and rise until doubled.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Roll the dough out to fit a greased baking tray, about 30 x 40 cm, pushing it up slightly at the edges."
+    },
+    {
+     "text": "Halve and stone the plums, then cut each half almost through once more and stand them upright in tight overlapping rows, cut side up, covering the dough."
+    },
+    {
+     "text": "Leave to rise 20 minutes while the oven heats to 200 C.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Bake until the dough is golden underneath and the plums are juicy.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Mix the sugar and cinnamon and sprinkle over the hot cake. Serve lukewarm with whipped cream."
+    }
+   ],
+   "tips": [
+    "Plums should be firm and ripe; very juicy plums make the base soggy, so sprinkle the dough with a few breadcrumbs first.",
+    "A crumbly butter streusel on top is a popular variation."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#4B1F4A",
+     "#C9833A",
+     "#E9C98A"
+    ]
+   }
+  },
+  {
+   "id": "konigsberger-klopse",
+   "title": "Königsberger Klopse",
+   "country": "DE",
+   "cuisine": "german",
+   "course": "main",
+   "description": "Tender meatballs poached in broth and served in a creamy, tangy caper sauce.",
+   "story": "These poached meatballs come from Königsberg in former East Prussia and remain a classic of German home cooking, especially in Berlin and the east. Anchovy in the meat and capers in the sauce give them their distinctive savoury tang.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "high-protein",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_mince",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "id": "pork_mince",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "white_bread",
+     "qty": 2,
+     "unit": "slice",
+     "note": "crusts removed, soaked in water and squeezed"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "very finely chopped"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "anchovy_fillets",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 1,
+     "unit": "l",
+     "group": "Poaching and sauce"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Poaching and sauce"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g",
+     "group": "Poaching and sauce"
+    },
+    {
+     "id": "maida",
+     "qty": 30,
+     "unit": "g",
+     "group": "Poaching and sauce"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 100,
+     "unit": "ml",
+     "group": "Poaching and sauce"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Poaching and sauce"
+    },
+    {
+     "id": "capers",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "drained",
+     "group": "Poaching and sauce"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Poaching and sauce"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Poaching and sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the beef, pork, soaked bread, onion, egg, anchovies, salt and white pepper until evenly combined. With wet hands shape 12 balls."
+    },
+    {
+     "text": "Bring the stock and bay leaf to a gentle simmer in a wide pot. Lower in the meatballs and poach without boiling until cooked through.",
+     "timerSec": 900
+    },
+    {
+     "text": "Lift out the meatballs and keep warm. Strain and measure 600 ml of the stock."
+    },
+    {
+     "text": "Melt the butter in a saucepan over medium heat, stir in the flour and cook 1 minute without browning. Gradually whisk in the hot stock and simmer 5 minutes until smooth and thickened.",
+     "timerSec": 300
+    },
+    {
+     "text": "Whisk the cream with the egg yolk, stir in a ladle of the hot sauce, then return it all to the pan off the heat so it does not boil."
+    },
+    {
+     "text": "Add the capers and lemon juice, season, and return the meatballs to warm through gently."
+    },
+    {
+     "text": "Serve sprinkled with parsley, traditionally with boiled potatoes and beetroot."
+    }
+   ],
+   "tips": [
+    "Do not let the sauce boil once the yolk is in, or it will curdle."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#EFE6CF",
+     "#8A6A48",
+     "#5E7B3A"
+    ]
+   }
+  }
+ ]
+}

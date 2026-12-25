@@ -1,0 +1,6462 @@
+{
+ "ingredients": {
+  "milk": {
+   "name": "పాలు",
+   "aka": [
+    "paalu",
+    "పాలు",
+    "milk"
+   ]
+  },
+  "condensed_milk": {
+   "name": "కండెన్స్‌డ్ మిల్క్",
+   "aka": [
+    "condensed milk",
+    "మిల్క్‌మెయిడ్"
+   ]
+  },
+  "evaporated_milk": {
+   "name": "ఇవాపరేటెడ్ మిల్క్",
+   "aka": [
+    "evaporated milk"
+   ]
+  },
+  "milk_powder": {
+   "name": "పాల పొడి",
+   "aka": [
+    "milk powder",
+    "మిల్క్ పౌడర్"
+   ]
+  },
+  "curd": {
+   "name": "పెరుగు",
+   "aka": [
+    "perugu",
+    "dahi",
+    "yogurt"
+   ]
+  },
+  "greek_yogurt": {
+   "name": "వడకట్టిన పెరుగు (గ్రీక్ యోగర్ట్)",
+   "aka": [
+    "hung curd",
+    "Greek yogurt",
+    "చిక్కటి పెరుగు"
+   ]
+  },
+  "labneh": {
+   "name": "లబ్నే",
+   "aka": [
+    "labneh"
+   ]
+  },
+  "buttermilk": {
+   "name": "మజ్జిగ",
+   "aka": [
+    "majjiga",
+    "chaas",
+    "buttermilk"
+   ]
+  },
+  "kefir": {
+   "name": "కెఫిర్",
+   "aka": [
+    "kefir"
+   ]
+  },
+  "paneer": {
+   "name": "పనీర్",
+   "aka": [
+    "paneer"
+   ]
+  },
+  "chhena": {
+   "name": "చెన్నా (విరిగిన పాల జున్ను)",
+   "aka": [
+    "chhena",
+    "విరిగిన పాలు"
+   ]
+  },
+  "khoya": {
+   "name": "కోవా",
+   "aka": [
+    "kova",
+    "khoya",
+    "mawa",
+    "పాలకోవా"
+   ]
+  },
+  "ghee": {
+   "name": "నెయ్యి",
+   "aka": [
+    "neyyi",
+    "ghee"
+   ]
+  },
+  "butter": {
+   "name": "వెన్న (ఉప్పు ఉన్నది)",
+   "aka": [
+    "venna",
+    "butter"
+   ]
+  },
+  "unsalted_butter": {
+   "name": "ఉప్పు లేని వెన్న",
+   "aka": [
+    "white butter",
+    "తెల్ల వెన్న",
+    "unsalted butter"
+   ]
+  },
+  "fresh_cream": {
+   "name": "ఫ్రెష్ క్రీమ్ (మీగడ)",
+   "aka": [
+    "meegada",
+    "malai",
+    "fresh cream"
+   ]
+  },
+  "heavy_cream": {
+   "name": "హెవీ క్రీమ్ (విప్పింగ్ క్రీమ్)",
+   "aka": [
+    "whipping cream",
+    "heavy cream"
+   ]
+  },
+  "sour_cream": {
+   "name": "సోర్ క్రీమ్",
+   "aka": [
+    "sour cream"
+   ]
+  },
+  "cream_cheese": {
+   "name": "క్రీమ్ చీజ్",
+   "aka": [
+    "cream cheese"
+   ]
+  },
+  "cheddar": {
+   "name": "చెడ్డార్ చీజ్",
+   "aka": [
+    "cheddar",
+    "cheese",
+    "చీజ్"
+   ]
+  },
+  "processed_cheese": {
+   "name": "ప్రాసెస్డ్ చీజ్ (చీజ్ స్లైసులు)",
+   "aka": [
+    "cheese slices",
+    "processed cheese"
+   ]
+  },
+  "mozzarella": {
+   "name": "మోజరెల్లా చీజ్",
+   "aka": [
+    "mozzarella",
+    "pizza cheese"
+   ]
+  },
+  "parmesan": {
+   "name": "పార్మేజాన్ చీజ్",
+   "aka": [
+    "parmesan"
+   ]
+  },
+  "pecorino": {
+   "name": "పెకోరినో చీజ్",
+   "aka": [
+    "pecorino"
+   ]
+  },
+  "feta": {
+   "name": "ఫెటా చీజ్",
+   "aka": [
+    "feta"
+   ]
+  },
+  "halloumi": {
+   "name": "హల్లూమి చీజ్",
+   "aka": [
+    "halloumi"
+   ]
+  },
+  "queso_fresco": {
+   "name": "కేసో ఫ్రెస్కో (తాజా తెల్ల చీజ్)",
+   "aka": [
+    "queso fresco"
+   ]
+  },
+  "gruyere": {
+   "name": "గ్రుయేర్ చీజ్",
+   "aka": [
+    "gruyere"
+   ]
+  },
+  "emmental": {
+   "name": "ఎమెంటల్ చీజ్ (స్విస్ చీజ్)",
+   "aka": [
+    "emmental",
+    "Swiss cheese"
+   ]
+  },
+  "gouda": {
+   "name": "గౌడా చీజ్",
+   "aka": [
+    "gouda"
+   ]
+  },
+  "manchego": {
+   "name": "మాంచెగో చీజ్",
+   "aka": [
+    "manchego"
+   ]
+  },
+  "ricotta": {
+   "name": "రికోటా చీజ్",
+   "aka": [
+    "ricotta"
+   ]
+  },
+  "mascarpone": {
+   "name": "మస్కార్పోనే చీజ్",
+   "aka": [
+    "mascarpone"
+   ]
+  },
+  "cottage_cheese": {
+   "name": "కాటేజ్ చీజ్",
+   "aka": [
+    "cottage cheese"
+   ]
+  },
+  "goat_cheese": {
+   "name": "మేక పాల చీజ్",
+   "aka": [
+    "goat cheese"
+   ]
+  },
+  "cheese_curds": {
+   "name": "చీజ్ కర్డ్స్",
+   "aka": [
+    "cheese curds"
+   ]
+  },
+  "dulce_de_leche": {
+   "name": "దుల్సే దె లేచే",
+   "aka": [
+    "dulce de leche"
+   ]
+  },
+  "vanilla_ice_cream": {
+   "name": "వెనిల్లా ఐస్ క్రీమ్",
+   "aka": [
+    "ice cream",
+    "ఐస్ క్రీమ్"
+   ]
+  },
+  "egg": {
+   "name": "గుడ్డు",
+   "aka": [
+    "guddu",
+    "egg",
+    "కోడిగుడ్డు"
+   ]
+  },
+  "egg_white": {
+   "name": "గుడ్డు తెల్లసొన",
+   "aka": [
+    "egg white",
+    "తెల్లసొన"
+   ]
+  },
+  "egg_yolk": {
+   "name": "గుడ్డు పచ్చసొన",
+   "aka": [
+    "egg yolk",
+    "పచ్చసొన"
+   ]
+  },
+  "graham_crackers": {
+   "name": "గ్రాహం క్రాకర్స్",
+   "aka": [
+    "graham crackers",
+    "డైజెస్టివ్ బిస్కెట్లు"
+   ]
+  },
+  "soda_crackers": {
+   "name": "సోడా క్రాకర్స్",
+   "aka": [
+    "soda crackers"
+   ]
+  },
+  "beef_heart": {
+   "name": "బీఫ్ హార్ట్ (ఆవు గుండె)",
+   "aka": [
+    "beef heart"
+   ]
+  },
+  "aji_panca_paste": {
+   "name": "ఆహీ పాంకా పేస్ట్ (పెరూ ఎర్ర మిరప)",
+   "aka": [
+    "aji panca"
+   ]
+  },
+  "purple_corn": {
+   "name": "ఎండిన ఊదా మొక్కజొన్న",
+   "aka": [
+    "purple corn"
+   ]
+  },
+  "pasilla_chili": {
+   "name": "పాసియా మిరపకాయలు (ఎండినవి)",
+   "aka": [
+    "pasilla chili"
+   ]
+  },
+  "mulato_chili": {
+   "name": "ములాటో మిరపకాయలు (ఎండినవి)",
+   "aka": [
+    "mulato chili"
+   ]
+  },
+  "hominy": {
+   "name": "హోమినీ (ఉడికించిన మొక్కజొన్న)",
+   "aka": [
+    "hominy"
+   ]
+  },
+  "corn_husks": {
+   "name": "ఎండిన మొక్కజొన్న పొట్టు",
+   "aka": [
+    "corn husks"
+   ]
+  },
+  "grits": {
+   "name": "గ్రిట్స్ (మొక్కజొన్న రవ్వ)",
+   "aka": [
+    "grits"
+   ]
+  },
+  "cranberries": {
+   "name": "క్రాన్‌బెర్రీలు",
+   "aka": [
+    "cranberry"
+   ]
+  },
+  "blue_cheese": {
+   "name": "బ్లూ చీజ్",
+   "aka": [
+    "blue cheese"
+   ]
+  },
+  "preserved_mustard_greens": {
+   "name": "ఊరబెట్టిన ఆవ ఆకుకూర (చైనీస్)",
+   "aka": [
+    "preserved mustard greens"
+   ]
+  },
+  "preserved_radish": {
+   "name": "ఉప్పు వేసి ఎండబెట్టిన ముల్లంగి (చైనీస్)",
+   "aka": [
+    "preserved radish"
+   ]
+  },
+  "sweet_bean_sauce": {
+   "name": "స్వీట్ బీన్ సాస్",
+   "aka": [
+    "sweet bean sauce"
+   ]
+  },
+  "oysters": {
+   "name": "ఆయిస్టర్లు (ముత్యపు చిప్పలు)",
+   "aka": [
+    "oysters"
+   ]
+  },
+  "plum_sauce": {
+   "name": "ప్లమ్ సాస్",
+   "aka": [
+    "plum sauce"
+   ]
+  },
+  "pickled_ginger": {
+   "name": "ఊరబెట్టిన అల్లం (సుషీ అల్లం)",
+   "aka": [
+    "pickled ginger",
+    "gari"
+   ]
+  },
+  "fish_cake": {
+   "name": "ఫిష్ కేక్",
+   "aka": [
+    "fish cake"
+   ]
+  },
+  "kashk": {
+   "name": "కష్క్ (ఇరానీ పెరుగు నీరు)",
+   "aka": [
+    "kashk"
+   ]
+  },
+  "jameed": {
+   "name": "జమీద్ (ఎండిన ఉప్పు పెరుగు)",
+   "aka": [
+    "jameed"
+   ]
+  },
+  "mahlab": {
+   "name": "మహ్లబ్",
+   "aka": [
+    "mahlab"
+   ]
+  },
+  "pepper_paste": {
+   "name": "ఎర్ర మిరప పేస్ట్ (టర్కిష్)",
+   "aka": [
+    "pepper paste",
+    "biber salcasi"
+   ]
+  },
+  "pepper_soup_spice": {
+   "name": "పెప్పర్ సూప్ మసాలా",
+   "aka": [
+    "pepper soup spice"
+   ]
+  },
+  "anise_seeds": {
+   "name": "సోంపు గింజలు (అనీస్)",
+   "aka": [
+    "anise",
+    "aniseed"
+   ]
+  },
+  "wheat_berries": {
+   "name": "పొట్టు తీసిన గోధుమలు",
+   "aka": [
+    "wheat berries",
+    "గోధుమలు"
+   ]
+  },
+  "rye_flour": {
+   "name": "రై పిండి",
+   "aka": [
+    "rye flour"
+   ]
+  },
+  "red_cabbage": {
+   "name": "ఎర్ర క్యాబేజీ",
+   "aka": [
+    "red cabbage"
+   ]
+  },
+  "horseradish": {
+   "name": "హార్స్‌రాడిష్",
+   "aka": [
+    "horseradish"
+   ]
+  },
+  "belgian_endive": {
+   "name": "బెల్జియన్ ఎండీవ్",
+   "aka": [
+    "endive",
+    "chicory"
+   ]
+  },
+  "candied_peel": {
+   "name": "చక్కెరలో ఊరిన నారింజ తొక్క",
+   "aka": [
+    "candied peel"
+   ]
+  },
+  "prunes": {
+   "name": "ఎండు ప్లమ్స్ (ప్రూన్స్)",
+   "aka": [
+    "prunes",
+    "aloo bukhara"
+   ]
+  },
+  "hazelnuts": {
+   "name": "హేజెల్ నట్స్",
+   "aka": [
+    "hazelnuts"
+   ]
+  },
+  "green_tea_leaves": {
+   "name": "గ్రీన్ టీ (ఆకులు)",
+   "aka": [
+    "green tea",
+    "kahwa"
+   ]
+  },
+  "chaat_papdi": {
+   "name": "పాప్డీ (చాట్ పూరీలు)",
+   "aka": [
+    "papdi",
+    "papri"
+   ]
+  },
+  "sage": {
+   "name": "సేజ్ (తాజా ఆకులు)",
+   "aka": [
+    "sage"
+   ]
+  },
+  "dried_porcini": {
+   "name": "ఎండిన పోర్చీనీ పుట్టగొడుగులు",
+   "aka": [
+    "porcini"
+   ]
+  },
+  "bomba_rice": {
+   "name": "పాయెయా బియ్యం (బొంబా)",
+   "aka": [
+    "bomba",
+    "paella rice"
+   ]
+  },
+  "lard": {
+   "name": "పంది కొవ్వు (లార్డ్)",
+   "aka": [
+    "lard"
+   ]
+  },
+  "vine_leaves": {
+   "name": "ద్రాక్ష ఆకులు (ఉప్పు నీటిలో)",
+   "aka": [
+    "vine leaves",
+    "grape leaves"
+   ]
+  },
+  "sherry_vinegar": {
+   "name": "షెర్రీ వెనిగర్",
+   "aka": [
+    "sherry vinegar"
+   ]
+  },
+  "ricotta_salata": {
+   "name": "రికోటా సలాటా (ఉప్పు రికోటా)",
+   "aka": [
+    "ricotta salata"
+   ]
+  },
+  "rice_ada": {
+   "name": "బియ్యం అడ (పాయసం కోసం)",
+   "aka": [
+    "ada",
+    "palada"
+   ]
+  },
+  "fermented_tea_leaves": {
+   "name": "పులియబెట్టిన టీ ఆకులు (లాఫెట్)",
+   "aka": [
+    "laphet"
+   ]
+  },
+  "gotu_kola": {
+   "name": "సరస్వతి ఆకు (గోటు కోలా)",
+   "aka": [
+    "gotu kola",
+    "brahmi",
+    "సరస్వతి ఆకు",
+    "మండూకపర్ణి"
+   ]
+  },
+  "fermented_fish_paste": {
+   "name": "పులియబెట్టిన చేపల పేస్ట్",
+   "aka": [
+    "fermented fish paste",
+    "prahok"
+   ]
+  },
+  "massaman_curry_paste": {
+   "name": "మసామన్ కర్రీ పేస్ట్",
+   "aka": [
+    "massaman curry paste"
+   ]
+  },
+  "gundruk": {
+   "name": "గుంద్రుక్ (పులియబెట్టిన ఎండు ఆకుకూర)",
+   "aka": [
+    "gundruk"
+   ]
+  },
+  "potato_salli": {
+   "name": "ఆలూ సల్లీ (బంగాళాదుంప సన్నని చిప్స్)",
+   "aka": [
+    "salli",
+    "potato straws"
+   ]
+  },
+  "king_chili": {
+   "name": "భూత్ జోలోకియా మిరప",
+   "aka": [
+    "bhut jolokia",
+    "ghost pepper"
+   ]
+  },
+  "basmati_rice": {
+   "name": "బాస్మతి బియ్యం",
+   "aka": [
+    "basmati"
+   ]
+  },
+  "rice": {
+   "name": "బియ్యం",
+   "aka": [
+    "biyyam",
+    "rice",
+    "అన్నం"
+   ]
+  },
+  "sona_masoori_rice": {
+   "name": "సోనా మసూరి బియ్యం",
+   "aka": [
+    "sona masoori",
+    "sona masuri"
+   ]
+  },
+  "idli_rice": {
+   "name": "ఇడ్లీ బియ్యం (ఉప్పుడు బియ్యం)",
+   "aka": [
+    "idli rice",
+    "uppudu biyyam",
+    "parboiled rice"
+   ]
+  },
+  "red_rice": {
+   "name": "ఎర్ర బియ్యం (కేరళ మట్ట)",
+   "aka": [
+    "matta rice",
+    "red rice"
+   ]
+  },
+  "short_grain_aromatic_rice": {
+   "name": "చిన్న గింజ సువాసన బియ్యం (జీరకసాల)",
+   "aka": [
+    "gobindobhog",
+    "jeerakasala",
+    "seeraga samba"
+   ]
+  },
+  "jasmine_rice": {
+   "name": "జాస్మిన్ బియ్యం",
+   "aka": [
+    "jasmine rice"
+   ]
+  },
+  "sushi_rice": {
+   "name": "సుషీ బియ్యం (జపనీస్ చిన్న బియ్యం)",
+   "aka": [
+    "sushi rice"
+   ]
+  },
+  "arborio_rice": {
+   "name": "ఆర్బోరియో బియ్యం (రిసోటో బియ్యం)",
+   "aka": [
+    "arborio",
+    "risotto rice"
+   ]
+  },
+  "glutinous_rice": {
+   "name": "జిగట బియ్యం (స్టిక్కీ రైస్)",
+   "aka": [
+    "sticky rice",
+    "glutinous rice"
+   ]
+  },
+  "brown_rice": {
+   "name": "బ్రౌన్ రైస్ (దంపుడు బియ్యం)",
+   "aka": [
+    "brown rice",
+    "dampudu biyyam"
+   ]
+  },
+  "black_rice": {
+   "name": "నల్ల బియ్యం",
+   "aka": [
+    "black rice",
+    "kavuni"
+   ]
+  },
+  "puffed_rice": {
+   "name": "మరమరాలు (బొరుగులు)",
+   "aka": [
+    "maramaralu",
+    "borugulu",
+    "murmura",
+    "puffed rice"
+   ]
+  },
+  "flattened_rice": {
+   "name": "అటుకులు",
+   "aka": [
+    "atukulu",
+    "poha"
+   ]
+  },
+  "rice_flour": {
+   "name": "బియ్యప్పిండి",
+   "aka": [
+    "biyyam pindi",
+    "rice flour"
+   ]
+  },
+  "glutinous_rice_flour": {
+   "name": "జిగట బియ్యప్పిండి",
+   "aka": [
+    "glutinous rice flour",
+    "mochiko"
+   ]
+  },
+  "rice_cakes": {
+   "name": "కొరియన్ రైస్ కేకులు (టోక్)",
+   "aka": [
+    "tteok",
+    "rice cakes"
+   ]
+  },
+  "atta": {
+   "name": "గోధుమ పిండి",
+   "aka": [
+    "godhuma pindi",
+    "atta",
+    "wheat flour"
+   ]
+  },
+  "maida": {
+   "name": "మైదా",
+   "aka": [
+    "maida",
+    "all purpose flour"
+   ]
+  },
+  "bread_flour": {
+   "name": "బ్రెడ్ పిండి",
+   "aka": [
+    "bread flour"
+   ]
+  },
+  "semolina": {
+   "name": "బొంబాయి రవ్వ (ఉప్మా రవ్వ)",
+   "aka": [
+    "rava",
+    "sooji",
+    "bombay rava",
+    "semolina"
+   ]
+  },
+  "broken_wheat": {
+   "name": "గోధుమ రవ్వ",
+   "aka": [
+    "godhuma rava",
+    "dalia",
+    "broken wheat"
+   ]
+  },
+  "bulgur": {
+   "name": "బుల్గర్ గోధుమ",
+   "aka": [
+    "bulgur"
+   ]
+  },
+  "freekeh": {
+   "name": "ఫ్రీకే (పచ్చి గోధుమ)",
+   "aka": [
+    "freekeh"
+   ]
+  },
+  "couscous": {
+   "name": "కస్కస్ (కూస్కూస్)",
+   "aka": [
+    "couscous"
+   ]
+  },
+  "pearl_barley": {
+   "name": "బార్లీ",
+   "aka": [
+    "barley",
+    "jau"
+   ]
+  },
+  "rolled_oats": {
+   "name": "ఓట్స్",
+   "aka": [
+    "oats"
+   ]
+  },
+  "cornmeal": {
+   "name": "మొక్కజొన్న పిండి",
+   "aka": [
+    "makka pindi",
+    "makki atta",
+    "cornmeal"
+   ]
+  },
+  "masa_harina": {
+   "name": "మాసా హరీనా (మొక్కజొన్న పిండి)",
+   "aka": [
+    "masa harina"
+   ]
+  },
+  "masarepa": {
+   "name": "మాసారెపా (ఉడికించిన మొక్కజొన్న పిండి)",
+   "aka": [
+    "masarepa"
+   ]
+  },
+  "ragi_flour": {
+   "name": "రాగి పిండి",
+   "aka": [
+    "ragi",
+    "ragi pindi",
+    "finger millet"
+   ]
+  },
+  "jowar_flour": {
+   "name": "జొన్న పిండి",
+   "aka": [
+    "jonna pindi",
+    "jowar"
+   ]
+  },
+  "bajra_flour": {
+   "name": "సజ్జ పిండి",
+   "aka": [
+    "sajja pindi",
+    "sajjalu",
+    "bajra"
+   ]
+  },
+  "foxtail_millet": {
+   "name": "కొర్రలు",
+   "aka": [
+    "korralu",
+    "foxtail millet"
+   ]
+  },
+  "teff_flour": {
+   "name": "టెఫ్ పిండి",
+   "aka": [
+    "teff"
+   ]
+  },
+  "kuttu_atta": {
+   "name": "కుట్టు పిండి (బక్‌వీట్)",
+   "aka": [
+    "kuttu",
+    "buckwheat flour"
+   ]
+  },
+  "buckwheat_groats": {
+   "name": "బక్‌వీట్ గింజలు",
+   "aka": [
+    "buckwheat",
+    "kasha"
+   ]
+  },
+  "singhara_atta": {
+   "name": "సింఘాడా పిండి (వాటర్ చెస్ట్‌నట్)",
+   "aka": [
+    "singhara",
+    "water chestnut flour"
+   ]
+  },
+  "rajgira_atta": {
+   "name": "రాజ్‌గిరా పిండి (తోటకూర గింజల పిండి)",
+   "aka": [
+    "rajgira",
+    "amaranth flour"
+   ]
+  },
+  "samak_rice": {
+   "name": "ఊదలు (సామక్ బియ్యం)",
+   "aka": [
+    "oodalu",
+    "samak",
+    "barnyard millet",
+    "వ్రతం బియ్యం"
+   ]
+  },
+  "sabudana": {
+   "name": "సగ్గుబియ్యం",
+   "aka": [
+    "saggubiyyam",
+    "sabudana",
+    "sago"
+   ]
+  },
+  "quinoa": {
+   "name": "కీన్వా",
+   "aka": [
+    "quinoa"
+   ]
+  },
+  "gari": {
+   "name": "గారి (కర్రపెండలం రవ్వ)",
+   "aka": [
+    "gari",
+    "cassava flour"
+   ]
+  },
+  "spaghetti": {
+   "name": "స్పఘెట్టి",
+   "aka": [
+    "spaghetti",
+    "pasta"
+   ]
+  },
+  "short_pasta": {
+   "name": "పాస్తా (పెన్నే/మాకరోనీ)",
+   "aka": [
+    "penne",
+    "macaroni",
+    "pasta"
+   ]
+  },
+  "lasagne_sheets": {
+   "name": "లజాన్యా షీట్లు",
+   "aka": [
+    "lasagne"
+   ]
+  },
+  "egg_noodles": {
+   "name": "ఎగ్ నూడుల్స్",
+   "aka": [
+    "egg noodles"
+   ]
+  },
+  "hakka_noodles": {
+   "name": "హక్కా నూడుల్స్",
+   "aka": [
+    "hakka noodles",
+    "noodles",
+    "నూడుల్స్"
+   ]
+  },
+  "ramen_noodles": {
+   "name": "రామెన్ నూడుల్స్",
+   "aka": [
+    "ramen"
+   ]
+  },
+  "udon": {
+   "name": "ఉడాన్ నూడుల్స్",
+   "aka": [
+    "udon"
+   ]
+  },
+  "soba": {
+   "name": "సోబా నూడుల్స్",
+   "aka": [
+    "soba"
+   ]
+  },
+  "rice_noodles": {
+   "name": "చదునైన రైస్ నూడుల్స్",
+   "aka": [
+    "rice noodles",
+    "pad thai noodles"
+   ]
+  },
+  "rice_vermicelli": {
+   "name": "బియ్యం సేమియా",
+   "aka": [
+    "rice vermicelli",
+    "idiyappam",
+    "ఇడియప్పం"
+   ]
+  },
+  "glass_noodles": {
+   "name": "గ్లాస్ నూడుల్స్",
+   "aka": [
+    "glass noodles"
+   ]
+  },
+  "wheat_vermicelli": {
+   "name": "సేమియా",
+   "aka": [
+    "semiya",
+    "vermicelli",
+    "seviyan"
+   ]
+  },
+  "rice_paper": {
+   "name": "రైస్ పేపర్ షీట్లు",
+   "aka": [
+    "rice paper"
+   ]
+  },
+  "dumpling_wrappers": {
+   "name": "మోమో షీట్లు (డంప్లింగ్ రాపర్స్)",
+   "aka": [
+    "momo wrappers",
+    "wonton wrappers"
+   ]
+  },
+  "spring_roll_wrappers": {
+   "name": "స్ప్రింగ్ రోల్ షీట్లు (సమోసా షీట్లు)",
+   "aka": [
+    "samosa patti",
+    "spring roll wrappers"
+   ]
+  },
+  "phyllo_dough": {
+   "name": "ఫిలో పేస్ట్రీ",
+   "aka": [
+    "phyllo",
+    "filo"
+   ]
+  },
+  "puff_pastry": {
+   "name": "పఫ్ పేస్ట్రీ",
+   "aka": [
+    "puff pastry"
+   ]
+  },
+  "white_bread": {
+   "name": "బ్రెడ్ (తెల్లది)",
+   "aka": [
+    "bread",
+    "white bread"
+   ]
+  },
+  "whole_wheat_bread": {
+   "name": "బ్రౌన్ బ్రెడ్ (గోధుమ బ్రెడ్)",
+   "aka": [
+    "brown bread"
+   ]
+  },
+  "pav": {
+   "name": "పావ్ (మెత్తని బన్నులు)",
+   "aka": [
+    "pav",
+    "bun",
+    "బన్ను"
+   ]
+  },
+  "burger_buns": {
+   "name": "బర్గర్ బన్నులు",
+   "aka": [
+    "burger buns"
+   ]
+  },
+  "baguette": {
+   "name": "బాగెట్ (ఫ్రెంచ్ బ్రెడ్)",
+   "aka": [
+    "baguette"
+   ]
+  },
+  "rye_bread": {
+   "name": "రై బ్రెడ్",
+   "aka": [
+    "rye bread"
+   ]
+  },
+  "pita_bread": {
+   "name": "పీటా బ్రెడ్",
+   "aka": [
+    "pita"
+   ]
+  },
+  "flour_tortillas": {
+   "name": "మైదా టోర్టియాలు",
+   "aka": [
+    "tortillas",
+    "wraps"
+   ]
+  },
+  "corn_tortillas": {
+   "name": "మొక్కజొన్న టోర్టియాలు",
+   "aka": [
+    "corn tortillas"
+   ]
+  },
+  "breadcrumbs": {
+   "name": "బ్రెడ్ పొడి (బ్రెడ్‌క్రంబ్స్)",
+   "aka": [
+    "breadcrumbs",
+    "panko"
+   ]
+  },
+  "ladyfingers": {
+   "name": "లేడీఫింగర్ బిస్కెట్లు",
+   "aka": [
+    "ladyfingers",
+    "savoiardi"
+   ]
+  },
+  "puri_shells": {
+   "name": "పానీ పూరీ పూరీలు",
+   "aka": [
+    "pani puri",
+    "golgappa",
+    "gupchup"
+   ]
+  },
+  "toor_dal": {
+   "name": "కంది పప్పు",
+   "aka": [
+    "kandi pappu",
+    "toor dal",
+    "arhar dal"
+   ]
+  },
+  "moong_dal": {
+   "name": "పెసర పప్పు",
+   "aka": [
+    "pesara pappu",
+    "moong dal"
+   ]
+  },
+  "green_moong": {
+   "name": "పెసలు",
+   "aka": [
+    "pesalu",
+    "green gram",
+    "moong"
+   ]
+  },
+  "masoor_dal": {
+   "name": "ఎర్ర పప్పు (మసూర్ దాల్)",
+   "aka": [
+    "masoor dal",
+    "red lentils"
+   ]
+  },
+  "brown_lentils": {
+   "name": "మసూర్ గింజలు (బ్రౌన్ లెంటిల్స్)",
+   "aka": [
+    "whole masoor",
+    "brown lentils"
+   ]
+  },
+  "urad_dal": {
+   "name": "మినప్పప్పు",
+   "aka": [
+    "minapa pappu",
+    "urad dal"
+   ]
+  },
+  "whole_urad": {
+   "name": "నల్ల మినుములు",
+   "aka": [
+    "nalla minumulu",
+    "whole urad",
+    "black gram"
+   ]
+  },
+  "chana_dal": {
+   "name": "శనగ పప్పు",
+   "aka": [
+    "senaga pappu",
+    "chana dal"
+   ]
+  },
+  "kala_chana": {
+   "name": "నల్ల శనగలు",
+   "aka": [
+    "nalla senagalu",
+    "kala chana"
+   ]
+  },
+  "chickpeas": {
+   "name": "కాబూలీ శనగలు (తెల్ల శనగలు)",
+   "aka": [
+    "kabuli chana",
+    "chole",
+    "chickpeas",
+    "తెల్ల శనగలు"
+   ]
+  },
+  "canned_chickpeas": {
+   "name": "డబ్బా కాబూలీ శనగలు",
+   "aka": [
+    "canned chickpeas"
+   ]
+  },
+  "rajma": {
+   "name": "రాజ్మా",
+   "aka": [
+    "rajma",
+    "kidney beans"
+   ]
+  },
+  "black_beans": {
+   "name": "బ్లాక్ బీన్స్",
+   "aka": [
+    "black beans"
+   ]
+  },
+  "canned_black_beans": {
+   "name": "డబ్బా బ్లాక్ బీన్స్",
+   "aka": [
+    "canned black beans"
+   ]
+  },
+  "pinto_beans": {
+   "name": "పింటో బీన్స్",
+   "aka": [
+    "pinto beans"
+   ]
+  },
+  "white_beans": {
+   "name": "తెల్ల బీన్స్ (కన్నెల్లిని)",
+   "aka": [
+    "white beans",
+    "cannellini"
+   ]
+  },
+  "baked_beans": {
+   "name": "బేక్డ్ బీన్స్ (డబ్బా)",
+   "aka": [
+    "baked beans"
+   ]
+  },
+  "black_eyed_peas": {
+   "name": "బొబ్బర్లు",
+   "aka": [
+    "bobbarlu",
+    "lobia",
+    "black eyed peas"
+   ]
+  },
+  "fava_beans": {
+   "name": "ఎండు ఫావా బీన్స్",
+   "aka": [
+    "fava beans",
+    "broad beans"
+   ]
+  },
+  "yellow_split_peas": {
+   "name": "పసుపు బఠానీ పప్పు",
+   "aka": [
+    "yellow split peas"
+   ]
+  },
+  "dried_white_peas": {
+   "name": "ఎండు తెల్ల బఠానీలు",
+   "aka": [
+    "white peas",
+    "ragda",
+    "vatana"
+   ]
+  },
+  "moth_beans": {
+   "name": "మట్కీ (మోత్ బీన్స్)",
+   "aka": [
+    "matki",
+    "moth beans"
+   ]
+  },
+  "horse_gram": {
+   "name": "ఉలవలు",
+   "aka": [
+    "ulavalu",
+    "horse gram",
+    "kulthi"
+   ]
+  },
+  "adzuki_beans": {
+   "name": "అడ్జుకీ బీన్స్",
+   "aka": [
+    "adzuki"
+   ]
+  },
+  "soybeans": {
+   "name": "సోయాబీన్స్ (ఎండువి)",
+   "aka": [
+    "soybeans"
+   ]
+  },
+  "soya_chunks": {
+   "name": "మీల్ మేకర్ (సోయా చంక్స్)",
+   "aka": [
+    "meal maker",
+    "soya chunks"
+   ]
+  },
+  "tofu": {
+   "name": "టోఫు",
+   "aka": [
+    "tofu"
+   ]
+  },
+  "silken_tofu": {
+   "name": "సిల్కెన్ టోఫు (మెత్తని టోఫు)",
+   "aka": [
+    "silken tofu"
+   ]
+  },
+  "tempeh": {
+   "name": "టెంపే",
+   "aka": [
+    "tempeh"
+   ]
+  },
+  "besan": {
+   "name": "శనగ పిండి",
+   "aka": [
+    "senaga pindi",
+    "besan",
+    "gram flour"
+   ]
+  },
+  "sattu": {
+   "name": "సత్తు (వేయించిన శనగల పిండి)",
+   "aka": [
+    "sattu"
+   ]
+  },
+  "roasted_chana_dal": {
+   "name": "పుట్నాల పప్పు",
+   "aka": [
+    "putnala pappu",
+    "putnalu",
+    "roasted gram",
+    "pottukadalai"
+   ]
+  },
+  "papad": {
+   "name": "అప్పడం",
+   "aka": [
+    "appadam",
+    "papad"
+   ]
+  },
+  "sev": {
+   "name": "సేవ్ (కారప్పూస)",
+   "aka": [
+    "karapusa",
+    "sev",
+    "omapodi"
+   ]
+  },
+  "boondi": {
+   "name": "బూందీ",
+   "aka": [
+    "boondi"
+   ]
+  },
+  "chicken_whole": {
+   "name": "మొత్తం కోడి",
+   "aka": [
+    "kodi",
+    "chicken",
+    "చికెన్"
+   ]
+  },
+  "chicken_curry_cut": {
+   "name": "చికెన్ కర్రీ కట్ (ఎముకలతో)",
+   "aka": [
+    "chicken",
+    "kodi koora",
+    "కోడి మాంసం"
+   ]
+  },
+  "chicken_breast": {
+   "name": "చికెన్ బ్రెస్ట్ (బోన్‌లెస్)",
+   "aka": [
+    "boneless chicken",
+    "chicken breast"
+   ]
+  },
+  "chicken_thigh": {
+   "name": "చికెన్ తొడలు (బోన్‌లెస్)",
+   "aka": [
+    "chicken thigh"
+   ]
+  },
+  "chicken_drumstick": {
+   "name": "చికెన్ లెగ్ పీసులు (డ్రమ్‌స్టిక్)",
+   "aka": [
+    "drumsticks",
+    "leg piece",
+    "లెగ్ పీస్"
+   ]
+  },
+  "chicken_wings": {
+   "name": "చికెన్ వింగ్స్",
+   "aka": [
+    "chicken wings"
+   ]
+  },
+  "chicken_mince": {
+   "name": "చికెన్ కీమా",
+   "aka": [
+    "chicken keema"
+   ]
+  },
+  "chicken_liver": {
+   "name": "చికెన్ లివర్ (కాలేయం)",
+   "aka": [
+    "chicken liver",
+    "kaleji"
+   ]
+  },
+  "duck": {
+   "name": "బాతు మాంసం",
+   "aka": [
+    "bathu",
+    "duck"
+   ]
+  },
+  "turkey": {
+   "name": "టర్కీ కోడి",
+   "aka": [
+    "turkey"
+   ]
+  },
+  "mutton": {
+   "name": "మటన్ (మేక మాంసం, కర్రీ కట్)",
+   "aka": [
+    "mutton",
+    "mamsam",
+    "మాంసం",
+    "goat meat"
+   ]
+  },
+  "mutton_boneless": {
+   "name": "మటన్ (బోన్‌లెస్)",
+   "aka": [
+    "boneless mutton"
+   ]
+  },
+  "mutton_mince": {
+   "name": "మటన్ కీమా",
+   "aka": [
+    "keema",
+    "kheema"
+   ]
+  },
+  "goat_trotters": {
+   "name": "మేక కాళ్ళు (పాయా)",
+   "aka": [
+    "paya",
+    "kaallu",
+    "మటన్ పాయా"
+   ]
+  },
+  "lamb": {
+   "name": "గొర్రె మాంసం (ల్యాంబ్)",
+   "aka": [
+    "lamb",
+    "gorre mamsam"
+   ]
+  },
+  "lamb_mince": {
+   "name": "గొర్రె మాంసం కీమా",
+   "aka": [
+    "lamb mince"
+   ]
+  },
+  "lamb_chops": {
+   "name": "ల్యాంబ్ చాప్స్",
+   "aka": [
+    "lamb chops",
+    "mutton chops"
+   ]
+  },
+  "lamb_shank": {
+   "name": "నల్లి (ల్యాంబ్ షాంక్)",
+   "aka": [
+    "nalli",
+    "lamb shank"
+   ]
+  },
+  "beef": {
+   "name": "బీఫ్ (కూర ముక్కలు)",
+   "aka": [
+    "beef"
+   ]
+  },
+  "beef_steak": {
+   "name": "బీఫ్ స్టేక్",
+   "aka": [
+    "steak",
+    "beef steak"
+   ]
+  },
+  "beef_mince": {
+   "name": "బీఫ్ కీమా",
+   "aka": [
+    "beef mince"
+   ]
+  },
+  "beef_brisket": {
+   "name": "బీఫ్ బ్రిస్కెట్",
+   "aka": [
+    "brisket"
+   ]
+  },
+  "beef_short_ribs": {
+   "name": "బీఫ్ షార్ట్ రిబ్స్",
+   "aka": [
+    "short ribs",
+    "galbi"
+   ]
+  },
+  "oxtail": {
+   "name": "ఆక్స్‌టెయిల్ (ఎద్దు తోక)",
+   "aka": [
+    "oxtail"
+   ]
+  },
+  "corned_beef": {
+   "name": "కార్న్డ్ బీఫ్",
+   "aka": [
+    "corned beef"
+   ]
+  },
+  "veal": {
+   "name": "వీల్ కట్‌లెట్లు (దూడ మాంసం)",
+   "aka": [
+    "veal"
+   ]
+  },
+  "pork": {
+   "name": "పంది మాంసం (పోర్క్ షోల్డర్)",
+   "aka": [
+    "pork",
+    "pandi mamsam"
+   ]
+  },
+  "pork_belly": {
+   "name": "పోర్క్ బెల్లీ",
+   "aka": [
+    "pork belly"
+   ]
+  },
+  "pork_mince": {
+   "name": "పోర్క్ కీమా",
+   "aka": [
+    "pork mince"
+   ]
+  },
+  "pork_chops": {
+   "name": "పోర్క్ చాప్స్",
+   "aka": [
+    "pork chops"
+   ]
+  },
+  "pork_ribs": {
+   "name": "పోర్క్ రిబ్స్",
+   "aka": [
+    "pork ribs"
+   ]
+  },
+  "bacon": {
+   "name": "బేకన్",
+   "aka": [
+    "bacon"
+   ]
+  },
+  "ham": {
+   "name": "హామ్",
+   "aka": [
+    "ham"
+   ]
+  },
+  "prosciutto": {
+   "name": "ప్రోషూటో (ఎండిన హామ్)",
+   "aka": [
+    "prosciutto"
+   ]
+  },
+  "chorizo": {
+   "name": "చోరిజో సాసేజ్",
+   "aka": [
+    "chorizo",
+    "Goan sausage"
+   ]
+  },
+  "pork_sausage": {
+   "name": "పోర్క్ సాసేజ్‌లు",
+   "aka": [
+    "sausages"
+   ]
+  },
+  "smoked_sausage": {
+   "name": "స్మోక్డ్ సాసేజ్",
+   "aka": [
+    "smoked sausage",
+    "kielbasa"
+   ]
+  },
+  "frankfurter": {
+   "name": "ఫ్రాంక్‌ఫర్టర్ (హాట్ డాగ్ సాసేజ్)",
+   "aka": [
+    "hot dogs",
+    "frankfurter"
+   ]
+  },
+  "pepperoni": {
+   "name": "పెప్పరోని",
+   "aka": [
+    "pepperoni",
+    "salami"
+   ]
+  },
+  "chinese_sausage": {
+   "name": "చైనీస్ సాసేజ్ (లాప్ చియాంగ్)",
+   "aka": [
+    "lap cheong"
+   ]
+  },
+  "rohu": {
+   "name": "రోహు చేప (శీలావతి)",
+   "aka": [
+    "rohu",
+    "rui",
+    "carp",
+    "చేప"
+   ]
+  },
+  "hilsa": {
+   "name": "పులస చేప",
+   "aka": [
+    "pulasa",
+    "hilsa",
+    "ilish"
+   ]
+  },
+  "pomfret": {
+   "name": "చందువా చేప (పాంఫ్రెట్)",
+   "aka": [
+    "chanduva",
+    "pomfret"
+   ]
+  },
+  "surmai": {
+   "name": "వంజరం చేప (సీర్ ఫిష్)",
+   "aka": [
+    "vanjaram",
+    "konem",
+    "seer fish",
+    "surmai"
+   ]
+  },
+  "mackerel": {
+   "name": "కనగర్త చేప (మాకరెల్)",
+   "aka": [
+    "kanagurta",
+    "mackerel",
+    "bangda"
+   ]
+  },
+  "sardines": {
+   "name": "కవళ్ళు చేప (సార్డిన్)",
+   "aka": [
+    "kavallu",
+    "sardines",
+    "mathi"
+   ]
+  },
+  "basa": {
+   "name": "బాసా చేప ముక్కలు",
+   "aka": [
+    "basa"
+   ]
+  },
+  "barramundi": {
+   "name": "పండుగప్ప చేప",
+   "aka": [
+    "pandugappa",
+    "bhetki",
+    "sea bass"
+   ]
+  },
+  "salmon": {
+   "name": "సాల్మన్ చేప",
+   "aka": [
+    "salmon"
+   ]
+  },
+  "smoked_salmon": {
+   "name": "స్మోక్డ్ సాల్మన్",
+   "aka": [
+    "smoked salmon"
+   ]
+  },
+  "tuna": {
+   "name": "ట్యూనా చేప (సూర)",
+   "aka": [
+    "soora",
+    "tuna"
+   ]
+  },
+  "canned_tuna": {
+   "name": "డబ్బా ట్యూనా",
+   "aka": [
+    "canned tuna"
+   ]
+  },
+  "cod": {
+   "name": "కాడ్ చేప (తెల్ల చేప ముక్కలు)",
+   "aka": [
+    "cod",
+    "white fish"
+   ]
+  },
+  "tilapia": {
+   "name": "తిలాపియా చేప",
+   "aka": [
+    "tilapia"
+   ]
+  },
+  "catfish": {
+   "name": "జెల్ల చేప (క్యాట్‌ఫిష్)",
+   "aka": [
+    "jella",
+    "catfish",
+    "magur"
+   ]
+  },
+  "snapper": {
+   "name": "రెడ్ స్నాపర్ చేప",
+   "aka": [
+    "snapper"
+   ]
+  },
+  "herring": {
+   "name": "హెర్రింగ్ చేప",
+   "aka": [
+    "herring"
+   ]
+  },
+  "anchovies": {
+   "name": "నెత్తళ్ళు (తాజావి)",
+   "aka": [
+    "nethallu",
+    "anchovies",
+    "nethili"
+   ]
+  },
+  "anchovy_fillets": {
+   "name": "ఆంకోవీ ముక్కలు (నూనెలో)",
+   "aka": [
+    "anchovy fillets"
+   ]
+  },
+  "dried_anchovies": {
+   "name": "ఎండు నెత్తళ్ళు",
+   "aka": [
+    "endu nethallu",
+    "dried anchovies"
+   ]
+  },
+  "dried_fish": {
+   "name": "ఎండు చేపలు",
+   "aka": [
+    "endu chepalu",
+    "dried fish",
+    "karuvadu"
+   ]
+  },
+  "salt_cod": {
+   "name": "ఉప్పు కాడ్ చేప (బకలావ్)",
+   "aka": [
+    "salt cod",
+    "bacalao"
+   ]
+  },
+  "prawns": {
+   "name": "రొయ్యలు",
+   "aka": [
+    "royyalu",
+    "prawns",
+    "shrimp"
+   ]
+  },
+  "tiger_prawns": {
+   "name": "పెద్ద రొయ్యలు (టైగర్ ప్రాన్స్)",
+   "aka": [
+    "tiger prawns",
+    "jumbo prawns"
+   ]
+  },
+  "dried_shrimp": {
+   "name": "ఎండు రొయ్యలు",
+   "aka": [
+    "endu royyalu",
+    "dried shrimp"
+   ]
+  },
+  "crab": {
+   "name": "పీతలు",
+   "aka": [
+    "peethalu",
+    "crab"
+   ]
+  },
+  "lobster": {
+   "name": "ఎండ్రకాయ (లాబ్‌స్టర్)",
+   "aka": [
+    "lobster"
+   ]
+  },
+  "squid": {
+   "name": "స్క్విడ్ (కాలమారి)",
+   "aka": [
+    "squid",
+    "calamari"
+   ]
+  },
+  "octopus": {
+   "name": "ఆక్టోపస్",
+   "aka": [
+    "octopus"
+   ]
+  },
+  "mussels": {
+   "name": "పచ్చ ఆల్చిప్పలు (మసల్స్)",
+   "aka": [
+    "mussels"
+   ]
+  },
+  "clams": {
+   "name": "ఆల్చిప్పలు (క్లామ్స్)",
+   "aka": [
+    "clams",
+    "alchippalu"
+   ]
+  },
+  "vegetable_oil": {
+   "name": "వంట నూనె (రిఫైన్డ్ ఆయిల్)",
+   "aka": [
+    "nune",
+    "oil",
+    "refined oil",
+    "sunflower oil"
+   ]
+  },
+  "mustard_oil": {
+   "name": "ఆవ నూనె",
+   "aka": [
+    "ava nune",
+    "mustard oil"
+   ]
+  },
+  "coconut_oil": {
+   "name": "కొబ్బరి నూనె",
+   "aka": [
+    "kobbari nune",
+    "coconut oil"
+   ]
+  },
+  "groundnut_oil": {
+   "name": "వేరుశనగ నూనె (పల్లీ నూనె)",
+   "aka": [
+    "palli nune",
+    "groundnut oil",
+    "peanut oil"
+   ]
+  },
+  "sesame_oil": {
+   "name": "నువ్వుల నూనె",
+   "aka": [
+    "nuvvula nune",
+    "gingelly oil",
+    "sesame oil"
+   ]
+  },
+  "toasted_sesame_oil": {
+   "name": "వేయించిన నువ్వుల నూనె",
+   "aka": [
+    "toasted sesame oil"
+   ]
+  },
+  "olive_oil": {
+   "name": "ఆలివ్ నూనె",
+   "aka": [
+    "olive oil"
+   ]
+  },
+  "red_palm_oil": {
+   "name": "ఎర్ర పామ్ ఆయిల్",
+   "aka": [
+    "palm oil"
+   ]
+  },
+  "chili_oil": {
+   "name": "చిల్లీ ఆయిల్ (మిరప నూనె)",
+   "aka": [
+    "chili oil"
+   ]
+  },
+  "white_vinegar": {
+   "name": "వెనిగర్ (సిర్కా)",
+   "aka": [
+    "vinegar",
+    "sirka"
+   ]
+  },
+  "apple_cider_vinegar": {
+   "name": "యాపిల్ సైడర్ వెనిగర్",
+   "aka": [
+    "apple cider vinegar"
+   ]
+  },
+  "rice_vinegar": {
+   "name": "రైస్ వెనిగర్",
+   "aka": [
+    "rice vinegar"
+   ]
+  },
+  "red_wine_vinegar": {
+   "name": "రెడ్ వైన్ వెనిగర్",
+   "aka": [
+    "red wine vinegar"
+   ]
+  },
+  "balsamic_vinegar": {
+   "name": "బాల్సమిక్ వెనిగర్",
+   "aka": [
+    "balsamic"
+   ]
+  },
+  "malt_vinegar": {
+   "name": "మాల్ట్ వెనిగర్",
+   "aka": [
+    "malt vinegar"
+   ]
+  },
+  "black_vinegar": {
+   "name": "చైనీస్ బ్లాక్ వెనిగర్",
+   "aka": [
+    "black vinegar"
+   ]
+  },
+  "soy_sauce": {
+   "name": "సోయా సాస్",
+   "aka": [
+    "soy sauce"
+   ]
+  },
+  "dark_soy_sauce": {
+   "name": "డార్క్ సోయా సాస్",
+   "aka": [
+    "dark soy sauce"
+   ]
+  },
+  "kecap_manis": {
+   "name": "తియ్యని సోయా సాస్ (కెచాప్ మానిస్)",
+   "aka": [
+    "kecap manis"
+   ]
+  },
+  "fish_sauce": {
+   "name": "ఫిష్ సాస్",
+   "aka": [
+    "fish sauce"
+   ]
+  },
+  "oyster_sauce": {
+   "name": "ఆయిస్టర్ సాస్",
+   "aka": [
+    "oyster sauce"
+   ]
+  },
+  "hoisin_sauce": {
+   "name": "హోయిసిన్ సాస్",
+   "aka": [
+    "hoisin"
+   ]
+  },
+  "doubanjiang": {
+   "name": "చిల్లీ బీన్ పేస్ట్ (దౌబాన్‌జియాంగ్)",
+   "aka": [
+    "doubanjiang"
+   ]
+  },
+  "fermented_black_beans": {
+   "name": "పులియబెట్టిన నల్ల సోయాబీన్స్ (దౌచీ)",
+   "aka": [
+    "douchi"
+   ]
+  },
+  "gochujang": {
+   "name": "గోచుజాంగ్ (కొరియన్ మిరప పేస్ట్)",
+   "aka": [
+    "gochujang"
+   ]
+  },
+  "doenjang": {
+   "name": "దోయెన్‌జాంగ్ (కొరియన్ సోయాబీన్ పేస్ట్)",
+   "aka": [
+    "doenjang"
+   ]
+  },
+  "miso": {
+   "name": "మిసో పేస్ట్",
+   "aka": [
+    "miso"
+   ]
+  },
+  "mirin": {
+   "name": "మిరిన్",
+   "aka": [
+    "mirin"
+   ]
+  },
+  "sake": {
+   "name": "సాకే (వంట రైస్ వైన్)",
+   "aka": [
+    "sake",
+    "rice wine"
+   ]
+  },
+  "shaoxing_wine": {
+   "name": "షావోషింగ్ వైన్",
+   "aka": [
+    "shaoxing wine"
+   ]
+  },
+  "sweet_chili_sauce": {
+   "name": "స్వీట్ చిల్లీ సాస్",
+   "aka": [
+    "sweet chili sauce"
+   ]
+  },
+  "sriracha": {
+   "name": "రెడ్ చిల్లీ సాస్",
+   "aka": [
+    "red chilli sauce",
+    "sriracha"
+   ]
+  },
+  "green_chili_sauce": {
+   "name": "గ్రీన్ చిల్లీ సాస్",
+   "aka": [
+    "green chilli sauce"
+   ]
+  },
+  "hot_sauce": {
+   "name": "హాట్ సాస్",
+   "aka": [
+    "hot sauce"
+   ]
+  },
+  "sambal_oelek": {
+   "name": "సంబల్ (మిరప పేస్ట్)",
+   "aka": [
+    "sambal"
+   ]
+  },
+  "shrimp_paste": {
+   "name": "రొయ్యల పేస్ట్ (బెలాకాన్)",
+   "aka": [
+    "shrimp paste",
+    "belacan"
+   ]
+  },
+  "red_curry_paste": {
+   "name": "థాయ్ రెడ్ కర్రీ పేస్ట్",
+   "aka": [
+    "red curry paste"
+   ]
+  },
+  "green_curry_paste": {
+   "name": "థాయ్ గ్రీన్ కర్రీ పేస్ట్",
+   "aka": [
+    "green curry paste"
+   ]
+  },
+  "japanese_curry_roux": {
+   "name": "జపనీస్ కర్రీ రూ (కర్రీ క్యూబ్స్)",
+   "aka": [
+    "curry roux"
+   ]
+  },
+  "dashi": {
+   "name": "దాషి (జపనీస్ సూప్ స్టాక్)",
+   "aka": [
+    "dashi"
+   ]
+  },
+  "bonito_flakes": {
+   "name": "బొనిటో ఫ్లేక్స్ (కట్సువోబుషి)",
+   "aka": [
+    "katsuobushi",
+    "bonito"
+   ]
+  },
+  "kombu": {
+   "name": "కొంబు (ఎండు సముద్రపు నాచు)",
+   "aka": [
+    "kombu",
+    "kelp"
+   ]
+  },
+  "nori": {
+   "name": "నోరి షీట్లు (సముద్రపు నాచు)",
+   "aka": [
+    "nori",
+    "seaweed"
+   ]
+  },
+  "wakame": {
+   "name": "వాకామే (ఎండు సముద్రపు నాచు)",
+   "aka": [
+    "wakame"
+   ]
+  },
+  "worcestershire_sauce": {
+   "name": "వూస్టర్‌షైర్ సాస్",
+   "aka": [
+    "worcestershire"
+   ]
+  },
+  "tomato_ketchup": {
+   "name": "టమాటా కెచప్ (టమాటా సాస్)",
+   "aka": [
+    "ketchup",
+    "tomato sauce"
+   ]
+  },
+  "bbq_sauce": {
+   "name": "బార్బెక్యూ సాస్",
+   "aka": [
+    "bbq sauce"
+   ]
+  },
+  "mayonnaise": {
+   "name": "మయొనీస్",
+   "aka": [
+    "mayo",
+    "mayonnaise"
+   ]
+  },
+  "prepared_mustard": {
+   "name": "మస్టర్డ్ సాస్ (ఆవాల సాస్)",
+   "aka": [
+    "mustard",
+    "dijon"
+   ]
+  },
+  "harissa": {
+   "name": "హరీసా",
+   "aka": [
+    "harissa"
+   ]
+  },
+  "chipotle_in_adobo": {
+   "name": "అడోబోలో చిపోట్లే మిరపకాయలు",
+   "aka": [
+    "chipotle"
+   ]
+  },
+  "aji_amarillo_paste": {
+   "name": "ఆహీ అమరియో పేస్ట్ (పసుపు మిరప)",
+   "aka": [
+    "aji amarillo"
+   ]
+  },
+  "tahini": {
+   "name": "తహినీ (నువ్వుల పేస్ట్)",
+   "aka": [
+    "tahini"
+   ]
+  },
+  "peanut_butter": {
+   "name": "పీనట్ బటర్ (వేరుశనగ వెన్న)",
+   "aka": [
+    "peanut butter"
+   ]
+  },
+  "pomegranate_molasses": {
+   "name": "దానిమ్మ పాకం",
+   "aka": [
+    "pomegranate molasses"
+   ]
+  },
+  "tamarind": {
+   "name": "చింతపండు",
+   "aka": [
+    "chintapandu",
+    "tamarind",
+    "imli"
+   ]
+  },
+  "tamarind_paste": {
+   "name": "చింతపండు గుజ్జు (పేస్ట్)",
+   "aka": [
+    "chintapandu pulusu",
+    "tamarind paste"
+   ]
+  },
+  "ginger_garlic_paste": {
+   "name": "అల్లం వెల్లుల్లి పేస్ట్",
+   "aka": [
+    "allam vellulli paste",
+    "ginger garlic paste"
+   ]
+  },
+  "fried_onions": {
+   "name": "వేయించిన ఉల్లిపాయలు (బిరిస్తా)",
+   "aka": [
+    "birista",
+    "fried onions"
+   ]
+  },
+  "mango_pickle": {
+   "name": "మామిడికాయ పచ్చడి (ఆవకాయ)",
+   "aka": [
+    "avakaya",
+    "mango pickle",
+    "achar"
+   ]
+  },
+  "kimchi": {
+   "name": "కిమ్చీ",
+   "aka": [
+    "kimchi"
+   ]
+  },
+  "sauerkraut": {
+   "name": "సావర్‌క్రాట్ (పుల్లని క్యాబేజీ)",
+   "aka": [
+    "sauerkraut"
+   ]
+  },
+  "dill_pickles": {
+   "name": "ఊరబెట్టిన దోసకాయలు (గెర్కిన్స్)",
+   "aka": [
+    "gherkins",
+    "pickles"
+   ]
+  },
+  "preserved_lemon": {
+   "name": "ఉప్పులో ఊరిన నిమ్మకాయలు",
+   "aka": [
+    "preserved lemon",
+    "నిమ్మకాయ ఊరగాయ"
+   ]
+  },
+  "olives": {
+   "name": "ఆలివ్‌లు",
+   "aka": [
+    "olives"
+   ]
+  },
+  "capers": {
+   "name": "కేపర్స్",
+   "aka": [
+    "capers"
+   ]
+  },
+  "canned_ackee": {
+   "name": "ఆకీ (డబ్బా)",
+   "aka": [
+    "ackee"
+   ]
+  },
+  "canned_tomatoes": {
+   "name": "డబ్బా టమాటాలు",
+   "aka": [
+    "canned tomatoes"
+   ]
+  },
+  "tomato_puree": {
+   "name": "టమాటా ప్యూరీ",
+   "aka": [
+    "tomato puree",
+    "passata"
+   ]
+  },
+  "tomato_paste": {
+   "name": "టమాటా పేస్ట్",
+   "aka": [
+    "tomato paste"
+   ]
+  },
+  "chicken_stock": {
+   "name": "చికెన్ స్టాక్ (యఖ్నీ)",
+   "aka": [
+    "chicken stock",
+    "yakhni"
+   ]
+  },
+  "beef_stock": {
+   "name": "బీఫ్ స్టాక్",
+   "aka": [
+    "beef stock"
+   ]
+  },
+  "vegetable_stock": {
+   "name": "వెజిటబుల్ స్టాక్ (కూరగాయల నీళ్ళు)",
+   "aka": [
+    "vegetable stock"
+   ]
+  },
+  "stock_cube": {
+   "name": "స్టాక్ క్యూబ్ (మ్యాగీ క్యూబ్)",
+   "aka": [
+    "stock cube",
+    "bouillon"
+   ]
+  },
+  "coconut_milk": {
+   "name": "కొబ్బరి పాలు",
+   "aka": [
+    "kobbari paalu",
+    "coconut milk"
+   ]
+  },
+  "coconut_cream": {
+   "name": "కొబ్బరి క్రీమ్ (చిక్కటి కొబ్బరి పాలు)",
+   "aka": [
+    "coconut cream"
+   ]
+  },
+  "desiccated_coconut": {
+   "name": "ఎండు కొబ్బరి పొడి",
+   "aka": [
+    "kobbari podi",
+    "endu kobbari",
+    "desiccated coconut",
+    "copra"
+   ]
+  },
+  "coconut_water": {
+   "name": "కొబ్బరి నీళ్ళు",
+   "aka": [
+    "kobbari neellu",
+    "coconut water"
+   ]
+  },
+  "sugar": {
+   "name": "పంచదార (చక్కెర)",
+   "aka": [
+    "panchadara",
+    "chakkera",
+    "sugar"
+   ]
+  },
+  "brown_sugar": {
+   "name": "బ్రౌన్ షుగర్",
+   "aka": [
+    "brown sugar"
+   ]
+  },
+  "powdered_sugar": {
+   "name": "పంచదార పొడి (ఐసింగ్ షుగర్)",
+   "aka": [
+    "icing sugar",
+    "powdered sugar"
+   ]
+  },
+  "jaggery": {
+   "name": "బెల్లం",
+   "aka": [
+    "bellam",
+    "jaggery",
+    "gur"
+   ]
+  },
+  "palm_sugar": {
+   "name": "తాటి బెల్లం",
+   "aka": [
+    "tati bellam",
+    "palm sugar",
+    "palm jaggery"
+   ]
+  },
+  "honey": {
+   "name": "తేనె",
+   "aka": [
+    "tene",
+    "honey"
+   ]
+  },
+  "maple_syrup": {
+   "name": "మేపుల్ సిరప్",
+   "aka": [
+    "maple syrup"
+   ]
+  },
+  "golden_syrup": {
+   "name": "గోల్డెన్ సిరప్",
+   "aka": [
+    "golden syrup"
+   ]
+  },
+  "rose_syrup": {
+   "name": "రోజ్ సిరప్ (గులాబీ షర్బత్)",
+   "aka": [
+    "rose syrup",
+    "rooh afza"
+   ]
+  },
+  "gulkand": {
+   "name": "గుల్కంద్ (గులాబీ రేకుల జామ్)",
+   "aka": [
+    "gulkand"
+   ]
+  },
+  "fruit_jam": {
+   "name": "ఫ్రూట్ జామ్",
+   "aka": [
+    "jam"
+   ]
+  },
+  "dates": {
+   "name": "ఖర్జూరం",
+   "aka": [
+    "kharjuram",
+    "dates"
+   ]
+  },
+  "baking_soda": {
+   "name": "వంట సోడా",
+   "aka": [
+    "vanta soda",
+    "baking soda",
+    "cooking soda"
+   ]
+  },
+  "baking_powder": {
+   "name": "బేకింగ్ పౌడర్",
+   "aka": [
+    "baking powder"
+   ]
+  },
+  "dry_yeast": {
+   "name": "డ్రై ఈస్ట్",
+   "aka": [
+    "yeast",
+    "ఈస్ట్"
+   ]
+  },
+  "cocoa_powder": {
+   "name": "కోకో పౌడర్",
+   "aka": [
+    "cocoa"
+   ]
+  },
+  "dark_chocolate": {
+   "name": "డార్క్ చాక్లెట్",
+   "aka": [
+    "chocolate",
+    "చాక్లెట్"
+   ]
+  },
+  "vanilla_extract": {
+   "name": "వెనిల్లా ఎసెన్స్",
+   "aka": [
+    "vanilla essence",
+    "vanilla"
+   ]
+  },
+  "gelatin": {
+   "name": "జెలటిన్",
+   "aka": [
+    "gelatin"
+   ]
+  },
+  "agar_agar": {
+   "name": "చైనా గ్రాస్ (అగర్ అగర్)",
+   "aka": [
+    "china grass",
+    "agar agar"
+   ]
+  },
+  "cornstarch": {
+   "name": "కార్న్‌ఫ్లోర్ (మొక్కజొన్న పిండి పదార్థం)",
+   "aka": [
+    "cornflour",
+    "cornstarch"
+   ]
+  },
+  "tapioca_starch": {
+   "name": "టాపియోకా స్టార్చ్ (సగ్గుబియ్యం పిండి)",
+   "aka": [
+    "tapioca starch"
+   ]
+  },
+  "custard_powder": {
+   "name": "కస్టర్డ్ పౌడర్",
+   "aka": [
+    "custard powder"
+   ]
+  },
+  "saffron": {
+   "name": "కుంకుమ పువ్వు",
+   "aka": [
+    "kumkuma puvvu",
+    "kesar",
+    "saffron"
+   ]
+  },
+  "rose_water": {
+   "name": "రోజ్ వాటర్ (పన్నీరు)",
+   "aka": [
+    "panneeru",
+    "rose water",
+    "gulab jal"
+   ]
+  },
+  "kewra_water": {
+   "name": "మొగలి పూల నీరు (కేవ్డా)",
+   "aka": [
+    "kewra",
+    "mogali"
+   ]
+  },
+  "orange_blossom_water": {
+   "name": "నారింజ పూల నీరు",
+   "aka": [
+    "orange blossom water"
+   ]
+  },
+  "dried_hibiscus": {
+   "name": "ఎండు మందార పూలు",
+   "aka": [
+    "mandara",
+    "hibiscus"
+   ]
+  },
+  "peanuts": {
+   "name": "వేరుశనగ పప్పు (పల్లీలు)",
+   "aka": [
+    "palleelu",
+    "verusenaga",
+    "peanuts",
+    "groundnuts"
+   ]
+  },
+  "cashews": {
+   "name": "జీడిపప్పు",
+   "aka": [
+    "jeedipappu",
+    "cashew",
+    "kaju"
+   ]
+  },
+  "almonds": {
+   "name": "బాదం పప్పు",
+   "aka": [
+    "badam",
+    "almonds"
+   ]
+  },
+  "almond_flour": {
+   "name": "బాదం పిండి",
+   "aka": [
+    "almond flour"
+   ]
+  },
+  "pistachios": {
+   "name": "పిస్తా పప్పు",
+   "aka": [
+    "pista",
+    "pistachios"
+   ]
+  },
+  "walnuts": {
+   "name": "అక్రోట్ (వాల్‌నట్స్)",
+   "aka": [
+    "akrot",
+    "walnuts"
+   ]
+  },
+  "pine_nuts": {
+   "name": "చిల్గోజా (పైన్ నట్స్)",
+   "aka": [
+    "pine nuts",
+    "chilgoza"
+   ]
+  },
+  "pecans": {
+   "name": "పీకాన్ నట్స్",
+   "aka": [
+    "pecans"
+   ]
+  },
+  "candlenuts": {
+   "name": "క్యాండిల్‌నట్స్ (కెమిరి)",
+   "aka": [
+    "candlenuts"
+   ]
+  },
+  "chironji": {
+   "name": "సార పప్పు (చిరోంజీ)",
+   "aka": [
+    "sara pappu",
+    "chironji",
+    "charoli"
+   ]
+  },
+  "makhana": {
+   "name": "మఖానా (తామర గింజలు)",
+   "aka": [
+    "makhana",
+    "lotus seeds",
+    "fox nuts"
+   ]
+  },
+  "sesame_seeds": {
+   "name": "నువ్వులు",
+   "aka": [
+    "nuvvulu",
+    "sesame",
+    "til"
+   ]
+  },
+  "black_sesame_seeds": {
+   "name": "నల్ల నువ్వులు",
+   "aka": [
+    "nalla nuvvulu",
+    "black sesame"
+   ]
+  },
+  "poppy_seeds": {
+   "name": "గసగసాలు",
+   "aka": [
+    "gasagasalu",
+    "khus khus",
+    "poppy seeds"
+   ]
+  },
+  "melon_seeds": {
+   "name": "పుచ్చకాయ గింజలు (మగజ్)",
+   "aka": [
+    "magaz",
+    "melon seeds"
+   ]
+  },
+  "egusi": {
+   "name": "ఎగూసీ (పుచ్చ గింజల పొడి)",
+   "aka": [
+    "egusi"
+   ]
+  },
+  "pumpkin_seeds": {
+   "name": "గుమ్మడి గింజలు",
+   "aka": [
+    "gummadi ginjalu",
+    "pumpkin seeds"
+   ]
+  },
+  "chia_seeds": {
+   "name": "చియా గింజలు",
+   "aka": [
+    "chia seeds"
+   ]
+  },
+  "basil_seeds": {
+   "name": "సబ్జా గింజలు",
+   "aka": [
+    "sabja",
+    "basil seeds"
+   ]
+  },
+  "raisins": {
+   "name": "కిస్మిస్ (ఎండు ద్రాక్ష)",
+   "aka": [
+    "kismis",
+    "endu draksha",
+    "raisins"
+   ]
+  },
+  "dried_apricots": {
+   "name": "ఎండు ఆప్రికాట్లు (ఖుబానీ)",
+   "aka": [
+    "khubani",
+    "dried apricots"
+   ]
+  },
+  "dried_figs": {
+   "name": "అంజీర్ (ఎండు అత్తి పండ్లు)",
+   "aka": [
+    "anjeer",
+    "dried figs"
+   ]
+  },
+  "dried_barberries": {
+   "name": "ఎండు బార్బెర్రీలు (జెరెష్క్)",
+   "aka": [
+    "zereshk",
+    "barberries"
+   ]
+  },
+  "ker_sangri": {
+   "name": "కేర్ సాంగ్రీ (ఎడారి కాయలు)",
+   "aka": [
+    "ker sangri"
+   ]
+  },
+  "water": {
+   "name": "నీళ్ళు",
+   "aka": [
+    "neellu",
+    "water",
+    "నీరు"
+   ]
+  },
+  "ice": {
+   "name": "ఐస్ ముక్కలు",
+   "aka": [
+    "ice"
+   ]
+  },
+  "soda_water": {
+   "name": "సోడా నీళ్ళు",
+   "aka": [
+    "soda water",
+    "soda"
+   ]
+  },
+  "orange_juice": {
+   "name": "నారింజ రసం",
+   "aka": [
+    "orange juice",
+    "batayi rasam"
+   ]
+  },
+  "tea_leaves": {
+   "name": "టీ పొడి",
+   "aka": [
+    "tea podi",
+    "tea",
+    "chai patti"
+   ]
+  },
+  "coffee_powder": {
+   "name": "కాఫీ పొడి (ఫిల్టర్ కాఫీ)",
+   "aka": [
+    "coffee podi",
+    "filter coffee",
+    "coffee"
+   ]
+  },
+  "instant_coffee": {
+   "name": "ఇన్‌స్టంట్ కాఫీ",
+   "aka": [
+    "instant coffee"
+   ]
+  },
+  "red_wine": {
+   "name": "రెడ్ వైన్",
+   "aka": [
+    "red wine"
+   ]
+  },
+  "white_wine": {
+   "name": "వైట్ వైన్",
+   "aka": [
+    "white wine"
+   ]
+  },
+  "beer": {
+   "name": "బీర్",
+   "aka": [
+    "beer"
+   ]
+  },
+  "onion": {
+   "name": "ఉల్లిపాయ",
+   "aka": [
+    "ullipaya",
+    "ullipayalu",
+    "onion"
+   ]
+  },
+  "red_onion": {
+   "name": "ఎర్ర ఉల్లిపాయ",
+   "aka": [
+    "red onion"
+   ]
+  },
+  "shallot": {
+   "name": "చిన్న ఉల్లిపాయలు (సాంబార్ ఉల్లి)",
+   "aka": [
+    "chinna ullipayalu",
+    "shallots",
+    "sambar onion"
+   ]
+  },
+  "spring_onion": {
+   "name": "ఉల్లికాడలు",
+   "aka": [
+    "ullikadalu",
+    "spring onion",
+    "green onion"
+   ]
+  },
+  "leek": {
+   "name": "లీక్స్",
+   "aka": [
+    "leek"
+   ]
+  },
+  "chives": {
+   "name": "చైవ్స్",
+   "aka": [
+    "chives"
+   ]
+  },
+  "garlic": {
+   "name": "వెల్లుల్లి",
+   "aka": [
+    "vellulli",
+    "garlic"
+   ]
+  },
+  "ginger": {
+   "name": "అల్లం",
+   "aka": [
+    "allam",
+    "ginger"
+   ]
+  },
+  "fresh_turmeric": {
+   "name": "పచ్చి పసుపు కొమ్ము",
+   "aka": [
+    "pachi pasupu",
+    "fresh turmeric"
+   ]
+  },
+  "galangal": {
+   "name": "గలంగల్ (థాయ్ అల్లం)",
+   "aka": [
+    "galangal"
+   ]
+  },
+  "potato": {
+   "name": "బంగాళాదుంప (ఆలుగడ్డ)",
+   "aka": [
+    "bangaladumpa",
+    "alugadda",
+    "aloo",
+    "potato"
+   ]
+  },
+  "baby_potato": {
+   "name": "చిన్న బంగాళాదుంపలు",
+   "aka": [
+    "baby potatoes"
+   ]
+  },
+  "sweet_potato": {
+   "name": "చిలగడదుంప",
+   "aka": [
+    "chilagada dumpa",
+    "sweet potato"
+   ]
+  },
+  "carrot": {
+   "name": "క్యారెట్",
+   "aka": [
+    "carrot"
+   ]
+  },
+  "beetroot": {
+   "name": "బీట్‌రూట్",
+   "aka": [
+    "beetroot"
+   ]
+  },
+  "radish": {
+   "name": "ముల్లంగి",
+   "aka": [
+    "mullangi",
+    "radish"
+   ]
+  },
+  "turnip": {
+   "name": "టర్నిప్ (శలగం)",
+   "aka": [
+    "turnip",
+    "shalgam"
+   ]
+  },
+  "parsnip": {
+   "name": "పార్స్‌నిప్ (తెల్ల క్యారెట్)",
+   "aka": [
+    "parsnip"
+   ]
+  },
+  "colocasia": {
+   "name": "చామదుంప",
+   "aka": [
+    "chamadumpa",
+    "arbi",
+    "taro"
+   ]
+  },
+  "elephant_yam": {
+   "name": "కంద",
+   "aka": [
+    "kanda",
+    "suran",
+    "elephant foot yam"
+   ]
+  },
+  "yam": {
+   "name": "పెండలం",
+   "aka": [
+    "pendalam",
+    "yam"
+   ]
+  },
+  "cassava": {
+   "name": "కర్రపెండలం",
+   "aka": [
+    "karra pendalam",
+    "cassava",
+    "tapioca"
+   ]
+  },
+  "lotus_stem": {
+   "name": "తామర కాడ",
+   "aka": [
+    "tamara kada",
+    "lotus stem",
+    "kamal kakdi"
+   ]
+  },
+  "water_chestnut": {
+   "name": "సింఘాడా (వాటర్ చెస్ట్‌నట్)",
+   "aka": [
+    "singhara",
+    "water chestnut"
+   ]
+  },
+  "tomato": {
+   "name": "టమాటా",
+   "aka": [
+    "tamata",
+    "tomato"
+   ]
+  },
+  "cherry_tomato": {
+   "name": "చెర్రీ టమాటాలు",
+   "aka": [
+    "cherry tomatoes"
+   ]
+  },
+  "tomatillo": {
+   "name": "టొమాటియో (పొట్టు ఉన్న పచ్చ టమాటా)",
+   "aka": [
+    "tomatillo"
+   ]
+  },
+  "eggplant": {
+   "name": "పెద్ద వంకాయ (బజ్జీ వంకాయ)",
+   "aka": [
+    "vankaya",
+    "brinjal",
+    "eggplant",
+    "baingan"
+   ]
+  },
+  "small_eggplant": {
+   "name": "గుత్తి వంకాయలు (చిన్న వంకాయలు)",
+   "aka": [
+    "gutti vankaya",
+    "small brinjals"
+   ]
+  },
+  "okra": {
+   "name": "బెండకాయ",
+   "aka": [
+    "bendakaya",
+    "bhindi",
+    "okra",
+    "ladies finger"
+   ]
+  },
+  "bell_pepper": {
+   "name": "క్యాప్సికమ్ (బెంగళూరు మిర్చి)",
+   "aka": [
+    "capsicum",
+    "bell pepper",
+    "simla mirch"
+   ]
+  },
+  "red_bell_pepper": {
+   "name": "ఎర్ర క్యాప్సికమ్",
+   "aka": [
+    "red capsicum",
+    "red bell pepper"
+   ]
+  },
+  "yellow_bell_pepper": {
+   "name": "పసుపు క్యాప్సికమ్",
+   "aka": [
+    "yellow capsicum"
+   ]
+  },
+  "green_chili": {
+   "name": "పచ్చి మిరపకాయ",
+   "aka": [
+    "pachi mirapakaya",
+    "green chilli",
+    "mirchi"
+   ]
+  },
+  "fresh_red_chili": {
+   "name": "పండు మిరపకాయ (తాజా ఎర్ర మిరప)",
+   "aka": [
+    "pandu mirapakaya",
+    "red chilli"
+   ]
+  },
+  "bird_eye_chili": {
+   "name": "చిన్న కారం మిరపకాయలు (బర్డ్స్ ఐ)",
+   "aka": [
+    "bird's eye chili",
+    "thai chili"
+   ]
+  },
+  "bhavnagri_chili": {
+   "name": "బజ్జీ మిరపకాయలు",
+   "aka": [
+    "bajji mirapakaya",
+    "bajji mirchi",
+    "bhavnagri"
+   ]
+  },
+  "jalapeno": {
+   "name": "హలపేనో మిరప",
+   "aka": [
+    "jalapeno"
+   ]
+  },
+  "poblano": {
+   "name": "పొబ్లానో మిరప",
+   "aka": [
+    "poblano"
+   ]
+  },
+  "scotch_bonnet": {
+   "name": "స్కాచ్ బానెట్ మిరప",
+   "aka": [
+    "scotch bonnet",
+    "habanero"
+   ]
+  },
+  "cucumber": {
+   "name": "దోసకాయ (కీర)",
+   "aka": [
+    "dosakaya",
+    "keera",
+    "cucumber"
+   ]
+  },
+  "zucchini": {
+   "name": "జుకినీ",
+   "aka": [
+    "zucchini"
+   ]
+  },
+  "pumpkin": {
+   "name": "గుమ్మడికాయ (తియ్య గుమ్మడి)",
+   "aka": [
+    "gummadikaya",
+    "pumpkin"
+   ]
+  },
+  "butternut_squash": {
+   "name": "బటర్‌నట్ స్క్వాష్",
+   "aka": [
+    "butternut squash"
+   ]
+  },
+  "bottle_gourd": {
+   "name": "సొరకాయ (ఆనపకాయ)",
+   "aka": [
+    "sorakaya",
+    "anapakaya",
+    "bottle gourd",
+    "lauki"
+   ]
+  },
+  "ridge_gourd": {
+   "name": "బీరకాయ",
+   "aka": [
+    "beerakaya",
+    "ridge gourd"
+   ]
+  },
+  "bitter_gourd": {
+   "name": "కాకరకాయ",
+   "aka": [
+    "kakarakaya",
+    "bitter gourd",
+    "karela"
+   ]
+  },
+  "snake_gourd": {
+   "name": "పొట్లకాయ",
+   "aka": [
+    "potlakaya",
+    "snake gourd"
+   ]
+  },
+  "ash_gourd": {
+   "name": "బూడిద గుమ్మడికాయ",
+   "aka": [
+    "boodida gummadikaya",
+    "ash gourd",
+    "petha"
+   ]
+  },
+  "ivy_gourd": {
+   "name": "దొండకాయ",
+   "aka": [
+    "dondakaya",
+    "ivy gourd",
+    "tindora"
+   ]
+  },
+  "pointed_gourd": {
+   "name": "పర్వల్ (కాయ)",
+   "aka": [
+    "parwal",
+    "pointed gourd"
+   ]
+  },
+  "chayote": {
+   "name": "బెంగళూరు వంకాయ (చౌ చౌ)",
+   "aka": [
+    "chow chow",
+    "chayote",
+    "bengaluru vankaya"
+   ]
+  },
+  "drumstick": {
+   "name": "మునగకాయ",
+   "aka": [
+    "munagakaya",
+    "drumstick",
+    "moringa"
+   ]
+  },
+  "raw_banana": {
+   "name": "అరటికాయ",
+   "aka": [
+    "aratikaya",
+    "raw banana",
+    "plantain"
+   ]
+  },
+  "plantain": {
+   "name": "పండిన ప్లాంటెయిన్ (పెద్ద అరటి)",
+   "aka": [
+    "ripe plantain"
+   ]
+  },
+  "banana_flower": {
+   "name": "అరటి పువ్వు",
+   "aka": [
+    "arati puvvu",
+    "banana flower"
+   ]
+  },
+  "raw_jackfruit": {
+   "name": "పనసకాయ (పచ్చి పనస)",
+   "aka": [
+    "panasakaya",
+    "raw jackfruit"
+   ]
+  },
+  "bamboo_shoot": {
+   "name": "వెదురు చిగుళ్ళు",
+   "aka": [
+    "veduru",
+    "bamboo shoots"
+   ]
+  },
+  "sweet_corn": {
+   "name": "మొక్కజొన్న (స్వీట్ కార్న్)",
+   "aka": [
+    "mokkajonna",
+    "sweet corn",
+    "bhutta",
+    "corn"
+   ]
+  },
+  "baby_corn": {
+   "name": "బేబీ కార్న్",
+   "aka": [
+    "baby corn"
+   ]
+  },
+  "cauliflower": {
+   "name": "కాలీఫ్లవర్",
+   "aka": [
+    "cauliflower",
+    "gobi"
+   ]
+  },
+  "cabbage": {
+   "name": "క్యాబేజీ",
+   "aka": [
+    "cabbage"
+   ]
+  },
+  "napa_cabbage": {
+   "name": "చైనీస్ క్యాబేజీ",
+   "aka": [
+    "napa cabbage",
+    "chinese cabbage"
+   ]
+  },
+  "bok_choy": {
+   "name": "బోక్ చాయ్",
+   "aka": [
+    "bok choy",
+    "pak choi"
+   ]
+  },
+  "gai_lan": {
+   "name": "చైనీస్ బ్రోకలీ (గై లాన్)",
+   "aka": [
+    "gai lan"
+   ]
+  },
+  "broccoli": {
+   "name": "బ్రోకలీ",
+   "aka": [
+    "broccoli"
+   ]
+  },
+  "kohlrabi": {
+   "name": "నూల్ కోల్ (కోల్‌రాబీ)",
+   "aka": [
+    "knol khol",
+    "nool kol",
+    "kohlrabi"
+   ]
+  },
+  "green_peas": {
+   "name": "పచ్చి బఠానీలు",
+   "aka": [
+    "batanilu",
+    "green peas",
+    "matar"
+   ]
+  },
+  "french_beans": {
+   "name": "బీన్స్ (ఫ్రెంచ్ బీన్స్)",
+   "aka": [
+    "beans",
+    "french beans"
+   ]
+  },
+  "flat_beans": {
+   "name": "చిక్కుడుకాయ",
+   "aka": [
+    "chikkudukaya",
+    "flat beans",
+    "papdi"
+   ]
+  },
+  "cluster_beans": {
+   "name": "గోరుచిక్కుడు",
+   "aka": [
+    "goruchikkudu",
+    "cluster beans",
+    "gavar"
+   ]
+  },
+  "yardlong_beans": {
+   "name": "బొబ్బర్ల కాయలు (పొడవు బీన్స్)",
+   "aka": [
+    "bobbarla kayalu",
+    "long beans"
+   ]
+  },
+  "bean_sprouts": {
+   "name": "మొలకెత్తిన పెసలు",
+   "aka": [
+    "molakalu",
+    "sprouts",
+    "bean sprouts"
+   ]
+  },
+  "mushroom": {
+   "name": "పుట్టగొడుగులు (మష్రూమ్)",
+   "aka": [
+    "puttagodugulu",
+    "mushroom"
+   ]
+  },
+  "shiitake": {
+   "name": "షిటాకే పుట్టగొడుగులు",
+   "aka": [
+    "shiitake"
+   ]
+  },
+  "dried_shiitake": {
+   "name": "ఎండు షిటాకే పుట్టగొడుగులు",
+   "aka": [
+    "dried shiitake"
+   ]
+  },
+  "oyster_mushroom": {
+   "name": "ఆయిస్టర్ పుట్టగొడుగులు",
+   "aka": [
+    "oyster mushroom"
+   ]
+  },
+  "wood_ear_mushroom": {
+   "name": "వుడ్ ఇయర్ పుట్టగొడుగులు (ఎండువి)",
+   "aka": [
+    "wood ear",
+    "black fungus"
+   ]
+  },
+  "celery": {
+   "name": "సెలెరీ",
+   "aka": [
+    "celery"
+   ]
+  },
+  "fennel_bulb": {
+   "name": "ఫెన్నెల్ దుంప (సోంపు దుంప)",
+   "aka": [
+    "fennel bulb"
+   ]
+  },
+  "asparagus": {
+   "name": "ఆస్పరాగస్ (పిల్లిపీచర)",
+   "aka": [
+    "asparagus",
+    "shatavari"
+   ]
+  },
+  "spinach": {
+   "name": "పాలకూర",
+   "aka": [
+    "palakura",
+    "spinach",
+    "palak"
+   ]
+  },
+  "fenugreek_leaves": {
+   "name": "మెంతి కూర",
+   "aka": [
+    "menthi kura",
+    "methi",
+    "fenugreek leaves"
+   ]
+  },
+  "mustard_greens": {
+   "name": "ఆవ ఆకు కూర (సర్సోం సాగ్)",
+   "aka": [
+    "sarson",
+    "mustard greens"
+   ]
+  },
+  "bathua": {
+   "name": "బథువా (పప్పుకూర)",
+   "aka": [
+    "bathua",
+    "pappu kura"
+   ]
+  },
+  "amaranth_leaves": {
+   "name": "తోటకూర",
+   "aka": [
+    "thotakura",
+    "amaranth leaves"
+   ]
+  },
+  "colocasia_leaves": {
+   "name": "చామ ఆకులు",
+   "aka": [
+    "chama akulu",
+    "colocasia leaves",
+    "patra"
+   ]
+  },
+  "sorrel_leaves": {
+   "name": "గోంగూర",
+   "aka": [
+    "gongura",
+    "sorrel leaves",
+    "punti kura"
+   ]
+  },
+  "moringa_leaves": {
+   "name": "మునగాకు",
+   "aka": [
+    "munagaku",
+    "moringa leaves",
+    "drumstick leaves"
+   ]
+  },
+  "water_spinach": {
+   "name": "కలమీ ఆకుకూర (వాటర్ స్పినాచ్)",
+   "aka": [
+    "kangkong",
+    "water spinach"
+   ]
+  },
+  "jute_leaves": {
+   "name": "జనుము ఆకులు (మొలోఖియా)",
+   "aka": [
+    "molokhia",
+    "jute leaves"
+   ]
+  },
+  "ugu_leaves": {
+   "name": "ఉగు ఆకులు (ఆఫ్రికన్ గుమ్మడి ఆకులు)",
+   "aka": [
+    "ugu"
+   ]
+  },
+  "collard_greens": {
+   "name": "హాక్ ఆకుకూర (కొలార్డ్ గ్రీన్స్)",
+   "aka": [
+    "haak",
+    "collard greens"
+   ]
+  },
+  "kale": {
+   "name": "కేల్",
+   "aka": [
+    "kale"
+   ]
+  },
+  "lettuce": {
+   "name": "లెట్యూస్ (ఐస్‌బర్గ్)",
+   "aka": [
+    "lettuce",
+    "salad leaves"
+   ]
+  },
+  "romaine": {
+   "name": "రొమైన్ లెట్యూస్",
+   "aka": [
+    "romaine"
+   ]
+  },
+  "arugula": {
+   "name": "రాకెట్ ఆకులు (అరుగులా)",
+   "aka": [
+    "rocket",
+    "arugula"
+   ]
+  },
+  "betel_leaves": {
+   "name": "తమలపాకు",
+   "aka": [
+    "tamalapaku",
+    "betel leaves",
+    "paan"
+   ]
+  },
+  "banana_leaf": {
+   "name": "అరటి ఆకు",
+   "aka": [
+    "arati aku",
+    "banana leaf"
+   ]
+  },
+  "coriander_leaves": {
+   "name": "కొత్తిమీర",
+   "aka": [
+    "kothimeera",
+    "coriander leaves",
+    "cilantro",
+    "dhaniya"
+   ]
+  },
+  "mint_leaves": {
+   "name": "పుదీనా",
+   "aka": [
+    "pudina",
+    "mint"
+   ]
+  },
+  "curry_leaves": {
+   "name": "కరివేపాకు",
+   "aka": [
+    "karivepaku",
+    "curry leaves"
+   ]
+  },
+  "dill": {
+   "name": "సోయా కూర (శతపుష్పం)",
+   "aka": [
+    "soya kura",
+    "dill",
+    "suva"
+   ]
+  },
+  "basil": {
+   "name": "బేసిల్ (ఇటాలియన్ తులసి)",
+   "aka": [
+    "basil"
+   ]
+  },
+  "thai_basil": {
+   "name": "థాయ్ బేసిల్",
+   "aka": [
+    "thai basil",
+    "తులసి"
+   ]
+  },
+  "parsley": {
+   "name": "పార్స్లీ",
+   "aka": [
+    "parsley"
+   ]
+  },
+  "rosemary": {
+   "name": "రోజ్‌మేరీ (తాజాది)",
+   "aka": [
+    "rosemary"
+   ]
+  },
+  "thyme": {
+   "name": "థైమ్ (తాజాది)",
+   "aka": [
+    "thyme"
+   ]
+  },
+  "tarragon": {
+   "name": "టారగాన్ (తాజాది)",
+   "aka": [
+    "tarragon"
+   ]
+  },
+  "lemongrass": {
+   "name": "నిమ్మగడ్డి (లెమన్‌గ్రాస్)",
+   "aka": [
+    "nimmagaddi",
+    "lemongrass"
+   ]
+  },
+  "kaffir_lime_leaves": {
+   "name": "కాఫిర్ లైమ్ ఆకులు",
+   "aka": [
+    "kaffir lime leaves"
+   ]
+  },
+  "pandan_leaves": {
+   "name": "పాండన్ ఆకులు (మొగలి ఆకు)",
+   "aka": [
+    "pandan",
+    "screwpine leaves"
+   ]
+  },
+  "lemon": {
+   "name": "నిమ్మకాయ",
+   "aka": [
+    "nimmakaya",
+    "lemon"
+   ]
+  },
+  "lemon_juice": {
+   "name": "నిమ్మరసం",
+   "aka": [
+    "nimmarasam",
+    "lemon juice"
+   ]
+  },
+  "lime": {
+   "name": "చిన్న నిమ్మ (లైమ్)",
+   "aka": [
+    "lime"
+   ]
+  },
+  "lime_juice": {
+   "name": "లైమ్ రసం",
+   "aka": [
+    "lime juice"
+   ]
+  },
+  "orange": {
+   "name": "నారింజ పండు",
+   "aka": [
+    "narinja",
+    "orange",
+    "batayi"
+   ]
+  },
+  "raw_mango": {
+   "name": "మామిడికాయ (పచ్చి మామిడి)",
+   "aka": [
+    "mamidikaya",
+    "raw mango"
+   ]
+  },
+  "mango": {
+   "name": "మామిడి పండు",
+   "aka": [
+    "mamidi pandu",
+    "mango"
+   ]
+  },
+  "banana": {
+   "name": "అరటి పండు",
+   "aka": [
+    "arati pandu",
+    "banana"
+   ]
+  },
+  "apple": {
+   "name": "ఆపిల్",
+   "aka": [
+    "apple",
+    "seb"
+   ]
+  },
+  "pear": {
+   "name": "బేరి పండు",
+   "aka": [
+    "beri pandu",
+    "pear"
+   ]
+  },
+  "pineapple": {
+   "name": "అనాస పండు",
+   "aka": [
+    "anasa",
+    "pineapple"
+   ]
+  },
+  "papaya": {
+   "name": "బొప్పాయి పండు",
+   "aka": [
+    "boppayi",
+    "papaya"
+   ]
+  },
+  "raw_papaya": {
+   "name": "పచ్చి బొప్పాయి",
+   "aka": [
+    "pachi boppayi",
+    "green papaya"
+   ]
+  },
+  "pomegranate": {
+   "name": "దానిమ్మ",
+   "aka": [
+    "danimma",
+    "pomegranate"
+   ]
+  },
+  "grapes": {
+   "name": "ద్రాక్ష",
+   "aka": [
+    "draksha",
+    "grapes"
+   ]
+  },
+  "watermelon": {
+   "name": "పుచ్చకాయ",
+   "aka": [
+    "puchakaya",
+    "watermelon"
+   ]
+  },
+  "muskmelon": {
+   "name": "కర్బూజ",
+   "aka": [
+    "karbuja",
+    "muskmelon"
+   ]
+  },
+  "strawberry": {
+   "name": "స్ట్రాబెర్రీలు",
+   "aka": [
+    "strawberry"
+   ]
+  },
+  "blueberries": {
+   "name": "బ్లూబెర్రీలు",
+   "aka": [
+    "blueberries"
+   ]
+  },
+  "cherries": {
+   "name": "చెర్రీలు",
+   "aka": [
+    "cherries"
+   ]
+  },
+  "peach": {
+   "name": "పీచ్ పండు",
+   "aka": [
+    "peach"
+   ]
+  },
+  "plum": {
+   "name": "ప్లమ్ పండు (ఆలూ బుఖారా)",
+   "aka": [
+    "plum",
+    "aloo bukhara"
+   ]
+  },
+  "guava": {
+   "name": "జామ పండు",
+   "aka": [
+    "jama pandu",
+    "guava"
+   ]
+  },
+  "kiwi": {
+   "name": "కివీ పండు",
+   "aka": [
+    "kiwi"
+   ]
+  },
+  "passion_fruit": {
+   "name": "పాషన్ ఫ్రూట్",
+   "aka": [
+    "passion fruit"
+   ]
+  },
+  "ripe_jackfruit": {
+   "name": "పనస పండు",
+   "aka": [
+    "panasa pandu",
+    "jackfruit"
+   ]
+  },
+  "amla": {
+   "name": "ఉసిరికాయ",
+   "aka": [
+    "usirikaya",
+    "amla",
+    "gooseberry"
+   ]
+  },
+  "avocado": {
+   "name": "అవకాడో (బటర్ ఫ్రూట్)",
+   "aka": [
+    "avocado",
+    "butter fruit"
+   ]
+  },
+  "breadfruit": {
+   "name": "బ్రెడ్‌ఫ్రూట్",
+   "aka": [
+    "breadfruit"
+   ]
+  },
+  "coconut": {
+   "name": "పచ్చి కొబ్బరి తురుము",
+   "aka": [
+    "kobbari",
+    "kobbari turumu",
+    "coconut"
+   ]
+  },
+  "salt": {
+   "name": "ఉప్పు",
+   "aka": [
+    "uppu",
+    "salt"
+   ]
+  },
+  "rock_salt": {
+   "name": "సైంధవ లవణం (రాతి ఉప్పు)",
+   "aka": [
+    "sendha namak",
+    "rock salt",
+    "pink salt"
+   ]
+  },
+  "black_salt": {
+   "name": "నల్ల ఉప్పు (కాలా నమక్)",
+   "aka": [
+    "kala namak",
+    "black salt"
+   ]
+  },
+  "turmeric_powder": {
+   "name": "పసుపు",
+   "aka": [
+    "pasupu",
+    "turmeric",
+    "haldi"
+   ]
+  },
+  "red_chili_powder": {
+   "name": "కారం (ఎర్ర కారం పొడి)",
+   "aka": [
+    "karam",
+    "karam podi",
+    "chilli powder"
+   ]
+  },
+  "kashmiri_chili_powder": {
+   "name": "కాశ్మీరీ కారం",
+   "aka": [
+    "kashmiri chilli powder",
+    "kashmiri mirch"
+   ]
+  },
+  "paprika": {
+   "name": "పాప్రికా (తియ్యనిది)",
+   "aka": [
+    "paprika"
+   ]
+  },
+  "smoked_paprika": {
+   "name": "స్మోక్డ్ పాప్రికా",
+   "aka": [
+    "smoked paprika"
+   ]
+  },
+  "chili_flakes": {
+   "name": "ఎండు మిరప రేకలు (చిల్లీ ఫ్లేక్స్)",
+   "aka": [
+    "chilli flakes"
+   ]
+  },
+  "gochugaru": {
+   "name": "గోచుగారు (కొరియన్ మిరప రేకలు)",
+   "aka": [
+    "gochugaru"
+   ]
+  },
+  "aleppo_pepper": {
+   "name": "అలెప్పో మిరప",
+   "aka": [
+    "aleppo pepper",
+    "pul biber"
+   ]
+  },
+  "chili_powder_blend": {
+   "name": "అమెరికన్ చిల్లీ పౌడర్ (మసాలా మిశ్రమం)",
+   "aka": [
+    "chili powder blend"
+   ]
+  },
+  "dried_red_chili": {
+   "name": "ఎండు మిరపకాయలు",
+   "aka": [
+    "endu mirapakayalu",
+    "dried red chilli",
+    "guntur chilli"
+   ]
+  },
+  "kashmiri_dried_chili": {
+   "name": "కాశ్మీరీ ఎండు మిరపకాయలు",
+   "aka": [
+    "kashmiri chillies"
+   ]
+  },
+  "ancho_chili": {
+   "name": "ఆంచో మిరపకాయలు (ఎండినవి)",
+   "aka": [
+    "ancho"
+   ]
+  },
+  "guajillo_chili": {
+   "name": "గ్వాహియో మిరపకాయలు (ఎండినవి)",
+   "aka": [
+    "guajillo"
+   ]
+  },
+  "sichuan_peppercorns": {
+   "name": "సిచువాన్ మిరియాలు",
+   "aka": [
+    "sichuan pepper",
+    "timur"
+   ]
+  },
+  "tirphal": {
+   "name": "తిర్ఫల్",
+   "aka": [
+    "tirphal",
+    "teppal"
+   ]
+  },
+  "cumin_seeds": {
+   "name": "జీలకర్ర",
+   "aka": [
+    "jeelakarra",
+    "cumin",
+    "jeera"
+   ]
+  },
+  "cumin_powder": {
+   "name": "జీలకర్ర పొడి",
+   "aka": [
+    "jeelakarra podi",
+    "cumin powder"
+   ]
+  },
+  "roasted_cumin_powder": {
+   "name": "వేయించిన జీలకర్ర పొడి",
+   "aka": [
+    "roasted cumin powder",
+    "bhuna jeera"
+   ]
+  },
+  "coriander_seeds": {
+   "name": "ధనియాలు",
+   "aka": [
+    "dhaniyalu",
+    "coriander seeds"
+   ]
+  },
+  "coriander_powder": {
+   "name": "ధనియాల పొడి",
+   "aka": [
+    "dhaniyala podi",
+    "coriander powder"
+   ]
+  },
+  "fennel_seeds": {
+   "name": "సోంపు",
+   "aka": [
+    "sompu",
+    "saunf",
+    "fennel seeds"
+   ]
+  },
+  "fennel_powder": {
+   "name": "సోంపు పొడి",
+   "aka": [
+    "sompu podi",
+    "fennel powder"
+   ]
+  },
+  "fenugreek_seeds": {
+   "name": "మెంతులు",
+   "aka": [
+    "menthulu",
+    "methi seeds",
+    "fenugreek seeds"
+   ]
+  },
+  "kasuri_methi": {
+   "name": "కసూరీ మేథీ (ఎండు మెంతి ఆకు)",
+   "aka": [
+    "kasuri methi"
+   ]
+  },
+  "mustard_seeds": {
+   "name": "ఆవాలు",
+   "aka": [
+    "avalu",
+    "mustard seeds",
+    "rai"
+   ]
+  },
+  "yellow_mustard_seeds": {
+   "name": "పసుపు ఆవాలు",
+   "aka": [
+    "yellow mustard seeds"
+   ]
+  },
+  "mustard_powder": {
+   "name": "ఆవ పిండి",
+   "aka": [
+    "ava pindi",
+    "mustard powder"
+   ]
+  },
+  "nigella_seeds": {
+   "name": "కలోంజీ (నల్ల జీలకర్ర)",
+   "aka": [
+    "kalonji",
+    "nigella",
+    "nalla jeelakarra"
+   ]
+  },
+  "ajwain": {
+   "name": "వాము",
+   "aka": [
+    "vamu",
+    "ajwain",
+    "carom seeds"
+   ]
+  },
+  "shahi_jeera": {
+   "name": "షాజీరా",
+   "aka": [
+    "shahi jeera",
+    "black cumin"
+   ]
+  },
+  "caraway_seeds": {
+   "name": "కారవే గింజలు",
+   "aka": [
+    "caraway"
+   ]
+  },
+  "annatto_seeds": {
+   "name": "అన్నాటో గింజలు (జాఫ్రా)",
+   "aka": [
+    "annatto",
+    "achiote"
+   ]
+  },
+  "juniper_berries": {
+   "name": "జునిపర్ బెర్రీలు",
+   "aka": [
+    "juniper"
+   ]
+  },
+  "black_peppercorns": {
+   "name": "మిరియాలు",
+   "aka": [
+    "miriyalu",
+    "black pepper",
+    "peppercorns"
+   ]
+  },
+  "black_pepper": {
+   "name": "మిరియాల పొడి",
+   "aka": [
+    "miriyala podi",
+    "pepper powder"
+   ]
+  },
+  "white_pepper": {
+   "name": "తెల్ల మిరియాల పొడి",
+   "aka": [
+    "white pepper"
+   ]
+  },
+  "green_cardamom": {
+   "name": "యాలకులు",
+   "aka": [
+    "yalakulu",
+    "elaichi",
+    "cardamom"
+   ]
+  },
+  "cardamom_powder": {
+   "name": "యాలకుల పొడి",
+   "aka": [
+    "yalakula podi",
+    "cardamom powder"
+   ]
+  },
+  "black_cardamom": {
+   "name": "పెద్ద యాలకులు (నల్ల యాలకులు)",
+   "aka": [
+    "black cardamom",
+    "badi elaichi"
+   ]
+  },
+  "cloves": {
+   "name": "లవంగాలు",
+   "aka": [
+    "lavangalu",
+    "cloves"
+   ]
+  },
+  "cinnamon_stick": {
+   "name": "దాల్చిన చెక్క",
+   "aka": [
+    "dalchina chekka",
+    "cinnamon"
+   ]
+  },
+  "cinnamon_powder": {
+   "name": "దాల్చిన చెక్క పొడి",
+   "aka": [
+    "cinnamon powder"
+   ]
+  },
+  "bay_leaf": {
+   "name": "బిర్యానీ ఆకు",
+   "aka": [
+    "biryani aku",
+    "bay leaf",
+    "tej patta"
+   ]
+  },
+  "star_anise": {
+   "name": "అనాస పువ్వు",
+   "aka": [
+    "anasa puvvu",
+    "star anise"
+   ]
+  },
+  "mace": {
+   "name": "జాపత్రి",
+   "aka": [
+    "japatri",
+    "mace"
+   ]
+  },
+  "nutmeg": {
+   "name": "జాజికాయ",
+   "aka": [
+    "jajikaya",
+    "nutmeg"
+   ]
+  },
+  "allspice": {
+   "name": "ఆల్‌స్పైస్",
+   "aka": [
+    "allspice"
+   ]
+  },
+  "dried_rose_petals": {
+   "name": "ఎండు గులాబీ రేకులు",
+   "aka": [
+    "rose petals"
+   ]
+  },
+  "stone_flower": {
+   "name": "రాతి పువ్వు",
+   "aka": [
+    "rathi puvvu",
+    "kalpasi",
+    "stone flower"
+   ]
+  },
+  "dried_lime": {
+   "name": "ఎండు నిమ్మకాయ (లూమీ)",
+   "aka": [
+    "loomi",
+    "dried lime"
+   ]
+  },
+  "kokum": {
+   "name": "కోకుమ్ (ఎండు తొక్క)",
+   "aka": [
+    "kokum"
+   ]
+  },
+  "kudampuli": {
+   "name": "కుడంపులి (మలబార్ చింతపండు)",
+   "aka": [
+    "kudampuli",
+    "malabar tamarind"
+   ]
+  },
+  "amchur": {
+   "name": "ఆమ్‌చూర్ (మామిడికాయ పొడి)",
+   "aka": [
+    "amchur",
+    "mango powder"
+   ]
+  },
+  "anardana": {
+   "name": "ఎండు దానిమ్మ గింజలు (అనార్దానా)",
+   "aka": [
+    "anardana"
+   ]
+  },
+  "sumac": {
+   "name": "సుమాక్",
+   "aka": [
+    "sumac"
+   ]
+  },
+  "dry_ginger_powder": {
+   "name": "శొంఠి పొడి",
+   "aka": [
+    "shonti",
+    "sonti",
+    "dry ginger powder"
+   ]
+  },
+  "asafoetida": {
+   "name": "ఇంగువ",
+   "aka": [
+    "inguva",
+    "hing",
+    "asafoetida"
+   ]
+  },
+  "garlic_powder": {
+   "name": "వెల్లుల్లి పొడి",
+   "aka": [
+    "garlic powder"
+   ]
+  },
+  "onion_powder": {
+   "name": "ఉల్లిపాయ పొడి",
+   "aka": [
+    "onion powder"
+   ]
+  },
+  "dried_oregano": {
+   "name": "ఒరెగానో",
+   "aka": [
+    "oregano"
+   ]
+  },
+  "dried_thyme": {
+   "name": "ఎండు థైమ్",
+   "aka": [
+    "dried thyme"
+   ]
+  },
+  "dried_rosemary": {
+   "name": "ఎండు రోజ్‌మేరీ",
+   "aka": [
+    "dried rosemary"
+   ]
+  },
+  "dried_basil": {
+   "name": "ఎండు బేసిల్",
+   "aka": [
+    "dried basil"
+   ]
+  },
+  "dried_mint": {
+   "name": "ఎండు పుదీనా",
+   "aka": [
+    "dried mint"
+   ]
+  },
+  "dried_sage": {
+   "name": "ఎండు సేజ్",
+   "aka": [
+    "dried sage"
+   ]
+  },
+  "dried_marjoram": {
+   "name": "ఎండు మార్జోరమ్",
+   "aka": [
+    "marjoram"
+   ]
+  },
+  "dried_dill": {
+   "name": "ఎండు సోయా కూర",
+   "aka": [
+    "dried dill"
+   ]
+  },
+  "herbes_de_provence": {
+   "name": "ఎర్బ్ ద ప్రొవాన్స్ (ఫ్రెంచ్ హెర్బ్ మిక్స్)",
+   "aka": [
+    "herbes de provence"
+   ]
+  },
+  "italian_seasoning": {
+   "name": "ఇటాలియన్ సీజనింగ్ (మిక్స్డ్ హెర్బ్స్)",
+   "aka": [
+    "italian seasoning",
+    "mixed herbs"
+   ]
+  },
+  "garam_masala": {
+   "name": "గరం మసాలా",
+   "aka": [
+    "garam masala"
+   ]
+  },
+  "chaat_masala": {
+   "name": "చాట్ మసాలా",
+   "aka": [
+    "chaat masala"
+   ]
+  },
+  "sambar_powder": {
+   "name": "సాంబార్ పొడి",
+   "aka": [
+    "sambar podi",
+    "sambar powder"
+   ]
+  },
+  "rasam_powder": {
+   "name": "రసం పొడి (చారు పొడి)",
+   "aka": [
+    "charu podi",
+    "rasam powder"
+   ]
+  },
+  "goda_masala": {
+   "name": "గోడా మసాలా",
+   "aka": [
+    "goda masala"
+   ]
+  },
+  "pav_bhaji_masala": {
+   "name": "పావ్ భాజీ మసాలా",
+   "aka": [
+    "pav bhaji masala"
+   ]
+  },
+  "chole_masala": {
+   "name": "చోలే మసాలా",
+   "aka": [
+    "chole masala",
+    "chana masala"
+   ]
+  },
+  "biryani_masala": {
+   "name": "బిర్యానీ మసాలా",
+   "aka": [
+    "biryani masala"
+   ]
+  },
+  "tandoori_masala": {
+   "name": "తందూరీ మసాలా",
+   "aka": [
+    "tandoori masala"
+   ]
+  },
+  "meat_masala": {
+   "name": "మీట్ మసాలా (మటన్/చికెన్ మసాలా)",
+   "aka": [
+    "meat masala",
+    "chicken masala",
+    "mutton masala"
+   ]
+  },
+  "panch_phoron": {
+   "name": "పాంచ్ ఫోరన్ (బెంగాలీ ఐదు దినుసులు)",
+   "aka": [
+    "panch phoron"
+   ]
+  },
+  "curry_powder": {
+   "name": "కర్రీ పౌడర్",
+   "aka": [
+    "curry powder"
+   ]
+  },
+  "five_spice_powder": {
+   "name": "చైనీస్ ఫైవ్ స్పైస్ పొడి",
+   "aka": [
+    "five spice"
+   ]
+  },
+  "ras_el_hanout": {
+   "name": "రాస్ ఎల్ హనూత్ (మొరాకో మసాలా)",
+   "aka": [
+    "ras el hanout"
+   ]
+  },
+  "zaatar": {
+   "name": "జాతర్",
+   "aka": [
+    "zaatar"
+   ]
+  },
+  "baharat": {
+   "name": "బహారాత్ (ఏడు దినుసుల మసాలా)",
+   "aka": [
+    "baharat"
+   ]
+  },
+  "berbere": {
+   "name": "బెర్బెరే (ఇథియోపియన్ మసాలా)",
+   "aka": [
+    "berbere"
+   ]
+  },
+  "mitmita": {
+   "name": "మిట్‌మిటా (ఇథియోపియన్ ఘాటు మసాలా)",
+   "aka": [
+    "mitmita"
+   ]
+  },
+  "hawaij": {
+   "name": "హవాయిజ్ (యెమెనీ మసాలా)",
+   "aka": [
+    "hawaij"
+   ]
+  },
+  "advieh": {
+   "name": "అద్వియే (ఇరానీ మసాలా)",
+   "aka": [
+    "advieh"
+   ]
+  },
+  "khmeli_suneli": {
+   "name": "ఖ్మెలీ సునేలీ (జార్జియన్ మసాలా)",
+   "aka": [
+    "khmeli suneli"
+   ]
+  },
+  "shichimi_togarashi": {
+   "name": "షిచిమి తొగరాషి (జపనీస్ మిరప మసాలా)",
+   "aka": [
+    "shichimi togarashi"
+   ]
+  },
+  "cajun_seasoning": {
+   "name": "కేజన్ సీజనింగ్",
+   "aka": [
+    "cajun seasoning"
+   ]
+  },
+  "suya_spice": {
+   "name": "సూయా మసాలా (యాజీ)",
+   "aka": [
+    "suya",
+    "yaji"
+   ]
+  }
+ },
+ "countries": {
+  "IN": {
+   "name": "భారతదేశం",
+   "story": "భారతదేశంలో మసాలాలను పొరలు పొరలుగా వాడి వండుతారు; వేడి నెయ్యిలో లేదా నూనెలో పోపు పెట్టి వాటి సువాసనను మేల్కొలుపుతారు. ప్రతి ప్రాంతానికీ దాని సొంత ముఖ్య ఆహారం ఉంది: ఉత్తరాన గోధుమ రొట్టెలు, చిక్కటి కూరలు అయితే, దక్షిణాన అన్నం, పప్పు, కొబ్బరి. శాకాహార వంటలు ఎంతో వైవిధ్యంగా ఉంటాయి, భోజనం తరచూ పచ్చడి, ఊరగాయ, ఒక తీపితో ముగుస్తుంది."
+  },
+  "PK": {
+   "name": "పాకిస్తాన్",
+   "story": "పాకిస్తానీ వంటలు నిండుగా, కడుపు నింపేలా ఉంటాయి; గోధుమ రొట్టెలు, నెమ్మదిగా ఉడికిన మాంసం కూరలు, సువాసనగల అన్నం వాటికి పునాది. బొగ్గుల మీద కబాబ్‌లు, టిక్కాలు కాలుస్తారు, కడాయి వంటకాలను లోతైన బాణలిలో త్వరగా వండుతారు. భోజనం తరచూ తియ్యటి పాల టీతో లేదా గొప్ప తీపి వంటకంతో ముగుస్తుంది."
+  },
+  "BD": {
+   "name": "బంగ్లాదేశ్",
+   "story": "బంగ్లాదేశ్‌లో అన్నం, చేపలే భోజనానికి గుండె; దేశంలోని ఎన్నో నదులు వాటిని తీర్చిదిద్దాయి. ఆవ నూనె, ఆవాల ముద్ద, పాంచ్ ఫోరన్ అనే ఐదు దినుసుల పోపు వంటకాలకు ఘాటైన, వెచ్చని రుచినిస్తాయి. పప్పు, ఆకుకూరలు, రకరకాల పాల తీపి వంటకాలు రోజువారీ భోజనాన్ని పూర్తి చేస్తాయి."
+  },
+  "LK": {
+   "name": "శ్రీలంక",
+   "story": "శ్రీలంక ఆహారంలో అన్నంతో పాటు రకరకాల కూరలు, సంబోల్‌లు, మల్లుంలు వడ్డిస్తారు; అన్నింటిలో కొబ్బరి, మిరప, కరివేపాకు ఘుమఘుమలాడుతాయి. వేయించిన కర్రీ పొడులు ముదురు, కమ్మని లోతును ఇస్తాయి. పులిసిన బియ్యం పిండితో చేసే హాపర్స్, స్ట్రింగ్ హాపర్స్ (ఇడియప్పం) అందరికీ ఇష్టమైన అల్పాహారాలు."
+  },
+  "NP": {
+   "name": "నేపాల్",
+   "story": "నేపాలీ భోజనం దాల్ భాత్ చుట్టూ తిరుగుతుంది: పప్పు, అన్నం, దానికి తోడు కూరగాయల కూర, పుల్లని ఊరగాయ. పర్వత ప్రాంతాల ప్రభావంతో మోమో అనే కుడుములు, వెచ్చని సూప్‌లు, సిచువాన్ మిరియాలకు బంధువైన నిమ్మ వాసన గల టిమూర్ వేసిన వంటకాలు వచ్చాయి. ఆహారం సరళంగా, పోషకంగా, రోజంతా శక్తినిచ్చేలా ఉంటుంది."
+  },
+  "AF": {
+   "name": "ఆఫ్ఘనిస్తాన్",
+   "story": "ఆఫ్ఘన్ వంటల్లో మసాలాలు మితంగా ఉంటాయి; సువాసనగల పులావ్ అన్నం దీని కేంద్రం, దాని మీద తరచూ క్యారెట్, కిస్మిస్, గింజలు వేస్తారు. రొట్టెలు, కాల్చిన కబాబ్‌లు, మంటూ, ఆషక్ వంటి నింపిన కుడుములు అందరికీ ఇష్టం. పెరుగు, తాజా ఆకులు, ఎండు పండ్లు ఈ వంటకాల్లో అంతటా కనిపిస్తాయి."
+  },
+  "CN": {
+   "name": "చైనా",
+   "story": "చైనా వంటల సంప్రదాయాలు చాలా విస్తారమైనవి: మంటెక్కించే, నాలుక తిమ్మిరెక్కించే సిచువాన్ వంటకాల నుంచి సున్నితమైన కాంటోనీస్ ఆవిరి వంటల వరకు, ఉత్తరాది గోధుమ నూడుల్స్, కుడుముల వరకు. వోక్ (బాణలి) కేంద్రంలో ఉంటుంది; వేయించడానికి, ఉడికించడానికి, ఆవిరి పెట్టడానికి అన్నింటికీ దాన్నే వాడతారు. రుచి, ఆకృతి, రంగుల మధ్య సమతుల్యతే ప్రతి భోజనానికీ దారి చూపుతుంది."
+  },
+  "JP": {
+   "name": "జపాన్",
+   "story": "జపనీస్ వంటలు రుతువులను, పదార్థాల సహజ రుచిని గౌరవిస్తాయి. కొంబు, బొనిటోతో చేసే దాషి రసం సూప్‌లకు, ఉడికించిన వంటకాలకు, నూడుల్స్‌కు కమ్మని లోతును ఇస్తుంది. అన్నమే భోజనానికి పునాది; దానితో పాటు ఊరగాయలు, మిసో సూప్, శ్రద్ధగా వండిన చేపలు లేదా కూరగాయలు ఉంటాయి."
+  },
+  "KR": {
+   "name": "దక్షిణ కొరియా",
+   "story": "కొరియన్ భోజనంలో అన్నం, సూప్, రంగురంగుల బాంచన్ అనే చిన్న చిన్న పక్క వంటకాలు ఒకేసారి వడ్డిస్తారు. పులియబెట్టడం అన్నిచోట్లా ఉంది: కిమ్చీ నుంచి గోచుజాంగ్ మిరప ముద్ద, దోయెన్‌జాంగ్ సోయాబీన్ ముద్ద వరకు. కాల్చిన మాంసాలు, చిక్కటి కూరలు, కలిపి తినే అన్నం గిన్నెలు వారికి ఇష్టమైన సౌఖ్య భోజనాలు."
+  },
+  "TW": {
+   "name": "తైవాన్",
+   "story": "తైవాన్ దాని నైట్ మార్కెట్లకు ప్రసిద్ధి; అక్కడ ఉల్లికాడల పరాటాలు, ఉడికించిన పోర్క్ అన్నం, వేయించిన చికెన్ వంటి చిరుతిళ్ళు అప్పటికప్పుడు చేసి ఇస్తారు. దక్షిణ చైనా మూలాలను స్థానిక పంటలు, సముద్ర ఆహారంతో కలిపి వండుతారు. బీఫ్ నూడుల్ సూప్, బబుల్ టీ దేశమంతా ఇష్టపడే వంటకాలుగా మారాయి."
+  },
+  "TH": {
+   "name": "థాయ్‌లాండ్",
+   "story": "థాయ్ వంటల్లో దాదాపు ప్రతి వంటకంలోనూ తీపి, పులుపు, ఉప్పు, కారం సమతుల్యంగా ఉంటాయి. నిమ్మగడ్డి, గలంగల్, థాయ్ బేసిల్, కాఫిర్ లైమ్ ఆకులు వంటి తాజా ఆకులు కూరలకు, సూప్‌లకు, సలాడ్‌లకు సువాసన ఇస్తాయి. వీధి బండ్లలోనూ ఇళ్ళలోనూ ఫ్రైలు, నూడుల్స్, జిగట అన్నం వండుతారు."
+  },
+  "VN": {
+   "name": "వియత్నాం",
+   "story": "వియత్నామీస్ ఆహారం తేలికగా, తాజాగా ఉంటుంది; ఆకుకూరలు, లైమ్, ఫిష్ సాస్ పొరలుగా కలుస్తాయి. ఫో వంటి సూప్‌లలో, చల్లని సలాడ్‌లలో రైస్ నూడుల్స్ ప్రధానం; బాగెట్ శాండ్‌విచ్‌లు ఫ్రెంచ్ ప్రభావానికి గుర్తు. భోజనంతో తరచూ ఒక బుట్ట తాజా ఆకులు, ఒక డిప్పింగ్ సాస్ వస్తాయి."
+  },
+  "ID": {
+   "name": "ఇండోనేషియా",
+   "story": "వేలాది దీవుల్లో విస్తరించిన ఇండోనేషియా వంటల్లో మిరప, చిన్న ఉల్లిపాయలు, వెల్లుల్లి, సువాసనగల మసాలా ముద్దలు ఘాటుగా ఉంటాయి. అన్నం కేంద్రం; దానితో సంబల్, సాటే, రెండాంగ్ వంటి నెమ్మదిగా ఉడికిన వంటకాలు వడ్డిస్తారు. వేరుశనగ సాస్‌లు, కొబ్బరి పాలు, టెంపే వంటి పులియబెట్టిన సోయా పదార్థాలు లోతును ఇస్తాయి."
+  },
+  "MY": {
+   "name": "మలేషియా",
+   "story": "మలేషియా ఆహారం మలయ్, చైనీస్, భారతీయ సంప్రదాయాలను ఒకే ఉత్సాహభరితమైన భోజనంలో కలుపుతుంది. కొబ్బరి అన్నం నాసి లెమాక్, కారమైన లక్సా నూడుల్ సూప్‌లు, కాల్చిన సాటే రోజువారీ ఇష్టమైనవి. ఘాటైన రొయ్యల పేస్ట్, చింతపండు, పాండన్ ఈ వంటకాలకు ప్రత్యేకమైన రుచినిస్తాయి."
+  },
+  "SG": {
+   "name": "సింగపూర్",
+   "story": "సింగపూర్ హాకర్ సెంటర్లు మలయ్, చైనీస్, భారతీయ, పెరనాకన్ వంటలను ఒకే కప్పు కిందకు తెస్తాయి. చికెన్ రైస్, చిల్లీ క్రాబ్, లక్సా, రోటీ ప్రాటా అందరికీ ఇష్టమైన ముఖ్య వంటకాలు. బయట తినడం అక్కడ జీవన విధానం, ఆహారం దేశమంతా పంచుకునే అభిరుచి."
+  },
+  "PH": {
+   "name": "ఫిలిప్పీన్స్",
+   "story": "ఫిలిపినో వంటల్లో పులుపు, ఉప్పు, తీపి కలయిక అంటే ఇష్టం; తరచూ వెనిగర్, కలమాన్సీ, సోయా సాస్ వాడతారు. అడోబో, సినిగాంగ్, పాన్సిట్ ఇంటింటి క్లాసిక్‌లు, దాదాపు ప్రతి భోజనంతో అన్నం ఉంటుంది. స్పానిష్, చైనీస్, అమెరికన్ ప్రభావాలు దీవుల సంప్రదాయాలతో కలిసిపోయాయి."
+  },
+  "MM": {
+   "name": "మయన్మార్",
+   "story": "బర్మీస్ వంటలు దక్షిణాసియా, ఆగ్నేయాసియాల కూడలిలో ఉన్నాయి. కూరలను ఉల్లిపాయ, వెల్లుల్లి, అల్లంతో నూనెలో నెమ్మదిగా వండుతారు; టీ ఆకుల సలాడ్ వంటి సలాడ్‌లు కరకరలాడుతూ, పుల్లగా, కమ్మగా ఉంటాయి. చేపలు, రైస్ నూడుల్స్‌తో చేసే మొహింగా సూప్ అందరికీ ప్రియమైన అల్పాహారం."
+  },
+  "KH": {
+   "name": "కంబోడియా",
+   "story": "కంబోడియన్ ఆహారం అన్నం, చేపలు, తాజా ఆకుల మీద ఆధారపడుతుంది; రుచులు ఘాటుగా కాకుండా సున్నితంగా సమతుల్యంగా ఉంటాయి. నిమ్మగడ్డి, గలంగల్, పసుపుతో చేసే క్రోయెంగ్ అనే సువాసన ముద్ద ఎన్నో వంటకాలకు రుచినిస్తుంది. ఆవిరిలో ఉడికించే కొబ్బరి చేపల కూర అమోక్ ప్రసిద్ధ ప్రత్యేక వంటకం."
+  },
+  "LB": {
+   "name": "లెబనాన్",
+   "story": "లెబనీస్ వంటల్లో ఆలివ్ నూనె, నిమ్మ, వెల్లుల్లి, గుప్పెళ్ళ కొద్దీ తాజా ఆకులు మెరుస్తాయి. భోజనం తరచూ హమ్మస్, తబ్బూలే, బాబా గనూష్, వేడి రొట్టెలతో కూడిన మెజ్జే పళ్ళెంతో మొదలవుతుంది. ఆ తర్వాత కాల్చిన మాంసాలు, నింపిన కూరగాయలు, పాకంలో ముంచిన పేస్ట్రీలు వస్తాయి."
+  },
+  "TR": {
+   "name": "టర్కీ",
+   "story": "టర్కిష్ వంటలు శతాబ్దాల రాజభవన వంటశాలల నుంచి, పల్లెటూరి వంటల నుంచి వచ్చాయి. కాల్చిన కబాబ్‌లు, నింపిన కూరగాయలు, ఉప్పటి పేస్ట్రీలు, పెరుగుతో చేసే వంటకాలు రోజువారీ ఆహారం. అల్పాహారం ఘనంగా ఉంటుంది, భోజనం తరచూ కడక్ టీ లేదా కాఫీ, ఒక తీపితో ముగుస్తుంది."
+  },
+  "IR": {
+   "name": "ఇరాన్",
+   "story": "పర్షియన్ వంటలు తహ్‌దిగ్ అనే కరకరలాడే బంగారు రంగు అడుగు పొరతో ఉండే సువాసన అన్నానికి ప్రసిద్ధి. ఖోరేష్ అనే నెమ్మదిగా ఉడికే కూరల్లో మాంసాన్ని ఆకులు, పండ్లు, గింజలతో కలిపి సున్నితమైన తీపి-పులుపు సమతుల్యంతో వండుతారు. కుంకుమ పువ్వు, ఎండు నిమ్మ, దానిమ్మ, రోజ్ వాటర్ ఈ వంటలకు సొగసునిస్తాయి."
+  },
+  "SY": {
+   "name": "సిరియా",
+   "story": "సిరియన్ వంటలు గొప్ప లెవాంట్ సంప్రదాయంలో భాగం; మెజ్జే, కాల్చిన మాంసాలు, సువాసన అన్నం వంటకాలు ఉంటాయి. అలెప్పో మిరప, దానిమ్మ పాకం, సుమాక్ వెచ్చదనాన్ని, పులుపును ఇస్తాయి. ఎన్నో రూపాల్లో చేసే కిబ్బే అందరికీ ఇష్టమైన ప్రత్యేక వంటకం."
+  },
+  "IQ": {
+   "name": "ఇరాక్",
+   "story": "ఇరాకీ ఆహారం నిండుగా, హాయిగా ఉంటుంది; రెండు గొప్ప నదుల మధ్య సారవంతమైన నేలలో దాని మూలాలు ఉన్నాయి. నెమ్మదిగా ఉడికిన కూరలతో అన్నం, డోల్మా అనే నింపిన కూరగాయలు, కాల్చిన చేపలు క్లాసిక్‌లు. ఖర్జూరం, ఎండు నిమ్మ, వెచ్చని మసాలా మిశ్రమాలు అంతటా కనిపిస్తాయి."
+  },
+  "JO": {
+   "name": "జోర్డాన్",
+   "story": "జోర్డాన్ వంటల్లో బెడూయిన్ ఆతిథ్యం, లెవాంట్ రుచులు కనిపిస్తాయి. పులియబెట్టి ఎండబెట్టిన పెరుగులో వండిన గొర్రె మాంసాన్ని అన్నం మీద వడ్డించే మన్సాఫ్ ప్రసిద్ధ జాతీయ వంటకం. మెజ్జే, రొట్టెలు, ఆలివ్ నూనె, జాతర్ రోజువారీ భోజనంలో భాగం."
+  },
+  "YE": {
+   "name": "యెమెన్",
+   "story": "యెమెనీ వంటలు సువాసనగా, వెచ్చగా ఉంటాయి; హవాయిజ్ వంటి మసాలా మిశ్రమాలు సూప్‌లకూ కాఫీకీ కూడా వాడతారు. నెమ్మదిగా ఉడికిన మాంసం-అన్నం వంటకాలు, జుగ్ అనే ఘాటైన పచ్చిమిర్చి పచ్చడి, మట్టి పొయ్యిలో కాల్చిన రొట్టెలు ముఖ్యమైనవి. మెంతుల నురగతో పైన అలంకరించిన, మరుగుతున్న సల్తా కూర అందరికీ ఇష్టమైన మధ్యాహ్న భోజనం."
+  },
+  "AE": {
+   "name": "యునైటెడ్ అరబ్ ఎమిరేట్స్",
+   "story": "ఎమిరాటీ వంటలు బెడూయిన్, తీరప్రాంత సంప్రదాయాలను శతాబ్దాల వ్యాపారంతో వచ్చిన మసాలాలతో కలుపుతాయి. మచ్‌బూస్ వంటి అన్నం వంటకాలకు ఎండు నిమ్మ, కుంకుమ పువ్వు, వెచ్చని మసాలాలతో రుచినిస్తారు. ఖర్జూరం, యాలకుల కాఫీ, లుకైమత్ అనే తియ్యని ఉండలు ఆతిథ్యానికి గుర్తులు."
+  },
+  "MA": {
+   "name": "మొరాకో",
+   "story": "మొరాకన్ వంటలు సువాసనగా, పొరలుపొరలుగా ఉంటాయి; నెమ్మదిగా ఉడికే టాజిన్‌లలో మాంసాన్ని పండ్లు, ఆలివ్‌లు లేదా ఉప్పులో ఊరిన నిమ్మతో వండుతారు. కస్కస్ అందరూ కలిసి తినే ఇష్టమైన వంటకం, రాస్ ఎల్ హనూత్ వంటి మసాలా మిశ్రమాలు వెచ్చదనాన్ని ఇస్తాయి. ఎత్తు నుంచి పోసే పుదీనా టీ స్వాగతానికి చిహ్నం."
+  },
+  "EG": {
+   "name": "ఈజిప్ట్",
+   "story": "ఈజిప్షియన్ ఆహారం నిండుగా, ఎక్కువగా శాకాహారంగా ఉంటుంది; బీన్స్, పప్పులు, అన్నం, రొట్టె దానికి పునాది. ఫూల్ మెదామెస్, కోషరీ రోజువారీ ఇష్టమైనవి, ఫావా బీన్స్‌తో చేసే ఫలాఫెల్ తామియా అందరికీ ప్రియమైన వీధి చిరుతిండి. వెల్లుల్లి, జీలకర్ర, ధనియాలు, నిమ్మ ఎన్నో వంటకాలకు రుచినిస్తాయి."
+  },
+  "TN": {
+   "name": "ట్యునీషియా",
+   "story": "ట్యునీషియన్ వంటలు కారానికి ప్రసిద్ధి; హరీసా మిరప ముద్ద కూరలకు, కస్కస్‌కు, గుడ్లకు మంట పుట్టిస్తుంది. ఆలివ్ నూనె, సముద్ర ఆహారం, ఉప్పులో ఊరిన నిమ్మకాయలు దాని మధ్యధరా తీరాన్ని గుర్తుచేస్తాయి. షక్షుకా, బ్రిక్ పేస్ట్రీలు, మసాలా కస్కస్ ప్రసిద్ధ వంటకాలు."
+  },
+  "ET": {
+   "name": "ఇథియోపియా",
+   "story": "ఇథియోపియన్ భోజనాన్ని ఇంజెరా మీద వడ్డిస్తారు; టెఫ్ పిండితో చేసే ఈ మెత్తని, పుల్లని రొట్టె చెంచా పని కూడా చేస్తుంది. వాట్ అనే కూరలను బెర్బెరేతో ఘాటుగా, మసాలా నెయ్యిలో నెమ్మదిగా వండుతారు. ఉపవాస రోజుల సుదీర్ఘ సంప్రదాయం వల్ల చాలా వంటకాలు పూర్తిగా శాకాహారం (వీగన్)."
+  },
+  "NG": {
+   "name": "నైజీరియా",
+   "story": "నైజీరియన్ వంటలు ఘాటుగా, నిండుగా ఉంటాయి; చాలా వంటకాలకు టమాటా, మిరప, పామ్ ఆయిల్ పునాది. జొలోఫ్ అన్నం, పెప్పర్ సూప్‌లు, దంచిన పెండలం వంటి ముద్దలతో తినే చిక్కటి కూరలు రోజువారీ ఆహారం. మసాలా పట్టించి కాల్చిన మాంసం సూయా అందరికీ ఇష్టమైన వీధి ఆహారం."
+  },
+  "GH": {
+   "name": "ఘనా",
+   "story": "ఘనా ఆహారం వెచ్చగా, హాయిగా ఉంటుంది; కర్రపెండలం, ప్లాంటెయిన్, పెండలం, మొక్కజొన్న దాని ముఖ్య ఆహారాలు. వేరుశనగ సూప్, లైట్ సూప్ వంటి చిక్కటి సూప్‌లు, కూరలను ఫుఫు లేదా బంకుతో వడ్డిస్తారు. జొలోఫ్ అన్నం, మసాలా వేసి వేయించిన ప్లాంటెయిన్ కెలెవెలె జాతీయ ఇష్టాలు."
+  },
+  "SN": {
+   "name": "సెనెగల్",
+   "story": "సెనెగలీస్ వంటలు సువాసన అన్నం, చేపల వంటకాలకు, ముఖ్యంగా తియెబూడియెన్‌కు ప్రసిద్ధి. ఉల్లిపాయలు, నిమ్మ, ఆవాలు యాస్సాకు రుచినిస్తాయి; వేరుశనగతో చేసే మాఫే కూర హాయిగా, చిక్కగా ఉంటుంది. భోజనాన్ని తరచూ ఒకే పెద్ద పళ్ళెం నుంచి అందరూ కలిసి తింటారు."
+  },
+  "KE": {
+   "name": "కెన్యా",
+   "story": "కెన్యా వంటలు సరళంగా, తృప్తిగా ఉంటాయి; ఉగాలి అనే గట్టి మొక్కజొన్న ముద్దను కూరలు, ఆకుకూరలతో వడ్డిస్తారు. న్యామా చోమా అనే కాల్చిన మాంసం అందరూ కలిసి ఆనందించే వంటకం. తీరప్రాంత వంటశాలలు కొబ్బరి, మసాలాలను, శతాబ్దాల హిందూ మహాసముద్ర వ్యాపార ప్రభావాలను జోడిస్తాయి."
+  },
+  "ZA": {
+   "name": "దక్షిణ ఆఫ్రికా",
+   "story": "దక్షిణ ఆఫ్రికా ఆహారం ఆఫ్రికన్, డచ్, మలయ్, భారతీయ సంప్రదాయాలను కలుపుతుంది. బ్రాయ్ అనే ఆరుబయట కాల్చే వంట ఒక సామాజిక ఆచారం; బొబోటీ, బన్నీ చౌ, చకలాకా దేశపు వైవిధ్యమైన వారసత్వాన్ని చూపుతాయి. పాప్ అనే మొక్కజొన్న జావ విస్తృతంగా తినే ముఖ్య ఆహారం."
+  },
+  "IT": {
+   "name": "ఇటలీ",
+   "story": "ఇటాలియన్ వంటలు ప్రాంతాన్ని, రుతువును బట్టి ఉంటాయి; కొన్ని మంచి పదార్థాలను సరళంగా వండటమే వాటి పునాది. పాస్తా, రిసోటో, పొలెంటా, బ్రెడ్ ఆధారం కాగా, ఆలివ్ నూనె, టమాటాలు, చీజ్, ఆకులు రుచినిస్తాయి. ప్రతి ప్రాంతం తన సొంత వంటకాలను, సంప్రదాయాలను జాగ్రత్తగా కాపాడుకుంటుంది."
+  },
+  "FR": {
+   "name": "ఫ్రాన్స్",
+   "story": "ఫ్రెంచ్ వంటలు మూల సాస్‌ల నుంచి పేస్ట్రీ వరకు ప్రపంచమంతటా వంట పద్ధతులను తీర్చిదిద్దాయి. ప్రాంతీయ వంటకాలు వెన్నతో నిండిన నార్మండీ వంటల నుంచి ప్రొవాన్స్ ఆకులు, ఆలివ్ నూనె వరకు ఉంటాయి. బ్రెడ్, చీజ్, వైన్ రోజువారీ జీవితంలో భాగం."
+  },
+  "ES": {
+   "name": "స్పెయిన్",
+   "story": "స్పానిష్ వంటలు ఉల్లాసంగా, అందరూ కలిసి తినేలా ఉంటాయి; పంచుకోవడానికే తపాస్, కుటుంబంతో సుదీర్ఘ భోజనాలు. ఆలివ్ నూనె, వెల్లుల్లి, పాప్రికా, కుంకుమ పువ్వు పాయెయా, టోర్టియా, కూరల వంటి వంటకాలకు రుచినిస్తాయి. బాస్క్ సముద్ర ఆహారం నుంచి అండలూసియా చల్లని సూప్‌ల వరకు ప్రతి ప్రాంతానికీ సొంత ప్రత్యేకతలు ఉన్నాయి."
+  },
+  "PT": {
+   "name": "పోర్చుగల్",
+   "story": "పోర్చుగీస్ వంటలు సముద్రాన్ని పండుగ చేసుకుంటాయి; ఉప్పు కాడ్ చేప, సార్డిన్‌లు, సముద్ర ఆహార కూరలు వాటి కేంద్రం. ఆలివ్ నూనె, వెల్లుల్లి, పిరి-పిరి, పొగ పెట్టిన సాసేజ్‌లు రుచినిస్తాయి. కస్టర్డ్ టార్ట్‌లు, గుడ్లతో చేసే తీపి వంటకాలు అందరికీ ఇష్టమైనవి."
+  },
+  "GR": {
+   "name": "గ్రీస్",
+   "story": "గ్రీక్ వంటలకు ఆలివ్ నూనె, తాజా కూరగాయలు, ఆకులు, పప్పుధాన్యాలు, సముద్ర ఆహారం మూలం. మూసాకా, సువ్లాకీ, స్పానకోపిటా, ఫెటా చీజ్‌తో సాదా సలాడ్‌లు క్లాసిక్‌లు. భోజనం తీరిగ్గా, అందరూ పంచుకుంటూ, తరచూ బోలెడు మెజెడెస్‌తో సాగుతుంది."
+  },
+  "DE": {
+   "name": "జర్మనీ",
+   "story": "జర్మన్ వంటలు నిండుగా, హాయిగా ఉంటాయి; రోస్ట్‌లు, సాసేజ్‌లు, బంగాళాదుంపలు, క్యాబేజీ వాటి కేంద్రం. బ్రెడ్ కాల్చడం గర్వకారణమైన సంప్రదాయం, లెక్కలేనన్ని రై, గోధుమ రొట్టెలు, బన్నులు ఉన్నాయి. ప్రాంతీయ వంటకాలు, కుడుములు, పండుగ బేకింగ్ వైవిధ్యాన్ని ఇస్తాయి."
+  },
+  "GB": {
+   "name": "యునైటెడ్ కింగ్‌డమ్",
+   "story": "బ్రిటిష్ వంటలు రోస్ట్‌లు, పైలు, పుడ్డింగ్‌లు, రుతువుల పంటల మీద ఆధారపడతాయి. ఫిష్ అండ్ చిప్స్, ఆదివారం రోస్ట్, స్కోన్‌లతో మధ్యాహ్నపు టీ ప్రియమైన సంప్రదాయాలు. కర్రీ హౌస్‌లు, ప్రపంచ ప్రభావాలు కూడా రోజువారీ ఆహారంలో భాగమయ్యాయి."
+  },
+  "IE": {
+   "name": "ఐర్లాండ్",
+   "story": "ఐరిష్ వంటలు సరళంగా, పోషకంగా ఉంటాయి; బంగాళాదుంపలు, పాల పదార్థాలు, గొర్రె మాంసం, సముద్ర ఆహారం వాటి పునాది. కూరలు, సోడా బ్రెడ్, కోల్‌కానన్ హాయినిచ్చే ముఖ్య వంటకాలు. పచ్చిక మేసే పశువుల నుంచి వచ్చే కమ్మని వెన్న, తాజా పాలు వారికి గర్వకారణం."
+  },
+  "HU": {
+   "name": "హంగేరీ",
+   "story": "హంగేరియన్ వంటలకు పాప్రికాయే గుర్తింపు; తియ్యనిది, కారమైనది రెండూ వాడతారు. గూలాష్, పాప్రికాష్, నింపిన క్యాబేజీ నిండైన క్లాసిక్‌లు, తరచూ కుడుములు లేదా నూడుల్స్‌తో వడ్డిస్తారు. పేస్ట్రీలు, పొరల కేకులు గర్వకారణమైన సంప్రదాయం."
+  },
+  "PL": {
+   "name": "పోలండ్",
+   "story": "పోలిష్ వంటలు హాయిగా, నిండుగా ఉంటాయి; పియరోగీ కుడుములు, చిక్కటి సూప్‌లు, క్యాబేజీ వంటకాలు ఉంటాయి. పులియబెట్టిన క్యాబేజీ, ఊరగాయలు, పుల్లని రై నుంచి వచ్చే పులుపు వాటికి ప్రత్యేకతనిస్తుంది. రై బ్రెడ్, సాసేజ్‌లు, పండుగ బేకింగ్ వేడుకలకు కేంద్రం."
+  },
+  "RU": {
+   "name": "రష్యా",
+   "story": "రష్యన్ వంటలు సుదీర్ఘ చలికాలాల కోసం తయారయ్యాయి; చిక్కటి సూప్‌లు, కుడుములు, నిల్వ చేసిన ఆహారాలు ఉంటాయి. బోర్ష్, పెల్మెనీ, బ్లినీ క్లాసిక్‌లు, తరచూ సోర్ క్రీమ్, సోయా కూరతో వడ్డిస్తారు. ఊరబెట్టిన కూరగాయలు, బక్‌వీట్, నల్లని రై బ్రెడ్ రోజువారీ ముఖ్య ఆహారాలు."
+  },
+  "UA": {
+   "name": "ఉక్రెయిన్",
+   "story": "ఉక్రేనియన్ వంటల్లో ధాన్యాలు, బీట్‌రూట్, క్యాబేజీ, బంగాళాదుంపలు పుష్కలంగా ఉంటాయి. బోర్ష్, వరేనికీ కుడుములు, హోలుబ్‌ట్సీ అనే నింపిన క్యాబేజీ అందరికీ ఇష్టమైన వంటకాలు. బ్రెడ్‌కు ప్రత్యేక స్థానం ఉంది, ముఖ్యంగా పండుగల్లో, అతిథులను ఆహ్వానించేటప్పుడు."
+  },
+  "GE": {
+   "name": "జార్జియా",
+   "story": "జార్జియన్ వంటలు సుప్రా అనే ఘనమైన విందులకు ప్రసిద్ధి. ఖాచాపురి చీజ్ బ్రెడ్, ఖింకాలీ కుడుములు, అక్రోట్‌తో చేసే సాస్‌లు దాని గుర్తింపు వంటకాలు. తాజా ఆకులు, దానిమ్మ, మసాలా మిశ్రమాలు ఆహారానికి స్పష్టమైన, ప్రత్యేకమైన రుచినిస్తాయి."
+  },
+  "SE": {
+   "name": "స్వీడన్",
+   "story": "స్వీడిష్, ఇతర నార్డిక్ వంటలు చిన్న రుతువులను నిల్వ చేయడం, ఉప్పు పట్టించడం, పొగ పెట్టడం ద్వారా పూర్తిగా వాడుకుంటాయి. ఉప్పు పట్టించిన సాల్మన్, ఊరబెట్టిన హెర్రింగ్, మీట్‌బాల్స్, కరకరలాడే రై బ్రెడ్‌లు సంప్రదాయ వంటకాలు. యాలకులు, దాల్చిన చెక్క బన్నులను కాఫీ విరామాల్లో ఆస్వాదిస్తారు."
+  },
+  "NL": {
+   "name": "నెదర్లాండ్స్",
+   "story": "డచ్ వంటలు ఆచరణాత్మకంగా, నిండుగా ఉంటాయి; కూరగాయల మెదుపు స్టాంపాట్, బఠానీ సూప్, చీజ్ ప్రత్యేకం. బేకరీలు, వీధి దుకాణాలు స్ట్రూప్‌వాఫెల్స్, పొఫెర్ట్యెస్, వేయించిన చిరుతిళ్ళు అమ్ముతాయి. వ్యాపార చరిత్ర మసాలాలను, ఇండోనేషియన్ వంటకాలను రోజువారీ డచ్ భోజనంలోకి తెచ్చింది."
+  },
+  "BE": {
+   "name": "బెల్జియం",
+   "story": "బెల్జియన్ వంటలు ఫ్రెంచ్ నైపుణ్యాన్ని నిండైన ఉత్తరాది వంటకాలతో కలుపుతాయి. ఫ్రైస్‌తో మసల్స్, బీర్‌లో ఉడికించిన బీఫ్, వాఫెల్స్ అందరికీ ఇష్టం. చాక్లెట్ తయారీ, బీర్ తయారీ సంప్రదాయాలు దేశానికి గర్వకారణం."
+  },
+  "AT": {
+   "name": "ఆస్ట్రియా",
+   "story": "ఆస్ట్రియన్ వంటలు కాఫీ హౌస్ సంస్కృతికి, సొగసైన పేస్ట్రీలకు ప్రసిద్ధి. వీనర్ ష్నిట్జెల్, గూలాష్, కుడుములు నిండైన ముఖ్య వంటకాలు. స్ట్రూడెల్‌లు, టోర్టేలు, తియ్యని ఈస్ట్ రొట్టెలు సుదీర్ఘ బేకింగ్ సంప్రదాయాన్ని చూపుతాయి."
+  },
+  "CH": {
+   "name": "స్విట్జర్లాండ్",
+   "story": "స్విస్ వంటలు దాని పర్వత ప్రకృతిని, జర్మన్, ఫ్రెంచ్, ఇటాలియన్ ప్రాంతాలను ప్రతిబింబిస్తాయి. చీజ్ కేంద్రం; ఫాండ్యూ, రాక్లెట్‌లో కరిగించి లేదా గ్రాటిన్‌లలో కాల్చి వాడతారు. రోస్టీ బంగాళాదుంప అట్లు, మ్యూస్లీ, చాక్లెట్ ప్రపంచానికి దాని ప్రసిద్ధ కానుకలు."
+  },
+  "US": {
+   "name": "అమెరికా సంయుక్త రాష్ట్రాలు",
+   "story": "అమెరికన్ వంటలు ప్రాంతీయ సంప్రదాయాలు, వలస వచ్చిన వారి వంటల అతుకుల బొంత. బార్బెక్యూ, బర్గర్లు, పైలు, హాయినిచ్చే ఆహారం సదరన్, టెక్స్-మెక్స్, కేజన్ ప్రత్యేకతలతో పక్కపక్కనే ఉంటాయి. డైనర్లు, ఆరుబయట వంటలు, పండుగ విందులు దాని ఆహార సంస్కృతికి కేంద్రం."
+  },
+  "CA": {
+   "name": "కెనడా",
+   "story": "కెనడియన్ వంటలు స్థానిక ఆదివాసీ, ఫ్రెంచ్, బ్రిటిష్, వలస సంప్రదాయాల నుంచి వచ్చాయి. మేపుల్ సిరప్, అడవి చేపలు, వేట మాంసం, పూటీన్, టూర్టియేర్ వంటి నిండైన వంటకాలు ప్రసిద్ధి. ప్రతి ప్రావిన్స్ తన సొంత రుతువుల ప్రత్యేకతలను జోడిస్తుంది."
+  },
+  "MX": {
+   "name": "మెక్సికో",
+   "story": "మెక్సికన్ వంటలు మొక్కజొన్న, బీన్స్, మిరపకాయల మీద ఆధారపడతాయి; సున్నపు నీటిలో నానబెట్టిన మొక్కజొన్న మాసాతో టోర్టియాలు, తమాలేలు చేస్తారు. మోలే వంటి చిక్కటి సాస్‌లు, తాజా సల్సాలు, నెమ్మదిగా ఉడికిన మాంసాలు దాని గుర్తులు. టాకోల నుంచి ఎలోటే వరకు వీధి ఆహారం రోజువారీ జీవితంలో ఉత్సాహభరితమైన భాగం."
+  },
+  "CU": {
+   "name": "క్యూబా",
+   "story": "క్యూబన్ వంటలు స్పానిష్, ఆఫ్రికన్, కరేబియన్ ప్రభావాలను కలిపి వెచ్చని, కమ్మని సౌఖ్య ఆహారంగా మారుస్తాయి. బ్లాక్ బీన్స్‌తో అన్నం, నెమ్మదిగా ఉడికించి చీల్చిన బీఫ్, నిమ్మజాతి మారినేడ్‌తో కాల్చిన పోర్క్ క్లాసిక్‌లు. ఉల్లిపాయ, వెల్లుల్లి, క్యాప్సికమ్‌తో చేసే సోఫ్రిటో ఎన్నో వంటకాలకు పునాది."
+  },
+  "JM": {
+   "name": "జమైకా",
+   "story": "జమైకన్ వంటలు ఘాటుగా, కారంగా ఉంటాయి; ఆల్‌స్పైస్, స్కాచ్ బానెట్ మిరప వాటి గుండె. జెర్క్ చికెన్, ఆకీ అండ్ సాల్ట్‌ఫిష్, కర్రీ గోట్ ప్రసిద్ధ వంటకాలు. కొబ్బరి పాలలో వండే రైస్ అండ్ పీస్ రోజువారీ ముఖ్య ఆహారం."
+  },
+  "PE": {
+   "name": "పెరూ",
+   "story": "పెరూవియన్ వంటలు ఆండీస్, స్పానిష్, ఆఫ్రికన్, చైనీస్, జపనీస్ ప్రభావాలను ఒకచోట చేరుస్తాయి. సెవిచే, లోమో సాల్టాడో, బంగాళాదుంప వంటకాలు స్థానిక పదార్థాలను చాటుతాయి. ఆహీ అనే స్థానిక మిరపకాయలు ఎన్నో వంటకాలకు పండ్ల వాసనతో కూడిన కారాన్ని ఇస్తాయి."
+  },
+  "BR": {
+   "name": "బ్రెజిల్",
+   "story": "బ్రెజిలియన్ వంటలు స్థానిక ఆదివాసీ, పోర్చుగీస్, ఆఫ్రికన్ మూలాలను ప్రతిబింబిస్తాయి. ఫెయ్‌జోవాడా బ్లాక్ బీన్స్ కూర, చురాస్కో కాల్చిన మాంసాలు, చీజ్ బ్రెడ్ జాతీయ ఇష్టాలు. ఉష్ణమండల పండ్లు, కర్రపెండలం, కొబ్బరి విస్తృతంగా వాడతారు, ముఖ్యంగా ఉత్తర, ఈశాన్య ప్రాంతాల్లో."
+  },
+  "AR": {
+   "name": "అర్జెంటీనా",
+   "story": "అర్జెంటీనా వంటలు అసాడోకు ప్రసిద్ధి; కట్టెల మంట మీద కాల్చిన బీఫ్‌ను కుటుంబం, స్నేహితులతో పంచుకుంటారు. చిమిచుర్రి, ఎంపనాడాలు, ఇటాలియన్ ప్రభావం గల పాస్తా, పిజ్జా రోజువారీ ఇష్టాలు. దుల్సే దె లేచే ఎన్నో తీపి వంటకాలకు తియ్యదనాన్ని ఇస్తుంది."
+  },
+  "CO": {
+   "name": "కొలంబియా",
+   "story": "కొలంబియన్ వంటలు తీరం నుంచి పర్వతాల వరకు మారుతాయి కానీ అంతటా నిండుగా ఉంటాయి. అరెపాలు, అహియాకో వంటి చిక్కటి సూప్‌లు, బండేహా పైసా అనే పెద్ద పళ్ళెం క్లాసిక్‌లు. ఉష్ణమండల పండ్లు, ప్లాంటెయిన్‌లు, తాజా పండ్ల రసాలు అన్నిచోట్లా దొరుకుతాయి."
+  },
+  "CL": {
+   "name": "చిలీ",
+   "story": "చిలీ వంటలకు పొడవైన సముద్ర తీరం, సారవంతమైన మధ్య లోయలు వరం. సముద్ర ఆహార కూరలు, ఎంపనాడాలు, మొక్కజొన్నతో చేసే పాస్టెల్ దె చోక్లో అందరికీ ఇష్టం. పెబ్రే వంటి తాజా సల్సాలు ఎన్నో భోజనాలతో వస్తాయి."
+  },
+  "VE": {
+   "name": "వెనిజులా",
+   "story": "వెనిజులన్ వంటలు అరెపా చుట్టూ తిరుగుతాయి; పెనం మీద కాల్చిన ఈ మొక్కజొన్న రొట్టెను చీల్చి రకరకాల పదార్థాలతో నింపుతారు. చీల్చిన బీఫ్, బ్లాక్ బీన్స్, అన్నం, వేయించిన ప్లాంటెయిన్‌తో ఉండే పబెయోన్ క్రియోయో జాతీయ వంటకం. అరటి ఆకుల్లో చుట్టిన అయాకాలు పండుగ సంప్రదాయం."
+  },
+  "AU": {
+   "name": "ఆస్ట్రేలియా",
+   "story": "ఆస్ట్రేలియన్ వంటలు బ్రిటిష్ మూలాలను, స్థానిక ఆదివాసీ పదార్థాలను, బలమైన మధ్యధరా, ఆసియా ప్రభావాలను కలుపుతాయి. బార్బెక్యూలు, తాజా సముద్ర ఆహారం, కేఫ్ సంస్కృతి రోజువారీ జీవితానికి కేంద్రం. మీట్ పైలు, లామింగ్టన్‌లు, పావ్లోవా అందరికీ ఇష్టమైన క్లాసిక్‌లు."
+  },
+  "NZ": {
+   "name": "న్యూజిలాండ్",
+   "story": "న్యూజిలాండ్ వంటలు దాని పొలాలు, తీరాల నుంచి వచ్చే గొర్రె మాంసం, సముద్ర ఆహారం, తాజా పంటలను పండుగ చేసుకుంటాయి. మావోరీల హాంగీ అనే మట్టి పొయ్యి విందు ప్రియమైన సంప్రదాయం. పావ్లోవా, మీట్ పైలు, కివీ పండు తీపి వంటకాలు ప్రసిద్ధ ఇష్టాలు."
+  },
+  "FJ": {
+   "name": "ఫిజీ",
+   "story": "ఫిజియన్ వంటలు దీవుల సంప్రదాయాలను, భారతీయ ప్రభావాలను కలుపుతాయి. నిమ్మ రసం, కొబ్బరి పాలలో నానబెట్టిన పచ్చి చేప కొకోడా దాని గుర్తింపు వంటకం. చామదుంప, కర్రపెండలం వంటి దుంపలు, కూరలు, రోటీ రోజువారీ ముఖ్య ఆహారాలు."
+  },
+  "NO": {
+   "name": "నార్వే",
+   "story": "నార్వేజియన్ ఇంటి వంటలు ఫ్యోర్డ్‌లు, పొలాలు, సుదీర్ఘ చలికాలాల నుంచి పుట్టాయి: ఉప్పు పట్టించి ఎండబెట్టిన చేపలు, గొర్రె మాంసం, దుంప కూరగాయలు, పాల పదార్థాలు. మటన్, క్యాబేజీతో నెమ్మదిగా ఉడికే ఫోరికోల్ ఎంత ఇష్టమంటే దాన్ని జాతీయ వంటకం అంటారు."
+  },
+  "FI": {
+   "name": "ఫిన్లాండ్",
+   "story": "ఫిన్నిష్ ఆహారం సరళంగా, రుతువులను బట్టి ఉంటుంది; రై, బంగాళాదుంపలు, బెర్రీలు, పుట్టగొడుగులు, సరస్సు చేపలు దాని పునాది. కరేలియన్ రై పైలు, క్రీమీ సాల్మన్ సూప్ రోజువారీ ఇష్టాలు, అడవిలో తినదగినవి ఏరుకోవడం జాతీయ కాలక్షేపం."
+  },
+  "DK": {
+   "name": "డెన్మార్క్",
+   "story": "డానిష్ వంటలు తెరిచిన రై శాండ్‌విచ్‌లు, పోర్క్ రోస్ట్‌లు, కమ్మని పేస్ట్రీలకు ప్రసిద్ధి. క్రిస్మస్‌కు కుటుంబాలు రిసాలామాండేతో భోజనం ముగిస్తాయి; ఈ చల్లని అన్నం పాయసంలో ఒక మొత్తం బాదం దాగి ఉంటుంది, అది దొరికినవారికి బహుమతి."
+  }
+ },
+ "cuisines": {
+  "punjabi": {
+   "name": "పంజాబీ",
+   "description": "ఉత్తరాది గోధుమ పొలాల నుంచి వచ్చిన బలమైన, వెన్నతో నిండిన వంటలు; తందూర్‌లో కాల్చిన రొట్టెలు, చిక్కటి పప్పులు, టమాటా నిండిన కూరలు. దాల్ మఖనీ, మక్కీ రోటీతో సర్సోం కా సాగ్, భటూరేతో చోలే గుర్తు చేసుకోండి."
+  },
+  "mughlai": {
+   "name": "మొఘలాయి",
+   "description": "రాజదర్బారు నుంచి వచ్చిన గొప్ప వంటలు; మాంసాన్ని పెరుగు, క్రీమ్, గింజలు, కుంకుమ పువ్వులో నెమ్మదిగా ఉడికిస్తారు. కోర్మాలు, నిహారీ, కబాబ్‌లు, పొరల బిర్యానీలు దీని గుర్తులు."
+  },
+  "awadhi": {
+   "name": "అవధీ",
+   "description": "లక్నో సొగసైన వంటలు, దమ్ పద్ధతికి ప్రసిద్ధి; మూత బిగించి నెమ్మదిగా ఉడికించే ఈ పద్ధతి సువాసనలను మెల్లగా కలుపుతుంది. నోట్లో కరిగే గలౌటీ కబాబ్‌లు, సున్నితమైన కోర్మాలు, సువాసన పులావ్ దీని ప్రత్యేకత."
+  },
+  "rajasthani": {
+   "name": "రాజస్థానీ",
+   "description": "ఎడారి వంటలు; ఎక్కువ రోజులు నిల్వ ఉండే రుచికరమైన వంటకాల కోసం పప్పులు, శనగ పిండి, ఎండు కాయలు, నెయ్యి మీద ఆధారపడతాయి. దాల్ బాటీ చూర్మా, గట్టే కీ సబ్జీ, ఘాటైన లాల్ మాస్ క్లాసిక్‌లు."
+  },
+  "gujarati": {
+   "name": "గుజరాతీ",
+   "description": "ఎక్కువగా శాకాహార వంటలు; తరచూ బెల్లం, కోకుమ్‌తో తీపి, పులుపు, కారం సున్నితంగా సమతుల్యంగా ఉంటాయి. ఢోక్లా, ఖాండ్వీ వంటి ఆవిరి చిరుతిళ్ళు పప్పు, కడీ, నిండైన థాలీ పక్కనే ఉంటాయి."
+  },
+  "maharashtrian": {
+   "name": "మహారాష్ట్ర",
+   "description": "సాదా ఇంటి వరణ్ భాత్ నుంచి ఘాటైన కొల్హాపురీ కూరల వరకు ఉండే వంటలు; తరచూ గోడా మసాలా, వేరుశనగ పప్పుతో రుచి పెడతారు. మిసల్ పావ్, వడా పావ్, పూరణ్ పోళీ (బొబ్బట్లు) అందరికీ ఇష్టమైనవి."
+  },
+  "goan": {
+   "name": "గోవా",
+   "description": "కొబ్బరి, కోకుమ్, వెనిగర్ పోర్చుగీస్ ప్రభావంతో కలిసే తీరప్రాంత వంటలు. పుల్లని విందాలూ, షకూటీ, ఫిష్ కర్రీ రైస్, పొరల తీపి బెబింకా దీని గుర్తులు."
+  },
+  "bengali": {
+   "name": "బెంగాలీ",
+   "description": "ఆవ నూనె, ఆవాల ముద్ద, పాంచ్ ఫోరన్‌తో చేసే సున్నితమైన, పొరల వంటలు; నది చేపలు దీని గుండె. షోర్షే ఇలిష్, కోషా మాంగ్‌షో, రసగుల్లా, మిష్టి దోయి వంటి పాల తీపి వంటకాలు అందరికీ ఇష్టం."
+  },
+  "odia": {
+   "name": "ఒడియా",
+   "description": "తక్కువ నూనెతో, మితమైన మసాలాలతో చేసే వంటలు; అన్నం, పప్పు, కూరగాయలు, సముద్ర ఆహారం మీద దృష్టి. దాల్మా, పఖాల భాత, కాల్చిన పనీర్ తీపి చెన్నా పోడా దీని గుర్తులు."
+  },
+  "bihari": {
+   "name": "బిహారీ",
+   "description": "సత్తు అనే వేయించిన శనగల పిండిని, ఆవ నూనెను ధారాళంగా వాడే మట్టి వాసన గల పల్లెటూరి వంటలు. లిట్టీ చోఖా, సత్తు పరాటా, ఠేకువా క్లాసిక్ వంటకాలు."
+  },
+  "kashmiri": {
+   "name": "కాశ్మీరీ",
+   "description": "సోంపు, శొంఠి, ముదురు ఎర్రని కాశ్మీరీ మిరపను వాడే సువాసన వంటలు; కారం ఎక్కువ లేకుండా రంగు మాత్రం వస్తుంది. రోగన్ జోష్, యఖ్నీ, దమ్ ఆలూ ఆ ప్రాంతపు పండుగ విందు వాజ్వాన్‌కు గుర్తులు."
+  },
+  "hyderabadi": {
+   "name": "హైదరాబాదీ",
+   "description": "మొఘలాయి గొప్పదనం, దక్కన్ మసాలాల కలయిక; పొరల దమ్ బిర్యానీకి ప్రసిద్ధి. హలీమ్, మిర్చీ కా సాలన్, డబుల్ కా మీఠా దీని ప్రత్యేక వంటకాలు."
+  },
+  "andhra": {
+   "name": "ఆంధ్ర",
+   "description": "భారతదేశంలోనే అత్యంత కారమైన వంటల్లో ఒకటి; ఎర్ర, పచ్చి మిరపకాయలు, చింతపండు, నువ్వులతో ఘుమఘుమలాడుతుంది. గోంగూర పచ్చడి, పెసరట్టు, ఘాటైన పప్పు దీని ప్రత్యేక వంటకాలు."
+  },
+  "tamil": {
+   "name": "తమిళ",
+   "description": "చింతపండు, పప్పులు, కరివేపాకు, ఆవాల పోపుతో నిండిన అన్నం ఆధారిత వంటలు. సాంబార్, రసం, ఇడ్లీ, దోసె, పొంగల్ రోజువారీ క్లాసిక్‌లు."
+  },
+  "chettinad": {
+   "name": "చెట్టినాడ్",
+   "description": "చెట్టియార్ సమాజపు ఘాటైన, మిరియాల వంటలు; అనాస పువ్వు, రాతి పువ్వు, మిరియాలు వంటి మసాలాలను అప్పటికప్పుడు వేయించి రుబ్బి వాడతారు. చెట్టినాడ్ చికెన్, కుళంబు కూరలు దీని ప్రసిద్ధ వంటకాలు."
+  },
+  "kerala": {
+   "name": "కేరళ",
+   "description": "కరివేపాకు, మిరియాలు, కొబ్బరి నూనెతో కొబ్బరి నిండిన తీరప్రాంత వంటలు. స్టూతో అప్పం, ఫిష్ మోలీ, అవియల్, అరటి ఆకు మీద వడ్డించే పండుగ విందు సద్య దీని గుర్తులు."
+  },
+  "udupi": {
+   "name": "ఉడుపి & కర్ణాటక",
+   "description": "తీరప్రాంత కర్ణాటకలో ఆలయాల నుంచి పుట్టిన శాకాహార వంటలు, రాష్ట్రంలోని ఇతర వంటకాలతో పాటు. కరకరలాడే దోసెలు, రసం, బిసి బేళే బాత్, కొబ్బరి ఆధారిత కూరలు దీని గుర్తులు."
+  },
+  "northeast-indian": {
+   "name": "ఈశాన్య భారత",
+   "description": "పులియబెట్టిన వెదురు చిగుళ్ళు, పొగ పెట్టిన మాంసాలు, ఘాటైన స్థానిక మిరపకాయలతో తేలికైన, ఆకుల సువాసన గల వంటలు. ఆవిరి మోమోలు, తుక్పా, అస్సామీ చేపల టెంగా, నాగా పోర్క్ వంటకాలు దీని గుర్తులు."
+  },
+  "sindhi": {
+   "name": "సింధీ",
+   "description": "సింధీ సమాజపు నిండైన ఇంటి వంటలు; శనగ పిండి, చింతపండు, నూనెలో వేయించిన రొట్టెలంటే ఇష్టం. సింధీ కడీ, సాయి భాజీ, దాల్ పక్వాన్ అందరికీ ఇష్టమైనవి."
+  },
+  "parsi": {
+   "name": "పార్సీ",
+   "description": "పర్షియన్ మూలాలను గుజరాతీ, తీరప్రాంత భారతీయ రుచులతో కలిపే హాయైన వంటలు; తరచూ తీపి, పులుపు సమతుల్యంగా ఉంటాయి. ధన్సాక్, పాత్ర ని మచ్చీ, అకూరీ వంటి గుడ్డు వంటకాలు దీని గుర్తులు."
+  },
+  "indo-chinese": {
+   "name": "ఇండో-చైనీస్",
+   "description": "చైనీస్ వంటలకు భారతీయ ఘాటైన రూపం; సోయా సాస్, మిరప, వెల్లుల్లి, వెనిగర్‌ను ఎక్కువ మంట మీద కలిపి వేయిస్తారు. చిల్లీ చికెన్, గోబీ మంచూరియా, హక్కా నూడుల్స్ అందరికీ ఇష్టం."
+  },
+  "indian-street": {
+   "name": "భారతీయ వీధి ఆహారం",
+   "description": "దేశమంతటా బండ్ల మీద, దుకాణాల్లో అమ్మే పుల్లని, కరకరలాడే, కారమైన చిరుతిళ్ళు. పానీ పూరీ, భేల్ పూరీ, పావ్ భాజీ, సమోసా, చట్నీలతో పొరలుగా చేసే చాట్ వీటికి ప్రతీకలు."
+  },
+  "pakistani": {
+   "name": "పాకిస్తానీ",
+   "description": "గోధుమ రొట్టెలు, నెమ్మదిగా ఉడికిన మాంసం కూరలు, సువాసన అన్నం మీద ఆధారపడే నిండైన వంటలు. బిర్యానీ, కడాయి, నిహారీ, బొగ్గుల మీద కాల్చిన సీఖ్ కబాబ్‌లు దీని గుర్తులు."
+  },
+  "bangladeshi": {
+   "name": "బంగ్లాదేశీ",
+   "description": "ఆవ నూనె, పచ్చి మిరపకాయలు, పాంచ్ ఫోరన్‌తో అన్నం, చేపల వంటలు. భునా కూరలు, భోర్తా అనే మెదిపిన వంటకాలు, పండుగ కచ్చీ బిర్యానీ అందరికీ ఇష్టం."
+  },
+  "sri-lankan": {
+   "name": "శ్రీలంక",
+   "description": "ముదురుగా వేయించిన కర్రీ పొడులు, కరివేపాకు, పాండన్‌తో కొబ్బరి నిండిన కారమైన వంటలు. రైస్ అండ్ కర్రీ, హాపర్స్, కొత్తు రోటీ, పోల్ సంబోల్ క్లాసిక్‌లు."
+  },
+  "nepali": {
+   "name": "నేపాలీ",
+   "description": "దాల్ భాత్, కూరగాయల కూరలు, పుల్లని అచార్ కేంద్రంగా ఉండే పోషకమైన హిమాలయ వంటలు. మోమో కుడుములు, తుక్పా, టిమూర్ మిరియాలతో రుచి పెట్టిన వంటకాలు దీని గుర్తులు."
+  },
+  "afghan": {
+   "name": "ఆఫ్ఘన్",
+   "description": "సువాసన అన్నం, నింపిన కుడుములకు ప్రసిద్ధి చెందిన మితమైన మసాలా వంటలు. క్యారెట్, కిస్మిస్‌తో కాబూలీ పులావ్, మంటూ, బోలానీ రొట్టెలు, కబాబ్‌లు క్లాసిక్‌లు."
+  },
+  "sichuan": {
+   "name": "సిచువాన్",
+   "description": "సిచువాన్ మిరియాలు, ఎండు మిరపకాయల తిమ్మిరి-కారం కలిసిన మాలా రుచికి ప్రసిద్ధి చెందిన ఘాటైన వంటలు. మాపో టోఫు, కుంగ్ పావ్ చికెన్, డాన్ డాన్ నూడుల్స్ దీని గుర్తులు."
+  },
+  "cantonese": {
+   "name": "కాంటోనీస్",
+   "description": "సహజ రుచులు నిలిచేలా తాజాదనానికి, ఆవిరికి, త్వరగా వేయించడానికి విలువ ఇచ్చే సున్నితమైన వంటలు. డిమ్ సమ్, చార్ సియూ, ఆవిరి చేప, వాంటన్ నూడుల్ సూప్ దీని గుర్తులు."
+  },
+  "northern-chinese": {
+   "name": "ఉత్తర చైనా",
+   "description": "చేత్తో లాగిన నూడుల్స్, కుడుములు, ఆవిరి బన్నులతో గోధుమ ఆధారిత వంటలు. జియావోజీ, రోస్ట్ డక్, ఉల్లికాడల పరాటాలు, నిండైన ఉడికించిన వంటకాలు క్లాసిక్‌లు."
+  },
+  "japanese": {
+   "name": "జపనీస్",
+   "description": "అన్నం, దాషి రసం, సోయా సాస్, మిసో మీద ఆధారపడే రుతువుల, నిశితమైన వంటలు. సుషీ, రామెన్, టెంపురా, టెరియాకీ, హాయినిచ్చే డాన్‌బురి గిన్నెలు దీని గుర్తులు."
+  },
+  "korean": {
+   "name": "కొరియన్",
+   "description": "కిమ్చీ, గోచుజాంగ్, దోయెన్‌జాంగ్ నుంచి వచ్చే ఘాటైన పులియబెట్టిన రుచులు, అన్నం, ఎన్నో పక్క వంటకాలతో. బిబింబాప్, బుల్గోగీ, కిమ్చీ జిగే, టోక్‌బొక్కీ అందరికీ ఇష్టం."
+  },
+  "taiwanese": {
+   "name": "తైవానీస్",
+   "description": "సోయాలో ఉడికిన మాంసాలు, నూడుల్స్, కరకరలాడే చిరుతిళ్ళతో నిండిన నైట్ మార్కెట్ వంటలు. బీఫ్ నూడుల్ సూప్, బ్రేజ్డ్ పోర్క్ రైస్, ఉల్లికాడల పరాటాలు, పాప్‌కార్న్ చికెన్ ప్రతీకలు."
+  },
+  "thai": {
+   "name": "థాయ్",
+   "description": "ఫిష్ సాస్, లైమ్, తాటి బెల్లం, మిరపతో తీపి, పులుపు, ఉప్పు, కారం సమతుల్యం చేసే ఉత్సాహభరితమైన వంటలు. గ్రీన్ కర్రీ, టామ్ యమ్, ప్యాడ్ థాయ్, సోమ్ టామ్ బొప్పాయి సలాడ్ దీని గుర్తులు."
+  },
+  "vietnamese": {
+   "name": "వియత్నామీస్",
+   "description": "ఫిష్ సాస్, లైమ్, రైస్ నూడుల్స్‌తో తాజా ఆకులు నిండిన వంటలు. ఫో, బాన్ మీ, తాజా స్ప్రింగ్ రోల్స్, బూన్ చా క్లాసిక్‌లు."
+  },
+  "indonesian": {
+   "name": "ఇండోనేషియన్",
+   "description": "మిరప, చిన్న ఉల్లి, కొబ్బరి, వేరుశనగతో నిండిన మసాలా ముద్దల వంటలు. నాసి గోరెంగ్, వేరుశనగ సాస్‌తో సాటే, గాడో-గాడో, నెమ్మదిగా ఉడికిన రెండాంగ్ దీని గుర్తులు."
+  },
+  "malaysian": {
+   "name": "మలేషియన్",
+   "description": "కొబ్బరి, రొయ్యల పేస్ట్, చింతపండు, పాండన్‌తో మలయ్, చైనీస్, భారతీయ రుచుల కలయిక. నాసి లెమాక్, లక్సా, సాటే, రోటీ కనాయ్ అందరికీ ఇష్టం."
+  },
+  "singaporean": {
+   "name": "సింగపూరియన్",
+   "description": "చైనీస్, మలయ్, భారతీయ, పెరనాకన్ సంప్రదాయాలను కలిపే హాకర్ సెంటర్ వంటలు. హైనానీస్ చికెన్ రైస్, చిల్లీ క్రాబ్, లక్సా, చార్ క్వే టియో ప్రతీకలు."
+  },
+  "filipino": {
+   "name": "ఫిలిపినో",
+   "description": "వెనిగర్, సోయా సాస్, కలమాన్సీ మీద ఆధారపడే పులుపు-ఉప్పు-తీపి వంటలు. అడోబో, సినిగాంగ్, పాన్సిట్, లుంపియా ఇంటింటి క్లాసిక్‌లు."
+  },
+  "burmese": {
+   "name": "బర్మీస్",
+   "description": "ఫిష్ సాస్, పసుపు, పులియబెట్టిన టీ ఆకులతో రుచి పెట్టిన నూనె నిండిన కూరలు, తాజా సలాడ్‌లు. మొహింగా, టీ ఆకుల సలాడ్, కొబ్బరి నూడుల్ సూప్ ఓన్ నో ఖావో స్వే దీని గుర్తులు."
+  },
+  "cambodian": {
+   "name": "కంబోడియన్",
+   "description": "క్రోయెంగ్ మూలికల ముద్ద, ప్రహోక్, తాజా ఆకులతో సున్నితంగా సమతుల్యం చేసిన వంటలు. ఫిష్ అమోక్, లోక్ లాక్, కుయ్ టియావ్ నూడుల్ సూప్ క్లాసిక్‌లు."
+  },
+  "lebanese": {
+   "name": "లెబనీస్",
+   "description": "ఆలివ్ నూనె, నిమ్మ, వెల్లుల్లి, సుమాక్, తాజా ఆకులతో నిండిన తాజా వంటలు, తరచూ అందరూ పంచుకునే మెజ్జేగా వడ్డిస్తారు. హమ్మస్, తబ్బూలే, ఫత్తూష్, కిబ్బే, షవర్మా దీని గుర్తులు."
+  },
+  "turkish": {
+   "name": "టర్కిష్",
+   "description": "బొగ్గుల కబాబ్‌ల నుంచి ఆలివ్ నూనె కూరగాయలు, పొరలు పొరలుగా ఉండే పేస్ట్రీల వరకు విభిన్నమైన వంటలు. డోనర్, కోఫ్తే, లహ్మాజున్, మెనెమెన్, బక్లావా అందరికీ ఇష్టం."
+  },
+  "persian": {
+   "name": "పర్షియన్",
+   "description": "కుంకుమ పువ్వు, ఎండు నిమ్మ, దానిమ్మ, తాజా ఆకులతో తీపి-పులుపు సమతుల్యం గల సొగసైన వంటలు. తహ్‌దిగ్ అన్నం, ఘోర్మే సబ్జీ, ఫెసెంజాన్, కబాబ్ కూబీదే దీని గుర్తులు."
+  },
+  "syrian": {
+   "name": "సిరియన్",
+   "description": "అలెప్పో మిరప, దానిమ్మ పాకం, వెచ్చని మసాలాలతో నిండిన లెవాంట్ వంటలు. కిబ్బే, ముహమ్మరా, ఫత్తేత్ హమ్మస్, షిష్ బరాక్ క్లాసిక్‌లు."
+  },
+  "iraqi": {
+   "name": "ఇరాకీ",
+   "description": "అన్నం, నెమ్మదిగా ఉడికే కూరలు, ఎండు నిమ్మ, ఖర్జూరంతో నిండైన వంటలు. మస్గూఫ్ కాల్చిన చేప, డోల్మా, కుబ్బా, అన్నంతో కూజీ దీని గుర్తులు."
+  },
+  "jordanian": {
+   "name": "జోర్డానియన్",
+   "description": "గొర్రె మాంసం, పెరుగు, ఆలివ్ నూనె, జాతర్‌తో బెడూయిన్ మూలాలు గల లెవాంట్ వంటలు. మన్సాఫ్, మక్లూబా, సుమాక్ ఉల్లిపాయలతో ముసఖాన్ రొట్టె క్లాసిక్‌లు."
+  },
+  "yemeni": {
+   "name": "యెమెనీ",
+   "description": "హవాయిజ్ మసాలా, ఘాటైన జుగ్ పచ్చడితో రుచి పెట్టిన సువాసన వంటలు. మండీ అన్నం, సల్తా కూర, ఫహ్సా, తేనెలో తడిసిన బింత్ అల్ సహ్న్ దీని గుర్తులు."
+  },
+  "emirati": {
+   "name": "ఎమిరాటీ",
+   "description": "అన్నం, మాంసానికి కుంకుమ పువ్వు, యాలకులు, ఎండు నిమ్మతో సువాసన ఇచ్చే గల్ఫ్ వంటలు. మచ్‌బూస్, హరీస్, బలాలీత్, లుకైమత్ ఉండలు సంప్రదాయ ఇష్టాలు."
+  },
+  "moroccan": {
+   "name": "మొరాకన్",
+   "description": "రాస్ ఎల్ హనూత్ వంటి మసాలా మిశ్రమాలు, ఉప్పులో ఊరిన నిమ్మ, నెమ్మదిగా ఉడికించడం మీద ఆధారపడే సువాసన వంటలు. టాజిన్‌లు, కస్కస్, హరీరా సూప్, పస్తిల్లా దీని గుర్తులు."
+  },
+  "egyptian": {
+   "name": "ఈజిప్షియన్",
+   "description": "ఫావా బీన్స్, పప్పులు, అన్నం, వెల్లుల్లితో నిండైన, ఎక్కువగా శాకాహార వంటలు. కోషరీ, ఫూల్ మెదామెస్, తామియా, మొలోఖియా క్లాసిక్‌లు."
+  },
+  "tunisian": {
+   "name": "ట్యునీషియన్",
+   "description": "హరీసా, కారవే, ఆలివ్ నూనెతో మంట పుట్టించే ఉత్సాహభరితమైన మధ్యధరా వంటలు. షక్షుకా, లబ్లబీ శనగల సూప్, బ్రిక్ పేస్ట్రీలు, చేపల కస్కస్ దీని గుర్తులు."
+  },
+  "ethiopian": {
+   "name": "ఇథియోపియన్",
+   "description": "బెర్బెరే, నిటర్ కిబ్బే (మసాలా నెయ్యి)తో ఘాటుగా వండిన కూరలు, పుల్లని టెఫ్ ఇంజెరా మీద వడ్డిస్తారు. డోరో వాట్, మిసిర్ వాట్, షిరో క్లాసిక్‌లు, ఉపవాసపు శాకాహార వంటకాలు ఎన్నో."
+  },
+  "nigerian": {
+   "name": "నైజీరియన్",
+   "description": "టమాటా-మిరప ఆధారం, పామ్ ఆయిల్, పొగ వాసన మసాలాలతో ఘాటైన వంటలు. జొలోఫ్ అన్నం, ఎగూసీ సూప్, పెప్పర్ సూప్, సూయా అందరికీ ఇష్టం."
+  },
+  "ghanaian": {
+   "name": "ఘనాయన్",
+   "description": "కర్రపెండలం, ప్లాంటెయిన్, పెండలం, వేరుశనగ నిండిన సూప్‌ల మీద ఆధారపడే హాయైన వంటలు. ఫుఫుతో వేరుశనగ సూప్, రెడ్-రెడ్ బీన్స్ కూర, వాకే, కెలెవెలె దీని గుర్తులు."
+  },
+  "senegalese": {
+   "name": "సెనెగలీస్",
+   "description": "చేపలు, అన్నం, ఉల్లిపాయలు, వేరుశనగతో సువాసనగల పశ్చిమ ఆఫ్రికా వంటలు. తియెబూడియెన్, చికెన్ యాస్సా, వేరుశనగ మాఫే జాతీయ ఇష్టాలు."
+  },
+  "kenyan": {
+   "name": "కెన్యన్",
+   "description": "మొక్కజొన్న, ఆకుకూరలు, కాల్చిన మాంసం మీద ఆధారపడే సరళమైన, తృప్తినిచ్చే వంటలు, స్వాహిలీ తీరప్రాంత మసాలాలతో. సుకుమా వికీతో ఉగాలి, న్యామా చోమా, పిలావ్ క్లాసిక్‌లు."
+  },
+  "south-african": {
+   "name": "దక్షిణ ఆఫ్రికన్",
+   "description": "ఆఫ్రికన్, కేప్ మలయ్, డచ్, భారతీయ ప్రభావాలను కలిపే ఇంద్రధనుస్సు వంటలు. బొబోటీ, బన్నీ చౌ, చకలాకా, పాప్‌తో బ్రాయ్ మాంసాలు దీని గుర్తులు."
+  },
+  "italian": {
+   "name": "ఇటాలియన్",
+   "description": "ఆలివ్ నూనె, టమాటాల నుంచి నిల్వ చేసిన చీజ్‌ల వరకు మంచి పదార్థాలను మెరిపించే ప్రాంతీయ వంటలు. పాస్తా, రిసోటో, పిజ్జా, మినెస్ట్రోనే, టిరమిసు అందరికీ ఇష్టమైన క్లాసిక్‌లు."
+  },
+  "french": {
+   "name": "ఫ్రెంచ్",
+   "description": "వెన్న, వైన్, ఆకులు, శ్రద్ధగా చేసే సాస్‌ల మీద ఆధారపడే పద్ధతి ప్రధానమైన వంటలు. కోక్ ఓ వాన్, రాటటూయ్, కీష్, క్రేప్‌లు, క్రీమ్ బ్రూలే దీని గుర్తులు."
+  },
+  "spanish": {
+   "name": "స్పానిష్",
+   "description": "ఆలివ్ నూనె, వెల్లుల్లి, స్మోక్డ్ పాప్రికా, కుంకుమ పువ్వుతో అందరూ కలిసి తినే వంటలు. పాయెయా, టోర్టియా ఎస్పాన్యోలా, గజ్పాచో, పంచుకునే తపాస్ క్లాసిక్‌లు."
+  },
+  "portuguese": {
+   "name": "పోర్చుగీస్",
+   "description": "ఉప్పు కాడ్ చేప, ఆలివ్ నూనె, వెల్లుల్లి, పిరి-పిరితో సముద్రం మీద దృష్టి పెట్టే వంటలు. బకలావ్ వంటకాలు, కాల్డో వెర్డే సూప్, పాస్టెయిస్ దె నాటా దీని గుర్తులు."
+  },
+  "greek": {
+   "name": "గ్రీక్",
+   "description": "ఆలివ్ నూనె, నిమ్మ, ఒరెగానో, ఫెటా, బోలెడు కూరగాయలతో మధ్యధరా వంటలు. మూసాకా, సువ్లాకీ, స్పానకోపిటా, హోరియాటికీ సలాడ్ క్లాసిక్‌లు."
+  },
+  "german": {
+   "name": "జర్మన్",
+   "description": "రోస్ట్‌లు, సాసేజ్‌లు, బంగాళాదుంపలు, క్యాబేజీ, కుడుములతో నిండైన వంటలు, గర్వించదగిన బేకింగ్ సంప్రదాయం కూడా. ష్నిట్జెల్, జావర్‌బ్రాటెన్, స్పేట్జెల్, ప్రెట్జెల్‌లు అందరికీ ఇష్టం."
+  },
+  "british": {
+   "name": "బ్రిటిష్",
+   "description": "రోస్ట్‌లు, పైలు, పుడ్డింగ్‌లు, టీ సమయపు బేకింగ్‌తో హాయైన వంటలు. ఫిష్ అండ్ చిప్స్, షెపర్డ్స్ పై, ఆదివారం రోస్ట్, స్కోన్‌లు దీని గుర్తులు."
+  },
+  "irish": {
+   "name": "ఐరిష్",
+   "description": "బంగాళాదుంపలు, వెన్న, గొర్రె మాంసం, సముద్ర ఆహారాన్ని పండుగ చేసుకునే పోషకమైన వంటలు. ఐరిష్ స్టూ, కోల్‌కానన్, బాక్స్టీ, సోడా బ్రెడ్ క్లాసిక్‌లు."
+  },
+  "hungarian": {
+   "name": "హంగేరియన్",
+   "description": "పాప్రికా, ఉల్లిపాయలు, కొవ్వు లేదా నూనె మీద ఆధారపడే నిండైన వంటలు. గూలాష్, చికెన్ పాప్రికాష్, లాంగోష్, పొరల కేకులు దీని గుర్తులు."
+  },
+  "polish": {
+   "name": "పోలిష్",
+   "description": "కుడుములు, క్యాబేజీ, బంగాళాదుంపలు, పుల్లని పులియబెట్టిన రుచులతో హాయైన వంటలు. పియరోగీ, బిగోస్, జురెక్ సూప్, గోవోంప్కీ అందరికీ ఇష్టం."
+  },
+  "russian": {
+   "name": "రష్యన్",
+   "description": "బీట్‌రూట్, క్యాబేజీ, బక్‌వీట్, సోయా కూర, సోర్ క్రీమ్‌తో చల్లని వాతావరణానికి తగిన నిండైన వంటలు. బోర్ష్, పెల్మెనీ, బ్లినీ, బీఫ్ స్ట్రోగనాఫ్ క్లాసిక్‌లు."
+  },
+  "ukrainian": {
+   "name": "ఉక్రేనియన్",
+   "description": "బీట్‌రూట్, ధాన్యాలు, క్యాబేజీ, బంగాళాదుంపలతో గొప్ప ఇంటి వంటలు. బోర్ష్, వరేనికీ, హోలుబ్‌ట్సీ, సిర్నికీ అందరికీ ప్రియమైనవి."
+  },
+  "georgian": {
+   "name": "జార్జియన్",
+   "description": "అక్రోట్, తాజా ఆకులు, దానిమ్మ, ఖ్మెలీ సునేలీ వంటి మసాలా మిశ్రమాలకు ప్రసిద్ధి చెందిన విందు వంటలు. ఖాచాపురి, ఖింకాలీ, ప్ఖాలీ, బద్రిజానీ దీని గుర్తులు."
+  },
+  "nordic": {
+   "name": "నార్డిక్",
+   "description": "చేపలు, రై, దుంప కూరగాయలు, ఉప్పు పట్టించడం, పొగ పెట్టడం, ఊరబెట్టడం ద్వారా నిల్వ చేయడం కేంద్రంగా ఉండే రుతువుల స్కాండినేవియన్ వంటలు. గ్రావ్‌లాక్స్, మీట్‌బాల్స్, తెరిచిన శాండ్‌విచ్‌లు, యాలకుల బన్నులు క్లాసిక్‌లు."
+  },
+  "dutch": {
+   "name": "డచ్",
+   "description": "బంగాళాదుంపలు, చీజ్, హాయైన కూరలతో ఆచరణాత్మకమైన, నిండైన వంటలు. స్టాంపాట్, ఎర్వ్‌టెన్‌సూప్, పొఫెర్ట్యెస్, స్ట్రూప్‌వాఫెల్స్ అందరికీ ఇష్టం."
+  },
+  "belgian": {
+   "name": "బెల్జియన్",
+   "description": "ఫ్రెంచ్ నైపుణ్యంతో నిండైన వంటలు, కూరల్లో తరచూ బీర్ వాడతారు. మూల్-ఫ్రీట్, కార్బొనాడ్ ఫ్లామాండ్, వాఫెల్స్, నాణ్యమైన చాక్లెట్ దీని గుర్తులు."
+  },
+  "austrian": {
+   "name": "ఆస్ట్రియన్",
+   "description": "బ్రెడ్ పొడి పట్టించిన మాంసాలు, కుడుములు, ఘనమైన పేస్ట్రీలకు ప్రసిద్ధి చెందిన కాఫీ హౌస్ వంటలు. వీనర్ ష్నిట్జెల్, టాఫెల్‌స్పిట్జ్, ఆపిల్ స్ట్రూడెల్, జాఖర్‌టోర్టే క్లాసిక్‌లు."
+  },
+  "swiss": {
+   "name": "స్విస్",
+   "description": "చీజ్, బంగాళాదుంపలు, పాల పదార్థాల చుట్టూ తిరిగే ఆల్ప్స్ పర్వత వంటలు. ఫాండ్యూ, రాక్లెట్, రోస్టీ, బిర్ఖర్ మ్యూస్లీ దీని గుర్తులు."
+  },
+  "american": {
+   "name": "అమెరికన్",
+   "description": "హాయినిచ్చే ఆహారం, ప్రాంతీయ సంప్రదాయాల కలగలుపు. బర్గర్లు, మాక్ అండ్ చీజ్, పాన్‌కేక్‌లు, చిల్లీ, ఆపిల్ పై క్లాసిక్‌లు."
+  },
+  "southern-us": {
+   "name": "అమెరికా దక్షిణాది",
+   "description": "నెమ్మదిగా ఉడికిన ఆకుకూరలు, మొక్కజొన్న పిండి, మజ్జిగ, పొగ వాసన బార్బెక్యూతో మనసుకు హత్తుకునే వంటలు. ఫ్రైడ్ చికెన్, గ్రేవీతో బిస్కెట్లు, కార్న్‌బ్రెడ్, పీచ్ కాబ్లర్ దీని గుర్తులు."
+  },
+  "cajun-creole": {
+   "name": "కేజన్ & క్రియోల్",
+   "description": "ముదురు రూ, ఉల్లిపాయ, సెలెరీ, క్యాప్సికమ్ అనే \"పవిత్ర త్రయం\" మీద ఆధారపడే లూయిసియానా వంటలు. గంబో, జంబలాయా, ఎటూఫే, రెడ్ బీన్స్ అండ్ రైస్ క్లాసిక్‌లు."
+  },
+  "canadian": {
+   "name": "కెనడియన్",
+   "description": "ఫ్రెంచ్, బ్రిటిష్, ఆదివాసీ మూలాలు, మేపుల్ ప్రేమతో రూపుదిద్దుకున్న నిండైన వంటలు. పూటీన్, టూర్టియేర్, బటర్ టార్ట్‌లు, నానైమో బార్లు అందరికీ ఇష్టం."
+  },
+  "mexican": {
+   "name": "మెక్సికన్",
+   "description": "మొక్కజొన్న మాసా, బీన్స్, రకరకాల తాజా, ఎండు మిరపకాయల మీద ఆధారపడే ఉత్సాహభరితమైన వంటలు. టాకోలు, ఎంచిలాడాలు, మోలే, తమాలేలు, పోజోలే దీని గుర్తులు."
+  },
+  "cuban": {
+   "name": "క్యూబన్",
+   "description": "సోఫ్రిటో, జీలకర్ర, నిమ్మజాతి పండ్లు, వెల్లుల్లి మీద ఆధారపడే కమ్మని కరేబియన్ వంటలు. రోపా వియేహా, బ్లాక్ బీన్స్ అండ్ రైస్, లెచోన్ అసాడో, క్యూబన్ శాండ్‌విచ్‌లు క్లాసిక్‌లు."
+  },
+  "jamaican": {
+   "name": "జమైకన్",
+   "description": "స్కాచ్ బానెట్ మిరప, ఆల్‌స్పైస్, థైమ్‌తో మంట పుట్టించే ఘాటైన దీవి వంటలు. జెర్క్ చికెన్, ఆకీ అండ్ సాల్ట్‌ఫిష్, కర్రీ గోట్, రైస్ అండ్ పీస్ దీని గుర్తులు."
+  },
+  "peruvian": {
+   "name": "పెరూవియన్",
+   "description": "ఆండీస్ పదార్థాలను స్పానిష్, చైనీస్, జపనీస్ ప్రభావంతో కలిపే విభిన్న వంటలు, ఆహీ మిరప, లైమ్‌తో వెలిగిపోతాయి. సెవిచే, లోమో సాల్టాడో, ఆహీ దె గయీనా, కౌసా క్లాసిక్‌లు."
+  },
+  "brazilian": {
+   "name": "బ్రెజిలియన్",
+   "description": "బ్లాక్ బీన్స్, కర్రపెండలం, కొబ్బరితో ఆదివాసీ, పోర్చుగీస్, ఆఫ్రికన్ సంప్రదాయాల్లో పాతుకుపోయిన ధారాళమైన వంటలు. ఫెయ్‌జోవాడా, పావ్ దె కేజో, మొకేకా, బ్రిగడెయిరోలు అందరికీ ఇష్టం."
+  },
+  "argentine": {
+   "name": "అర్జెంటీనియన్",
+   "description": "కట్టెల మంట మీద కాల్చిన బీఫ్‌కు, ఆకుల చిమిచుర్రికి ప్రసిద్ధి చెందిన గ్రిల్ వంటలు. అసాడో, ఎంపనాడాలు, మిలనేసా, దుల్సే దె లేచే తీపి వంటకాలు దీని గుర్తులు."
+  },
+  "colombian": {
+   "name": "కొలంబియన్",
+   "description": "మొక్కజొన్న, ప్లాంటెయిన్, బీన్స్, ఉష్ణమండల పండ్లతో నిండైన వంటలు. అరెపాలు, అహియాకో, బండేహా పైసా, ఎంపనాడాలు క్లాసిక్‌లు."
+  },
+  "chilean": {
+   "name": "చిలియన్",
+   "description": "సముద్ర ఆహారం, మొక్కజొన్న, తాజా సల్సాలతో తీర, లోయ ప్రాంతాల వంటలు. పాస్టెల్ దె చోక్లో, ఎంపనాడాస్ దె పినో, కాజువేలా, పెబ్రే అందరికీ ఇష్టం."
+  },
+  "venezuelan": {
+   "name": "వెనిజులన్",
+   "description": "పెనం మీద కాల్చిన అరెపా కేంద్రంగా ఉండే మొక్కజొన్న వంటలు. పబెయోన్ క్రియోయో, కచాపాలు, టెకెన్యోలు, పండుగ అయాకాలు దీని గుర్తులు."
+  },
+  "australian": {
+   "name": "ఆస్ట్రేలియన్",
+   "description": "బ్రిటిష్ మూలాలను మధ్యధరా, ఆసియా రుచులతో, బోలెడు బార్బెక్యూతో కలిపే తీరికైన వంటలు. మీట్ పైలు, లామింగ్టన్‌లు, పావ్లోవా, కాల్చిన సముద్ర ఆహారం అందరికీ ఇష్టం."
+  },
+  "new-zealand": {
+   "name": "న్యూజిలాండ్",
+   "description": "గొర్రె మాంసం, సముద్ర ఆహారం, పాల పదార్థాలతో తాజా వంటలు, మావోరీ మట్టి పొయ్యి సంప్రదాయాలతో పాటు. హాంగీ, రోస్ట్ ల్యాంబ్, పావ్లోవా, హోకీ పోకీ ఐస్ క్రీమ్ క్లాసిక్‌లు."
+  },
+  "fijian": {
+   "name": "ఫిజియన్",
+   "description": "కొబ్బరి, దుంపలు, తాజా చేపలతో దీవి వంటలు, ఇండో-ఫిజియన్ కూరల బలమైన ప్రభావంతో. కొకోడా, లోవో మట్టి పొయ్యి విందులు, కూరతో రోటీ దీని గుర్తులు."
+  }
+ },
+ "substitutions": {
+  "sub_curd": {
+   "options": [
+    "వడకట్టిన పెరుగు (గ్రీక్ యోగర్ట్)లో కొద్దిగా నీళ్ళు లేదా పాలు కలిపి పలుచన చేయండి.",
+    "మారినేడ్ కోసం: 1 కప్పు పాలు + 1 టేబుల్‌స్పూన్ నిమ్మరసం కలిపి 10 నిమిషాలు ఉంచండి.",
+    "పాలు లేకుండా: చిక్కటి కొబ్బరి పాలలో కొద్దిగా లైమ్ రసం పిండండి."
+   ]
+  },
+  "sub_greek_yogurt": {
+   "options": [
+    "సాదా పెరుగును పల్చటి గుడ్డలో కట్టి 2-3 గంటలు వేలాడదీసి నీరు కారిపోనివ్వండి."
+   ]
+  },
+  "sub_ghee": {
+   "options": [
+    "ఉప్పు లేని వెన్న: నురగ ఆగే వరకు సన్నని మంట మీద కాచండి, కమ్మని రుచి వస్తుంది.",
+    "పోపు కోసం సాదా నూనె సరిపోతుంది; రుచి కొంచెం తేలికగా ఉంటుంది.",
+    "వీగన్: కొబ్బరి నూనె, ముఖ్యంగా దక్షిణాది వంటకాల్లో."
+   ]
+  },
+  "sub_butter": {
+   "options": [
+    "నెయ్యి 3/4 వంతు మాత్రమే వాడండి.",
+    "వేయించడానికి: ఆలివ్ నూనె లేదా సాదా నూనె."
+   ]
+  },
+  "sub_unsalted_butter": {
+   "options": [
+    "ఉప్పు వెన్న వాడండి, ప్రతి 50 గ్రా.కు వంటకంలో ఉప్పు ఒక చిటికెడు తగ్గించండి."
+   ]
+  },
+  "sub_fresh_cream": {
+   "options": [
+    "ప్రతి 1/4 కప్పు క్రీమ్‌కు 2 టేబుల్‌స్పూన్ల జీడిపప్పును వేడి నీటిలో నానబెట్టి 3 టేబుల్‌స్పూన్ల పాలతో మెత్తగా రుబ్బండి.",
+    "పాలు లేని కూర కోసం చిక్కటి కొబ్బరి క్రీమ్.",
+    "1 టేబుల్‌స్పూన్ కరిగించిన వెన్నను 3 టేబుల్‌స్పూన్ల పాలలో గిలకొట్టండి (విప్ చేయడానికి పనికిరాదు)."
+   ]
+  },
+  "sub_heavy_cream": {
+   "options": [
+    "వంటలో ఫ్రెష్ క్రీమ్ సరిపోతుంది; విప్ చేయాలంటే కనీసం 30% కొవ్వు ఉండాలి.",
+    "సాస్‌ల కోసం 1 భాగం కరిగించిన వెన్నను 3 భాగాల పాలతో కలపండి."
+   ]
+  },
+  "sub_coconut_milk": {
+   "options": [
+    "1 కప్పు కొబ్బరి తురుమును 1 కప్పు గోరువెచ్చని నీటితో రుబ్బి వడకట్టండి.",
+    "1 టేబుల్‌స్పూన్ ఎండు కొబ్బరి పొడిని 1/2 కప్పు వేడి నీటితో రుబ్బి వడకట్టండి.",
+    "వీగన్ అవసరం లేకపోతే: కొద్దిగా క్రీమ్ కలిపిన పాలు; రుచి మారుతుంది."
+   ]
+  },
+  "sub_coconut_cream": {
+   "options": [
+    "కొబ్బరి పాల డబ్బాను ఫ్రిజ్‌లో చల్లబరిచి పైన తేలిన చిక్కటి పొరను తీసుకోండి."
+   ]
+  },
+  "sub_coconut": {
+   "options": [
+    "ఎండు కొబ్బరి పొడిని గోరువెచ్చని నీటిలో 10 నిమిషాలు నానబెట్టండి."
+   ]
+  },
+  "sub_desiccated_coconut": {
+   "options": [
+    "పచ్చి కొబ్బరి తురుమును పొడి బాణలిలో సన్నని మంట మీద ఆరబెట్టండి."
+   ]
+  },
+  "sub_paneer": {
+   "options": [
+    "గట్టి టోఫు, 20 నిమిషాలు ఒత్తి నీరు తీసినది (వీగన్).",
+    "ఇంట్లోనే చేయండి: 1 లీటరు పాలు మరిగించి, 2 టేబుల్‌స్పూన్ల నిమ్మరసం వేసి, వడకట్టి 1 గంట బరువు పెట్టి ఉంచండి."
+   ]
+  },
+  "sub_chhena": {
+   "options": [
+    "తాజా పనీర్‌ను పొడిపొడిగా చేసి మెత్తగా అయ్యే వరకు పిసకండి."
+   ]
+  },
+  "sub_khoya": {
+   "options": [
+    "1 కప్పు పాల పొడి, 1/4 కప్పు పాలు, 1 టేబుల్‌స్పూన్ నెయ్యి కలిపి ముద్దలా అయ్యే వరకు ఉడికించండి.",
+    "కండెన్స్‌డ్ మిల్క్‌ను బాణలిలో చిక్కబడే వరకు కాచండి (వేసే చక్కెర తగ్గించండి)."
+   ]
+  },
+  "sub_condensed_milk": {
+   "options": [
+    "2 కప్పుల పాలు, 1/2 కప్పు పంచదార కలిపి సుమారు 3/4 కప్పు అయ్యే వరకు సన్నని మంట మీద మరిగించండి."
+   ]
+  },
+  "sub_evaporated_milk": {
+   "options": [
+    "పాలను సగానికి తగ్గే వరకు సన్నని మంట మీద మరిగించండి."
+   ]
+  },
+  "sub_feta": {
+   "options": [
+    "పొడిపొడిగా చేసిన పనీర్‌లో చిటికెడు ఉప్పు, కొద్దిగా నిమ్మరసం కలపండి."
+   ]
+  },
+  "sub_ricotta": {
+   "options": [
+    "తాజా పనీర్ లేదా చెన్నా, పొడిపొడిగా చేసినది."
+   ]
+  },
+  "sub_cream_cheese": {
+   "options": [
+    "వడకట్టిన పెరుగులో చిటికెడు ఉప్పు వేసి మెత్తగా గిలకొట్టండి."
+   ]
+  },
+  "sub_mozzarella": {
+   "options": [
+    "ప్రాసెస్డ్ చీజ్ అలాగే కరుగుతుంది; రుచి కొంచెం ఉప్పగా ఉంటుంది."
+   ]
+  },
+  "sub_egg": {
+   "options": [
+    "కలిసి పట్టుకోవడానికి: ఒక్కో గుడ్డుకు 1 టేబుల్‌స్పూన్ అవిసె గింజల పొడి లేదా శనగ పిండి + 3 టేబుల్‌స్పూన్ల నీళ్ళు.",
+    "బేకింగ్ కోసం: ఒక్కో గుడ్డుకు 1/4 కప్పు పెరుగు.",
+    "తీపి బేకింగ్ కోసం: ఒక్కో గుడ్డుకు 1/4 కప్పు మెదిపిన పండిన అరటి పండు."
+   ]
+  },
+  "sub_egg_yolk": {
+   "options": [
+    "కస్టర్డ్ చిక్కబడటానికి 1 టేబుల్‌స్పూన్ కార్న్‌ఫ్లోర్ + 1 టేబుల్‌స్పూన్ ఫ్రెష్ క్రీమ్."
+   ]
+  },
+  "sub_mayonnaise": {
+   "options": [
+    "చిక్కటి వడకట్టిన పెరుగులో చిటికెడు ఉప్పు, ఆవాల సాస్, నిమ్మరసం కలపండి."
+   ]
+  },
+  "sub_milk": {
+   "options": [
+    "పాలు లేకుండా: పలుచని కొబ్బరి పాలు లేదా సోయా పాలు.",
+    "నీళ్ళలో ఒక చెంచా క్రీమ్ కలపండి."
+   ]
+  },
+  "sub_onion": {
+   "options": [
+    "చిన్న ఉల్లిపాయలు, ఒక్కో ఉల్లిపాయకు సుమారు 3; కొంచెం తియ్యగా ఉంటాయి.",
+    "జైన్/ఉపవాసం: పరిమాణం కోసం తురిమిన క్యాబేజీ లేదా పచ్చి బొప్పాయి, రుచి కోసం చిటికెడు ఇంగువ."
+   ]
+  },
+  "sub_red_onion": {
+   "options": [
+    "సలాడ్‌ల కోసం సాధారణ ఉల్లిపాయను 10 నిమిషాలు చల్లని నీటిలో నానబెట్టండి."
+   ]
+  },
+  "sub_shallot": {
+   "options": [
+    "ఉల్లిపాయ, ప్రతి 3 చిన్న ఉల్లిపాయలకు సుమారు 1 చిన్న ఉల్లిపాయ."
+   ]
+  },
+  "sub_spring_onion": {
+   "options": [
+    "అలంకరణకు చైవ్స్.",
+    "వంటలో సన్నగా తరిగిన ఉల్లిపాయ."
+   ]
+  },
+  "sub_leek": {
+   "options": [
+    "ఉల్లికాడలు, తెల్లని, లేత పచ్చని భాగాలు."
+   ]
+  },
+  "sub_garlic": {
+   "options": [
+    "జైన్/వెల్లుల్లి లేకుండా: వేడి నూనెలో చిటికెడు ఇంగువ వేయండి.",
+    "ఒక్కో రెబ్బకు 1/8 టీస్పూన్ వెల్లుల్లి పొడి."
+   ]
+  },
+  "sub_ginger": {
+   "options": [
+    "ప్రతి అంగుళం పచ్చి అల్లానికి 1/4 టీస్పూన్ శొంఠి పొడి."
+   ]
+  },
+  "sub_ginger_garlic_paste": {
+   "options": [
+    "అల్లం, వెల్లుల్లి సమానంగా తీసుకుని కొద్దిగా నీళ్ళతో మెత్తగా రుబ్బండి."
+   ]
+  },
+  "sub_dry_ginger_powder": {
+   "options": [
+    "సన్నగా తురిమిన పచ్చి అల్లం, ప్రతి 1/4 టీస్పూన్ పొడికి 1 టీస్పూన్."
+   ]
+  },
+  "sub_galangal": {
+   "options": [
+    "పచ్చి అల్లంతో పాటు కొద్దిగా లైమ్ రసం."
+   ]
+  },
+  "sub_lemongrass": {
+   "options": [
+    "లైమ్ తొక్క తురుము, కొద్దిగా లైమ్ రసం."
+   ]
+  },
+  "sub_kaffir_lime_leaves": {
+   "options": [
+    "లైమ్ తొక్క తురుము, ప్రతి 2 ఆకులకు 1/2 టీస్పూన్.",
+    "ఒక బిర్యానీ ఆకు, లైమ్ తొక్క తురుము."
+   ]
+  },
+  "sub_tomato": {
+   "options": [
+    "టమాటా పేస్ట్, ఒక్కో మధ్యస్థ టమాటాకు 1 టేబుల్‌స్పూన్, కొద్దిగా నీళ్ళతో.",
+    "టమాటా లేకుండా పులుపు కోసం: పెరుగు లేదా చింతపండు."
+   ]
+  },
+  "sub_tomato_paste": {
+   "options": [
+    "3 తరిగిన టమాటాలను చిక్కగా, ముదురు రంగు వచ్చే వరకు ఉడికించండి."
+   ]
+  },
+  "sub_cherry_tomato": {
+   "options": [
+    "సాధారణ టమాటాలు, ముక్కలుగా కోసి."
+   ]
+  },
+  "sub_tomato_ketchup": {
+   "options": [
+    "టమాటా పేస్ట్‌లో కొద్దిగా పంచదార, వెనిగర్ కలపండి."
+   ]
+  },
+  "sub_green_chili": {
+   "options": [
+    "ఒక్కో మిరపకాయకు 1/4 టీస్పూన్ కారం.",
+    "హలపేనో, కారం తక్కువ, కండ ఎక్కువ."
+   ]
+  },
+  "sub_bird_eye_chili": {
+   "options": [
+    "పచ్చి మిరపకాయలు; అంతే కారం కోసం ఎక్కువ వాడండి."
+   ]
+  },
+  "sub_jalapeno": {
+   "options": [
+    "గింజలు తీసిన పచ్చి మిరపకాయలు."
+   ]
+  },
+  "sub_fresh_red_chili": {
+   "options": [
+    "వేడి నీటిలో నానబెట్టిన ఎండు మిరపకాయలు."
+   ]
+  },
+  "sub_dried_red_chili": {
+   "options": [
+    "ఒక్కో మిరపకాయకు 1/4 టీస్పూన్ చిల్లీ ఫ్లేక్స్."
+   ]
+  },
+  "sub_kashmiri_chili_powder": {
+   "options": [
+    "ఎక్కువ కారం లేకుండా రంగు కోసం 3 భాగాలు పాప్రికా + 1 భాగం కారం."
+   ]
+  },
+  "sub_kashmiri_dried_chili": {
+   "options": [
+    "బ్యాడగి లేదా కారం తక్కువ ఉండే ఏ ఎండు మిరపకాయైనా.",
+    "రంగు కోసం పాప్రికా."
+   ]
+  },
+  "sub_red_chili_powder": {
+   "options": [
+    "చిల్లీ ఫ్లేక్స్‌ను మెత్తగా పొడి చేయండి.",
+    "తేలికపాటి రంగు కోసం పాప్రికా."
+   ]
+  },
+  "sub_paprika": {
+   "options": [
+    "కాశ్మీరీ కారం."
+   ]
+  },
+  "sub_aleppo_pepper": {
+   "options": [
+    "పాప్రికాలో చిటికెడు చిల్లీ ఫ్లేక్స్ కలపండి."
+   ]
+  },
+  "sub_gochugaru": {
+   "options": [
+    "కాశ్మీరీ కారంలో చిటికెడు చిల్లీ ఫ్లేక్స్ కలపండి."
+   ]
+  },
+  "sub_gochujang": {
+   "options": [
+    "మిసో లేదా దోయెన్‌జాంగ్‌లో కారం, కొద్దిగా పంచదార కలపండి."
+   ]
+  },
+  "sub_sriracha": {
+   "options": [
+    "చిల్లీ గార్లిక్ సాస్, లేదా ఎర్ర మిరపకాయలను వెల్లుల్లి, వెనిగర్, పంచదారతో రుబ్బండి."
+   ]
+  },
+  "sub_chili_oil": {
+   "options": [
+    "1/2 కప్పు నూనె వేడి చేసి, 2 టేబుల్‌స్పూన్ల చిల్లీ ఫ్లేక్స్, నలిపిన ఒక వెల్లుల్లి రెబ్బ మీద పోయండి."
+   ]
+  },
+  "sub_garam_masala": {
+   "options": [
+    "1 దాల్చిన చెక్క ముక్క, 6 లవంగాలు, 6 యాలకులు, 1 టీస్పూన్ జీలకర్ర, 1 టీస్పూన్ మిరియాలు కలిపి పొడి చేయండి."
+   ]
+  },
+  "sub_cumin_powder": {
+   "options": [
+    "జీలకర్రను పొడి బాణలిలో వేయించి పొడి చేయండి."
+   ]
+  },
+  "sub_roasted_cumin_powder": {
+   "options": [
+    "జీలకర్రను కొంచెం ముదురు రంగు వచ్చే వరకు పొడి బాణలిలో వేయించి పొడి చేయండి."
+   ]
+  },
+  "sub_coriander_powder": {
+   "options": [
+    "ధనియాలను పొడి చేయండి."
+   ]
+  },
+  "sub_cardamom_powder": {
+   "options": [
+    "యాలకుల గింజలను కొద్దిగా పంచదారతో కలిపి దంచండి."
+   ]
+  },
+  "sub_green_cardamom": {
+   "options": [
+    "ప్రతి 3 యాలకులకు 1/4 టీస్పూన్ యాలకుల పొడి."
+   ]
+  },
+  "sub_cinnamon_powder": {
+   "options": [
+    "దాల్చిన చెక్కను పొడి చేయండి."
+   ]
+  },
+  "sub_cinnamon_stick": {
+   "options": [
+    "ఒక్కో దాల్చిన చెక్క ముక్కకు 1/2 టీస్పూన్ దాల్చిన చెక్క పొడి, వంట చివర్లో వేయండి."
+   ]
+  },
+  "sub_fennel_powder": {
+   "options": [
+    "సోంపును పొడి చేయండి."
+   ]
+  },
+  "sub_black_pepper": {
+   "options": [
+    "మిరియాలను దంచండి.",
+    "తెల్ల మిరియాల పొడి, కొంచెం తక్కువగా."
+   ]
+  },
+  "sub_white_pepper": {
+   "options": [
+    "మిరియాల పొడి; నల్లని చుక్కలు కనిపిస్తాయి."
+   ]
+  },
+  "sub_asafoetida": {
+   "options": [
+    "వదిలేయండి; అనుమతి ఉంటే కొంచెం ఎక్కువ వెల్లుల్లి లేదా ఉల్లిపాయ వేయండి."
+   ]
+  },
+  "sub_amchur": {
+   "options": [
+    "చివర్లో నిమ్మరసం, ప్రతి 1/2 టీస్పూన్ ఆమ్‌చూర్‌కు 1 టీస్పూన్.",
+    "చింతపండు గుజ్జు, కొద్దిగా."
+   ]
+  },
+  "sub_anardana": {
+   "options": [
+    "ఆమ్‌చూర్, సగం పరిమాణం.",
+    "దానిమ్మ పాకం, కొన్ని చుక్కలు."
+   ]
+  },
+  "sub_chaat_masala": {
+   "options": [
+    "ఆమ్‌చూర్, వేయించిన జీలకర్ర పొడి, నల్ల ఉప్పు, చిటికెడు మిరియాల పొడి కలపండి."
+   ]
+  },
+  "sub_black_salt": {
+   "options": [
+    "సాధారణ ఉప్పు; గంధకపు వాసన మాత్రం ఉండదు."
+   ]
+  },
+  "sub_rock_salt": {
+   "options": [
+    "సాధారణ ఉప్పు (కానీ ఉపవాసానికి కాదు)."
+   ]
+  },
+  "sub_kasuri_methi": {
+   "options": [
+    "తాజా మెంతి కూర, చిన్న గుప్పెడు.",
+    "చిటికెడు మెంతులు, వేయించి దంచినవి."
+   ]
+  },
+  "sub_fenugreek_leaves": {
+   "options": [
+    "కసూరీ మేథీ, ప్రతి కప్పు తాజా ఆకులకు 1 టేబుల్‌స్పూన్.",
+    "చిటికెడు మెంతులతో పాలకూర."
+   ]
+  },
+  "sub_curry_leaves": {
+   "options": [
+    "అసలైన ప్రత్యామ్నాయం లేదు; వదిలేయండి లేదా ఒక బిర్యానీ ఆకు, లైమ్ తొక్క తురుము వేయండి."
+   ]
+  },
+  "sub_coriander_leaves": {
+   "options": [
+    "రంగు కోసం పార్స్లీ.",
+    "పుదీనా, తక్కువగా."
+   ]
+  },
+  "sub_parsley": {
+   "options": [
+    "కొత్తిమీర."
+   ]
+  },
+  "sub_mint_leaves": {
+   "options": [
+    "ఎండు పుదీనా, ప్రతి 1/4 కప్పు తాజా ఆకులకు 1 టీస్పూన్."
+   ]
+  },
+  "sub_dried_mint": {
+   "options": [
+    "తాజా పుదీనా, 3 రెట్లు."
+   ]
+  },
+  "sub_thai_basil": {
+   "options": [
+    "పుదీనా, కొత్తిమీర కలిపి."
+   ]
+  },
+  "sub_dill": {
+   "options": [
+    "ఫెన్నెల్ ఆకులు లేదా చిటికెడు సోంపు."
+   ]
+  },
+  "sub_sumac": {
+   "options": [
+    "చిటికెడు ఉప్పుతో నిమ్మ తొక్క తురుము.",
+    "ఆమ్‌చూర్, కొద్దిగా."
+   ]
+  },
+  "sub_zaatar": {
+   "options": [
+    "ఎండు పుదీనా, నువ్వులు, సుమాక్, ఉప్పు కలపండి."
+   ]
+  },
+  "sub_baharat": {
+   "options": [
+    "మిరియాల పొడి, జీలకర్ర, ధనియాలు, దాల్చిన చెక్క, లవంగాలు, పాప్రికా కలపండి."
+   ]
+  },
+  "sub_five_spice_powder": {
+   "options": [
+    "అనాస పువ్వు, లవంగాలు, దాల్చిన చెక్క, సోంపు, సిచువాన్ లేదా నల్ల మిరియాలు కలిపి పొడి చేయండి."
+   ]
+  },
+  "sub_sichuan_peppercorns": {
+   "options": [
+    "మిరియాలతో నిమ్మ తొక్క తురుము; తిమ్మిరి అనుభూతి ఉండదు."
+   ]
+  },
+  "sub_saffron": {
+   "options": [
+    "రంగు కోసం చిటికెడు పసుపు (రుచి వేరుగా ఉంటుంది)."
+   ]
+  },
+  "sub_kewra_water": {
+   "options": [
+    "రోజ్ వాటర్, సగం పరిమాణం."
+   ]
+  },
+  "sub_rose_water": {
+   "options": [
+    "కేవ్డా నీరు, సగం పరిమాణం.",
+    "సువాసన కోసం యాలకుల పొడి."
+   ]
+  },
+  "sub_orange_blossom_water": {
+   "options": [
+    "రోజ్ వాటర్, సగం పరిమాణం."
+   ]
+  },
+  "sub_vanilla_extract": {
+   "options": [
+    "యాలకుల పొడి, చిటికెడు."
+   ]
+  },
+  "sub_lemon_juice": {
+   "options": [
+    "లైమ్ రసం.",
+    "వెనిగర్, సగం పరిమాణం."
+   ]
+  },
+  "sub_lime_juice": {
+   "options": [
+    "నిమ్మరసం."
+   ]
+  },
+  "sub_lemon": {
+   "options": [
+    "లైమ్."
+   ]
+  },
+  "sub_lime": {
+   "options": [
+    "నిమ్మకాయ."
+   ]
+  },
+  "sub_tamarind_paste": {
+   "options": [
+    "నిమ్మకాయంత చింతపండును 1/2 కప్పు వేడి నీటిలో నానబెట్టి, పిసికి వడకట్టండి.",
+    "చిటికెడు బెల్లంతో నిమ్మరసం."
+   ]
+  },
+  "sub_tamarind": {
+   "options": [
+    "చింతపండు గుజ్జు, నిమ్మకాయంత ఉండకు 1 టేబుల్‌స్పూన్."
+   ]
+  },
+  "sub_kokum": {
+   "options": [
+    "చింతపండు గుజ్జు, కొద్దిగా.",
+    "ఆమ్‌చూర్."
+   ]
+  },
+  "sub_kudampuli": {
+   "options": [
+    "చింతపండు గుజ్జు.",
+    "కోకుమ్."
+   ]
+  },
+  "sub_raw_mango": {
+   "options": [
+    "పులుపు కోసం ఆమ్‌చూర్‌తో పాటు కొద్దిగా చింతపండు."
+   ]
+  },
+  "sub_pomegranate_molasses": {
+   "options": [
+    "కొద్దిగా తేనెతో చింతపండు గుజ్జు."
+   ]
+  },
+  "sub_white_vinegar": {
+   "options": [
+    "రైస్ వెనిగర్.",
+    "నిమ్మరసం."
+   ]
+  },
+  "sub_rice_vinegar": {
+   "options": [
+    "వెనిగర్‌లో కొద్దిగా నీళ్ళు, చిటికెడు పంచదార కలిపి పలుచన చేయండి."
+   ]
+  },
+  "sub_black_vinegar": {
+   "options": [
+    "రైస్ వెనిగర్‌లో కొన్ని చుక్కల సోయా సాస్, చిటికెడు పంచదార."
+   ]
+  },
+  "sub_mirin": {
+   "options": [
+    "పంచదారతో రైస్ వెనిగర్, ప్రతి టేబుల్‌స్పూన్ మిరిన్‌కు 1 టేబుల్‌స్పూన్ + 1 టీస్పూన్."
+   ]
+  },
+  "sub_sake": {
+   "options": [
+    "షావోషింగ్ వైన్, లేదా చిటికెడు పంచదారతో నీళ్ళు."
+   ]
+  },
+  "sub_shaoxing_wine": {
+   "options": [
+    "వదిలేసి కొద్దిగా స్టాక్, చిటికెడు పంచదార వేయండి (ఆల్కహాల్ లేకుండా).",
+    "సాకే."
+   ]
+  },
+  "sub_soy_sauce": {
+   "options": [
+    "గ్లూటెన్ లేకుండా: టమారి.",
+    "రంగు కోసం కొద్దిగా డార్క్ సోయాతో ఉప్పు."
+   ]
+  },
+  "sub_dark_soy_sauce": {
+   "options": [
+    "కొద్దిగా బ్రౌన్ షుగర్‌తో సోయా సాస్."
+   ]
+  },
+  "sub_fish_sauce": {
+   "options": [
+    "శాకాహారం: చిటికెడు ఉప్పుతో సోయా సాస్."
+   ]
+  },
+  "sub_oyster_sauce": {
+   "options": [
+    "శాకాహారం: కొద్దిగా పంచదారతో హోయిసిన్ లేదా సోయా సాస్."
+   ]
+  },
+  "sub_hoisin_sauce": {
+   "options": [
+    "సోయా సాస్, తేనె, వెల్లుల్లి, కొద్దిగా పీనట్ బటర్ కలపండి."
+   ]
+  },
+  "sub_doubanjiang": {
+   "options": [
+    "చిల్లీ ఫ్లేక్స్‌తో మిసో."
+   ]
+  },
+  "sub_doenjang": {
+   "options": [
+    "మిసో."
+   ]
+  },
+  "sub_miso": {
+   "options": [
+    "దోయెన్‌జాంగ్."
+   ]
+  },
+  "sub_shrimp_paste": {
+   "options": [
+    "ఫిష్ సాస్, కొద్దిగా."
+   ]
+  },
+  "sub_dashi": {
+   "options": [
+    "కొంబు, బొనిటో ఫ్లేక్స్‌ను వేడి నీటిలో 10 నిమిషాలు నానబెట్టండి.",
+    "శాకాహారం: కొంబు, ఎండు షిటాకే పుట్టగొడుగులను నీటిలో నానబెట్టండి."
+   ]
+  },
+  "sub_chicken_stock": {
+   "options": [
+    "వెజిటబుల్ స్టాక్.",
+    "చిటికెడు ఉప్పు, వేయించిన ఉల్లిపాయతో నీళ్ళు."
+   ]
+  },
+  "sub_vegetable_stock": {
+   "options": [
+    "ఉల్లిపాయ, క్యారెట్, సెలెరీ, ఒక బిర్యానీ ఆకును నీటిలో 30 నిమిషాలు సన్నని మంట మీద మరిగించండి."
+   ]
+  },
+  "sub_sesame_oil": {
+   "options": [
+    "కొద్దిగా వేయించిన నువ్వుల ముద్దతో సాదా నూనె."
+   ]
+  },
+  "sub_toasted_sesame_oil": {
+   "options": [
+    "నువ్వులను వేయించి సాదా నూనెతో కలిపి రుబ్బండి."
+   ]
+  },
+  "sub_mustard_oil": {
+   "options": [
+    "చిటికెడు ఆవ పిండితో సాదా నూనె."
+   ]
+  },
+  "sub_coconut_oil": {
+   "options": [
+    "సాదా నూనె; దక్షిణాది వంటకాల్లో కొంత సువాసన తగ్గుతుంది."
+   ]
+  },
+  "sub_olive_oil": {
+   "options": [
+    "సాదా నూనె."
+   ]
+  },
+  "sub_groundnut_oil": {
+   "options": [
+    "సాదా నూనె."
+   ]
+  },
+  "sub_tahini": {
+   "options": [
+    "వేయించిన నువ్వులను కొద్దిగా నూనెతో మెత్తగా రుబ్బండి."
+   ]
+  },
+  "sub_peanut_butter": {
+   "options": [
+    "వేయించిన వేరుశనగ పప్పును చిటికెడు ఉప్పుతో మెత్తగా రుబ్బండి."
+   ]
+  },
+  "sub_jaggery": {
+   "options": [
+    "బ్రౌన్ షుగర్.",
+    "తాటి బెల్లం."
+   ]
+  },
+  "sub_palm_sugar": {
+   "options": [
+    "బెల్లం.",
+    "బ్రౌన్ షుగర్."
+   ]
+  },
+  "sub_brown_sugar": {
+   "options": [
+    "కొద్దిగా బెల్లంతో పంచదార."
+   ]
+  },
+  "sub_powdered_sugar": {
+   "options": [
+    "ప్రతి కప్పుకు 1 టీస్పూన్ కార్న్‌ఫ్లోర్ కలిపి పంచదారను పొడి చేయండి."
+   ]
+  },
+  "sub_honey": {
+   "options": [
+    "బెల్లం పాకం: కొద్దిగా నీళ్ళతో బెల్లం కరిగించండి."
+   ]
+  },
+  "sub_maida": {
+   "options": [
+    "గోధుమ పిండి, కానీ ఆకృతి కొంచెం గట్టిగా ఉంటుంది."
+   ]
+  },
+  "sub_atta": {
+   "options": [
+    "సగం మైదా, సగం గోధుమ పిండి."
+   ]
+  },
+  "sub_besan": {
+   "options": [
+    "వేయించిన శనగ పప్పును మెత్తగా పొడి చేయండి."
+   ]
+  },
+  "sub_rice_flour": {
+   "options": [
+    "నానబెట్టి ఆరబెట్టిన బియ్యాన్ని మెత్తగా పొడి చేయండి."
+   ]
+  },
+  "sub_semolina": {
+   "options": [
+    "గోధుమ రవ్వ, కొంచెం పొడి చేసినది."
+   ]
+  },
+  "sub_cornstarch": {
+   "options": [
+    "బియ్యప్పిండి లేదా టాపియోకా స్టార్చ్.",
+    "మైదా, రెట్టింపు పరిమాణం."
+   ]
+  },
+  "sub_tapioca_starch": {
+   "options": [
+    "కార్న్‌ఫ్లోర్."
+   ]
+  },
+  "sub_baking_soda": {
+   "options": [
+    "బేకింగ్ పౌడర్, మూడు రెట్లు."
+   ]
+  },
+  "sub_baking_powder": {
+   "options": [
+    "ప్రతి 1 టీస్పూన్‌కు 1/4 టీస్పూన్ వంట సోడా + 1/2 టీస్పూన్ నిమ్మరసం."
+   ]
+  },
+  "sub_dry_yeast": {
+   "options": [
+    "రొట్టెల కోసం: చిటికెడు వంట సోడాతో పెరుగు."
+   ]
+  },
+  "sub_breadcrumbs": {
+   "options": [
+    "తెల్ల బ్రెడ్‌ను కాల్చి పొడి చేయండి.",
+    "పై పొర కోసం బొంబాయి రవ్వ."
+   ]
+  },
+  "sub_basmati_rice": {
+   "options": [
+    "ఏదైనా పొడవు గింజ బియ్యం.",
+    "జాస్మిన్ బియ్యం, కొంచెం మెత్తగా ఉంటుంది."
+   ]
+  },
+  "sub_jasmine_rice": {
+   "options": [
+    "బాస్మతి బియ్యం."
+   ]
+  },
+  "sub_sushi_rice": {
+   "options": [
+    "చిన్న గింజ సువాసన బియ్యం."
+   ]
+  },
+  "sub_sona_masoori_rice": {
+   "options": [
+    "ఏదైనా మధ్యస్థ గింజ బియ్యం."
+   ]
+  },
+  "sub_idli_rice": {
+   "options": [
+    "ఏదైనా ఉప్పుడు బియ్యం."
+   ]
+  },
+  "sub_rice_noodles": {
+   "options": [
+    "బియ్యం సేమియా.",
+    "గ్లాస్ నూడుల్స్."
+   ]
+  },
+  "sub_hakka_noodles": {
+   "options": [
+    "ఎగ్ నూడుల్స్."
+   ]
+  },
+  "sub_egg_noodles": {
+   "options": [
+    "హక్కా నూడుల్స్ (గుడ్డు లేనివి)."
+   ]
+  },
+  "sub_toor_dal": {
+   "options": [
+    "మసూర్ దాల్, త్వరగా ఉడుకుతుంది.",
+    "పెసర పప్పు."
+   ]
+  },
+  "sub_masoor_dal": {
+   "options": [
+    "కంది పప్పు, ఉడకడానికి ఎక్కువ సమయం పడుతుంది."
+   ]
+  },
+  "sub_chana_dal": {
+   "options": [
+    "పసుపు బఠానీ పప్పు."
+   ]
+  },
+  "sub_chickpeas": {
+   "options": [
+    "డబ్బా కాబూలీ శనగలు, నీళ్ళు వంపేసి."
+   ]
+  },
+  "sub_canned_chickpeas": {
+   "options": [
+    "ఎండు కాబూలీ శనగలను రాత్రంతా నానబెట్టి ప్రెషర్ కుక్కర్‌లో ఉడికించండి."
+   ]
+  },
+  "sub_rajma": {
+   "options": [
+    "బొబ్బర్లు."
+   ]
+  },
+  "sub_pav": {
+   "options": [
+    "బర్గర్ బన్నులు.",
+    "తెల్ల బ్రెడ్."
+   ]
+  },
+  "sub_burger_buns": {
+   "options": [
+    "మెత్తని పావ్ బన్నులు."
+   ]
+  },
+  "sub_pita_bread": {
+   "options": [
+    "మెత్తని రోటీలు (చపాతీలు)."
+   ]
+  },
+  "sub_chicken_thigh": {
+   "options": [
+    "చికెన్ బ్రెస్ట్; కొంచెం తక్కువ సేపు ఉడికించండి."
+   ]
+  },
+  "sub_chicken_breast": {
+   "options": [
+    "చికెన్ తొడలు; ఎక్కువ రసంగా ఉంటాయి."
+   ]
+  },
+  "sub_mutton": {
+   "options": [
+    "గొర్రె మాంసం.",
+    "శాకాహారం: పనసకాయ లేదా పుట్టగొడుగులు."
+   ]
+  },
+  "sub_lamb": {
+   "options": [
+    "మటన్, ఎక్కువ సేపు ఉడికించండి."
+   ]
+  },
+  "sub_mutton_mince": {
+   "options": [
+    "గొర్రె మాంసం కీమా."
+   ]
+  },
+  "sub_lamb_mince": {
+   "options": [
+    "మటన్ కీమా.",
+    "చికెన్ కీమా."
+   ]
+  },
+  "sub_beef_mince": {
+   "options": [
+    "గొర్రె మాంసం కీమా.",
+    "చికెన్ కీమా."
+   ]
+  },
+  "sub_pork_mince": {
+   "options": [
+    "కొద్దిగా నూనెతో చికెన్ కీమా."
+   ]
+  },
+  "sub_pork_belly": {
+   "options": [
+    "తోలుతో చికెన్ తొడలు."
+   ]
+  },
+  "sub_prawns": {
+   "options": [
+    "గట్టి తెల్ల చేపను ముక్కలుగా కోసి.",
+    "శాకాహారం: పనీర్ లేదా టోఫు."
+   ]
+  },
+  "sub_surmai": {
+   "options": [
+    "కనగర్త లేదా కాడ్ వంటి ఏదైనా గట్టి చేప."
+   ]
+  },
+  "sub_rohu": {
+   "options": [
+    "జెల్ల చేప లేదా ఏదైనా మంచి నీటి చేప."
+   ]
+  },
+  "sub_pomfret": {
+   "options": [
+    "స్నాపర్ చేప."
+   ]
+  },
+  "sub_hilsa": {
+   "options": [
+    "కనగర్త చేప."
+   ]
+  },
+  "sub_tofu": {
+   "options": [
+    "పనీర్."
+   ]
+  },
+  "sub_silken_tofu": {
+   "options": [
+    "సాధారణ టోఫు, మెత్తగా రుబ్బినది."
+   ]
+  },
+  "sub_eggplant": {
+   "options": [
+    "జుకినీ."
+   ]
+  },
+  "sub_bottle_gourd": {
+   "options": [
+    "జుకినీ.",
+    "బూడిద గుమ్మడికాయ."
+   ]
+  },
+  "sub_raw_papaya": {
+   "options": [
+    "క్యాబేజీ లేదా సొరకాయ."
+   ]
+  },
+  "sub_raw_banana": {
+   "options": [
+    "బంగాళాదుంప.",
+    "ప్లాంటెయిన్."
+   ]
+  },
+  "sub_plantain": {
+   "options": [
+    "అరటికాయ."
+   ]
+  },
+  "sub_sweet_potato": {
+   "options": [
+    "గుమ్మడికాయ."
+   ]
+  },
+  "sub_spinach": {
+   "options": [
+    "తోటకూర."
+   ]
+  },
+  "sub_gai_lan": {
+   "options": [
+    "బ్రోకలీ కాడలు లేదా బోక్ చాయ్."
+   ]
+  },
+  "sub_napa_cabbage": {
+   "options": [
+    "సాధారణ క్యాబేజీ."
+   ]
+  },
+  "sub_shiitake": {
+   "options": [
+    "పుట్టగొడుగులు."
+   ]
+  },
+  "sub_dried_shiitake": {
+   "options": [
+    "తాజా షిటాకే."
+   ]
+  },
+  "sub_bean_sprouts": {
+   "options": [
+    "మొలకెత్తిన పెసలు."
+   ]
+  },
+  "sub_kimchi": {
+   "options": [
+    "తక్షణ ఊరగాయ: చైనీస్ క్యాబేజీ, గోచుగారు, వెల్లుల్లి, ఉప్పు, వెనిగర్."
+   ]
+  },
+  "sub_bulgur": {
+   "options": [
+    "గోధుమ రవ్వ."
+   ]
+  },
+  "sub_broken_wheat": {
+   "options": [
+    "బుల్గర్."
+   ]
+  },
+  "sub_phyllo_dough": {
+   "options": [
+    "చాలా పల్చగా వత్తిన మైదా పిండి."
+   ]
+  },
+  "sub_cashews": {
+   "options": [
+    "నానబెట్టి పొట్టు తీసిన బాదం.",
+    "పుచ్చకాయ గింజలు."
+   ]
+  },
+  "sub_almonds": {
+   "options": [
+    "జీడిపప్పు."
+   ]
+  },
+  "sub_pistachios": {
+   "options": [
+    "బాదం పప్పు."
+   ]
+  },
+  "sub_pine_nuts": {
+   "options": [
+    "సార పప్పు లేదా పొద్దుతిరుగుడు గింజలు."
+   ]
+  },
+  "sub_chironji": {
+   "options": [
+    "తరిగిన బాదం."
+   ]
+  },
+  "sub_poppy_seeds": {
+   "options": [
+    "పుచ్చకాయ గింజలు లేదా జీడిపప్పు ముద్ద."
+   ]
+  },
+  "sub_melon_seeds": {
+   "options": [
+    "జీడిపప్పు."
+   ]
+  },
+  "sub_walnuts": {
+   "options": [
+    "పీకాన్ నట్స్ లేదా బాదం."
+   ]
+  },
+  "sub_raisins": {
+   "options": [
+    "తరిగిన ఖర్జూరం."
+   ]
+  },
+  "sub_dates": {
+   "options": [
+    "కిస్మిస్."
+   ]
+  },
+  "sub_sabudana": {
+   "options": [
+    "ఉపవాసానికి దగ్గరి ప్రత్యామ్నాయం లేదు; టాపియోకా ముత్యాలు కూడా అదే సగ్గుబియ్యం."
+   ]
+  },
+  "sub_biryani_masala": {
+   "options": [
+    "అదనంగా జాపత్రి, జాజికాయ కలిపిన గరం మసాలా."
+   ]
+  },
+  "sub_sambar_powder": {
+   "options": [
+    "ధనియాలు, శనగ పప్పు, ఎండు మిరపకాయలు, మెంతులు, కరివేపాకు వేయించి పొడి చేయండి."
+   ]
+  },
+  "sub_rasam_powder": {
+   "options": [
+    "ధనియాలు, జీలకర్ర, మిరియాలు, ఎండు మిరపకాయలు వేయించి పొడి చేయండి."
+   ]
+  },
+  "sub_pav_bhaji_masala": {
+   "options": [
+    "ఆమ్‌చూర్, కాశ్మీరీ కారంతో గరం మసాలా."
+   ]
+  },
+  "sub_chole_masala": {
+   "options": [
+    "ఆమ్‌చూర్, అనార్దానాతో గరం మసాలా."
+   ]
+  },
+  "sub_curry_powder": {
+   "options": [
+    "పసుపు, ధనియాల పొడి, జీలకర్ర పొడి, కారం కలపండి."
+   ]
+  },
+  "sub_japanese_curry_roux": {
+   "options": [
+    "2 టేబుల్‌స్పూన్ల వెన్నలో 2 టేబుల్‌స్పూన్ల మైదా, 1 టేబుల్‌స్పూన్ కర్రీ పౌడర్ వేసి వేయించండి."
+   ]
+  },
+  "sub_green_curry_paste": {
+   "options": [
+    "పచ్చి మిరపకాయలు, నిమ్మగడ్డి, వెల్లుల్లి, చిన్న ఉల్లిపాయ, కొత్తిమీర, అల్లం కలిపి రుబ్బండి."
+   ]
+  },
+  "sub_red_curry_paste": {
+   "options": [
+    "నానబెట్టిన ఎండు మిరపకాయలు, నిమ్మగడ్డి, వెల్లుల్లి, చిన్న ఉల్లిపాయ, అల్లం కలిపి రుబ్బండి."
+   ]
+  },
+  "sub_panch_phoron": {
+   "options": [
+    "జీలకర్ర, సోంపు, ఆవాలు, కలోంజీ, మెంతులు సమాన భాగాలుగా కలపండి."
+   ]
+  },
+  "sub_pandan_leaves": {
+   "options": [
+    "కొన్ని చుక్కల వెనిల్లా ఎసెన్స్."
+   ]
+  },
+  "sub_banana_leaf": {
+   "options": [
+    "చుట్టడానికి బటర్ పేపర్ లేదా ఫాయిల్."
+   ]
+  },
+  "sub_bamboo_shoot": {
+   "options": [
+    "కరకరలాడటానికి సింఘాడా (వాటర్ చెస్ట్‌నట్)."
+   ]
+  },
+  "sub_water_chestnut": {
+   "options": [
+    "ముల్లంగి, చిన్న ముక్కలుగా."
+   ]
+  },
+  "sub_worcestershire_sauce": {
+   "options": [
+    "సోయా సాస్, చింతపండు గుజ్జు, కొద్దిగా పంచదార."
+   ]
+  },
+  "sub_agar_agar": {
+   "options": [
+    "మెత్తగా గడ్డకట్టే పుడ్డింగ్‌లకు కార్న్‌ఫ్లోర్ (గట్టిగా కాదు)."
+   ]
+  },
+  "sub_sweet_bean_sauce": {
+   "options": [
+    "హోయిసిన్ సాస్."
+   ]
+  },
+  "sub_mango_pickle": {
+   "options": [
+    "నిమ్మకాయ ఊరగాయ లేదా ఏదైనా కారం ఊరగాయ."
+   ]
+  }
+ },
+ "collections": {
+  "diwali": {
+   "title": "దీపావళి విందు",
+   "description": "దీపాల పండుగ కోసం స్వీట్లు, చిరుతిళ్ళు, కమ్మని కూరలు."
+  },
+  "holi": {
+   "title": "హోలీ రుచులు",
+   "description": "వసంత పండుగ కోసం ఠండాయి, గుజియా (కజ్జికాయలు), రంగురంగుల చిరుతిళ్ళు."
+  },
+  "navratri": {
+   "title": "నవరాత్రి ఉపవాసం",
+   "description": "తొమ్మిది రాత్రుల కోసం ధాన్యాలు, ఉల్లిపాయ లేని వంటకాలు."
+  },
+  "ramadan": {
+   "title": "ఇఫ్తార్ విందు",
+   "description": "రంజాన్ నెలలో ఉపవాసం విరమించడానికి వంటకాలు."
+  },
+  "eid": {
+   "title": "ఈద్ విందులు",
+   "description": "ఈద్ వేడుకల కోసం బిర్యానీలు, కబాబ్‌లు, స్వీట్లు."
+  },
+  "lunar-new-year": {
+   "title": "చైనీస్ కొత్త సంవత్సరం",
+   "description": "కొత్త సంవత్సరం కోసం కుడుములు, నూడుల్స్, అదృష్టం తెచ్చే వంటకాలు."
+  },
+  "christmas": {
+   "title": "క్రిస్మస్ విందు",
+   "description": "రోస్ట్‌లు, కేకులు, పండుగ బేకింగ్."
+  },
+  "nowruz": {
+   "title": "నౌరోజ్",
+   "description": "పర్షియన్ కొత్త సంవత్సరం కోసం ఆకుకూరలు నిండిన వంటకాలు."
+  },
+  "onam": {
+   "title": "ఓణం సద్య",
+   "description": "అరటి ఆకు మీద వడ్డించే కేరళ పంట పండుగ విందు వంటకాలు."
+  },
+  "durga-puja": {
+   "title": "దుర్గా పూజ",
+   "description": "భోగ్ నుంచి స్వీట్ల వరకు బెంగాలీ పండుగ ఇష్టాలు."
+  },
+  "ganesh-chaturthi": {
+   "title": "వినాయక చవితి",
+   "description": "గణపతికి మోదకాలు (ఉండ్రాళ్ళు, కుడుములు), నైవేద్యాలు."
+  },
+  "raksha-bandhan": {
+   "title": "రాఖీ పండుగ",
+   "description": "అన్నాచెల్లెళ్ళతో పంచుకునే స్వీట్లు."
+  },
+  "easter": {
+   "title": "ఈస్టర్",
+   "description": "వసంత బేకింగ్, పండుగ వంటకాలు."
+  },
+  "thanksgiving": {
+   "title": "థ్యాంక్స్‌గివింగ్",
+   "description": "అందరూ కలిసి కూర్చునే భోజనానికి హాయైన వంటకాలు."
+  },
+  "winter": {
+   "title": "చలికాలపు వెచ్చదనం",
+   "description": "చల్లని రోజులకు నిండైన, వెచ్చదనాన్నిచ్చే వంటకాలు."
+  },
+  "summer": {
+   "title": "వేసవి చల్లదనం",
+   "description": "వేడి రోజులకు తేలికైన, చలువ చేసే వంటకాలు."
+  },
+  "monsoon": {
+   "title": "వర్షాకాలపు కోరికలు",
+   "description": "వాన రోజుల కోసం బజ్జీలు, టీ టైమ్ చిరుతిళ్ళు, హాయైన గిన్నెలు."
+  },
+  "quick-weeknight": {
+   "title": "త్వరగా అయ్యే వంటలు",
+   "description": "30 నిమిషాల్లో లేదా అంతకంటే తక్కువలో టేబుల్ మీదకు."
+  },
+  "budget": {
+   "title": "తక్కువ ఖర్చుతో",
+   "description": "చవకైన, రోజువారీ పదార్థాలతో గొప్ప రుచి."
+  },
+  "street-food": {
+   "title": "వీధి ఆహారం",
+   "description": "ప్రపంచ వీధి బండ్ల నుంచి చిరుతిళ్ళు, ముద్దలు."
+  },
+  "one-pot": {
+   "title": "ఒకే గిన్నెలో",
+   "description": "కడగాల్సిన గిన్నెలు తక్కువ."
+  },
+  "lunchbox": {
+   "title": "లంచ్ బాక్స్",
+   "description": "బాక్సులో బాగా సర్దుకుంటుంది, చల్లారినా రుచిగా ఉంటుంది."
+  },
+  "breakfast": {
+   "title": "ప్రపంచ అల్పాహారాలు",
+   "description": "ప్రపంచం తన రోజును ఎలా మొదలుపెడుతుందో."
+  },
+  "soups": {
+   "title": "సూప్‌లు",
+   "description": "ప్రతి మూల నుంచి హాయినిచ్చే గిన్నెలు."
+  },
+  "no-cook": {
+   "title": "వంట అవసరం లేదు",
+   "description": "పొయ్యి వెలిగించకుండా సలాడ్‌లు, పానీయాలు, వంటకాలు."
+  },
+  "kid-friendly": {
+   "title": "పిల్లలకు నచ్చేవి",
+   "description": "పిల్లలు ఇష్టంగా తినే కారం తక్కువ, సరదా వంటకాలు."
+  },
+  "party": {
+   "title": "పార్టీ వంటకాలు",
+   "description": "పెద్ద గుంపుతో పంచుకోవడానికి చేసిన వంటకాలు."
+  },
+  "make-ahead": {
+   "title": "ముందే చేసి పెట్టుకునేవి",
+   "description": "ఒక్కసారి వండండి, తర్వాత హాయిగా తినండి."
+  }
+ },
+ "badges": {
+  "countries-1": {
+   "title": "మొదటి ముద్ర",
+   "description": "ఏ దేశపు వంటకమైనా ఒకటి వండండి."
+  },
+  "countries-5": {
+   "title": "పాస్‌పోర్ట్ రెడీ",
+   "description": "5 దేశాల వంటకాలు వండండి."
+  },
+  "countries-10": {
+   "title": "ప్రపంచ యాత్రికుడు",
+   "description": "10 దేశాల వంటకాలు వండండి."
+  },
+  "countries-20": {
+   "title": "జెట్ సెట్ చెఫ్",
+   "description": "20 దేశాల వంటకాలు వండండి."
+  },
+  "countries-35": {
+   "title": "పటం గీసేవారు",
+   "description": "35 దేశాల వంటకాలు వండండి."
+  },
+  "countries-50": {
+   "title": "పళ్ళెంలో ప్రపంచం",
+   "description": "50 దేశాల వంటకాలు వండండి."
+  },
+  "cooks-1": {
+   "title": "మొదటి ముద్ద",
+   "description": "మీ మొదటి వంటకం వండండి."
+  },
+  "cooks-10": {
+   "title": "ఇంటి వంటగాడు",
+   "description": "10 వంటకాలు వండండి."
+  },
+  "cooks-25": {
+   "title": "వంటింటి రెగ్యులర్",
+   "description": "25 వంటకాలు వండండి."
+  },
+  "cooks-50": {
+   "title": "సూ చెఫ్",
+   "description": "50 వంటకాలు వండండి."
+  },
+  "cooks-100": {
+   "title": "హెడ్ చెఫ్",
+   "description": "100 వంటకాలు వండండి."
+  },
+  "cooks-250": {
+   "title": "పొయ్యి మాస్టర్",
+   "description": "250 వంటకాలు వండండి."
+  },
+  "region-africa": {
+   "title": "సఫారీ విందు",
+   "description": "3 ఆఫ్రికా దేశాల వంటకాలు వండండి."
+  },
+  "region-americas": {
+   "title": "అమెరికాల బాణలి",
+   "description": "అమెరికా ఖండాల్లోని 3 దేశాల వంటకాలు వండండి."
+  },
+  "region-asia": {
+   "title": "సిల్క్ రోడ్ గరిటె",
+   "description": "3 ఆసియా దేశాల వంటకాలు వండండి."
+  },
+  "region-europe": {
+   "title": "గ్రాండ్ టూర్",
+   "description": "3 యూరప్ దేశాల వంటకాలు వండండి."
+  },
+  "region-middle-east": {
+   "title": "మసాలా దారి",
+   "description": "3 మధ్యప్రాచ్య దేశాల వంటకాలు వండండి."
+  },
+  "region-oceania": {
+   "title": "దీవుల యాత్ర",
+   "description": "ఓషియానియాలోని 3 దేశాల వంటకాలు వండండి."
+  },
+  "streak-3": {
+   "title": "జోరు మీద",
+   "description": "వరుసగా 3 రోజులు వండండి."
+  },
+  "streak-7": {
+   "title": "రుచుల వారం",
+   "description": "వరుసగా 7 రోజులు వండండి."
+  },
+  "streak-14": {
+   "title": "పక్షం రోజుల విందు",
+   "description": "వరుసగా 14 రోజులు వండండి."
+  },
+  "streak-30": {
+   "title": "ఆగని చెఫ్",
+   "description": "వరుసగా 30 రోజులు వండండి."
+  },
+  "cuisines-5": {
+   "title": "రుచి చూసేవారు",
+   "description": "5 వేర్వేరు వంటల శైలుల వంటకాలు వండండి."
+  },
+  "cuisines-15": {
+   "title": "రుచుల సేకర్త",
+   "description": "15 వేర్వేరు వంటల శైలుల వంటకాలు వండండి."
+  },
+  "cuisines-30": {
+   "title": "వంటల నిపుణులు",
+   "description": "30 వేర్వేరు వంటల శైలుల వంటకాలు వండండి."
+  },
+  "diet-vegan-10": {
+   "title": "మొక్కల శక్తి",
+   "description": "10 వీగన్ వంటకాలు వండండి."
+  },
+  "diet-jain-10": {
+   "title": "దుంపలు లేని అద్భుతం",
+   "description": "జైనులకు తగిన 10 వంటకాలు వండండి."
+  },
+  "diet-vrat-10": {
+   "title": "ఉపవాస విందు",
+   "description": "ఉపవాసానికి తగిన 10 వంటకాలు వండండి."
+  },
+  "course-dessert-10": {
+   "title": "తీపి ప్రియులు",
+   "description": "10 తీపి వంటకాలు వండండి."
+  },
+  "course-bread-10": {
+   "title": "రొట్టెల రాజు",
+   "description": "10 రొట్టెలు కాల్చండి లేదా వండండి."
+  },
+  "course-soup-10": {
+   "title": "సూప్ గురువు",
+   "description": "10 సూప్‌లు వండండి."
+  },
+  "course-breakfast-10": {
+   "title": "లేవండి, తినండి",
+   "description": "10 అల్పాహారాలు వండండి."
+  },
+  "favorites-10": {
+   "title": "మనసు దోచినవి",
+   "description": "10 వంటకాలను మీ ఇష్టాల్లో సేవ్ చేయండి."
+  },
+  "favorites-25": {
+   "title": "నిధి పెట్టె",
+   "description": "25 వంటకాలను మీ ఇష్టాల్లో సేవ్ చేయండి."
+  },
+  "quiz-10": {
+   "title": "క్విజ్ చురుకు",
+   "description": "10 ఆహార క్విజ్ ప్రశ్నలకు సరైన జవాబులు ఇవ్వండి."
+  },
+  "quiz-50": {
+   "title": "ఆహార పండితులు",
+   "description": "50 ఆహార క్విజ్ ప్రశ్నలకు సరైన జవాబులు ఇవ్వండి."
+  }
+ }
+}

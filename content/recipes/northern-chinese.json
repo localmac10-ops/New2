@@ -1,0 +1,1245 @@
+{
+ "cuisine": "northern-chinese",
+ "recipes": [
+  {
+   "id": "jiaozi-pork-cabbage",
+   "title": "Pork and Napa Cabbage Jiaozi",
+   "country": "CN",
+   "cuisine": "northern-chinese",
+   "course": "main",
+   "description": "Handmade boiled dumplings with a juicy pork and cabbage filling, dipped in black vinegar.",
+   "story": "In northern China families gather on Lunar New Year's Eve to fold jiaozi together; their shape recalls old silver ingots, so eating them is a wish for prosperity.",
+   "servings": 6,
+   "prepMin": 90,
+   "cookMin": 15,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "party",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "lunar-new-year",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml",
+     "note": "cool",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "napa_cabbage",
+     "qty": 4,
+     "unit": "cup",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "for the cabbage",
+     "group": "Filling"
+    },
+    {
+     "id": "pork_mince",
+     "qty": 450,
+     "unit": "g",
+     "note": "not too lean",
+     "group": "Filling"
+    },
+    {
+     "id": "ginger",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Filling"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Filling"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "black_vinegar",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Dip"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Dip"
+    },
+    {
+     "id": "chili_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true,
+     "group": "Dip"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour and salt, add the water gradually and knead 8 minutes into a smooth, firm dough. Cover and rest."
+    },
+    {
+     "text": "Rest the dough for 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Toss the cabbage with 1 teaspoon salt and leave 15 minutes, then squeeze out as much water as you can.",
+     "timerSec": 900
+    },
+    {
+     "text": "Stir the pork with ginger, spring onion, soy sauce, wine, sesame oil and pepper in one direction, adding the water a little at a time, until sticky. Fold in the cabbage."
+    },
+    {
+     "text": "Roll the dough into logs, cut into 50 pieces and roll each into an 8 cm round, thinner at the edges than in the middle."
+    },
+    {
+     "text": "Place a spoon of filling in the centre, fold into a half moon and pinch firmly, pleating one side if you like. Keep finished dumplings under a cloth on a floured tray."
+    },
+    {
+     "text": "Bring a large pot of water to a boil and add 15-20 dumplings, stirring gently. When it returns to a boil, add half a cup of cold water. Repeat twice more."
+    },
+    {
+     "text": "After the third boil the dumplings float and look puffed; this takes about 6-7 minutes in total.",
+     "timerSec": 400
+    },
+    {
+     "text": "Lift out with a slotted spoon and serve with black vinegar mixed with garlic and chili oil."
+    }
+   ],
+   "tips": [
+    "Adding cold water to the pot three times lets the filling cook through without the skins bursting.",
+    "Freeze uncooked dumplings on a floured tray, then bag them."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F4EDDD",
+     "#B8B096",
+     "#3B2A20"
+    ]
+   }
+  },
+  {
+   "id": "cong-you-bing",
+   "title": "Scallion Pancakes",
+   "country": "CN",
+   "cuisine": "northern-chinese",
+   "course": "bread",
+   "description": "Flaky, layered flatbreads rippled with spring onion and fried until crisp and golden.",
+   "story": "Cong you bing is a classic northern Chinese street snack and breakfast. Rolling the dough into a coil traps oil between thin layers, which separate as it fries.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "street-food",
+    "fried",
+    "budget",
+    "breakfast"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 160,
+     "unit": "ml",
+     "note": "just-boiled"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 5,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "for the paste",
+     "group": "Paste"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 6,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "sichuan_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "ground",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the hot water into 2 cups of flour with chopsticks until shaggy, then knead into a soft, smooth dough. Cover and rest 30 minutes."
+    },
+    {
+     "text": "Mix 2 tablespoons of oil with 1 tablespoon of flour, the salt and Sichuan pepper to make a paste."
+    },
+    {
+     "text": "Divide the dough into 4. Roll one piece into a thin rectangle, spread with a quarter of the paste and sprinkle with spring onion."
+    },
+    {
+     "text": "Roll it up tightly from the long side into a rope, then coil the rope into a snail and tuck the end underneath. Rest 10 minutes, then flatten gently to a 15 cm round."
+    },
+    {
+     "text": "Heat 1 tablespoon of oil in a frying pan over medium heat and fry a pancake for 3 minutes per side until golden and crisp."
+    },
+    {
+     "text": "Push the sides in towards the centre with two spatulas to fluff the layers, then cut into wedges and serve hot."
+    }
+   ],
+   "tips": [
+    "Hot water makes a softer, more tender dough.",
+    "Keep the heat medium so the inside cooks before the outside burns."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A85B",
+     "#F2DFB0",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "zhajiangmian",
+   "title": "Zhajiangmian (Fried Sauce Noodles)",
+   "country": "CN",
+   "cuisine": "northern-chinese",
+   "course": "main",
+   "description": "Chewy wheat noodles under a rich, savoury pork and bean sauce with crisp cucumber batons.",
+   "story": "Zhajiangmian is Beijing's best-known noodle dish: a fried paste of sweet bean sauce and minced pork spooned over noodles with an array of fresh, crunchy vegetables.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "noodles",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "hakka_noodles",
+     "qty": 4,
+     "unit": "cup",
+     "note": "thick fresh wheat noodles"
+    },
+    {
+     "id": "pork_belly",
+     "qty": 250,
+     "unit": "g",
+     "note": "skinless, finely diced",
+     "group": "Sauce"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sweet_bean_sauce",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "doenjang",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "or yellow soybean paste",
+     "group": "Sauce"
+    },
+    {
+     "id": "shaoxing_wine",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Sauce"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut into matchsticks",
+     "group": "Toppings"
+    },
+    {
+     "id": "bean_sprouts",
+     "qty": 1,
+     "unit": "cup",
+     "note": "blanched",
+     "group": "Toppings"
+    },
+    {
+     "id": "radish",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "matchsticks",
+     "optional": true,
+     "group": "Toppings"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the sweet bean sauce, soybean paste and water into a smooth slurry."
+    },
+    {
+     "text": "Heat the oil in a wok over medium heat and fry the diced pork for 5 minutes until the fat runs and the meat is lightly golden."
+    },
+    {
+     "text": "Add the ginger, white parts of the spring onion and the wine and fry 30 seconds."
+    },
+    {
+     "text": "Pour in the bean slurry and sugar, lower the heat and simmer, stirring often, for 10-12 minutes until thick and the oil separates at the edges.",
+     "timerSec": 660
+    },
+    {
+     "text": "Boil the noodles until just tender, about 4 minutes, then rinse briefly in cold water and drain.",
+     "timerSec": 240
+    },
+    {
+     "text": "Divide the noodles between bowls, spoon over the sauce, add the vegetables and spring onion greens, and mix well at the table."
+    }
+   ],
+   "tips": [
+    "The sauce should be thick and intensely savoury; a spoonful per bowl is enough."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#4A2A18",
+     "#E8D8B0",
+     "#6FA34A"
+    ]
+   }
+  },
+  {
+   "id": "yang-rou-chuan",
+   "title": "Cumin Lamb Skewers",
+   "country": "CN",
+   "cuisine": "northern-chinese",
+   "course": "snack",
+   "description": "Smoky grilled lamb skewers crusted with cumin, chili and salt.",
+   "story": "Yang rou chuan came to Beijing with Uyghur cooks from Xinjiang and became a favourite night-market snack across northern China, grilled over charcoal and eaten with cold beer.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "grill",
+    "street-food",
+    "party",
+    "high-protein"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb",
+     "qty": 600,
+     "unit": "g",
+     "note": "shoulder or leg, cut into 2 cm cubes, with some fat"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "grated, for the marinade"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1.5,
+     "unit": "tbsp",
+     "note": "lightly crushed",
+     "group": "Spice mix"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Spice mix"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Spice mix"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Spice mix"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true,
+     "group": "Spice mix"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the lamb with grated onion, salt and oil and leave for 30 minutes."
+    },
+    {
+     "text": "Soak bamboo skewers in water for 20 minutes. Mix the spice ingredients in a bowl."
+    },
+    {
+     "text": "Thread the lamb onto skewers, alternating lean and fatty pieces, packing them tightly."
+    },
+    {
+     "text": "Heat a charcoal grill or grill pan to very hot. Grill the skewers for 2 minutes, then sprinkle generously with the spice mix."
+    },
+    {
+     "text": "Turn and grill another 2-3 minutes, adding more spice mix, until charred at the edges but still juicy inside."
+    },
+    {
+     "text": "Serve straight from the grill."
+    }
+   ],
+   "tips": [
+    "Pieces of fat between the lean meat keep the skewers moist and smoky."
+   ],
+   "art": {
+    "vessel": "skewer",
+    "colors": [
+     "#7A3E1F",
+     "#C4642E",
+     "#E8C48A"
+    ]
+   }
+  },
+  {
+   "id": "tomato-egg-stir-fry",
+   "title": "Tomato and Egg Stir-Fry",
+   "country": "CN",
+   "cuisine": "northern-chinese",
+   "course": "main",
+   "description": "Fluffy scrambled eggs folded into a sweet-sour sauce of soft tomatoes.",
+   "story": "Xi hong shi chao ji dan is often the first dish people learn to cook in China, a home-style classic eaten over rice or noodles in almost every household.",
+   "servings": 3,
+   "prepMin": 10,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "budget",
+    "kid-friendly",
+    "comfort",
+    "rice"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "ripe, cut into wedges"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the eggs with a pinch of salt until frothy."
+    },
+    {
+     "text": "Heat 2 tablespoons of oil in a wok over high heat until shimmering, pour in the eggs and let them puff for a few seconds, then fold gently into large, soft curds. Remove while still slightly runny."
+    },
+    {
+     "text": "Add the remaining oil and the white parts of the spring onion, then the tomatoes. Stir-fry over medium-high heat for 2-3 minutes until they soften and release juice."
+    },
+    {
+     "text": "Add the sugar, remaining salt and water and simmer 1 minute until saucy."
+    },
+    {
+     "text": "Return the eggs, fold through for 30 seconds, scatter with spring onion greens and serve with rice."
+    }
+   ],
+   "tips": [
+    "Take the eggs out while they are still soft; they finish cooking in the sauce."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D7402B",
+     "#F5C842",
+     "#5B8F33"
+    ]
+   }
+  },
+  {
+   "id": "di-san-xian",
+   "title": "Di San Xian (Three Treasures of the Earth)",
+   "country": "CN",
+   "cuisine": "northern-chinese",
+   "course": "main",
+   "description": "Golden eggplant, potato and green pepper glazed in a garlicky soy sauce.",
+   "story": "Di san xian, 'three fresh things from the earth', is a much-loved home dish of northeastern China, combining three humble vegetables that are abundant in late summer.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "rice",
+    "budget"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 1,
+     "unit": "piece",
+     "note": "large, cut into chunks"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peeled, cut into chunks"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "torn into pieces"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for dusting"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 6,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 100,
+     "unit": "ml",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the sauce ingredients. Toss the eggplant with the cornstarch until lightly coated."
+    },
+    {
+     "text": "Heat the oil in a wok over medium-high heat and fry the potato for 6-7 minutes until golden and tender. Remove."
+    },
+    {
+     "text": "Fry the eggplant in the same oil for 4-5 minutes until golden and soft, then fry the pepper for 30 seconds. Remove everything."
+    },
+    {
+     "text": "Pour off all but 1 tablespoon of oil, add the garlic and spring onion and fry for 20 seconds."
+    },
+    {
+     "text": "Pour in the sauce, bring to a bubble, then return the vegetables and toss for 1 minute until glossy. Serve hot with rice."
+    }
+   ],
+   "tips": [
+    "Dusting the eggplant with starch keeps it from soaking up too much oil."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6B3A50",
+     "#E2B04F",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "hot-and-sour-soup",
+   "title": "Hot and Sour Soup",
+   "country": "CN",
+   "cuisine": "northern-chinese",
+   "course": "soup",
+   "description": "A thick, peppery and tangy soup full of tofu, mushrooms and silky egg ribbons.",
+   "story": "Suan la tang is eaten across northern and western China. Its heat comes from white pepper rather than chili, balanced by the sharpness of vinegar.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "soup",
+    "comfort",
+    "quick"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "vegetable_stock",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "id": "dried_shiitake",
+     "qty": 4,
+     "unit": "piece",
+     "note": "soaked and sliced, soaking water kept"
+    },
+    {
+     "id": "wood_ear_mushroom",
+     "qty": 6,
+     "unit": "piece",
+     "note": "soaked and shredded"
+    },
+    {
+     "id": "tofu",
+     "qty": 200,
+     "unit": "g",
+     "note": "firm, cut into strips"
+    },
+    {
+     "id": "bamboo_shoot",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "shredded",
+     "optional": true
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dark_soy_sauce",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_vinegar",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "white_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "mixed with 4 tbsp water"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "salt",
+     "qty": 0,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the stock and 100 ml of the mushroom soaking water to a boil in a pot."
+    },
+    {
+     "text": "Add the shiitake, wood ear and bamboo shoot and simmer for 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the tofu, soy sauces and salt and return to a simmer."
+    },
+    {
+     "text": "Stir the cornstarch slurry and pour it in while stirring; simmer 1 minute until the soup thickens."
+    },
+    {
+     "text": "Turn off the heat, wait 10 seconds, then pour in the egg in a thin stream while slowly stirring in one direction to form ribbons."
+    },
+    {
+     "text": "Stir in the vinegar and white pepper, then taste and adjust: it should be distinctly sour and peppery."
+    },
+    {
+     "text": "Serve topped with sesame oil and spring onion."
+    }
+   ],
+   "tips": [
+    "Add the vinegar off the heat; boiling dulls its aroma."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#7A5A2E",
+     "#E8D7A6",
+     "#F2D25A"
+    ]
+   }
+  },
+  {
+   "id": "jianbing",
+   "title": "Jianbing (Chinese Breakfast Crepe)",
+   "country": "CN",
+   "cuisine": "northern-chinese",
+   "course": "breakfast",
+   "description": "A thin crepe cooked with egg, brushed with savoury sauces and folded around a crisp cracker.",
+   "story": "Jianbing guozi from Tianjin is one of northern China's most popular street breakfasts, cooked to order on round griddles at stalls outside metro stations.",
+   "servings": 2,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "street-food",
+    "breakfast",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "besan",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "or mung bean flour"
+    },
+    {
+     "id": "water",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "sweet_bean_sauce",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "chili_oil",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "black or white"
+    },
+    {
+     "id": "dumpling_wrappers",
+     "qty": 4,
+     "unit": "piece",
+     "note": "fried crisp, as crackers"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flours, water and salt into a smooth, pourable batter like thin cream. Rest 10 minutes."
+    },
+    {
+     "text": "Fry the wonton wrappers in a little oil over medium heat for 1 minute until golden and bubbly; drain. These are the crisp centres."
+    },
+    {
+     "text": "Heat a large non-stick pan over medium-low heat and wipe with oil. Pour in half the batter and swirl quickly to a thin, even 25 cm crepe."
+    },
+    {
+     "text": "When the surface sets, after about 1 minute, crack an egg on top, break the yolk and spread it over the crepe. Sprinkle with spring onion, coriander and sesame seeds."
+    },
+    {
+     "text": "When the egg is set, flip the crepe. Brush with sweet bean sauce and chili oil, lay two crisp wrappers in the middle."
+    },
+    {
+     "text": "Fold the sides over to make a rectangular parcel, cut in half and serve immediately. Repeat with the rest."
+    }
+   ],
+   "tips": [
+    "Keep the heat moderate so the crepe stays pliable for folding."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8C27A",
+     "#F4E3A1",
+     "#4F8A2E"
+    ]
+   }
+  },
+  {
+   "id": "mantou",
+   "title": "Mantou (Steamed Buns)",
+   "country": "CN",
+   "cuisine": "northern-chinese",
+   "course": "bread",
+   "description": "Soft, snowy white steamed buns with a fine, slightly chewy crumb.",
+   "story": "In wheat-growing northern China, plain steamed mantou are the everyday staple that rice is in the south, eaten with soups, stews and pickles at almost every meal.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "steamed",
+    "bread",
+    "budget",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1.5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dissolve the yeast and sugar in the warm water and leave 5 minutes until foamy."
+    },
+    {
+     "text": "Mix into the flour with the oil and knead 10 minutes until very smooth and elastic."
+    },
+    {
+     "text": "Cover and leave in a warm place until doubled, about 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Punch down and knead 3-4 minutes to remove air bubbles; this gives the smooth surface. Roll into a log and cut into 8 pieces, or shape each into a round dome."
+    },
+    {
+     "text": "Set each bun on a square of baking paper in the steamer, cover and leave 20 minutes until slightly puffy.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Steam over medium-high heat for 12-15 minutes.",
+     "timerSec": 780
+    },
+    {
+     "text": "Turn off the heat and leave the lid on for 5 minutes before opening so the buns do not collapse. Serve warm."
+    }
+   ],
+   "tips": [
+    "Reheat leftover buns by steaming for 5 minutes, or slice and pan-fry."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#F7F3EA",
+     "#E8DFCB"
+    ]
+   }
+  },
+  {
+   "id": "peking-duck-home",
+   "title": "Home-Style Peking Duck",
+   "country": "CN",
+   "cuisine": "northern-chinese",
+   "course": "main",
+   "description": "Crisp-skinned roast duck carved into slices and wrapped in thin pancakes with sweet bean sauce, cucumber and spring onion.",
+   "story": "Roast duck has been made in Beijing for centuries, and the city's famous restaurants carve it at the table. This home oven method uses air-drying and a honeyed glaze to approach that lacquered, crackling skin.",
+   "servings": 6,
+   "prepMin": 60,
+   "cookMin": 120,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "party"
+   ],
+   "seasons": [
+    "lunar-new-year",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "duck",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 2.2 kg"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "five_spice_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "ginger",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "honey",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Glaze"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Glaze"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Glaze"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml",
+     "note": "boiling, for scalding"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "cup",
+     "group": "Pancakes"
+    },
+    {
+     "id": "water",
+     "qty": 160,
+     "unit": "ml",
+     "note": "just-boiled",
+     "group": "Pancakes"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Pancakes"
+    },
+    {
+     "id": "sweet_bean_sauce",
+     "qty": 5,
+     "unit": "tbsp",
+     "group": "To serve"
+    },
+    {
+     "id": "cucumber",
+     "qty": 1,
+     "unit": "piece",
+     "note": "matchsticks",
+     "group": "To serve"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 6,
+     "unit": "piece",
+     "note": "fine shreds",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the cavity with salt and five-spice and stuff with ginger and spring onion. Pour boiling water slowly over the skin; it will tighten."
+    },
+    {
+     "text": "Mix the glaze ingredients and brush all over the skin. Set on a rack over a tray and refrigerate uncovered."
+    },
+    {
+     "text": "Air-dry in the fridge for 24 hours until the skin feels papery.",
+     "timerSec": 86400
+    },
+    {
+     "text": "Heat the oven to 160 °C. Roast the duck breast-side up on a rack over a tray with a little water for 1 hour 15 minutes."
+    },
+    {
+     "text": "Then raise the oven to 220 °C and roast 25-30 minutes more until the skin is deep mahogany and crisp.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Meanwhile make pancakes: stir the hot water into the flour, knead smooth, rest 20 minutes. Roll into 16 small balls, brush half with sesame oil, sandwich each oiled ball with a plain one and roll out to thin 16 cm rounds."
+    },
+    {
+     "text": "Cook each double pancake in a dry pan over medium heat for 40 seconds per side until spotted, then peel the two layers apart. Keep wrapped in a cloth."
+    },
+    {
+     "text": "Rest the duck 10 minutes, then carve the skin and meat into thin slices.",
+     "timerSec": 600
+    },
+    {
+     "text": "Spread a pancake with sweet bean sauce, add duck, cucumber and spring onion, roll up and eat."
+    }
+   ],
+   "tips": [
+    "Dry skin is the secret to crispness; do not skip the air-drying.",
+    "Save the carcass for a rich duck and cabbage soup."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#8A3A1C",
+     "#F2E6CE",
+     "#4F8A2E"
+    ]
+   }
+  }
+ ]
+}

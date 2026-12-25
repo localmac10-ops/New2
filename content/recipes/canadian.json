@@ -1,0 +1,975 @@
+{
+ "cuisine": "canadian",
+ "recipes": [
+  {
+   "id": "poutine",
+   "title": "Poutine",
+   "country": "CA",
+   "cuisine": "canadian",
+   "course": "snack",
+   "description": "Crisp double-fried potatoes topped with squeaky cheese curds and hot, savoury gravy.",
+   "story": "Poutine originated in rural Quebec in the 1950s and has become Canada's best-known comfort food, sold everywhere from roadside snack bars to restaurants.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "comfort",
+    "street-food"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 1.2,
+     "unit": "kg",
+     "note": "starchy, cut into 1 cm fries"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1.5,
+     "unit": "l",
+     "note": "for frying"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cheese_curds",
+     "qty": 2,
+     "unit": "cup",
+     "note": "room temperature"
+    },
+    {
+     "id": "butter",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Gravy"
+    },
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Gravy"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Gravy"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 360,
+     "unit": "ml",
+     "group": "Gravy"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Gravy"
+    },
+    {
+     "id": "worcestershire_sauce",
+     "qty": 5,
+     "unit": "ml",
+     "group": "Gravy"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 5,
+     "unit": "ml",
+     "group": "Gravy"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "mixed with 1 tbsp water",
+     "group": "Gravy"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Gravy"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the cut potatoes in cold water for 30 minutes to remove surface starch, then drain and dry thoroughly.",
+     "timerSec": 1800
+    },
+    {
+     "text": "For the gravy, melt the butter in a saucepan over medium heat, whisk in the flour and cook 3–4 minutes until nutty brown. Add the garlic for 30 seconds.",
+     "timerSec": 240
+    },
+    {
+     "text": "Whisk in both stocks, Worcestershire and vinegar, bring to a simmer and cook 10 minutes. Stir in the cornstarch slurry and pepper and simmer until glossy and thick. Keep hot.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the oil to 160°C and fry the potatoes in batches 5–6 minutes until soft and pale. Drain.",
+     "timerSec": 330
+    },
+    {
+     "text": "Raise the oil to 190°C and fry again 2–3 minutes until deep golden and crisp. Drain and salt.",
+     "timerSec": 150
+    },
+    {
+     "text": "Pile the hot fries in bowls, scatter over the cheese curds and pour the very hot gravy on top so the curds just begin to soften. Serve immediately."
+    }
+   ],
+   "tips": [
+    "Curds should be at room temperature so they soften slightly under the gravy.",
+    "The gravy must be piping hot when poured."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9A441",
+     "#8B5A2B",
+     "#F5F0E1"
+    ]
+   }
+  },
+  {
+   "id": "tourtiere",
+   "title": "Tourtière",
+   "country": "CA",
+   "cuisine": "canadian",
+   "course": "main",
+   "description": "A Québécois double-crust pie filled with gently spiced pork and beef.",
+   "story": "Tourtière is a French-Canadian meat pie traditionally served on Christmas Eve after midnight mass, at the festive meal called the réveillon.",
+   "servings": 8,
+   "prepMin": 40,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "comfort",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2.5,
+     "unit": "cup",
+     "group": "Pastry"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pastry"
+    },
+    {
+     "id": "lard",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "cold",
+     "group": "Pastry"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 6,
+     "unit": "tbsp",
+     "note": "cold, cubed",
+     "group": "Pastry"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml",
+     "note": "ice-cold",
+     "group": "Pastry"
+    },
+    {
+     "id": "pork_mince",
+     "qty": 600,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 300,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Filling"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peeled, grated",
+     "group": "Filling"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "cloves",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "ground",
+     "group": "Filling"
+    },
+    {
+     "id": "allspice",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "dried_thyme",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "dried_sage",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 0.25,
+     "unit": "cup",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten",
+     "group": "Glaze"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the lard and butter into the flour and salt until pea-sized, add ice water to form a dough, divide in two discs and chill 1 hour."
+    },
+    {
+     "text": "Put the pork, beef, onion, garlic, potato, stock, spices, herbs, salt and pepper in a large pan over medium heat, breaking up the meat as it cooks.",
+     "timerSec": 300
+    },
+    {
+     "text": "Simmer 30 minutes, stirring often, until the liquid is mostly absorbed and the mixture is tender. Stir in the breadcrumbs and cool completely.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the oven to 200°C. Roll out one disc to line a 23 cm pie dish and fill with the cooled meat."
+    },
+    {
+     "text": "Roll the second disc, place on top, seal and crimp the edges, cut steam vents and brush with beaten egg."
+    },
+    {
+     "text": "Bake 15 minutes, then reduce to 180°C and bake 30–35 minutes more until deep golden.",
+     "timerSec": 2850
+    },
+    {
+     "text": "Rest 15 minutes before slicing. Serve with fruit ketchup or chutney.",
+     "timerSec": 900
+    }
+   ],
+   "tips": [
+    "Make the filling a day ahead; the spices mellow and it is easier to assemble cold.",
+    "Tourtière freezes well unbaked; bake from frozen, adding 20 minutes."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C68B4E",
+     "#8A5A3B",
+     "#E9D2A6"
+    ]
+   }
+  },
+  {
+   "id": "butter-tarts",
+   "title": "Butter Tarts",
+   "country": "CA",
+   "cuisine": "canadian",
+   "course": "dessert",
+   "description": "Flaky little tarts with a gooey, buttery brown-sugar filling and plump raisins.",
+   "story": "Butter tarts are a beloved Canadian pastry with recipes going back to early twentieth-century Ontario cookbooks; whether raisins belong in them is a lively national debate.",
+   "servings": 12,
+   "prepMin": 30,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "festive"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "cup",
+     "group": "Pastry"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Pastry"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Pastry"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 12,
+     "unit": "tbsp",
+     "note": "cold, cubed",
+     "group": "Pastry"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Pastry"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "ice-cold",
+     "group": "Pastry"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 5,
+     "unit": "ml",
+     "group": "Pastry"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "packed",
+     "group": "Filling"
+    },
+    {
+     "id": "golden_syrup",
+     "qty": 80,
+     "unit": "ml",
+     "note": "or maple syrup",
+     "group": "Filling"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "melted",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Filling"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 5,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Filling"
+    },
+    {
+     "id": "raisins",
+     "qty": 0.5,
+     "unit": "cup",
+     "optional": true,
+     "group": "Filling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the butter into the flour, salt and sugar until crumbly. Whisk the yolk, water and vinegar, stir in until the dough holds, then flatten and chill 1 hour."
+    },
+    {
+     "text": "Heat the oven to 200°C. Roll the pastry 3 mm thick, cut 10 cm rounds and press them into a 12-hole muffin tin."
+    },
+    {
+     "text": "Whisk the brown sugar, syrup, melted butter, egg, vanilla, vinegar and salt until smooth; do not beat in air."
+    },
+    {
+     "text": "Scatter a few raisins in each shell if using, then fill each two-thirds full with the filling."
+    },
+    {
+     "text": "Bake 15–18 minutes until the pastry is golden and the filling is bubbling but still slightly wobbly in the centre.",
+     "timerSec": 1020
+    },
+    {
+     "text": "Cool in the tin 15 minutes, then run a knife around each tart and lift out to cool fully.",
+     "timerSec": 900
+    }
+   ],
+   "tips": [
+    "Do not overfill; the filling bubbles up and can stick the tarts to the tin.",
+    "Swap raisins for chopped pecans or walnuts if preferred."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C68B4E",
+     "#7A4520",
+     "#F0D7A1"
+    ]
+   }
+  },
+  {
+   "id": "nanaimo-bars",
+   "title": "Nanaimo Bars",
+   "country": "CA",
+   "cuisine": "canadian",
+   "course": "dessert",
+   "description": "No-bake layered bars: a chocolate-coconut base, custard buttercream and glossy chocolate top.",
+   "story": "Named after the city of Nanaimo on Vancouver Island, these bars became a Canadian favourite after recipes appeared in local community cookbooks in the 1950s.",
+   "servings": 16,
+   "prepMin": 30,
+   "cookMin": 5,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "no-cook",
+    "sweet",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "unsalted_butter",
+     "qty": 8,
+     "unit": "tbsp",
+     "group": "Base"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.25,
+     "unit": "cup",
+     "group": "Base"
+    },
+    {
+     "id": "cocoa_powder",
+     "qty": 5,
+     "unit": "tbsp",
+     "group": "Base"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten",
+     "group": "Base"
+    },
+    {
+     "id": "graham_crackers",
+     "qty": 1.75,
+     "unit": "cup",
+     "note": "fine crumbs",
+     "group": "Base"
+    },
+    {
+     "id": "desiccated_coconut",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Base"
+    },
+    {
+     "id": "walnuts",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "finely chopped",
+     "group": "Base"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 8,
+     "unit": "tbsp",
+     "note": "softened",
+     "group": "Custard layer"
+    },
+    {
+     "id": "custard_powder",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Custard layer"
+    },
+    {
+     "id": "milk",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Custard layer"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 2,
+     "unit": "cup",
+     "group": "Custard layer"
+    },
+    {
+     "id": "dark_chocolate",
+     "qty": 120,
+     "unit": "g",
+     "note": "chopped",
+     "group": "Topping"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Line a 20 cm square tin with baking paper."
+    },
+    {
+     "text": "Melt the butter, sugar and cocoa in a bowl set over simmering water. Whisk in the egg and keep stirring 2–3 minutes until thickened.",
+     "timerSec": 150
+    },
+    {
+     "text": "Remove from the heat, stir in the crumbs, coconut and walnuts, and press firmly into the tin."
+    },
+    {
+     "text": "Chill 20 minutes until firm.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Beat the softened butter, custard powder and milk, then beat in the powdered sugar until light and spreadable. Spread over the base."
+    },
+    {
+     "text": "Chill 30 minutes until the custard layer is firm.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Melt the chocolate and butter together, cool slightly and spread thinly over the custard."
+    },
+    {
+     "text": "Chill 1 hour, then cut into squares with a hot knife.",
+     "timerSec": 3600
+    }
+   ],
+   "tips": [
+    "Score the chocolate before it fully sets to prevent cracking when slicing.",
+    "The bars keep a week in the fridge and freeze well."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#3B2416",
+     "#F2DCA0",
+     "#6B4226"
+    ]
+   }
+  },
+  {
+   "id": "quebec-split-pea-soup",
+   "title": "Québec Split Pea Soup",
+   "country": "CA",
+   "cuisine": "canadian",
+   "course": "soup",
+   "description": "Thick, golden yellow split pea soup simmered with smoky ham and herbs.",
+   "story": "Soupe aux pois was a staple of early French-Canadian settlers and loggers because dried peas kept through long winters; it is still a Québec comfort classic.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 120,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "budget",
+    "soup",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "yellow_split_peas",
+     "qty": 450,
+     "unit": "g",
+     "note": "rinsed"
+    },
+    {
+     "id": "ham",
+     "qty": 2,
+     "unit": "cup",
+     "note": "smoked, diced, or a ham hock"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "celery",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "dried_thyme",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 2.25,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the peas, ham, onion, carrot, celery, garlic, bay, thyme and water in a large pot."
+    },
+    {
+     "text": "Bring to a boil and skim off the foam.",
+     "timerSec": 600
+    },
+    {
+     "text": "Lower the heat, cover partly and simmer 1½–2 hours, stirring occasionally, until the peas have collapsed into a thick soup.",
+     "timerSec": 6300
+    },
+    {
+     "text": "Remove the bay leaves (and the hock, shredding its meat back into the pot). Add water if too thick."
+    },
+    {
+     "text": "Season with pepper and salt to taste; the ham is salty so taste first. Serve with parsley and crusty bread."
+    }
+   ],
+   "tips": [
+    "Whole dried yellow peas are traditional; soak them overnight and cook a little longer.",
+    "The soup thickens a lot as it cools; thin with water when reheating."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E3C04B",
+     "#C98A3A",
+     "#6B8E3D"
+    ]
+   }
+  },
+  {
+   "id": "maple-glazed-salmon",
+   "title": "Maple-Glazed Salmon",
+   "country": "CA",
+   "cuisine": "canadian",
+   "course": "main",
+   "description": "Salmon fillets roasted under a sticky maple, mustard and soy glaze.",
+   "story": "Canada produces most of the world's maple syrup, and pairing it with Pacific or Atlantic salmon is a favourite modern Canadian combination.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "healthy",
+    "high-protein",
+    "baked"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "salmon",
+     "qty": 4,
+     "unit": "piece",
+     "note": "fillets, about 150 g each"
+    },
+    {
+     "id": "maple_syrup",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "Dijon"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200°C and line a tray with baking paper."
+    },
+    {
+     "text": "Whisk the maple syrup, soy sauce, mustard, garlic, lemon juice and pepper."
+    },
+    {
+     "text": "Season the salmon lightly with salt, place skin side down on the tray and spoon over half the glaze. Leave 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Simmer the remaining glaze in a small pan 3 minutes until syrupy.",
+     "timerSec": 180
+    },
+    {
+     "text": "Roast the salmon 12–14 minutes until it flakes easily at the thickest point.",
+     "timerSec": 780
+    },
+    {
+     "text": "Brush with the reduced glaze, scatter with spring onions and serve with rice or roasted vegetables."
+    }
+   ],
+   "tips": [
+    "Grill on a soaked cedar plank for a classic West Coast smoky flavour.",
+    "Use pure maple syrup; pancake syrup burns and tastes flat."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8875A",
+     "#8B3A1E",
+     "#6BA34A"
+    ]
+   }
+  },
+  {
+   "id": "bannock",
+   "title": "Bannock",
+   "country": "CA",
+   "cuisine": "canadian",
+   "course": "bread",
+   "description": "A simple, golden pan-fried quick bread, crisp outside and soft inside.",
+   "story": "Bannock is a quick bread made by many First Nations, Métis and Inuit communities, who adapted it from flour introduced through the fur trade; it is cooked in pans, ovens or on sticks over a fire.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "bread",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "butter",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "melted"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml",
+     "note": "for the pan"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour, baking powder, salt and sugar in a bowl."
+    },
+    {
+     "text": "Pour in the melted butter and most of the water and stir with a fork until a soft, slightly sticky dough forms, adding the rest of the water if dry."
+    },
+    {
+     "text": "Turn onto a floured surface and knead gently 5–6 times; do not overwork it. Pat into 6 rounds about 1.5 cm thick."
+    },
+    {
+     "text": "Heat the oil in a heavy skillet over medium heat."
+    },
+    {
+     "text": "Cook the rounds 5–6 minutes per side, until golden and cooked through; they should sound hollow when tapped.",
+     "timerSec": 660
+    },
+    {
+     "text": "Serve warm with butter, jam, or alongside soups and stews."
+    }
+   ],
+   "tips": [
+    "For baked bannock, pat the dough into one round and bake at 200°C for 25 minutes.",
+    "Add a handful of berries to the dough for a sweet version."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#D9A55B",
+     "#F3DDB0",
+     "#8B5A2B"
+    ]
+   }
+  }
+ ]
+}

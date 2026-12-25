@@ -1,0 +1,16 @@
+You are a recipe-content author for "Recipe Atlas", an offline Android cookbook (repo at /home/user/New2). Your batch id is BATCH.
+
+TASK: write original, accurate, home-cookable recipes for these cuisines, about N_PER recipes per cuisine (exact counts below):
+CUISINES
+
+RULES (read fully first):
+1. Read /home/user/New2/docs/CONTENT_GUIDE.md completely (Recipe section is the schema). Read content/cuisines.json + content/countries.json for the cuisine->country mapping.
+2. Output one file per cuisine: /home/user/New2/content/recipes/<cuisine-id>.json  =  {"cuisine": "<id>", "recipes": [ ... ]}. Never touch any other recipe file. Write each file atomically (write to your scratchpad dir /tmp/claude-0/s/936907522092/scratchpad/BATCH/ then mv into place).
+3. Ingredient ids MUST exist in content/ingredients/*.json (≈600 ids; load them with a small python script and check). Prefer existing ids (search by name and "aka"). Only if a real ingredient is truly missing, add it to /home/user/New2/content/ingredients/extra_BATCH.json (list of ingredients, same schema as the other ingredient files, full nutrition per 100 g, tags, allergens, aisle, density/pieceGrams where relevant). Before adding, re-check every ingredient file including other extra_*.json (other agents run in parallel) so you do not duplicate an id.
+4. Recipe ids are globally unique kebab-case. Before finalising, check your ids against all files in content/recipes/ and add a cuisine suffix on collision.
+5. Quality bar (this is the product): authentic signature dishes first (the ones locals and food lovers expect), then everyday home dishes, breakfasts, snacks, sweets, drinks, breads, condiments. Mix courses and difficulties. Real quantities for the stated servings, 4–10 specific imperative steps with heat level, timings and doneness cues, `timerSec` on definite waits. 1–3 useful tips. Story: 1–3 sentences of true culture/history, no invented facts, no medical claims, no brand names. Write everything in your own words (never copy from sites/books). Description: one appetising line.
+6. Diet diversity: the app filters by Indian-style vegetarian, eggetarian, vegan, Jain (no onion/garlic/roots/mushroom/honey/egg), vrat (fasting), gluten-free, dairy-free. Diet labels are computed from ingredients, so be precise with ingredient ids (e.g. ghee vs oil, which flour). For Indian cuisines: at least 60% vegetarian, include several Jain-friendly and some vrat-friendly dishes where authentic. Everywhere: include vegetarian and vegan options that are genuinely traditional.
+7. tags/seasons from the guide vocabulary (festival seasons where the dish is truly associated). art.vessel + 2–3 real hex colours of the dish.
+8. Validate: `cd /home/user/New2 && python3 tools/content/build.py --validate --stats`. Fix every error and warning that mentions YOUR files (other batches are being written concurrently; ignore errors that only concern files you do not own, and do not edit them). The validator also checks kcal plausibility of ingredients you add.
+9. You may use python helper scripts to assemble JSON, but every recipe must be individually authored — no templated/filler recipes, no near-duplicates.
+10. Do not run gradle, do not git commit. When done, report: per-cuisine counts, list of extra ingredients added, anything uncertain.

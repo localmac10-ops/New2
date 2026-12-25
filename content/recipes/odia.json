@@ -1,0 +1,1132 @@
+{
+ "cuisine": "odia",
+ "recipes": [
+  {
+   "id": "dalma",
+   "title": "Dalma",
+   "country": "IN",
+   "cuisine": "odia",
+   "course": "main",
+   "description": "Odisha's comforting toor dal cooked with chunks of vegetables, tempered with panch phutana and topped with roasted spice powder.",
+   "story": "Dalma, lentils cooked together with vegetables, is the everyday dal of Odisha and a part of the Mahaprasad offered at the Jagannath temple in Puri. Home versions add a sprinkle of roasted cumin and chilli powder and a little coconut at the end.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "healthy",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "toor_dal",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "water",
+     "qty": 3.5,
+     "unit": "cup"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "raw_banana",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cubed"
+    },
+    {
+     "id": "pumpkin",
+     "qty": 1,
+     "unit": "cup",
+     "note": "cubed"
+    },
+    {
+     "id": "eggplant",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "cubed"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cubed"
+    },
+    {
+     "id": "salt",
+     "qty": 1.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "panch_phoron",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "panch phutana"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "dry-roasted with 1 red chilli and ground",
+     "group": "Bhaja masala"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Bhaja masala"
+    },
+    {
+     "id": "coconut",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "grated",
+     "group": "Bhaja masala"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the dal with 2 cups water and turmeric in a pot for 20 minutes, or pressure-cook for 2 whistles, until soft but not mushy.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Add the vegetables, remaining water and salt and simmer 10–12 minutes until the vegetables are tender and the dal thick.",
+     "timerSec": 660
+    },
+    {
+     "text": "Dry-roast the cumin and 1 red chilli for 1 minute until dark and fragrant, then grind to a powder (bhaja masala).",
+     "timerSec": 60
+    },
+    {
+     "text": "Heat the ghee in a small pan, crackle the panch phutana, add the red chillies, bay leaf and ginger and fry 20 seconds."
+    },
+    {
+     "text": "Pour the tempering into the dalma, stir and simmer 2 minutes.",
+     "timerSec": 120
+    },
+    {
+     "text": "Serve sprinkled with the bhaja masala and grated coconut, with rice."
+    }
+   ],
+   "tips": [
+    "Keep the vegetables in large chunks so they hold their shape.",
+    "Papaya, drumstick or pointed gourd are also traditional."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E5B23A",
+     "#5E8A2E",
+     "#E58A2A"
+    ]
+   }
+  },
+  {
+   "id": "pakhala-bhata",
+   "title": "Dahi Pakhala",
+   "country": "IN",
+   "cuisine": "odia",
+   "course": "main",
+   "description": "Cooked rice soaked in cool water and curd, tempered with mustard, curry leaves and green chilli: Odisha's summer meal.",
+   "story": "Pakhala, rice soaked in water and often left to ferment lightly, has cooled Odias through hot summers for centuries and is offered to Lord Jagannath. It is eaten with fried or roasted sides such as badi chura, saga bhaja and fried fish; Odias even mark a 'Pakhala Dibasa' each spring.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 5,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "no-cook",
+    "healthy",
+    "leftover-friendly",
+    "budget"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "cooked and cooled"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "cup",
+     "note": "cool, boiled"
+    },
+    {
+     "id": "curd",
+     "qty": 1,
+     "unit": "cup",
+     "note": "whisked"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "cucumber",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "finely chopped",
+     "optional": true
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "group": "Tempering"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "slit",
+     "group": "Tempering"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "torn",
+     "group": "To finish"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the cooled rice in a bowl, pour in the water and gently separate the grains with your hand. For traditional fermented pakhala, cover and leave overnight at room temperature."
+    },
+    {
+     "text": "Stir in the curd, salt, ginger and cucumber."
+    },
+    {
+     "text": "Heat the mustard oil in a small pan until it smokes lightly, then crackle the mustard and cumin seeds."
+    },
+    {
+     "text": "Add the curry leaves, red chillies and green chillies for 15 seconds and pour the sizzling tempering over the rice."
+    },
+    {
+     "text": "Stir, add the mint and chill for 30 minutes if you like. Serve in bowls with lemon and fried sides such as fried potato, saga bhaja or fried fish.",
+     "timerSec": 1800
+    }
+   ],
+   "tips": [
+    "Day-old rice works best: the grains stay firm in the water."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F7F5EC",
+     "#3E7B27",
+     "#9B2A1A"
+    ]
+   }
+  },
+  {
+   "id": "santula",
+   "title": "Santula",
+   "country": "IN",
+   "cuisine": "odia",
+   "course": "side",
+   "description": "A light, gently spiced Odia vegetable stew with papaya, potato and aubergine, finished with a splash of milk.",
+   "story": "Santula is the quiet, low-oil vegetable dish of Odisha, cooked with whatever is in season and given to anyone recovering from illness. Its delicate flavour comes from a small tempering of panch phutana and garlic.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "healthy",
+    "quick",
+    "budget",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "raw_papaya",
+     "qty": 1,
+     "unit": "cup",
+     "note": "cubed"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cubed"
+    },
+    {
+     "id": "eggplant",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "cubed"
+    },
+    {
+     "id": "pumpkin",
+     "qty": 1,
+     "unit": "cup",
+     "note": "cubed"
+    },
+    {
+     "id": "french_beans",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "cut"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "cup"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "panch_phoron",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "slit"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "milk",
+     "qty": 0.25,
+     "unit": "cup",
+     "optional": true
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the papaya, potato, beans and pumpkin in the water with turmeric and salt for 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the aubergine and tomato and cook 5 more minutes until all the vegetables are soft but whole.",
+     "timerSec": 300
+    },
+    {
+     "text": "Heat the mustard oil in a small pan, crackle the panch phutana, then add garlic, green and red chillies and fry until the garlic turns golden."
+    },
+    {
+     "text": "Pour the tempering over the vegetables, add the milk if using and simmer 2 minutes, mashing a few pieces to thicken.",
+     "timerSec": 120
+    },
+    {
+     "text": "Finish with coriander and serve with rice and dal."
+    }
+   ],
+   "tips": [
+    "The milk softens the flavour and is a common home touch, but santula is also made without it."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E9C46A",
+     "#6E8F3A",
+     "#F5EEDC"
+    ]
+   }
+  },
+  {
+   "id": "macha-besara",
+   "title": "Macha Besara",
+   "country": "IN",
+   "cuisine": "odia",
+   "course": "main",
+   "description": "Fried rohu simmered in a sharp, garlicky mustard sauce, Odisha style.",
+   "story": "Besara means a mustard paste, and it flavours fish, vegetables and greens across Odisha. Odia cooks often grind garlic into it and may add dried raw mango (ambula) for sourness.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rohu",
+     "qty": 6,
+     "unit": "piece",
+     "note": "steaks, about 500 g"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "black, or half yellow",
+     "group": "Besara"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Besara"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Besara"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Besara"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "panch_phoron",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "slit"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "raw_mango",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "slices, in place of ambula",
+     "optional": true
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the fish with half the turmeric and 1/2 tsp salt and set aside 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Soak the mustard seeds in water for 20 minutes, then grind with the garlic, red chillies and cumin to a smooth paste.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Heat the mustard oil until it smokes, lower the heat and fry the fish 2 minutes per side until golden. Lift out.",
+     "timerSec": 240
+    },
+    {
+     "text": "Crackle the panch phutana in the oil, add the green chillies and tomato and cook 3 minutes until soft.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add the besara paste, remaining turmeric and salt and fry gently for 2 minutes; do not let it brown.",
+     "timerSec": 120
+    },
+    {
+     "text": "Pour in the water and mango, bring to a simmer, slide in the fish and cook 6–8 minutes until the sauce thickens.",
+     "timerSec": 420
+    },
+    {
+     "text": "Finish with coriander and serve with rice."
+    }
+   ],
+   "tips": [
+    "Mustard paste turns bitter if boiled hard or ground with hot water; keep it gentle."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#D9A93A",
+     "#B5651E",
+     "#3E7B27"
+    ]
+   }
+  },
+  {
+   "id": "chhena-poda",
+   "title": "Chhena Poda",
+   "country": "IN",
+   "cuisine": "odia",
+   "course": "dessert",
+   "description": "Odisha's 'burnt cheese' cake: sweetened fresh chhena baked until caramelised outside and soft within.",
+   "story": "Chhena poda means 'burnt cheese', and the dish is said to have begun in Nayagarh district when leftover sweetened chhena was left in a cooling wood-fired oven. Traditionally baked wrapped in sal leaves for hours, it is now one of Odisha's best-known sweets.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "baked",
+    "festive"
+   ],
+   "seasons": [
+    "everyday",
+    "durga-puja"
+   ],
+   "ingredients": [
+    {
+     "id": "chhena",
+     "qty": 2,
+     "unit": "cup",
+     "note": "fresh, from 2 litres milk, slightly moist"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "semolina",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cashews",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "broken"
+    },
+    {
+     "id": "raisins",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "to grease"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "to caramelise the tin",
+     "group": "Tin"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the chhena on a plate for 3–4 minutes until fairly smooth.",
+     "timerSec": 210
+    },
+    {
+     "text": "Mix in the sugar, semolina, cardamom, cashews and raisins and rest 15 minutes so the semolina softens.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat the oven to 180°C. Grease a 15 cm cake tin with ghee and sprinkle the extra sugar over the base."
+    },
+    {
+     "text": "Spread the mixture in the tin and smooth the top."
+    },
+    {
+     "text": "Bake for 50–60 minutes until the top and sides are deep brown and caramelised and a skewer comes out clean.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Cool in the tin, then turn out and slice. It tastes best at room temperature or the next day."
+    }
+   ],
+   "tips": [
+    "For a smoky flavour, line the tin with a banana or sal leaf as in Odisha."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A3E1A",
+     "#C98A4A",
+     "#F3E6C4"
+    ]
+   }
+  },
+  {
+   "id": "rasabali",
+   "title": "Rasabali",
+   "country": "IN",
+   "cuisine": "odia",
+   "course": "dessert",
+   "description": "Flattened, deep-fried chhena discs soaked in thickened cardamom milk.",
+   "story": "Rasabali is a temple sweet from Kendrapara, where it is offered to Baladevjew, and is also among the offerings at the Jagannath temple in Puri. The fried discs soak up the reduced milk like a sponge.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 45,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "fried",
+    "festive"
+   ],
+   "seasons": [
+    "everyday",
+    "durga-puja"
+   ],
+   "ingredients": [
+    {
+     "id": "chhena",
+     "qty": 1,
+     "unit": "cup",
+     "note": "fresh, well drained"
+    },
+    {
+     "id": "semolina",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "for frying"
+    },
+    {
+     "id": "milk",
+     "qty": 1000,
+     "unit": "ml",
+     "note": "full-fat",
+     "group": "Rabdi"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Rabdi"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Rabdi"
+    },
+    {
+     "id": "pistachios",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "slivered",
+     "group": "Rabdi"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the milk in a wide pan for 30–35 minutes, stirring often, until reduced by half. Add the sugar and cardamom and simmer 5 minutes more.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Meanwhile knead the chhena with the semolina for 5 minutes until smooth.",
+     "timerSec": 300
+    },
+    {
+     "text": "Divide into 12 balls and flatten each into a 6 cm disc about 1 cm thick, smoothing any cracks."
+    },
+    {
+     "text": "Heat the ghee in a shallow pan over medium-low heat and fry the discs 2–3 minutes per side until reddish-brown.",
+     "timerSec": 300
+    },
+    {
+     "text": "Drop the hot discs straight into the warm milk and soak for at least 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Serve at room temperature or chilled, topped with pistachios."
+    }
+   ],
+   "tips": [
+    "Fry slowly so the discs cook through and turn evenly brown without burning."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#A8592A",
+     "#F2E3C4",
+     "#7BA05B"
+    ]
+   }
+  },
+  {
+   "id": "dahi-bara-aloo-dum",
+   "title": "Dahi Bara Aloo Dum",
+   "country": "IN",
+   "cuisine": "odia",
+   "course": "snack",
+   "description": "Soft urad-dal vadas in tempered thin curd, topped with spicy potato curry, onion and sev: Cuttack's street classic.",
+   "story": "Dahi bara aloo dum, often with ghuguni, is the signature street food of Cuttack, sold from carts in leaf bowls. Unlike North Indian dahi vada, the vadas are soaked in a thin, tempered curd water.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "street-food",
+    "fried",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "urad_dal",
+     "qty": 1,
+     "unit": "cup",
+     "note": "soaked 4 hours",
+     "group": "Bara"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated",
+     "group": "Bara"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Bara"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Bara"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying",
+     "group": "Bara"
+    },
+    {
+     "id": "curd",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Dahi pani"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "cup",
+     "group": "Dahi pani"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp",
+     "group": "Dahi pani"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dahi pani"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig",
+     "group": "Dahi pani"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Dahi pani"
+    },
+    {
+     "id": "roasted_cumin_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dahi pani"
+    },
+    {
+     "id": "baby_potato",
+     "qty": 12,
+     "unit": "piece",
+     "note": "boiled and peeled",
+     "group": "Aloo dum"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Aloo dum"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Aloo dum"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Aloo dum"
+    },
+    {
+     "id": "kashmiri_chili_powder",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Aloo dum"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Aloo dum"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Aloo dum"
+    },
+    {
+     "id": "garam_masala",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Aloo dum"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Aloo dum"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Aloo dum"
+    },
+    {
+     "id": "red_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "To serve"
+    },
+    {
+     "id": "sev",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "To serve"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grind the soaked urad dal with very little water into a thick, fluffy batter. Whisk by hand for 3 minutes to aerate, then mix in the ginger, chilli and salt."
+    },
+    {
+     "text": "Heat the oil to medium and drop small spoonfuls of batter, or shape doughnuts with wet hands. Fry 4–5 minutes until golden and cooked through.",
+     "timerSec": 270
+    },
+    {
+     "text": "Soak the hot baras in warm water for 10 minutes, then squeeze gently.",
+     "timerSec": 600
+    },
+    {
+     "text": "Whisk the curd with the water and salt. Temper mustard seeds, curry leaves and red chilli in 1 tsp of the frying oil, pour into the curd and add the cumin powder. Soak the baras in it for at least 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "For the aloo dum, heat 2 tbsp oil, fry the onion 5 minutes until golden, add ginger-garlic paste and tomato and cook 4 minutes until soft.",
+     "timerSec": 540
+    },
+    {
+     "text": "Add the spices, salt, potatoes and water and simmer 10 minutes until thick and spicy, mashing a few potatoes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Serve 2–3 baras with plenty of dahi pani in a bowl, topped with aloo dum, raw onion, sev and coriander."
+    }
+   ],
+   "tips": [
+    "Add a ladle of yellow pea ghuguni for the full Cuttack experience."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F3EEE0",
+     "#B7542A",
+     "#E7B44A"
+    ]
+   }
+  },
+  {
+   "id": "manda-pitha",
+   "title": "Manda Pitha",
+   "country": "IN",
+   "cuisine": "odia",
+   "course": "dessert",
+   "description": "Soft steamed rice-flour dumplings stuffed with coconut, jaggery and cardamom.",
+   "story": "Odisha has a vast tradition of pitha, rice cakes made for festivals and family gatherings. Manda pitha, steamed and filled with coconut and jaggery, is among the best loved and is made for many festivals through the year.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "steamed",
+    "festive"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "coconut",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "freshly grated",
+     "group": "Filling"
+    },
+    {
+     "id": "jaggery",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "grated",
+     "group": "Filling"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed",
+     "optional": true,
+     "group": "Filling"
+    },
+    {
+     "id": "rice_flour",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Dough"
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "for the dough",
+     "optional": true,
+     "group": "Dough"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the coconut and jaggery in a pan on medium-low for 8–10 minutes, stirring, until sticky and the moisture has mostly gone. Add the cardamom and pepper and cool.",
+     "timerSec": 540
+    },
+    {
+     "text": "Bring the water, salt and ghee to a boil, stir in the rice flour all at once, turn the heat to low and stir for 1 minute into a lump.",
+     "timerSec": 60
+    },
+    {
+     "text": "Cover and rest 5 minutes, then knead the warm dough with wet hands until smooth and pliable.",
+     "timerSec": 300
+    },
+    {
+     "text": "Take a lime-sized ball, flatten into a 7 cm cup, fill with a spoon of filling and pinch closed into a half-moon or round."
+    },
+    {
+     "text": "Steam on a greased plate over boiling water for 12–15 minutes until shiny and no longer sticky.",
+     "timerSec": 840
+    },
+    {
+     "text": "Serve warm or at room temperature."
+    }
+   ],
+   "tips": [
+    "Keep the dough covered while you shape the pithas so it doesn't dry and crack.",
+    "Vegan and Jain-friendly if you skip the ghee."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F6F1E4",
+     "#9A6A2E",
+     "#E9D7A0"
+    ]
+   }
+  }
+ ]
+}

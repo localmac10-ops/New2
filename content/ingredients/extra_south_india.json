@@ -1,0 +1,5 @@
+[
+ {"id": "rice_ada", "name": "Rice ada (dried rice flakes for payasam)", "aka": ["ada", "ari ada", "palada ada", "rice ada"], "aisle": "grains", "tags": ["grain"], "allergens": [],
+  "nutrition": {"kcal": 355, "protein": 6.5, "carbs": 80.0, "fat": 0.6, "fiber": 1.0, "sugar": 0, "sodium_mg": 5},
+  "gramsPer": {"cup": 95, "tbsp": 6}, "price": {"INR": 260, "USD": 12}, "staple": false}
+]

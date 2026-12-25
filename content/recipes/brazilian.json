@@ -1,0 +1,1164 @@
+{
+ "cuisine": "brazilian",
+ "recipes": [
+  {
+   "id": "feijoada",
+   "title": "Feijoada",
+   "country": "BR",
+   "cuisine": "brazilian",
+   "course": "main",
+   "description": "A rich black bean stew slow-cooked with smoked sausage, pork ribs and bacon, served with rice, greens and orange.",
+   "story": "Feijoada is often called Brazil's national dish. It is traditionally eaten on Wednesdays and Saturdays as a long, leisurely lunch with farofa, couve and orange slices.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 180,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "black_beans",
+     "qty": 500,
+     "unit": "g",
+     "note": "dried, soaked overnight"
+    },
+    {
+     "id": "pork_ribs",
+     "qty": 600,
+     "unit": "g",
+     "note": "in single ribs"
+    },
+    {
+     "id": "smoked_sausage",
+     "qty": 400,
+     "unit": "g",
+     "note": "linguiça or similar, sliced"
+    },
+    {
+     "id": "bacon",
+     "qty": 200,
+     "unit": "g",
+     "note": "thick-cut, diced"
+    },
+    {
+     "id": "pork_belly",
+     "qty": 300,
+     "unit": "g",
+     "note": "in chunks"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "l"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "cooked",
+     "group": "To serve"
+    },
+    {
+     "id": "orange",
+     "qty": 3,
+     "unit": "piece",
+     "note": "peeled and sliced",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the beans with the bay leaves in the water, partly covered, for 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Meanwhile, brown the bacon, then the ribs and pork belly, in a large heavy pot over medium heat for about 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the beans and their liquid to the meat, bring back to a simmer and cook 1 hour more, stirring occasionally.",
+     "timerSec": 3600
+    },
+    {
+     "text": "In a frying pan, heat the oil and fry the onion 6 minutes until golden, then add garlic for 1 minute.",
+     "timerSec": 420
+    },
+    {
+     "text": "Scoop a cup of beans into the frying pan, mash them into the onions, then stir this mixture back into the pot to thicken the stew."
+    },
+    {
+     "text": "Add the sausage and simmer 30–40 minutes until the meats are tender and the broth is dark and creamy. Season with pepper and salt.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Serve with white rice, farofa, sautéed collard greens and orange slices."
+    }
+   ],
+   "tips": [
+    "Dried salted beef (carne seca), desalted overnight, is a traditional addition.",
+    "Orange slices cut through the richness; don't skip them."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#2B1A14",
+     "#6E3B2A",
+     "#F28C28"
+    ]
+   }
+  },
+  {
+   "id": "moqueca-baiana",
+   "title": "Moqueca Baiana",
+   "country": "BR",
+   "cuisine": "brazilian",
+   "course": "main",
+   "description": "Fish and prawns gently stewed in coconut milk and red palm oil with tomatoes, peppers and cilantro.",
+   "story": "Moqueca from Bahia combines Indigenous fish stews with the African-Brazilian use of dendê palm oil and coconut milk; it is traditionally cooked in a clay pot.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "healthy",
+    "high-protein",
+    "curry"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "snapper",
+     "qty": 800,
+     "unit": "g",
+     "note": "firm white fish fillets, in large pieces"
+    },
+    {
+     "id": "prawns",
+     "qty": 300,
+     "unit": "g",
+     "note": "peeled"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced into rings"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "yellow_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "or malagueta, chopped",
+     "optional": true
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "red_palm_oil",
+     "qty": 30,
+     "unit": "ml",
+     "note": "dendê"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the fish and prawns with lime juice, garlic and 1 tsp salt and marinate 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Drizzle the olive oil into a wide pot or clay dish. Layer half the onion, peppers and tomatoes, then the fish, then the rest of the vegetables. Tuck in the prawns."
+    },
+    {
+     "text": "Pour the coconut milk over, add the chili and remaining salt, and scatter with half the cilantro and spring onion."
+    },
+    {
+     "text": "Bring to a gentle simmer over medium heat, cover and cook 15 minutes without stirring.",
+     "timerSec": 900
+    },
+    {
+     "text": "Drizzle in the dendê, gently shake the pot and simmer uncovered 5 minutes more until the fish flakes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Finish with the remaining herbs and serve with rice and pirão or farofa."
+    }
+   ],
+   "tips": [
+    "Shake the pot rather than stirring so the fish stays in pieces.",
+    "Dendê has a strong flavour; add it gradually to taste."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#E8742B",
+     "#F2C14E",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "picanha-churrasco",
+   "title": "Picanha Churrasco",
+   "country": "BR",
+   "cuisine": "brazilian",
+   "course": "main",
+   "description": "Fat-capped top sirloin rubbed with coarse salt and grilled over hot coals, sliced thin.",
+   "story": "Churrasco, the barbecue of the southern gaúcho cattle herders, is Brazil's great social meal, and picanha is the most prized cut at a churrascaria.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "grill",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "qty": 1.3,
+     "unit": "kg",
+     "note": "whole picanha (top sirloin cap) with fat cap"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "coarse sea salt"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced",
+     "group": "Vinagrete"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced",
+     "group": "Vinagrete"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "diced",
+     "group": "Vinagrete"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Vinagrete"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Vinagrete"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 45,
+     "unit": "ml",
+     "group": "Vinagrete"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Vinagrete"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the vinagrete ingredients and leave to marinate while you grill."
+    },
+    {
+     "text": "Prepare a charcoal grill for high heat. Cut the picanha with the grain into 3–4 thick steaks, each with a strip of fat."
+    },
+    {
+     "text": "Curl each steak into a C-shape with the fat on the outside and thread onto skewers, or leave flat for a grill grate."
+    },
+    {
+     "text": "Rub the meat all over with coarse salt just before cooking."
+    },
+    {
+     "text": "Grill fat side down first 5 minutes to render and crisp, then turn and grill 8–12 minutes more, turning, to 54°C for medium-rare.",
+     "timerSec": 900
+    },
+    {
+     "text": "Rest 5 minutes, then slice thinly against the grain and serve with the vinagrete, farofa and rice.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Shake off excess salt after grilling if it seems heavy.",
+    "Never trim the fat cap: it bastes the meat as it cooks."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#8B2E1A",
+     "#E8D6B0",
+     "#D64933"
+    ]
+   }
+  },
+  {
+   "id": "pao-de-queijo",
+   "title": "Pão de Queijo",
+   "country": "BR",
+   "cuisine": "brazilian",
+   "course": "bread",
+   "description": "Light, chewy cheese puffs made with tapioca starch, crisp outside and stretchy inside.",
+   "story": "Pão de queijo comes from Minas Gerais, where cooks made bread from cassava starch and local cheese; it is eaten for breakfast and with coffee all over Brazil.",
+   "servings": 20,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "snack",
+    "kid-friendly",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "milk",
+     "qty": 160,
+     "unit": "ml"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "tapioca_starch",
+     "qty": 2,
+     "unit": "cup",
+     "note": "polvilho, about 250 g"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "parmesan",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "grated"
+    },
+    {
+     "id": "queso_fresco",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "crumbled, or mozzarella"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200°C and line a tray with baking paper."
+    },
+    {
+     "text": "Bring the milk, oil, water and salt to a boil in a saucepan."
+    },
+    {
+     "text": "Pour the hot liquid over the tapioca starch in a bowl and mix with a spoon until it forms a smooth, sticky dough."
+    },
+    {
+     "text": "Cool 10 minutes, then beat in the eggs one at a time until smooth and glossy.",
+     "timerSec": 600
+    },
+    {
+     "text": "Mix in both cheeses. With oiled hands, roll walnut-sized balls and set them 4 cm apart on the tray."
+    },
+    {
+     "text": "Bake 20–25 minutes until puffed and golden. Serve warm.",
+     "timerSec": 1350
+    }
+   ],
+   "tips": [
+    "Sour tapioca starch (polvilho azedo) mixed with sweet starch gives the most authentic texture.",
+    "Freeze unbaked balls on a tray and bake straight from frozen."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#F2D16B",
+     "#E3B24A",
+     "#F6EBD2"
+    ]
+   }
+  },
+  {
+   "id": "coxinha",
+   "title": "Coxinha",
+   "country": "BR",
+   "cuisine": "brazilian",
+   "course": "snack",
+   "description": "Teardrop-shaped croquettes of creamy shredded chicken wrapped in soft dough, breaded and fried.",
+   "story": "Coxinha, meaning 'little thigh', is shaped to resemble a chicken drumstick and is one of the most popular salgadinhos (savoury snacks) at Brazilian bakeries and parties.",
+   "servings": 20,
+   "prepMin": 60,
+   "cookMin": 60,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "party",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "qty": 2,
+     "unit": "piece",
+     "note": "about 500 g",
+     "group": "Filling"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 1,
+     "unit": "l",
+     "group": "Filling"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Filling"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "cream_cheese",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "or catupiry",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dough"
+    },
+    {
+     "id": "maida",
+     "qty": 2.5,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "beaten",
+     "group": "Coating"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 2,
+     "unit": "cup",
+     "group": "Coating"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "l",
+     "note": "for frying",
+     "group": "Coating"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Poach the chicken in the stock 20 minutes until cooked. Shred finely and keep the stock.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Fry the onion and garlic in oil 5 minutes, add the tomato paste, chicken, herbs and salt and cook 3 minutes. Cool, then stir in the cream cheese.",
+     "timerSec": 480
+    },
+    {
+     "text": "Measure 720 ml of the stock into a pan with the butter and bring to a boil. Add the flour all at once and stir hard over low heat 2–3 minutes until it forms a smooth ball that leaves the sides of the pan."
+    },
+    {
+     "text": "Tip onto a floured surface, cool until handleable and knead until smooth."
+    },
+    {
+     "text": "Take a golf-ball piece of dough, flatten in your palm, add a spoonful of filling, close it up and shape into a teardrop with a flat base."
+    },
+    {
+     "text": "Dip each coxinha in beaten egg, then roll in breadcrumbs."
+    },
+    {
+     "text": "Heat the oil to 175°C and fry in batches 3–4 minutes until deep golden. Drain on paper towels.",
+     "timerSec": 210
+    }
+   ],
+   "tips": [
+    "Keep the dough covered while shaping so it does not dry and crack.",
+    "Coxinhas freeze well breaded and uncooked."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A441",
+     "#F2E6C7",
+     "#8B5A2B"
+    ]
+   }
+  },
+  {
+   "id": "acaraje",
+   "title": "Acarajé",
+   "country": "BR",
+   "cuisine": "brazilian",
+   "course": "snack",
+   "description": "Crisp black-eyed pea fritters fried in red palm oil, split and filled with a spicy shrimp-and-tomato salad.",
+   "story": "Acarajé is a West African-derived street food of Salvador da Bahia, made and sold by baianas in traditional white dress; the trade of the baianas de acarajé is recognised as part of Brazil's cultural heritage.",
+   "servings": 12,
+   "prepMin": 60,
+   "cookMin": 30,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "fried",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "black_eyed_peas",
+     "qty": 2,
+     "unit": "cup",
+     "note": "dried, soaked overnight"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_palm_oil",
+     "qty": 250,
+     "unit": "ml",
+     "note": "dendê"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "mixed with the dendê for frying"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "soaked 10 minutes",
+     "group": "Filling"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "diced",
+     "group": "Filling"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "or malagueta, chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Filling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the soaked black-eyed peas between your hands in a bowl of water to loosen the skins; skim off the skins that float. Repeat until most are removed."
+    },
+    {
+     "text": "Blend the peeled peas with the grated onion and salt, adding as little water as possible, to a thick paste."
+    },
+    {
+     "text": "Beat the paste vigorously with a wooden spoon or mixer for 5–10 minutes until fluffy and lighter in colour.",
+     "timerSec": 420
+    },
+    {
+     "text": "Mix the filling ingredients and set aside."
+    },
+    {
+     "text": "Heat the dendê and vegetable oil together to 175°C in a deep pan."
+    },
+    {
+     "text": "Shape the batter into oval fritters with two large spoons and fry 3–4 minutes, turning, until deep orange-brown and crisp.",
+     "timerSec": 210
+    },
+    {
+     "text": "Drain, split each fritter open and stuff with the shrimp salad. Serve hot."
+    }
+   ],
+   "tips": [
+    "Skinning the peas is tedious but essential for light fritters.",
+    "In Bahia they are also filled with vatapá, a creamy bread-and-shrimp paste."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C1440E",
+     "#E8742B",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "farofa",
+   "title": "Farofa",
+   "country": "BR",
+   "cuisine": "brazilian",
+   "course": "side",
+   "description": "Toasted cassava flour cooked in butter with onion and garlic until golden and crumbly.",
+   "story": "Cassava flour was a staple of Indigenous Brazilian diets, and farofa is sprinkled over feijoada, beans and grilled meats at nearly every Brazilian meal.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "budget"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "butter",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "gari",
+     "qty": 2,
+     "unit": "cup",
+     "note": "coarse cassava flour (farinha de mandioca)"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "scrambled, optional",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Melt the butter in a wide pan over medium heat and fry the onion 5 minutes until golden. Add the garlic for 1 minute.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the cassava flour all at once and stir constantly so it absorbs the butter evenly."
+    },
+    {
+     "text": "Toast 6–8 minutes, stirring, until it turns light golden and smells nutty.",
+     "timerSec": 420
+    },
+    {
+     "text": "Stir in the salt, parsley and scrambled egg if using."
+    },
+    {
+     "text": "Serve warm or at room temperature as a crunchy topping."
+    }
+   ],
+   "tips": [
+    "Diced bacon fried before the onion makes a popular richer version.",
+    "For the Brazilian Christmas table, farofa is often enriched with raisins, nuts or dried fruit."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E3C27A",
+     "#C49A4A",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "couve-a-mineira",
+   "title": "Couve à Mineira",
+   "country": "BR",
+   "cuisine": "brazilian",
+   "course": "side",
+   "description": "Collard greens sliced into fine ribbons and flash-sautéed with garlic.",
+   "story": "This simple side from Minas Gerais is the essential green partner to feijoada and everyday rice and beans.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 5,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "healthy",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "collard_greens",
+     "qty": 6,
+     "unit": "cup",
+     "note": "about 8 large leaves"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wash the leaves, cut out the thick central stems, stack 4–5 leaves, roll tightly and slice into the thinnest possible ribbons."
+    },
+    {
+     "text": "Heat the oil in a wide pan over medium-high heat and fry the garlic 30 seconds until fragrant.",
+     "timerSec": 30
+    },
+    {
+     "text": "Add the greens and salt and toss constantly 2–3 minutes until bright green and just wilted.",
+     "timerSec": 150
+    },
+    {
+     "text": "Serve immediately, before the greens lose their colour."
+    }
+   ],
+   "tips": [
+    "The finer the ribbons, the better the texture.",
+    "Some cooks add a little crisp bacon."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#2F6B2A",
+     "#4C8C2B",
+     "#E8D9B5"
+    ]
+   }
+  },
+  {
+   "id": "brigadeiro",
+   "title": "Brigadeiros",
+   "country": "BR",
+   "cuisine": "brazilian",
+   "course": "dessert",
+   "description": "Fudgy chocolate truffles made from condensed milk and butter, rolled in chocolate.",
+   "story": "Brigadeiros are said to be named after an air force brigadier who ran for president in 1945; they are now an essential sweet at every Brazilian birthday party.",
+   "servings": 25,
+   "prepMin": 20,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "party",
+    "kid-friendly",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "condensed_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "cocoa_powder",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "plus extra for your hands"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "dark_chocolate",
+     "qty": 80,
+     "unit": "g",
+     "note": "finely grated, for coating"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the condensed milk, cocoa, butter and salt in a non-stick saucepan over medium-low heat."
+    },
+    {
+     "text": "Stir constantly with a spatula 10–15 minutes until the mixture thickens and pulls away from the base as one mass when you tilt the pan.",
+     "timerSec": 780
+    },
+    {
+     "text": "Tip onto a buttered plate and cool to room temperature, about 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Butter your hands and roll teaspoonfuls into small balls."
+    },
+    {
+     "text": "Roll each ball in grated chocolate and place in small paper cases."
+    }
+   ],
+   "tips": [
+    "Chocolate sprinkles (granulado) are the traditional coating.",
+    "Undercooked mixture won't hold its shape; overcooked becomes chewy."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#3B2416",
+     "#5A3A22",
+     "#C68B4E"
+    ]
+   }
+  },
+  {
+   "id": "pudim-de-leite",
+   "title": "Pudim de Leite Condensado",
+   "country": "BR",
+   "cuisine": "brazilian",
+   "course": "dessert",
+   "description": "A dense, silky condensed-milk caramel pudding with a ring shape and pool of syrup.",
+   "story": "Pudim came from Portuguese convent sweets, and the condensed-milk version became Brazil's favourite family dessert.",
+   "servings": 10,
+   "prepMin": 15,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "make-ahead",
+    "baked"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "cup",
+     "note": "for the caramel"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "condensed_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180°C and boil a kettle."
+    },
+    {
+     "text": "Melt the sugar with the water in a pan over medium heat, swirling, 8 minutes until deep amber. Pour into a 22 cm ring (bundt) tin and tilt to coat.",
+     "timerSec": 480
+    },
+    {
+     "text": "Blend the condensed milk, milk (measured in the empty can), eggs and vanilla for 1 minute."
+    },
+    {
+     "text": "Pour into the caramel-lined tin, cover with foil and set in a roasting pan. Add hot water halfway up the tin."
+    },
+    {
+     "text": "Bake 50–60 minutes until set, with a slight wobble in the centre.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Cool, then refrigerate at least 6 hours.",
+     "timerSec": 21600
+    },
+    {
+     "text": "Run a knife around the edges, cover with a deep plate and invert quickly."
+    }
+   ],
+   "tips": [
+    "Small bubbles in the texture are typical of Brazilian pudim; strain the mix for a smoother finish.",
+    "Warm the tin briefly in hot water if it won't release."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8B04B",
+     "#8B4513",
+     "#F6E7B6"
+    ]
+   }
+  }
+ ]
+}

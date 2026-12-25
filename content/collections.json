@@ -1,0 +1,1398 @@
+[
+ {
+  "id": "diwali",
+  "title": "Diwali Feast",
+  "description": "Sweets, snacks and rich curries for the festival of lights.",
+  "recipes": [
+   "dahi-ke-kebab",
+   "rasgulla",
+   "kavuni-arisi",
+   "indo-fijian-chicken-curry",
+   "mohanthal",
+   "double-ka-meetha",
+   "jalebi",
+   "chaman-kaliya",
+   "palada-pradhaman",
+   "basundi",
+   "badam-halwa",
+   "aloo-ko-achar",
+   "butter-chicken",
+   "dal-baati-churma",
+   "murukku",
+   "mysore-pak",
+   "lucknowi-mutton-biryani",
+   "kola-urundai",
+   "shrikhand",
+   "raj-kachori",
+   "kashmiri-dum-aloo",
+   "chakli",
+   "malai-kofta",
+   "sel-roti",
+   "dal-makhani",
+   "kalakand",
+   "paal-paniyaram",
+   "sukhdi",
+   "samosa",
+   "modur-pulao",
+   "karanji",
+   "murgh-musallam",
+   "gajar-ka-halwa",
+   "laal-maas",
+   "rogan-josh",
+   "navratan-korma",
+   "kada-prasad",
+   "moong-dal-halwa",
+   "phirni",
+   "pinni"
+  ],
+  "window": {
+   "from": "10-01",
+   "to": "11-20"
+  },
+  "dates": [
+   {
+    "from": "2026-10-18",
+    "to": "2026-11-13"
+   },
+   {
+    "from": "2027-10-08",
+    "to": "2027-11-03"
+   },
+   {
+    "from": "2028-09-26",
+    "to": "2028-10-22"
+   },
+   {
+    "from": "2029-10-15",
+    "to": "2029-11-10"
+   },
+   {
+    "from": "2030-10-05",
+    "to": "2030-10-31"
+   }
+  ]
+ },
+ {
+  "id": "holi",
+  "title": "Holi Treats",
+  "description": "Thandai, gujiya and colourful snacks for the spring festival.",
+  "recipes": [
+   "bihari-malpua",
+   "aloo-tikki-chaat",
+   "puran-poli",
+   "bhature",
+   "moong-dal-halwa",
+   "dahi-bhalla",
+   "pindi-chole",
+   "rajasthani-malpua",
+   "kanji-vada",
+   "papdi-chaat",
+   "raj-kachori"
+  ],
+  "window": {
+   "from": "02-15",
+   "to": "03-31"
+  },
+  "dates": [
+   {
+    "from": "2026-02-18",
+    "to": "2026-03-07"
+   },
+   {
+    "from": "2027-03-08",
+    "to": "2027-03-25"
+   },
+   {
+    "from": "2028-02-26",
+    "to": "2028-03-14"
+   },
+   {
+    "from": "2029-02-15",
+    "to": "2029-03-04"
+   },
+   {
+    "from": "2030-03-06",
+    "to": "2030-03-23"
+   }
+  ]
+ },
+ {
+  "id": "navratri",
+  "title": "Navratri Fasting",
+  "description": "Grain-free, onion-free dishes for the nine nights.",
+  "recipes": [
+   "fafda",
+   "jalebi",
+   "basundi",
+   "badam-halwa",
+   "kuttu-ki-puri",
+   "kalakand",
+   "javvarisi-payasam",
+   "kesari-bath",
+   "farali-batata-nu-shaak",
+   "shakarkandi-chaat",
+   "kakdichi-koshimbir",
+   "malai-kulfi",
+   "makhane-ki-kheer",
+   "kondakadalai-sundal",
+   "sabudana-khichdi",
+   "punjabi-lassi",
+   "puliyodharai",
+   "sabudana-vada",
+   "singhare-ka-halwa",
+   "vrat-wale-aloo"
+  ],
+  "window": {
+   "from": "09-15",
+   "to": "10-31"
+  },
+  "dates": [
+   {
+    "from": "2026-10-08",
+    "to": "2026-10-21"
+   },
+   {
+    "from": "2027-09-27",
+    "to": "2027-10-10"
+   },
+   {
+    "from": "2028-09-16",
+    "to": "2028-09-29"
+   },
+   {
+    "from": "2029-10-05",
+    "to": "2029-10-18"
+   },
+   {
+    "from": "2030-09-25",
+    "to": "2030-10-08"
+   }
+  ]
+ },
+ {
+  "id": "ramadan",
+  "title": "Iftar Table",
+  "description": "Dishes to break the fast during Ramadan.",
+  "recipes": [
+   "afghan-shorwa",
+   "muzaffar",
+   "chotpoti",
+   "basbousa",
+   "chicken-machboos",
+   "haleem",
+   "falooda",
+   "beef-rendang",
+   "kleicha",
+   "maqluba",
+   "mandazi",
+   "falafel-lebanese",
+   "bessara",
+   "nihari",
+   "bun-kebab",
+   "sholeh-zard",
+   "pastels",
+   "wattalapan",
+   "fatteh-hummus",
+   "brik-a-loeuf",
+   "baklava",
+   "bint-al-sahn",
+   "bolani",
+   "shami-kebab",
+   "ful-medames",
+   "harees",
+   "opor-ayam",
+   "kubbat-halab",
+   "shorbet-freekeh",
+   "fattoush",
+   "chebakia",
+   "phirni",
+   "chana-chaat",
+   "chakchouka-tunisian",
+   "mercimek-corbasi",
+   "lahoh",
+   "koshari",
+   "luqaimat",
+   "knafeh-lebanese",
+   "chicken-pastilla"
+  ],
+  "window": {
+   "from": "01-25",
+   "to": "03-12"
+  },
+  "dates": [
+   {
+    "from": "2026-02-13",
+    "to": "2026-03-20"
+   },
+   {
+    "from": "2027-02-03",
+    "to": "2027-03-10"
+   },
+   {
+    "from": "2028-01-23",
+    "to": "2028-02-27"
+   },
+   {
+    "from": "2029-01-11",
+    "to": "2029-02-15"
+   },
+   {
+    "from": "2030-01-01",
+    "to": "2030-02-05"
+   }
+  ]
+ },
+ {
+  "id": "eid",
+  "title": "Eid Feasts",
+  "description": "Biryanis, kebabs and sweets for Eid celebrations.",
+  "recipes": [
+   "ashak",
+   "baqarkhani",
+   "beef-kala-bhuna",
+   "basbousa",
+   "balaleet",
+   "bagara-baingan",
+   "falooda",
+   "beef-rendang",
+   "dolma-iraqi",
+   "mansaf",
+   "kashmiri-yakhni",
+   "pilau-kenyan",
+   "thalassery-biryani",
+   "kibbeh-bil-sanieh",
+   "ayam-masak-merah",
+   "chicken-pastilla",
+   "chicken-changezi",
+   "chapli-kebab",
+   "safed-maas",
+   "chicken-yassa",
+   "sindhi-biryani",
+   "wattalapan",
+   "freekeh-bil-djaj",
+   "makroudh",
+   "adana-kebab",
+   "bint-al-sahn",
+   "firni-afghan",
+   "galouti-kebab",
+   "dhakai-kacchi-biryani",
+   "fatta-egyptian",
+   "chicken-machboos",
+   "biryani-hyderabadi",
+   "klepon",
+   "kleicha",
+   "modur-pulao",
+   "knafeh-lebanese",
+   "chicken-tagine-preserved-lemon",
+   "chicken-korma",
+   "chicken-karahi",
+   "thiakry"
+  ],
+  "window": {
+   "from": "03-01",
+   "to": "05-25"
+  },
+  "dates": [
+   {
+    "from": "2026-03-13",
+    "to": "2026-03-24"
+   },
+   {
+    "from": "2026-05-20",
+    "to": "2026-05-31"
+   },
+   {
+    "from": "2027-03-03",
+    "to": "2027-03-14"
+   },
+   {
+    "from": "2027-05-10",
+    "to": "2027-05-21"
+   },
+   {
+    "from": "2028-02-20",
+    "to": "2028-03-02"
+   },
+   {
+    "from": "2028-04-28",
+    "to": "2028-05-09"
+   },
+   {
+    "from": "2029-02-08",
+    "to": "2029-02-19"
+   },
+   {
+    "from": "2029-04-17",
+    "to": "2029-04-28"
+   },
+   {
+    "from": "2030-01-29",
+    "to": "2030-02-09"
+   },
+   {
+    "from": "2030-04-07",
+    "to": "2030-04-18"
+   }
+  ]
+ },
+ {
+  "id": "lunar-new-year",
+  "title": "Lunar New Year",
+  "description": "Dumplings, noodles and lucky dishes for the new year.",
+  "recipes": [
+   "char-siu",
+   "bulgogi",
+   "bubur-cha-cha",
+   "jiaozi-pork-cabbage",
+   "yu-sheng",
+   "pineapple-cake",
+   "ca-kho-to",
+   "lo-bak-go",
+   "japchae",
+   "peking-duck-home",
+   "cha-gio",
+   "nin-gou",
+   "tteokguk",
+   "goi-cuon",
+   "steamed-whole-fish-cantonese",
+   "thit-kho-trung",
+   "white-cut-chicken"
+  ],
+  "window": {
+   "from": "01-20",
+   "to": "02-20"
+  },
+  "dates": [
+   {
+    "from": "2026-02-03",
+    "to": "2026-03-04"
+   },
+   {
+    "from": "2027-01-23",
+    "to": "2027-02-21"
+   },
+   {
+    "from": "2028-01-12",
+    "to": "2028-02-10"
+   },
+   {
+    "from": "2029-01-30",
+    "to": "2029-02-28"
+   },
+   {
+    "from": "2030-01-20",
+    "to": "2030-02-18"
+   }
+  ]
+ },
+ {
+  "id": "christmas",
+  "title": "Christmas Table",
+  "description": "Roasts, cakes and festive bakes.",
+  "recipes": [
+   "chocolate-chip-cookies",
+   "alfajores-de-maicena",
+   "aussie-sausage-rolls",
+   "vanillekipferl",
+   "speculoos",
+   "brigadeiro",
+   "mince-pies",
+   "chicken-andouille-gumbo",
+   "butter-tarts",
+   "bunuelos-colombianos",
+   "flan-cubano",
+   "beef-tibs",
+   "kare-kare",
+   "buche-de-noel",
+   "satsivi",
+   "christstollen",
+   "groundnut-soup",
+   "bebinca",
+   "baklava-greek",
+   "spaghetti-alle-vongole",
+   "curry-goat",
+   "nyama-choma",
+   "appam",
+   "birria-de-res",
+   "murgh-musallam",
+   "nz-roast-lamb",
+   "jollof-rice",
+   "gravlax",
+   "barszcz-wigilijny",
+   "arroz-doce",
+   "bobotie",
+   "pecan-pie",
+   "polvorones",
+   "kutia",
+   "hallacas",
+   "cranberry-sauce",
+   "garlic-prawns-barbecue",
+   "farofa",
+   "sticky-toffee-pudding",
+   "nanaimo-bars"
+  ],
+  "window": {
+   "from": "12-01",
+   "to": "01-06"
+  }
+ },
+ {
+  "id": "nowruz",
+  "title": "Nowruz",
+  "description": "Herb-filled dishes for the Persian new year.",
+  "recipes": [
+   "ashak",
+   "lagan-nu-custard",
+   "ash-reshteh",
+   "firni-afghan",
+   "patra-ni-machhi",
+   "chelow-tahdig",
+   "kabuli-palaw",
+   "ravo",
+   "fesenjan",
+   "salli-boti",
+   "ghormeh-sabzi",
+   "kashk-e-bademjan",
+   "kebab-koobideh",
+   "kuku-sabzi",
+   "sabzi-polo",
+   "zereshk-polo-ba-morgh"
+  ],
+  "window": {
+   "from": "03-10",
+   "to": "04-02"
+  }
+ },
+ {
+  "id": "onam",
+  "title": "Onam Sadya",
+  "description": "Dishes from Kerala's harvest feast on a banana leaf.",
+  "recipes": [
+   "avial",
+   "cabbage-thoran",
+   "erissery",
+   "inji-puli",
+   "mambazha-pulissery",
+   "olan",
+   "palada-pradhaman",
+   "parippu-curry",
+   "sambharam",
+   "unniyappam"
+  ],
+  "window": {
+   "from": "08-20",
+   "to": "09-20"
+  },
+  "dates": [
+   {
+    "from": "2026-08-16",
+    "to": "2026-08-31"
+   },
+   {
+    "from": "2027-09-02",
+    "to": "2027-09-17"
+   },
+   {
+    "from": "2028-08-21",
+    "to": "2028-09-05"
+   },
+   {
+    "from": "2029-08-11",
+    "to": "2029-08-26"
+   },
+   {
+    "from": "2030-08-30",
+    "to": "2030-09-14"
+   }
+  ]
+ },
+ {
+  "id": "durga-puja",
+  "title": "Durga Puja",
+  "description": "Bengali festival favourites, from bhog to sweets.",
+  "recipes": [
+   "begun-bhaja",
+   "kathi-roll",
+   "chhena-poda",
+   "bhetki-paturi",
+   "rasabali",
+   "bhoger-khichuri",
+   "chingri-malai-curry",
+   "cholar-dal",
+   "kosha-mangsho",
+   "labra",
+   "luchi",
+   "mishti-doi",
+   "rasgulla",
+   "sandesh"
+  ],
+  "window": {
+   "from": "09-25",
+   "to": "10-25"
+  },
+  "dates": [
+   {
+    "from": "2026-10-10",
+    "to": "2026-10-23"
+   },
+   {
+    "from": "2027-09-29",
+    "to": "2027-10-12"
+   },
+   {
+    "from": "2028-09-18",
+    "to": "2028-10-01"
+   },
+   {
+    "from": "2029-10-07",
+    "to": "2029-10-20"
+   },
+   {
+    "from": "2030-09-26",
+    "to": "2030-10-09"
+   }
+  ]
+ },
+ {
+  "id": "ganesh-chaturthi",
+  "title": "Ganesh Chaturthi",
+  "description": "Modak and offerings for Ganpati.",
+  "recipes": [
+   "khatkhate",
+   "puran-poli",
+   "poorna-kozhukattai",
+   "ukadiche-modak",
+   "varan-bhaat"
+  ],
+  "window": {
+   "from": "08-20",
+   "to": "09-15"
+  },
+  "dates": [
+   {
+    "from": "2026-09-07",
+    "to": "2026-09-24"
+   },
+   {
+    "from": "2027-08-28",
+    "to": "2027-09-14"
+   },
+   {
+    "from": "2028-08-16",
+    "to": "2028-09-02"
+   },
+   {
+    "from": "2029-09-04",
+    "to": "2029-09-21"
+   },
+   {
+    "from": "2030-08-25",
+    "to": "2030-09-11"
+   }
+  ]
+ },
+ {
+  "id": "raksha-bandhan",
+  "title": "Raksha Bandhan",
+  "description": "Sweets to share with siblings.",
+  "recipes": [
+   "kwati",
+   "dal-baati-churma",
+   "ghevar",
+   "kalakand"
+  ],
+  "window": {
+   "from": "08-01",
+   "to": "08-25"
+  },
+  "dates": [
+   {
+    "from": "2026-08-14",
+    "to": "2026-08-29"
+   },
+   {
+    "from": "2027-08-03",
+    "to": "2027-08-18"
+   },
+   {
+    "from": "2028-07-22",
+    "to": "2028-08-06"
+   },
+   {
+    "from": "2029-08-09",
+    "to": "2029-08-24"
+   },
+   {
+    "from": "2030-07-30",
+    "to": "2030-08-14"
+   }
+  ]
+ },
+ {
+  "id": "easter",
+  "title": "Easter",
+  "description": "Spring bakes and festive dishes.",
+  "recipes": [
+   "atakilt-wat",
+   "arni-me-patates-sto-fourno",
+   "frittata-di-zucchine",
+   "escovitch-fish",
+   "appam",
+   "nz-roast-lamb",
+   "makowiec",
+   "espinacas-con-garbanzos",
+   "maamoul",
+   "doro-wat",
+   "baklava-greek",
+   "torta-pasqualina",
+   "kerala-beef-fry",
+   "zurek",
+   "torrijas",
+   "gomen",
+   "dolmades",
+   "kerala-vegetable-stew",
+   "kik-alicha",
+   "misir-wat",
+   "shiro-wat"
+  ],
+  "window": {
+   "from": "03-15",
+   "to": "04-10"
+  },
+  "dates": [
+   {
+    "from": "2026-03-15",
+    "to": "2026-04-06"
+   },
+   {
+    "from": "2027-03-07",
+    "to": "2027-03-29"
+   },
+   {
+    "from": "2028-03-26",
+    "to": "2028-04-17"
+   },
+   {
+    "from": "2029-03-11",
+    "to": "2029-04-02"
+   },
+   {
+    "from": "2030-03-31",
+    "to": "2030-04-22"
+   }
+  ]
+ },
+ {
+  "id": "thanksgiving",
+  "title": "Thanksgiving",
+  "description": "Comforting dishes for a shared table.",
+  "recipes": [
+   "apple-pie",
+   "maque-choux",
+   "pecan-pie",
+   "baked-mac-and-cheese",
+   "skillet-cornbread",
+   "cranberry-sauce",
+   "southern-collard-greens",
+   "green-bean-casserole",
+   "pumpkin-pie",
+   "roast-turkey-with-gravy"
+  ],
+  "window": {
+   "from": "11-10",
+   "to": "11-30"
+  },
+  "dates": [
+   {
+    "from": "2026-11-12",
+    "to": "2026-11-29"
+   },
+   {
+    "from": "2027-11-11",
+    "to": "2027-11-28"
+   },
+   {
+    "from": "2028-11-09",
+    "to": "2028-11-26"
+   },
+   {
+    "from": "2029-11-08",
+    "to": "2029-11-25"
+   },
+   {
+    "from": "2030-11-14",
+    "to": "2030-12-01"
+   }
+  ]
+ },
+ {
+  "id": "winter",
+  "title": "Winter Warmers",
+  "description": "Hearty, warming dishes for cold days.",
+  "recipes": [
+   "afghan-shorwa",
+   "baked-mac-and-cheese",
+   "ariselu",
+   "locro",
+   "aussie-meat-pie",
+   "apfelstrudel",
+   "baqarkhani",
+   "beef-kala-bhuna",
+   "carbonade-flamande",
+   "kosha-mangsho",
+   "champaran-mutton",
+   "feijoada",
+   "apple-crumble",
+   "chicken-andouille-gumbo",
+   "poutine",
+   "ginger-milk-curd",
+   "chicken-chettinad",
+   "cazuela-de-vacuno",
+   "ajiaco-santafereno",
+   "bitterballen",
+   "mahshi-kromb",
+   "thereed",
+   "arroz-caldo",
+   "boeuf-bourguignon",
+   "khinkali",
+   "christstollen",
+   "pork-vindaloo",
+   "avgolemono-soup",
+   "bajra-no-rotlo",
+   "csirkepaprikas-nokedli",
+   "haleem",
+   "aloo-tikki-chaat",
+   "gobi-manchurian",
+   "quzi",
+   "colcannon",
+   "arancini",
+   "jamaican-sorrel",
+   "agedashi-tofu",
+   "musakhan",
+   "haak"
+  ],
+  "window": {
+   "from": "12-01",
+   "to": "02-28"
+  }
+ },
+ {
+  "id": "summer",
+  "title": "Summer Coolers",
+  "description": "Light, cooling dishes for hot days.",
+  "recipes": [
+   "borani-banjan",
+   "classic-cheeseburger",
+   "avakaya",
+   "asado-de-tira",
+   "garlic-prawns-barbecue",
+   "panta-ilish",
+   "aloo-posto",
+   "sattu-sharbat",
+   "moqueca-baiana",
+   "fish-and-chips",
+   "shan-tofu-salad",
+   "jambalaya",
+   "vendakkai-mandi",
+   "pastel-de-choclo",
+   "mesakaa",
+   "kokoda",
+   "moules-marinieres",
+   "ajapsandali",
+   "schwabischer-kartoffelsalat",
+   "sol-kadhi",
+   "briam",
+   "aamras",
+   "langos",
+   "dahi-bhalla",
+   "masgouf",
+   "bruschetta-al-pomodoro",
+   "jerk-chicken",
+   "yakitori",
+   "galayet-bandora",
+   "chok-wangun",
+   "mambazha-pulissery",
+   "fattoush",
+   "kakdichi-koshimbir",
+   "agua-de-jamaica",
+   "zaalouk",
+   "malai-kulfi",
+   "bacon-and-egg-pie",
+   "zobo",
+   "gravlax",
+   "masor-tenga"
+  ],
+  "window": {
+   "from": "04-01",
+   "to": "06-30"
+  }
+ },
+ {
+  "id": "monsoon",
+  "title": "Monsoon Cravings",
+  "description": "Fritters, chai-time snacks and comfort bowls for rainy days.",
+  "recipes": [
+   "chepala-pulusu",
+   "bhuna-khichuri",
+   "begun-bhaja",
+   "kadhi-bari",
+   "ohn-no-khao-swe",
+   "nandu-masala",
+   "arroz-caldo",
+   "kontomire-stew",
+   "alsande-tonak",
+   "dal-dhokli",
+   "irani-chai-hyderabadi",
+   "bhel-puri",
+   "veg-manchow-soup",
+   "perkedel-jagung",
+   "chemmeen-curry",
+   "pajeon",
+   "kothimbir-vadi",
+   "kwati",
+   "goat-meat-pepper-soup",
+   "sikkimese-thukpa",
+   "doodh-patti",
+   "punjabi-kadhi-pakora",
+   "ghevar",
+   "mitho-lolo",
+   "keerai-masiyal",
+   "tom-kha-gai",
+   "bassaru",
+   "banh-xeo",
+   "gongura-mamsam",
+   "bhoger-khichuri",
+   "sinigang-na-baboy",
+   "goan-fish-curry",
+   "handvo",
+   "bhutta",
+   "veg-sweet-corn-soup",
+   "pazham-pori",
+   "misal-pav",
+   "sikkimese-veg-momo",
+   "iftar-pakoray",
+   "mirchi-vada"
+  ],
+  "window": {
+   "from": "06-15",
+   "to": "09-30"
+  }
+ },
+ {
+  "id": "quick-weeknight",
+  "title": "Quick Weeknight",
+  "description": "On the table in 30 minutes or less.",
+  "recipes": [
+   "buttermilk-pancakes",
+   "mamidikaya-pulihora",
+   "chimichurri",
+   "garlic-prawns-barbecue",
+   "aloo-bhorta",
+   "begun-bhaja",
+   "sattu-sharbat",
+   "couve-a-mineira",
+   "mushy-peas",
+   "shan-khao-swe",
+   "maque-choux",
+   "beef-lok-lak",
+   "bannock",
+   "beef-chow-fun",
+   "pebre",
+   "arepas-de-queso",
+   "cuban-sandwich",
+   "balaleet",
+   "beef-tibs",
+   "croque-monsieur",
+   "currywurst",
+   "kelewele",
+   "rava-fried-fish",
+   "horiatiki",
+   "aamras",
+   "palacsinta",
+   "bagara-rice",
+   "anda-bhurji",
+   "chilli-paneer",
+   "mie-goreng",
+   "irish-soda-bread",
+   "bruschetta-al-pomodoro",
+   "chicken-teriyaki",
+   "galayet-bandora",
+   "chaman-kaliya",
+   "sukuma-wiki",
+   "cabbage-thoran",
+   "gyeran-mari",
+   "kakdichi-koshimbir",
+   "char-kway-teow"
+  ]
+ },
+ {
+  "id": "budget",
+  "title": "Budget Friendly",
+  "description": "Big flavour from cheap, everyday ingredients.",
+  "recipes": [
+   "dondakaya-vepudu",
+   "anzac-biscuits",
+   "tehri",
+   "aloo-bhorta",
+   "aloo-posto",
+   "sattu-sharbat",
+   "couve-a-mineira",
+   "apple-crumble",
+   "red-beans-and-rice",
+   "bannock",
+   "gai-lan-garlic",
+   "vendakkai-mandi",
+   "sopaipillas-chilenas",
+   "patacones",
+   "moros-y-cristianos",
+   "boerenkool-stamppot",
+   "ful-medames",
+   "atakilt-wat",
+   "rourou",
+   "ginataang-kalabasa",
+   "salade-de-lentilles-du-puy",
+   "ajapsandali",
+   "linseneintopf",
+   "red-red",
+   "alsande-tonak",
+   "fasolada",
+   "dal-dhokli",
+   "lecso",
+   "khatti-dal",
+   "matar-kulcha",
+   "perkedel-jagung",
+   "boxty",
+   "cacio-e-pepe",
+   "rice-and-peas",
+   "miso-soup-tofu-wakame",
+   "galayet-bandora",
+   "chok-wangun",
+   "githeri",
+   "cabbage-thoran",
+   "kimchi-bokkeumbap"
+  ]
+ },
+ {
+  "id": "street-food",
+  "title": "Street Food",
+  "description": "Snacks and bites from the world's street stalls.",
+  "recipes": [
+   "bolani",
+   "punugulu",
+   "choripan",
+   "chotpoti",
+   "gaufres-de-liege",
+   "jhalmuri",
+   "litti-chokha",
+   "acaraje",
+   "fish-and-chips",
+   "mohinga",
+   "beignets",
+   "bai-sach-chrouk",
+   "poutine",
+   "beef-chow-fun",
+   "sopaipillas-chilenas",
+   "empanadas-colombianas",
+   "poffertjes",
+   "hawawshi",
+   "turon",
+   "pissaladiere",
+   "currywurst",
+   "kelewele",
+   "souvlaki",
+   "fafda",
+   "langos",
+   "aloo-tikki-chaat",
+   "chilli-chicken",
+   "gado-gado",
+   "arancini",
+   "jamaican-beef-patties",
+   "gyoza",
+   "pazham-pori",
+   "hotteok",
+   "falafel-lebanese",
+   "misal-pav",
+   "apam-balik",
+   "churros",
+   "seekh-kebab",
+   "chatamari",
+   "akara"
+  ]
+ },
+ {
+  "id": "one-pot",
+  "title": "One Pot",
+  "description": "Fewer dishes to wash.",
+  "recipes": [
+   "afghan-shorwa",
+   "beef-chili",
+   "locro",
+   "tafelspitz",
+   "lucknowi-mutton-biryani",
+   "bhuna-khichuri",
+   "carbonade-flamande",
+   "bhoger-khichuri",
+   "champaran-mutton",
+   "feijoada",
+   "cullen-skink",
+   "kyet-thar-hin",
+   "chicken-andouille-gumbo",
+   "quebec-split-pea-soup",
+   "cazuela-de-vacuno",
+   "ajiaco-santafereno",
+   "moros-y-cristianos",
+   "boerenkool-stamppot",
+   "chicken-machboos",
+   "atakilt-wat",
+   "indo-fijian-chicken-curry",
+   "arroz-caldo",
+   "boeuf-bourguignon",
+   "ajapsandali",
+   "linseneintopf",
+   "khatkhate",
+   "avgolemono-soup",
+   "dal-dhokli",
+   "csirkepaprikas-nokedli",
+   "bagara-rice",
+   "sayur-lodeh",
+   "dublin-coddle",
+   "minestrone",
+   "rice-and-peas",
+   "gyudon",
+   "galayet-bandora",
+   "haak",
+   "githeri",
+   "doenjang-jjigae",
+   "adas-bi-hamod"
+  ]
+ },
+ {
+  "id": "lunchbox",
+  "title": "Lunchbox",
+  "description": "Packs well and tastes good at room temperature.",
+  "recipes": [
+   "bolani",
+   "chocolate-chip-cookies",
+   "dondakaya-vepudu",
+   "anzac-biscuits",
+   "tehri",
+   "sattu-paratha",
+   "cornish-pasty",
+   "cuban-sandwich",
+   "quiche-lorraine",
+   "schwabischer-kartoffelsalat",
+   "spanakopita",
+   "dudhi-muthia",
+   "bombay-sandwich",
+   "tempe-orek",
+   "frittata-di-zucchine",
+   "jamaican-beef-patties",
+   "chicken-karaage",
+   "cabbage-thoran",
+   "gimbap",
+   "bacon-and-egg-pie",
+   "bun-kebab",
+   "kuku-sabzi",
+   "aloo-gobi",
+   "ker-sangri",
+   "pirozhki-s-kapustoy",
+   "sindhi-koki",
+   "tortilla-espanola",
+   "cha-ye-dan",
+   "beans-poriyal",
+   "arepa-reina-pepiada",
+   "banh-mi-thit-nuong",
+   "mamidikaya-pulihora",
+   "aussie-meat-pie",
+   "salade-de-lentilles-du-puy",
+   "handvo",
+   "kathi-roll",
+   "chicken-teriyaki",
+   "gyeran-mari",
+   "pikelets",
+   "aloo-paratha"
+  ]
+ },
+ {
+  "id": "breakfast",
+  "title": "Breakfasts of the World",
+  "description": "How the world starts its day.",
+  "recipes": [
+   "buttermilk-pancakes",
+   "pesarattu",
+   "luchi",
+   "sattu-paratha",
+   "full-english-breakfast",
+   "mohinga",
+   "bai-sach-chrouk",
+   "sliced-fish-congee",
+   "vellai-paniyaram",
+   "arepas-de-queso",
+   "ful-medames",
+   "balaleet",
+   "arroz-caldo",
+   "crepes",
+   "fafda",
+   "anda-bhurji",
+   "nasi-goreng",
+   "boxty",
+   "ackee-and-saltfish",
+   "tamagoyaki",
+   "noon-chai",
+   "mandazi",
+   "appam",
+   "gyeran-mari",
+   "manakish-zaatar",
+   "kanda-poha",
+   "nasi-lemak",
+   "chilaquiles-rojos",
+   "msemen",
+   "akara",
+   "karjalanpiirakka",
+   "cong-you-bing",
+   "lahori-chanay",
+   "akuri",
+   "aloo-paratha",
+   "pyaaz-kachori",
+   "blini",
+   "dal-pakwan",
+   "chai-tow-kway",
+   "biscuits-and-sausage-gravy"
+  ]
+ },
+ {
+  "id": "soups",
+  "title": "Soups",
+  "description": "Bowls of comfort from every corner.",
+  "recipes": [
+   "afghan-shorwa",
+   "new-england-clam-chowder",
+   "ulava-charu",
+   "locro",
+   "mohinga",
+   "kuy-teav",
+   "quebec-split-pea-soup",
+   "wonton-noodle-soup",
+   "cazuela-de-vacuno",
+   "ajiaco-santafereno",
+   "sinigang-na-baboy",
+   "gujarati-kadhi",
+   "gulyas",
+   "marag",
+   "veg-manchow-soup",
+   "soto-ayam",
+   "miso-soup-tofu-wakame",
+   "doenjang-jjigae",
+   "curry-laksa",
+   "pozole-rojo",
+   "gundruk-ko-jhol",
+   "sikkimese-thukpa",
+   "hot-and-sour-soup",
+   "barszcz-wigilijny",
+   "bak-kut-teh",
+   "niu-rou-mian",
+   "thakkali-rasam",
+   "khao-soi",
+   "bassaru",
+   "bun-bo-hue",
+   "ohn-no-khao-swe",
+   "nom-banh-chok",
+   "veg-sweet-corn-soup",
+   "shoyu-ramen",
+   "kimchi-jjigae",
+   "sopa-de-tortilla",
+   "kwati",
+   "tom-kha-gai",
+   "canh-chua-ca",
+   "miyeok-guk"
+  ]
+ },
+ {
+  "id": "no-cook",
+  "title": "No Cooking Needed",
+  "description": "Salads, drinks and dishes with no stove.",
+  "recipes": [
+   "avakaya",
+   "chimichurri",
+   "nimish",
+   "jhalmuri",
+   "sattu-sharbat",
+   "laphet-thoke",
+   "nanaimo-bars",
+   "pebre",
+   "kokoda",
+   "salade-nicoise",
+   "sol-kadhi",
+   "horiatiki",
+   "aamras",
+   "bhel-puri",
+   "granita-al-limone",
+   "sambharam",
+   "tabbouleh",
+   "kakdichi-koshimbir",
+   "guacamole",
+   "gravlax",
+   "singju",
+   "pakhala-bhata",
+   "chana-chaat",
+   "salad-shirazi",
+   "causa-limena",
+   "mizeria",
+   "boondi-raita",
+   "thiakry",
+   "pai-huang-gua",
+   "rojak-singapore",
+   "gazpacho-andaluz",
+   "gotu-kola-sambol",
+   "bircher-muesli",
+   "coconut-chutney",
+   "som-tam",
+   "kisir",
+   "kosambari",
+   "goi-cuon",
+   "zhug",
+   "tapenade"
+  ]
+ },
+ {
+  "id": "kid-friendly",
+  "title": "Kid Friendly",
+  "description": "Mild, fun dishes children enjoy.",
+  "recipes": [
+   "firni-afghan",
+   "baked-mac-and-cheese",
+   "alfajores-de-maicena",
+   "aussie-sausage-rolls",
+   "griessnockerlsuppe",
+   "gaufres-de-liege",
+   "brigadeiro",
+   "apple-crumble",
+   "sweet-and-sour-pork-cantonese",
+   "arepas-de-queso",
+   "poffertjes",
+   "balaleet",
+   "kik-alicha",
+   "lumpia-shanghai",
+   "crepes",
+   "currywurst",
+   "aamras",
+   "csirkepaprikas-nokedli",
+   "bombay-sandwich",
+   "american-chop-suey",
+   "perkedel-jagung",
+   "colcannon",
+   "gnocchi-burro-e-salvia",
+   "chicken-karaage",
+   "mandazi",
+   "appam",
+   "bulgogi",
+   "manakish-zaatar",
+   "kanda-poha",
+   "apam-balik",
+   "agua-de-jamaica",
+   "malai-kulfi",
+   "hokey-pokey",
+   "puff-puff",
+   "kottbullar",
+   "tomato-egg-stir-fry",
+   "ravo",
+   "chelow-tahdig",
+   "chicha-morada",
+   "kotlet-schabowy"
+  ]
+ },
+ {
+  "id": "party",
+  "title": "Party Food",
+  "description": "Dishes made for sharing with a crowd.",
+  "recipes": [
+   "ashak",
+   "buffalo-wings",
+   "punugulu",
+   "alfajores-de-maicena",
+   "aussie-sausage-rolls",
+   "sachertorte",
+   "dahi-ke-kebab",
+   "dhakai-kacchi-biryani",
+   "chingri-malai-curry",
+   "brigadeiro",
+   "mince-pies",
+   "laphet-thoke",
+   "beignets",
+   "nanaimo-bars",
+   "char-siu",
+   "kola-urundai",
+   "empanadas-de-pino",
+   "bandeja-paisa",
+   "lechon-asado",
+   "bitterballen",
+   "luqaimat",
+   "kare-kare",
+   "buche-de-noel",
+   "badrijani-nigvzit",
+   "currywurst",
+   "chicken-cafreal",
+   "arni-me-patates-sto-fourno",
+   "khaman-dhokla",
+   "langos",
+   "biryani-hyderabadi",
+   "aloo-tikki-chaat",
+   "american-chop-suey",
+   "beef-rendang",
+   "kubbat-halab",
+   "arancini",
+   "curry-goat",
+   "chicken-karaage",
+   "tabak-maaz",
+   "nyama-choma",
+   "kerala-beef-fry"
+  ]
+ },
+ {
+  "id": "make-ahead",
+  "title": "Make Ahead",
+  "description": "Cook once, eat well later.",
+  "recipes": [
+   "borani-banjan",
+   "beef-chili",
+   "avakaya",
+   "chimichurri",
+   "aussie-meat-pie",
+   "vanillekipferl",
+   "shami-kebab",
+   "beef-kala-bhuna",
+   "carbonade-flamande",
+   "mishti-doi",
+   "thekua",
+   "brigadeiro",
+   "mince-pies",
+   "sanwin-makin",
+   "chicken-andouille-gumbo",
+   "nanaimo-bars",
+   "char-siu",
+   "ennai-kathirikai-kuzhambu",
+   "empanadas-de-pino",
+   "flan-cubano",
+   "bitterballen",
+   "basbousa",
+   "injera",
+   "vakalavalava",
+   "chicken-adobo",
+   "boeuf-bourguignon",
+   "badrijani-nigvzit",
+   "christstollen",
+   "shito",
+   "bebinca",
+   "baklava-greek",
+   "dudhi-muthia",
+   "haleem",
+   "dahi-bhalla",
+   "beef-rendang",
+   "dolma-iraqi",
+   "barmbrack",
+   "cantucci",
+   "jamaican-beef-patties",
+   "nikujaga"
+  ]
+ }
+]

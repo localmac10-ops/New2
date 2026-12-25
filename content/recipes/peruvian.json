@@ -1,0 +1,1232 @@
+{
+ "cuisine": "peruvian",
+ "recipes": [
+  {
+   "id": "ceviche-peruano",
+   "title": "Peruvian Ceviche",
+   "country": "PE",
+   "cuisine": "peruvian",
+   "course": "main",
+   "description": "Ultra-fresh white fish 'cooked' in lime juice with chile, red onion and cilantro, served with sweet potato and corn.",
+   "story": "Ceviche is Peru's national dish and is declared part of the nation's cultural heritage; a national Ceviche Day is celebrated each June. Peruvian ceviche is marinated only briefly, and the tangy juice left behind is called leche de tigre.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "no-cook",
+    "healthy",
+    "high-protein"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "snapper",
+     "qty": 600,
+     "unit": "g",
+     "note": "very fresh skinless fillets, or sea bass"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 180,
+     "unit": "ml",
+     "note": "freshly squeezed, about 12 limes"
+    },
+    {
+     "id": "aji_amarillo_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "red_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced paper-thin"
+    },
+    {
+     "id": "bird_eye_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "or ají limo, finely chopped",
+     "optional": true
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "ice",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "sweet_potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "boiled and sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "sweet_corn",
+     "qty": 1,
+     "unit": "piece",
+     "note": "ear, boiled, cut into rounds",
+     "group": "To serve"
+    },
+    {
+     "id": "lettuce",
+     "qty": 4,
+     "unit": "piece",
+     "note": "leaves",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the sweet potato 20 minutes until tender and the corn 8 minutes; cool and slice.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Soak the sliced onion in iced water for 10 minutes to crisp it, then drain."
+    },
+    {
+     "text": "Cut the fish into 2 cm cubes, place in a cold glass bowl and toss with the salt; leave 2 minutes."
+    },
+    {
+     "text": "Add the garlic, ginger, ají amarillo and chopped chile and mix."
+    },
+    {
+     "text": "Pour over the lime juice, add the ice cubes and toss. Leave 2–3 minutes only, until the outside of the fish turns opaque while the centre stays translucent.",
+     "timerSec": 150
+    },
+    {
+     "text": "Remove the ice, fold in the onion and cilantro, and taste for salt."
+    },
+    {
+     "text": "Serve immediately on lettuce leaves with the sweet potato and corn, spooning the leche de tigre over the top."
+    }
+   ],
+   "tips": [
+    "Use only very fresh fish suitable for raw eating, kept cold throughout.",
+    "Squeeze limes gently; pressing too hard releases bitterness from the peel."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3EEE3",
+     "#B03A6E",
+     "#F2A65A"
+    ]
+   }
+  },
+  {
+   "id": "lomo-saltado",
+   "title": "Lomo Saltado",
+   "country": "PE",
+   "cuisine": "peruvian",
+   "course": "main",
+   "description": "Wok-seared beef strips with onions, tomatoes and soy, tossed with crispy fries and served with rice.",
+   "story": "Lomo saltado is a classic of chifa, the Chinese-Peruvian cooking created by Cantonese immigrants in the nineteenth century, who brought stir-frying and soy sauce to Peruvian ingredients.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "high-protein",
+    "comfort",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "qty": 600,
+     "unit": "g",
+     "note": "sirloin, in thick strips"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "red_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "in thick wedges"
+    },
+    {
+     "id": "aji_amarillo_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "in wedges, seeded"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "cut into fries",
+     "group": "Fries and rice"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying",
+     "group": "Fries and rice"
+    },
+    {
+     "id": "rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "cooked, to serve",
+     "group": "Fries and rice"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the potatoes at 170°C for 6 minutes, then at 190°C for 2 minutes until crisp. Drain and salt.",
+     "timerSec": 480
+    },
+    {
+     "text": "Season the beef with salt, pepper and cumin."
+    },
+    {
+     "text": "Heat a wok over the highest heat until smoking, add 2 tbsp oil and sear the beef in two batches 1–2 minutes until browned but pink inside. Remove.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add the remaining oil, garlic, onion and ají amarillo and stir-fry 1 minute; the onion should stay crunchy.",
+     "timerSec": 60
+    },
+    {
+     "text": "Return the beef, add the tomatoes, then splash the soy sauce and vinegar down the side of the wok so they sizzle. Toss 1 minute.",
+     "timerSec": 60
+    },
+    {
+     "text": "Turn off the heat, toss in the fries and cilantro, and serve at once with white rice."
+    }
+   ],
+   "tips": [
+    "The wok must be very hot so the juices form a sauce instead of stewing the meat.",
+    "Toss the fries in at the last moment so they keep some crunch."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A3E1E",
+     "#D64933",
+     "#E8B24A"
+    ]
+   }
+  },
+  {
+   "id": "aji-de-gallina",
+   "title": "Ají de Gallina",
+   "country": "PE",
+   "cuisine": "peruvian",
+   "course": "main",
+   "description": "Shredded chicken in a creamy, gently spicy yellow chile and walnut sauce, served over rice.",
+   "story": "Ají de gallina is a beloved Lima home dish; its thickening of bread, nuts and milk recalls colonial-era Spanish cream sauces, transformed by the Peruvian yellow chile.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "rice"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "qty": 3,
+     "unit": "piece",
+     "note": "about 800 g"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "id": "white_bread",
+     "qty": 4,
+     "unit": "slice",
+     "note": "crusts removed"
+    },
+    {
+     "id": "evaporated_milk",
+     "qty": 350,
+     "unit": "ml"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "red_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "aji_amarillo_paste",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "walnuts",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "or pecans, finely ground"
+    },
+    {
+     "id": "parmesan",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cooked",
+     "group": "To serve"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "boiled, sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "hard-boiled, halved",
+     "group": "To serve"
+    },
+    {
+     "id": "olives",
+     "qty": 12,
+     "unit": "piece",
+     "note": "black",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Poach the chicken in the stock over low heat for 20 minutes until cooked through. Cool, shred finely and keep the broth.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Soak the bread in the evaporated milk, then blend to a smooth paste."
+    },
+    {
+     "text": "Heat the oil in a wide pan over medium-low heat and cook the onion 8 minutes until soft and golden. Add garlic, ají amarillo, turmeric and cumin and cook 3 minutes.",
+     "timerSec": 660
+    },
+    {
+     "text": "Stir in the bread paste and 360 ml of the broth and simmer, stirring, 8 minutes until thick and creamy.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the walnuts, parmesan and shredded chicken and cook 5 minutes more, loosening with broth to a thick, spoonable sauce. Season with salt.",
+     "timerSec": 300
+    },
+    {
+     "text": "Serve over rice with sliced potatoes, halved eggs and olives."
+    }
+   ],
+   "tips": [
+    "Stir often; the bread-thickened sauce can catch on the bottom.",
+    "Hen (gallina) is traditional and gives deeper flavour."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2C14E",
+     "#E8D6A0",
+     "#2B2B2B"
+    ]
+   }
+  },
+  {
+   "id": "causa-limena",
+   "title": "Causa Limeña",
+   "country": "PE",
+   "cuisine": "peruvian",
+   "course": "main",
+   "description": "Chilled layers of lime-and-chile seasoned mashed potato filled with creamy chicken and avocado.",
+   "story": "Causa is built on the yellow potato, one of thousands of potato varieties native to the Andes, and is a popular cold starter in Lima.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "make-ahead",
+    "party",
+    "no-cook"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "kg",
+     "note": "yellow, floury"
+    },
+    {
+     "id": "aji_amarillo_paste",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "chicken_breast",
+     "qty": 1,
+     "unit": "piece",
+     "note": "poached and finely shredded",
+     "group": "Filling"
+    },
+    {
+     "id": "mayonnaise",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "red_onion",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 10,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "avocado",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "hard-boiled, sliced",
+     "group": "Garnish"
+    },
+    {
+     "id": "olives",
+     "qty": 6,
+     "unit": "piece",
+     "note": "black, halved",
+     "group": "Garnish"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "Garnish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes in their skins 20–25 minutes until tender. Peel while warm.",
+     "timerSec": 1350
+    },
+    {
+     "text": "Press the potatoes through a ricer or mash until completely smooth. Cool slightly."
+    },
+    {
+     "text": "Knead in the ají amarillo, lime juice, oil and salt until it forms a smooth, bright yellow dough. Taste; it should be tangy and well seasoned."
+    },
+    {
+     "text": "Mix the chicken with mayonnaise, onion, lime juice and a pinch of salt."
+    },
+    {
+     "text": "Line a 20 cm square dish or ring with plastic wrap. Press in half the potato, add a layer of avocado, then the chicken, and finish with the remaining potato. Smooth the top."
+    },
+    {
+     "text": "Chill at least 1 hour until firm.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Unmould, slice into squares and garnish with egg, olives and parsley."
+    }
+   ],
+   "tips": [
+    "Mash the potatoes while warm; cold potatoes turn gluey.",
+    "Canned tuna mixed with mayonnaise is a popular alternative filling."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2C94C",
+     "#6BA34A",
+     "#F3EEDC"
+    ]
+   }
+  },
+  {
+   "id": "papa-a-la-huancaina",
+   "title": "Papa a la Huancaína",
+   "country": "PE",
+   "cuisine": "peruvian",
+   "course": "side",
+   "description": "Sliced boiled potatoes under a velvety, mildly spicy yellow chile and cheese sauce.",
+   "story": "Named after the Andean city of Huancayo, this dish is a staple starter across Peru, often served at room temperature.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 6,
+     "unit": "piece",
+     "note": "yellow, boiled and sliced"
+    },
+    {
+     "id": "aji_amarillo_paste",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "red_onion",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "queso_fresco",
+     "qty": 1,
+     "unit": "cup",
+     "note": "crumbled"
+    },
+    {
+     "id": "evaporated_milk",
+     "qty": 180,
+     "unit": "ml"
+    },
+    {
+     "id": "soda_crackers",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "lettuce",
+     "qty": 6,
+     "unit": "piece",
+     "note": "leaves",
+     "group": "To serve"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "hard-boiled, halved",
+     "group": "To serve"
+    },
+    {
+     "id": "olives",
+     "qty": 6,
+     "unit": "piece",
+     "note": "black",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes in salted water 20–25 minutes until tender. Peel, cool and slice thickly.",
+     "timerSec": 1350
+    },
+    {
+     "text": "Sauté the onion and garlic in the oil over medium heat 3 minutes until soft.",
+     "timerSec": 180
+    },
+    {
+     "text": "Blend the onion mixture with the ají amarillo, cheese, evaporated milk, crackers and salt until thick and velvety, like heavy cream. Add a splash of milk to thin or another cracker to thicken."
+    },
+    {
+     "text": "Arrange the lettuce on a platter and lay the potato slices on top."
+    },
+    {
+     "text": "Pour the sauce generously over the potatoes and garnish with eggs and olives."
+    }
+   ],
+   "tips": [
+    "The sauce is also excellent with boiled cassava or as a dip.",
+    "Adjust heat by adding more or less ají paste."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2C14E",
+     "#F3EEDC",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "anticuchos",
+   "title": "Anticuchos",
+   "country": "PE",
+   "cuisine": "peruvian",
+   "course": "snack",
+   "description": "Skewers of beef heart marinated in ají panca, vinegar and cumin, grilled over high heat.",
+   "story": "Anticuchos date back to the colonial era, when enslaved Africans in Peru turned discarded beef hearts into spiced skewers; today they are a beloved street food sold from grills at dusk.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "grill",
+    "street-food",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_heart",
+     "qty": 1,
+     "unit": "kg",
+     "note": "trimmed of fat and sinew, 4 cm cubes"
+    },
+    {
+     "id": "aji_panca_paste",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "potato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "boiled, halved",
+     "group": "To serve"
+    },
+    {
+     "id": "sweet_corn",
+     "qty": 2,
+     "unit": "piece",
+     "note": "boiled, in rounds",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Trim the heart well, removing all fat, membranes and tough tubes, and cut into cubes."
+    },
+    {
+     "text": "Mix the ají panca, vinegar, garlic, cumin, oregano, pepper and salt."
+    },
+    {
+     "text": "Toss the heart in the marinade, cover and refrigerate 4 hours or overnight.",
+     "timerSec": 14400
+    },
+    {
+     "text": "Soak bamboo skewers in water for 30 minutes, then thread 3–4 pieces onto each.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Mix 3 tbsp of the leftover marinade with the oil for basting."
+    },
+    {
+     "text": "Grill over very hot coals or a grill pan 2–3 minutes per side, basting, until charred outside and still slightly pink inside.",
+     "timerSec": 300
+    },
+    {
+     "text": "Serve with boiled potatoes, corn and a spicy ají sauce."
+    }
+   ],
+   "tips": [
+    "Do not overcook beef heart or it becomes tough.",
+    "Beef sirloin cubes can replace heart for a milder version."
+   ],
+   "art": {
+    "vessel": "skewer",
+    "colors": [
+     "#6E1E14",
+     "#A8432A",
+     "#F2C94C"
+    ]
+   }
+  },
+  {
+   "id": "arroz-chaufa",
+   "title": "Arroz Chaufa",
+   "country": "PE",
+   "cuisine": "peruvian",
+   "course": "main",
+   "description": "Peruvian-Chinese fried rice with chicken, egg, spring onions, ginger and soy.",
+   "story": "Chaufa, from the Cantonese for fried rice, is the most popular dish of Peru's chifa restaurants, born from the country's large Chinese-Peruvian community.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "rice",
+    "leftover-friendly",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice",
+     "qty": 4,
+     "unit": "cup",
+     "note": "cooked and chilled, day-old"
+    },
+    {
+     "id": "chicken_thigh",
+     "qty": 300,
+     "unit": "g",
+     "note": "boneless, diced"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 45,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 45,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "minced"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "diced",
+     "optional": true
+    },
+    {
+     "id": "spring_onion",
+     "qty": 6,
+     "unit": "piece",
+     "note": "whites and greens sliced separately"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 10,
+     "unit": "ml"
+    },
+    {
+     "id": "oyster_sauce",
+     "qty": 15,
+     "unit": "ml",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the chicken with 1 tbsp soy sauce."
+    },
+    {
+     "text": "Heat 1 tbsp oil in a wok over high heat, pour in the eggs and scramble into a thin omelette 1 minute. Remove and chop.",
+     "timerSec": 60
+    },
+    {
+     "text": "Add 1 tbsp oil and stir-fry the chicken 4–5 minutes until browned and cooked. Remove.",
+     "timerSec": 270
+    },
+    {
+     "text": "Add the remaining oil, ginger, garlic, spring onion whites and pepper and stir-fry 30 seconds until fragrant.",
+     "timerSec": 30
+    },
+    {
+     "text": "Add the cold rice, breaking up clumps, and toss over high heat 3–4 minutes until hot and slightly toasty.",
+     "timerSec": 210
+    },
+    {
+     "text": "Return the chicken and egg, add the remaining soy, oyster sauce and sesame oil, and toss well."
+    },
+    {
+     "text": "Fold in the spring onion greens and serve immediately."
+    }
+   ],
+   "tips": [
+    "Cold leftover rice gives separate, chewy grains; freshly cooked rice turns mushy.",
+    "Diced roast pork or shrimp are popular variations."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C68B4E",
+     "#6BA34A",
+     "#F2D16B"
+    ]
+   }
+  },
+  {
+   "id": "chicha-morada",
+   "title": "Chicha Morada",
+   "country": "PE",
+   "cuisine": "peruvian",
+   "course": "drink",
+   "description": "A deep purple spiced drink made from purple corn, pineapple and cinnamon, finished with lime.",
+   "story": "Purple corn has been grown in the Andes since pre-Inca times. Chicha morada, a non-alcoholic drink, is served at Peruvian homes and restaurants every day.",
+   "servings": 8,
+   "prepMin": 10,
+   "cookMin": 60,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "make-ahead",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "purple_corn",
+     "qty": 2,
+     "unit": "piece",
+     "note": "dried cobs, broken in half"
+    },
+    {
+     "id": "pineapple",
+     "qty": 2,
+     "unit": "cup",
+     "note": "peel and core from 1 pineapple, plus 1 cup diced flesh"
+    },
+    {
+     "id": "apple",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peel plus diced flesh"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "cloves",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "l"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "or to taste"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 60,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the purple corn and put it in a large pot with the pineapple peel and core, apple peel, cinnamon, cloves and water."
+    },
+    {
+     "text": "Bring to a boil, then simmer uncovered 45–60 minutes until the liquid is deep purple and has reduced by about a third.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Strain into a jug, discarding the solids, and stir in the sugar while warm."
+    },
+    {
+     "text": "Cool completely, then chill.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Stir in the lime juice just before serving and add the diced pineapple and apple to each glass."
+    }
+   ],
+   "tips": [
+    "Add lime only when serving; it brightens the colour and flavour.",
+    "The boiled corn cobs can be simmered again for a lighter second batch."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#4B1248",
+     "#7A2E6E",
+     "#F2C94C"
+    ]
+   }
+  },
+  {
+   "id": "picarones",
+   "title": "Picarones",
+   "country": "PE",
+   "cuisine": "peruvian",
+   "course": "dessert",
+   "description": "Crisp sweet-potato and squash doughnut rings drizzled with spiced dark sugar syrup.",
+   "story": "Picarones date from colonial Peru, when cooks replaced the wheat dough of Spanish buñuelos with local squash and sweet potato; they are sold hot from street stalls in Lima.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 60,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "sweet",
+    "street-food"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sweet_potato",
+     "qty": 250,
+     "unit": "g",
+     "note": "peeled, chunked"
+    },
+    {
+     "id": "butternut_squash",
+     "qty": 250,
+     "unit": "g",
+     "note": "peeled, chunked"
+    },
+    {
+     "id": "anise_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "maida",
+     "qty": 2.5,
+     "unit": "cup"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "l",
+     "note": "for frying"
+    },
+    {
+     "id": "jaggery",
+     "qty": 250,
+     "unit": "g",
+     "note": "or panela/chancaca, chopped",
+     "group": "Syrup"
+    },
+    {
+     "id": "water",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Syrup"
+    },
+    {
+     "id": "orange",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peel only",
+     "group": "Syrup"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Syrup"
+    },
+    {
+     "id": "cloves",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Syrup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the sweet potato and squash with the anise and cinnamon in the water for 20 minutes until very soft. Strain, keeping 240 ml of the warm cooking water.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Mash or blend the vegetables until completely smooth. Dissolve the yeast and sugar in 120 ml of the lukewarm cooking water and leave 5 minutes to foam."
+    },
+    {
+     "text": "Mix the purée, yeast mixture, flour and salt, adding more cooking water as needed, and beat with your hand for 5 minutes until the dough is very soft, sticky and elastic."
+    },
+    {
+     "text": "Cover and leave in a warm place 1½ hours until doubled and bubbly.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Simmer the syrup ingredients 15–20 minutes until thick enough to coat a spoon. Strain.",
+     "timerSec": 1050
+    },
+    {
+     "text": "Heat the oil to 180°C. Wet your hand, pull off a small piece of dough, poke a hole through it with your thumb to form a ring and drop it into the oil."
+    },
+    {
+     "text": "Fry 1–2 minutes per side until golden brown and puffed, turning with a skewer. Drain.",
+     "timerSec": 150
+    },
+    {
+     "text": "Serve hot, drizzled generously with the syrup."
+    }
+   ],
+   "tips": [
+    "Keep a bowl of salted water nearby to wet your hands; it stops the dough sticking.",
+    "The rings need not be perfect; rustic shapes are traditional."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C47A2C",
+     "#6E3B1A",
+     "#F2C14E"
+    ]
+   }
+  }
+ ]
+}

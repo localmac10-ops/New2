@@ -1,0 +1,711 @@
+{
+ "cuisine": "cuban",
+ "recipes": [
+  {
+   "id": "ropa-vieja",
+   "title": "Ropa Vieja",
+   "country": "CU",
+   "cuisine": "cuban",
+   "course": "main",
+   "description": "Tender shredded beef braised with peppers, onions and tomato in a cumin-scented sauce.",
+   "story": "Ropa vieja means 'old clothes', a nod to the ragged strands of shredded beef. The dish has roots in Spain's Canary Islands and is now considered one of Cuba's national dishes.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 150,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "high-protein",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "qty": 1,
+     "unit": "kg",
+     "note": "flank, in 3 large pieces"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "tomato_puree",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "white_wine",
+     "qty": 120,
+     "unit": "ml",
+     "optional": true
+    },
+    {
+     "id": "olives",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "green, pimento-stuffed, sliced"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the beef with the bay leaves, 1 tsp salt and water in a covered pot for 1½–2 hours until very tender.",
+     "timerSec": 6300
+    },
+    {
+     "text": "Lift out the beef, keep 480 ml of the broth, and when cool enough shred the meat along the grain into thin strands."
+    },
+    {
+     "text": "Heat the olive oil in a wide pan over medium heat and cook the onion and peppers 8 minutes until soft. Add garlic, cumin and oregano for 1 minute.",
+     "timerSec": 540
+    },
+    {
+     "text": "Pour in the wine and let it bubble almost away, then add the tomato purée and reserved broth."
+    },
+    {
+     "text": "Stir in the shredded beef, olives, remaining salt and pepper, and simmer uncovered 20 minutes until saucy and thick.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Serve with white rice, black beans and fried ripe plantains."
+    }
+   ],
+   "tips": [
+    "Shred the beef along the grain to get long, rag-like strands.",
+    "Like most braises, it tastes better the next day."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#A8432A",
+     "#D9773A",
+     "#5E8C3A"
+    ]
+   }
+  },
+  {
+   "id": "moros-y-cristianos",
+   "title": "Moros y Cristianos",
+   "country": "CU",
+   "cuisine": "cuban",
+   "course": "side",
+   "description": "Black beans and rice cooked together in one pot with a savoury sofrito.",
+   "story": "The name, 'Moors and Christians', refers to the dark beans and white rice and recalls the medieval history of Spain. It is an everyday staple of Cuban tables.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 60,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "rice",
+    "budget",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "black_beans",
+     "qty": 1,
+     "unit": "cup",
+     "note": "dried, soaked overnight"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l",
+     "note": "for the beans"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "rice",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "long-grain, rinsed"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 10,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the soaked beans with the bay leaves in the water for about 45 minutes until tender but whole. Drain, keeping 720 ml of the dark cooking liquid.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Heat the oil in a heavy pot over medium heat and cook the onion and pepper 6 minutes until soft. Add garlic, cumin and oregano for 1 minute.",
+     "timerSec": 420
+    },
+    {
+     "text": "Add the rice and stir 1 minute to coat in the sofrito."
+    },
+    {
+     "text": "Pour in the reserved bean liquid, add the beans, salt and vinegar, and bring to a boil."
+    },
+    {
+     "text": "Cover tightly, reduce to the lowest heat and cook 20 minutes without lifting the lid.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Rest 5 minutes off the heat, then fluff gently with a fork.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "The bean cooking liquid gives the rice its colour; do not discard it.",
+    "Some cooks render diced bacon before the sofrito for a smoky version."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#2B2B2B",
+     "#EDE6D6",
+     "#6B8E3D"
+    ]
+   }
+  },
+  {
+   "id": "lechon-asado",
+   "title": "Lechón Asado",
+   "country": "CU",
+   "cuisine": "cuban",
+   "course": "main",
+   "description": "Slow-roasted pork shoulder marinated in garlicky sour-orange mojo until meltingly tender.",
+   "story": "Roast pork marinated in mojo is the centrepiece of the Cuban Nochebuena, the Christmas Eve feast, when families traditionally roast a whole pig.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 300,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "party",
+    "high-protein",
+    "make-ahead",
+    "baked"
+   ],
+   "seasons": [
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "garlic",
+     "qty": 12,
+     "unit": "piece",
+     "group": "Mojo"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Mojo"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Mojo"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Mojo"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Mojo"
+    },
+    {
+     "id": "orange_juice",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Mojo"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Mojo"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Mojo"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Mojo"
+    },
+    {
+     "id": "pork",
+     "qty": 2.5,
+     "unit": "kg",
+     "note": "bone-in shoulder, skin on",
+     "group": "Pork"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mash the garlic with the salt to a paste, then stir in cumin, oregano, pepper, orange juice, lime juice, olive oil and onion."
+    },
+    {
+     "text": "Score the pork skin in a diamond pattern and pierce the meat deeply all over with a knife."
+    },
+    {
+     "text": "Rub the mojo into every cut, put the pork in a bag or covered dish with all the marinade and refrigerate overnight, turning once.",
+     "timerSec": 43200
+    },
+    {
+     "text": "Heat the oven to 160°C. Put the pork skin side up in a roasting pan with the marinade and onions and cover with foil."
+    },
+    {
+     "text": "Roast 4 hours, basting occasionally, until the meat is very tender.",
+     "timerSec": 14400
+    },
+    {
+     "text": "Remove the foil, raise the oven to 220°C and roast 30–40 minutes until the skin is crackling and blistered.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Rest 20 minutes, then pull or slice the meat and spoon over the pan juices.",
+     "timerSec": 1200
+    }
+   ],
+   "tips": [
+    "Mixing orange and lime juice imitates the bitter Seville orange used in Cuba.",
+    "Leftovers are perfect for Cuban sandwiches."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#A85A2A",
+     "#E3A857",
+     "#6B8E3D"
+    ]
+   }
+  },
+  {
+   "id": "cuban-sandwich",
+   "title": "Cuban Sandwich",
+   "country": "CU",
+   "cuisine": "cuban",
+   "course": "main",
+   "description": "Pressed bread layered with roast pork, ham, Swiss cheese, pickles and mustard until crisp and melty.",
+   "story": "The Cuban sandwich took shape among Cuban workers in Key West and Tampa's cigar factories in the late 1800s and early 1900s, and is also eaten in Havana.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "lunchbox",
+    "leftover-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "baguette",
+     "qty": 2,
+     "unit": "piece",
+     "note": "soft Cuban or French loaves, halved"
+    },
+    {
+     "id": "butter",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "softened"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "yellow"
+    },
+    {
+     "id": "pork",
+     "qty": 400,
+     "unit": "g",
+     "note": "roast pork (lechón), sliced"
+    },
+    {
+     "id": "ham",
+     "qty": 8,
+     "unit": "slice"
+    },
+    {
+     "id": "emmental",
+     "qty": 8,
+     "unit": "slice"
+    },
+    {
+     "id": "dill_pickles",
+     "qty": 16,
+     "unit": "slice"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut each loaf in half crosswise to make 4 pieces, then split each lengthwise."
+    },
+    {
+     "text": "Spread mustard on both cut sides. Layer ham, roast pork, cheese and pickles on the bottom halves and close."
+    },
+    {
+     "text": "Butter the outsides of the bread."
+    },
+    {
+     "text": "Heat a heavy skillet over medium heat. Put in the sandwiches and press down with a heavy pan or a sandwich press."
+    },
+    {
+     "text": "Cook 3–4 minutes per side, pressing firmly, until the bread is flat, crisp and golden and the cheese has melted.",
+     "timerSec": 420
+    },
+    {
+     "text": "Cut diagonally and serve hot."
+    }
+   ],
+   "tips": [
+    "Leftover lechón asado is ideal; warm the pork briefly before assembling.",
+    "Press firmly; the flattened, crunchy crust is the signature."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#D9A55B",
+     "#F2E3B3",
+     "#C96A4A"
+    ]
+   }
+  },
+  {
+   "id": "yuca-con-mojo",
+   "title": "Yuca con Mojo",
+   "country": "CU",
+   "cuisine": "cuban",
+   "course": "side",
+   "description": "Tender boiled cassava drenched in a sizzling garlic, citrus and olive oil sauce.",
+   "story": "Cassava, called yuca in Cuba, has been eaten in the Caribbean since Taíno times; dressed with mojo, it is a classic side for holiday roast pork.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "budget"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "cassava",
+     "qty": 1,
+     "unit": "kg",
+     "note": "peeled, cut into chunks"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 8,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "orange_juice",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 0.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Remove the waxy brown skin and pink layer from the cassava, quarter lengthwise and cut out any woody central cord."
+    },
+    {
+     "text": "Cover with cold water, add 1 tsp salt and boil 25–30 minutes until fork-tender and starting to split.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Drain well and arrange on a serving dish."
+    },
+    {
+     "text": "Heat the olive oil in a small pan over medium heat and cook the onion 3 minutes, then the garlic 1 minute until fragrant but not brown.",
+     "timerSec": 240
+    },
+    {
+     "text": "Take off the heat and carefully stir in the orange juice, lime juice, cumin, oregano and remaining salt; it will sizzle."
+    },
+    {
+     "text": "Pour the hot mojo over the cassava and serve straight away."
+    }
+   ],
+   "tips": [
+    "Frozen peeled cassava saves time and works well.",
+    "Always cook cassava fully; it must never be eaten raw."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3EBD3",
+     "#E3C76A",
+     "#6B8E3D"
+    ]
+   }
+  },
+  {
+   "id": "flan-cubano",
+   "title": "Cuban Flan",
+   "country": "CU",
+   "cuisine": "cuban",
+   "course": "dessert",
+   "description": "A dense, silky caramel custard made with condensed and evaporated milk.",
+   "story": "Flan came to Cuba from Spain, and Cuban cooks made it richer with canned milks; it is a staple dessert for family celebrations.",
+   "servings": 8,
+   "prepMin": 15,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "make-ahead",
+    "baked"
+   ],
+   "seasons": [
+    "christmas",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sugar",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "for the caramel"
+    },
+    {
+     "id": "water",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "condensed_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "evaporated_milk",
+     "qty": 350,
+     "unit": "ml"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 165°C and boil a kettle of water."
+    },
+    {
+     "text": "Cook the sugar and water in a pan over medium heat without stirring, swirling the pan, 6–8 minutes until it turns deep amber.",
+     "timerSec": 420
+    },
+    {
+     "text": "Pour the caramel into a 20 cm round flan mould and quickly tilt to coat the base and a little of the sides."
+    },
+    {
+     "text": "Whisk the eggs gently, then whisk in both milks, vanilla, salt and zest without making it frothy. Strain into the mould."
+    },
+    {
+     "text": "Cover with foil, set in a roasting pan and pour hot water halfway up the mould. Bake 55–60 minutes until set at the edges with a slight wobble in the centre.",
+     "timerSec": 3450
+    },
+    {
+     "text": "Cool, then chill at least 6 hours.",
+     "timerSec": 21600
+    },
+    {
+     "text": "Run a knife around the edge, place a plate on top and invert quickly so the caramel pours over the flan."
+    }
+   ],
+   "tips": [
+    "Straining the custard removes bubbles for a smooth texture.",
+    "Take the caramel off just before it smokes; it keeps darkening in the hot mould."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8B04B",
+     "#8B4513",
+     "#F6E7B6"
+    ]
+   }
+  }
+ ]
+}

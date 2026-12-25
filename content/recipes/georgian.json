@@ -1,0 +1,1028 @@
+{
+ "cuisine": "georgian",
+ "recipes": [
+  {
+   "id": "khachapuri-adjaruli",
+   "title": "Adjaruli Khachapuri",
+   "country": "GE",
+   "cuisine": "georgian",
+   "course": "bread",
+   "description": "A boat-shaped bread filled with molten cheese, crowned with an egg yolk and butter to stir in.",
+   "story": "Khachapuri, cheese bread, is Georgia's best-known dish, with many regional shapes. The boat-shaped Adjarian version comes from the Black Sea region of Adjara and is eaten by tearing off the crust and dipping it into the cheese.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "bread",
+    "comfort",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "bread_flour",
+     "qty": 400,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 7,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "milk",
+     "qty": 240,
+     "unit": "ml",
+     "note": "lukewarm",
+     "group": "Dough"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "mozzarella",
+     "qty": 300,
+     "unit": "g",
+     "note": "low-moisture, grated, standing in for sulguni",
+     "group": "Filling"
+    },
+    {
+     "id": "feta",
+     "qty": 200,
+     "unit": "g",
+     "note": "crumbled, standing in for imeruli",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "separated yolks for the top, 1 white mixed into the cheese",
+     "group": "Filling"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g",
+     "note": "cut into 4 pats",
+     "group": "Filling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the yeast and sugar into the warm milk and leave 10 minutes until foamy.",
+     "timerSec": 600
+    },
+    {
+     "text": "Knead with the flour, oil and salt to a soft, smooth dough. Cover and rise until doubled.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Mix the mozzarella and feta with one egg white and a splash of water to a thick paste."
+    },
+    {
+     "text": "Heat the oven to 250 C. Divide the dough into 4 and roll each into an oval about 25 x 15 cm."
+    },
+    {
+     "text": "Roll the two long sides inward toward the centre and pinch the ends together to make a boat with a hollow middle."
+    },
+    {
+     "text": "Fill the hollow with the cheese mixture and set the boats on a lined tray."
+    },
+    {
+     "text": "Bake until the crust is golden and the cheese bubbles.",
+     "timerSec": 720
+    },
+    {
+     "text": "Make a dip in the cheese, slide in an egg yolk and return to the oven for 1 to 2 minutes. Top with butter and serve at once, stirring the yolk and butter into the cheese at the table."
+    }
+   ],
+   "tips": [
+    "A mix of a stretchy cheese and a salty brined cheese best imitates Georgian sulguni and imeruli."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#E9B35B",
+     "#F8EBC2",
+     "#F2A21B"
+    ]
+   }
+  },
+  {
+   "id": "khinkali",
+   "title": "Khinkali",
+   "country": "GE",
+   "cuisine": "georgian",
+   "course": "main",
+   "description": "Pleated soup dumplings bursting with juicy, herby spiced meat, eaten by hand.",
+   "story": "Khinkali come from Georgia's mountain regions of Tusheti, Pshavi and Khevsureti. They are held by the twisted knot, bitten carefully to sip the broth, and the knot is traditionally left on the plate.",
+   "servings": 4,
+   "prepMin": 75,
+   "cookMin": 15,
+   "difficulty": 3,
+   "spice": 1,
+   "tags": [
+    "high-protein",
+    "party",
+    "steamed"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 500,
+     "unit": "g",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 250,
+     "unit": "ml",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 300,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "pork_mince",
+     "qty": 300,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Filling"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "crushed",
+     "group": "Filling"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "note": "cold",
+     "group": "Filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "coarsely ground",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the flour, water and salt into a firm, smooth dough, about 10 minutes. Wrap and rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Mix the meats with the onion, coriander, cumin, chili and salt, then work in the cold water a little at a time until the filling is loose and juicy."
+    },
+    {
+     "text": "Roll the dough 2 mm thick and cut 10 cm rounds."
+    },
+    {
+     "text": "Put a heaped tablespoon of filling in the centre of each round."
+    },
+    {
+     "text": "Pleat the edge upward, folding it about 15 to 20 times around the filling, then twist the pleats together at the top into a knot."
+    },
+    {
+     "text": "Lower into a large pot of boiling salted water in batches and stir gently so they do not stick. Simmer until they float and the dough is tender.",
+     "timerSec": 600
+    },
+    {
+     "text": "Lift out, dust with black pepper and eat by hand: hold the knot, bite a small hole, sip the broth, then eat the rest."
+    }
+   ],
+   "tips": [
+    "Making the filling wet with cold water is what creates the broth inside."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2EBDD",
+     "#7A5A3A",
+     "#4A7A2E"
+    ]
+   }
+  },
+  {
+   "id": "spinach-pkhali",
+   "title": "Spinach Pkhali",
+   "country": "GE",
+   "cuisine": "georgian",
+   "course": "snack",
+   "description": "Bright green balls of spinach and walnut paste with garlic, herbs and spice, topped with pomegranate.",
+   "story": "Pkhali are vegetable and walnut pâtés served as part of the Georgian supra, or feast. They are a classic dish of the Orthodox fasting periods, when meat and dairy are avoided.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 5,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday",
+    "spring"
+   ],
+   "ingredients": [
+    {
+     "id": "spinach",
+     "qty": 500,
+     "unit": "g",
+     "note": "washed"
+    },
+    {
+     "id": "walnuts",
+     "qty": 120,
+     "unit": "g"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "khmeli_suneli",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "red_onion",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "pomegranate",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "seeds only"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Blanch the spinach in boiling salted water for 1 minute, drain, cool under cold water and squeeze completely dry.",
+     "timerSec": 60
+    },
+    {
+     "text": "Grind the walnuts and garlic to a thick, oily paste in a food processor."
+    },
+    {
+     "text": "Add the spinach, coriander leaves, khmeli suneli, ground coriander, vinegar and salt and pulse to a coarse paste. Stir in the onion."
+    },
+    {
+     "text": "Chill for 30 minutes to firm up.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Shape into small balls or patties, press a dimple in the top of each and decorate with pomegranate seeds."
+    }
+   ],
+   "tips": [
+    "The same method works with beetroot, cabbage or green beans."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#2E6B2F",
+     "#8E1B3A",
+     "#C9A66B"
+    ]
+   }
+  },
+  {
+   "id": "badrijani-nigvzit",
+   "title": "Badrijani Nigvzit (Eggplant Walnut Rolls)",
+   "country": "GE",
+   "cuisine": "georgian",
+   "course": "snack",
+   "description": "Fried eggplant slices rolled around a garlicky spiced walnut filling.",
+   "story": "These eggplant rolls are a fixture of the Georgian feast table. The walnut paste, flavoured with garlic, herbs and blue fenugreek, is one of the cornerstones of Georgian cooking.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 2,
+     "unit": "piece",
+     "note": "long, sliced lengthwise 5 mm thick"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 6,
+     "unit": "tbsp"
+    },
+    {
+     "id": "walnuts",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "khmeli_suneli",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "pomegranate",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "seeds only"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Salt the eggplant slices and leave 20 minutes, then pat dry.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Fry them in batches in hot oil over medium heat until golden and soft, about 2 minutes per side. Drain on paper and cool.",
+     "timerSec": 240
+    },
+    {
+     "text": "Grind the walnuts with the garlic, then blend in the khmeli suneli, coriander leaves, vinegar, chili, salt and enough water to make a spreadable paste."
+    },
+    {
+     "text": "Spread a teaspoon of paste along each eggplant slice and roll up from the short end."
+    },
+    {
+     "text": "Arrange on a platter and stud with pomegranate seeds. Serve at room temperature."
+    }
+   ],
+   "tips": [
+    "Brush the slices with oil and roast at 220 C for a lighter version."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#4A2B3A",
+     "#C9A66B",
+     "#B3263A"
+    ]
+   }
+  },
+  {
+   "id": "lobio",
+   "title": "Lobio (Georgian Kidney Beans)",
+   "country": "GE",
+   "cuisine": "georgian",
+   "course": "main",
+   "description": "Soft, spiced kidney beans with onion, herbs and crushed walnuts, served in a clay pot.",
+   "story": "Lobio, meaning beans, is an everyday Georgian dish traditionally cooked and served in a clay pot called a kechi. It is eaten with mchadi cornbread and pickles.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 110,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "budget",
+    "healthy",
+    "one-pot",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rajma",
+     "qty": 300,
+     "unit": "g",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "water",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "khmeli_suneli",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "walnuts",
+     "qty": 50,
+     "unit": "g",
+     "note": "crushed"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the beans, cover with the fresh water, boil hard for 10 minutes, then add the bay leaf and simmer until very soft.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Meanwhile fry the onions in the oil over medium heat until golden, about 12 minutes.",
+     "timerSec": 720
+    },
+    {
+     "text": "Drain the beans, keeping some liquid, and roughly mash about half of them."
+    },
+    {
+     "text": "Stir in the onions, garlic, khmeli suneli, chili, walnuts and a splash of cooking liquid, and simmer 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Season with salt and vinegar, stir in the coriander and serve warm with cornbread and pickles."
+    }
+   ],
+   "tips": [
+    "Lobio should be thick and chunky, not soupy."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#6E2A22",
+     "#C9A66B",
+     "#4F8A3A"
+    ]
+   }
+  },
+  {
+   "id": "chakhokhbili",
+   "title": "Chakhokhbili (Chicken in Tomato and Herbs)",
+   "country": "GE",
+   "cuisine": "georgian",
+   "course": "main",
+   "description": "Chicken stewed in its own juices with onions, ripe tomatoes and a heap of fresh herbs.",
+   "story": "Chakhokhbili was originally made with pheasant, whose Georgian name, khokhobi, gave the dish its name. Today it is a popular home dish made with chicken.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 50,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "high-protein",
+    "comfort"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1200,
+     "unit": "g",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "tomato",
+     "qty": 6,
+     "unit": "piece",
+     "note": "ripe, peeled and chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "khmeli_suneli",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "basil",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped, purple if possible"
+    },
+    {
+     "id": "dill",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the chicken in a dry heavy pot over medium heat and cook, turning, until it releases its fat and browns lightly, about 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the butter and onions and cook until the onions are soft and golden.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the tomatoes, khmeli suneli, chili and salt, cover and simmer until the chicken is tender and the sauce has thickened.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Stir in the garlic and all the herbs, cover and simmer 3 minutes more.",
+     "timerSec": 180
+    },
+    {
+     "text": "Rest 10 minutes off the heat and serve with bread to mop up the sauce."
+    }
+   ],
+   "tips": [
+    "Use very ripe summer tomatoes; they make the sauce."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#C43A23",
+     "#E9B26A",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "ajapsandali",
+   "title": "Ajapsandali",
+   "country": "GE",
+   "cuisine": "georgian",
+   "course": "main",
+   "description": "A summery stew of eggplant, peppers, tomatoes and potatoes perfumed with garlic and herbs.",
+   "story": "Ajapsandali is a Georgian vegetable stew made when eggplants, peppers and tomatoes are at their peak. It is eaten warm or at room temperature and is a favourite fasting dish.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 45,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "healthy",
+    "budget"
+   ],
+   "seasons": [
+    "summer",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cubed"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cubed"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 2,
+     "unit": "piece",
+     "note": "in strips"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 5,
+     "unit": "tbsp"
+    },
+    {
+     "id": "khmeli_suneli",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "fresh_red_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "basil",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the eggplant in 3 tbsp of the oil over medium-high heat until golden, then lift out.",
+     "timerSec": 480
+    },
+    {
+     "text": "Fry the potatoes in the same pan until lightly browned, then lift out.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the remaining oil and cook the onions and peppers until soft.",
+     "timerSec": 480
+    },
+    {
+     "text": "Return the eggplant and potatoes, add the tomatoes, chili, khmeli suneli and salt, cover and simmer gently until everything is tender.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Stir in the garlic and herbs, rest 10 minutes and serve warm or at room temperature."
+    }
+   ],
+   "tips": [
+    "Frying each vegetable separately keeps them distinct in the finished stew."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#5A2A4A",
+     "#D9472B",
+     "#4E8A3C"
+    ]
+   }
+  },
+  {
+   "id": "satsivi",
+   "title": "Satsivi (Chicken in Walnut Sauce)",
+   "country": "GE",
+   "cuisine": "georgian",
+   "course": "main",
+   "description": "Poached chicken served cold in a silky, spiced walnut and garlic sauce.",
+   "story": "Satsivi is an essential dish of the Georgian New Year table and is also served at Christmas, which Georgians celebrate on 7 January. The name comes from the Georgian word for cold.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "make-ahead",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_whole",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 1.5 kg"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "walnuts",
+     "qty": 300,
+     "unit": "g",
+     "group": "Walnut sauce"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "group": "Walnut sauce"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Walnut sauce"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g",
+     "group": "Walnut sauce"
+    },
+    {
+     "id": "khmeli_suneli",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Walnut sauce"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Walnut sauce"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Walnut sauce"
+    },
+    {
+     "id": "cloves",
+     "qty": 2,
+     "unit": "piece",
+     "note": "ground",
+     "group": "Walnut sauce"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch",
+     "note": "or a pinch of ground marigold",
+     "group": "Walnut sauce"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Walnut sauce"
+    },
+    {
+     "id": "red_wine_vinegar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Walnut sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste",
+     "group": "Walnut sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the chicken in a pot with the water, bay and peppercorns, bring to a simmer, skim and poach gently until cooked through.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Lift out the chicken and keep the broth. Roast the chicken at 220 C for 15 minutes to colour the skin, then cut into serving pieces.",
+     "timerSec": 900
+    },
+    {
+     "text": "Grind the walnuts and garlic very finely, until oily. Mix in all the spices and the vinegar."
+    },
+    {
+     "text": "Fry the onions in the butter until soft, then add them to the walnut paste."
+    },
+    {
+     "text": "Gradually whisk in about 750 ml of warm broth until the sauce is like thick cream. Simmer gently for 10 minutes, stirring, until it thickens a little.",
+     "timerSec": 600
+    },
+    {
+     "text": "Season with salt, add the chicken pieces and simmer 2 minutes more.",
+     "timerSec": 120
+    },
+    {
+     "text": "Cool, then chill for several hours. Serve cold with bread or cornbread."
+    }
+   ],
+   "tips": [
+    "Satsivi is always better the next day, once the sauce has soaked into the chicken."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E9DCC0",
+     "#C9A66B",
+     "#8A5A2B"
+    ]
+   }
+  }
+ ]
+}

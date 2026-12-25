@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation -->
+    <string name="nav_explore">استكشف</string>
+    <string name="nav_pantry">المخزن</string>
+    <string name="nav_planner">المخطط</string>
+    <string name="nav_passport">الجواز</string>
+    <string name="nav_me">أنا</string>
+    <string name="back">رجوع</string>
+    <string name="close">إغلاق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="done">تم</string>
+    <string name="add">إضافة</string>
+    <string name="edit">تعديل</string>
+    <string name="share">مشاركة</string>
+    <string name="see_all">عرض الكل</string>
+    <string name="clear">مسح</string>
+    <string name="apply">تطبيق</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="loading_content">نجهّز مطبخك…</string>
+    <string name="loading_failed">تعذّر تحميل الوصفات. يُرجى إعادة تشغيل التطبيق.</string>
+
+    <!-- Explore -->
+    <string name="explore_greeting">ماذا نطبخ اليوم؟</string>
+    <string name="search_hint">ابحث عن أطباق أو مكونات أو بلدان</string>
+    <string name="dish_of_day">طبق اليوم</string>
+    <string name="in_season">من خيرات الموسم</string>
+    <string name="quick_meals">جاهز في 30 دقيقة</string>
+    <string name="cuisines">المطابخ</string>
+    <string name="region_asia">آسيا</string>
+    <string name="region_middle_east">الشرق الأوسط</string>
+    <string name="region_europe">أوروبا</string>
+    <string name="region_africa">أفريقيا</string>
+    <string name="region_americas">الأمريكتان</string>
+    <string name="region_oceania">أوقيانوسيا</string>
+    <string name="collections">مجموعات</string>
+    <string name="recently_cooked">اطبخه مجددًا</string>
+    <string name="favorites">المفضلة</string>
+    <string name="all_recipes">كل الوصفات</string>
+    <plurals name="recipes_count">
+        <item quantity="zero">%1$d وصفة</item>
+        <item quantity="one">%1$d وصفة</item>
+        <item quantity="two">%1$d وصفتان</item>
+        <item quantity="few">%1$d وصفات</item>
+        <item quantity="many">%1$d وصفة</item>
+        <item quantity="other">%1$d وصفة</item>
+    </plurals>
+    <string name="no_results">لا توجد وصفات مطابقة. جرّب فلاتر أقل.</string>
+    <string name="diet_filter_active">فلتر النظام الغذائي مفعّل: %1$s</string>
+
+    <!-- Filters -->
+    <string name="filters">الفلاتر</string>
+    <string name="filter_diet">النظام الغذائي</string>
+    <string name="filter_course">نوع الطبق</string>
+    <string name="filter_time">أقصى وقت</string>
+    <string name="filter_difficulty">الصعوبة</string>
+    <string name="filter_spice">أقصى حرارة</string>
+    <string name="filter_any">الكل</string>
+    <string name="minutes_short">%1$d د</string>
+    <string name="hours_minutes_short">%1$d س %2$d د</string>
+    <string name="hours_short">%1$d س</string>
+
+    <string name="diet_veg">نباتي</string>
+    <string name="diet_eggetarian">نباتي مع البيض</string>
+    <string name="diet_vegan">نباتي صرف</string>
+    <string name="diet_jain">جايني</string>
+    <string name="diet_vrat">صيام (ڤرات)</string>
+    <string name="diet_no_pork_alcohol">بدون خنزير / كحول</string>
+    <string name="diet_no_beef">بدون لحم بقر</string>
+    <string name="diet_gluten_free">خالٍ من الغلوتين</string>
+    <string name="diet_dairy_free">خالٍ من الألبان</string>
+    <string name="diet_nut_free">خالٍ من المكسرات</string>
+    <string name="diet_egg_free">خالٍ من البيض</string>
+    <string name="diet_info_title">كيف تعمل تصنيفات الأنظمة الغذائية</string>
+    <string name="diet_info_body">تُحسب التصنيفات من كل مكوّن. «نباتي» يعني بدون لحم أو سمك أو بيض. «نباتي مع البيض» يسمح بالبيض. «جايني» يستبعد البصل والثوم والخضروات الجذرية والفطر والعسل والبيض. «صيام (ڤرات)» يضم فقط المكونات التي تُؤكل عادةً في صيام نافراتري الهندوسي، وتختلف العادات من عائلة لأخرى. «بدون خنزير / كحول» ليس شهادة حلال. لا تُحتسب المكونات الاختيارية. تحقّق دائمًا من المنتجات المعبأة.</string>
+
+    <string name="course_breakfast">فطور</string>
+    <string name="course_main">طبق رئيسي</string>
+    <string name="course_side">طبق جانبي</string>
+    <string name="course_soup">شوربة</string>
+    <string name="course_salad">سلطة</string>
+    <string name="course_snack">وجبة خفيفة</string>
+    <string name="course_dessert">حلويات</string>
+    <string name="course_drink">مشروب</string>
+    <string name="course_bread">خبز</string>
+    <string name="course_condiment">صلصات ومخللات</string>
+
+    <string name="difficulty_1">سهل</string>
+    <string name="difficulty_2">متوسط</string>
+    <string name="difficulty_3">متقدم</string>
+    <string name="spice_0">غير حار</string>
+    <string name="spice_1">حار قليلًا</string>
+    <string name="spice_2">حار</string>
+    <string name="spice_3">حار جدًا</string>
+
+    <!-- Recipe -->
+    <string name="servings">الحصص</string>
+    <plurals name="servings_n">
+        <item quantity="zero">%1$d حصة</item>
+        <item quantity="one">%1$d حصة</item>
+        <item quantity="two">%1$d حصتان</item>
+        <item quantity="few">%1$d حصص</item>
+        <item quantity="many">%1$d حصة</item>
+        <item quantity="other">%1$d حصة</item>
+    </plurals>
+    <string name="prep">التحضير</string>
+    <string name="cook">الطهي</string>
+    <string name="ingredients">المكونات</string>
+    <string name="method">الطريقة</string>
+    <string name="tips">نصائح</string>
+    <string name="story">الحكاية</string>
+    <string name="nutrition">القيمة الغذائية للحصة</string>
+    <string name="nutrition_note">قيم تقريبية محسوبة من جداول غذائية قياسية للكميات أعلاه. لا تشمل المكونات الاختيارية ولا ما يُضاف «حسب الرغبة».</string>
+    <string name="kcal_value">%1$d سعرة</string>
+    <string name="protein">بروتين</string>
+    <string name="carbs">كربوهيدرات</string>
+    <string name="fat">دهون</string>
+    <string name="fiber">ألياف</string>
+    <string name="sugar">سكر</string>
+    <string name="sodium">صوديوم</string>
+    <string name="grams_value">%1$s غ</string>
+    <string name="mg_value">%1$d ملغ</string>
+    <string name="cost_per_serving">تكلفة الحصة</string>
+    <string name="cost_note">تقدير تقريبي من متوسط أسعار المتاجر، وستختلف الأسعار في منطقتك.</string>
+    <string name="allergens">يحتوي على</string>
+    <string name="allergens_optional">قد تحتوي المكونات الاختيارية على: %1$s</string>
+    <string name="allergen_note">معلومات مسببات الحساسية مأخوذة من المكونات، تحقّق دائمًا من ملصقات المنتجات.</string>
+    <string name="allergen_gluten">غلوتين</string>
+    <string name="allergen_dairy">حليب</string>
+    <string name="allergen_egg">بيض</string>
+    <string name="allergen_peanut">فول سوداني</string>
+    <string name="allergen_tree_nut">مكسرات</string>
+    <string name="allergen_soy">صويا</string>
+    <string name="allergen_fish">سمك</string>
+    <string name="allergen_shellfish">قشريات</string>
+    <string name="allergen_sesame">سمسم</string>
+    <string name="allergen_mustard">خردل</string>
+    <string name="allergen_celery">كرفس</string>
+    <string name="allergen_sulphite">كبريتيت</string>
+    <string name="allergen_lupin">ترمس</string>
+    <string name="allergen_mollusc">رخويات</string>
+    <string name="no_allergens">لم تُرصد مسببات حساسية شائعة</string>
+    <string name="units_original">الأصلية</string>
+    <string name="units_metric">متري</string>
+    <string name="units_us">أمريكي</string>
+    <string name="optional">اختياري</string>
+    <string name="to_taste">حسب الرغبة</string>
+    <string name="as_needed">حسب الحاجة</string>
+    <string name="substitutes">البدائل</string>
+    <string name="no_substitutes">لا توجد بدائل مُدرجة لهذا المكوّن.</string>
+    <string name="start_cooking">ابدأ الطبخ</string>
+    <string name="add_to_plan">أضف إلى الخطة</string>
+    <string name="add_to_grocery">أضف إلى قائمة التسوق</string>
+    <plurals name="added_to_grocery">
+        <item quantity="zero">أُضيف %1$d عنصر إلى قائمة التسوق</item>
+        <item quantity="one">أُضيف %1$d عنصر إلى قائمة التسوق</item>
+        <item quantity="two">أُضيف %1$d عنصران إلى قائمة التسوق</item>
+        <item quantity="few">أُضيفت %1$d عناصر إلى قائمة التسوق</item>
+        <item quantity="many">أُضيف %1$d عنصر إلى قائمة التسوق</item>
+        <item quantity="other">أُضيف %1$d عنصر إلى قائمة التسوق</item>
+    </plurals>
+    <string name="favorite_add">أضف إلى المفضلة</string>
+    <string name="favorite_remove">إزالة من المفضلة</string>
+    <string name="mark_cooked">طبختُ هذا</string>
+    <string name="cooked_stamp">حصلت على ختم %1$s!</string>
+    <string name="recipe_missing">هذه الوصفة لم تعد متاحة.</string>
+    <string name="your_recipe">وصفتك</string>
+
+    <!-- Units display -->
+    <string name="unit_g">غ</string>
+    <string name="unit_kg">كغ</string>
+    <string name="unit_ml">مل</string>
+    <string name="unit_l">ل</string>
+    <string name="unit_tsp">م. صغيرة</string>
+    <string name="unit_tbsp">م. كبيرة</string>
+    <string name="unit_cup">كوب</string>
+    <string name="unit_pinch">رشة</string>
+    <string name="unit_sprig">عرق</string>
+    <string name="unit_slice">شريحة</string>
+    <string name="unit_handful">حفنة</string>
+    <string name="unit_oz">أونصة</string>
+    <string name="unit_lb">رطل</string>
+
+    <!-- Cook mode -->
+    <string name="step_x_of_y">الخطوة %1$d من %2$d</string>
+    <string name="next">التالي</string>
+    <string name="previous">السابق</string>
+    <string name="finish">إنهاء</string>
+    <string name="read_aloud">قراءة بصوت عالٍ</string>
+    <string name="stop_reading">إيقاف القراءة</string>
+    <string name="for_this_step">لهذه الخطوة</string>
+    <string name="start_timer">شغّل مؤقت %1$s</string>
+    <string name="timers">المؤقتات</string>
+    <string name="timer_done">انتهى %1$s!</string>
+    <string name="timer_finished">انتهى!</string>
+    <string name="timer_label_step">الخطوة %1$d</string>
+    <string name="cancel_timer">إلغاء المؤقت</string>
+    <string name="add_minute">+1 د</string>
+    <string name="custom_timer">مؤقت مخصص</string>
+    <string name="timer_minutes">دقائق</string>
+    <string name="cooked_question">هل طبختها؟ احصل على ختمك!</string>
+    <string name="rate_dish">كيف كان الطبق؟</string>
+    <string name="notes_hint">ملاحظات للمرة القادمة (اختياري)</string>
+    <string name="tts_unavailable">القراءة بصوت عالٍ غير متاحة على هذا الجهاز.</string>
+    <string name="notif_channel_timers">مؤقتات الطبخ</string>
+    <string name="notif_channel_timers_desc">تنبيهات عند انتهاء مؤقت الطبخ</string>
+
+    <!-- Pantry -->
+    <string name="pantry_title">اطبخ بما لديك</string>
+    <string name="pantry_subtitle">حدّد ما في مطبخك، وسنرتّب الأطباق حسب ما ينقصك.</string>
+    <string name="pantry_search_hint">ابحث عن مكوّن</string>
+    <plurals name="pantry_you_have">
+        <item quantity="zero">لديك %1$d مكوّن</item>
+        <item quantity="one">لديك %1$d مكوّن</item>
+        <item quantity="two">لديك %1$d مكوّنان</item>
+        <item quantity="few">لديك %1$d مكونات</item>
+        <item quantity="many">لديك %1$d مكوّن</item>
+        <item quantity="other">لديك %1$d مكوّن</item>
+    </plurals>
+    <string name="pantry_assume_staples">افترض توفر الأساسيات (ملح، زيت، ماء، توابل شائعة)</string>
+    <string name="pantry_cook_now">اطبخ الآن</string>
+    <string name="pantry_missing_list">ينقصك: %1$s</string>
+    <string name="pantry_swap_list">يمكن استبداله: %1$s</string>
+    <string name="pantry_empty">أضف بعض المكونات لترى ما يمكنك طبخه.</string>
+    <string name="pantry_no_match">لا يوجد ما يقترب بعد. أضف مكونات أكثر أو اسمح بنواقص أكثر.</string>
+    <string name="pantry_leftover">أطباق من البواقي</string>
+    <string name="pantry_leftover_hint">اختر طعامًا متبقيًا، وكل طبق سيستخدمه.</string>
+    <string name="pantry_max_missing">اسمح بنقص حتى %1$d</string>
+    <string name="pantry_clear">إفراغ المخزن</string>
+    <string name="pantry_matches">الأطباق</string>
+    <string name="pantry_my_items">مخزني</string>
+    <string name="substitution_guide">دليل البدائل</string>
+    <string name="substitution_search_hint">ما الذي نفد منك؟</string>
+
+    <!-- Planner / grocery -->
+    <string name="planner_title">مخطط الوجبات</string>
+    <string name="slot_breakfast">الفطور</string>
+    <string name="slot_lunch">الغداء</string>
+    <string name="slot_dinner">العشاء</string>
+    <string name="slot_snack">وجبة خفيفة</string>
+    <string name="plan_empty_slot">أضف طبقًا</string>
+    <string name="plan_pick_day">أي يوم؟</string>
+    <string name="plan_pick_slot">أي وجبة؟</string>
+    <string name="plan_week_to_grocery">أنشئ قائمة تسوق لهذا الأسبوع</string>
+    <string name="plan_skip_pantry">تخطَّ ما هو موجود في مخزني</string>
+    <string name="this_week">هذا الأسبوع</string>
+    <string name="next_week">الأسبوع القادم</string>
+    <string name="prev_week">الأسبوع السابق</string>
+    <string name="grocery_title">قائمة التسوق</string>
+    <string name="grocery_empty">قائمتك فارغة. أضف وصفات من المخطط أو من أي صفحة وصفة.</string>
+    <string name="grocery_add_item_hint">أضف عنصرًا</string>
+    <string name="grocery_clear_checked">إزالة العناصر المحددة</string>
+    <string name="grocery_archive">إنهاء التسوق (أرشفة القائمة)</string>
+    <string name="grocery_archived">القوائم السابقة</string>
+    <string name="grocery_list_title">تسوق %1$s</string>
+    <string name="aisle_produce">فواكه وخضروات</string>
+    <string name="aisle_herbs">أعشاب</string>
+    <string name="aisle_dairy">ألبان</string>
+    <string name="aisle_eggs">بيض</string>
+    <string name="aisle_meat">لحوم</string>
+    <string name="aisle_seafood">أسماك ومأكولات بحرية</string>
+    <string name="aisle_bakery">مخبوزات</string>
+    <string name="aisle_grains">حبوب ودقيق ومعكرونة</string>
+    <string name="aisle_pulses">عدس وبقوليات</string>
+    <string name="aisle_spices">توابل</string>
+    <string name="aisle_oils">زيوت ودهون</string>
+    <string name="aisle_condiments">صلصات ومنكّهات</string>
+    <string name="aisle_baking">مستلزمات الخَبز</string>
+    <string name="aisle_nuts">مكسرات وبذور وفواكه مجففة</string>
+    <string name="aisle_frozen">مجمدات</string>
+    <string name="aisle_canned">معلبات ومرطبانات</string>
+    <string name="aisle_beverages">مشروبات</string>
+    <string name="aisle_international">أطعمة عالمية</string>
+    <string name="aisle_other">أخرى</string>
+
+    <!-- Passport -->
+    <string name="passport_title">جواز Atlas</string>
+    <string name="passport_stats">%1$d بلد · %2$d مطبخ · %3$d طبق مطبوخ</string>
+    <string name="passport_streak">سلسلة %1$d يوم</string>
+    <plurals name="passport_best_streak">
+        <item quantity="zero">أطول سلسلة: %1$d يوم</item>
+        <item quantity="one">أطول سلسلة: %1$d يوم</item>
+        <item quantity="two">أطول سلسلة: %1$d يومان</item>
+        <item quantity="few">أطول سلسلة: %1$d أيام</item>
+        <item quantity="many">أطول سلسلة: %1$d يوم</item>
+        <item quantity="other">أطول سلسلة: %1$d يوم</item>
+    </plurals>
+    <string name="stamps">الأختام</string>
+    <string name="badges">الشارات</string>
+    <string name="badge_earned">مُكتسبة</string>
+    <string name="badge_progress">%1$d / %2$d</string>
+    <string name="country_no_recipes">لا توجد وصفات من هنا بعد. قد تضيف التحديثات بعضها!</string>
+    <string name="stamp_collected">تم جمع الختم</string>
+    <string name="stamp_missing">اطبخ طبقًا لتجمع هذا الختم</string>
+    <string name="quiz_title">اختبار الطعام</string>
+    <string name="quiz_start">ابدأ الاختبار</string>
+    <string name="quiz_q_dish_country">من أين أصل %1$s؟</string>
+    <string name="quiz_q_country_dish">أي طبق أصله من %1$s؟</string>
+    <string name="quiz_q_dish_cuisine">إلى أي مطبخ ينتمي %1$s؟</string>
+    <string name="quiz_correct">إجابة صحيحة!</string>
+    <string name="quiz_wrong">ليس تمامًا. الإجابة هي %1$s.</string>
+    <string name="quiz_score">النتيجة: %1$d / %2$d</string>
+    <string name="quiz_finished">انتهى الاختبار!</string>
+    <string name="quiz_play_again">العب مجددًا</string>
+    <plurals name="quiz_lifetime">
+        <item quantity="zero">%1$d إجابة صحيحة في المجمل</item>
+        <item quantity="one">%1$d إجابة صحيحة في المجمل</item>
+        <item quantity="two">%1$d إجابتان صحيحتان في المجمل</item>
+        <item quantity="few">%1$d إجابات صحيحة في المجمل</item>
+        <item quantity="many">%1$d إجابة صحيحة في المجمل</item>
+        <item quantity="other">%1$d إجابة صحيحة في المجمل</item>
+    </plurals>
+
+    <!-- Me -->
+    <string name="me_title">مطبخي</string>
+    <string name="history">سجل الطبخ</string>
+    <string name="history_empty">ستظهر هنا الأطباق التي تطبخها.</string>
+    <string name="favorites_empty">اضغط على القلب في أي وصفة لحفظها هنا.</string>
+    <string name="my_recipes">وصفاتي</string>
+    <string name="my_recipes_empty">دوّن وصفات عائلتك، وستعمل في كل أنحاء التطبيق.</string>
+    <string name="new_recipe">وصفة جديدة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="updates">التحديثات والمحتوى الجديد</string>
+    <string name="about">حول التطبيق والخصوصية</string>
+    <string name="backup">النسخ الاحتياطي والاستعادة</string>
+    <string name="backup_export">تصدير ملف نسخة احتياطية</string>
+    <string name="backup_import">الاستعادة من ملف نسخة احتياطية</string>
+    <string name="backup_done">تم حفظ النسخة الاحتياطية</string>
+    <plurals name="backup_restored">
+        <item quantity="zero">تمت استعادة %1$d عنصر</item>
+        <item quantity="one">تمت استعادة %1$d عنصر</item>
+        <item quantity="two">تمت استعادة %1$d عنصرين</item>
+        <item quantity="few">تمت استعادة %1$d عناصر</item>
+        <item quantity="many">تمت استعادة %1$d عنصر</item>
+        <item quantity="other">تمت استعادة %1$d عنصر</item>
+    </plurals>
+    <string name="backup_failed">تعذّرت قراءة هذا الملف كنسخة احتياطية من Recipe Atlas.</string>
+    <string name="backup_explain">تُحفظ مفضلتك وسجلك وخططك وقوائم التسوق ومخزنك ووصفاتك الخاصة في ملف تختاره أنت. لا يُرفع أي شيء.</string>
+    <string name="backup_restore_warning">الاستعادة تستبدل مفضلتك وسجلك وخططك وقوائم التسوق ومخزنك ووصفاتك الخاصة الحالية.</string>
+
+    <!-- Editor -->
+    <string name="editor_title">وصفتك</string>
+    <string name="editor_name">اسم الطبق</string>
+    <string name="editor_description">وصف قصير</string>
+    <string name="editor_country">البلد</string>
+    <string name="editor_cuisine">المطبخ</string>
+    <string name="editor_ingredients">المكونات</string>
+    <string name="editor_add_ingredient">أضف مكوّنًا</string>
+    <string name="editor_qty">الكمية</string>
+    <string name="editor_unit">الوحدة</string>
+    <string name="editor_note">ملاحظة</string>
+    <string name="editor_steps">الخطوات</string>
+    <string name="editor_add_step">أضف خطوة</string>
+    <string name="editor_step_hint">الخطوة %1$d</string>
+    <string name="editor_tips">نصائح (واحدة في كل سطر)</string>
+    <string name="editor_prep_min">التحضير (دقيقة)</string>
+    <string name="editor_cook_min">الطهي (دقيقة)</string>
+    <string name="editor_missing_name">اختر اسمًا لطبقك</string>
+    <string name="editor_missing_ingredients">أضف مكوّنًا واحدًا على الأقل</string>
+    <string name="editor_missing_steps">أضف خطوة واحدة على الأقل</string>
+    <string name="editor_delete_confirm">حذف هذه الوصفة؟</string>
+    <string name="editor_pick_ingredient">اختر مكوّنًا</string>
+    <string name="editor_look">شكل الإناء</string>
+
+    <!-- Settings -->
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_system">لغة الهاتف</string>
+    <string name="settings_diet">نظامي الغذائي (فلتر افتراضي)</string>
+    <string name="settings_units">وحدات القياس</string>
+    <string name="settings_currency">العملة لتقدير التكلفة</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="settings_keep_screen_on">إبقاء الشاشة مضاءة في وضع الطبخ</string>
+    <string name="settings_tts_rate">سرعة القراءة</string>
+    <string name="settings_auto_update">تنزيل الوصفات الجديدة تلقائيًا</string>
+    <string name="settings_wifi_only">عبر Wi-Fi فقط</string>
+
+    <!-- Updates -->
+    <string name="updates_check">البحث عن تحديثات</string>
+    <string name="updates_checking">جارٍ البحث…</string>
+    <string name="updates_up_to_date">لديك أحدث الوصفات.</string>
+    <string name="updates_installed">تم تثبيت %1$s (الإصدار %2$d)</string>
+    <string name="updates_failed">تعذّر الوصول إلى خادم التحديثات. وصفاتك لا تزال تعمل دون إنترنت.</string>
+    <string name="updates_packs">المحتوى المثبّت</string>
+    <string name="updates_last_check">آخر فحص: %1$s</string>
+    <string name="updates_never">أبدًا</string>
+    <string name="updates_explain">يعمل Recipe Atlas بالكامل دون إنترنت. وعند الاتصال، يمكنه تنزيل مطابخ جديدة ومجموعات موسمية وإصلاحات من خادم محتوى عام. لا تُرسل أي بيانات شخصية.</string>
+    <string name="pack_version">الإصدار %1$d</string>
+
+    <!-- About -->
+    <string name="about_body">Recipe Atlas مجاني، بلا إعلانات ولا حسابات ولا تتبّع. بياناتك تبقى على هذا الهاتف. الاتصال الوحيد بالشبكة هو فحص اختياري لحزم وصفات جديدة.\n\nالقيم الغذائية والتكلفة وتصنيفات الأنظمة الغذائية تقديرات للاسترشاد فقط، وليست نصيحة طبية أو غذائية.\n\nخريطة العالم: Natural Earth (ملكية عامة). الوصفات والنصوص: محتوى أصلي كُتب لـ Recipe Atlas.</string>
+    <string name="version_x">الإصدار %1$s</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_title">مرحبًا بك في Recipe Atlas</string>
+    <string name="onboard_body">اطبخ أطباق العالم من مطبخك. يعمل دون إنترنت، بلا إعلانات، وبلا تسجيل.</string>
+    <string name="onboard_diet">هل لديك تفضيلات غذائية؟</string>
+    <string name="onboard_start">هيا نطبخ</string>
+    <string name="onboard_skip">تخطَّ</string>
+    <string name="ok">حسنًا</string>
+    <string name="all">الكل</string>
+    <string name="map_has_recipes">فيه وصفات</string>
+    <string name="passport_regions">المناطق المستكشفة</string>
+    <string name="quiz_not_enough">لا توجد أطباق كافية للاختبار بعد. عُد بعد تحديث المحتوى القادم.</string>
+    <plurals name="cooked_times">
+        <item quantity="zero">طُبخ %1$d مرة</item>
+        <item quantity="one">طُبخ %1$d مرة</item>
+        <item quantity="two">طُبخ %1$d مرة</item>
+        <item quantity="few">طُبخ %1$d مرات</item>
+        <item quantity="many">طُبخ %1$d مرة</item>
+        <item quantity="other">طُبخ %1$d مرة</item>
+    </plurals>
+    <string name="history_delete_confirm">إزالة %1$s من سجلك؟ سيُزال ختمه أيضًا إن كان الوحيد.</string>
+    <string name="about_licenses">مكونات مفتوحة المصدر: AndroidX وJetpack Compose وKotlin ومكتبات kotlinx (Apache License 2.0). حدود خريطة العالم: Natural Earth، ملكية عامة.</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="report_problem">الإبلاغ عن مشكلة في هذه الوصفة</string>
+    <string name="allergen_banner">يحتوي على: %1$s. تم تحديده من قائمة المكوّنات، لذا تحقق من ملصقات المنتجات إذا كانت لديك حساسية.</string>
+    <string name="auto_backup_note">تُحفظ بياناتك أيضًا تلقائيًا في النسخ الاحتياطي السحابي لنظام Android (إذا كان مفعّلًا في إعدادات الهاتف) وتعود عند إعداد هاتف جديد.</string>
+    <string name="lang_quality_note">الهندية والبنغالية والماراثية والغوجاراتية والتاميلية والتيلوغوية تتضمن أيضًا ترجمة خطوات الطبخ والقصص. في اللغات الأخرى تظهر هذه بالإنجليزية حاليًا. بعض العبارات تحتاج إلى مراجعة متحدث أصلي.</string>
+    <string name="crash_share">مشاركة سجل الأعطال</string>
+    <string name="crash_note">أُغلق التطبيق بشكل غير متوقع في المرة الماضية. يبقى السجل على هذا الهاتف ما لم تشاركه.</string>
+</resources>

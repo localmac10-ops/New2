@@ -1,0 +1,6393 @@
+{
+ "ingredients": {
+  "milk": {
+   "name": "പാൽ (കൊഴുപ്പുള്ളത്)",
+   "aka": [
+    "paal",
+    "milk"
+   ]
+  },
+  "condensed_milk": {
+   "name": "കണ്ടൻസ്ഡ് മിൽക്ക്",
+   "aka": [
+    "condensed milk",
+    "milkmaid"
+   ]
+  },
+  "evaporated_milk": {
+   "name": "ഇവാപ്പറേറ്റഡ് മിൽക്ക്",
+   "aka": [
+    "evaporated milk"
+   ]
+  },
+  "milk_powder": {
+   "name": "പാൽപ്പൊടി",
+   "aka": [
+    "milk powder"
+   ]
+  },
+  "curd": {
+   "name": "തൈര്",
+   "aka": [
+    "thairu",
+    "curd",
+    "yogurt"
+   ]
+  },
+  "greek_yogurt": {
+   "name": "കട്ടത്തൈര് (ഹങ് കർഡ്)",
+   "aka": [
+    "hung curd",
+    "greek yogurt"
+   ]
+  },
+  "labneh": {
+   "name": "ലബ്നെ",
+   "aka": [
+    "labneh"
+   ]
+  },
+  "buttermilk": {
+   "name": "മോര്",
+   "aka": [
+    "moru",
+    "buttermilk",
+    "sambharam"
+   ]
+  },
+  "kefir": {
+   "name": "കെഫീർ",
+   "aka": [
+    "kefir"
+   ]
+  },
+  "paneer": {
+   "name": "പനീർ",
+   "aka": [
+    "paneer"
+   ]
+  },
+  "chhena": {
+   "name": "ഛെന (പുതിയ പനീർ)",
+   "aka": [
+    "chhena",
+    "chenna"
+   ]
+  },
+  "khoya": {
+   "name": "ഖോയ (മാവ)",
+   "aka": [
+    "khoya",
+    "mawa"
+   ]
+  },
+  "ghee": {
+   "name": "നെയ്യ്",
+   "aka": [
+    "neyyu",
+    "ghee"
+   ]
+  },
+  "butter": {
+   "name": "വെണ്ണ (ഉപ്പുള്ള ബട്ടർ)",
+   "aka": [
+    "venna",
+    "butter"
+   ]
+  },
+  "unsalted_butter": {
+   "name": "ഉപ്പില്ലാത്ത വെണ്ണ",
+   "aka": [
+    "unsalted butter",
+    "white butter"
+   ]
+  },
+  "fresh_cream": {
+   "name": "ഫ്രഷ് ക്രീം",
+   "aka": [
+    "fresh cream",
+    "malai"
+   ]
+  },
+  "heavy_cream": {
+   "name": "ഹെവി ക്രീം (വിപ്പിങ് ക്രീം)",
+   "aka": [
+    "heavy cream",
+    "whipping cream"
+   ]
+  },
+  "sour_cream": {
+   "name": "സോർ ക്രീം",
+   "aka": [
+    "sour cream"
+   ]
+  },
+  "cream_cheese": {
+   "name": "ക്രീം ചീസ്",
+   "aka": [
+    "cream cheese"
+   ]
+  },
+  "cheddar": {
+   "name": "ചെഡാർ ചീസ്",
+   "aka": [
+    "cheddar",
+    "cheese"
+   ]
+  },
+  "processed_cheese": {
+   "name": "പ്രോസസ്ഡ് ചീസ് (ചീസ് സ്ലൈസ്)",
+   "aka": [
+    "cheese slices",
+    "processed cheese"
+   ]
+  },
+  "mozzarella": {
+   "name": "മൊസറെല്ല ചീസ്",
+   "aka": [
+    "mozzarella",
+    "pizza cheese"
+   ]
+  },
+  "parmesan": {
+   "name": "പാർമസാൻ ചീസ്",
+   "aka": [
+    "parmesan"
+   ]
+  },
+  "pecorino": {
+   "name": "പെക്കോറിനോ ചീസ്",
+   "aka": [
+    "pecorino"
+   ]
+  },
+  "feta": {
+   "name": "ഫെറ്റ ചീസ്",
+   "aka": [
+    "feta"
+   ]
+  },
+  "halloumi": {
+   "name": "ഹലൂമി ചീസ്",
+   "aka": [
+    "halloumi"
+   ]
+  },
+  "queso_fresco": {
+   "name": "കേസോ ഫ്രെസ്കോ (വെള്ള ചീസ്)",
+   "aka": [
+    "queso fresco"
+   ]
+  },
+  "gruyere": {
+   "name": "ഗ്രൂയേർ ചീസ്",
+   "aka": [
+    "gruyere"
+   ]
+  },
+  "emmental": {
+   "name": "എമെന്റൽ ചീസ് (സ്വിസ് ചീസ്)",
+   "aka": [
+    "emmental",
+    "swiss cheese"
+   ]
+  },
+  "gouda": {
+   "name": "ഗൗഡ ചീസ്",
+   "aka": [
+    "gouda"
+   ]
+  },
+  "manchego": {
+   "name": "മാഞ്ചെഗോ ചീസ്",
+   "aka": [
+    "manchego"
+   ]
+  },
+  "ricotta": {
+   "name": "റിക്കോട്ട ചീസ്",
+   "aka": [
+    "ricotta"
+   ]
+  },
+  "mascarpone": {
+   "name": "മസ്കാർപോൺ ചീസ്",
+   "aka": [
+    "mascarpone"
+   ]
+  },
+  "cottage_cheese": {
+   "name": "കോട്ടേജ് ചീസ്",
+   "aka": [
+    "cottage cheese"
+   ]
+  },
+  "goat_cheese": {
+   "name": "ആട്ടിൻപാൽ ചീസ്",
+   "aka": [
+    "goat cheese"
+   ]
+  },
+  "cheese_curds": {
+   "name": "ചീസ് കർഡ്സ്",
+   "aka": [
+    "cheese curds"
+   ]
+  },
+  "dulce_de_leche": {
+   "name": "ദുൽസെ ദെ ലെചെ",
+   "aka": [
+    "dulce de leche"
+   ]
+  },
+  "vanilla_ice_cream": {
+   "name": "വാനില ഐസ്ക്രീം",
+   "aka": [
+    "vanilla ice cream"
+   ]
+  },
+  "egg": {
+   "name": "മുട്ട",
+   "aka": [
+    "mutta",
+    "egg"
+   ]
+  },
+  "egg_white": {
+   "name": "മുട്ടയുടെ വെള്ള",
+   "aka": [
+    "egg white"
+   ]
+  },
+  "egg_yolk": {
+   "name": "മുട്ടയുടെ മഞ്ഞക്കരു",
+   "aka": [
+    "egg yolk"
+   ]
+  },
+  "graham_crackers": {
+   "name": "ഗ്രഹാം ക്രാക്കേഴ്സ്",
+   "aka": [
+    "graham crackers",
+    "digestive biscuits"
+   ]
+  },
+  "soda_crackers": {
+   "name": "സോഡ ക്രാക്കേഴ്സ്",
+   "aka": [
+    "soda crackers"
+   ]
+  },
+  "beef_heart": {
+   "name": "ബീഫ് ഹൃദയം",
+   "aka": [
+    "beef heart"
+   ]
+  },
+  "aji_panca_paste": {
+   "name": "ആഹി പാങ്ക പേസ്റ്റ് (പെറു ചുവന്ന മുളക്)",
+   "aka": [
+    "aji panca"
+   ]
+  },
+  "purple_corn": {
+   "name": "ഉണങ്ങിയ പർപ്പിൾ ചോളം",
+   "aka": [
+    "purple corn"
+   ]
+  },
+  "pasilla_chili": {
+   "name": "പസിയ മുളക് (ഉണക്കിയത്)",
+   "aka": [
+    "pasilla"
+   ]
+  },
+  "mulato_chili": {
+   "name": "മുലാറ്റോ മുളക് (ഉണക്കിയത്)",
+   "aka": [
+    "mulato"
+   ]
+  },
+  "hominy": {
+   "name": "ഹോമിനി (വേവിച്ച ചോളം)",
+   "aka": [
+    "hominy"
+   ]
+  },
+  "corn_husks": {
+   "name": "ഉണങ്ങിയ ചോളത്തോൽ",
+   "aka": [
+    "corn husks"
+   ]
+  },
+  "grits": {
+   "name": "ഗ്രിറ്റ്സ് (തരിയുള്ള ചോളം)",
+   "aka": [
+    "grits"
+   ]
+  },
+  "cranberries": {
+   "name": "ക്രാൻബെറി",
+   "aka": [
+    "cranberries"
+   ]
+  },
+  "blue_cheese": {
+   "name": "ബ്ലൂ ചീസ്",
+   "aka": [
+    "blue cheese"
+   ]
+  },
+  "preserved_mustard_greens": {
+   "name": "ഉപ്പിലിട്ട കടുകിലച്ചീര (ചൈനീസ്)",
+   "aka": [
+    "preserved mustard greens",
+    "ya cai"
+   ]
+  },
+  "preserved_radish": {
+   "name": "ഉപ്പിലിട്ട റാഡിഷ് (ചൈനീസ്)",
+   "aka": [
+    "preserved radish",
+    "chai poh"
+   ]
+  },
+  "sweet_bean_sauce": {
+   "name": "സ്വീറ്റ് ബീൻ സോസ്",
+   "aka": [
+    "sweet bean sauce"
+   ]
+  },
+  "oysters": {
+   "name": "ഓയിസ്റ്റർ (കടൽ മുരിങ്ങ)",
+   "aka": [
+    "oysters",
+    "muringa"
+   ]
+  },
+  "plum_sauce": {
+   "name": "പ്ലം സോസ്",
+   "aka": [
+    "plum sauce"
+   ]
+  },
+  "pickled_ginger": {
+   "name": "ഇഞ്ചി അച്ചാർ (സുഷി ഇഞ്ചി)",
+   "aka": [
+    "pickled ginger",
+    "gari"
+   ]
+  },
+  "fish_cake": {
+   "name": "ഫിഷ് കേക്ക്",
+   "aka": [
+    "fish cake"
+   ]
+  },
+  "kashk": {
+   "name": "കഷ്ക് (ഇറാനിയൻ മോര്)",
+   "aka": [
+    "kashk"
+   ]
+  },
+  "jameed": {
+   "name": "ജമീദ് (ഉണക്കിയ ഉപ്പുതൈര്)",
+   "aka": [
+    "jameed"
+   ]
+  },
+  "mahlab": {
+   "name": "മഹ്ലബ്",
+   "aka": [
+    "mahlab"
+   ]
+  },
+  "pepper_paste": {
+   "name": "ചുവന്ന കാപ്സിക്കം പേസ്റ്റ് (ടർക്കിഷ്)",
+   "aka": [
+    "pepper paste",
+    "biber salcasi"
+   ]
+  },
+  "pepper_soup_spice": {
+   "name": "പെപ്പർ സൂപ്പ് മസാല",
+   "aka": [
+    "pepper soup spice"
+   ]
+  },
+  "anise_seeds": {
+   "name": "അനിസീഡ് (സീമപ്പെരുംജീരകം)",
+   "aka": [
+    "anise",
+    "aniseed"
+   ]
+  },
+  "wheat_berries": {
+   "name": "മുഴു ഗോതമ്പ്",
+   "aka": [
+    "whole wheat",
+    "wheat berries",
+    "harees"
+   ]
+  },
+  "rye_flour": {
+   "name": "റൈ മാവ്",
+   "aka": [
+    "rye flour"
+   ]
+  },
+  "red_cabbage": {
+   "name": "ചുവന്ന കാബേജ്",
+   "aka": [
+    "red cabbage"
+   ]
+  },
+  "horseradish": {
+   "name": "ഹോഴ്സ്റാഡിഷ്",
+   "aka": [
+    "horseradish"
+   ]
+  },
+  "belgian_endive": {
+   "name": "ബെൽജിയൻ എൻഡീവ്",
+   "aka": [
+    "endive",
+    "chicory"
+   ]
+  },
+  "candied_peel": {
+   "name": "പഞ്ചസാരയിലിട്ട ഓറഞ്ച് തൊലി",
+   "aka": [
+    "candied peel"
+   ]
+  },
+  "prunes": {
+   "name": "ഉണക്ക പ്ലം (പ്രൂൺസ്)",
+   "aka": [
+    "prunes"
+   ]
+  },
+  "hazelnuts": {
+   "name": "ഹേസൽനട്ട്",
+   "aka": [
+    "hazelnuts"
+   ]
+  },
+  "green_tea_leaves": {
+   "name": "ഗ്രീൻ ടീ (ഇല)",
+   "aka": [
+    "green tea"
+   ]
+  },
+  "chaat_papdi": {
+   "name": "പാപ്ഡി (ചാട്ട് പൂരി)",
+   "aka": [
+    "papdi",
+    "papri"
+   ]
+  },
+  "sage": {
+   "name": "സേജ് (പച്ച ഇല)",
+   "aka": [
+    "sage"
+   ]
+  },
+  "dried_porcini": {
+   "name": "ഉണക്കിയ പോർച്ചിനി കൂൺ",
+   "aka": [
+    "porcini"
+   ]
+  },
+  "bomba_rice": {
+   "name": "പായെല്ല അരി (ബോംബ)",
+   "aka": [
+    "bomba",
+    "paella rice"
+   ]
+  },
+  "lard": {
+   "name": "പന്നിക്കൊഴുപ്പ് (ലാർഡ്)",
+   "aka": [
+    "lard"
+   ]
+  },
+  "vine_leaves": {
+   "name": "മുന്തിരി ഇല (ഉപ്പുവെള്ളത്തിൽ)",
+   "aka": [
+    "vine leaves",
+    "grape leaves"
+   ]
+  },
+  "sherry_vinegar": {
+   "name": "ഷെറി വിനാഗിരി",
+   "aka": [
+    "sherry vinegar"
+   ]
+  },
+  "ricotta_salata": {
+   "name": "റിക്കോട്ട സലാറ്റ (ഉപ്പിട്ട ഉണക്ക റിക്കോട്ട)",
+   "aka": [
+    "ricotta salata"
+   ]
+  },
+  "rice_ada": {
+   "name": "അരി അട (പായസത്തിന്)",
+   "aka": [
+    "ada",
+    "ari ada",
+    "palada"
+   ]
+  },
+  "fermented_tea_leaves": {
+   "name": "പുളിപ്പിച്ച തേയില (ലഫെ)",
+   "aka": [
+    "laphet",
+    "fermented tea leaves"
+   ]
+  },
+  "gotu_kola": {
+   "name": "കുടങ്ങൽ (മുത്തിൾ)",
+   "aka": [
+    "kudangal",
+    "muthil",
+    "gotu kola",
+    "brahmi"
+   ]
+  },
+  "fermented_fish_paste": {
+   "name": "പുളിപ്പിച്ച മീൻ പേസ്റ്റ്",
+   "aka": [
+    "fermented fish paste",
+    "prahok"
+   ]
+  },
+  "massaman_curry_paste": {
+   "name": "മസ്സമൻ കറി പേസ്റ്റ്",
+   "aka": [
+    "massaman curry paste"
+   ]
+  },
+  "gundruk": {
+   "name": "ഗുൻദ്രുക് (പുളിപ്പിച്ച ഉണക്കച്ചീര)",
+   "aka": [
+    "gundruk"
+   ]
+  },
+  "potato_salli": {
+   "name": "ഉരുളക്കിഴങ്ങ് സല്ലി (നേർത്ത ചിപ്സ്)",
+   "aka": [
+    "salli",
+    "potato sticks"
+   ]
+  },
+  "king_chili": {
+   "name": "ഭൂത് ജൊലോക്കിയ (രാജാ മുളക്)",
+   "aka": [
+    "bhut jolokia",
+    "ghost pepper",
+    "king chilli"
+   ]
+  },
+  "basmati_rice": {
+   "name": "ബസ്മതി അരി",
+   "aka": [
+    "basmati"
+   ]
+  },
+  "rice": {
+   "name": "അരി (വെള്ള, നീളമുള്ളത്)",
+   "aka": [
+    "ari",
+    "rice"
+   ]
+  },
+  "sona_masoori_rice": {
+   "name": "സോന മസൂരി അരി",
+   "aka": [
+    "sona masoori",
+    "ponni"
+   ]
+  },
+  "idli_rice": {
+   "name": "പുഴുങ്ങലരി (ഇഡ്ഡലി അരി)",
+   "aka": [
+    "puzhungalari",
+    "idli rice",
+    "boiled rice"
+   ]
+  },
+  "red_rice": {
+   "name": "മട്ട അരി (കേരള ചുവന്ന അരി)",
+   "aka": [
+    "matta",
+    "kuthari",
+    "red rice"
+   ]
+  },
+  "short_grain_aromatic_rice": {
+   "name": "ജീരകശാല / കൈമ അരി",
+   "aka": [
+    "jeerakasala",
+    "kaima",
+    "gobindobhog"
+   ]
+  },
+  "jasmine_rice": {
+   "name": "ജാസ്മിൻ അരി",
+   "aka": [
+    "jasmine rice"
+   ]
+  },
+  "sushi_rice": {
+   "name": "ജപ്പാനീസ് കുറിയ അരി (സുഷി അരി)",
+   "aka": [
+    "sushi rice"
+   ]
+  },
+  "arborio_rice": {
+   "name": "ആർബോറിയോ അരി (റിസോട്ടോ അരി)",
+   "aka": [
+    "arborio",
+    "risotto rice"
+   ]
+  },
+  "glutinous_rice": {
+   "name": "പശയുള്ള അരി (സ്റ്റിക്കി റൈസ്)",
+   "aka": [
+    "sticky rice",
+    "glutinous rice"
+   ]
+  },
+  "brown_rice": {
+   "name": "ബ്രൗൺ റൈസ് (തവിടുള്ള അരി)",
+   "aka": [
+    "brown rice"
+   ]
+  },
+  "black_rice": {
+   "name": "കറുത്ത അരി",
+   "aka": [
+    "black rice",
+    "kavuni"
+   ]
+  },
+  "puffed_rice": {
+   "name": "മലര് (അരിപ്പൊരി)",
+   "aka": [
+    "malar",
+    "pori",
+    "puffed rice",
+    "murmura"
+   ]
+  },
+  "flattened_rice": {
+   "name": "അവൽ",
+   "aka": [
+    "aval",
+    "poha"
+   ]
+  },
+  "rice_flour": {
+   "name": "അരിപ്പൊടി",
+   "aka": [
+    "aripodi",
+    "rice flour"
+   ]
+  },
+  "glutinous_rice_flour": {
+   "name": "പശയുള്ള അരിപ്പൊടി",
+   "aka": [
+    "glutinous rice flour",
+    "mochiko"
+   ]
+  },
+  "rice_cakes": {
+   "name": "കൊറിയൻ റൈസ് കേക്ക് (ടെക്ക്)",
+   "aka": [
+    "tteok",
+    "rice cakes"
+   ]
+  },
+  "atta": {
+   "name": "ഗോതമ്പുപൊടി (ആട്ട)",
+   "aka": [
+    "gothambu podi",
+    "atta",
+    "wheat flour"
+   ]
+  },
+  "maida": {
+   "name": "മൈദ",
+   "aka": [
+    "maida",
+    "all purpose flour"
+   ]
+  },
+  "bread_flour": {
+   "name": "ബ്രെഡ് മാവ്",
+   "aka": [
+    "bread flour"
+   ]
+  },
+  "semolina": {
+   "name": "റവ",
+   "aka": [
+    "rava",
+    "sooji",
+    "semolina"
+   ]
+  },
+  "broken_wheat": {
+   "name": "നുറുക്ക് ഗോതമ്പ്",
+   "aka": [
+    "nurukku gothambu",
+    "dalia",
+    "broken wheat"
+   ]
+  },
+  "bulgur": {
+   "name": "ബൾഗർ",
+   "aka": [
+    "bulgur"
+   ]
+  },
+  "freekeh": {
+   "name": "ഫ്രീക്കെ (പച്ച ഗോതമ്പ്)",
+   "aka": [
+    "freekeh"
+   ]
+  },
+  "couscous": {
+   "name": "കസ്കസ്",
+   "aka": [
+    "couscous"
+   ]
+  },
+  "pearl_barley": {
+   "name": "ബാർലി",
+   "aka": [
+    "barley"
+   ]
+  },
+  "rolled_oats": {
+   "name": "ഓട്സ്",
+   "aka": [
+    "oats"
+   ]
+  },
+  "cornmeal": {
+   "name": "ചോളപ്പൊടി",
+   "aka": [
+    "cholam podi",
+    "cornmeal",
+    "makki atta"
+   ]
+  },
+  "masa_harina": {
+   "name": "മാസ ഹരീന (ചോളമാവ്)",
+   "aka": [
+    "masa harina"
+   ]
+  },
+  "masarepa": {
+   "name": "മാസറേപ്പ (വേവിച്ച ചോളമാവ്)",
+   "aka": [
+    "masarepa"
+   ]
+  },
+  "ragi_flour": {
+   "name": "റാഗിപ്പൊടി (മുത്താറി)",
+   "aka": [
+    "ragi",
+    "muthari",
+    "panjappullu",
+    "finger millet"
+   ]
+  },
+  "jowar_flour": {
+   "name": "മണിച്ചോളപ്പൊടി (ജോവർ)",
+   "aka": [
+    "jowar",
+    "sorghum"
+   ]
+  },
+  "bajra_flour": {
+   "name": "കമ്പ് മാവ് (ബജ്‌റ)",
+   "aka": [
+    "bajra",
+    "pearl millet",
+    "kambu"
+   ]
+  },
+  "foxtail_millet": {
+   "name": "തിന",
+   "aka": [
+    "thina",
+    "foxtail millet"
+   ]
+  },
+  "teff_flour": {
+   "name": "ടെഫ് മാവ്",
+   "aka": [
+    "teff"
+   ]
+  },
+  "kuttu_atta": {
+   "name": "ബക്ക് വീറ്റ് മാവ് (കുട്ടു)",
+   "aka": [
+    "kuttu",
+    "buckwheat flour"
+   ]
+  },
+  "buckwheat_groats": {
+   "name": "മുഴു ബക്ക് വീറ്റ്",
+   "aka": [
+    "buckwheat",
+    "kasha"
+   ]
+  },
+  "singhara_atta": {
+   "name": "സിംഘാര മാവ് (വാട്ടർ ചെസ്റ്റ്നട്ട് മാവ്)",
+   "aka": [
+    "singhara atta"
+   ]
+  },
+  "rajgira_atta": {
+   "name": "രാജ്ഗിര മാവ് (ചീരവിത്ത് മാവ്)",
+   "aka": [
+    "rajgira",
+    "amaranth flour"
+   ]
+  },
+  "samak_rice": {
+   "name": "കുതിരവാലി (സാമക് അരി)",
+   "aka": [
+    "kuthiravali",
+    "samak",
+    "barnyard millet"
+   ]
+  },
+  "sabudana": {
+   "name": "ചൗവ്വരി",
+   "aka": [
+    "chowari",
+    "sago",
+    "sabudana"
+   ]
+  },
+  "quinoa": {
+   "name": "കിനോവ",
+   "aka": [
+    "quinoa"
+   ]
+  },
+  "gari": {
+   "name": "ഗാരി (കപ്പത്തരി)",
+   "aka": [
+    "gari",
+    "cassava"
+   ]
+  },
+  "spaghetti": {
+   "name": "സ്പഗെറ്റി",
+   "aka": [
+    "spaghetti",
+    "pasta"
+   ]
+  },
+  "short_pasta": {
+   "name": "പാസ്ത (പെന്നെ/മക്രോണി)",
+   "aka": [
+    "pasta",
+    "macaroni",
+    "penne"
+   ]
+  },
+  "lasagne_sheets": {
+   "name": "ലസാനിയ ഷീറ്റ്",
+   "aka": [
+    "lasagne"
+   ]
+  },
+  "egg_noodles": {
+   "name": "എഗ്ഗ് നൂഡിൽസ്",
+   "aka": [
+    "egg noodles"
+   ]
+  },
+  "hakka_noodles": {
+   "name": "ഹക്ക നൂഡിൽസ്",
+   "aka": [
+    "hakka noodles",
+    "noodles"
+   ]
+  },
+  "ramen_noodles": {
+   "name": "റാമെൻ നൂഡിൽസ്",
+   "aka": [
+    "ramen"
+   ]
+  },
+  "udon": {
+   "name": "ഉഡോൺ നൂഡിൽസ്",
+   "aka": [
+    "udon"
+   ]
+  },
+  "soba": {
+   "name": "സോബ നൂഡിൽസ്",
+   "aka": [
+    "soba"
+   ]
+  },
+  "rice_noodles": {
+   "name": "പരന്ന റൈസ് നൂഡിൽസ്",
+   "aka": [
+    "rice noodles"
+   ]
+  },
+  "rice_vermicelli": {
+   "name": "അരി സേമിയ",
+   "aka": [
+    "ari semiya",
+    "rice vermicelli",
+    "idiyappam"
+   ]
+  },
+  "glass_noodles": {
+   "name": "ഗ്ലാസ് നൂഡിൽസ്",
+   "aka": [
+    "glass noodles"
+   ]
+  },
+  "wheat_vermicelli": {
+   "name": "സേമിയ",
+   "aka": [
+    "semiya",
+    "vermicelli"
+   ]
+  },
+  "rice_paper": {
+   "name": "റൈസ് പേപ്പർ (റാപ്പർ)",
+   "aka": [
+    "rice paper"
+   ]
+  },
+  "dumpling_wrappers": {
+   "name": "മോമോ റാപ്പർ (ഡംപ്ലിങ് ഷീറ്റ്)",
+   "aka": [
+    "momo wrappers",
+    "dumpling wrappers"
+   ]
+  },
+  "spring_roll_wrappers": {
+   "name": "സ്പ്രിങ് റോൾ ഷീറ്റ് (സമൂസ പട്ടി)",
+   "aka": [
+    "spring roll sheets",
+    "samosa patti"
+   ]
+  },
+  "phyllo_dough": {
+   "name": "ഫിലോ പേസ്ട്രി",
+   "aka": [
+    "phyllo",
+    "filo"
+   ]
+  },
+  "puff_pastry": {
+   "name": "പഫ് പേസ്ട്രി",
+   "aka": [
+    "puff pastry"
+   ]
+  },
+  "white_bread": {
+   "name": "ബ്രെഡ് (വെള്ള)",
+   "aka": [
+    "bread",
+    "white bread"
+   ]
+  },
+  "whole_wheat_bread": {
+   "name": "ബ്രൗൺ ബ്രെഡ് (ഗോതമ്പ് ബ്രെഡ്)",
+   "aka": [
+    "brown bread"
+   ]
+  },
+  "pav": {
+   "name": "പാവ് (മൃദുവായ ബൺ)",
+   "aka": [
+    "pav",
+    "bun"
+   ]
+  },
+  "burger_buns": {
+   "name": "ബർഗർ ബൺ",
+   "aka": [
+    "burger buns"
+   ]
+  },
+  "baguette": {
+   "name": "ബാഗെറ്റ് (ഫ്രഞ്ച് ബ്രെഡ്)",
+   "aka": [
+    "baguette"
+   ]
+  },
+  "rye_bread": {
+   "name": "റൈ ബ്രെഡ്",
+   "aka": [
+    "rye bread"
+   ]
+  },
+  "pita_bread": {
+   "name": "പിറ്റ ബ്രെഡ് (ഖുബ്ബൂസ്)",
+   "aka": [
+    "pita",
+    "khubz",
+    "kubboos"
+   ]
+  },
+  "flour_tortillas": {
+   "name": "മൈദ ടോർട്ടിയ",
+   "aka": [
+    "flour tortillas"
+   ]
+  },
+  "corn_tortillas": {
+   "name": "ചോള ടോർട്ടിയ",
+   "aka": [
+    "corn tortillas"
+   ]
+  },
+  "breadcrumbs": {
+   "name": "ബ്രെഡ് പൊടി (ബ്രെഡ്ക്രംബ്സ്)",
+   "aka": [
+    "breadcrumbs",
+    "panko"
+   ]
+  },
+  "ladyfingers": {
+   "name": "ലേഡിഫിംഗർ ബിസ്കറ്റ്",
+   "aka": [
+    "ladyfingers",
+    "savoiardi"
+   ]
+  },
+  "puri_shells": {
+   "name": "പാനി പൂരി പൂരികൾ",
+   "aka": [
+    "pani puri",
+    "golgappa"
+   ]
+  },
+  "toor_dal": {
+   "name": "തുവരപ്പരിപ്പ്",
+   "aka": [
+    "thuvara parippu",
+    "toor dal"
+   ]
+  },
+  "moong_dal": {
+   "name": "ചെറുപയർ പരിപ്പ്",
+   "aka": [
+    "cherupayar parippu",
+    "moong dal"
+   ]
+  },
+  "green_moong": {
+   "name": "ചെറുപയർ",
+   "aka": [
+    "cherupayar",
+    "green gram",
+    "moong"
+   ]
+  },
+  "masoor_dal": {
+   "name": "മസൂർ പരിപ്പ് (ചുവന്ന പരിപ്പ്)",
+   "aka": [
+    "masoor dal",
+    "red lentils"
+   ]
+  },
+  "brown_lentils": {
+   "name": "മുഴു മസൂർ (ബ്രൗൺ ലെന്റിൽസ്)",
+   "aka": [
+    "whole masoor",
+    "brown lentils"
+   ]
+  },
+  "urad_dal": {
+   "name": "ഉഴുന്നു പരിപ്പ്",
+   "aka": [
+    "uzhunnu",
+    "urad dal"
+   ]
+  },
+  "whole_urad": {
+   "name": "കറുത്ത ഉഴുന്ന് (മുഴുവൻ)",
+   "aka": [
+    "karutha uzhunnu",
+    "whole urad",
+    "black gram"
+   ]
+  },
+  "chana_dal": {
+   "name": "കടലപ്പരിപ്പ്",
+   "aka": [
+    "kadala parippu",
+    "chana dal"
+   ]
+  },
+  "kala_chana": {
+   "name": "കറുത്ത കടല",
+   "aka": [
+    "kadala",
+    "kala chana",
+    "black chickpeas"
+   ]
+  },
+  "chickpeas": {
+   "name": "വെള്ളക്കടല (കാബൂളി ചന)",
+   "aka": [
+    "vella kadala",
+    "chole",
+    "chickpeas"
+   ]
+  },
+  "canned_chickpeas": {
+   "name": "ടിന്നിലടച്ച വെള്ളക്കടല",
+   "aka": [
+    "canned chickpeas"
+   ]
+  },
+  "rajma": {
+   "name": "രാജ്മ",
+   "aka": [
+    "rajma",
+    "kidney beans"
+   ]
+  },
+  "black_beans": {
+   "name": "കറുത്ത ബീൻസ്",
+   "aka": [
+    "black beans"
+   ]
+  },
+  "canned_black_beans": {
+   "name": "ടിന്നിലടച്ച കറുത്ത ബീൻസ്",
+   "aka": [
+    "canned black beans"
+   ]
+  },
+  "pinto_beans": {
+   "name": "പിന്റോ ബീൻസ്",
+   "aka": [
+    "pinto beans"
+   ]
+  },
+  "white_beans": {
+   "name": "വെള്ള ബീൻസ് (കനെല്ലിനി)",
+   "aka": [
+    "white beans",
+    "cannellini"
+   ]
+  },
+  "baked_beans": {
+   "name": "ബേക്ക്ഡ് ബീൻസ് (ടിൻ)",
+   "aka": [
+    "baked beans"
+   ]
+  },
+  "black_eyed_peas": {
+   "name": "വൻപയർ",
+   "aka": [
+    "vanpayar",
+    "lobia",
+    "cowpeas",
+    "black eyed peas"
+   ]
+  },
+  "fava_beans": {
+   "name": "ഫാവ ബീൻസ് (ഉണക്കിയത്)",
+   "aka": [
+    "fava beans",
+    "broad beans",
+    "ful"
+   ]
+  },
+  "yellow_split_peas": {
+   "name": "മഞ്ഞപ്പട്ടാണി പരിപ്പ്",
+   "aka": [
+    "yellow split peas"
+   ]
+  },
+  "dried_white_peas": {
+   "name": "ഉണക്ക വെള്ളപ്പട്ടാണി",
+   "aka": [
+    "vella pattani",
+    "white peas",
+    "safed vatana"
+   ]
+  },
+  "moth_beans": {
+   "name": "മോത്ത് പയർ (മട്കി)",
+   "aka": [
+    "matki",
+    "moth beans"
+   ]
+  },
+  "horse_gram": {
+   "name": "മുതിര",
+   "aka": [
+    "muthira",
+    "horse gram",
+    "kulthi"
+   ]
+  },
+  "adzuki_beans": {
+   "name": "അഡ്സുക്കി ബീൻസ്",
+   "aka": [
+    "adzuki",
+    "azuki"
+   ]
+  },
+  "soybeans": {
+   "name": "സോയാബീൻ (ഉണക്കിയത്)",
+   "aka": [
+    "soybeans"
+   ]
+  },
+  "soya_chunks": {
+   "name": "സോയ ചങ്ക്സ് (മീൽ മേക്കർ)",
+   "aka": [
+    "soya chunks",
+    "meal maker"
+   ]
+  },
+  "tofu": {
+   "name": "ടോഫു",
+   "aka": [
+    "tofu"
+   ]
+  },
+  "silken_tofu": {
+   "name": "സിൽക്കൻ ടോഫു (മൃദുവായ ടോഫു)",
+   "aka": [
+    "silken tofu"
+   ]
+  },
+  "tempeh": {
+   "name": "ടെമ്പെ",
+   "aka": [
+    "tempeh"
+   ]
+  },
+  "besan": {
+   "name": "കടലമാവ്",
+   "aka": [
+    "kadala mavu",
+    "besan",
+    "gram flour"
+   ]
+  },
+  "sattu": {
+   "name": "സത്തു (വറുത്ത കടലമാവ്)",
+   "aka": [
+    "sattu"
+   ]
+  },
+  "roasted_chana_dal": {
+   "name": "പൊട്ടുകടല",
+   "aka": [
+    "pottukadala",
+    "roasted gram"
+   ]
+  },
+  "papad": {
+   "name": "പപ്പടം",
+   "aka": [
+    "pappadam",
+    "papad"
+   ]
+  },
+  "sev": {
+   "name": "സേവ് (ഓമപ്പൊടി)",
+   "aka": [
+    "sev",
+    "omapodi"
+   ]
+  },
+  "boondi": {
+   "name": "ബൂന്ദി",
+   "aka": [
+    "boondi"
+   ]
+  },
+  "chicken_whole": {
+   "name": "മുഴുവൻ കോഴി",
+   "aka": [
+    "kozhi",
+    "whole chicken"
+   ]
+  },
+  "chicken_curry_cut": {
+   "name": "ചിക്കൻ കറി കട്ട് (എല്ലോടു കൂടി)",
+   "aka": [
+    "chicken",
+    "kozhi",
+    "curry cut"
+   ]
+  },
+  "chicken_breast": {
+   "name": "ചിക്കൻ ബ്രെസ്റ്റ് (എല്ലില്ലാത്തത്)",
+   "aka": [
+    "chicken breast",
+    "boneless chicken"
+   ]
+  },
+  "chicken_thigh": {
+   "name": "ചിക്കൻ തുട (എല്ലില്ലാത്തത്)",
+   "aka": [
+    "chicken thigh"
+   ]
+  },
+  "chicken_drumstick": {
+   "name": "ചിക്കൻ ലെഗ് പീസ് (ഡ്രംസ്റ്റിക്)",
+   "aka": [
+    "drumsticks",
+    "chicken legs"
+   ]
+  },
+  "chicken_wings": {
+   "name": "ചിക്കൻ വിങ്സ്",
+   "aka": [
+    "chicken wings"
+   ]
+  },
+  "chicken_mince": {
+   "name": "ചിക്കൻ കീമ (കൊത്തിയ ഇറച്ചി)",
+   "aka": [
+    "chicken keema",
+    "chicken mince"
+   ]
+  },
+  "chicken_liver": {
+   "name": "കോഴിക്കരൾ",
+   "aka": [
+    "chicken liver",
+    "karal"
+   ]
+  },
+  "duck": {
+   "name": "താറാവ്",
+   "aka": [
+    "tharavu",
+    "duck"
+   ]
+  },
+  "turkey": {
+   "name": "ടർക്കി കോഴി",
+   "aka": [
+    "turkey"
+   ]
+  },
+  "mutton": {
+   "name": "മട്ടൻ (ആട്ടിറച്ചി, കറി കട്ട്)",
+   "aka": [
+    "mutton",
+    "attirachi",
+    "goat meat"
+   ]
+  },
+  "mutton_boneless": {
+   "name": "മട്ടൻ (എല്ലില്ലാത്തത്)",
+   "aka": [
+    "boneless mutton"
+   ]
+  },
+  "mutton_mince": {
+   "name": "മട്ടൻ കീമ (കൊത്തിയ ഇറച്ചി)",
+   "aka": [
+    "keema",
+    "mutton mince"
+   ]
+  },
+  "goat_trotters": {
+   "name": "ആട്ടിൻകാൽ (പായ)",
+   "aka": [
+    "paya",
+    "aattinkaal",
+    "trotters"
+   ]
+  },
+  "lamb": {
+   "name": "ചെമ്മരിയാട്ടിറച്ചി (ലാമ്പ്)",
+   "aka": [
+    "lamb"
+   ]
+  },
+  "lamb_mince": {
+   "name": "ലാമ്പ് കീമ",
+   "aka": [
+    "lamb mince"
+   ]
+  },
+  "lamb_chops": {
+   "name": "ലാമ്പ് ചോപ്സ്",
+   "aka": [
+    "lamb chops"
+   ]
+  },
+  "lamb_shank": {
+   "name": "നല്ലി എല്ല് (ലാമ്പ് ഷാങ്ക്)",
+   "aka": [
+    "nalli",
+    "lamb shank"
+   ]
+  },
+  "beef": {
+   "name": "ബീഫ് (പോത്തിറച്ചി, സ്റ്റൂ കട്ട്)",
+   "aka": [
+    "beef",
+    "pothirachi",
+    "erachi"
+   ]
+  },
+  "beef_steak": {
+   "name": "ബീഫ് സ്റ്റീക്ക്",
+   "aka": [
+    "beef steak"
+   ]
+  },
+  "beef_mince": {
+   "name": "ബീഫ് കീമ",
+   "aka": [
+    "beef mince",
+    "minced beef"
+   ]
+  },
+  "beef_brisket": {
+   "name": "ബീഫ് ബ്രിസ്കറ്റ്",
+   "aka": [
+    "brisket"
+   ]
+  },
+  "beef_short_ribs": {
+   "name": "ബീഫ് ഷോർട്ട് റിബ്സ്",
+   "aka": [
+    "short ribs"
+   ]
+  },
+  "oxtail": {
+   "name": "ഓക്സ്ടെയിൽ (മാട്ടിൻ വാൽ)",
+   "aka": [
+    "oxtail"
+   ]
+  },
+  "corned_beef": {
+   "name": "കോൺഡ് ബീഫ്",
+   "aka": [
+    "corned beef"
+   ]
+  },
+  "veal": {
+   "name": "വീൽ കട്ലറ്റ്",
+   "aka": [
+    "veal"
+   ]
+  },
+  "pork": {
+   "name": "പന്നിയിറച്ചി (പോർക്ക്)",
+   "aka": [
+    "pork",
+    "panniyirachi"
+   ]
+  },
+  "pork_belly": {
+   "name": "പോർക്ക് ബെല്ലി",
+   "aka": [
+    "pork belly"
+   ]
+  },
+  "pork_mince": {
+   "name": "പോർക്ക് കീമ",
+   "aka": [
+    "pork mince"
+   ]
+  },
+  "pork_chops": {
+   "name": "പോർക്ക് ചോപ്സ്",
+   "aka": [
+    "pork chops"
+   ]
+  },
+  "pork_ribs": {
+   "name": "പോർക്ക് റിബ്സ്",
+   "aka": [
+    "pork ribs"
+   ]
+  },
+  "bacon": {
+   "name": "ബേക്കൺ",
+   "aka": [
+    "bacon"
+   ]
+  },
+  "ham": {
+   "name": "ഹാം",
+   "aka": [
+    "ham"
+   ]
+  },
+  "prosciutto": {
+   "name": "പ്രൊഷൂട്ടോ (ഉണക്കിയ ഹാം)",
+   "aka": [
+    "prosciutto"
+   ]
+  },
+  "chorizo": {
+   "name": "ചൊറിസോ സോസേജ്",
+   "aka": [
+    "chorizo"
+   ]
+  },
+  "pork_sausage": {
+   "name": "പോർക്ക് സോസേജ്",
+   "aka": [
+    "pork sausage"
+   ]
+  },
+  "smoked_sausage": {
+   "name": "സ്മോക്ക്ഡ് സോസേജ്",
+   "aka": [
+    "smoked sausage"
+   ]
+  },
+  "frankfurter": {
+   "name": "ഫ്രാങ്ക്ഫർട്ടർ (ഹോട്ട് ഡോഗ് സോസേജ്)",
+   "aka": [
+    "hot dogs",
+    "frankfurter"
+   ]
+  },
+  "pepperoni": {
+   "name": "പെപ്പറോണി",
+   "aka": [
+    "pepperoni"
+   ]
+  },
+  "chinese_sausage": {
+   "name": "ചൈനീസ് സോസേജ് (ലാപ് ചിയോങ്)",
+   "aka": [
+    "lap cheong"
+   ]
+  },
+  "rohu": {
+   "name": "രോഹു മീൻ (കാർപ്പ്)",
+   "aka": [
+    "rohu",
+    "carp"
+   ]
+  },
+  "hilsa": {
+   "name": "ഹിൽസ മീൻ (ഇലിഷ്)",
+   "aka": [
+    "hilsa",
+    "ilish"
+   ]
+  },
+  "pomfret": {
+   "name": "ആവോലി",
+   "aka": [
+    "avoli",
+    "pomfret"
+   ]
+  },
+  "surmai": {
+   "name": "നെയ്മീൻ",
+   "aka": [
+    "neymeen",
+    "seer fish",
+    "king mackerel"
+   ]
+  },
+  "mackerel": {
+   "name": "അയല",
+   "aka": [
+    "ayala",
+    "mackerel"
+   ]
+  },
+  "sardines": {
+   "name": "മത്തി (ചാള)",
+   "aka": [
+    "mathi",
+    "chala",
+    "sardines"
+   ]
+  },
+  "basa": {
+   "name": "ബാസ മീൻ",
+   "aka": [
+    "basa"
+   ]
+  },
+  "barramundi": {
+   "name": "കാളാഞ്ചി",
+   "aka": [
+    "kalanji",
+    "barramundi",
+    "sea bass"
+   ]
+  },
+  "salmon": {
+   "name": "സാൽമൺ മീൻ",
+   "aka": [
+    "salmon"
+   ]
+  },
+  "smoked_salmon": {
+   "name": "സ്മോക്ക്ഡ് സാൽമൺ",
+   "aka": [
+    "smoked salmon"
+   ]
+  },
+  "tuna": {
+   "name": "ചൂര",
+   "aka": [
+    "choora",
+    "tuna"
+   ]
+  },
+  "canned_tuna": {
+   "name": "ടിന്നിലടച്ച ചൂര (ട്യൂണ)",
+   "aka": [
+    "canned tuna"
+   ]
+  },
+  "cod": {
+   "name": "കോഡ് മീൻ (വെള്ള മീൻ)",
+   "aka": [
+    "cod",
+    "white fish"
+   ]
+  },
+  "tilapia": {
+   "name": "തിലാപ്പിയ (ഫിലോപ്പി)",
+   "aka": [
+    "tilapia",
+    "philoppi"
+   ]
+  },
+  "catfish": {
+   "name": "മുഷി / കൂരി",
+   "aka": [
+    "mushi",
+    "koori",
+    "catfish"
+   ]
+  },
+  "snapper": {
+   "name": "ചെമ്പല്ലി (റെഡ് സ്നാപ്പർ)",
+   "aka": [
+    "chemballi",
+    "red snapper"
+   ]
+  },
+  "herring": {
+   "name": "ഹെറിങ് മീൻ",
+   "aka": [
+    "herring"
+   ]
+  },
+  "anchovies": {
+   "name": "നത്തോലി (കൊഴുവ)",
+   "aka": [
+    "netholi",
+    "kozhuva",
+    "anchovies"
+   ]
+  },
+  "anchovy_fillets": {
+   "name": "ആഞ്ചോവി ഫില്ലറ്റ് (എണ്ണയിൽ)",
+   "aka": [
+    "anchovy fillets"
+   ]
+  },
+  "dried_anchovies": {
+   "name": "ഉണക്ക നത്തോലി",
+   "aka": [
+    "unakka netholi",
+    "dried anchovies"
+   ]
+  },
+  "dried_fish": {
+   "name": "ഉണക്കമീൻ",
+   "aka": [
+    "unakka meen",
+    "dried fish"
+   ]
+  },
+  "salt_cod": {
+   "name": "ഉപ്പിട്ട കോഡ് മീൻ (ബക്കാല്യാവ്)",
+   "aka": [
+    "salt cod",
+    "bacalhau"
+   ]
+  },
+  "prawns": {
+   "name": "ചെമ്മീൻ",
+   "aka": [
+    "chemmeen",
+    "prawns",
+    "shrimp"
+   ]
+  },
+  "tiger_prawns": {
+   "name": "വലിയ ചെമ്മീൻ (ടൈഗർ പ്രോൺസ്)",
+   "aka": [
+    "tiger prawns",
+    "kara chemmeen",
+    "konju"
+   ]
+  },
+  "dried_shrimp": {
+   "name": "ഉണക്കച്ചെമ്മീൻ",
+   "aka": [
+    "unakka chemmeen",
+    "dried shrimp"
+   ]
+  },
+  "crab": {
+   "name": "ഞണ്ട്",
+   "aka": [
+    "njandu",
+    "crab"
+   ]
+  },
+  "lobster": {
+   "name": "ലോബ്സ്റ്റർ (കടൽക്കൊഞ്ച്)",
+   "aka": [
+    "lobster",
+    "konju"
+   ]
+  },
+  "squid": {
+   "name": "കണവ",
+   "aka": [
+    "kanava",
+    "squid",
+    "koonthal"
+   ]
+  },
+  "octopus": {
+   "name": "നീരാളി",
+   "aka": [
+    "neerali",
+    "octopus"
+   ]
+  },
+  "mussels": {
+   "name": "കല്ലുമ്മക്കായ (കടുക്ക)",
+   "aka": [
+    "kallummakkaya",
+    "kadukka",
+    "mussels"
+   ]
+  },
+  "clams": {
+   "name": "കക്ക (എളമ്പക്ക)",
+   "aka": [
+    "kakka",
+    "elambakka",
+    "clams"
+   ]
+  },
+  "vegetable_oil": {
+   "name": "പാചക എണ്ണ (റിഫൈൻഡ് ഓയിൽ)",
+   "aka": [
+    "refined oil",
+    "vegetable oil",
+    "sunflower oil"
+   ]
+  },
+  "mustard_oil": {
+   "name": "കടുകെണ്ണ",
+   "aka": [
+    "kadukenna",
+    "mustard oil"
+   ]
+  },
+  "coconut_oil": {
+   "name": "വെളിച്ചെണ്ണ",
+   "aka": [
+    "velichenna",
+    "coconut oil"
+   ]
+  },
+  "groundnut_oil": {
+   "name": "കടലയെണ്ണ",
+   "aka": [
+    "kadalenna",
+    "groundnut oil",
+    "peanut oil"
+   ]
+  },
+  "sesame_oil": {
+   "name": "നല്ലെണ്ണ",
+   "aka": [
+    "nallenna",
+    "gingelly oil",
+    "sesame oil"
+   ]
+  },
+  "toasted_sesame_oil": {
+   "name": "വറുത്ത എള്ളെണ്ണ",
+   "aka": [
+    "toasted sesame oil"
+   ]
+  },
+  "olive_oil": {
+   "name": "ഒലിവ് എണ്ണ",
+   "aka": [
+    "olive oil"
+   ]
+  },
+  "red_palm_oil": {
+   "name": "ചുവന്ന പാമോയിൽ",
+   "aka": [
+    "red palm oil"
+   ]
+  },
+  "chili_oil": {
+   "name": "ചില്ലി ഓയിൽ (മുളകെണ്ണ)",
+   "aka": [
+    "chili oil"
+   ]
+  },
+  "white_vinegar": {
+   "name": "വിനാഗിരി (സുർക്ക)",
+   "aka": [
+    "vinagiri",
+    "surkka",
+    "vinegar"
+   ]
+  },
+  "apple_cider_vinegar": {
+   "name": "ആപ്പിൾ സൈഡർ വിനാഗിരി",
+   "aka": [
+    "apple cider vinegar"
+   ]
+  },
+  "rice_vinegar": {
+   "name": "റൈസ് വിനാഗിരി",
+   "aka": [
+    "rice vinegar"
+   ]
+  },
+  "red_wine_vinegar": {
+   "name": "റെഡ് വൈൻ വിനാഗിരി",
+   "aka": [
+    "red wine vinegar"
+   ]
+  },
+  "balsamic_vinegar": {
+   "name": "ബാൽസമിക് വിനാഗിരി",
+   "aka": [
+    "balsamic vinegar"
+   ]
+  },
+  "malt_vinegar": {
+   "name": "മാൾട്ട് വിനാഗിരി",
+   "aka": [
+    "malt vinegar"
+   ]
+  },
+  "black_vinegar": {
+   "name": "ചൈനീസ് കറുത്ത വിനാഗിരി",
+   "aka": [
+    "black vinegar",
+    "chinkiang"
+   ]
+  },
+  "soy_sauce": {
+   "name": "സോയ സോസ്",
+   "aka": [
+    "soy sauce"
+   ]
+  },
+  "dark_soy_sauce": {
+   "name": "ഡാർക്ക് സോയ സോസ്",
+   "aka": [
+    "dark soy sauce"
+   ]
+  },
+  "kecap_manis": {
+   "name": "മധുരമുള്ള സോയ സോസ് (കെചാപ് മനിസ്)",
+   "aka": [
+    "kecap manis",
+    "sweet soy sauce"
+   ]
+  },
+  "fish_sauce": {
+   "name": "ഫിഷ് സോസ് (മീൻ സോസ്)",
+   "aka": [
+    "fish sauce"
+   ]
+  },
+  "oyster_sauce": {
+   "name": "ഓയിസ്റ്റർ സോസ്",
+   "aka": [
+    "oyster sauce"
+   ]
+  },
+  "hoisin_sauce": {
+   "name": "ഹോയ്സിൻ സോസ്",
+   "aka": [
+    "hoisin"
+   ]
+  },
+  "doubanjiang": {
+   "name": "ചില്ലി ബീൻ പേസ്റ്റ് (ഡൗബാൻജിയാങ്)",
+   "aka": [
+    "doubanjiang"
+   ]
+  },
+  "fermented_black_beans": {
+   "name": "പുളിപ്പിച്ച കറുത്ത സോയ (ഡൗച്ചി)",
+   "aka": [
+    "douchi",
+    "fermented black beans"
+   ]
+  },
+  "gochujang": {
+   "name": "ഗോചുജാങ് (കൊറിയൻ മുളക് പേസ്റ്റ്)",
+   "aka": [
+    "gochujang"
+   ]
+  },
+  "doenjang": {
+   "name": "ഡോൻജാങ് (കൊറിയൻ സോയ പേസ്റ്റ്)",
+   "aka": [
+    "doenjang"
+   ]
+  },
+  "miso": {
+   "name": "മിസോ പേസ്റ്റ്",
+   "aka": [
+    "miso"
+   ]
+  },
+  "mirin": {
+   "name": "മിരിൻ",
+   "aka": [
+    "mirin"
+   ]
+  },
+  "sake": {
+   "name": "സാക്കെ (പാചക റൈസ് വൈൻ)",
+   "aka": [
+    "sake",
+    "rice wine"
+   ]
+  },
+  "shaoxing_wine": {
+   "name": "ഷാവോഷിങ് വൈൻ",
+   "aka": [
+    "shaoxing wine"
+   ]
+  },
+  "sweet_chili_sauce": {
+   "name": "സ്വീറ്റ് ചില്ലി സോസ്",
+   "aka": [
+    "sweet chili sauce"
+   ]
+  },
+  "sriracha": {
+   "name": "റെഡ് ചില്ലി സോസ്",
+   "aka": [
+    "red chilli sauce",
+    "sriracha"
+   ]
+  },
+  "green_chili_sauce": {
+   "name": "ഗ്രീൻ ചില്ലി സോസ്",
+   "aka": [
+    "green chilli sauce"
+   ]
+  },
+  "hot_sauce": {
+   "name": "ഹോട്ട് സോസ്",
+   "aka": [
+    "hot sauce"
+   ]
+  },
+  "sambal_oelek": {
+   "name": "സാമ്പൽ (മുളക് പേസ്റ്റ്)",
+   "aka": [
+    "sambal"
+   ]
+  },
+  "shrimp_paste": {
+   "name": "ചെമ്മീൻ പേസ്റ്റ് (ബെലാക്കൻ)",
+   "aka": [
+    "shrimp paste",
+    "belacan"
+   ]
+  },
+  "red_curry_paste": {
+   "name": "തായ് റെഡ് കറി പേസ്റ്റ്",
+   "aka": [
+    "red curry paste"
+   ]
+  },
+  "green_curry_paste": {
+   "name": "തായ് ഗ്രീൻ കറി പേസ്റ്റ്",
+   "aka": [
+    "green curry paste"
+   ]
+  },
+  "japanese_curry_roux": {
+   "name": "ജപ്പാനീസ് കറി റൂ (കറി ക്യൂബ്)",
+   "aka": [
+    "japanese curry roux"
+   ]
+  },
+  "dashi": {
+   "name": "ദാഷി (ജപ്പാനീസ് സ്റ്റോക്ക്)",
+   "aka": [
+    "dashi"
+   ]
+  },
+  "bonito_flakes": {
+   "name": "ബോണിറ്റോ ഫ്ലേക്സ് (കാത്സുവോബുഷി)",
+   "aka": [
+    "katsuobushi",
+    "bonito flakes"
+   ]
+  },
+  "kombu": {
+   "name": "കൊമ്പു (ഉണക്കിയ കടൽപ്പായൽ)",
+   "aka": [
+    "kombu",
+    "kelp"
+   ]
+  },
+  "nori": {
+   "name": "നോറി ഷീറ്റ് (കടൽപ്പായൽ)",
+   "aka": [
+    "nori",
+    "seaweed"
+   ]
+  },
+  "wakame": {
+   "name": "വകാമെ (ഉണക്കിയ കടൽപ്പായൽ)",
+   "aka": [
+    "wakame"
+   ]
+  },
+  "worcestershire_sauce": {
+   "name": "വോർസെസ്റ്റർഷെയർ സോസ്",
+   "aka": [
+    "worcestershire sauce"
+   ]
+  },
+  "tomato_ketchup": {
+   "name": "ടൊമാറ്റോ കെച്ചപ്പ് (ടൊമാറ്റോ സോസ്)",
+   "aka": [
+    "ketchup",
+    "tomato sauce"
+   ]
+  },
+  "bbq_sauce": {
+   "name": "ബാർബിക്യൂ സോസ്",
+   "aka": [
+    "bbq sauce"
+   ]
+  },
+  "mayonnaise": {
+   "name": "മയോണൈസ്",
+   "aka": [
+    "mayonnaise",
+    "mayo"
+   ]
+  },
+  "prepared_mustard": {
+   "name": "മസ്റ്റാർഡ് സോസ് (കടുക് സോസ്)",
+   "aka": [
+    "mustard sauce",
+    "dijon"
+   ]
+  },
+  "harissa": {
+   "name": "ഹരിസ്സ",
+   "aka": [
+    "harissa"
+   ]
+  },
+  "chipotle_in_adobo": {
+   "name": "അഡോബോയിലെ ചിപ്പോട്ലെ മുളക്",
+   "aka": [
+    "chipotle"
+   ]
+  },
+  "aji_amarillo_paste": {
+   "name": "ആഹി അമരിയോ പേസ്റ്റ് (മഞ്ഞ മുളക്)",
+   "aka": [
+    "aji amarillo"
+   ]
+  },
+  "tahini": {
+   "name": "തഹീനി (എള്ള് പേസ്റ്റ്)",
+   "aka": [
+    "tahini"
+   ]
+  },
+  "peanut_butter": {
+   "name": "പീനട്ട് ബട്ടർ (കടല വെണ്ണ)",
+   "aka": [
+    "peanut butter"
+   ]
+  },
+  "pomegranate_molasses": {
+   "name": "മാതളനാരങ്ങ സിറപ്പ്",
+   "aka": [
+    "pomegranate molasses"
+   ]
+  },
+  "tamarind": {
+   "name": "വാളൻപുളി",
+   "aka": [
+    "puli",
+    "valanpuli",
+    "tamarind"
+   ]
+  },
+  "tamarind_paste": {
+   "name": "പുളി പിഴിഞ്ഞത് (പുളി പേസ്റ്റ്)",
+   "aka": [
+    "tamarind paste",
+    "puli"
+   ]
+  },
+  "ginger_garlic_paste": {
+   "name": "ഇഞ്ചി വെളുത്തുള്ളി പേസ്റ്റ്",
+   "aka": [
+    "ginger garlic paste"
+   ]
+  },
+  "fried_onions": {
+   "name": "വറുത്ത സവാള (ബിരിസ്ത)",
+   "aka": [
+    "fried onions",
+    "birista"
+   ]
+  },
+  "mango_pickle": {
+   "name": "മാങ്ങാ അച്ചാർ",
+   "aka": [
+    "manga achar",
+    "mango pickle"
+   ]
+  },
+  "kimchi": {
+   "name": "കിംചി",
+   "aka": [
+    "kimchi"
+   ]
+  },
+  "sauerkraut": {
+   "name": "സോവർക്രൗട്ട് (പുളിപ്പിച്ച കാബേജ്)",
+   "aka": [
+    "sauerkraut"
+   ]
+  },
+  "dill_pickles": {
+   "name": "കക്കിരി അച്ചാർ (ഗെർക്കിൻ)",
+   "aka": [
+    "gherkins",
+    "pickles"
+   ]
+  },
+  "preserved_lemon": {
+   "name": "ഉപ്പിലിട്ട നാരങ്ങ",
+   "aka": [
+    "uppilitta naranga",
+    "preserved lemon"
+   ]
+  },
+  "olives": {
+   "name": "ഒലിവ്",
+   "aka": [
+    "olives"
+   ]
+  },
+  "capers": {
+   "name": "കേപ്പേഴ്സ്",
+   "aka": [
+    "capers"
+   ]
+  },
+  "canned_ackee": {
+   "name": "അക്കീ (ടിൻ)",
+   "aka": [
+    "ackee"
+   ]
+  },
+  "canned_tomatoes": {
+   "name": "ടിന്നിലടച്ച തക്കാളി",
+   "aka": [
+    "canned tomatoes"
+   ]
+  },
+  "tomato_puree": {
+   "name": "തക്കാളി പ്യൂരി",
+   "aka": [
+    "tomato puree",
+    "passata"
+   ]
+  },
+  "tomato_paste": {
+   "name": "തക്കാളി പേസ്റ്റ്",
+   "aka": [
+    "tomato paste"
+   ]
+  },
+  "chicken_stock": {
+   "name": "ചിക്കൻ സ്റ്റോക്ക് (കോഴിച്ചാറ്)",
+   "aka": [
+    "chicken stock",
+    "chicken broth"
+   ]
+  },
+  "beef_stock": {
+   "name": "ബീഫ് സ്റ്റോക്ക്",
+   "aka": [
+    "beef stock"
+   ]
+  },
+  "vegetable_stock": {
+   "name": "വെജിറ്റബിൾ സ്റ്റോക്ക്",
+   "aka": [
+    "vegetable stock"
+   ]
+  },
+  "stock_cube": {
+   "name": "സ്റ്റോക്ക് ക്യൂബ്",
+   "aka": [
+    "stock cube",
+    "maggi cube"
+   ]
+  },
+  "coconut_milk": {
+   "name": "തേങ്ങാപ്പാൽ",
+   "aka": [
+    "thengapaal",
+    "coconut milk"
+   ]
+  },
+  "coconut_cream": {
+   "name": "ഒന്നാം പാൽ (കട്ടിയുള്ള തേങ്ങാപ്പാൽ)",
+   "aka": [
+    "onnam paal",
+    "coconut cream"
+   ]
+  },
+  "desiccated_coconut": {
+   "name": "ഉണക്കത്തേങ്ങ ചിരകിയത് (കൊപ്ര)",
+   "aka": [
+    "kopra",
+    "desiccated coconut"
+   ]
+  },
+  "coconut_water": {
+   "name": "ഇളനീർ (കരിക്കിൻ വെള്ളം)",
+   "aka": [
+    "elaneer",
+    "karikku",
+    "coconut water"
+   ]
+  },
+  "sugar": {
+   "name": "പഞ്ചസാര",
+   "aka": [
+    "panchasara",
+    "sugar"
+   ]
+  },
+  "brown_sugar": {
+   "name": "ബ്രൗൺ ഷുഗർ",
+   "aka": [
+    "brown sugar"
+   ]
+  },
+  "powdered_sugar": {
+   "name": "പൊടിച്ച പഞ്ചസാര (ഐസിങ് ഷുഗർ)",
+   "aka": [
+    "icing sugar",
+    "powdered sugar"
+   ]
+  },
+  "jaggery": {
+   "name": "ശർക്കര",
+   "aka": [
+    "sharkara",
+    "jaggery",
+    "vellam"
+   ]
+  },
+  "palm_sugar": {
+   "name": "കരിപ്പട്ടി (പനംചക്കര)",
+   "aka": [
+    "karipetti",
+    "palm sugar",
+    "palm jaggery"
+   ]
+  },
+  "honey": {
+   "name": "തേൻ",
+   "aka": [
+    "then",
+    "honey"
+   ]
+  },
+  "maple_syrup": {
+   "name": "മേപ്പിൾ സിറപ്പ്",
+   "aka": [
+    "maple syrup"
+   ]
+  },
+  "golden_syrup": {
+   "name": "ഗോൾഡൻ സിറപ്പ്",
+   "aka": [
+    "golden syrup"
+   ]
+  },
+  "rose_syrup": {
+   "name": "റോസ് സിറപ്പ് (റോസ് സർബത്ത്)",
+   "aka": [
+    "rose syrup"
+   ]
+  },
+  "gulkand": {
+   "name": "ഗുൽക്കന്ദ് (റോസാദള ജാം)",
+   "aka": [
+    "gulkand"
+   ]
+  },
+  "fruit_jam": {
+   "name": "ഫ്രൂട്ട് ജാം",
+   "aka": [
+    "jam"
+   ]
+  },
+  "dates": {
+   "name": "ഈന്തപ്പഴം",
+   "aka": [
+    "eenthapazham",
+    "dates"
+   ]
+  },
+  "baking_soda": {
+   "name": "അപ്പക്കാരം (ബേക്കിങ് സോഡ)",
+   "aka": [
+    "appakaram",
+    "baking soda",
+    "soda podi"
+   ]
+  },
+  "baking_powder": {
+   "name": "ബേക്കിങ് പൗഡർ",
+   "aka": [
+    "baking powder"
+   ]
+  },
+  "dry_yeast": {
+   "name": "ഡ്രൈ യീസ്റ്റ്",
+   "aka": [
+    "yeast"
+   ]
+  },
+  "cocoa_powder": {
+   "name": "കൊക്കോ പൗഡർ",
+   "aka": [
+    "cocoa powder"
+   ]
+  },
+  "dark_chocolate": {
+   "name": "ഡാർക്ക് ചോക്ലേറ്റ്",
+   "aka": [
+    "dark chocolate"
+   ]
+  },
+  "vanilla_extract": {
+   "name": "വാനില എസൻസ്",
+   "aka": [
+    "vanilla essence"
+   ]
+  },
+  "gelatin": {
+   "name": "ജെലാറ്റിൻ",
+   "aka": [
+    "gelatin"
+   ]
+  },
+  "agar_agar": {
+   "name": "ചൈന ഗ്രാസ് (അഗർ അഗർ)",
+   "aka": [
+    "china grass",
+    "agar agar"
+   ]
+  },
+  "cornstarch": {
+   "name": "കോൺഫ്ലോർ",
+   "aka": [
+    "cornflour",
+    "cornstarch"
+   ]
+  },
+  "tapioca_starch": {
+   "name": "കപ്പ സ്റ്റാർച്ച് (ടപ്പിയോക്ക സ്റ്റാർച്ച്)",
+   "aka": [
+    "tapioca starch"
+   ]
+  },
+  "custard_powder": {
+   "name": "കസ്റ്റാർഡ് പൗഡർ",
+   "aka": [
+    "custard powder"
+   ]
+  },
+  "saffron": {
+   "name": "കുങ്കുമപ്പൂവ്",
+   "aka": [
+    "kunkumapoo",
+    "saffron",
+    "kesar"
+   ]
+  },
+  "rose_water": {
+   "name": "പനിനീർ (റോസ് വാട്ടർ)",
+   "aka": [
+    "panineer",
+    "rose water"
+   ]
+  },
+  "kewra_water": {
+   "name": "കേവ്ഡ വെള്ളം (കൈതപ്പൂ നീര്)",
+   "aka": [
+    "kewra",
+    "kaithapoo"
+   ]
+  },
+  "orange_blossom_water": {
+   "name": "ഓറഞ്ച് പൂ നീര്",
+   "aka": [
+    "orange blossom water"
+   ]
+  },
+  "dried_hibiscus": {
+   "name": "ഉണക്കിയ ചെമ്പരത്തിപ്പൂവ്",
+   "aka": [
+    "chembarathi",
+    "hibiscus"
+   ]
+  },
+  "peanuts": {
+   "name": "നിലക്കടല",
+   "aka": [
+    "nilakkadala",
+    "kappalandi",
+    "peanuts"
+   ]
+  },
+  "cashews": {
+   "name": "കശുവണ്ടി (അണ്ടിപ്പരിപ്പ്)",
+   "aka": [
+    "andiparippu",
+    "cashew"
+   ]
+  },
+  "almonds": {
+   "name": "ബദാം",
+   "aka": [
+    "badam",
+    "almonds"
+   ]
+  },
+  "almond_flour": {
+   "name": "ബദാം പൊടി",
+   "aka": [
+    "almond flour"
+   ]
+  },
+  "pistachios": {
+   "name": "പിസ്ത",
+   "aka": [
+    "pista",
+    "pistachios"
+   ]
+  },
+  "walnuts": {
+   "name": "വാൾനട്ട് (അക്രോട്ട്)",
+   "aka": [
+    "walnuts",
+    "akhrot"
+   ]
+  },
+  "pine_nuts": {
+   "name": "പൈൻ നട്ട്സ് (ചിൽഗോസ)",
+   "aka": [
+    "pine nuts"
+   ]
+  },
+  "pecans": {
+   "name": "പെക്കൻ നട്ട്സ്",
+   "aka": [
+    "pecans"
+   ]
+  },
+  "candlenuts": {
+   "name": "കാൻഡിൽനട്ട് (കെമിരി)",
+   "aka": [
+    "candlenuts",
+    "kemiri"
+   ]
+  },
+  "chironji": {
+   "name": "ചാരോളി (ചിരോഞ്ചി)",
+   "aka": [
+    "charoli",
+    "chironji"
+   ]
+  },
+  "makhana": {
+   "name": "താമരവിത്ത് (മഖാന)",
+   "aka": [
+    "makhana",
+    "lotus seeds",
+    "fox nuts"
+   ]
+  },
+  "sesame_seeds": {
+   "name": "എള്ള്",
+   "aka": [
+    "ellu",
+    "sesame seeds"
+   ]
+  },
+  "black_sesame_seeds": {
+   "name": "കറുത്ത എള്ള്",
+   "aka": [
+    "karutha ellu",
+    "black sesame"
+   ]
+  },
+  "poppy_seeds": {
+   "name": "കശകശ",
+   "aka": [
+    "kasakasa",
+    "poppy seeds",
+    "khus khus"
+   ]
+  },
+  "melon_seeds": {
+   "name": "മത്തൻ/മെലൺ വിത്ത് (മഗസ്)",
+   "aka": [
+    "magaz",
+    "melon seeds"
+   ]
+  },
+  "egusi": {
+   "name": "എഗൂസി (അരച്ച മെലൺ വിത്ത്)",
+   "aka": [
+    "egusi"
+   ]
+  },
+  "pumpkin_seeds": {
+   "name": "മത്തങ്ങ വിത്ത്",
+   "aka": [
+    "mathanga vithu",
+    "pumpkin seeds"
+   ]
+  },
+  "chia_seeds": {
+   "name": "ചിയ വിത്ത്",
+   "aka": [
+    "chia seeds"
+   ]
+  },
+  "basil_seeds": {
+   "name": "സബ്ജ വിത്ത് (കസ്കസ്)",
+   "aka": [
+    "sabja",
+    "kaskas",
+    "basil seeds"
+   ]
+  },
+  "raisins": {
+   "name": "ഉണക്കമുന്തിരി",
+   "aka": [
+    "unakka munthiri",
+    "kismis",
+    "raisins"
+   ]
+  },
+  "dried_apricots": {
+   "name": "ഉണക്ക ആപ്രിക്കോട്ട്",
+   "aka": [
+    "dried apricots"
+   ]
+  },
+  "dried_figs": {
+   "name": "ഉണക്ക അത്തിപ്പഴം",
+   "aka": [
+    "athipazham",
+    "anjeer",
+    "dried figs"
+   ]
+  },
+  "dried_barberries": {
+   "name": "ഉണക്ക ബാർബെറി (സെരെഷ്ക്)",
+   "aka": [
+    "barberries",
+    "zereshk"
+   ]
+  },
+  "ker_sangri": {
+   "name": "കേർ സാംഗ്രി (മരുഭൂമി ബീൻസ്)",
+   "aka": [
+    "ker sangri"
+   ]
+  },
+  "water": {
+   "name": "വെള്ളം",
+   "aka": [
+    "vellam",
+    "water"
+   ]
+  },
+  "ice": {
+   "name": "ഐസ് കട്ട",
+   "aka": [
+    "ice"
+   ]
+  },
+  "soda_water": {
+   "name": "സോഡ",
+   "aka": [
+    "soda water"
+   ]
+  },
+  "orange_juice": {
+   "name": "ഓറഞ്ച് ജ്യൂസ്",
+   "aka": [
+    "orange juice"
+   ]
+  },
+  "tea_leaves": {
+   "name": "ചായപ്പൊടി",
+   "aka": [
+    "chaya podi",
+    "tea powder",
+    "tea leaves"
+   ]
+  },
+  "coffee_powder": {
+   "name": "കാപ്പിപ്പൊടി (ഫിൽട്ടർ കോഫി)",
+   "aka": [
+    "kaapi podi",
+    "coffee powder"
+   ]
+  },
+  "instant_coffee": {
+   "name": "ഇൻസ്റ്റന്റ് കോഫി",
+   "aka": [
+    "instant coffee",
+    "bru",
+    "nescafe"
+   ]
+  },
+  "red_wine": {
+   "name": "റെഡ് വൈൻ",
+   "aka": [
+    "red wine"
+   ]
+  },
+  "white_wine": {
+   "name": "വൈറ്റ് വൈൻ",
+   "aka": [
+    "white wine"
+   ]
+  },
+  "beer": {
+   "name": "ബിയർ",
+   "aka": [
+    "beer"
+   ]
+  },
+  "onion": {
+   "name": "സവാള",
+   "aka": [
+    "savala",
+    "onion"
+   ]
+  },
+  "red_onion": {
+   "name": "ചുവന്ന സവാള",
+   "aka": [
+    "red onion"
+   ]
+  },
+  "shallot": {
+   "name": "ചുവന്നുള്ളി (ചെറിയ ഉള്ളി)",
+   "aka": [
+    "chuvannulli",
+    "cheriya ulli",
+    "shallots",
+    "small onion"
+   ]
+  },
+  "spring_onion": {
+   "name": "സ്പ്രിങ് ഒണിയൻ (ഉള്ളിത്തണ്ട്)",
+   "aka": [
+    "spring onion",
+    "green onion"
+   ]
+  },
+  "leek": {
+   "name": "ലീക്ക്",
+   "aka": [
+    "leeks"
+   ]
+  },
+  "chives": {
+   "name": "ചൈവ്സ്",
+   "aka": [
+    "chives"
+   ]
+  },
+  "garlic": {
+   "name": "വെളുത്തുള്ളി",
+   "aka": [
+    "veluthulli",
+    "garlic"
+   ]
+  },
+  "ginger": {
+   "name": "ഇഞ്ചി",
+   "aka": [
+    "inchi",
+    "ginger"
+   ]
+  },
+  "fresh_turmeric": {
+   "name": "പച്ചമഞ്ഞൾ",
+   "aka": [
+    "pachamanjal",
+    "fresh turmeric"
+   ]
+  },
+  "galangal": {
+   "name": "ചിറ്റരത്ത (ഗലങ്കൽ)",
+   "aka": [
+    "chittaratha",
+    "galangal"
+   ]
+  },
+  "potato": {
+   "name": "ഉരുളക്കിഴങ്ങ്",
+   "aka": [
+    "urulakizhangu",
+    "potato"
+   ]
+  },
+  "baby_potato": {
+   "name": "ചെറിയ ഉരുളക്കിഴങ്ങ്",
+   "aka": [
+    "baby potatoes"
+   ]
+  },
+  "sweet_potato": {
+   "name": "മധുരക്കിഴങ്ങ്",
+   "aka": [
+    "madhurakizhangu",
+    "sweet potato"
+   ]
+  },
+  "carrot": {
+   "name": "കാരറ്റ്",
+   "aka": [
+    "carrot"
+   ]
+  },
+  "beetroot": {
+   "name": "ബീറ്റ്റൂട്ട്",
+   "aka": [
+    "beetroot"
+   ]
+  },
+  "radish": {
+   "name": "മുള്ളങ്കി (റാഡിഷ്)",
+   "aka": [
+    "mullangi",
+    "radish"
+   ]
+  },
+  "turnip": {
+   "name": "ടേണിപ്പ്",
+   "aka": [
+    "turnip"
+   ]
+  },
+  "parsnip": {
+   "name": "പാർസ്നിപ്പ്",
+   "aka": [
+    "parsnip"
+   ]
+  },
+  "colocasia": {
+   "name": "ചേമ്പ്",
+   "aka": [
+    "chembu",
+    "colocasia",
+    "taro"
+   ]
+  },
+  "elephant_yam": {
+   "name": "ചേന",
+   "aka": [
+    "chena",
+    "elephant yam"
+   ]
+  },
+  "yam": {
+   "name": "കാച്ചിൽ",
+   "aka": [
+    "kachil",
+    "yam",
+    "purple yam"
+   ]
+  },
+  "cassava": {
+   "name": "കപ്പ (മരച്ചീനി)",
+   "aka": [
+    "kappa",
+    "maracheeni",
+    "tapioca",
+    "cassava"
+   ]
+  },
+  "lotus_stem": {
+   "name": "താമരത്തണ്ട്",
+   "aka": [
+    "lotus stem"
+   ]
+  },
+  "water_chestnut": {
+   "name": "വാട്ടർ ചെസ്റ്റ്നട്ട് (സിംഘാര)",
+   "aka": [
+    "water chestnut",
+    "singhara"
+   ]
+  },
+  "tomato": {
+   "name": "തക്കാളി",
+   "aka": [
+    "thakkali",
+    "tomato"
+   ]
+  },
+  "cherry_tomato": {
+   "name": "ചെറി തക്കാളി",
+   "aka": [
+    "cherry tomatoes"
+   ]
+  },
+  "tomatillo": {
+   "name": "ടൊമാറ്റിയോ (പച്ച തൊലിത്തക്കാളി)",
+   "aka": [
+    "tomatillo"
+   ]
+  },
+  "eggplant": {
+   "name": "വലിയ വഴുതനങ്ങ",
+   "aka": [
+    "vazhuthananga",
+    "brinjal",
+    "eggplant"
+   ]
+  },
+  "small_eggplant": {
+   "name": "ചെറിയ വഴുതനങ്ങ",
+   "aka": [
+    "small brinjal",
+    "vazhuthananga"
+   ]
+  },
+  "okra": {
+   "name": "വെണ്ടയ്ക്ക",
+   "aka": [
+    "vendakka",
+    "okra",
+    "ladies finger"
+   ]
+  },
+  "bell_pepper": {
+   "name": "കാപ്സിക്കം (പച്ച)",
+   "aka": [
+    "capsicum",
+    "bell pepper"
+   ]
+  },
+  "red_bell_pepper": {
+   "name": "ചുവന്ന കാപ്സിക്കം",
+   "aka": [
+    "red capsicum"
+   ]
+  },
+  "yellow_bell_pepper": {
+   "name": "മഞ്ഞ കാപ്സിക്കം",
+   "aka": [
+    "yellow capsicum"
+   ]
+  },
+  "green_chili": {
+   "name": "പച്ചമുളക്",
+   "aka": [
+    "pachamulaku",
+    "green chilli"
+   ]
+  },
+  "fresh_red_chili": {
+   "name": "പഴുത്ത ചുവന്ന മുളക്",
+   "aka": [
+    "red chilli"
+   ]
+  },
+  "bird_eye_chili": {
+   "name": "കാന്താരി മുളക്",
+   "aka": [
+    "kanthari",
+    "bird's eye chili"
+   ]
+  },
+  "bhavnagri_chili": {
+   "name": "ബജ്ജി മുളക്",
+   "aka": [
+    "bajji mulaku",
+    "bhavnagri"
+   ]
+  },
+  "jalapeno": {
+   "name": "ഹാലപീന്യോ മുളക്",
+   "aka": [
+    "jalapeno"
+   ]
+  },
+  "poblano": {
+   "name": "പൊബ്ലാനോ മുളക്",
+   "aka": [
+    "poblano"
+   ]
+  },
+  "scotch_bonnet": {
+   "name": "സ്കോച്ച് ബോണറ്റ് മുളക്",
+   "aka": [
+    "scotch bonnet",
+    "habanero"
+   ]
+  },
+  "cucumber": {
+   "name": "കക്കിരിക്ക (വെള്ളരിക്ക)",
+   "aka": [
+    "kakkirikka",
+    "vellarikka",
+    "cucumber"
+   ]
+  },
+  "zucchini": {
+   "name": "സുക്കിനി",
+   "aka": [
+    "zucchini"
+   ]
+  },
+  "pumpkin": {
+   "name": "മത്തങ്ങ",
+   "aka": [
+    "mathanga",
+    "pumpkin"
+   ]
+  },
+  "butternut_squash": {
+   "name": "ബട്ടർനട്ട് സ്ക്വാഷ്",
+   "aka": [
+    "butternut squash"
+   ]
+  },
+  "bottle_gourd": {
+   "name": "ചുരയ്ക്ക",
+   "aka": [
+    "churakka",
+    "bottle gourd",
+    "lauki"
+   ]
+  },
+  "ridge_gourd": {
+   "name": "പീച്ചിങ്ങ",
+   "aka": [
+    "peechinga",
+    "ridge gourd"
+   ]
+  },
+  "bitter_gourd": {
+   "name": "പാവയ്ക്ക",
+   "aka": [
+    "pavakka",
+    "bitter gourd"
+   ]
+  },
+  "snake_gourd": {
+   "name": "പടവലങ്ങ",
+   "aka": [
+    "padavalanga",
+    "snake gourd"
+   ]
+  },
+  "ash_gourd": {
+   "name": "കുമ്പളങ്ങ",
+   "aka": [
+    "kumbalanga",
+    "ash gourd"
+   ]
+  },
+  "ivy_gourd": {
+   "name": "കോവയ്ക്ക",
+   "aka": [
+    "kovakka",
+    "ivy gourd"
+   ]
+  },
+  "pointed_gourd": {
+   "name": "പർവൽ (കൂർത്ത പടവലം)",
+   "aka": [
+    "parwal",
+    "pointed gourd"
+   ]
+  },
+  "chayote": {
+   "name": "ചൗ ചൗ",
+   "aka": [
+    "chow chow",
+    "chayote"
+   ]
+  },
+  "drumstick": {
+   "name": "മുരിങ്ങക്കായ",
+   "aka": [
+    "muringakka",
+    "drumstick"
+   ]
+  },
+  "raw_banana": {
+   "name": "പച്ചക്കായ (നേന്ത്രക്കായ)",
+   "aka": [
+    "pachakaya",
+    "nendrakaya",
+    "raw banana"
+   ]
+  },
+  "plantain": {
+   "name": "പഴുത്ത നേന്ത്രപ്പഴം",
+   "aka": [
+    "nendrapazham",
+    "plantain"
+   ]
+  },
+  "banana_flower": {
+   "name": "വാഴക്കൂമ്പ് (വാഴച്ചുണ്ട്)",
+   "aka": [
+    "vazhakoombu",
+    "vazhachundu",
+    "banana flower"
+   ]
+  },
+  "raw_jackfruit": {
+   "name": "ഇടിച്ചക്ക (പച്ച ചക്ക)",
+   "aka": [
+    "idichakka",
+    "chakka",
+    "raw jackfruit"
+   ]
+  },
+  "bamboo_shoot": {
+   "name": "മുളങ്കൂമ്പ്",
+   "aka": [
+    "mulankoombu",
+    "bamboo shoot"
+   ]
+  },
+  "sweet_corn": {
+   "name": "സ്വീറ്റ് കോൺ (ചോളം)",
+   "aka": [
+    "cholam",
+    "sweet corn"
+   ]
+  },
+  "baby_corn": {
+   "name": "ബേബി കോൺ",
+   "aka": [
+    "baby corn"
+   ]
+  },
+  "cauliflower": {
+   "name": "കോളിഫ്ലവർ",
+   "aka": [
+    "cauliflower",
+    "gobi"
+   ]
+  },
+  "cabbage": {
+   "name": "കാബേജ്",
+   "aka": [
+    "cabbage"
+   ]
+  },
+  "napa_cabbage": {
+   "name": "ചൈനീസ് കാബേജ്",
+   "aka": [
+    "napa cabbage"
+   ]
+  },
+  "bok_choy": {
+   "name": "ബോക് ചോയ്",
+   "aka": [
+    "bok choy"
+   ]
+  },
+  "gai_lan": {
+   "name": "ചൈനീസ് ബ്രോക്കോളി (ഗായ് ലാൻ)",
+   "aka": [
+    "gai lan"
+   ]
+  },
+  "broccoli": {
+   "name": "ബ്രോക്കോളി",
+   "aka": [
+    "broccoli"
+   ]
+  },
+  "kohlrabi": {
+   "name": "നൂൽക്കോൽ",
+   "aka": [
+    "noolkol",
+    "kohlrabi"
+   ]
+  },
+  "green_peas": {
+   "name": "പച്ചപ്പട്ടാണി (ഗ്രീൻ പീസ്)",
+   "aka": [
+    "green peas",
+    "pattani"
+   ]
+  },
+  "french_beans": {
+   "name": "ബീൻസ്",
+   "aka": [
+    "beans",
+    "french beans"
+   ]
+  },
+  "flat_beans": {
+   "name": "അമരയ്ക്ക",
+   "aka": [
+    "amarakka",
+    "flat beans"
+   ]
+  },
+  "cluster_beans": {
+   "name": "കൊത്തമര",
+   "aka": [
+    "kothamara",
+    "cluster beans"
+   ]
+  },
+  "yardlong_beans": {
+   "name": "അച്ചിങ്ങ പയർ (വള്ളിപ്പയർ)",
+   "aka": [
+    "achinga payar",
+    "payar",
+    "long beans"
+   ]
+  },
+  "bean_sprouts": {
+   "name": "മുളപ്പിച്ച ചെറുപയർ",
+   "aka": [
+    "bean sprouts",
+    "sprouts"
+   ]
+  },
+  "mushroom": {
+   "name": "കൂൺ (ബട്ടൺ മഷ്റൂം)",
+   "aka": [
+    "koon",
+    "mushroom"
+   ]
+  },
+  "shiitake": {
+   "name": "ഷിറ്റാക്കെ കൂൺ",
+   "aka": [
+    "shiitake"
+   ]
+  },
+  "dried_shiitake": {
+   "name": "ഉണക്കിയ ഷിറ്റാക്കെ കൂൺ",
+   "aka": [
+    "dried shiitake"
+   ]
+  },
+  "oyster_mushroom": {
+   "name": "ചിപ്പിക്കൂൺ",
+   "aka": [
+    "chippi koon",
+    "oyster mushroom"
+   ]
+  },
+  "wood_ear_mushroom": {
+   "name": "വുഡ് ഇയർ കൂൺ (ഉണക്കിയത്)",
+   "aka": [
+    "wood ear",
+    "black fungus"
+   ]
+  },
+  "celery": {
+   "name": "സെലറി",
+   "aka": [
+    "celery"
+   ]
+  },
+  "fennel_bulb": {
+   "name": "ഫെന്നൽ ബൾബ്",
+   "aka": [
+    "fennel bulb"
+   ]
+  },
+  "asparagus": {
+   "name": "ആസ്പരാഗസ് (ശതാവരി)",
+   "aka": [
+    "asparagus",
+    "shatavari"
+   ]
+  },
+  "spinach": {
+   "name": "പാലക് ചീര",
+   "aka": [
+    "palak",
+    "spinach"
+   ]
+  },
+  "fenugreek_leaves": {
+   "name": "ഉലുവയില",
+   "aka": [
+    "uluva ila",
+    "methi",
+    "fenugreek leaves"
+   ]
+  },
+  "mustard_greens": {
+   "name": "കടുകില (സർസോൺ)",
+   "aka": [
+    "sarson",
+    "mustard greens"
+   ]
+  },
+  "bathua": {
+   "name": "ബഥുവ ഇല (ചക്രവർത്തിച്ചീര)",
+   "aka": [
+    "bathua"
+   ]
+  },
+  "amaranth_leaves": {
+   "name": "ചീര",
+   "aka": [
+    "cheera",
+    "amaranth",
+    "red cheera"
+   ]
+  },
+  "colocasia_leaves": {
+   "name": "ചേമ്പില",
+   "aka": [
+    "chembila",
+    "colocasia leaves"
+   ]
+  },
+  "sorrel_leaves": {
+   "name": "ഗോംഗുര (പുളിച്ചക്കീര)",
+   "aka": [
+    "gongura",
+    "sorrel"
+   ]
+  },
+  "moringa_leaves": {
+   "name": "മുരിങ്ങയില",
+   "aka": [
+    "muringayila",
+    "moringa leaves"
+   ]
+  },
+  "water_spinach": {
+   "name": "കങ്കോങ് (വള്ളിച്ചീര)",
+   "aka": [
+    "kangkong",
+    "water spinach"
+   ]
+  },
+  "jute_leaves": {
+   "name": "ചണയില (മൊലോഖിയ)",
+   "aka": [
+    "molokhia",
+    "jute leaves"
+   ]
+  },
+  "ugu_leaves": {
+   "name": "ഉഗു ഇല (ആഫ്രിക്കൻ മത്തനില)",
+   "aka": [
+    "ugu"
+   ]
+  },
+  "collard_greens": {
+   "name": "കൊളാർഡ് ഗ്രീൻസ്",
+   "aka": [
+    "collard greens"
+   ]
+  },
+  "kale": {
+   "name": "കേൽ",
+   "aka": [
+    "kale"
+   ]
+  },
+  "lettuce": {
+   "name": "ലെറ്റ്യൂസ് (ഐസ്ബെർഗ്)",
+   "aka": [
+    "lettuce"
+   ]
+  },
+  "romaine": {
+   "name": "റൊമെയ്ൻ ലെറ്റ്യൂസ്",
+   "aka": [
+    "romaine"
+   ]
+  },
+  "arugula": {
+   "name": "റോക്കറ്റ് ഇല (അരുഗുല)",
+   "aka": [
+    "rocket",
+    "arugula"
+   ]
+  },
+  "betel_leaves": {
+   "name": "വെറ്റില",
+   "aka": [
+    "vettila",
+    "betel leaves",
+    "paan"
+   ]
+  },
+  "banana_leaf": {
+   "name": "വാഴയില",
+   "aka": [
+    "vazhayila",
+    "banana leaf"
+   ]
+  },
+  "coriander_leaves": {
+   "name": "മല്ലിയില",
+   "aka": [
+    "malliyila",
+    "coriander leaves",
+    "cilantro"
+   ]
+  },
+  "mint_leaves": {
+   "name": "പുതിനയില",
+   "aka": [
+    "puthina",
+    "mint"
+   ]
+  },
+  "curry_leaves": {
+   "name": "കറിവേപ്പില",
+   "aka": [
+    "kariveppila",
+    "curry leaves"
+   ]
+  },
+  "dill": {
+   "name": "ചതകുപ്പ ഇല",
+   "aka": [
+    "chathakuppa",
+    "dill"
+   ]
+  },
+  "basil": {
+   "name": "ബേസിൽ (ഇറ്റാലിയൻ തുളസി)",
+   "aka": [
+    "basil"
+   ]
+  },
+  "thai_basil": {
+   "name": "തായ് ബേസിൽ",
+   "aka": [
+    "thai basil"
+   ]
+  },
+  "parsley": {
+   "name": "പാഴ്സ്‌ലി",
+   "aka": [
+    "parsley"
+   ]
+  },
+  "rosemary": {
+   "name": "റോസ്മേരി (പച്ച)",
+   "aka": [
+    "rosemary"
+   ]
+  },
+  "thyme": {
+   "name": "തൈം (പച്ച)",
+   "aka": [
+    "thyme"
+   ]
+  },
+  "tarragon": {
+   "name": "ടാരഗൺ (പച്ച)",
+   "aka": [
+    "tarragon"
+   ]
+  },
+  "lemongrass": {
+   "name": "ഇഞ്ചിപ്പുല്ല് (ലെമൺഗ്രാസ്)",
+   "aka": [
+    "inchipullu",
+    "lemongrass"
+   ]
+  },
+  "kaffir_lime_leaves": {
+   "name": "കഫീർ ലൈം ഇല",
+   "aka": [
+    "kaffir lime leaves"
+   ]
+  },
+  "pandan_leaves": {
+   "name": "പാണ്ടൻ ഇല (ബിരിയാണിക്കൈത)",
+   "aka": [
+    "pandan",
+    "biriyani kaitha"
+   ]
+  },
+  "lemon": {
+   "name": "ചെറുനാരങ്ങ",
+   "aka": [
+    "cherunaranga",
+    "lemon"
+   ]
+  },
+  "lemon_juice": {
+   "name": "ചെറുനാരങ്ങാനീര്",
+   "aka": [
+    "naranga neeru",
+    "lemon juice"
+   ]
+  },
+  "lime": {
+   "name": "ലൈം (പച്ച നാരങ്ങ)",
+   "aka": [
+    "lime"
+   ]
+  },
+  "lime_juice": {
+   "name": "ലൈം നീര്",
+   "aka": [
+    "lime juice"
+   ]
+  },
+  "orange": {
+   "name": "ഓറഞ്ച്",
+   "aka": [
+    "orange"
+   ]
+  },
+  "raw_mango": {
+   "name": "പച്ചമാങ്ങ",
+   "aka": [
+    "pachamanga",
+    "raw mango"
+   ]
+  },
+  "mango": {
+   "name": "മാമ്പഴം",
+   "aka": [
+    "mambazham",
+    "mango"
+   ]
+  },
+  "banana": {
+   "name": "പഴം (വാഴപ്പഴം)",
+   "aka": [
+    "pazham",
+    "banana"
+   ]
+  },
+  "apple": {
+   "name": "ആപ്പിൾ",
+   "aka": [
+    "apple"
+   ]
+  },
+  "pear": {
+   "name": "സബർജില്ലി (പിയർ)",
+   "aka": [
+    "sabarjilli",
+    "pear"
+   ]
+  },
+  "pineapple": {
+   "name": "കൈതച്ചക്ക (പൈനാപ്പിൾ)",
+   "aka": [
+    "kaithachakka",
+    "pineapple"
+   ]
+  },
+  "papaya": {
+   "name": "പപ്പായ (കപ്ലങ്ങ)",
+   "aka": [
+    "papaya",
+    "kappalanga"
+   ]
+  },
+  "raw_papaya": {
+   "name": "പച്ച പപ്പായ",
+   "aka": [
+    "raw papaya",
+    "green papaya"
+   ]
+  },
+  "pomegranate": {
+   "name": "മാതളനാരങ്ങ",
+   "aka": [
+    "mathalanaranga",
+    "pomegranate"
+   ]
+  },
+  "grapes": {
+   "name": "മുന്തിരി",
+   "aka": [
+    "munthiri",
+    "grapes"
+   ]
+  },
+  "watermelon": {
+   "name": "തണ്ണിമത്തൻ",
+   "aka": [
+    "thannimathan",
+    "watermelon"
+   ]
+  },
+  "muskmelon": {
+   "name": "ഷമാം (മസ്ക്മെലൺ)",
+   "aka": [
+    "shamam",
+    "muskmelon"
+   ]
+  },
+  "strawberry": {
+   "name": "സ്ട്രോബെറി",
+   "aka": [
+    "strawberry"
+   ]
+  },
+  "blueberries": {
+   "name": "ബ്ലൂബെറി",
+   "aka": [
+    "blueberries"
+   ]
+  },
+  "cherries": {
+   "name": "ചെറി",
+   "aka": [
+    "cherries"
+   ]
+  },
+  "peach": {
+   "name": "പീച്ച്",
+   "aka": [
+    "peach"
+   ]
+  },
+  "plum": {
+   "name": "പ്ലം",
+   "aka": [
+    "plum"
+   ]
+  },
+  "guava": {
+   "name": "പേരയ്ക്ക",
+   "aka": [
+    "perakka",
+    "guava"
+   ]
+  },
+  "kiwi": {
+   "name": "കിവി",
+   "aka": [
+    "kiwi"
+   ]
+  },
+  "passion_fruit": {
+   "name": "പാഷൻ ഫ്രൂട്ട്",
+   "aka": [
+    "passion fruit"
+   ]
+  },
+  "ripe_jackfruit": {
+   "name": "ചക്കപ്പഴം",
+   "aka": [
+    "chakkapazham",
+    "jackfruit"
+   ]
+  },
+  "amla": {
+   "name": "നെല്ലിക്ക",
+   "aka": [
+    "nellikka",
+    "amla",
+    "gooseberry"
+   ]
+  },
+  "avocado": {
+   "name": "അവക്കാഡോ (വെണ്ണപ്പഴം)",
+   "aka": [
+    "avocado",
+    "butter fruit"
+   ]
+  },
+  "breadfruit": {
+   "name": "കടച്ചക്ക (ശീമച്ചക്ക)",
+   "aka": [
+    "kadachakka",
+    "breadfruit"
+   ]
+  },
+  "coconut": {
+   "name": "തേങ്ങ (ചിരകിയത്)",
+   "aka": [
+    "thenga",
+    "coconut",
+    "grated coconut"
+   ]
+  },
+  "salt": {
+   "name": "ഉപ്പ്",
+   "aka": [
+    "uppu",
+    "salt"
+   ]
+  },
+  "rock_salt": {
+   "name": "ഇന്തുപ്പ്",
+   "aka": [
+    "induppu",
+    "rock salt",
+    "sendha namak"
+   ]
+  },
+  "black_salt": {
+   "name": "കറുത്ത ഉപ്പ് (കാലാ നമക്)",
+   "aka": [
+    "kala namak",
+    "black salt"
+   ]
+  },
+  "turmeric_powder": {
+   "name": "മഞ്ഞൾപ്പൊടി",
+   "aka": [
+    "manjal podi",
+    "turmeric"
+   ]
+  },
+  "red_chili_powder": {
+   "name": "മുളകുപൊടി",
+   "aka": [
+    "mulaku podi",
+    "chilli powder"
+   ]
+  },
+  "kashmiri_chili_powder": {
+   "name": "കാശ്മീരി മുളകുപൊടി",
+   "aka": [
+    "kashmiri chilli powder"
+   ]
+  },
+  "paprika": {
+   "name": "പാപ്രിക്ക (എരിവില്ലാത്തത്)",
+   "aka": [
+    "paprika"
+   ]
+  },
+  "smoked_paprika": {
+   "name": "സ്മോക്ക്ഡ് പാപ്രിക്ക",
+   "aka": [
+    "smoked paprika"
+   ]
+  },
+  "chili_flakes": {
+   "name": "ചതച്ച മുളക് (ചില്ലി ഫ്ലേക്സ്)",
+   "aka": [
+    "chilli flakes",
+    "crushed red pepper"
+   ]
+  },
+  "gochugaru": {
+   "name": "ഗോചുഗാരു (കൊറിയൻ മുളക് തരി)",
+   "aka": [
+    "gochugaru"
+   ]
+  },
+  "aleppo_pepper": {
+   "name": "അലെപ്പോ മുളക്",
+   "aka": [
+    "aleppo pepper",
+    "pul biber"
+   ]
+  },
+  "chili_powder_blend": {
+   "name": "അമേരിക്കൻ ചില്ലി പൗഡർ (മസാലക്കൂട്ട്)",
+   "aka": [
+    "chili powder blend"
+   ]
+  },
+  "dried_red_chili": {
+   "name": "വറ്റൽമുളക്",
+   "aka": [
+    "vattal mulaku",
+    "dried red chilli"
+   ]
+  },
+  "kashmiri_dried_chili": {
+   "name": "കാശ്മീരി വറ്റൽമുളക്",
+   "aka": [
+    "kashmiri chilli"
+   ]
+  },
+  "ancho_chili": {
+   "name": "ആഞ്ചോ മുളക് (ഉണക്കിയത്)",
+   "aka": [
+    "ancho"
+   ]
+  },
+  "guajillo_chili": {
+   "name": "ഗ്വാഹിയോ മുളക് (ഉണക്കിയത്)",
+   "aka": [
+    "guajillo"
+   ]
+  },
+  "sichuan_peppercorns": {
+   "name": "സിച്ചുവാൻ കുരുമുളക്",
+   "aka": [
+    "sichuan pepper"
+   ]
+  },
+  "tirphal": {
+   "name": "തിർഫൽ (ഗോവൻ കുരുമുളക്)",
+   "aka": [
+    "tirphal",
+    "teppal"
+   ]
+  },
+  "cumin_seeds": {
+   "name": "ജീരകം",
+   "aka": [
+    "jeerakam",
+    "cumin"
+   ]
+  },
+  "cumin_powder": {
+   "name": "ജീരകപ്പൊടി",
+   "aka": [
+    "jeerakapodi",
+    "cumin powder"
+   ]
+  },
+  "roasted_cumin_powder": {
+   "name": "വറുത്ത ജീരകപ്പൊടി",
+   "aka": [
+    "roasted cumin powder"
+   ]
+  },
+  "coriander_seeds": {
+   "name": "മല്ലി",
+   "aka": [
+    "malli",
+    "coriander seeds"
+   ]
+  },
+  "coriander_powder": {
+   "name": "മല്ലിപ്പൊടി",
+   "aka": [
+    "mallipodi",
+    "coriander powder"
+   ]
+  },
+  "fennel_seeds": {
+   "name": "പെരുംജീരകം",
+   "aka": [
+    "perumjeerakam",
+    "fennel seeds",
+    "saunf"
+   ]
+  },
+  "fennel_powder": {
+   "name": "പെരുംജീരകപ്പൊടി",
+   "aka": [
+    "fennel powder"
+   ]
+  },
+  "fenugreek_seeds": {
+   "name": "ഉലുവ",
+   "aka": [
+    "uluva",
+    "fenugreek",
+    "methi"
+   ]
+  },
+  "kasuri_methi": {
+   "name": "കസൂരി മേത്തി (ഉണക്കിയ ഉലുവയില)",
+   "aka": [
+    "kasuri methi"
+   ]
+  },
+  "mustard_seeds": {
+   "name": "കടുക്",
+   "aka": [
+    "kaduku",
+    "mustard seeds"
+   ]
+  },
+  "yellow_mustard_seeds": {
+   "name": "മഞ്ഞക്കടുക്",
+   "aka": [
+    "yellow mustard"
+   ]
+  },
+  "mustard_powder": {
+   "name": "കടുകുപൊടി",
+   "aka": [
+    "kaduku podi",
+    "mustard powder"
+   ]
+  },
+  "nigella_seeds": {
+   "name": "കരിഞ്ചീരകം (കലോഞ്ചി)",
+   "aka": [
+    "karinjeerakam",
+    "kalonji",
+    "nigella"
+   ]
+  },
+  "ajwain": {
+   "name": "അയമോദകം",
+   "aka": [
+    "ayamodakam",
+    "ajwain",
+    "carom seeds"
+   ]
+  },
+  "shahi_jeera": {
+   "name": "ഷാഹി ജീര",
+   "aka": [
+    "shahi jeera",
+    "black cumin"
+   ]
+  },
+  "caraway_seeds": {
+   "name": "കാരവേ വിത്ത് (ശീമജീരകം)",
+   "aka": [
+    "caraway"
+   ]
+  },
+  "annatto_seeds": {
+   "name": "അന്നാറ്റോ വിത്ത് (കുരങ്ങുമഞ്ഞൾ)",
+   "aka": [
+    "annatto",
+    "achiote"
+   ]
+  },
+  "juniper_berries": {
+   "name": "ജൂനിപ്പർ ബെറി",
+   "aka": [
+    "juniper berries"
+   ]
+  },
+  "black_peppercorns": {
+   "name": "കുരുമുളക്",
+   "aka": [
+    "kurumulaku",
+    "black pepper",
+    "peppercorns"
+   ]
+  },
+  "black_pepper": {
+   "name": "കുരുമുളകുപൊടി",
+   "aka": [
+    "kurumulaku podi",
+    "pepper powder"
+   ]
+  },
+  "white_pepper": {
+   "name": "വെള്ളക്കുരുമുളക് പൊടി",
+   "aka": [
+    "white pepper"
+   ]
+  },
+  "green_cardamom": {
+   "name": "ഏലക്ക",
+   "aka": [
+    "elakka",
+    "cardamom"
+   ]
+  },
+  "cardamom_powder": {
+   "name": "ഏലക്കപ്പൊടി",
+   "aka": [
+    "elakka podi",
+    "cardamom powder"
+   ]
+  },
+  "black_cardamom": {
+   "name": "കറുത്ത ഏലക്ക (വലിയ ഏലം)",
+   "aka": [
+    "black cardamom",
+    "badi elaichi"
+   ]
+  },
+  "cloves": {
+   "name": "ഗ്രാമ്പൂ",
+   "aka": [
+    "grambu",
+    "cloves"
+   ]
+  },
+  "cinnamon_stick": {
+   "name": "കറുവപ്പട്ട",
+   "aka": [
+    "karuvapatta",
+    "patta",
+    "cinnamon"
+   ]
+  },
+  "cinnamon_powder": {
+   "name": "കറുവപ്പട്ടപ്പൊടി",
+   "aka": [
+    "cinnamon powder"
+   ]
+  },
+  "bay_leaf": {
+   "name": "വഴനയില (ബിരിയാണി ഇല)",
+   "aka": [
+    "vazhanayila",
+    "bay leaf",
+    "tej patta"
+   ]
+  },
+  "star_anise": {
+   "name": "തക്കോലം",
+   "aka": [
+    "thakkolam",
+    "star anise"
+   ]
+  },
+  "mace": {
+   "name": "ജാതിപത്രി",
+   "aka": [
+    "jathipathri",
+    "mace"
+   ]
+  },
+  "nutmeg": {
+   "name": "ജാതിക്ക",
+   "aka": [
+    "jathikka",
+    "nutmeg"
+   ]
+  },
+  "allspice": {
+   "name": "സർവസുഗന്ധി (ഓൾസ്പൈസ്)",
+   "aka": [
+    "sarvasugandhi",
+    "allspice"
+   ]
+  },
+  "dried_rose_petals": {
+   "name": "ഉണക്കിയ റോസാദളങ്ങൾ",
+   "aka": [
+    "dried rose petals"
+   ]
+  },
+  "stone_flower": {
+   "name": "കൽപ്പാശി",
+   "aka": [
+    "kalpasi",
+    "stone flower"
+   ]
+  },
+  "dried_lime": {
+   "name": "ഉണക്ക നാരങ്ങ (ലൂമി)",
+   "aka": [
+    "loomi",
+    "dried lime"
+   ]
+  },
+  "kokum": {
+   "name": "കോകം",
+   "aka": [
+    "kokum",
+    "punarpuli"
+   ]
+  },
+  "kudampuli": {
+   "name": "കുടംപുളി",
+   "aka": [
+    "kudampuli",
+    "malabar tamarind",
+    "fish tamarind"
+   ]
+  },
+  "amchur": {
+   "name": "മാങ്ങാപ്പൊടി (ആംചൂർ)",
+   "aka": [
+    "amchur",
+    "dry mango powder"
+   ]
+  },
+  "anardana": {
+   "name": "ഉണക്ക മാതളവിത്ത് (അനാർദാന)",
+   "aka": [
+    "anardana"
+   ]
+  },
+  "sumac": {
+   "name": "സുമാക്",
+   "aka": [
+    "sumac"
+   ]
+  },
+  "dry_ginger_powder": {
+   "name": "ചുക്കുപൊടി",
+   "aka": [
+    "chukku",
+    "dry ginger powder"
+   ]
+  },
+  "asafoetida": {
+   "name": "കായം",
+   "aka": [
+    "kayam",
+    "asafoetida",
+    "hing"
+   ]
+  },
+  "garlic_powder": {
+   "name": "വെളുത്തുള്ളിപ്പൊടി",
+   "aka": [
+    "garlic powder"
+   ]
+  },
+  "onion_powder": {
+   "name": "സവാളപ്പൊടി",
+   "aka": [
+    "onion powder"
+   ]
+  },
+  "dried_oregano": {
+   "name": "ഉണക്കിയ ഒറിഗാനോ",
+   "aka": [
+    "oregano"
+   ]
+  },
+  "dried_thyme": {
+   "name": "ഉണക്കിയ തൈം",
+   "aka": [
+    "dried thyme"
+   ]
+  },
+  "dried_rosemary": {
+   "name": "ഉണക്കിയ റോസ്മേരി",
+   "aka": [
+    "dried rosemary"
+   ]
+  },
+  "dried_basil": {
+   "name": "ഉണക്കിയ ബേസിൽ",
+   "aka": [
+    "dried basil"
+   ]
+  },
+  "dried_mint": {
+   "name": "ഉണക്കിയ പുതിന",
+   "aka": [
+    "dried mint"
+   ]
+  },
+  "dried_sage": {
+   "name": "ഉണക്കിയ സേജ്",
+   "aka": [
+    "dried sage"
+   ]
+  },
+  "dried_marjoram": {
+   "name": "ഉണക്കിയ മാർജോറം",
+   "aka": [
+    "marjoram"
+   ]
+  },
+  "dried_dill": {
+   "name": "ഉണക്കിയ ചതകുപ്പ",
+   "aka": [
+    "dried dill"
+   ]
+  },
+  "herbes_de_provence": {
+   "name": "എർബ് ദ് പ്രൊവാൻസ് (ഫ്രഞ്ച് ഹെർബ് മിക്സ്)",
+   "aka": [
+    "herbes de provence"
+   ]
+  },
+  "italian_seasoning": {
+   "name": "ഇറ്റാലിയൻ സീസണിങ് (ഹെർബ് മിക്സ്)",
+   "aka": [
+    "italian seasoning",
+    "mixed herbs"
+   ]
+  },
+  "garam_masala": {
+   "name": "ഗരം മസാല",
+   "aka": [
+    "garam masala"
+   ]
+  },
+  "chaat_masala": {
+   "name": "ചാട്ട് മസാല",
+   "aka": [
+    "chaat masala"
+   ]
+  },
+  "sambar_powder": {
+   "name": "സാമ്പാർ പൊടി",
+   "aka": [
+    "sambar podi",
+    "sambar powder"
+   ]
+  },
+  "rasam_powder": {
+   "name": "രസപ്പൊടി",
+   "aka": [
+    "rasam podi",
+    "rasam powder"
+   ]
+  },
+  "goda_masala": {
+   "name": "ഗോഡ മസാല",
+   "aka": [
+    "goda masala"
+   ]
+  },
+  "pav_bhaji_masala": {
+   "name": "പാവ് ബാജി മസാല",
+   "aka": [
+    "pav bhaji masala"
+   ]
+  },
+  "chole_masala": {
+   "name": "ഛോലെ മസാല",
+   "aka": [
+    "chole masala",
+    "chana masala"
+   ]
+  },
+  "biryani_masala": {
+   "name": "ബിരിയാണി മസാല",
+   "aka": [
+    "biryani masala"
+   ]
+  },
+  "tandoori_masala": {
+   "name": "തന്തൂരി മസാല",
+   "aka": [
+    "tandoori masala"
+   ]
+  },
+  "meat_masala": {
+   "name": "ഇറച്ചി മസാല",
+   "aka": [
+    "irachi masala",
+    "meat masala",
+    "chicken masala"
+   ]
+  },
+  "panch_phoron": {
+   "name": "പാഞ്ച് ഫോറൻ (ബംഗാളി അഞ്ചു മസാല)",
+   "aka": [
+    "panch phoron"
+   ]
+  },
+  "curry_powder": {
+   "name": "കറി പൗഡർ",
+   "aka": [
+    "curry powder"
+   ]
+  },
+  "five_spice_powder": {
+   "name": "ചൈനീസ് ഫൈവ് സ്പൈസ് പൗഡർ",
+   "aka": [
+    "five spice"
+   ]
+  },
+  "ras_el_hanout": {
+   "name": "റാസ് എൽ ഹനൂത്ത് (മൊറോക്കൻ മസാല)",
+   "aka": [
+    "ras el hanout"
+   ]
+  },
+  "zaatar": {
+   "name": "സാതർ",
+   "aka": [
+    "zaatar"
+   ]
+  },
+  "baharat": {
+   "name": "ബഹാറാത്ത് (ഏഴു മസാല)",
+   "aka": [
+    "baharat"
+   ]
+  },
+  "berbere": {
+   "name": "ബെർബെരെ (എത്യോപ്യൻ മസാല)",
+   "aka": [
+    "berbere"
+   ]
+  },
+  "mitmita": {
+   "name": "മിത്മിത (എത്യോപ്യൻ എരിവുള്ള മസാല)",
+   "aka": [
+    "mitmita"
+   ]
+  },
+  "hawaij": {
+   "name": "ഹവായിജ് (യെമനി മസാല)",
+   "aka": [
+    "hawaij"
+   ]
+  },
+  "advieh": {
+   "name": "അദ്‌വിയെ (ഇറാനിയൻ മസാല)",
+   "aka": [
+    "advieh"
+   ]
+  },
+  "khmeli_suneli": {
+   "name": "ഖ്മേലി സുനേലി (ജോർജിയൻ മസാല)",
+   "aka": [
+    "khmeli suneli"
+   ]
+  },
+  "shichimi_togarashi": {
+   "name": "ഷിചിമി തൊഗരാഷി (ജപ്പാനീസ് മുളക് മസാല)",
+   "aka": [
+    "togarashi"
+   ]
+  },
+  "cajun_seasoning": {
+   "name": "കേജൺ സീസണിങ്",
+   "aka": [
+    "cajun seasoning"
+   ]
+  },
+  "suya_spice": {
+   "name": "സൂയ മസാല (യാജി)",
+   "aka": [
+    "suya",
+    "yaji"
+   ]
+  }
+ },
+ "countries": {
+  "IN": {
+   "name": "ഇന്ത്യ",
+   "story": "ഇന്ത്യൻ പാചകത്തിൽ മസാലകൾ പല തട്ടുകളായി ചേരുന്നു; ചൂടുള്ള നെയ്യിലോ എണ്ണയിലോ താളിച്ച് അവയുടെ മണം ഉണർത്തുന്നു. ഓരോ പ്രദേശത്തിനും സ്വന്തം പ്രധാന ഭക്ഷണങ്ങളുണ്ട്: വടക്ക് ഗോതമ്പ് റൊട്ടികളും ക്രീമി കറികളും, തെക്ക് അരിയും പരിപ്പും തേങ്ങയും. സസ്യാഹാര പാചകം വളരെ സമ്പന്നമാണ്; ഊണ് പലപ്പോഴും അച്ചാറും ചട്ണിയും ഒരു മധുരവും കൊണ്ട് പൂർത്തിയാകുന്നു."
+  },
+  "PK": {
+   "name": "പാകിസ്ഥാൻ",
+   "story": "പാകിസ്ഥാനി പാചകം ഉദാരവും വയർ നിറയ്ക്കുന്നതുമാണ്; ഗോതമ്പ് റൊട്ടികളും പതുക്കെ വേവിച്ച ഇറച്ചിക്കറികളും മണമുള്ള ചോറുമാണ് അടിസ്ഥാനം. കരിയടുപ്പിൽ കബാബും ടിക്കയും ചുട്ടെടുക്കുന്നു; കടായി വിഭവങ്ങൾ ആഴമുള്ള ചീനച്ചട്ടിയിൽ വേഗത്തിൽ പാകം ചെയ്യുന്നു. ഭക്ഷണം പലപ്പോഴും മധുരമുള്ള പാൽച്ചായയോടെയോ സമ്പന്നമായ ഒരു മധുരപലഹാരത്തോടെയോ അവസാനിക്കുന്നു."
+  },
+  "BD": {
+   "name": "ബംഗ്ലാദേശ്",
+   "story": "ബംഗ്ലാദേശിൽ ചോറും മീനുമാണ് തീൻമേശയുടെ ഹൃദയം; നാട്ടിലെ അനേകം നദികളാണ് ഇതിന് രൂപം നൽകിയത്. കടുകെണ്ണയും അരച്ച കടുകും പാഞ്ച് ഫോറൻ എന്ന അഞ്ചു മസാലക്കൂട്ടും വിഭവങ്ങൾക്ക് കടുപ്പമുള്ള, ചൂടുപകരുന്ന രുചി നൽകുന്നു. പരിപ്പുകറി, ഇലക്കറികൾ, പലതരം പാൽമധുരങ്ങൾ എന്നിവ ദിവസേനയുള്ള ഊണിനെ പൂർണമാക്കുന്നു."
+  },
+  "LK": {
+   "name": "ശ്രീലങ്ക",
+   "story": "ശ്രീലങ്കൻ ഭക്ഷണത്തിൽ ചോറിനൊപ്പം പലതരം കറികളും സമ്പോളുകളും മല്ലുങ്ങുകളും വിളമ്പുന്നു; എല്ലാത്തിലും തേങ്ങയും മുളകും കറിവേപ്പിലയും നിറഞ്ഞ രുചി. വറുത്ത കറിപ്പൊടികൾ ഇരുണ്ട, വറുത്ത മണമുള്ള ആഴം നൽകുന്നു. പുളിപ്പിച്ച അരിമാവിൽ ഉണ്ടാക്കുന്ന ആപ്പവും ഇടിയപ്പവും ഏറെ പ്രിയപ്പെട്ട പ്രാതലുകളാണ്."
+  },
+  "NP": {
+   "name": "നേപ്പാൾ",
+   "story": "നേപ്പാളി ഊണിന്റെ കേന്ദ്രം ദാൽ ഭാത് ആണ്: ചോറും പരിപ്പുകറിയും, കൂടെ പച്ചക്കറിക്കറിയും പുളിയുള്ള അച്ചാറും. മലനാടിന്റെ സ്വാധീനത്തിൽ മോമോ എന്ന നിറച്ച പലഹാരങ്ങളും ചൂടുള്ള സൂപ്പുകളും, സിച്ചുവാൻ കുരുമുളകിന്റെ ബന്ധുവായ നാരങ്ങാമണമുള്ള തിമുർ ചേർത്ത വിഭവങ്ങളും വരുന്നു. ലളിതവും പോഷകമുള്ളതും നീണ്ട അധ്വാനദിവസങ്ങൾക്ക് ഊർജം നൽകുന്നതുമാണ് ഇവിടത്തെ ഭക്ഷണം."
+  },
+  "AF": {
+   "name": "അഫ്ഗാനിസ്ഥാൻ",
+   "story": "അഫ്ഗാൻ പാചകത്തിൽ മസാല മിതമാണ്; കേന്ദ്രം മണമുള്ള പുലാവ് ചോറാണ്, പലപ്പോഴും മുകളിൽ കാരറ്റും ഉണക്കമുന്തിരിയും നട്സും. റൊട്ടികൾ, ഗ്രിൽ ചെയ്ത കബാബുകൾ, മന്റു, അഷക് പോലുള്ള നിറച്ച പലഹാരങ്ങൾ എന്നിവ പ്രിയപ്പെട്ടവയാണ്. തൈര്, പച്ച ഇലകൾ, ഉണക്കപ്പഴങ്ങൾ എന്നിവ എല്ലായിടത്തും കാണാം."
+  },
+  "CN": {
+   "name": "ചൈന",
+   "story": "ചൈനയുടെ വിശാലമായ പാചക പാരമ്പര്യം എരിവും തരിപ്പുമുള്ള സിച്ചുവാൻ വിഭവങ്ങൾ മുതൽ മൃദുവായ കാന്റോണീസ് ആവിയിൽ വേവിക്കൽ വരെയും വടക്കിന്റെ ഗോതമ്പ് നൂഡിൽസും ഡംപ്ലിങ്ങുകളും വരെയും നീളുന്നു. വോക്ക് എന്ന ചീനച്ചട്ടിയാണ് കേന്ദ്രം; ഇളക്കി വറുക്കാനും വേവിക്കാനും ആവിയിൽ പുഴുങ്ങാനും അത് ഉപയോഗിക്കുന്നു. രുചിയുടെയും ഘടനയുടെയും നിറത്തിന്റെയും സന്തുലനമാണ് ഓരോ ഭക്ഷണത്തെയും നയിക്കുന്നത്."
+  },
+  "JP": {
+   "name": "ജപ്പാൻ",
+   "story": "ജപ്പാനീസ് പാചകം കാലത്തിനനുസരിച്ചുള്ള ചേരുവകളും അവയുടെ സ്വാഭാവിക രുചിയും ആഘോഷിക്കുന്നു. കടൽപ്പായലും ബോണിറ്റോയും കൊണ്ടുണ്ടാക്കുന്ന ദാഷി ചാറ് സൂപ്പുകൾക്കും വേവിച്ച വിഭവങ്ങൾക്കും നൂഡിൽസിനും ആഴമുള്ള രുചി നൽകുന്നു. ചോറാണ് ഭക്ഷണത്തിന്റെ അടിത്തറ; കൂടെ അച്ചാറുകളും മിസോ സൂപ്പും ശ്രദ്ധയോടെ തയ്യാറാക്കിയ മീനോ പച്ചക്കറികളോ."
+  },
+  "KR": {
+   "name": "ദക്ഷിണ കൊറിയ",
+   "story": "കൊറിയൻ ഭക്ഷണത്തിൽ ചോറും സൂപ്പും ബൻചാൻ എന്ന വർണശബളമായ ചെറുകറികളും ഒരുമിച്ച് മേശയിലെത്തുന്നു. കിംചി മുതൽ ഗോചുജാങ് മുളക് പേസ്റ്റും ഡോൻജാങ് സോയ പേസ്റ്റും വരെ പുളിപ്പിക്കൽ എല്ലായിടത്തുമുണ്ട്. ഗ്രിൽ ചെയ്ത ഇറച്ചി, കട്ടിയുള്ള സ്റ്റൂകൾ, കലർത്തിയ ചോറ് ബൗളുകൾ എന്നിവ പ്രിയപ്പെട്ട നാടൻ രുചികളാണ്."
+  },
+  "TW": {
+   "name": "തായ്‌വാൻ",
+   "story": "തായ്‌വാൻ രാത്രിച്ചന്തകൾക്ക് പ്രശസ്തമാണ്; അവിടെ സ്പ്രിങ് ഒണിയൻ പാൻകേക്ക്, പോർക്ക് ചോറ്, ഫ്രൈഡ് ചിക്കൻ പോലുള്ള പലഹാരങ്ങൾ ആവശ്യപ്പെടുമ്പോൾ തന്നെ ഉണ്ടാക്കിത്തരും. തെക്കൻ ചൈനീസ് വേരുകളും നാട്ടിലെ വിളകളും കടൽവിഭവങ്ങളും ഇവിടത്തെ പാചകത്തിൽ ചേരുന്നു. ബീഫ് നൂഡിൽ സൂപ്പും ബബിൾ ടീയും ദേശീയ ഇഷ്ടവിഭവങ്ങളായി മാറിയിട്ടുണ്ട്."
+  },
+  "TH": {
+   "name": "തായ്‌ലൻഡ്",
+   "story": "തായ് പാചകം മിക്കവാറും എല്ലാ വിഭവങ്ങളിലും മധുരം, പുളി, ഉപ്പ്, എരിവ് എന്നിവ സന്തുലിതമാക്കുന്നു. ഇഞ്ചിപ്പുല്ല്, ഗലങ്കൽ, തായ് ബേസിൽ, കഫീർ ലൈം ഇല തുടങ്ങിയ പച്ച ഇലകൾ കറികൾക്കും സൂപ്പുകൾക്കും സാലഡുകൾക്കും മണം നൽകുന്നു. തെരുവുകടകളും വീട്ടടുക്കളകളും ഒരുപോലെ ഇളക്കിവറുത്ത വിഭവങ്ങളും നൂഡിൽസും സ്റ്റിക്കി റൈസും ഉണ്ടാക്കുന്നു."
+  },
+  "VN": {
+   "name": "വിയറ്റ്നാം",
+   "story": "വിയറ്റ്നാമീസ് ഭക്ഷണം ലഘുവും പുതുമയുള്ളതുമാണ്; പച്ച ഇലകളും ലൈമും ഫിഷ് സോസും അതിൽ നിറയുന്നു. ഫോ പോലുള്ള സൂപ്പുകളിലും തണുത്ത സാലഡുകളിലും റൈസ് നൂഡിൽസ് താരമാണ്; ബാഗെറ്റ് സാൻഡ്‌വിച്ചുകൾ ഫ്രഞ്ച് സ്വാധീനത്തിന്റെ അടയാളവും. ഭക്ഷണത്തോടൊപ്പം പലപ്പോഴും ഒരു കൂട പച്ച ഇലകളും മുക്കിക്കഴിക്കാൻ ഒരു സോസും ഉണ്ടാകും."
+  },
+  "ID": {
+   "name": "ഇന്തോനേഷ്യ",
+   "story": "ആയിരക്കണക്കിന് ദ്വീപുകളിലായി പരന്നുകിടക്കുന്ന ഇന്തോനേഷ്യൻ പാചകം മുളക്, ചുവന്നുള്ളി, വെളുത്തുള്ളി, മണമുള്ള മസാല അരപ്പുകൾ എന്നിവ കൊണ്ട് കടുപ്പമുള്ളതാണ്. ചോറാണ് കേന്ദ്രം; കൂടെ സാമ്പൽ, സാത്തേ, റെൻഡാങ് പോലുള്ള പതുക്കെ വേവിച്ച വിഭവങ്ങൾ. നിലക്കടല സോസുകളും തേങ്ങാപ്പാലും ടെമ്പെ പോലുള്ള പുളിപ്പിച്ച സോയ വിഭവങ്ങളും ആഴം കൂട്ടുന്നു."
+  },
+  "MY": {
+   "name": "മലേഷ്യ",
+   "story": "മലേഷ്യൻ ഭക്ഷണം മലായ്, ചൈനീസ്, ഇന്ത്യൻ പാരമ്പര്യങ്ങളെ ഒരേ മേശയിൽ ഒന്നിപ്പിക്കുന്നു. തേങ്ങാച്ചോറായ നാസി ലെമാക്, എരിവുള്ള ലക്സ നൂഡിൽ സൂപ്പുകൾ, ഗ്രിൽ ചെയ്ത സാത്തേ എന്നിവ ദൈനംദിന ഇഷ്ടങ്ങളാണ്. രൂക്ഷഗന്ധമുള്ള ചെമ്മീൻ പേസ്റ്റും പുളിയും പാണ്ടൻ ഇലയും ഈ പാചകത്തിന് തനതായ സ്വഭാവം നൽകുന്നു."
+  },
+  "SG": {
+   "name": "സിംഗപ്പൂർ",
+   "story": "സിംഗപ്പൂരിലെ ഹോക്കർ സെന്ററുകൾ മലായ്, ചൈനീസ്, ഇന്ത്യൻ, പെരനാകൻ പാചകങ്ങളെ ഒരു കൂരയ്ക്കു കീഴിൽ കൊണ്ടുവരുന്നു. ചിക്കൻ റൈസ്, ചില്ലി ക്രാബ്, ലക്സ, റൊട്ടി പ്രാത്ത എന്നിവ പ്രിയപ്പെട്ട പ്രധാന വിഭവങ്ങളാണ്. പുറത്തുപോയി കഴിക്കുന്നത് അവിടെ ഒരു ജീവിതരീതിയാണ്; ഭക്ഷണം നാടിന്റെ പൊതുവായ ആവേശവും."
+  },
+  "PH": {
+   "name": "ഫിലിപ്പീൻസ്",
+   "story": "ഫിലിപ്പിനോ പാചകം പുളി, ഉപ്പ്, മധുരം എന്നിവയുടെ കളി ഇഷ്ടപ്പെടുന്നു; വിനാഗിരിയും കലമൻസിയും സോയ സോസും പലപ്പോഴും ഉപയോഗിക്കുന്നു. അഡോബോ, സിനിഗാങ്, പാൻസിറ്റ് എന്നിവ വീടുകളിലെ ക്ലാസിക്കുകളാണ്; മിക്കവാറും എല്ലാ ഭക്ഷണത്തിനുമൊപ്പം ചോറുണ്ടാകും. സ്പാനിഷ്, ചൈനീസ്, അമേരിക്കൻ സ്വാധീനങ്ങൾ ദ്വീപ് പാരമ്പര്യങ്ങളുമായി ഇടകലരുന്നു."
+  },
+  "MM": {
+   "name": "മ്യാൻമർ",
+   "story": "ബർമീസ് പാചകം ദക്ഷിണേഷ്യയുടെയും തെക്കുകിഴക്കൻ ഏഷ്യയുടെയും സംഗമസ്ഥാനത്താണ്. കറികൾ സവാളയും വെളുത്തുള്ളിയും ഇഞ്ചിയും ചേർത്ത് എണ്ണയിൽ പതുക്കെ വേവിക്കുന്നു; തേയിലയില സാലഡ് പോലുള്ള സാലഡുകൾ കറുമുറെയും പുളിയും രുചിയും ഉള്ളവയാണ്. മീനും റൈസ് നൂഡിൽസും ചേർന്ന മൊഹിംഗ സൂപ്പ് ഏറെ പ്രിയപ്പെട്ട പ്രാതലാണ്."
+  },
+  "KH": {
+   "name": "കംബോഡിയ",
+   "story": "കംബോഡിയൻ ഭക്ഷണം ചോറും മീനും പച്ച ഇലകളും അടിസ്ഥാനമാക്കിയതാണ്; എരിവിനേക്കാൾ മിതമായ സന്തുലിത രുചികളാണ്. ഇഞ്ചിപ്പുല്ലും ഗലങ്കലും മഞ്ഞളും ചേർന്ന ക്രോയുങ് എന്ന മണമുള്ള അരപ്പ് പല വിഭവങ്ങൾക്കും രുചി നൽകുന്നു. ആവിയിൽ വേവിക്കുന്ന തേങ്ങാപ്പാൽ മീൻകറിയായ അമോക്ക് പ്രശസ്തമായ തനതുവിഭവമാണ്."
+  },
+  "LB": {
+   "name": "ലെബനൻ",
+   "story": "ലെബനീസ് പാചകം ഒലിവ് എണ്ണ, നാരങ്ങ, വെളുത്തുള്ളി, കൈനിറയെ പച്ച ഇലകൾ എന്നിവ കൊണ്ട് തിളങ്ങുന്നു. ഭക്ഷണം പലപ്പോഴും ഹമ്മൂസ്, തബ്ബൂലെ, ബാബ ഗനൂഷ്, ചൂടുള്ള റൊട്ടി എന്നിവയടങ്ങിയ സമൃദ്ധമായ മെസ്സെയോടെ തുടങ്ങുന്നു. പിന്നാലെ ഗ്രിൽ ചെയ്ത ഇറച്ചിയും നിറച്ച പച്ചക്കറികളും പഞ്ചസാരപ്പാനിയിൽ മുക്കിയ പേസ്ട്രികളും."
+  },
+  "TR": {
+   "name": "തുർക്കി",
+   "story": "തുർക്കിഷ് പാചകം നൂറ്റാണ്ടുകളുടെ കൊട്ടാര അടുക്കളകളിൽ നിന്നും ഗ്രാമീണ പാചകത്തിൽ നിന്നും വരുന്നു. ഗ്രിൽ ചെയ്ത കബാബുകൾ, നിറച്ച പച്ചക്കറികൾ, ഉപ്പുരസമുള്ള പേസ്ട്രികൾ, തൈര് ധാരാളമുള്ള വിഭവങ്ങൾ എന്നിവ ദൈനംദിന ഭക്ഷണമാണ്. പ്രാതൽ വിരുന്നുകൾ സമൃദ്ധമാണ്; ഭക്ഷണം പലപ്പോഴും കടുപ്പമുള്ള ചായയോ കാപ്പിയോ ഒരു മധുരവുമായി അവസാനിക്കുന്നു."
+  },
+  "IR": {
+   "name": "ഇറാൻ",
+   "story": "പേർഷ്യൻ പാചകം അടിയിൽ മൊരിഞ്ഞ സ്വർണനിറമുള്ള തഹ്ദിഗ് പാളിയുള്ള മണമുള്ള ചോറിന് പ്രശസ്തമാണ്. ഖോരേഷ് എന്ന പതുക്കെ വേവിക്കുന്ന സ്റ്റൂകളിൽ ഇറച്ചിയും പച്ച ഇലകളും പഴങ്ങളും നട്സും മിതമായ മധുര-പുളി സന്തുലനത്തിൽ ചേരുന്നു. കുങ്കുമപ്പൂവ്, ഉണക്ക നാരങ്ങ, മാതളനാരങ്ങ, പനിനീർ എന്നിവ ഈ പാചകത്തിന് ചാരുത നൽകുന്നു."
+  },
+  "SY": {
+   "name": "സിറിയ",
+   "story": "സിറിയൻ പാചകം സമ്പന്നമായ ലെവന്റൈൻ പാരമ്പര്യത്തിന്റെ ഭാഗമാണ്; മെസ്സെ, ഗ്രിൽ ചെയ്ത ഇറച്ചി, മണമുള്ള ചോറ് വിഭവങ്ങൾ എന്നിവയുണ്ട്. അലെപ്പോ മുളകും മാതളനാരങ്ങ സിറപ്പും സുമാക്കും ചൂടും പുളിയും നൽകുന്നു. പല രൂപങ്ങളിലുള്ള കിബ്ബെ ഏറെ പ്രിയപ്പെട്ട തനതുവിഭവമാണ്."
+  },
+  "IQ": {
+   "name": "ഇറാഖ്",
+   "story": "രണ്ട് മഹാനദികൾക്കിടയിലെ ഫലഭൂയിഷ്ഠമായ മണ്ണിൽ വേരൂന്നിയ ഇറാഖി ഭക്ഷണം വയർ നിറയ്ക്കുന്നതും ആശ്വാസം നൽകുന്നതുമാണ്. പതുക്കെ വേവിച്ച സ്റ്റൂകളോടൊപ്പം ചോറ്, ഡോൾമ എന്ന നിറച്ച പച്ചക്കറികൾ, ഗ്രിൽ ചെയ്ത മീൻ എന്നിവ ക്ലാസിക്കുകളാണ്. ഈന്തപ്പഴവും ഉണക്ക നാരങ്ങയും ചൂടുള്ള മസാലക്കൂട്ടുകളും എല്ലായിടത്തുമുണ്ട്."
+  },
+  "JO": {
+   "name": "ജോർദാൻ",
+   "story": "ജോർദാനിയൻ പാചകം ബെദുവിൻ ആതിഥ്യവും ലെവന്റൈൻ രുചികളും പ്രതിഫലിപ്പിക്കുന്നു. പുളിപ്പിച്ച് ഉണക്കിയ തൈരിൽ വേവിച്ച് ചോറിനു മുകളിൽ വിളമ്പുന്ന ആട്ടിറച്ചി വിഭവമായ മൻസഫ് ആണ് പ്രശസ്തമായ ദേശീയ വിഭവം. മെസ്സെ, റൊട്ടികൾ, ഒലിവ് എണ്ണ, സാതർ എന്നിവ ദിവസേനയുള്ള ഭക്ഷണത്തിന്റെ ഭാഗമാണ്."
+  },
+  "YE": {
+   "name": "യെമൻ",
+   "story": "യെമനി പാചകം മണമുള്ളതും ചൂടുപകരുന്നതുമാണ്; ഹവായിജ് പോലുള്ള മസാലക്കൂട്ടുകൾ സൂപ്പിനും കാപ്പിക്കും ഒരുപോലെ രുചി നൽകുന്നു. പതുക്കെ വേവിച്ച ഇറച്ചി-ചോറ് വിഭവങ്ങൾ, സൂഗ് എന്ന എരിവുള്ള പച്ചമുളക് ചമ്മന്തി, മൺഅടുപ്പിൽ ചുട്ട റൊട്ടികൾ എന്നിവ പ്രധാനമാണ്. ഉലുവ നുര മുകളിലിട്ട് തിളയ്ക്കുന്ന സ്റ്റൂവായ സൽത ഏറെ പ്രിയപ്പെട്ട ഉച്ചഭക്ഷണമാണ്."
+  },
+  "AE": {
+   "name": "യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്",
+   "story": "എമിറാത്തി പാചകം ബെദുവിൻ, തീരദേശ പാരമ്പര്യങ്ങളെ നൂറ്റാണ്ടുകളുടെ വ്യാപാരത്തിലൂടെ എത്തിയ മസാലകളുമായി ചേർക്കുന്നു. മച്ച്ബൂസ് പോലുള്ള ചോറ് വിഭവങ്ങൾക്ക് ഉണക്ക നാരങ്ങയും കുങ്കുമപ്പൂവും ചൂടുള്ള മസാലകളും രുചി നൽകുന്നു. ഈന്തപ്പഴം, ഏലക്ക കാപ്പി, ലുഖൈമാത്ത് എന്ന മധുര ഉരുളകൾ എന്നിവ ആതിഥ്യത്തിന്റെ അടയാളങ്ങളാണ്."
+  },
+  "MA": {
+   "name": "മൊറോക്കോ",
+   "story": "മൊറോക്കൻ പാചകം മണമുള്ളതും പല തട്ടുകളുള്ളതുമാണ്; പതുക്കെ വേവിക്കുന്ന ടജീനുകളിൽ ഇറച്ചി പഴങ്ങളോടോ ഒലിവിനോടോ ഉപ്പിലിട്ട നാരങ്ങയോടോ ചേരുന്നു. എല്ലാവരും പങ്കിട്ടു കഴിക്കുന്ന പ്രിയപ്പെട്ട വിഭവമാണ് കസ്കസ്; റാസ് എൽ ഹനൂത്ത് പോലുള്ള മസാലക്കൂട്ടുകൾ ചൂട് നൽകുന്നു. ഉയരത്തിൽ നിന്ന് ഒഴിക്കുന്ന പുതിനച്ചായ സ്വാഗതത്തിന്റെ പ്രതീകമാണ്."
+  },
+  "EG": {
+   "name": "ഈജിപ്ത്",
+   "story": "ഈജിപ്ഷ്യൻ ഭക്ഷണം വയർ നിറയ്ക്കുന്നതും കൂടുതലും സസ്യാധിഷ്ഠിതവുമാണ്; ബീൻസ്, പരിപ്പ്, ചോറ്, റൊട്ടി എന്നിവയാണ് അടിസ്ഥാനം. ഫൂൽ മെദാമിസും കുഷാരിയും ദൈനംദിന ഇഷ്ടങ്ങളാണ്; ഫാവ ബീൻ ഫലാഫലായ തഅമിയ പ്രിയപ്പെട്ട തെരുവുപലഹാരവും. വെളുത്തുള്ളി, ജീരകം, മല്ലി, നാരങ്ങ എന്നിവ പല വിഭവങ്ങൾക്കും രുചി നൽകുന്നു."
+  },
+  "TN": {
+   "name": "ടുണീഷ്യ",
+   "story": "ടുണീഷ്യൻ പാചകം എരിവിന് പേരുകേട്ടതാണ്; ഹരിസ്സ മുളക് പേസ്റ്റ് സ്റ്റൂകൾക്കും കസ്കസിനും മുട്ടയ്ക്കും തീ പകരുന്നു. ഒലിവ് എണ്ണയും കടൽവിഭവങ്ങളും ഉപ്പിലിട്ട നാരങ്ങയും അതിന്റെ മെഡിറ്ററേനിയൻ തീരത്തെ ഓർമിപ്പിക്കുന്നു. ഷക്ഷൂക്ക, ബ്രിക്ക് പേസ്ട്രികൾ, മസാല ചേർത്ത കസ്കസ് എന്നിവ ജനപ്രിയ വിഭവങ്ങളാണ്."
+  },
+  "ET": {
+   "name": "എത്യോപ്യ",
+   "story": "എത്യോപ്യൻ ഭക്ഷണം ഇഞ്ചെറയിലാണ് വിളമ്പുന്നത്; ടെഫ് കൊണ്ടുണ്ടാക്കുന്ന, സ്പോഞ്ച് പോലെ മൃദുവും പുളിയുമുള്ള ഈ റൊട്ടി തന്നെ സ്പൂണിന്റെ ജോലിയും ചെയ്യുന്നു. വാട്ട് എന്ന സ്റ്റൂകൾ ബെർബെരെ ചേർത്ത് മസാല നിറച്ച് മസാലനെയ്യിൽ പതുക്കെ വേവിക്കുന്നു. നോമ്പുദിവസങ്ങളുടെ നീണ്ട പാരമ്പര്യം കാരണം പല വിഭവങ്ങളും പൂർണമായും സസ്യാഹാരമാണ്."
+  },
+  "NG": {
+   "name": "നൈജീരിയ",
+   "story": "നൈജീരിയൻ പാചകം കടുപ്പമുള്ളതും വയർ നിറയ്ക്കുന്നതുമാണ്; പല വിഭവങ്ങളുടെയും അടിസ്ഥാനം തക്കാളിയും മുളകും പാമോയിലുമാണ്. ജൊലോഫ് റൈസ്, പെപ്പർ സൂപ്പുകൾ, ഇടിച്ച കാച്ചിലിനോ മറ്റ് 'സ്വാലോ'കൾക്കോ ഒപ്പം വിളമ്പുന്ന കട്ടിയുള്ള സ്റ്റൂകൾ എന്നിവ ദൈനംദിന ഭക്ഷണമാണ്. മസാല പുരട്ടി ഗ്രിൽ ചെയ്ത ഇറച്ചിയായ സൂയ പ്രിയപ്പെട്ട തെരുവുഭക്ഷണമാണ്."
+  },
+  "GH": {
+   "name": "ഘാന",
+   "story": "ഘാനയിലെ ഭക്ഷണം ചൂടുള്ളതും ആശ്വാസം നൽകുന്നതുമാണ്; കപ്പ, നേന്ത്രക്കായ, കാച്ചിൽ, ചോളം എന്നിവയാണ് അടിസ്ഥാനം. നിലക്കടല സൂപ്പ്, ലൈറ്റ് സൂപ്പ് പോലുള്ള സമ്പന്നമായ സൂപ്പുകളും സ്റ്റൂകളും ഫുഫുവിനോ ബാങ്കുവിനോ ഒപ്പം വിളമ്പുന്നു. ജൊലോഫ് റൈസും മസാല ചേർത്ത് വറുത്ത നേന്ത്രപ്പഴമായ കെലെവെലെയും ദേശീയ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "SN": {
+   "name": "സെനഗൽ",
+   "story": "സെനഗലീസ് പാചകം മണമുള്ള ചോറിനും മീൻവിഭവങ്ങൾക്കും പ്രശസ്തമാണ്, പ്രത്യേകിച്ച് തിയെബുഡിയെൻ. സവാളയും നാരങ്ങയും കടുകും യാസ്സയ്ക്ക് രുചി നൽകുന്നു; നിലക്കടല അടിസ്ഥാനമാക്കിയ മാഫെ സ്റ്റൂ സമ്പന്നവും ആശ്വാസം നൽകുന്നതുമാണ്. ഭക്ഷണം പലപ്പോഴും ഒരൊറ്റ വലിയ തളികയിൽ നിന്ന് പങ്കിട്ടു കഴിക്കുന്നു."
+  },
+  "KE": {
+   "name": "കെനിയ",
+   "story": "കെനിയൻ പാചകം ലളിതവും തൃപ്തികരവുമാണ്; കട്ടിയുള്ള ചോളക്കുറുക്കായ ഉഗാലി സ്റ്റൂകൾക്കും ഇലക്കറികൾക്കുമൊപ്പം വിളമ്പുന്നു. ഗ്രിൽ ചെയ്ത ഇറച്ചിയായ ന്യാമ ചോമ കൂട്ടായ്മകളിലെ പ്രിയവിഭവമാണ്. തീരദേശ അടുക്കളകൾ നൂറ്റാണ്ടുകളുടെ ഇന്ത്യൻ മഹാസമുദ്ര വ്യാപാരത്തിന്റെ സ്വാധീനത്തിൽ തേങ്ങയും മസാലകളും ചേർക്കുന്നു."
+  },
+  "ZA": {
+   "name": "ദക്ഷിണാഫ്രിക്ക",
+   "story": "ദക്ഷിണാഫ്രിക്കൻ ഭക്ഷണം ആഫ്രിക്കൻ, ഡച്ച്, മലായ്, ഇന്ത്യൻ പാരമ്പര്യങ്ങളെ ഇടകലർത്തുന്നു. തുറസ്സായ സ്ഥലത്തെ ഗ്രില്ലിങ്ങായ ബ്രായ് ഒരു സാമൂഹിക ചടങ്ങാണ്; ബൊബോട്ടി, ബണ്ണി ചൗ, ചക്കലാക്ക എന്നിവ നാടിന്റെ വൈവിധ്യമാർന്ന പൈതൃകം കാണിക്കുന്നു. പാപ് എന്ന ചോളക്കുറുക്ക് എല്ലായിടത്തുമുള്ള പ്രധാന ഭക്ഷണമാണ്."
+  },
+  "IT": {
+   "name": "ഇറ്റലി",
+   "story": "ഇറ്റാലിയൻ പാചകം പ്രദേശവും കാലവും അനുസരിച്ചുള്ളതാണ്; ചുരുക്കം ചില മികച്ച ചേരുവകൾ ലളിതമായി പാകം ചെയ്യുന്നതാണ് അതിന്റെ അടിസ്ഥാനം. പാസ്ത, റിസോട്ടോ, പൊലെന്റ, ബ്രെഡ് എന്നിവ അടിത്തറയാകുന്നു; ഒലിവ് എണ്ണയും തക്കാളിയും ചീസും പച്ച ഇലകളും രുചി കൂട്ടുന്നു. ഓരോ പ്രദേശവും സ്വന്തം പാചകക്കുറിപ്പുകളും പാരമ്പര്യങ്ങളും കാത്തുസൂക്ഷിക്കുന്നു."
+  },
+  "FR": {
+   "name": "ഫ്രാൻസ്",
+   "story": "അടിസ്ഥാന സോസുകൾ മുതൽ പേസ്ട്രി വരെ, ഫ്രഞ്ച് പാചകം ലോകമെമ്പാടുമുള്ള പാചകരീതികളെ രൂപപ്പെടുത്തിയിട്ടുണ്ട്. പ്രാദേശിക വിഭവങ്ങൾ വെണ്ണ നിറഞ്ഞ നോർമണ്ടി പാചകം മുതൽ പ്രൊവാൻസിലെ ഹെർബുകളും ഒലിവ് എണ്ണയും വരെ നീളുന്നു. ബ്രെഡും ചീസും വൈനും ദൈനംദിന ജീവിതത്തിന്റെ ഭാഗമാണ്."
+  },
+  "ES": {
+   "name": "സ്പെയിൻ",
+   "story": "സ്പാനിഷ് പാചകം ഉത്സാഹവും കൂട്ടായ്മയും നിറഞ്ഞതാണ്; പങ്കിട്ടു കഴിക്കാനുള്ള ടപ്പാസും കുടുംബത്തോടൊപ്പമുള്ള നീണ്ട ഭക്ഷണവും. ഒലിവ് എണ്ണ, വെളുത്തുള്ളി, പാപ്രിക്ക, കുങ്കുമപ്പൂവ് എന്നിവ പായെല്ല, ടോർട്ടിയ, സ്റ്റൂകൾ പോലുള്ള വിഭവങ്ങൾക്ക് രുചി നൽകുന്നു. ബാസ്ക് കടൽവിഭവങ്ങൾ മുതൽ അൻഡലൂഷ്യയിലെ തണുത്ത സൂപ്പുകൾ വരെ ഓരോ പ്രദേശത്തിനും സ്വന്തം തനതുവിഭവങ്ങളുണ്ട്."
+  },
+  "PT": {
+   "name": "പോർച്ചുഗൽ",
+   "story": "പോർച്ചുഗീസ് പാചകം കടലിനെ ആഘോഷിക്കുന്നു; ഉപ്പിട്ട കോഡ്, മത്തി, കടൽവിഭവ സ്റ്റൂകൾ എന്നിവയാണ് കേന്ദ്രം. ഒലിവ് എണ്ണ, വെളുത്തുള്ളി, പിരി-പിരി മുളക്, സ്മോക്ക്ഡ് സോസേജുകൾ എന്നിവ രുചി കൂട്ടുന്നു. കസ്റ്റാർഡ് ടാർട്ടുകളും മുട്ട ധാരാളമുള്ള മധുരങ്ങളും പ്രിയപ്പെട്ട പലഹാരങ്ങളാണ്."
+  },
+  "GR": {
+   "name": "ഗ്രീസ്",
+   "story": "ഗ്രീക്ക് പാചകം ഒലിവ് എണ്ണ, പുതിയ പച്ചക്കറികൾ, ഹെർബുകൾ, പയറുവർഗങ്ങൾ, കടൽവിഭവങ്ങൾ എന്നിവയിൽ വേരൂന്നിയതാണ്. മൂസാക്ക, സൂവ്‌ലാക്കി, സ്പാനക്കോപിറ്റ, ഫെറ്റ ചേർത്ത ലളിതമായ സാലഡുകൾ എന്നിവ ക്ലാസിക്കുകളാണ്. ഭക്ഷണം സാവധാനവും പങ്കിട്ടുമാണ്, പലപ്പോഴും ധാരാളം മെസെഡസുമായി."
+  },
+  "DE": {
+   "name": "ജർമനി",
+   "story": "ജർമൻ പാചകം വയർ നിറയ്ക്കുന്നതും ആശ്വാസം നൽകുന്നതുമാണ്; റോസ്റ്റുകൾ, സോസേജുകൾ, ഉരുളക്കിഴങ്ങ്, കാബേജ് എന്നിവയാണ് കേന്ദ്രം. എണ്ണമറ്റ റൈ, ഗോതമ്പ് ബ്രെഡുകളും ബണ്ണുകളുമായി ബ്രെഡ് ബേക്കിങ് അഭിമാനകരമായ പാരമ്പര്യമാണ്. പ്രാദേശിക വിഭവങ്ങളും ഡംപ്ലിങ്ങുകളും ഉത്സവ ബേക്കിങ്ങും വൈവിധ്യം നൽകുന്നു."
+  },
+  "GB": {
+   "name": "യുണൈറ്റഡ് കിങ്ഡം",
+   "story": "ബ്രിട്ടീഷ് പാചകം റോസ്റ്റുകൾ, പൈകൾ, പുഡ്ഡിങ്ങുകൾ, കാലത്തിനനുസരിച്ചുള്ള വിളകൾ എന്നിവയിൽ പടുത്തുയർത്തിയതാണ്. ഫിഷ് ആൻഡ് ചിപ്സ്, ഞായറാഴ്ച റോസ്റ്റ്, സ്കോണുകളോടു കൂടിയ ഉച്ചതിരിഞ്ഞുള്ള ചായ എന്നിവ പ്രിയപ്പെട്ട പാരമ്പര്യങ്ങളാണ്. കറി ഹൗസുകളും ആഗോള സ്വാധീനങ്ങളും ഇപ്പോൾ ദൈനംദിന ഭക്ഷണത്തിന്റെ ഭാഗമാണ്."
+  },
+  "IE": {
+   "name": "അയർലൻഡ്",
+   "story": "ഐറിഷ് പാചകം ലളിതവും പോഷകപ്രദവുമാണ്; ഉരുളക്കിഴങ്ങ്, പാലുൽപ്പന്നങ്ങൾ, ആട്ടിറച്ചി, കടൽവിഭവങ്ങൾ എന്നിവയാണ് അടിസ്ഥാനം. സ്റ്റൂകൾ, സോഡ ബ്രെഡ്, കോൾക്കാനൺ എന്നിവ ആശ്വാസം നൽകുന്ന പ്രധാന വിഭവങ്ങളാണ്. പുല്ലുതിന്നു വളരുന്ന കന്നുകാലികളുടെ സമ്പന്നമായ വെണ്ണയും പുതിയ പാലും അഭിമാനത്തിന്റെ കാര്യങ്ങളാണ്."
+  },
+  "HU": {
+   "name": "ഹംഗറി",
+   "story": "ഹംഗേറിയൻ പാചകത്തെ നിർവചിക്കുന്നത് പാപ്രിക്കയാണ്, എരിവില്ലാത്തതും എരിവുള്ളതുമായ രൂപങ്ങളിൽ. ഗൂലാഷ്, പാപ്രിക്കാഷ്, നിറച്ച കാബേജ് എന്നിവ വയർ നിറയ്ക്കുന്ന ക്ലാസിക്കുകളാണ്, പലപ്പോഴും ഡംപ്ലിങ്ങുകളോടോ നൂഡിൽസിനോടോ ഒപ്പം. പേസ്ട്രികളും പല തട്ടുള്ള കേക്കുകളും അഭിമാനകരമായ പാരമ്പര്യമാണ്."
+  },
+  "PL": {
+   "name": "പോളണ്ട്",
+   "story": "പോളിഷ് പാചകം ആശ്വാസം നൽകുന്നതും ഉദാരവുമാണ്; പിയറോഗി ഡംപ്ലിങ്ങുകൾ, കട്ടിയുള്ള സൂപ്പുകൾ, കാബേജ് വിഭവങ്ങൾ എന്നിവയുണ്ട്. പുളിപ്പിച്ച കാബേജ്, അച്ചാറുകൾ, പുളിപ്പിച്ച റൈ എന്നിവയുടെ പുളിരുചി സ്വഭാവം നൽകുന്നു. റൈ ബ്രെഡ്, സോസേജുകൾ, ഉത്സവ ബേക്കിങ് എന്നിവ ആഘോഷങ്ങളുടെ കേന്ദ്രമാണ്."
+  },
+  "RU": {
+   "name": "റഷ്യ",
+   "story": "നീണ്ട ശൈത്യകാലങ്ങൾക്കായി രൂപപ്പെട്ടതാണ് റഷ്യൻ പാചകം; കട്ടിയുള്ള സൂപ്പുകൾ, ഡംപ്ലിങ്ങുകൾ, സൂക്ഷിച്ചുവെക്കുന്ന ഭക്ഷണങ്ങൾ എന്നിവയുണ്ട്. ബോർഷ്, പെൽമെനി, ബ്ലിനി എന്നിവ ക്ലാസിക്കുകളാണ്, പലപ്പോഴും സോർ ക്രീമും ചതകുപ്പയുമായി വിളമ്പുന്നു. അച്ചാറിട്ട പച്ചക്കറികൾ, ബക്ക് വീറ്റ്, ഇരുണ്ട റൈ ബ്രെഡ് എന്നിവ ദൈനംദിന ഭക്ഷണമാണ്."
+  },
+  "UA": {
+   "name": "യുക്രെയ്ൻ",
+   "story": "യുക്രേനിയൻ പാചകം ധാന്യങ്ങൾ, ബീറ്റ്റൂട്ട്, കാബേജ്, ഉരുളക്കിഴങ്ങ് എന്നിവയാൽ സമ്പന്നമാണ്. ബോർഷ്, വരേനിക്കി ഡംപ്ലിങ്ങുകൾ, ഹോലുബ്റ്റ്സി എന്ന നിറച്ച കാബേജ് എന്നിവ ഏറെ പ്രിയപ്പെട്ട വിഭവങ്ങളാണ്. ബ്രെഡിന് പ്രത്യേക സ്ഥാനമുണ്ട്, പ്രത്യേകിച്ച് ഉത്സവങ്ങളിലും അതിഥികളെ സ്വീകരിക്കുമ്പോഴും."
+  },
+  "GE": {
+   "name": "ജോർജിയ",
+   "story": "സുപ്ര എന്നറിയപ്പെടുന്ന സമൃദ്ധമായ വിരുന്നുകൾക്ക് ജോർജിയൻ പാചകം പ്രശസ്തമാണ്. ഖച്ചാപുരി ചീസ് ബ്രെഡ്, ഖിങ്കാലി ഡംപ്ലിങ്ങുകൾ, വാൾനട്ട് അടിസ്ഥാനമാക്കിയ സോസുകൾ എന്നിവ തനതുവിഭവങ്ങളാണ്. പുതിയ ഹെർബുകളും മാതളനാരങ്ങയും മസാലക്കൂട്ടുകളും ഭക്ഷണത്തിന് തെളിഞ്ഞ, വേറിട്ട രുചി നൽകുന്നു."
+  },
+  "SE": {
+   "name": "സ്വീഡൻ",
+   "story": "സ്വീഡിഷ്, നോർഡിക് പാചകം ചെറിയ സീസണുകൾ പരമാവധി ഉപയോഗിക്കുന്നത് സൂക്ഷിച്ചുവെക്കൽ, ഉപ്പിലിടൽ, പുകയിടൽ എന്നിവയിലൂടെയാണ്. ഉപ്പിലിട്ട സാൽമൺ, അച്ചാറിട്ട ഹെറിങ്, മീറ്റ്ബോൾസ്, കറുമുറെയുള്ള റൈ ബ്രെഡുകൾ എന്നിവ പരമ്പരാഗതമാണ്. ഏലക്കയും കറുവപ്പട്ടയും ചേർത്ത ബണ്ണുകൾ കാപ്പി ഇടവേളകളിൽ ആസ്വദിക്കുന്നു."
+  },
+  "NL": {
+   "name": "നെതർലൻഡ്സ്",
+   "story": "ഡച്ച് പാചകം പ്രായോഗികവും വയർ നിറയ്ക്കുന്നതുമാണ്; ഉടച്ച പച്ചക്കറി വിഭവമായ സ്റ്റാംപ്പോട്ട്, പട്ടാണി സൂപ്പ്, ചീസ് എന്നിവയുണ്ട്. ബേക്കറികളും തെരുവുകടകളും സ്ട്രൂപ്‌വാഫൽസ്, പൊഫെർട്ട്യെസ്, വറുത്ത പലഹാരങ്ങൾ എന്നിവ വിൽക്കുന്നു. വ്യാപാര ചരിത്രം മസാലകളെയും ഇന്തോനേഷ്യൻ വിഭവങ്ങളെയും ഡച്ച് ദൈനംദിന ഭക്ഷണത്തിലെത്തിച്ചു."
+  },
+  "BE": {
+   "name": "ബെൽജിയം",
+   "story": "ബെൽജിയൻ പാചകം ഫ്രഞ്ച് മികവിനെ വടക്കൻ നാടൻ വിഭവങ്ങളുമായി ചേർക്കുന്നു. കല്ലുമ്മക്കായയും ഫ്രൈസും, ബിയറിൽ വേവിച്ച ബീഫ്, വാഫിളുകൾ എന്നിവ ഏറെ പ്രിയപ്പെട്ടവയാണ്. ചോക്ലേറ്റ് നിർമാണവും ആഴമേറിയ ബിയർ നിർമാണ പാരമ്പര്യവും ദേശീയ അഭിമാനമാണ്."
+  },
+  "AT": {
+   "name": "ഓസ്ട്രിയ",
+   "story": "ഓസ്ട്രിയൻ പാചകം കോഫി ഹൗസ് സംസ്കാരത്തിനും മനോഹരമായ പേസ്ട്രികൾക്കും പ്രശസ്തമാണ്. വീനർ ഷ്നിറ്റ്സൽ, ഗൂലാഷ്, ഡംപ്ലിങ്ങുകൾ എന്നിവ വയർ നിറയ്ക്കുന്ന പ്രധാന വിഭവങ്ങളാണ്. സ്ട്രൂഡലുകളും ടോർട്ടുകളും മധുരമുള്ള യീസ്റ്റ് ബ്രെഡുകളും നീണ്ട ബേക്കിങ് പാരമ്പര്യം കാണിക്കുന്നു."
+  },
+  "CH": {
+   "name": "സ്വിറ്റ്സർലൻഡ്",
+   "story": "സ്വിസ് പാചകം അതിന്റെ മലനാടൻ പശ്ചാത്തലവും ജർമൻ, ഫ്രഞ്ച്, ഇറ്റാലിയൻ പ്രദേശങ്ങളും പ്രതിഫലിപ്പിക്കുന്നു. ചീസാണ് കേന്ദ്രം; ഫോണ്ട്യൂവിലും റാക്ലെറ്റിലും ഉരുക്കിയും ഗ്രാറ്റിനുകളിൽ ബേക്ക് ചെയ്തും. റോസ്റ്റി ഉരുളക്കിഴങ്ങ് കേക്കുകൾ, മ്യൂസ്‌ലി, ചോക്ലേറ്റ് എന്നിവ പ്രശസ്തമായ സംഭാവനകളാണ്."
+  },
+  "US": {
+   "name": "അമേരിക്ക",
+   "story": "അമേരിക്കൻ പാചകം പ്രാദേശിക പാരമ്പര്യങ്ങളുടെയും കുടിയേറ്റക്കാരുടെ പാചകരീതികളുടെയും ഒരു ചിത്രത്തുന്നലാണ്. ബാർബിക്യൂ, ബർഗറുകൾ, പൈകൾ, ആശ്വാസഭക്ഷണങ്ങൾ എന്നിവയ്ക്കൊപ്പം സതേൺ, ടെക്സ്-മെക്സ്, കേജൺ തനതുവിഭവങ്ങളും ഉണ്ട്. ഡൈനറുകൾ, പുറത്തെ പാചകക്കൂട്ടായ്മകൾ, അവധിക്കാല വിരുന്നുകൾ എന്നിവ ഭക്ഷണസംസ്കാരത്തിന്റെ കേന്ദ്രമാണ്."
+  },
+  "CA": {
+   "name": "കാനഡ",
+   "story": "കനേഡിയൻ പാചകം തദ്ദേശീയ, ഫ്രഞ്ച്, ബ്രിട്ടീഷ്, കുടിയേറ്റ പാരമ്പര്യങ്ങളിൽ നിന്ന് രൂപപ്പെടുന്നു. മേപ്പിൾ സിറപ്പ്, കാട്ടുമീൻ, വേട്ടയിറച്ചി, പൂട്ടീൻ, ടൂർട്ടിയേർ പോലുള്ള നാടൻ വിഭവങ്ങൾ എന്നിവ പ്രതീകങ്ങളാണ്. ഓരോ പ്രവിശ്യയും സ്വന്തം സീസണൽ തനതുവിഭവങ്ങൾ ചേർക്കുന്നു."
+  },
+  "MX": {
+   "name": "മെക്സിക്കോ",
+   "story": "മെക്സിക്കൻ പാചകം ചോളം, ബീൻസ്, മുളക് എന്നിവയിൽ പടുത്തുയർത്തിയതാണ്; ചുണ്ണാമ്പുവെള്ളത്തിൽ സംസ്കരിച്ച ചോളമാവായ മാസ ടോർട്ടിയകൾക്കും ടമാലെകൾക്കും രൂപം നൽകുന്നു. മോലെ പോലുള്ള സമ്പന്നമായ സോസുകൾ, പുതിയ സൽസകൾ, പതുക്കെ വേവിച്ച ഇറച്ചി എന്നിവ മുഖമുദ്രകളാണ്. ടാക്കോ മുതൽ എലോട്ടെ വരെയുള്ള തെരുവുഭക്ഷണം ദൈനംദിന ജീവിതത്തിന്റെ സജീവമായ ഭാഗമാണ്."
+  },
+  "CU": {
+   "name": "ക്യൂബ",
+   "story": "ക്യൂബൻ പാചകം സ്പാനിഷ്, ആഫ്രിക്കൻ, കരീബിയൻ സ്വാധീനങ്ങളെ ചൂടുള്ള, രുചികരമായ ആശ്വാസഭക്ഷണമാക്കി മാറ്റുന്നു. കറുത്ത ബീൻസും ചോറും, പതുക്കെ വേവിച്ച് പിച്ചിയ ബീഫ്, നാരങ്ങാവർഗ മാരിനേഡിൽ റോസ്റ്റ് ചെയ്ത പോർക്ക് എന്നിവ ക്ലാസിക്കുകളാണ്. സവാളയും വെളുത്തുള്ളിയും കാപ്സിക്കവും ചേർന്ന സോഫ്രിറ്റോ പല വിഭവങ്ങളുടെയും അടിസ്ഥാനമാണ്."
+  },
+  "JM": {
+   "name": "ജമൈക്ക",
+   "story": "ജമൈക്കൻ പാചകം കടുപ്പവും എരിവുമുള്ളതാണ്; സർവസുഗന്ധിയും സ്കോച്ച് ബോണറ്റ് മുളകുമാണ് അതിന്റെ ഹൃദയം. ജെർക്ക് ചിക്കൻ, അക്കീ ആൻഡ് സാൾട്ട്ഫിഷ്, കറി ഗോട്ട് എന്നിവ പ്രശസ്ത വിഭവങ്ങളാണ്. തേങ്ങാപ്പാലിൽ വേവിക്കുന്ന റൈസ് ആൻഡ് പീസ് ദൈനംദിന പ്രധാന ഭക്ഷണമാണ്."
+  },
+  "PE": {
+   "name": "പെറു",
+   "story": "പെറുവിയൻ പാചകം ആൻഡിയൻ, സ്പാനിഷ്, ആഫ്രിക്കൻ, ചൈനീസ്, ജപ്പാനീസ് സ്വാധീനങ്ങളെ ഒന്നിപ്പിക്കുന്നു. സെവിച്ചെ, ലോമോ സാൾട്ടാഡോ, ഉരുളക്കിഴങ്ങ് വിഭവങ്ങൾ എന്നിവ നാടൻ ചേരുവകളെ മുന്നിൽ നിർത്തുന്നു. ആഹി എന്ന നാടൻ മുളകുകൾ പല വിഭവങ്ങൾക്കും തെളിഞ്ഞ, പഴരുചിയുള്ള എരിവ് നൽകുന്നു."
+  },
+  "BR": {
+   "name": "ബ്രസീൽ",
+   "story": "ബ്രസീലിയൻ പാചകം തദ്ദേശീയ, പോർച്ചുഗീസ്, ആഫ്രിക്കൻ വേരുകൾ പ്രതിഫലിപ്പിക്കുന്നു. ഫെയ്ജോവാഡ എന്ന കറുത്ത ബീൻസ് സ്റ്റൂ, ചുറാസ്കോ ഗ്രിൽ ഇറച്ചി, ചീസ് ബ്രെഡ് എന്നിവ ദേശീയ ഇഷ്ടവിഭവങ്ങളാണ്. ഉഷ്ണമേഖലാ പഴങ്ങളും കപ്പയും തേങ്ങയും വ്യാപകമാണ്, പ്രത്യേകിച്ച് വടക്കും വടക്കുകിഴക്കും."
+  },
+  "AR": {
+   "name": "അർജന്റീന",
+   "story": "കുടുംബവും സുഹൃത്തുക്കളും പങ്കിടുന്ന, വിറകടുപ്പിൽ ഗ്രിൽ ചെയ്ത ബീഫായ അസാഡോയ്ക്ക് അർജന്റീനിയൻ പാചകം പ്രശസ്തമാണ്. ചിമിചുറി, എംപനാഡ, ഇറ്റാലിയൻ സ്വാധീനമുള്ള പാസ്തയും പിസ്സയും ദൈനംദിന ഇഷ്ടങ്ങളാണ്. ദുൽസെ ദെ ലെചെ പല മധുരപലഹാരങ്ങൾക്കും മധുരം നൽകുന്നു."
+  },
+  "CO": {
+   "name": "കൊളംബിയ",
+   "story": "കൊളംബിയൻ പാചകം തീരം മുതൽ മലകൾ വരെ വ്യത്യസ്തമാണ്, പക്ഷേ എല്ലായിടത്തും വയർ നിറയ്ക്കുന്നതാണ്. അരേപ്പകൾ, അഹിയാക്കോ പോലുള്ള കട്ടിയുള്ള സൂപ്പുകൾ, സമൃദ്ധമായ ബന്ദേഹ പൈസ തളിക എന്നിവ ക്ലാസിക്കുകളാണ്. ഉഷ്ണമേഖലാ പഴങ്ങളും നേന്ത്രക്കായയും പുതിയ ജ്യൂസുകളും എല്ലായിടത്തുമുണ്ട്."
+  },
+  "CL": {
+   "name": "ചിലി",
+   "story": "നീണ്ട കടൽത്തീരവും ഫലഭൂയിഷ്ഠമായ മധ്യതാഴ്വരകളും ചിലിയൻ പാചകത്തിന് മുതൽക്കൂട്ടാണ്. കടൽവിഭവ സ്റ്റൂകൾ, എംപനാഡകൾ, ചോളം അടിസ്ഥാനമാക്കിയ പാസ്റ്റൽ ദെ ചോക്ലോ എന്നിവ പ്രിയപ്പെട്ടവയാണ്. പെബ്രെ പോലുള്ള പുതിയ സൽസകൾ പല ഭക്ഷണങ്ങൾക്കും കൂട്ടാകുന്നു."
+  },
+  "VE": {
+   "name": "വെനസ്വേല",
+   "story": "വെനസ്വേലൻ പാചകത്തിന്റെ കേന്ദ്രം അരേപ്പയാണ്; കല്ലിൽ ചുട്ടെടുത്ത് പിളർന്ന് പലതരം നിറവുകൾ നിറയ്ക്കുന്ന ചോള അട. പിച്ചിയ ബീഫും കറുത്ത ബീൻസും ചോറും വറുത്ത നേന്ത്രപ്പഴവും ചേർന്ന പബെല്യോൻ ക്രിയോയോ ആണ് ദേശീയ വിഭവം. വാഴയിലയിൽ പൊതിഞ്ഞ അയാക്കകൾ ഉത്സവകാല പാരമ്പര്യമാണ്."
+  },
+  "AU": {
+   "name": "ഓസ്ട്രേലിയ",
+   "story": "ഓസ്ട്രേലിയൻ പാചകം ബ്രിട്ടീഷ് വേരുകളും തദ്ദേശീയ ചേരുവകളും ശക്തമായ മെഡിറ്ററേനിയൻ, ഏഷ്യൻ സ്വാധീനങ്ങളും ഇടകലർത്തുന്നു. ബാർബിക്യൂകൾ, പുതിയ കടൽവിഭവങ്ങൾ, കഫേ സംസ്കാരം എന്നിവ ദൈനംദിന ജീവിതത്തിന്റെ കേന്ദ്രമാണ്. മീറ്റ് പൈകൾ, ലാമിങ്ടണുകൾ, പാവ്‌ലോവ എന്നിവ ഏറെ പ്രിയപ്പെട്ട ക്ലാസിക്കുകളാണ്."
+  },
+  "NZ": {
+   "name": "ന്യൂസിലൻഡ്",
+   "story": "ന്യൂസിലൻഡ് പാചകം അതിന്റെ കൃഷിയിടങ്ങളിലെയും തീരങ്ങളിലെയും ആട്ടിറച്ചി, കടൽവിഭവങ്ങൾ, പുതിയ വിളകൾ എന്നിവ ആഘോഷിക്കുന്നു. മണ്ണടുപ്പിലെ വിരുന്നായ മാവോരി ഹാങ്കി പ്രിയപ്പെട്ട പാരമ്പര്യമാണ്. പാവ്‌ലോവ, മീറ്റ് പൈകൾ, കിവി മധുരപലഹാരങ്ങൾ എന്നിവ ജനപ്രിയ ഇഷ്ടങ്ങളാണ്."
+  },
+  "FJ": {
+   "name": "ഫിജി",
+   "story": "ഫിജിയൻ പാചകം ദ്വീപ് പാരമ്പര്യങ്ങളിൽ നിന്നും ഇന്ത്യൻ സ്വാധീനങ്ങളിൽ നിന്നും രൂപപ്പെടുന്നു. നാരങ്ങാനീരിലും തേങ്ങാപ്പാലിലും ഊറ്റിയെടുത്ത പച്ചമീനായ കൊക്കോഡ തനതുവിഭവമാണ്. ചേമ്പ്, കപ്പ പോലുള്ള കിഴങ്ങുകളും കറികളും റൊട്ടിയും ദൈനംദിന പ്രധാന ഭക്ഷണമാണ്."
+  },
+  "NO": {
+   "name": "നോർവേ",
+   "story": "ഫിയോർഡുകളിൽ നിന്നും കൃഷിയിടങ്ങളിൽ നിന്നും നീണ്ട ശൈത്യകാലങ്ങളിൽ നിന്നും വളർന്നതാണ് നോർവീജിയൻ വീട്ടുപാചകം: ഉപ്പിട്ടതും ഉണക്കിയതുമായ മീൻ, ആട്ടിറച്ചി, കിഴങ്ങുവർഗങ്ങൾ, പാലുൽപ്പന്നങ്ങൾ. ആട്ടിറച്ചിയും കാബേജും പതുക്കെ വേവിക്കുന്ന ഫോറിക്കോൾ അത്ര പ്രിയപ്പെട്ടതാണ്, അതിനെ ദേശീയ വിഭവം എന്നു വിളിക്കുന്നു."
+  },
+  "FI": {
+   "name": "ഫിൻലൻഡ്",
+   "story": "ഫിന്നിഷ് ഭക്ഷണം ലളിതവും കാലത്തിനനുസരിച്ചുള്ളതുമാണ്; റൈ, ഉരുളക്കിഴങ്ങ്, ബെറികൾ, കൂണുകൾ, തടാകമീൻ എന്നിവയാണ് അടിസ്ഥാനം. കരേലിയൻ റൈ പൈകളും ക്രീമി സാൽമൺ സൂപ്പും ദൈനംദിന ഇഷ്ടങ്ങളാണ്; കാട്ടിൽ ഭക്ഷണം തേടിപ്പോകുന്നത് ദേശീയ വിനോദവും."
+  },
+  "DK": {
+   "name": "ഡെന്മാർക്ക്",
+   "story": "തുറന്ന റൈ സാൻഡ്‌വിച്ചുകൾ, പോർക്ക് റോസ്റ്റുകൾ, സമ്പന്നമായ പേസ്ട്രികൾ എന്നിവയ്ക്ക് ഡാനിഷ് പാചകം പ്രശസ്തമാണ്. ക്രിസ്മസിന് കുടുംബങ്ങൾ അത്താഴം അവസാനിപ്പിക്കുന്നത് റിസാലമാൻഡെ കൊണ്ടാണ്; ഒരു മുഴുവൻ ബദാം ഒളിപ്പിച്ച തണുത്ത അരിപ്പായസം, അത് കിട്ടുന്നയാൾക്ക് സമ്മാനം."
+  }
+ },
+ "cuisines": {
+  "punjabi": {
+   "name": "പഞ്ചാബി",
+   "description": "വടക്കിന്റെ ഗോതമ്പുപാടങ്ങളിൽ നിന്നുള്ള കരുത്തുറ്റ, വെണ്ണ നിറഞ്ഞ പാചകം; തന്തൂരിൽ ചുട്ട റൊട്ടികളും ക്രീമി പരിപ്പുകറികളും തക്കാളി ധാരാളമുള്ള കറികളും. ദാൽ മഖനി, മക്കി റൊട്ടിയോടൊപ്പം സർസോൺ കാ സാഗ്, ബട്ടൂരയോടൊപ്പം ഛോലെ എന്നിവ ഓർമ വരും."
+  },
+  "mughlai": {
+   "name": "മുഗളായി",
+   "description": "ഇറച്ചി തൈരിലും ക്രീമിലും നട്സിലും കുങ്കുമപ്പൂവിലും പതുക്കെ വേവിക്കുന്ന സമ്പന്നമായ രാജകൊട്ടാര പാചകം. കോർമ, നിഹാരി, കബാബുകൾ, തട്ടുതട്ടായ ബിരിയാണികൾ എന്നിവയാണ് മുഖമുദ്രകൾ."
+  },
+  "awadhi": {
+   "name": "അവധി",
+   "description": "മണങ്ങളെ മെല്ലെ ഒന്നിപ്പിക്കുന്ന, അടച്ച പാത്രത്തിൽ പതുക്കെ വേവിക്കുന്ന ദം രീതിക്ക് പേരുകേട്ട പരിഷ്കൃതമായ ലഖ്നൗ പാചകം. മൃദുവായ ഗലൗട്ടി കബാബുകൾ, ലോലമായ കോർമകൾ, മണമുള്ള പുലാവ് എന്നിവ ഇതിനെ നിർവചിക്കുന്നു."
+  },
+  "rajasthani": {
+   "name": "രാജസ്ഥാനി",
+   "description": "ഏറെനാൾ കേടാകാത്ത രുചികരമായ വിഭവങ്ങൾക്കായി പരിപ്പുകളെയും കടലമാവിനെയും ഉണക്കപ്പയറുകളെയും നെയ്യിനെയും ആശ്രയിക്കുന്ന മരുഭൂമി പാചകം. ദാൽ ബാട്ടി ചൂർമ, ഗട്ടേ കി സബ്ജി, എരിവുള്ള ലാൽ മാസ് എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "gujarati": {
+   "name": "ഗുജറാത്തി",
+   "description": "മിക്കവാറും സസ്യാഹാരമായ പാചകം; ശർക്കരയും കോകവും നൽകുന്ന മിതമായ മധുരം, പുളി, എരിവ് സന്തുലനം. ധോക്ല, ഖാണ്ഡ്വി പോലുള്ള ആവിയിൽ വേവിച്ച പലഹാരങ്ങൾ ദാൽ, കഢി, സമൃദ്ധമായ താലി എന്നിവയ്ക്കൊപ്പമുണ്ട്."
+  },
+  "maharashtrian": {
+   "name": "മഹാരാഷ്ട്രീയൻ",
+   "description": "മിതമായ വീട്ടുരുചിയുള്ള വരൺ ഭാത് മുതൽ എരിവുള്ള കോലാപുരി കറികൾ വരെ നീളുന്ന പാചകം; പലപ്പോഴും ഗോഡ മസാലയും നിലക്കടലയും ചേർക്കുന്നു. മിസൾ പാവ്, വട പാവ്, പുരൺ പോളി എന്നിവ ഏറെ പ്രിയപ്പെട്ടവയാണ്."
+  },
+  "goan": {
+   "name": "ഗോവൻ",
+   "description": "തേങ്ങയും കോകവും വിനാഗിരിയും പോർച്ചുഗീസ് സ്വാധീനവുമായി ചേരുന്ന തീരദേശ പാചകം. പുളിയുള്ള വിന്താലു, ഷാക്കൂട്ടി, ഫിഷ് കറി റൈസ്, തട്ടുതട്ടായ ബെബിങ്ക മധുരം എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "bengali": {
+   "name": "ബംഗാളി",
+   "description": "കടുകെണ്ണ, അരച്ച കടുക്, പാഞ്ച് ഫോറൻ എന്നിവയിൽ പടുത്തുയർത്തിയ, പുഴമീൻ കേന്ദ്രമായ സൂക്ഷ്മവും പല തട്ടുള്ളതുമായ പാചകം. ഷോർഷെ ഇലിഷ്, കോഷ മാങ്ഷോ, രസഗുള, മിഷ്ടി ദോയ് പോലുള്ള പാൽമധുരങ്ങൾ എന്നിവ പ്രിയപ്പെട്ടവയാണ്."
+  },
+  "odia": {
+   "name": "ഒഡിയ",
+   "description": "കുറഞ്ഞ എണ്ണയിൽ, മിതമായ മസാലയോടെ, ചോറ്, പരിപ്പ്, പച്ചക്കറികൾ, കടൽവിഭവങ്ങൾ എന്നിവയിൽ ശ്രദ്ധിക്കുന്ന പാചകം. ദാൽമ, പഖാല ഭാത, ബേക്ക് ചെയ്ത പനീർ മധുരമായ ഛെന പോഡ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "bihari": {
+   "name": "ബിഹാറി",
+   "description": "സത്തു എന്ന വറുത്ത കടലമാവും കടുകെണ്ണയും ധാരാളം ഉപയോഗിക്കുന്ന മണ്ണിന്റെ മണമുള്ള നാടൻ പാചകം. ലിട്ടി ചോഖ, സത്തു പറാത്ത, ഠേക്കുവ എന്നിവ ക്ലാസിക് വിഭവങ്ങളാണ്."
+  },
+  "kashmiri": {
+   "name": "കാശ്മീരി",
+   "description": "കടുത്ത എരിവില്ലാതെ നിറം നൽകാൻ പെരുംജീരകം, ചുക്ക്, കടുംചുവപ്പ് കാശ്മീരി മുളക് എന്നിവ ഉപയോഗിക്കുന്ന മണമുള്ള പാചകം. റോഗൻ ജോഷ്, യഖ്നി, ദം ആലൂ എന്നിവ നാടിന്റെ ഉത്സവ വിരുന്നായ വസ്‌വാനിന്റെ മുഖമുദ്രകളാണ്."
+  },
+  "hyderabadi": {
+   "name": "ഹൈദരാബാദി",
+   "description": "മുഗളായി സമ്പന്നതയും ഡെക്കാൻ മസാലകളും ചേർന്ന പാചകം; തട്ടുതട്ടായ ദം ബിരിയാണിക്ക് പ്രശസ്തം. ഹലീം, മിർച്ചി കാ സാലൻ, ഡബിൾ കാ മീഠാ എന്നിവ തനതുവിഭവങ്ങളാണ്."
+  },
+  "andhra": {
+   "name": "ആന്ധ്ര",
+   "description": "ചുവന്നതും പച്ചയുമായ മുളകും പുളിയും എള്ളും കൊണ്ട് തിളങ്ങുന്ന, ഇന്ത്യയിലെ ഏറ്റവും എരിവുള്ള പാചകങ്ങളിലൊന്ന്. ഗോംഗുര അച്ചാർ, പെസരട്ട്, എരിവുള്ള പപ്പു എന്നിവ തനതുവിഭവങ്ങളാണ്."
+  },
+  "tamil": {
+   "name": "തമിഴ്",
+   "description": "പുളിയും പരിപ്പും കറിവേപ്പിലയും കടുക് താളിച്ചതും നിറഞ്ഞ, ചോറ് അടിസ്ഥാനമാക്കിയ പാചകം. സാമ്പാർ, രസം, ഇഡ്ഡലി, ദോശ, പൊങ്കൽ എന്നിവ ദൈനംദിന ക്ലാസിക്കുകളാണ്."
+  },
+  "chettinad": {
+   "name": "ചെട്ടിനാട്",
+   "description": "തക്കോലം, കൽപ്പാശി, കുരുമുളക് പോലുള്ള പുതുതായി വറുത്തരച്ച മസാലകൾ ഉപയോഗിക്കുന്ന ചെട്ടിയാർ സമുദായത്തിന്റെ കടുപ്പമുള്ള, കുരുമുളക് രുചിയുള്ള പാചകം. ചെട്ടിനാട് ചിക്കനും കുഴമ്പ് കറികളുമാണ് ഏറ്റവും അറിയപ്പെടുന്നവ."
+  },
+  "kerala": {
+   "name": "കേരളം",
+   "description": "കറിവേപ്പിലയും കുരുമുളകും വെളിച്ചെണ്ണയും ചേർന്ന, തേങ്ങ നിറഞ്ഞ തീരദേശ പാചകം. അപ്പവും സ്റ്റൂവും, മീൻ മോളി, അവിയൽ, വാഴയിലയിൽ വിളമ്പുന്ന ഓണസദ്യ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "udupi": {
+   "name": "ഉഡുപ്പിയും കർണാടകയും",
+   "description": "തീരദേശ കർണാടകയിലെ ക്ഷേത്രങ്ങളിൽ പിറന്ന സസ്യാഹാര പാചകം, കൂടെ സംസ്ഥാനത്തിന്റെ മറ്റു വിഭവങ്ങളും. മൊരിഞ്ഞ ദോശ, രസം, ബിസി ബേളെ ബാത്ത്, തേങ്ങ അരച്ച കറികൾ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "northeast-indian": {
+   "name": "വടക്കുകിഴക്കൻ ഇന്ത്യൻ",
+   "description": "പുളിപ്പിച്ച മുളങ്കൂമ്പ്, പുകയിട്ട ഇറച്ചി, എരിവുള്ള നാടൻ മുളകുകൾ എന്നിവയുള്ള, പച്ച ഇലകൾക്ക് പ്രാധാന്യം നൽകുന്ന ലഘുവായ പാചകം. ആവിയിൽ വേവിച്ച മോമോ, തുക്പ, അസമീസ് മീൻ ടെങ്ക, നാഗ പോർക്ക് വിഭവങ്ങൾ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "sindhi": {
+   "name": "സിന്ധി",
+   "description": "കടലമാവും പുളിയും എണ്ണയിൽ വറുത്ത റൊട്ടികളും ഇഷ്ടപ്പെടുന്ന സിന്ധി സമുദായത്തിന്റെ വയർ നിറയ്ക്കുന്ന വീട്ടുപാചകം. സിന്ധി കഢി, സായ് ഭാജി, ദാൽ പക്വാൻ എന്നിവ ഏറെ പ്രിയപ്പെട്ടവയാണ്."
+  },
+  "parsi": {
+   "name": "പാഴ്സി",
+   "description": "പേർഷ്യൻ വേരുകളെ ഗുജറാത്തി, തീരദേശ ഇന്ത്യൻ രുചികളുമായി ചേർക്കുന്ന, പലപ്പോഴും മധുരവും പുളിയും സന്തുലിതമാക്കുന്ന ആശ്വാസപാചകം. ധൻസാക്ക്, പത്ര നി മച്ഛി, അകുരി പോലുള്ള മുട്ടവിഭവങ്ങൾ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "indo-chinese": {
+   "name": "ഇന്തോ-ചൈനീസ്",
+   "description": "സോയ സോസും മുളകും വെളുത്തുള്ളിയും വിനാഗിരിയും കൂടിയ തീയിൽ ഇളക്കിയെടുക്കുന്ന, ചൈനീസ് പാചകത്തിന്റെ കടുപ്പമുള്ള ഇന്ത്യൻ രൂപം. ചില്ലി ചിക്കൻ, ഗോബി മഞ്ചൂരിയൻ, ഹക്ക നൂഡിൽസ് എന്നിവ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "indian-street": {
+   "name": "ഇന്ത്യൻ തെരുവുഭക്ഷണം",
+   "description": "രാജ്യമെമ്പാടും ഉന്തുവണ്ടികളിലും തട്ടുകടകളിലും വിളമ്പുന്ന പുളിയും കറുമുറെയും എരിവുമുള്ള പലഹാരങ്ങൾ. പാനി പൂരി, ഭേൽ പൂരി, പാവ് ബാജി, സമൂസ, ചട്ണികൾ നിരത്തിയ ചാട്ട് എന്നിവ പ്രതീകങ്ങളാണ്."
+  },
+  "pakistani": {
+   "name": "പാകിസ്ഥാനി",
+   "description": "ഗോതമ്പ് റൊട്ടികളും പതുക്കെ വേവിച്ച ഇറച്ചിക്കറികളും മണമുള്ള ചോറും അടിസ്ഥാനമായ വയർ നിറയ്ക്കുന്ന പാചകം. ബിരിയാണി, കടായി, നിഹാരി, കരിയിൽ ഗ്രിൽ ചെയ്ത സീഖ് കബാബ് എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "bangladeshi": {
+   "name": "ബംഗ്ലാദേശി",
+   "description": "കടുകെണ്ണയും പച്ചമുളകും പാഞ്ച് ഫോറനും ചേർന്ന ചോറ്-മീൻ പാചകം. ഭുന കറികൾ, ഭോർത്ത എന്ന ഉടച്ച വിഭവങ്ങൾ, ഉത്സവകാല കച്ചി ബിരിയാണി എന്നിവ ഏറെ പ്രിയപ്പെട്ടവയാണ്."
+  },
+  "sri-lankan": {
+   "name": "ശ്രീലങ്കൻ",
+   "description": "ഇരുണ്ട വറുത്ത കറിപ്പൊടികളും കറിവേപ്പിലയും പാണ്ടൻ ഇലയും ചേർന്ന, തേങ്ങ നിറഞ്ഞ എരിവുള്ള പാചകം. ചോറും കറിയും, ആപ്പം, കൊത്തു റൊട്ടി, പോൾ സമ്പോൾ എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "nepali": {
+   "name": "നേപ്പാളി",
+   "description": "പച്ചക്കറിക്കറികളും പുളിയുള്ള അച്ചാറുമായി ദാൽ ഭാത് കേന്ദ്രമായ പോഷകസമൃദ്ധമായ ഹിമാലയൻ പാചകം. മോമോ, തുക്പ, തിമുർ കുരുമുളക് ചേർത്ത വിഭവങ്ങൾ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "afghan": {
+   "name": "അഫ്ഗാൻ",
+   "description": "മണമുള്ള ചോറിനും നിറച്ച ഡംപ്ലിങ്ങുകൾക്കും പേരുകേട്ട, മിതമായ മസാലയുള്ള പാചകം. കാരറ്റും ഉണക്കമുന്തിരിയും ചേർത്ത കാബൂളി പുലാവ്, മന്റു, ബൊലാനി റൊട്ടികൾ, കബാബുകൾ എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "sichuan": {
+   "name": "സിച്ചുവാൻ",
+   "description": "സിച്ചുവാൻ കുരുമുളകിന്റെയും വറ്റൽമുളകിന്റെയും തരിപ്പും എരിവുമുള്ള മാല രുചിക്ക് പ്രശസ്തമായ കടുപ്പമുള്ള, തീപോലുള്ള പാചകം. മാപോ ടോഫു, കുങ് പാവോ ചിക്കൻ, ഡാൻ ഡാൻ നൂഡിൽസ് എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "cantonese": {
+   "name": "കാന്റോണീസ്",
+   "description": "സ്വാഭാവിക രുചി നിലനിർത്താൻ പുതുമയ്ക്കും ആവിയിൽ വേവിക്കലിനും വേഗത്തിലുള്ള ഇളക്കിവറുക്കലിനും പ്രാധാന്യം നൽകുന്ന ലോലമായ പാചകം. ഡിം സം, ചാർ സിയു, ആവിയിൽ വേവിച്ച മീൻ, വോന്റൺ നൂഡിൽ സൂപ്പ് എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "northern-chinese": {
+   "name": "വടക്കൻ ചൈനീസ്",
+   "description": "കൈകൊണ്ട് വലിച്ചുനീട്ടിയ നൂഡിൽസും ഡംപ്ലിങ്ങുകളും ആവിയിൽ വേവിച്ച ബണ്ണുകളുമുള്ള ഗോതമ്പ് അടിസ്ഥാനമാക്കിയ പാചകം. ജിയാവോസി, റോസ്റ്റ് താറാവ്, സ്പ്രിങ് ഒണിയൻ പാൻകേക്ക്, കട്ടിയുള്ള വേവിച്ച വിഭവങ്ങൾ എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "japanese": {
+   "name": "ജപ്പാനീസ്",
+   "description": "ചോറ്, ദാഷി ചാറ്, സോയ സോസ്, മിസോ എന്നിവയിൽ പടുത്തുയർത്തിയ, കാലാനുസൃതവും കൃത്യവുമായ പാചകം. സുഷി, റാമെൻ, ടെമ്പുര, ടെറിയാക്കി, ആശ്വാസം നൽകുന്ന ഡോൺബുരി ബൗളുകൾ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "korean": {
+   "name": "കൊറിയൻ",
+   "description": "കിംചി, ഗോചുജാങ്, ഡോൻജാങ് എന്നിവയുടെ കടുപ്പമുള്ള പുളിപ്പിച്ച രുചികൾ, ചോറും അനേകം ചെറുകറികളുമായി വിളമ്പുന്നു. ബിബിംബാപ്, ബുൾഗോഗി, കിംചി ജിഗെ, ടെക്ബോക്കി എന്നിവ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "taiwanese": {
+   "name": "തായ്‌വാനീസ്",
+   "description": "സോയയിൽ വേവിച്ച ഇറച്ചി, നൂഡിൽസ്, മൊരിഞ്ഞ പലഹാരങ്ങൾ എന്നിവ നിറഞ്ഞ രാത്രിച്ചന്ത പാചകം. ബീഫ് നൂഡിൽ സൂപ്പ്, പോർക്ക് ചോറ്, സ്പ്രിങ് ഒണിയൻ പാൻകേക്ക്, പോപ്കോൺ ചിക്കൻ എന്നിവ പ്രതീകങ്ങളാണ്."
+  },
+  "thai": {
+   "name": "തായ്",
+   "description": "ഫിഷ് സോസ്, ലൈം, പനംചക്കര, മുളക് എന്നിവ കൊണ്ട് മധുരം, പുളി, ഉപ്പ്, എരിവ് സന്തുലിതമാക്കുന്ന ഉണർവുള്ള പാചകം. ഗ്രീൻ കറി, ടോം യം, പാഡ് തായ്, സോം ടാം പപ്പായ സാലഡ് എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "vietnamese": {
+   "name": "വിയറ്റ്നാമീസ്",
+   "description": "ഫിഷ് സോസും ലൈമും റൈസ് നൂഡിൽസും ചേർന്ന, പച്ച ഇലകൾ നിറഞ്ഞ പുതുമയുള്ള പാചകം. ഫോ, ബാൻ മി, ഫ്രഷ് സ്പ്രിങ് റോളുകൾ, ബുൻ ച എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "indonesian": {
+   "name": "ഇന്തോനേഷ്യൻ",
+   "description": "മുളക്, ചുവന്നുള്ളി, തേങ്ങ, നിലക്കടല എന്നിവ നിറഞ്ഞ മസാല അരപ്പ് പാചകം. നാസി ഗോറെങ്, നിലക്കടല സോസോടു കൂടിയ സാത്തേ, ഗാഡോ-ഗാഡോ, പതുക്കെ വേവിച്ച റെൻഡാങ് എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "malaysian": {
+   "name": "മലേഷ്യൻ",
+   "description": "തേങ്ങ, ചെമ്മീൻ പേസ്റ്റ്, പുളി, പാണ്ടൻ ഇല എന്നിവ ഉപയോഗിക്കുന്ന മലായ്, ചൈനീസ്, ഇന്ത്യൻ രുചികളുടെ സംഗമം. നാസി ലെമാക്, ലക്സ, സാത്തേ, റൊട്ടി ചനായ് എന്നിവ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "singaporean": {
+   "name": "സിംഗപ്പൂരിയൻ",
+   "description": "ചൈനീസ്, മലായ്, ഇന്ത്യൻ, പെരനാകൻ പാരമ്പര്യങ്ങൾ ഇടകലരുന്ന ഹോക്കർ സെന്റർ പാചകം. ഹൈനാനീസ് ചിക്കൻ റൈസ്, ചില്ലി ക്രാബ്, ലക്സ, ചാർ ക്വേ ടിയോ എന്നിവ പ്രതീകങ്ങളാണ്."
+  },
+  "filipino": {
+   "name": "ഫിലിപ്പിനോ",
+   "description": "വിനാഗിരി, സോയ സോസ്, കലമൻസി എന്നിവയെ ആശ്രയിക്കുന്ന പുളി-ഉപ്പ്-മധുര പാചകം. അഡോബോ, സിനിഗാങ്, പാൻസിറ്റ്, ലുമ്പിയ എന്നിവ വീടുകളിലെ ക്ലാസിക്കുകളാണ്."
+  },
+  "burmese": {
+   "name": "ബർമീസ്",
+   "description": "ഫിഷ് സോസ്, മഞ്ഞൾ, പുളിപ്പിച്ച തേയിലയില എന്നിവ ചേർത്ത എണ്ണ നിറഞ്ഞ കറികളും തെളിഞ്ഞ രുചിയുള്ള സാലഡുകളും. മൊഹിംഗ, തേയിലയില സാലഡ്, തേങ്ങാപ്പാൽ നൂഡിൽ സൂപ്പായ ഓൺ നോ ഖൗ സ്വെ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "cambodian": {
+   "name": "കംബോഡിയൻ",
+   "description": "ക്രോയുങ് ഹെർബ് അരപ്പ്, പ്രഹോക്ക്, പുതിയ പച്ച ഇലകൾ എന്നിവ ചേർത്ത മിതമായ സന്തുലിത പാചകം. ഫിഷ് അമോക്ക്, ലോക് ലാക്ക്, കുയ് ടിയാവ് നൂഡിൽ സൂപ്പ് എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "lebanese": {
+   "name": "ലെബനീസ്",
+   "description": "ഒലിവ് എണ്ണ, നാരങ്ങ, വെളുത്തുള്ളി, സുമാക്, പുതിയ ഹെർബുകൾ എന്നിവ നിറഞ്ഞ, പലപ്പോഴും പങ്കിട്ടു കഴിക്കുന്ന മെസ്സെയായി വിളമ്പുന്ന തെളിഞ്ഞ പാചകം. ഹമ്മൂസ്, തബ്ബൂലെ, ഫത്തൂഷ്, കിബ്ബെ, ഷവർമ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "turkish": {
+   "name": "ടർക്കിഷ്",
+   "description": "കരിയിൽ ചുട്ട കബാബുകൾ മുതൽ ഒലിവ് എണ്ണയിൽ വേവിച്ച പച്ചക്കറികളും പാളികളുള്ള പേസ്ട്രികളും വരെ നീളുന്ന വൈവിധ്യമാർന്ന പാചകം. ഡോണർ, കോഫ്ത, ലഹ്മാജുൻ, മെനെമെൻ, ബക്ലാവ എന്നിവ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "persian": {
+   "name": "പേർഷ്യൻ",
+   "description": "കുങ്കുമപ്പൂവ്, ഉണക്ക നാരങ്ങ, മാതളനാരങ്ങ, പുതിയ ഹെർബുകൾ എന്നിവ മധുര-പുളി സന്തുലനത്തിൽ ചേരുന്ന ചാരുതയുള്ള പാചകം. തഹ്ദിഗ് ചോറ്, ഘോർമെ സബ്സി, ഫെസെഞ്ചാൻ, കബാബ് കൂബിദെ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "syrian": {
+   "name": "സിറിയൻ",
+   "description": "അലെപ്പോ മുളക്, മാതളനാരങ്ങ സിറപ്പ്, ചൂടുള്ള മസാലകൾ എന്നിവ നിറഞ്ഞ ലെവന്റൈൻ പാചകം. കിബ്ബെ, മുഹമ്മര, ഫത്തേത് ഹമ്മൂസ്, ഷിഷ് ബറക് എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "iraqi": {
+   "name": "ഇറാഖി",
+   "description": "ചോറ്, പതുക്കെ വേവിച്ച സ്റ്റൂകൾ, ഉണക്ക നാരങ്ങ, ഈന്തപ്പഴം എന്നിവയുള്ള വയർ നിറയ്ക്കുന്ന പാചകം. മസ്ഗൂഫ് ഗ്രിൽ മീൻ, ഡോൾമ, കുബ്ബ, ചോറോടു കൂടിയ ഖൂസി എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "jordanian": {
+   "name": "ജോർദാനിയൻ",
+   "description": "ആട്ടിറച്ചി, തൈര്, ഒലിവ് എണ്ണ, സാതർ എന്നിവയുള്ള, ബെദുവിൻ വേരുകളുള്ള ലെവന്റൈൻ പാചകം. മൻസഫ്, മഖ്‌ലൂബ, സുമാക് ചേർത്ത സവാളയോടു കൂടിയ മുസഖാൻ റൊട്ടി എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "yemeni": {
+   "name": "യെമനി",
+   "description": "ഹവായിജ് മസാലയും എരിവുള്ള സൂഗ് ചമ്മന്തിയും ചേർത്ത മണമുള്ള പാചകം. മന്തി ചോറ്, സൽത സ്റ്റൂ, ഫഹ്സ, തേനിൽ മുക്കിയ ബിന്ത് അൽ സഹൻ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "emirati": {
+   "name": "എമിറാത്തി",
+   "description": "കുങ്കുമപ്പൂവും ഏലക്കയും ഉണക്ക നാരങ്ങയും കൊണ്ട് ചോറിനും ഇറച്ചിക്കും മണം പകരുന്ന ഗൾഫ് പാചകം. മച്ച്ബൂസ്, ഹരീസ്, ബലാലീത്ത്, ലുഖൈമാത്ത് എന്നിവ പരമ്പരാഗത ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "moroccan": {
+   "name": "മൊറോക്കൻ",
+   "description": "റാസ് എൽ ഹനൂത്ത് പോലുള്ള മസാലക്കൂട്ടുകളും ഉപ്പിലിട്ട നാരങ്ങയും പതുക്കെയുള്ള വേവിക്കലും അടിസ്ഥാനമായ മണമുള്ള പാചകം. ടജീൻ, കസ്കസ്, ഹരീര സൂപ്പ്, പസ്റ്റില്ല എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "egyptian": {
+   "name": "ഈജിപ്ഷ്യൻ",
+   "description": "ഫാവ ബീൻസ്, പരിപ്പ്, ചോറ്, വെളുത്തുള്ളി എന്നിവയുള്ള, കൂടുതലും സസ്യാധിഷ്ഠിതമായ വയർ നിറയ്ക്കുന്ന പാചകം. കുഷാരി, ഫൂൽ മെദാമിസ്, തഅമിയ, മുലൂഖിയ എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "tunisian": {
+   "name": "ടുണീഷ്യൻ",
+   "description": "ഹരിസ്സയും കാരവേയും ഒലിവ് എണ്ണയും കൊണ്ട് ചൂടുപിടിപ്പിച്ച ഉത്സാഹമുള്ള മെഡിറ്ററേനിയൻ പാചകം. ഷക്ഷൂക്ക, ലബ്‌ലബി കടല സൂപ്പ്, ബ്രിക്ക് പേസ്ട്രികൾ, മീൻ കസ്കസ് എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "ethiopian": {
+   "name": "എത്യോപ്യൻ",
+   "description": "ബെർബെരെയും നിറ്റർ കിബ്ബെയും ചേർത്ത് മസാല നിറച്ച സ്റ്റൂകൾ, പുളിയുള്ള ടെഫ് ഇഞ്ചെറയിൽ വിളമ്പുന്നു. ഡോറോ വാട്ട്, മിസിർ വാട്ട്, ഷിറോ എന്നിവ ക്ലാസിക്കുകളാണ്; നോമ്പിനുള്ള അനേകം സസ്യാഹാര വിഭവങ്ങളും ഉണ്ട്."
+  },
+  "nigerian": {
+   "name": "നൈജീരിയൻ",
+   "description": "തക്കാളി-മുളക് അടിസ്ഥാനവും പാമോയിലും പുകമണമുള്ള മസാലയുമുള്ള കടുപ്പമുള്ള പാചകം. ജൊലോഫ് റൈസ്, എഗൂസി സൂപ്പ്, പെപ്പർ സൂപ്പ്, സൂയ എന്നിവ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "ghanaian": {
+   "name": "ഘാനിയൻ",
+   "description": "കപ്പ, നേന്ത്രക്കായ, കാച്ചിൽ, നിലക്കടല നിറഞ്ഞ സൂപ്പുകൾ എന്നിവയിൽ പടുത്തുയർത്തിയ ആശ്വാസപാചകം. ഫുഫുവിനൊപ്പം നിലക്കടല സൂപ്പ്, റെഡ്-റെഡ് ബീൻസ് സ്റ്റൂ, വാക്യെ, കെലെവെലെ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "senegalese": {
+   "name": "സെനഗലീസ്",
+   "description": "മീൻ, ചോറ്, സവാള, നിലക്കടല എന്നിവയുള്ള മണമുള്ള പശ്ചിമാഫ്രിക്കൻ പാചകം. തിയെബുഡിയെൻ, ചിക്കൻ യാസ്സ, നിലക്കടല മാഫെ എന്നിവ ദേശീയ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "kenyan": {
+   "name": "കെനിയൻ",
+   "description": "ചോളം, ഇലക്കറികൾ, ഗ്രിൽ ചെയ്ത ഇറച്ചി എന്നിവ അടിസ്ഥാനമായ, സ്വാഹിലി തീരദേശ മസാലയുള്ള ലളിതവും തൃപ്തികരവുമായ പാചകം. സുകുമ വിക്കിയോടൊപ്പം ഉഗാലി, ന്യാമ ചോമ, പിലാവ് എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "south-african": {
+   "name": "ദക്ഷിണാഫ്രിക്കൻ",
+   "description": "ആഫ്രിക്കൻ, കേപ് മലായ്, ഡച്ച്, ഇന്ത്യൻ സ്വാധീനങ്ങൾ ഇടകലരുന്ന 'മഴവിൽ' പാചകം. ബൊബോട്ടി, ബണ്ണി ചൗ, ചക്കലാക്ക, പാപ്പിനൊപ്പം ബ്രായ് ഇറച്ചി എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "italian": {
+   "name": "ഇറ്റാലിയൻ",
+   "description": "ഒലിവ് എണ്ണയും തക്കാളിയും മുതൽ പഴകിയ ചീസുകൾ വരെ മികച്ച ചേരുവകളെ തിളങ്ങാൻ വിടുന്ന പ്രാദേശിക പാചകം. പാസ്ത, റിസോട്ടോ, പിസ്സ, മിനെസ്ട്രോൺ, ടിറാമിസു എന്നിവ പ്രിയപ്പെട്ട ക്ലാസിക്കുകളാണ്."
+  },
+  "french": {
+   "name": "ഫ്രഞ്ച്",
+   "description": "വെണ്ണ, വൈൻ, ഹെർബുകൾ, ശ്രദ്ധയോടെ ഉണ്ടാക്കുന്ന സോസുകൾ എന്നിവയിൽ പടുത്തുയർത്തിയ, സാങ്കേതികതയ്ക്ക് പ്രാധാന്യമുള്ള പാചകം. കോക്ക് ഓ വാൻ, റാറ്ററ്റൂയി, കീഷ്, ക്രേപ്പ്, ക്രീം ബ്രൂലെ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "spanish": {
+   "name": "സ്പാനിഷ്",
+   "description": "ഒലിവ് എണ്ണ, വെളുത്തുള്ളി, സ്മോക്ക്ഡ് പാപ്രിക്ക, കുങ്കുമപ്പൂവ് എന്നിവയുള്ള കൂട്ടായ്മയുടെ പാചകം. പായെല്ല, ടോർട്ടിയ എസ്പാന്യോല, ഗസ്പാച്ചോ, പങ്കിട്ടു കഴിക്കുന്ന ടപ്പാസ് എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "portuguese": {
+   "name": "പോർച്ചുഗീസ്",
+   "description": "ഉപ്പിട്ട കോഡ്, ഒലിവ് എണ്ണ, വെളുത്തുള്ളി, പിരി-പിരി എന്നിവയുള്ള കടൽ കേന്ദ്രമായ പാചകം. ബക്കാല്യാവ് വിഭവങ്ങൾ, കാൽഡോ വെർഡെ സൂപ്പ്, പാസ്തെയിഷ് ദെ നാറ്റ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "greek": {
+   "name": "ഗ്രീക്ക്",
+   "description": "ഒലിവ് എണ്ണ, നാരങ്ങ, ഒറിഗാനോ, ഫെറ്റ, ധാരാളം പച്ചക്കറികൾ എന്നിവയുള്ള മെഡിറ്ററേനിയൻ പാചകം. മൂസാക്ക, സൂവ്‌ലാക്കി, സ്പാനക്കോപിറ്റ, ഹോറിയാറ്റിക്കി സാലഡ് എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "german": {
+   "name": "ജർമൻ",
+   "description": "റോസ്റ്റുകൾ, സോസേജുകൾ, ഉരുളക്കിഴങ്ങ്, കാബേജ്, ഡംപ്ലിങ്ങുകൾ എന്നിവയുള്ള വയർ നിറയ്ക്കുന്ന പാചകം, കൂടെ അഭിമാനകരമായ ബേക്കിങ് പാരമ്പര്യവും. ഷ്നിറ്റ്സൽ, സോവർബ്രാറ്റൻ, ഷ്പെറ്റ്സ്‌ലെ, പ്രെറ്റ്സൽ എന്നിവ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "british": {
+   "name": "ബ്രിട്ടീഷ്",
+   "description": "റോസ്റ്റുകൾ, പൈകൾ, പുഡ്ഡിങ്ങുകൾ, ചായസമയ ബേക്കുകൾ എന്നിവയുള്ള ആശ്വാസപാചകം. ഫിഷ് ആൻഡ് ചിപ്സ്, ഷെപ്പേർഡ്സ് പൈ, ഞായറാഴ്ച റോസ്റ്റ്, സ്കോണുകൾ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "irish": {
+   "name": "ഐറിഷ്",
+   "description": "ഉരുളക്കിഴങ്ങ്, വെണ്ണ, ആട്ടിറച്ചി, കടൽവിഭവങ്ങൾ എന്നിവ ആഘോഷിക്കുന്ന പോഷകപ്രദമായ പാചകം. ഐറിഷ് സ്റ്റൂ, കോൾക്കാനൺ, ബോക്സ്റ്റി, സോഡ ബ്രെഡ് എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "hungarian": {
+   "name": "ഹംഗേറിയൻ",
+   "description": "പാപ്രിക്ക, സവാള, പന്നിക്കൊഴുപ്പോ എണ്ണയോ എന്നിവയിൽ പടുത്തുയർത്തിയ വയർ നിറയ്ക്കുന്ന പാചകം. ഗൂലാഷ്, ചിക്കൻ പാപ്രിക്കാഷ്, ലാംഗോഷ്, പല തട്ടുള്ള കേക്കുകൾ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "polish": {
+   "name": "പോളിഷ്",
+   "description": "ഡംപ്ലിങ്ങുകൾ, കാബേജ്, ഉരുളക്കിഴങ്ങ്, പുളിയുള്ള പുളിപ്പിച്ച രുചികൾ എന്നിവയുള്ള ആശ്വാസപാചകം. പിയറോഗി, ബിഗോസ്, ഷുറെക് സൂപ്പ്, ഗോവോംപ്കി എന്നിവ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "russian": {
+   "name": "റഷ്യൻ",
+   "description": "ബീറ്റ്റൂട്ട്, കാബേജ്, ബക്ക് വീറ്റ്, ചതകുപ്പ, സോർ ക്രീം എന്നിവയുള്ള തണുത്ത കാലാവസ്ഥയ്ക്കുള്ള വയർ നിറയ്ക്കുന്ന പാചകം. ബോർഷ്, പെൽമെനി, ബ്ലിനി, ബീഫ് സ്ട്രോഗനോഫ് എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "ukrainian": {
+   "name": "യുക്രേനിയൻ",
+   "description": "ബീറ്റ്റൂട്ട്, ധാന്യങ്ങൾ, കാബേജ്, ഉരുളക്കിഴങ്ങ് എന്നിവയുടെ സമ്പന്നമായ വീട്ടുപാചകം. ബോർഷ്, വരേനിക്കി, ഹോലുബ്റ്റ്സി, സിർനിക്കി എന്നിവ പ്രിയപ്പെട്ടവയാണ്."
+  },
+  "georgian": {
+   "name": "ജോർജിയൻ",
+   "description": "വാൾനട്ട്, പുതിയ ഹെർബുകൾ, മാതളനാരങ്ങ, ഖ്മേലി സുനേലി പോലുള്ള മസാലക്കൂട്ടുകൾ എന്നിവയ്ക്ക് പേരുകേട്ട വിരുന്നുപാചകം. ഖച്ചാപുരി, ഖിങ്കാലി, ഫ്ഖാലി, ബദ്രിജാനി എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "nordic": {
+   "name": "നോർഡിക്",
+   "description": "മീൻ, റൈ, കിഴങ്ങുവർഗങ്ങൾ, ഉപ്പിലിടൽ-പുകയിടൽ-അച്ചാറിടൽ വഴിയുള്ള സൂക്ഷിക്കൽ എന്നിവ കേന്ദ്രമായ കാലാനുസൃത സ്കാൻഡിനേവിയൻ പാചകം. ഗ്രാവ്‌ലാക്സ്, മീറ്റ്ബോൾസ്, തുറന്ന സാൻഡ്‌വിച്ചുകൾ, ഏലക്ക ബണ്ണുകൾ എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "dutch": {
+   "name": "ഡച്ച്",
+   "description": "ഉരുളക്കിഴങ്ങ്, ചീസ്, ആശ്വാസം നൽകുന്ന സ്റ്റൂകൾ എന്നിവയുള്ള പ്രായോഗികവും വയർ നിറയ്ക്കുന്നതുമായ പാചകം. സ്റ്റാംപ്പോട്ട്, എർവ്റ്റൻസൂപ്പ്, പൊഫെർട്ട്യെസ്, സ്ട്രൂപ്‌വാഫൽസ് എന്നിവ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "belgian": {
+   "name": "ബെൽജിയൻ",
+   "description": "ഫ്രഞ്ച് മികവോടെയുള്ള, സ്റ്റൂകളിൽ പലപ്പോഴും ബിയർ ചേർക്കുന്ന വയർ നിറയ്ക്കുന്ന പാചകം. മൂൾ-ഫ്രിറ്റ്, കാർബണാഡ് ഫ്ലാമൻഡ്, വാഫിളുകൾ, മികച്ച ചോക്ലേറ്റ് എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "austrian": {
+   "name": "ഓസ്ട്രിയൻ",
+   "description": "ബ്രെഡ്പൊടിയിൽ പൊതിഞ്ഞ ഇറച്ചി, ഡംപ്ലിങ്ങുകൾ, ഗംഭീരമായ പേസ്ട്രികൾ എന്നിവയ്ക്ക് പ്രശസ്തമായ കോഫി ഹൗസ് പാചകം. വീനർ ഷ്നിറ്റ്സൽ, ടാഫൽഷ്പിറ്റ്സ്, ആപ്പിൾ സ്ട്രൂഡൽ, സാഖർടോർട്ടെ എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "swiss": {
+   "name": "സ്വിസ്",
+   "description": "ചീസ്, ഉരുളക്കിഴങ്ങ്, പാലുൽപ്പന്നങ്ങൾ എന്നിവയെ ചുറ്റിപ്പറ്റിയുള്ള ആൽപൈൻ പാചകം. ഫോണ്ട്യൂ, റാക്ലെറ്റ്, റോസ്റ്റി, ബിർഖർ മ്യൂസ്‌ലി എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "american": {
+   "name": "അമേരിക്കൻ",
+   "description": "ആശ്വാസഭക്ഷണങ്ങളുടെയും പ്രാദേശിക പാരമ്പര്യങ്ങളുടെയും ഒരു സങ്കലനം. ബർഗറുകൾ, മാക് ആൻഡ് ചീസ്, പാൻകേക്കുകൾ, ചില്ലി, ആപ്പിൾ പൈ എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "southern-us": {
+   "name": "തെക്കൻ അമേരിക്കൻ",
+   "description": "പതുക്കെ വേവിച്ച ഇലക്കറികൾ, ചോളപ്പൊടി, ബട്ടർമിൽക്ക്, പുകമണമുള്ള ബാർബിക്യൂ എന്നിവയുള്ള ഹൃദ്യമായ പാചകം. ഫ്രൈഡ് ചിക്കൻ, ഗ്രേവിയോടു കൂടിയ ബിസ്കറ്റ്, കോൺബ്രെഡ്, പീച്ച് കോബ്ലർ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "cajun-creole": {
+   "name": "കേജണും ക്രിയോളും",
+   "description": "ഇരുണ്ട റൂവും സവാള, സെലറി, കാപ്സിക്കം എന്ന 'ഹോളി ട്രിനിറ്റി'യും അടിസ്ഥാനമായ ലൂസിയാന പാചകം. ഗംബോ, ജംബലായ, എറ്റൂഫേ, റെഡ് ബീൻസ് ആൻഡ് റൈസ് എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "canadian": {
+   "name": "കനേഡിയൻ",
+   "description": "ഫ്രഞ്ച്, ബ്രിട്ടീഷ്, തദ്ദേശീയ വേരുകളും മേപ്പിളിനോടുള്ള ഇഷ്ടവും രൂപപ്പെടുത്തിയ വയർ നിറയ്ക്കുന്ന പാചകം. പൂട്ടീൻ, ടൂർട്ടിയേർ, ബട്ടർ ടാർട്ടുകൾ, നനൈമോ ബാറുകൾ എന്നിവ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "mexican": {
+   "name": "മെക്സിക്കൻ",
+   "description": "ചോളമാവ്, ബീൻസ്, പുതിയതും ഉണക്കിയതുമായ അനേകം മുളകുകൾ എന്നിവയിൽ പടുത്തുയർത്തിയ ഉണർവുള്ള പാചകം. ടാക്കോ, എൻചിലാഡ, മോലെ, ടമാലെ, പോസോലെ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "cuban": {
+   "name": "ക്യൂബൻ",
+   "description": "സോഫ്രിറ്റോ, ജീരകം, നാരങ്ങാവർഗങ്ങൾ, വെളുത്തുള്ളി എന്നിവയിൽ പടുത്തുയർത്തിയ രുചികരമായ കരീബിയൻ പാചകം. റോപ്പ വിയേഹ, കറുത്ത ബീൻസും ചോറും, ലെചോൺ അസാഡോ, ക്യൂബൻ സാൻഡ്‌വിച്ച് എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "jamaican": {
+   "name": "ജമൈക്കൻ",
+   "description": "സ്കോച്ച് ബോണറ്റ് മുളക്, സർവസുഗന്ധി, തൈം എന്നിവ തീ പകരുന്ന കടുപ്പമുള്ള ദ്വീപുപാചകം. ജെർക്ക് ചിക്കൻ, അക്കീ ആൻഡ് സാൾട്ട്ഫിഷ്, കറി ഗോട്ട്, റൈസ് ആൻഡ് പീസ് എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "peruvian": {
+   "name": "പെറുവിയൻ",
+   "description": "ആൻഡിയൻ ചേരുവകളെ സ്പാനിഷ്, ചൈനീസ്, ജപ്പാനീസ് സ്വാധീനങ്ങളുമായി ചേർക്കുന്ന, ആഹി മുളകും ലൈമും തെളിച്ചം നൽകുന്ന വൈവിധ്യമാർന്ന പാചകം. സെവിച്ചെ, ലോമോ സാൾട്ടാഡോ, ആഹി ദെ ഗായിന, കൗസ എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "brazilian": {
+   "name": "ബ്രസീലിയൻ",
+   "description": "കറുത്ത ബീൻസ്, കപ്പ, തേങ്ങ എന്നിവയുള്ള, തദ്ദേശീയ, പോർച്ചുഗീസ്, ആഫ്രിക്കൻ പാരമ്പര്യങ്ങളിൽ വേരൂന്നിയ ഉദാരമായ പാചകം. ഫെയ്ജോവാഡ, പാവോ ദെ കെയ്ജോ, മൊക്വേക്ക, ബ്രിഗദെയ്റോ എന്നിവ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "argentine": {
+   "name": "അർജന്റീനിയൻ",
+   "description": "വിറകടുപ്പിൽ ചുട്ട ബീഫിനും ഹെർബ് നിറഞ്ഞ ചിമിചുറിക്കും പ്രശസ്തമായ ഗ്രിൽ കേന്ദ്രീകൃത പാചകം. അസാഡോ, എംപനാഡ, മിലനേസ, ദുൽസെ ദെ ലെചെ മധുരങ്ങൾ എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "colombian": {
+   "name": "കൊളംബിയൻ",
+   "description": "ചോളം, നേന്ത്രക്കായ, ബീൻസ്, ഉഷ്ണമേഖലാ പഴങ്ങൾ എന്നിവയുള്ള വയർ നിറയ്ക്കുന്ന പാചകം. അരേപ്പ, അഹിയാക്കോ, ബന്ദേഹ പൈസ, എംപനാഡ എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "chilean": {
+   "name": "ചിലിയൻ",
+   "description": "കടൽവിഭവങ്ങൾ, ചോളം, പുതിയ സൽസകൾ എന്നിവയുള്ള തീരദേശ-താഴ്വര പാചകം. പാസ്റ്റൽ ദെ ചോക്ലോ, എംപനാഡാസ് ദെ പിനോ, കസുവേല, പെബ്രെ എന്നിവ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "venezuelan": {
+   "name": "വെനസ്വേലൻ",
+   "description": "കല്ലിൽ ചുട്ടെടുക്കുന്ന അരേപ്പ കേന്ദ്രമായ ചോളാധിഷ്ഠിത പാചകം. പബെല്യോൻ ക്രിയോയോ, കച്ചാപ്പ, ടെക്വേന്യോസ്, ഉത്സവകാല അയാക്ക എന്നിവ മുഖമുദ്രകളാണ്."
+  },
+  "australian": {
+   "name": "ഓസ്ട്രേലിയൻ",
+   "description": "ബ്രിട്ടീഷ് വേരുകളെ മെഡിറ്ററേനിയൻ, ഏഷ്യൻ രുചികളുമായും ധാരാളം ബാർബിക്യൂവുമായും ചേർക്കുന്ന അയഞ്ഞ ശൈലിയിലുള്ള പാചകം. മീറ്റ് പൈ, ലാമിങ്ടൺ, പാവ്‌ലോവ, ഗ്രിൽ ചെയ്ത കടൽവിഭവങ്ങൾ എന്നിവ ഇഷ്ടവിഭവങ്ങളാണ്."
+  },
+  "new-zealand": {
+   "name": "ന്യൂസിലൻഡ്",
+   "description": "ആട്ടിറച്ചി, കടൽവിഭവങ്ങൾ, പാലുൽപ്പന്നങ്ങൾ എന്നിവയുടെ പുതുമയുള്ള പാചകം, കൂടെ മാവോരി മണ്ണടുപ്പ് പാരമ്പര്യങ്ങളും. ഹാങ്കി, റോസ്റ്റ് ലാമ്പ്, പാവ്‌ലോവ, ഹോക്കി പോക്കി ഐസ്ക്രീം എന്നിവ ക്ലാസിക്കുകളാണ്."
+  },
+  "fijian": {
+   "name": "ഫിജിയൻ",
+   "description": "തേങ്ങ, കിഴങ്ങുകൾ, പുതിയ മീൻ എന്നിവയുടെ ദ്വീപുപാചകം, ഇന്തോ-ഫിജിയൻ കറികളുടെ ശക്തമായ സ്വാധീനത്തോടെ. കൊക്കോഡ, ലോവോ മണ്ണടുപ്പ് വിരുന്നുകൾ, കറിയോടൊപ്പം റൊട്ടി എന്നിവ മുഖമുദ്രകളാണ്."
+  }
+ },
+ "substitutions": {
+  "sub_curd": {
+   "options": [
+    "ഗ്രീക്ക് യോഗർട്ടിൽ (കട്ടത്തൈര്) അല്പം വെള്ളമോ പാലോ ചേർത്ത് അയവാക്കുക.",
+    "മാരിനേഡിന്: 1 കപ്പ് പാൽ + 1 ടേബിൾസ്പൂൺ ചെറുനാരങ്ങാനീര്, 10 മിനിറ്റ് വെക്കുക.",
+    "പാലുൽപ്പന്നമില്ലാതെ: കട്ടിയുള്ള തേങ്ങാപ്പാലിൽ അല്പം ലൈം നീര് പിഴിഞ്ഞത്."
+   ]
+  },
+  "sub_greek_yogurt": {
+   "options": [
+    "സാധാരണ തൈര് മസ്‌ലിൻ തുണിയിൽ കെട്ടി 2-3 മണിക്കൂർ തൂക്കിയിട്ട് വെള്ളം വാർത്തുകളയുക."
+   ]
+  },
+  "sub_ghee": {
+   "options": [
+    "ഉപ്പില്ലാത്ത വെണ്ണ: നുര അടങ്ങുന്നതുവരെ ചെറുതീയിൽ ഉരുക്കിയാൽ നട്ടിന്റെ മണമുള്ള രുചി കിട്ടും.",
+    "താളിക്കാൻ സാധാരണ എണ്ണ മതി; രുചി അല്പം കുറയും.",
+    "വീഗൻ: വെളിച്ചെണ്ണ, പ്രത്യേകിച്ച് തെക്കേ ഇന്ത്യൻ വിഭവങ്ങളിൽ."
+   ]
+  },
+  "sub_butter": {
+   "options": [
+    "അതിന്റെ 3/4 അളവ് നെയ്യ് ഉപയോഗിക്കുക.",
+    "വഴറ്റാൻ: ഒലിവ് എണ്ണയോ സാധാരണ എണ്ണയോ."
+   ]
+  },
+  "sub_unsalted_butter": {
+   "options": [
+    "ഉപ്പുള്ള വെണ്ണ ഉപയോഗിക്കാം, പക്ഷേ ഓരോ 50 ഗ്രാമിനും പാചകക്കുറിപ്പിലെ ഉപ്പ് ഒരു നുള്ള് കുറയ്ക്കുക."
+   ]
+  },
+  "sub_fresh_cream": {
+   "options": [
+    "1/4 കപ്പ് ക്രീമിന് പകരം ചൂടുവെള്ളത്തിൽ കുതിർത്ത 2 ടേബിൾസ്പൂൺ കശുവണ്ടി 3 ടേബിൾസ്പൂൺ പാലിനൊപ്പം അരയ്ക്കുക.",
+    "പാലുൽപ്പന്നമില്ലാത്ത കറിക്ക് കട്ടിയുള്ള തേങ്ങാ ക്രീം (ഒന്നാം പാൽ).",
+    "1 ടേബിൾസ്പൂൺ ഉരുക്കിയ വെണ്ണ 3 ടേബിൾസ്പൂൺ പാലിൽ നന്നായി അടിച്ചുചേർക്കുക (വിപ്പ് ചെയ്യാൻ പറ്റില്ല)."
+   ]
+  },
+  "sub_heavy_cream": {
+   "options": [
+    "പാചകത്തിന് ഫ്രഷ് ക്രീം മതി; വിപ്പ് ചെയ്യാൻ കുറഞ്ഞത് 30% കൊഴുപ്പ് വേണം.",
+    "സോസുകൾക്ക് 1 ഭാഗം ഉരുക്കിയ വെണ്ണ 3 ഭാഗം പാലുമായി യോജിപ്പിക്കുക."
+   ]
+  },
+  "sub_coconut_milk": {
+   "options": [
+    "1 കപ്പ് ചിരകിയ തേങ്ങ 1 കപ്പ് ഇളംചൂടുവെള്ളവുമായി അരച്ച് പിഴിഞ്ഞെടുക്കുക.",
+    "1 ടേബിൾസ്പൂൺ ഉണക്കത്തേങ്ങ 1/2 കപ്പ് ചൂടുവെള്ളത്തിൽ അരച്ച് അരിച്ചെടുക്കുക.",
+    "വീഗൻ നിർബന്ധമില്ലെങ്കിൽ: പാലിൽ അല്പം ക്രീം; രുചി മാറും."
+   ]
+  },
+  "sub_coconut_cream": {
+   "options": [
+    "ഒരു ടിൻ തേങ്ങാപ്പാൽ ഫ്രിഡ്ജിൽ തണുപ്പിച്ച് മുകളിലെ കട്ടിയുള്ള പാളി കോരിയെടുക്കുക."
+   ]
+  },
+  "sub_coconut": {
+   "options": [
+    "ഉണക്കത്തേങ്ങ ഇളംചൂടുവെള്ളത്തിൽ 10 മിനിറ്റ് കുതിർത്തത്."
+   ]
+  },
+  "sub_desiccated_coconut": {
+   "options": [
+    "ചിരകിയ പച്ചത്തേങ്ങ ചെറുതീയിൽ വെറും ചട്ടിയിൽ ഉണക്കിയെടുക്കുക."
+   ]
+  },
+  "sub_paneer": {
+   "options": [
+    "ഉറപ്പുള്ള ടോഫു, 20 മിനിറ്റ് അമർത്തി വെള്ളം കളഞ്ഞത് (വീഗൻ).",
+    "വീട്ടിൽ ഉണ്ടാക്കാം: 1 ലിറ്റർ പാൽ തിളപ്പിച്ച് 2 ടേബിൾസ്പൂൺ ചെറുനാരങ്ങാനീര് ചേർത്ത് പിരിച്ച്, അരിച്ച് 1 മണിക്കൂർ അമർത്തിവെക്കുക."
+   ]
+  },
+  "sub_chhena": {
+   "options": [
+    "പുതിയ പനീർ പൊടിച്ച് മിനുസമാകുന്നതുവരെ കുഴയ്ക്കുക."
+   ]
+  },
+  "sub_khoya": {
+   "options": [
+    "1 കപ്പ് പാൽപ്പൊടി 1/4 കപ്പ് പാലും 1 ടേബിൾസ്പൂൺ നെയ്യുമായി മാവുപോലെ ആകുന്നതുവരെ വരട്ടുക.",
+    "കണ്ടൻസ്ഡ് മിൽക്ക് ചട്ടിയിൽ കുറുകുന്നതുവരെ വറ്റിക്കുക (ചേർക്കുന്ന പഞ്ചസാര കുറയ്ക്കുക)."
+   ]
+  },
+  "sub_condensed_milk": {
+   "options": [
+    "2 കപ്പ് പാൽ 1/2 കപ്പ് പഞ്ചസാരയുമായി ഏകദേശം 3/4 കപ്പ് ആകുന്നതുവരെ വറ്റിക്കുക."
+   ]
+  },
+  "sub_evaporated_milk": {
+   "options": [
+    "പാൽ ഏകദേശം പകുതിയാകുന്നതുവരെ ചെറുതീയിൽ വറ്റിക്കുക."
+   ]
+  },
+  "sub_feta": {
+   "options": [
+    "പൊടിച്ച പനീറിൽ ഒരു നുള്ള് ഉപ്പും അല്പം ചെറുനാരങ്ങാനീരും."
+   ]
+  },
+  "sub_ricotta": {
+   "options": [
+    "പുതിയ പനീറോ ഛെനയോ പൊടിച്ചത്."
+   ]
+  },
+  "sub_cream_cheese": {
+   "options": [
+    "കട്ടത്തൈര് ഒരു നുള്ള് ഉപ്പ് ചേർത്ത് മിനുസമാകുന്നതുവരെ അടിക്കുക."
+   ]
+  },
+  "sub_mozzarella": {
+   "options": [
+    "പ്രോസസ്ഡ് ചീസ് ഏതാണ്ട് അതുപോലെ ഉരുകും; ഉപ്പുരസം കൂടുതലായിരിക്കും."
+   ]
+  },
+  "sub_egg": {
+   "options": [
+    "ചേർത്തുപിടിക്കാൻ: ഒരു മുട്ടയ്ക്ക് 1 ടേബിൾസ്പൂൺ ഫ്ലാക്സ് സീഡ് പൊടിയോ കടലമാവോ + 3 ടേബിൾസ്പൂൺ വെള്ളം.",
+    "ബേക്കിങ്ങിന്: ഒരു മുട്ടയ്ക്ക് 1/4 കപ്പ് തൈര്.",
+    "മധുരമുള്ള ബേക്കിങ്ങിന്: ഒരു മുട്ടയ്ക്ക് 1/4 കപ്പ് ഉടച്ച പഴുത്ത പഴം."
+   ]
+  },
+  "sub_egg_yolk": {
+   "options": [
+    "കസ്റ്റാർഡ് കുറുക്കാൻ 1 ടേബിൾസ്പൂൺ കോൺഫ്ലോർ + 1 ടേബിൾസ്പൂൺ ഫ്രഷ് ക്രീം."
+   ]
+  },
+  "sub_mayonnaise": {
+   "options": [
+    "കട്ടത്തൈരിൽ ഒരു നുള്ള് ഉപ്പും കടുക് സോസും ചെറുനാരങ്ങാനീരും."
+   ]
+  },
+  "sub_milk": {
+   "options": [
+    "പാലുൽപ്പന്നമില്ലാതെ: നേർത്ത തേങ്ങാപ്പാലോ സോയ പാലോ.",
+    "വെള്ളത്തിൽ ഒരു സ്പൂൺ ക്രീം."
+   ]
+  },
+  "sub_onion": {
+   "options": [
+    "ചുവന്നുള്ളി, ഒരു സവാളയ്ക്ക് ഏകദേശം 3 എണ്ണം; മധുരം കൂടും.",
+    "ജൈന/വ്രതം: അളവിന് ചിരകിയ കാബേജോ പച്ച പപ്പായയോ, രുചിക്ക് ഒരു നുള്ള് കായം."
+   ]
+  },
+  "sub_red_onion": {
+   "options": [
+    "സാലഡിന് സാധാരണ സവാള 10 മിനിറ്റ് തണുത്ത വെള്ളത്തിൽ ഇട്ടുവെക്കുക."
+   ]
+  },
+  "sub_shallot": {
+   "options": [
+    "സവാള, 3 ചുവന്നുള്ളിക്ക് ഏകദേശം 1 ചെറിയ സവാള."
+   ]
+  },
+  "sub_spring_onion": {
+   "options": [
+    "അലങ്കരിക്കാൻ ചൈവ്സ്.",
+    "പാചകത്തിന് നേർമയായി അരിഞ്ഞ സവാള."
+   ]
+  },
+  "sub_leek": {
+   "options": [
+    "സ്പ്രിങ് ഒണിയന്റെ വെള്ളയും ഇളംപച്ചയുമായ ഭാഗങ്ങൾ."
+   ]
+  },
+  "sub_garlic": {
+   "options": [
+    "ജൈന/വെളുത്തുള്ളി ഇല്ലാതെ: ചൂടുള്ള എണ്ണയിൽ ഒരു നുള്ള് കായം മൂപ്പിച്ചത്.",
+    "ഒരു അല്ലിക്ക് 1/8 ടീസ്പൂൺ വെളുത്തുള്ളിപ്പൊടി."
+   ]
+  },
+  "sub_ginger": {
+   "options": [
+    "ഒരിഞ്ച് ഇഞ്ചിക്ക് 1/4 ടീസ്പൂൺ ചുക്കുപൊടി."
+   ]
+  },
+  "sub_ginger_garlic_paste": {
+   "options": [
+    "ഇഞ്ചിയും വെളുത്തുള്ളിയും തുല്യ അളവിൽ അല്പം വെള്ളം ചേർത്ത് അരയ്ക്കുക."
+   ]
+  },
+  "sub_dry_ginger_powder": {
+   "options": [
+    "നേർമയായി ചുരണ്ടിയ ഇഞ്ചി, 1/4 ടീസ്പൂൺ പൊടിക്ക് 1 ടീസ്പൂൺ."
+   ]
+  },
+  "sub_galangal": {
+   "options": [
+    "ഇഞ്ചിയും അല്പം ലൈം നീരും."
+   ]
+  },
+  "sub_lemongrass": {
+   "options": [
+    "ലൈമിന്റെ തൊലി ചുരണ്ടിയതും അല്പം ലൈം നീരും."
+   ]
+  },
+  "sub_kaffir_lime_leaves": {
+   "options": [
+    "ലൈം തൊലി ചുരണ്ടിയത്, 2 ഇലയ്ക്ക് 1/2 ടീസ്പൂൺ.",
+    "ഒരു വഴനയിലയും ലൈം തൊലി ചുരണ്ടിയതും."
+   ]
+  },
+  "sub_tomato": {
+   "options": [
+    "തക്കാളി പേസ്റ്റ്, ഒരു ഇടത്തരം തക്കാളിക്ക് 1 ടേബിൾസ്പൂണും അല്പം വെള്ളവും.",
+    "തക്കാളിയില്ലാതെ പുളിരുചിക്ക്: തൈരോ പുളിയോ."
+   ]
+  },
+  "sub_tomato_paste": {
+   "options": [
+    "അരിഞ്ഞ 3 തക്കാളി കട്ടിയാകുകയും നിറം കടുക്കുകയും ചെയ്യുന്നതുവരെ വേവിച്ച് വറ്റിക്കുക."
+   ]
+  },
+  "sub_cherry_tomato": {
+   "options": [
+    "സാധാരണ തക്കാളി, അല്ലികളായി മുറിച്ചത്."
+   ]
+  },
+  "sub_tomato_ketchup": {
+   "options": [
+    "തക്കാളി പേസ്റ്റിൽ അല്പം പഞ്ചസാരയും വിനാഗിരിയും."
+   ]
+  },
+  "sub_green_chili": {
+   "options": [
+    "ഒരു മുളകിന് 1/4 ടീസ്പൂൺ മുളകുപൊടി.",
+    "ഹാലപീന്യോ, എരിവ് കുറവും കാമ്പ് കൂടുതലും."
+   ]
+  },
+  "sub_bird_eye_chili": {
+   "options": [
+    "പച്ചമുളക്; അതേ എരിവിന് കൂടുതൽ എണ്ണം ചേർക്കുക."
+   ]
+  },
+  "sub_jalapeno": {
+   "options": [
+    "കുരു കളഞ്ഞ പച്ചമുളക്."
+   ]
+  },
+  "sub_fresh_red_chili": {
+   "options": [
+    "ചൂടുവെള്ളത്തിൽ കുതിർത്ത വറ്റൽമുളക്."
+   ]
+  },
+  "sub_dried_red_chili": {
+   "options": [
+    "ഒരു മുളകിന് 1/4 ടീസ്പൂൺ ചതച്ച മുളക്."
+   ]
+  },
+  "sub_kashmiri_chili_powder": {
+   "options": [
+    "അധികം എരിവില്ലാതെ നിറത്തിന് 3 ഭാഗം പാപ്രിക്ക + 1 ഭാഗം മുളകുപൊടി."
+   ]
+  },
+  "sub_kashmiri_dried_chili": {
+   "options": [
+    "ബ്യാഡ്ഗിയോ എരിവ് കുറഞ്ഞ ഏതെങ്കിലും വറ്റൽമുളകോ.",
+    "നിറത്തിന് പാപ്രിക്ക."
+   ]
+  },
+  "sub_red_chili_powder": {
+   "options": [
+    "ചതച്ച മുളക് നേർമയായി പൊടിച്ചത്.",
+    "മിതമായ നിറത്തിന് പാപ്രിക്ക."
+   ]
+  },
+  "sub_paprika": {
+   "options": [
+    "കാശ്മീരി മുളകുപൊടി."
+   ]
+  },
+  "sub_aleppo_pepper": {
+   "options": [
+    "പാപ്രിക്കയിൽ ഒരു നുള്ള് ചതച്ച മുളക് ചേർക്കുക."
+   ]
+  },
+  "sub_gochugaru": {
+   "options": [
+    "കാശ്മീരി മുളകുപൊടിയിൽ ഒരു നുള്ള് ചതച്ച മുളക്."
+   ]
+  },
+  "sub_gochujang": {
+   "options": [
+    "മിസോയോ ഡോൻജാങ്ങോ മുളകുപൊടിയും അല്പം പഞ്ചസാരയുമായി യോജിപ്പിച്ചത്."
+   ]
+  },
+  "sub_sriracha": {
+   "options": [
+    "ചില്ലി ഗാർലിക് സോസ്, അല്ലെങ്കിൽ ചുവന്ന മുളക് വെളുത്തുള്ളിയും വിനാഗിരിയും പഞ്ചസാരയും ചേർത്ത് അരച്ചത്."
+   ]
+  },
+  "sub_chili_oil": {
+   "options": [
+    "1/2 കപ്പ് എണ്ണ ചൂടാക്കി 2 ടേബിൾസ്പൂൺ ചതച്ച മുളകിനും ചതച്ച ഒരു വെളുത്തുള്ളി അല്ലിക്കും മുകളിൽ ഒഴിക്കുക."
+   ]
+  },
+  "sub_garam_masala": {
+   "options": [
+    "1 കഷണം കറുവപ്പട്ട, 6 ഗ്രാമ്പൂ, 6 ഏലക്ക, 1 ടീസ്പൂൺ ജീരകം, 1 ടീസ്പൂൺ കുരുമുളക് എന്നിവ പൊടിക്കുക."
+   ]
+  },
+  "sub_cumin_powder": {
+   "options": [
+    "ജീരകം വെറും ചട്ടിയിൽ വറുത്ത് പൊടിക്കുക."
+   ]
+  },
+  "sub_roasted_cumin_powder": {
+   "options": [
+    "ജീരകം നിറം കടുക്കുന്നതുവരെ വെറും ചട്ടിയിൽ വറുത്ത് പൊടിക്കുക."
+   ]
+  },
+  "sub_coriander_powder": {
+   "options": [
+    "മല്ലി പൊടിക്കുക."
+   ]
+  },
+  "sub_cardamom_powder": {
+   "options": [
+    "ഏലക്കയുടെ കുരു അല്പം പഞ്ചസാരയോടൊപ്പം പൊടിക്കുക."
+   ]
+  },
+  "sub_green_cardamom": {
+   "options": [
+    "3 ഏലക്കയ്ക്ക് 1/4 ടീസ്പൂൺ ഏലക്കപ്പൊടി."
+   ]
+  },
+  "sub_cinnamon_powder": {
+   "options": [
+    "കറുവപ്പട്ട പൊടിക്കുക."
+   ]
+  },
+  "sub_cinnamon_stick": {
+   "options": [
+    "ഒരു കഷണത്തിന് 1/2 ടീസ്പൂൺ കറുവപ്പട്ടപ്പൊടി, പാചകത്തിന്റെ അവസാനഘട്ടത്തിൽ ചേർക്കുക."
+   ]
+  },
+  "sub_fennel_powder": {
+   "options": [
+    "പെരുംജീരകം പൊടിക്കുക."
+   ]
+  },
+  "sub_black_pepper": {
+   "options": [
+    "കുരുമുളക് ചതയ്ക്കുക.",
+    "വെള്ളക്കുരുമുളക്, അല്പം കുറച്ച്."
+   ]
+  },
+  "sub_white_pepper": {
+   "options": [
+    "കുരുമുളക്; കറുത്ത തരികൾ കാണാം."
+   ]
+  },
+  "sub_asafoetida": {
+   "options": [
+    "ഒഴിവാക്കാം; അനുവദനീയമെങ്കിൽ അല്പം കൂടുതൽ വെളുത്തുള്ളിയോ സവാളയോ ചേർക്കുക."
+   ]
+  },
+  "sub_amchur": {
+   "options": [
+    "അവസാനം ചെറുനാരങ്ങാനീര്, 1/2 ടീസ്പൂൺ ആംചൂറിന് 1 ടീസ്പൂൺ.",
+    "അല്പം പുളി പിഴിഞ്ഞത്."
+   ]
+  },
+  "sub_anardana": {
+   "options": [
+    "ആംചൂർ, പകുതി അളവ്.",
+    "മാതളനാരങ്ങ സിറപ്പ്, ഏതാനും തുള്ളി."
+   ]
+  },
+  "sub_chaat_masala": {
+   "options": [
+    "ആംചൂർ, വറുത്ത ജീരകപ്പൊടി, കറുത്ത ഉപ്പ്, ഒരു നുള്ള് കുരുമുളകുപൊടി എന്നിവ യോജിപ്പിക്കുക."
+   ]
+  },
+  "sub_black_salt": {
+   "options": [
+    "സാധാരണ ഉപ്പ്; ഗന്ധകത്തിന്റെ മണം ഉണ്ടാകില്ല."
+   ]
+  },
+  "sub_rock_salt": {
+   "options": [
+    "സാധാരണ ഉപ്പ് (വ്രതത്തിന് പറ്റില്ല)."
+   ]
+  },
+  "sub_kasuri_methi": {
+   "options": [
+    "പുതിയ ഉലുവയില, ഒരു ചെറിയ പിടി.",
+    "ഒരു നുള്ള് ഉലുവ വറുത്ത് ചതച്ചത്."
+   ]
+  },
+  "sub_fenugreek_leaves": {
+   "options": [
+    "കസൂരി മേത്തി, ഒരു കപ്പ് ഇലയ്ക്ക് 1 ടേബിൾസ്പൂൺ.",
+    "പാലക് ചീരയും ഒരു നുള്ള് ഉലുവയും."
+   ]
+  },
+  "sub_curry_leaves": {
+   "options": [
+    "യഥാർത്ഥ പകരക്കാരനില്ല; ഒഴിവാക്കുകയോ ഒരു വഴനയിലയും ലൈം തൊലിയും ചേർക്കുകയോ ചെയ്യാം."
+   ]
+  },
+  "sub_coriander_leaves": {
+   "options": [
+    "നിറത്തിന് പാഴ്സ്‌ലി.",
+    "പുതിനയില, കുറച്ച്."
+   ]
+  },
+  "sub_parsley": {
+   "options": [
+    "മല്ലിയില."
+   ]
+  },
+  "sub_mint_leaves": {
+   "options": [
+    "ഉണക്കിയ പുതിന, 1/4 കപ്പ് പുതിയ ഇലയ്ക്ക് 1 ടീസ്പൂൺ."
+   ]
+  },
+  "sub_dried_mint": {
+   "options": [
+    "പുതിയ പുതിനയില, 3 ഇരട്ടി അളവ്."
+   ]
+  },
+  "sub_thai_basil": {
+   "options": [
+    "പുതിനയിലയും മല്ലിയിലയും."
+   ]
+  },
+  "sub_dill": {
+   "options": [
+    "പെരുംജീരകച്ചെടിയുടെ ഇലയോ ഒരു നുള്ള് പെരുംജീരകമോ."
+   ]
+  },
+  "sub_sumac": {
+   "options": [
+    "ചെറുനാരങ്ങയുടെ തൊലി ചുരണ്ടിയതും ഒരു നുള്ള് ഉപ്പും.",
+    "ആംചൂർ, അല്പം."
+   ]
+  },
+  "sub_zaatar": {
+   "options": [
+    "ഉണക്കിയ പുതിന, എള്ള്, സുമാക്, ഉപ്പ് എന്നിവ യോജിപ്പിക്കുക."
+   ]
+  },
+  "sub_baharat": {
+   "options": [
+    "കുരുമുളക്, ജീരകം, മല്ലി, കറുവപ്പട്ട, ഗ്രാമ്പൂ, പാപ്രിക്ക എന്നിവ യോജിപ്പിക്കുക."
+   ]
+  },
+  "sub_five_spice_powder": {
+   "options": [
+    "തക്കോലം, ഗ്രാമ്പൂ, കറുവപ്പട്ട, പെരുംജീരകം, സിച്ചുവാൻ കുരുമുളകോ സാധാരണ കുരുമുളകോ എന്നിവ പൊടിക്കുക."
+   ]
+  },
+  "sub_sichuan_peppercorns": {
+   "options": [
+    "കുരുമുളകും ചെറുനാരങ്ങാത്തൊലിയും; തരിപ്പ് ഉണ്ടാകില്ല."
+   ]
+  },
+  "sub_saffron": {
+   "options": [
+    "നിറത്തിന് ഒരു നുള്ള് മഞ്ഞൾ (രുചി വ്യത്യസ്തമാകും)."
+   ]
+  },
+  "sub_kewra_water": {
+   "options": [
+    "പനിനീർ, പകുതി അളവ്."
+   ]
+  },
+  "sub_rose_water": {
+   "options": [
+    "കേവ്ഡ വെള്ളം, പകുതി അളവ്.",
+    "മണത്തിന് ഏലക്കപ്പൊടി."
+   ]
+  },
+  "sub_orange_blossom_water": {
+   "options": [
+    "പനിനീർ, പകുതി അളവ്."
+   ]
+  },
+  "sub_vanilla_extract": {
+   "options": [
+    "ഏലക്കപ്പൊടി, ഒരു നുള്ള്."
+   ]
+  },
+  "sub_lemon_juice": {
+   "options": [
+    "ലൈം നീര്.",
+    "വിനാഗിരി, പകുതി അളവ്."
+   ]
+  },
+  "sub_lime_juice": {
+   "options": [
+    "ചെറുനാരങ്ങാനീര്."
+   ]
+  },
+  "sub_lemon": {
+   "options": [
+    "ലൈം."
+   ]
+  },
+  "sub_lime": {
+   "options": [
+    "ചെറുനാരങ്ങ."
+   ]
+  },
+  "sub_tamarind_paste": {
+   "options": [
+    "ഒരു നാരങ്ങാ വലിപ്പത്തിൽ പുളി 1/2 കപ്പ് ചൂടുവെള്ളത്തിൽ കുതിർത്ത് പിഴിഞ്ഞ് അരിച്ചെടുക്കുക.",
+    "ചെറുനാരങ്ങാനീരിൽ ഒരു നുള്ള് ശർക്കര."
+   ]
+  },
+  "sub_tamarind": {
+   "options": [
+    "പുളി പേസ്റ്റ്, ഒരു നാരങ്ങാ വലിപ്പമുള്ള ഉരുളയ്ക്ക് 1 ടേബിൾസ്പൂൺ."
+   ]
+  },
+  "sub_kokum": {
+   "options": [
+    "പുളി പിഴിഞ്ഞത്, അല്പം.",
+    "ആംചൂർ."
+   ]
+  },
+  "sub_kudampuli": {
+   "options": [
+    "പുളി പിഴിഞ്ഞത്.",
+    "കോകം."
+   ]
+  },
+  "sub_raw_mango": {
+   "options": [
+    "ആംചൂറും പുളിരുചിക്ക് അല്പം വാളൻപുളിയും."
+   ]
+  },
+  "sub_pomegranate_molasses": {
+   "options": [
+    "പുളി പേസ്റ്റിൽ അല്പം തേൻ."
+   ]
+  },
+  "sub_white_vinegar": {
+   "options": [
+    "റൈസ് വിനാഗിരി.",
+    "ചെറുനാരങ്ങാനീര്."
+   ]
+  },
+  "sub_rice_vinegar": {
+   "options": [
+    "വിനാഗിരിയിൽ അല്പം വെള്ളവും ഒരു നുള്ള് പഞ്ചസാരയും ചേർത്ത് നേർപ്പിക്കുക."
+   ]
+  },
+  "sub_black_vinegar": {
+   "options": [
+    "റൈസ് വിനാഗിരിയിൽ ഏതാനും തുള്ളി സോയ സോസും ഒരു നുള്ള് പഞ്ചസാരയും."
+   ]
+  },
+  "sub_mirin": {
+   "options": [
+    "പഞ്ചസാര ചേർത്ത റൈസ് വിനാഗിരി, ഓരോ ടേബിൾസ്പൂൺ മിരിനും 1 ടേബിൾസ്പൂൺ + 1 ടീസ്പൂൺ."
+   ]
+  },
+  "sub_sake": {
+   "options": [
+    "ഷാവോഷിങ് വൈനോ ഒരു നുള്ള് പഞ്ചസാര ചേർത്ത വെള്ളമോ."
+   ]
+  },
+  "sub_shaoxing_wine": {
+   "options": [
+    "ഒഴിവാക്കി, അല്പം സ്റ്റോക്കും ഒരു നുള്ള് പഞ്ചസാരയും ചേർക്കുക (മദ്യമില്ലാതെ).",
+    "സാക്കെ."
+   ]
+  },
+  "sub_soy_sauce": {
+   "options": [
+    "ഗ്ലൂട്ടൻ ഇല്ലാതെ: താമരി.",
+    "ഉപ്പും നിറത്തിന് അല്പം ഡാർക്ക് സോയ സോസും."
+   ]
+  },
+  "sub_dark_soy_sauce": {
+   "options": [
+    "സോയ സോസിൽ അല്പം ബ്രൗൺ ഷുഗർ."
+   ]
+  },
+  "sub_fish_sauce": {
+   "options": [
+    "സസ്യാഹാരം: സോയ സോസിൽ ഒരു നുള്ള് ഉപ്പ്."
+   ]
+  },
+  "sub_oyster_sauce": {
+   "options": [
+    "സസ്യാഹാരം: ഹോയ്സിൻ സോസോ അല്പം പഞ്ചസാര ചേർത്ത സോയ സോസോ."
+   ]
+  },
+  "sub_hoisin_sauce": {
+   "options": [
+    "സോയ സോസ്, തേൻ, വെളുത്തുള്ളി, അല്പം പീനട്ട് ബട്ടർ."
+   ]
+  },
+  "sub_doubanjiang": {
+   "options": [
+    "മിസോയിൽ ചതച്ച മുളക്."
+   ]
+  },
+  "sub_doenjang": {
+   "options": [
+    "മിസോ."
+   ]
+  },
+  "sub_miso": {
+   "options": [
+    "ഡോൻജാങ്."
+   ]
+  },
+  "sub_shrimp_paste": {
+   "options": [
+    "ഫിഷ് സോസ്, അല്പം."
+   ]
+  },
+  "sub_dashi": {
+   "options": [
+    "കൊമ്പുവും ബോണിറ്റോ ഫ്ലേക്സും ചൂടുവെള്ളത്തിൽ 10 മിനിറ്റ് ഇട്ടുവെക്കുക.",
+    "സസ്യാഹാരം: കൊമ്പുവും ഉണക്കിയ ഷിറ്റാക്കെ കൂണും വെള്ളത്തിൽ കുതിർത്തത്."
+   ]
+  },
+  "sub_chicken_stock": {
+   "options": [
+    "വെജിറ്റബിൾ സ്റ്റോക്ക്.",
+    "ഒരു നുള്ള് ഉപ്പും വഴറ്റിയ സവാളയും ചേർത്ത വെള്ളം."
+   ]
+  },
+  "sub_vegetable_stock": {
+   "options": [
+    "സവാള, കാരറ്റ്, സെലറി, ഒരു വഴനയില എന്നിവ വെള്ളത്തിൽ 30 മിനിറ്റ് ചെറുതീയിൽ തിളപ്പിക്കുക."
+   ]
+  },
+  "sub_sesame_oil": {
+   "options": [
+    "സാധാരണ എണ്ണയിൽ അല്പം വറുത്ത എള്ളരച്ചത്."
+   ]
+  },
+  "sub_toasted_sesame_oil": {
+   "options": [
+    "എള്ള് വറുത്ത് സാധാരണ എണ്ണയിൽ അരച്ചുചേർക്കുക."
+   ]
+  },
+  "sub_mustard_oil": {
+   "options": [
+    "സാധാരണ എണ്ണയിൽ ഒരു നുള്ള് കടുകുപൊടി."
+   ]
+  },
+  "sub_coconut_oil": {
+   "options": [
+    "സാധാരണ എണ്ണ; തെക്കേ ഇന്ത്യൻ വിഭവങ്ങൾക്ക് മണം അല്പം കുറയും."
+   ]
+  },
+  "sub_olive_oil": {
+   "options": [
+    "സാധാരണ എണ്ണ."
+   ]
+  },
+  "sub_groundnut_oil": {
+   "options": [
+    "സാധാരണ എണ്ണ."
+   ]
+  },
+  "sub_tahini": {
+   "options": [
+    "വറുത്ത എള്ള് അല്പം എണ്ണ ചേർത്ത് അരയ്ക്കുക."
+   ]
+  },
+  "sub_peanut_butter": {
+   "options": [
+    "വറുത്ത നിലക്കടല ഒരു നുള്ള് ഉപ്പ് ചേർത്ത് അരയ്ക്കുക."
+   ]
+  },
+  "sub_jaggery": {
+   "options": [
+    "ബ്രൗൺ ഷുഗർ.",
+    "കരിപ്പട്ടി."
+   ]
+  },
+  "sub_palm_sugar": {
+   "options": [
+    "ശർക്കര.",
+    "ബ്രൗൺ ഷുഗർ."
+   ]
+  },
+  "sub_brown_sugar": {
+   "options": [
+    "പഞ്ചസാരയിൽ അല്പം ശർക്കര."
+   ]
+  },
+  "sub_powdered_sugar": {
+   "options": [
+    "ഒരു കപ്പ് പഞ്ചസാരയ്ക്ക് 1 ടീസ്പൂൺ കോൺഫ്ലോർ ചേർത്ത് പൊടിക്കുക."
+   ]
+  },
+  "sub_honey": {
+   "options": [
+    "ശർക്കരപ്പാനി: ശർക്കര അല്പം വെള്ളത്തിൽ ഉരുക്കുക."
+   ]
+  },
+  "sub_maida": {
+   "options": [
+    "ഗോതമ്പുപൊടി, പക്ഷേ ഘടന കൂടുതൽ കട്ടിയാകും."
+   ]
+  },
+  "sub_atta": {
+   "options": [
+    "പകുതി മൈദയും പകുതി ഗോതമ്പുപൊടിയും."
+   ]
+  },
+  "sub_besan": {
+   "options": [
+    "പൊട്ടുകടല നേർമയായി പൊടിക്കുക."
+   ]
+  },
+  "sub_rice_flour": {
+   "options": [
+    "കുതിർത്ത് ഉണക്കിയ അരി നേർമയായി പൊടിക്കുക."
+   ]
+  },
+  "sub_semolina": {
+   "options": [
+    "നുറുക്ക് ഗോതമ്പ്, അല്പം പൊടിച്ചത്."
+   ]
+  },
+  "sub_cornstarch": {
+   "options": [
+    "അരിപ്പൊടിയോ കപ്പ സ്റ്റാർച്ചോ.",
+    "മൈദ, ഇരട്ടി അളവ്."
+   ]
+  },
+  "sub_tapioca_starch": {
+   "options": [
+    "കോൺഫ്ലോർ."
+   ]
+  },
+  "sub_baking_soda": {
+   "options": [
+    "ബേക്കിങ് പൗഡർ, മൂന്നിരട്ടി അളവ്."
+   ]
+  },
+  "sub_baking_powder": {
+   "options": [
+    "ഓരോ 1 ടീസ്പൂണിനും 1/4 ടീസ്പൂൺ അപ്പക്കാരം + 1/2 ടീസ്പൂൺ ചെറുനാരങ്ങാനീര്."
+   ]
+  },
+  "sub_dry_yeast": {
+   "options": [
+    "റൊട്ടികൾക്ക്: തൈരും ഒരു നുള്ള് അപ്പക്കാരവും."
+   ]
+  },
+  "sub_breadcrumbs": {
+   "options": [
+    "വെള്ള ബ്രെഡ് മൊരിച്ച് പൊടിക്കുക.",
+    "പുറംമൊരിവിന് റവ."
+   ]
+  },
+  "sub_basmati_rice": {
+   "options": [
+    "നീളമുള്ള ഏതെങ്കിലും അരി.",
+    "ജാസ്മിൻ അരി, കൂടുതൽ മൃദുവാകും."
+   ]
+  },
+  "sub_jasmine_rice": {
+   "options": [
+    "ബസ്മതി അരി."
+   ]
+  },
+  "sub_sushi_rice": {
+   "options": [
+    "ജീരകശാല പോലുള്ള കുറിയ മണമുള്ള അരി."
+   ]
+  },
+  "sub_sona_masoori_rice": {
+   "options": [
+    "ഇടത്തരം നീളമുള്ള ഏതെങ്കിലും അരി."
+   ]
+  },
+  "sub_idli_rice": {
+   "options": [
+    "ഏതെങ്കിലും പുഴുങ്ങലരി."
+   ]
+  },
+  "sub_rice_noodles": {
+   "options": [
+    "അരി സേമിയ.",
+    "ഗ്ലാസ് നൂഡിൽസ്."
+   ]
+  },
+  "sub_hakka_noodles": {
+   "options": [
+    "എഗ്ഗ് നൂഡിൽസ്."
+   ]
+  },
+  "sub_egg_noodles": {
+   "options": [
+    "ഹക്ക നൂഡിൽസ് (മുട്ടയില്ലാത്തത്)."
+   ]
+  },
+  "sub_toor_dal": {
+   "options": [
+    "മസൂർ പരിപ്പ്, വേഗം വേവും.",
+    "ചെറുപയർ പരിപ്പ്."
+   ]
+  },
+  "sub_masoor_dal": {
+   "options": [
+    "തുവരപ്പരിപ്പ്, വേവാൻ കൂടുതൽ സമയമെടുക്കും."
+   ]
+  },
+  "sub_chana_dal": {
+   "options": [
+    "മഞ്ഞപ്പട്ടാണി പരിപ്പ്."
+   ]
+  },
+  "sub_chickpeas": {
+   "options": [
+    "ടിന്നിലടച്ച വെള്ളക്കടല, വെള്ളം വാർത്തത്."
+   ]
+  },
+  "sub_canned_chickpeas": {
+   "options": [
+    "ഉണക്ക വെള്ളക്കടല രാത്രി മുഴുവൻ കുതിർത്ത് പ്രഷർ കുക്കറിൽ വേവിക്കുക."
+   ]
+  },
+  "sub_rajma": {
+   "options": [
+    "വൻപയർ."
+   ]
+  },
+  "sub_pav": {
+   "options": [
+    "ബർഗർ ബൺ.",
+    "വെള്ള ബ്രെഡ്."
+   ]
+  },
+  "sub_burger_buns": {
+   "options": [
+    "മൃദുവായ പാവ് ബൺ."
+   ]
+  },
+  "sub_pita_bread": {
+   "options": [
+    "മൃദുവായ ചപ്പാത്തി."
+   ]
+  },
+  "sub_chicken_thigh": {
+   "options": [
+    "ചിക്കൻ ബ്രെസ്റ്റ്; അല്പം കുറച്ച് വേവിക്കുക."
+   ]
+  },
+  "sub_chicken_breast": {
+   "options": [
+    "ചിക്കൻ തുട; കൂടുതൽ നീരുള്ളതാകും."
+   ]
+  },
+  "sub_mutton": {
+   "options": [
+    "ലാമ്പ്.",
+    "സസ്യാഹാരം: ഇടിച്ചക്കയോ കൂണോ."
+   ]
+  },
+  "sub_lamb": {
+   "options": [
+    "മട്ടൻ, കൂടുതൽ നേരം വേവിക്കുക."
+   ]
+  },
+  "sub_mutton_mince": {
+   "options": [
+    "ലാമ്പ് കീമ."
+   ]
+  },
+  "sub_lamb_mince": {
+   "options": [
+    "മട്ടൻ കീമ.",
+    "ചിക്കൻ കീമ."
+   ]
+  },
+  "sub_beef_mince": {
+   "options": [
+    "ലാമ്പ് കീമ.",
+    "ചിക്കൻ കീമ."
+   ]
+  },
+  "sub_pork_mince": {
+   "options": [
+    "അല്പം എണ്ണ ചേർത്ത ചിക്കൻ കീമ."
+   ]
+  },
+  "sub_pork_belly": {
+   "options": [
+    "തൊലിയോടു കൂടിയ ചിക്കൻ തുട."
+   ]
+  },
+  "sub_prawns": {
+   "options": [
+    "ഉറപ്പുള്ള വെള്ള മീൻ കഷണങ്ങളാക്കിയത്.",
+    "സസ്യാഹാരം: പനീറോ ടോഫുവോ."
+   ]
+  },
+  "sub_surmai": {
+   "options": [
+    "അയലയോ കോഡോ പോലുള്ള ഉറപ്പുള്ള ഏതെങ്കിലും മീൻ."
+   ]
+  },
+  "sub_rohu": {
+   "options": [
+    "മുഷിയോ ഏതെങ്കിലും പുഴമീനോ."
+   ]
+  },
+  "sub_pomfret": {
+   "options": [
+    "ചെമ്പല്ലി."
+   ]
+  },
+  "sub_hilsa": {
+   "options": [
+    "അയല."
+   ]
+  },
+  "sub_tofu": {
+   "options": [
+    "പനീർ."
+   ]
+  },
+  "sub_silken_tofu": {
+   "options": [
+    "സാധാരണ ടോഫു, അരച്ചത്."
+   ]
+  },
+  "sub_eggplant": {
+   "options": [
+    "സുക്കിനി."
+   ]
+  },
+  "sub_bottle_gourd": {
+   "options": [
+    "സുക്കിനി.",
+    "കുമ്പളങ്ങ."
+   ]
+  },
+  "sub_raw_papaya": {
+   "options": [
+    "കാബേജോ ചുരയ്ക്കയോ."
+   ]
+  },
+  "sub_raw_banana": {
+   "options": [
+    "ഉരുളക്കിഴങ്ങ്.",
+    "നേന്ത്രപ്പഴം."
+   ]
+  },
+  "sub_plantain": {
+   "options": [
+    "പച്ചക്കായ."
+   ]
+  },
+  "sub_sweet_potato": {
+   "options": [
+    "മത്തങ്ങ."
+   ]
+  },
+  "sub_spinach": {
+   "options": [
+    "ചീര."
+   ]
+  },
+  "sub_gai_lan": {
+   "options": [
+    "ബ്രോക്കോളിയുടെ തണ്ടോ ബോക് ചോയിയോ."
+   ]
+  },
+  "sub_napa_cabbage": {
+   "options": [
+    "സാധാരണ കാബേജ്."
+   ]
+  },
+  "sub_shiitake": {
+   "options": [
+    "കൂൺ."
+   ]
+  },
+  "sub_dried_shiitake": {
+   "options": [
+    "പുതിയ ഷിറ്റാക്കെ കൂൺ."
+   ]
+  },
+  "sub_bean_sprouts": {
+   "options": [
+    "മുളപ്പിച്ച ചെറുപയർ."
+   ]
+  },
+  "sub_kimchi": {
+   "options": [
+    "പെട്ടെന്നുള്ള അച്ചാർ: ചൈനീസ് കാബേജ്, ഗോചുഗാരു, വെളുത്തുള്ളി, ഉപ്പ്, വിനാഗിരി."
+   ]
+  },
+  "sub_bulgur": {
+   "options": [
+    "നുറുക്ക് ഗോതമ്പ്."
+   ]
+  },
+  "sub_broken_wheat": {
+   "options": [
+    "ബൾഗർ."
+   ]
+  },
+  "sub_phyllo_dough": {
+   "options": [
+    "വളരെ നേർമയായി പരത്തിയ മൈദ മാവ്."
+   ]
+  },
+  "sub_cashews": {
+   "options": [
+    "ബദാം, കുതിർത്ത് തൊലി കളഞ്ഞത്.",
+    "മെലൺ വിത്ത്."
+   ]
+  },
+  "sub_almonds": {
+   "options": [
+    "കശുവണ്ടി."
+   ]
+  },
+  "sub_pistachios": {
+   "options": [
+    "ബദാം."
+   ]
+  },
+  "sub_pine_nuts": {
+   "options": [
+    "ചാരോളിയോ സൂര്യകാന്തി വിത്തോ."
+   ]
+  },
+  "sub_chironji": {
+   "options": [
+    "അരിഞ്ഞ ബദാം."
+   ]
+  },
+  "sub_poppy_seeds": {
+   "options": [
+    "മെലൺ വിത്തോ കശുവണ്ടി അരച്ചതോ."
+   ]
+  },
+  "sub_melon_seeds": {
+   "options": [
+    "കശുവണ്ടി."
+   ]
+  },
+  "sub_walnuts": {
+   "options": [
+    "പെക്കനോ ബദാമോ."
+   ]
+  },
+  "sub_raisins": {
+   "options": [
+    "അരിഞ്ഞ ഈന്തപ്പഴം."
+   ]
+  },
+  "sub_dates": {
+   "options": [
+    "ഉണക്കമുന്തിരി."
+   ]
+  },
+  "sub_sabudana": {
+   "options": [
+    "വ്രതത്തിന് അടുത്ത പകരക്കാരനില്ല; ടപ്പിയോക്ക പേൾസ് ചൗവ്വരി തന്നെയാണ്."
+   ]
+  },
+  "sub_biryani_masala": {
+   "options": [
+    "ഗരം മസാലയിൽ കൂടുതൽ ജാതിപത്രിയും ജാതിക്കയും."
+   ]
+  },
+  "sub_sambar_powder": {
+   "options": [
+    "മല്ലി, കടലപ്പരിപ്പ്, വറ്റൽമുളക്, ഉലുവ, കറിവേപ്പില എന്നിവ വറുത്ത് പൊടിക്കുക."
+   ]
+  },
+  "sub_rasam_powder": {
+   "options": [
+    "മല്ലി, ജീരകം, കുരുമുളക്, വറ്റൽമുളക് എന്നിവ വറുത്ത് പൊടിക്കുക."
+   ]
+  },
+  "sub_pav_bhaji_masala": {
+   "options": [
+    "ഗരം മസാലയിൽ ആംചൂറും കാശ്മീരി മുളകുപൊടിയും."
+   ]
+  },
+  "sub_chole_masala": {
+   "options": [
+    "ഗരം മസാലയിൽ ആംചൂറും അനാർദാനയും."
+   ]
+  },
+  "sub_curry_powder": {
+   "options": [
+    "മഞ്ഞൾപ്പൊടി, മല്ലിപ്പൊടി, ജീരകപ്പൊടി, മുളകുപൊടി എന്നിവ യോജിപ്പിക്കുക."
+   ]
+  },
+  "sub_japanese_curry_roux": {
+   "options": [
+    "2 ടേബിൾസ്പൂൺ വെണ്ണയിൽ 2 ടേബിൾസ്പൂൺ മൈദയും 1 ടേബിൾസ്പൂൺ കറി പൗഡറും ചേർത്ത് വേവിക്കുക."
+   ]
+  },
+  "sub_green_curry_paste": {
+   "options": [
+    "പച്ചമുളക്, ഇഞ്ചിപ്പുല്ല്, വെളുത്തുള്ളി, ചുവന്നുള്ളി, മല്ലിയില, ഇഞ്ചി എന്നിവ അരയ്ക്കുക."
+   ]
+  },
+  "sub_red_curry_paste": {
+   "options": [
+    "കുതിർത്ത വറ്റൽമുളക്, ഇഞ്ചിപ്പുല്ല്, വെളുത്തുള്ളി, ചുവന്നുള്ളി, ഇഞ്ചി എന്നിവ അരയ്ക്കുക."
+   ]
+  },
+  "sub_panch_phoron": {
+   "options": [
+    "ജീരകം, പെരുംജീരകം, കടുക്, കരിഞ്ചീരകം, ഉലുവ എന്നിവ തുല്യ അളവിൽ യോജിപ്പിക്കുക."
+   ]
+  },
+  "sub_pandan_leaves": {
+   "options": [
+    "ഏതാനും തുള്ളി വാനില എസൻസ്."
+   ]
+  },
+  "sub_banana_leaf": {
+   "options": [
+    "പൊതിയാൻ ബട്ടർ പേപ്പറോ ഫോയിലോ."
+   ]
+  },
+  "sub_bamboo_shoot": {
+   "options": [
+    "കറുമുറെ രുചിക്ക് വാട്ടർ ചെസ്റ്റ്നട്ട്."
+   ]
+  },
+  "sub_water_chestnut": {
+   "options": [
+    "മുള്ളങ്കി, ചെറിയ കഷണങ്ങളാക്കിയത്."
+   ]
+  },
+  "sub_worcestershire_sauce": {
+   "options": [
+    "സോയ സോസ്, പുളി പിഴിഞ്ഞത്, അല്പം പഞ്ചസാര."
+   ]
+  },
+  "sub_agar_agar": {
+   "options": [
+    "മൃദുവായി ഉറയുന്ന പുഡ്ഡിങ്ങുകൾക്ക് കോൺഫ്ലോർ (ഉറപ്പോടെ സെറ്റാകില്ല)."
+   ]
+  },
+  "sub_sweet_bean_sauce": {
+   "options": [
+    "ഹോയ്സിൻ സോസ്."
+   ]
+  },
+  "sub_mango_pickle": {
+   "options": [
+    "നാരങ്ങ അച്ചാറോ മസാലയുള്ള ഏതെങ്കിലും അച്ചാറോ."
+   ]
+  }
+ },
+ "collections": {
+  "diwali": {
+   "title": "ദീപാവലി വിരുന്ന്",
+   "description": "ദീപങ്ങളുടെ ഉത്സവത്തിന് മധുരങ്ങളും പലഹാരങ്ങളും സമ്പന്നമായ കറികളും."
+  },
+  "holi": {
+   "title": "ഹോളി പലഹാരങ്ങൾ",
+   "description": "വസന്തോത്സവത്തിന് തണ്ടായി, ഗുജിയ, നിറമുള്ള പലഹാരങ്ങൾ."
+  },
+  "navratri": {
+   "title": "നവരാത്രി വ്രതം",
+   "description": "ഒൻപത് രാത്രികൾക്കായി ധാന്യവും സവാളയുമില്ലാത്ത വിഭവങ്ങൾ."
+  },
+  "ramadan": {
+   "title": "ഇഫ്താർ മേശ",
+   "description": "റമദാനിൽ നോമ്പുതുറക്കാനുള്ള വിഭവങ്ങൾ."
+  },
+  "eid": {
+   "title": "പെരുന്നാൾ വിരുന്ന്",
+   "description": "പെരുന്നാൾ ആഘോഷത്തിന് ബിരിയാണിയും കബാബും മധുരങ്ങളും."
+  },
+  "lunar-new-year": {
+   "title": "ചാന്ദ്ര പുതുവത്സരം",
+   "description": "പുതുവർഷത്തിന് ഡംപ്ലിങ്ങുകളും നൂഡിൽസും ഭാഗ്യവിഭവങ്ങളും."
+  },
+  "christmas": {
+   "title": "ക്രിസ്മസ് മേശ",
+   "description": "റോസ്റ്റുകളും കേക്കുകളും ഉത്സവകാല ബേക്കുകളും."
+  },
+  "nowruz": {
+   "title": "നൗറൂസ്",
+   "description": "പേർഷ്യൻ പുതുവർഷത്തിന് ഹെർബുകൾ നിറഞ്ഞ വിഭവങ്ങൾ."
+  },
+  "onam": {
+   "title": "ഓണസദ്യ",
+   "description": "കേരളത്തിന്റെ വിളവെടുപ്പുത്സവത്തിൽ വാഴയിലയിൽ വിളമ്പുന്ന വിഭവങ്ങൾ."
+  },
+  "durga-puja": {
+   "title": "ദുർഗാ പൂജ",
+   "description": "ഭോഗ് മുതൽ മധുരങ്ങൾ വരെ ബംഗാളി ഉത്സവ ഇഷ്ടവിഭവങ്ങൾ."
+  },
+  "ganesh-chaturthi": {
+   "title": "ഗണേശ ചതുർത്ഥി",
+   "description": "ഗണപതിക്ക് മോദകവും നിവേദ്യങ്ങളും."
+  },
+  "raksha-bandhan": {
+   "title": "രക്ഷാബന്ധൻ",
+   "description": "സഹോദരങ്ങളുമായി പങ്കിടാൻ മധുരങ്ങൾ."
+  },
+  "easter": {
+   "title": "ഈസ്റ്റർ",
+   "description": "വസന്തകാല ബേക്കുകളും ഉത്സവ വിഭവങ്ങളും."
+  },
+  "thanksgiving": {
+   "title": "താങ്ക്സ്ഗിവിങ്",
+   "description": "എല്ലാവരും ഒത്തുകൂടുന്ന മേശയ്ക്ക് ആശ്വാസം നൽകുന്ന വിഭവങ്ങൾ."
+  },
+  "winter": {
+   "title": "തണുപ്പുകാല വിഭവങ്ങൾ",
+   "description": "തണുത്ത ദിവസങ്ങൾക്ക് ചൂടുപകരുന്ന, വയർ നിറയ്ക്കുന്ന വിഭവങ്ങൾ."
+  },
+  "summer": {
+   "title": "വേനൽ കുളിർമ",
+   "description": "ചൂടുള്ള ദിവസങ്ങൾക്ക് ലഘുവായ, കുളിർമ നൽകുന്ന വിഭവങ്ങൾ."
+  },
+  "monsoon": {
+   "title": "മഴക്കാല കൊതികൾ",
+   "description": "മഴയുള്ള ദിവസങ്ങൾക്ക് പൊരിച്ച പലഹാരങ്ങളും ചായക്കടികളും ആശ്വാസ ബൗളുകളും."
+  },
+  "quick-weeknight": {
+   "title": "പെട്ടെന്നുള്ള അത്താഴം",
+   "description": "30 മിനിറ്റിനുള്ളിൽ മേശയിലെത്തും."
+  },
+  "budget": {
+   "title": "ചെലവു കുറഞ്ഞത്",
+   "description": "വില കുറഞ്ഞ ദൈനംദിന ചേരുവകളിൽ നിന്ന് നല്ല രുചി."
+  },
+  "street-food": {
+   "title": "തെരുവുഭക്ഷണം",
+   "description": "ലോകത്തിലെ തട്ടുകടകളിൽ നിന്നുള്ള പലഹാരങ്ങളും കടികളും."
+  },
+  "one-pot": {
+   "title": "ഒറ്റപ്പാത്ര വിഭവങ്ങൾ",
+   "description": "കഴുകാൻ കുറച്ച് പാത്രങ്ങൾ മാത്രം."
+  },
+  "lunchbox": {
+   "title": "ടിഫിൻ ബോക്സ്",
+   "description": "നന്നായി പാക്ക് ചെയ്യാം, തണുത്താലും നല്ല രുചി."
+  },
+  "breakfast": {
+   "title": "ലോകത്തിലെ പ്രാതലുകൾ",
+   "description": "ലോകം ദിവസം തുടങ്ങുന്നത് എങ്ങനെ."
+  },
+  "soups": {
+   "title": "സൂപ്പുകൾ",
+   "description": "ലോകത്തിന്റെ എല്ലാ കോണിൽ നിന്നും ആശ്വാസത്തിന്റെ പാത്രങ്ങൾ."
+  },
+  "no-cook": {
+   "title": "അടുപ്പ് വേണ്ട",
+   "description": "അടുപ്പില്ലാതെ തയ്യാറാക്കാവുന്ന സാലഡുകളും പാനീയങ്ങളും വിഭവങ്ങളും."
+  },
+  "kid-friendly": {
+   "title": "കുട്ടികൾക്കിഷ്ടം",
+   "description": "കുട്ടികൾ ആസ്വദിക്കുന്ന എരിവു കുറഞ്ഞ, രസമുള്ള വിഭവങ്ങൾ."
+  },
+  "party": {
+   "title": "പാർട്ടി ഭക്ഷണം",
+   "description": "ഒരുപാട് പേരുമായി പങ്കിടാൻ ഉണ്ടാക്കിയ വിഭവങ്ങൾ."
+  },
+  "make-ahead": {
+   "title": "നേരത്തെ ഉണ്ടാക്കിവെക്കാം",
+   "description": "ഒരിക്കൽ പാചകം ചെയ്യൂ, പിന്നീട് നന്നായി കഴിക്കൂ."
+  }
+ },
+ "badges": {
+  "countries-1": {
+   "title": "ആദ്യ മുദ്ര",
+   "description": "ഏതെങ്കിലും ഒരു രാജ്യത്തെ വിഭവം പാചകം ചെയ്യൂ."
+  },
+  "countries-5": {
+   "title": "പാസ്പോർട്ട് റെഡി",
+   "description": "5 രാജ്യങ്ങളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "countries-10": {
+   "title": "ലോകസഞ്ചാരി",
+   "description": "10 രാജ്യങ്ങളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "countries-20": {
+   "title": "പറക്കും ഷെഫ്",
+   "description": "20 രാജ്യങ്ങളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "countries-35": {
+   "title": "ഭൂപടം വരയ്ക്കുന്നയാൾ",
+   "description": "35 രാജ്യങ്ങളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "countries-50": {
+   "title": "ലോകം ഒരു പ്ലേറ്റിൽ",
+   "description": "50 രാജ്യങ്ങളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "cooks-1": {
+   "title": "ആദ്യ രുചി",
+   "description": "നിങ്ങളുടെ ആദ്യ പാചകക്കുറിപ്പ് പാചകം ചെയ്യൂ."
+  },
+  "cooks-10": {
+   "title": "വീട്ടിലെ പാചകക്കാരൻ",
+   "description": "10 പാചകക്കുറിപ്പുകൾ പാചകം ചെയ്യൂ."
+  },
+  "cooks-25": {
+   "title": "അടുക്കളയിലെ സ്ഥിരക്കാരൻ",
+   "description": "25 പാചകക്കുറിപ്പുകൾ പാചകം ചെയ്യൂ."
+  },
+  "cooks-50": {
+   "title": "സൂ ഷെഫ്",
+   "description": "50 പാചകക്കുറിപ്പുകൾ പാചകം ചെയ്യൂ."
+  },
+  "cooks-100": {
+   "title": "ഹെഡ് ഷെഫ്",
+   "description": "100 പാചകക്കുറിപ്പുകൾ പാചകം ചെയ്യൂ."
+  },
+  "cooks-250": {
+   "title": "അടുപ്പിന്റെ രാജാവ്",
+   "description": "250 പാചകക്കുറിപ്പുകൾ പാചകം ചെയ്യൂ."
+  },
+  "region-africa": {
+   "title": "സഫാരി അത്താഴം",
+   "description": "3 ആഫ്രിക്കൻ രാജ്യങ്ങളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "region-americas": {
+   "title": "അമേരിക്കൻ ചട്ടി",
+   "description": "അമേരിക്കൻ ഭൂഖണ്ഡങ്ങളിലെ 3 രാജ്യങ്ങളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "region-asia": {
+   "title": "പട്ടുപാതയിലെ തവി",
+   "description": "3 ഏഷ്യൻ രാജ്യങ്ങളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "region-europe": {
+   "title": "ഗ്രാൻഡ് ടൂർ",
+   "description": "3 യൂറോപ്യൻ രാജ്യങ്ങളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "region-middle-east": {
+   "title": "സുഗന്ധവ്യഞ്ജന പാത",
+   "description": "3 പശ്ചിമേഷ്യൻ രാജ്യങ്ങളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "region-oceania": {
+   "title": "ദ്വീപുചാട്ടക്കാരൻ",
+   "description": "ഓഷ്യാനിയയിലെ 3 രാജ്യങ്ങളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "streak-3": {
+   "title": "നല്ല തുടക്കം",
+   "description": "തുടർച്ചയായി 3 ദിവസം പാചകം ചെയ്യൂ."
+  },
+  "streak-7": {
+   "title": "രുചിയുടെ ആഴ്ച",
+   "description": "തുടർച്ചയായി 7 ദിവസം പാചകം ചെയ്യൂ."
+  },
+  "streak-14": {
+   "title": "രണ്ടാഴ്ച വിരുന്ന്",
+   "description": "തുടർച്ചയായി 14 ദിവസം പാചകം ചെയ്യൂ."
+  },
+  "streak-30": {
+   "title": "തളരാത്ത ഷെഫ്",
+   "description": "തുടർച്ചയായി 30 ദിവസം പാചകം ചെയ്യൂ."
+  },
+  "cuisines-5": {
+   "title": "രുചി നോക്കുന്നയാൾ",
+   "description": "5 വ്യത്യസ്ത പാചകരീതികളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "cuisines-15": {
+   "title": "രുചി ശേഖരിക്കുന്നയാൾ",
+   "description": "15 വ്യത്യസ്ത പാചകരീതികളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "cuisines-30": {
+   "title": "പാചകരീതികളുടെ ആസ്വാദകൻ",
+   "description": "30 വ്യത്യസ്ത പാചകരീതികളിലെ വിഭവങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "diet-vegan-10": {
+   "title": "സസ്യശക്തി",
+   "description": "10 വീഗൻ പാചകക്കുറിപ്പുകൾ പാചകം ചെയ്യൂ."
+  },
+  "diet-jain-10": {
+   "title": "കിഴങ്ങില്ലാ അത്ഭുതം",
+   "description": "10 ജൈന പാചകക്കുറിപ്പുകൾ പാചകം ചെയ്യൂ."
+  },
+  "diet-vrat-10": {
+   "title": "വ്രത വിരുന്ന്",
+   "description": "വ്രതത്തിന് പറ്റിയ 10 പാചകക്കുറിപ്പുകൾ പാചകം ചെയ്യൂ."
+  },
+  "course-dessert-10": {
+   "title": "മധുരപ്രിയൻ",
+   "description": "10 മധുരപലഹാരങ്ങൾ പാചകം ചെയ്യൂ."
+  },
+  "course-bread-10": {
+   "title": "റൊട്ടിക്കാരൻ",
+   "description": "10 റൊട്ടികൾ ബേക്ക് ചെയ്യുകയോ ഉണ്ടാക്കുകയോ ചെയ്യൂ."
+  },
+  "course-soup-10": {
+   "title": "സൂപ്പ് ഗുരു",
+   "description": "10 സൂപ്പുകൾ പാചകം ചെയ്യൂ."
+  },
+  "course-breakfast-10": {
+   "title": "ഉണർന്നു കഴിക്കാം",
+   "description": "10 പ്രാതലുകൾ പാചകം ചെയ്യൂ."
+  },
+  "favorites-10": {
+   "title": "ഹൃദയം ശേഖരിക്കുന്നയാൾ",
+   "description": "10 പാചകക്കുറിപ്പുകൾ പ്രിയപ്പെട്ടവയിൽ സേവ് ചെയ്യൂ."
+  },
+  "favorites-25": {
+   "title": "നിധിപ്പെട്ടി",
+   "description": "25 പാചകക്കുറിപ്പുകൾ പ്രിയപ്പെട്ടവയിൽ സേവ് ചെയ്യൂ."
+  },
+  "quiz-10": {
+   "title": "ക്വിസ് മിടുക്കൻ",
+   "description": "10 ഭക്ഷണ ക്വിസ് ചോദ്യങ്ങൾക്ക് ശരിയുത്തരം നൽകൂ."
+  },
+  "quiz-50": {
+   "title": "ഭക്ഷണ പണ്ഡിതൻ",
+   "description": "50 ഭക്ഷണ ക്വിസ് ചോദ്യങ്ങൾക്ക് ശരിയുത്തരം നൽകൂ."
+  }
+ }
+}

@@ -1,0 +1,1139 @@
+{
+ "cuisine": "burmese",
+ "recipes": [
+  {
+   "id": "mohinga",
+   "title": "Mohinga",
+   "country": "MM",
+   "cuisine": "burmese",
+   "course": "breakfast",
+   "description": "Myanmar's beloved breakfast: rice noodles in a thick, lemongrass-scented fish broth, topped with egg, lime and crisp garnishes.",
+   "story": "Mohinga is widely regarded as Myanmar's national dish and is sold from dawn by street vendors and teashops in every town. The broth is thickened with toasted rice and chickpea flour, and regional versions differ in sourness and spice.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "noodles",
+    "soup",
+    "breakfast",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "catfish",
+     "qty": 600,
+     "unit": "g",
+     "note": "or tilapia, cleaned, whole or thick steaks"
+    },
+    {
+     "id": "lemongrass",
+     "qty": 4,
+     "unit": "piece",
+     "note": "2 bruised, 2 finely sliced"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "water",
+     "qty": 2500,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "shallot",
+     "qty": 8,
+     "unit": "piece",
+     "note": "pounded to a paste"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "pounded"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "5 cm, pounded"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "shrimp_paste",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "rice_flour",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "dry-toasted until beige"
+    },
+    {
+     "id": "besan",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "dry-toasted until fragrant"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "rice_vermicelli",
+     "qty": 500,
+     "unit": "g",
+     "note": "cooked and drained"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "hard-boiled, halved",
+     "group": "To serve"
+    },
+    {
+     "id": "lime",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true,
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the fish with the bruised lemongrass, half the turmeric, salt and the water for 15 minutes until cooked. Lift out the fish, remove skin and bones and flake the flesh. Keep the broth.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat the oil in a large pot over medium heat. Fry the shallot, garlic, ginger and sliced lemongrass paste for 8 minutes until fragrant and golden.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the remaining turmeric, paprika, chilli flakes and shrimp paste and fry 1 minute, then add the flaked fish and fry 3 minutes until it absorbs the oil.",
+     "timerSec": 240
+    },
+    {
+     "text": "Strain the fish broth into the pot and bring to a simmer."
+    },
+    {
+     "text": "Whisk the toasted rice flour and besan with 1 cup water until smooth, then stir into the soup. Simmer for 20-25 minutes, stirring often, until the broth thickens to a light, creamy body.",
+     "timerSec": 1350
+    },
+    {
+     "text": "Season with fish sauce and black pepper; the broth should be savoury and peppery."
+    },
+    {
+     "text": "Divide the noodles between bowls, ladle the hot broth over and top with egg, coriander, lime and extra chilli flakes."
+    }
+   ],
+   "tips": [
+    "Thin slices of banana stem, simmered in the broth, are a traditional addition.",
+    "Fried split-pea or gourd fritters are the classic crunchy topping."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D9A441",
+     "#F3E6C8",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "laphet-thoke",
+   "title": "Laphet Thoke (Tea Leaf Salad)",
+   "country": "MM",
+   "cuisine": "burmese",
+   "course": "salad",
+   "description": "Fermented tea leaves tossed with cabbage, tomato and a crunchy mix of fried garlic, peanuts, split peas and sesame.",
+   "story": "Myanmar is one of few countries that eats tea as well as drinks it. Laphet is offered to guests as a sign of hospitality, and in the past it was exchanged to seal agreements and settle disputes.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "salad",
+    "no-cook",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "fermented_tea_leaves",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "groundnut_oil",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "peanuts",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "roasted_chana_dal",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "toasted"
+    },
+    {
+     "id": "cabbage",
+     "qty": 2,
+     "unit": "cup",
+     "note": "very finely shredded"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "pounded",
+     "optional": true
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 10,
+     "unit": "ml",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the fermented tea leaves with 1 tbsp of the oil and a squeeze of lime and set aside to mellow for 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the remaining oil in a small pan over medium-low heat and fry the garlic for 2-3 minutes until pale golden and crisp. Lift out; keep the oil."
+    },
+    {
+     "text": "Fry the peanuts in the same oil for 3 minutes until golden, then drain.",
+     "timerSec": 180
+    },
+    {
+     "text": "Toss the cabbage, tomato and chillies in a large bowl with the tea leaves, salt, lime juice, garlic oil and fish sauce if using."
+    },
+    {
+     "text": "Just before serving, add the fried garlic, peanuts, roasted split peas, sesame and dried shrimp and toss briefly so they stay crunchy."
+    }
+   ],
+   "tips": [
+    "Traditionally the components are presented in separate piles on a lacquer tray and mixed at the table.",
+    "Without the dried shrimp and fish sauce, the salad is vegan."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#4E5B2A",
+     "#C0392B",
+     "#D9B26F"
+    ]
+   }
+  },
+  {
+   "id": "ohn-no-khao-swe",
+   "title": "Ohn No Khao Swe",
+   "country": "MM",
+   "cuisine": "burmese",
+   "course": "main",
+   "description": "Wheat noodles in a rich coconut-chicken curry broth thickened with chickpea flour, piled with egg, shallots and lime.",
+   "story": "Ohn no khao swe, 'coconut milk noodles', is a much-loved Burmese one-bowl meal and a common choice for family gatherings. It is considered a relative of northern Thailand's khao soi.",
+   "servings": 5,
+   "prepMin": 20,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "noodles",
+    "soup",
+    "comfort",
+    "curry"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 600,
+     "unit": "g",
+     "note": "boneless, bite-sized pieces"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 30,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "pounded or blended to a paste"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "pounded"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "4 cm, pounded"
+    },
+    {
+     "id": "paprika",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "besan",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "whisked with 120 ml water"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg_noodles",
+     "qty": 400,
+     "unit": "g",
+     "note": "fresh or dried, cooked"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "hard-boiled, quartered",
+     "group": "To serve"
+    },
+    {
+     "id": "shallot",
+     "qty": 4,
+     "unit": "piece",
+     "note": "thinly sliced raw",
+     "group": "To serve"
+    },
+    {
+     "id": "lime",
+     "qty": 2,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "To serve"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true,
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the chicken with the turmeric and 1 tbsp fish sauce and leave 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat the oil in a large pot over medium heat and fry the onion, garlic and ginger paste for 8-10 minutes, stirring, until golden and fragrant.",
+     "timerSec": 540
+    },
+    {
+     "text": "Add the paprika and chicken and stir-fry for 5 minutes until the chicken is coated and sealed.",
+     "timerSec": 300
+    },
+    {
+     "text": "Pour in the stock, bring to a boil and simmer for 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Stir in the coconut milk, then the besan slurry, whisking. Simmer gently for 10 minutes, stirring, until the broth thickens and loses any raw flour taste.",
+     "timerSec": 600
+    },
+    {
+     "text": "Season with the remaining fish sauce and salt."
+    },
+    {
+     "text": "Put noodles in each bowl, ladle the curry over and top with egg, raw shallots, coriander, lime and chilli flakes."
+    }
+   ],
+   "tips": [
+    "Simmer gently after adding the coconut milk so it does not split."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E8B04B",
+     "#F3E6C8",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "shan-khao-swe",
+   "title": "Shan Khao Swe (Shan Noodles)",
+   "country": "MM",
+   "cuisine": "burmese",
+   "course": "main",
+   "description": "Flat rice noodles tossed with a garlicky tomato-chicken sauce, crushed peanuts and toasted sesame.",
+   "story": "Shan noodles come from the Shan State in eastern Myanmar and are now eaten all over the country, often for breakfast. They can be served dry with sauce or in a light broth, with pickled mustard greens on the side.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "noodles",
+    "quick",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rice_noodles",
+     "qty": 400,
+     "unit": "g",
+     "note": "thin flat, soaked or fresh"
+    },
+    {
+     "id": "chicken_thigh",
+     "qty": 400,
+     "unit": "g",
+     "note": "boneless, finely chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 8,
+     "unit": "piece",
+     "note": "minced, divided"
+    },
+    {
+     "id": "shallot",
+     "qty": 4,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "peanuts",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "roasted, crushed"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "toasted"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 500,
+     "unit": "ml",
+     "note": "hot, to serve on the side",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a small pan over medium-low heat and fry half the garlic for 2 minutes until golden. Pour the garlic oil into a bowl."
+    },
+    {
+     "text": "In a wok over medium heat, fry the shallots and remaining garlic in 1 tbsp of the garlic oil for 3 minutes until soft.",
+     "timerSec": 180
+    },
+    {
+     "text": "Add the chicken and paprika and stir-fry for 4 minutes until no longer pink.",
+     "timerSec": 240
+    },
+    {
+     "text": "Add the tomatoes, soy sauce, sugar, salt and water and simmer for 12 minutes until the tomatoes collapse into a thick sauce.",
+     "timerSec": 720
+    },
+    {
+     "text": "Cook or soak the noodles according to the packet until just tender, drain and toss with a little garlic oil."
+    },
+    {
+     "text": "Serve the noodles topped with the chicken-tomato sauce, peanuts, sesame, spring onion and more garlic oil, with a bowl of hot broth on the side if you like."
+    }
+   ],
+   "tips": [
+    "Pork mince is just as traditional as chicken.",
+    "Pickled mustard greens on the side cut through the richness."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F3E6C8",
+     "#C0392B",
+     "#D9B26F"
+    ]
+   }
+  },
+  {
+   "id": "shan-tofu-salad",
+   "title": "Shan Tofu Salad (To Hpu Thoke)",
+   "country": "MM",
+   "cuisine": "burmese",
+   "course": "salad",
+   "description": "Silky golden 'tofu' set from chickpea flour, sliced and dressed with chilli oil, garlic oil, soy, vinegar and peanuts.",
+   "story": "Shan tofu is made not from soybeans but from chickpea or yellow split pea flour, a speciality of the Shan people. Cut into slices and dressed, it makes one of Myanmar's most popular vegetarian salads.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "salad",
+    "make-ahead",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "besan",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 960,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 20,
+     "unit": "ml",
+     "group": "Dressing"
+    },
+    {
+     "id": "rice_vinegar",
+     "qty": 20,
+     "unit": "ml",
+     "group": "Dressing"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "chili_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dressing"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Dressing"
+    },
+    {
+     "id": "shallot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "thinly sliced",
+     "group": "Dressing"
+    },
+    {
+     "id": "peanuts",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "roasted, crushed",
+     "group": "Dressing"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "toasted",
+     "group": "Dressing"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "handful",
+     "group": "Dressing"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the besan, turmeric and salt with 1 cup of the water until completely smooth."
+    },
+    {
+     "text": "Bring the remaining water to a boil in a heavy pan, then pour in the besan mixture while whisking. Cook on medium-low heat, whisking constantly, for 8-10 minutes until very thick, glossy and bubbling like lava.",
+     "timerSec": 540
+    },
+    {
+     "text": "Pour into an oiled shallow dish, smooth the top and leave to set at room temperature for at least 2 hours, or chill.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Fry the garlic in the oil over medium-low heat for 2 minutes until golden; keep the oil."
+    },
+    {
+     "text": "Turn out the set tofu and cut into thin slices or strips."
+    },
+    {
+     "text": "Toss the slices gently with soy sauce, vinegar, sugar, chilli oil, garlic oil and garlic, then top with shallots, peanuts, sesame and coriander."
+    }
+   ],
+   "tips": [
+    "Whisk without stopping while it thickens, or lumps form.",
+    "Slices can also be dusted with flour and fried for a crispy snack."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F2C94C",
+     "#C0392B",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "kyet-thar-hin",
+   "title": "Kyet Thar Hin (Burmese Chicken Curry)",
+   "country": "MM",
+   "cuisine": "burmese",
+   "course": "main",
+   "description": "Chicken slowly cooked in its own juices with onion, garlic, ginger and paprika until the oil rises and turns red.",
+   "story": "Burmese curries are known for 'see pyan', the moment when the water has cooked off and the oil separates and floats to the top. Kyet thar hin is a standard of home cooking, served with rice, soup and salads.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "comfort",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 900,
+     "unit": "g"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "fish_sauce",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "blended to a paste"
+    },
+    {
+     "id": "garlic",
+     "qty": 8,
+     "unit": "piece",
+     "note": "pounded"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "note": "5 cm, pounded"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "paprika",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "water",
+     "qty": 360,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Marinate the chicken with the turmeric and fish sauce for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Heat the oil in a heavy pot over medium heat. Add the onion, garlic and ginger paste and cook, stirring, for 10-12 minutes until the water evaporates and the paste turns golden.",
+     "timerSec": 660
+    },
+    {
+     "text": "Stir in the paprika and chilli powder for 30 seconds, then add the chicken and tomato and stir until coated."
+    },
+    {
+     "text": "Add the water, cover and simmer on low heat for 25 minutes until the chicken is tender.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Uncover and cook for 8-10 more minutes until the sauce reduces and the reddish oil separates and rises to the surface.",
+     "timerSec": 540
+    },
+    {
+     "text": "Season with salt, sprinkle with coriander and serve with rice."
+    }
+   ],
+   "tips": [
+    "Do not rush the onion paste; slow cooking gives the curry its sweetness."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#A8401E",
+     "#E0782E",
+     "#4C8C2B"
+    ]
+   }
+  },
+  {
+   "id": "sanwin-makin",
+   "title": "Sanwin Makin",
+   "country": "MM",
+   "cuisine": "burmese",
+   "course": "dessert",
+   "description": "A dense, fragrant baked semolina cake made with coconut milk and butter, topped with poppy seeds.",
+   "story": "Sanwin makin is one of the best-known traditional Burmese cakes, sold in teashops and made for festivals and merit-making ceremonies. Its name refers to semolina, and the top is traditionally scattered with poppy seeds.",
+   "servings": 8,
+   "prepMin": 15,
+   "cookMin": 70,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "baked",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "semolina",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "milk",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "plus extra for the tin"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "raisins",
+     "qty": 2,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "poppy_seeds",
+     "qty": 1,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dry-roast the semolina in a heavy pan over low heat for 5 minutes, stirring, until it smells toasty but is not coloured.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the coconut milk, milk, sugar and salt and cook on medium-low heat, stirring constantly, for 10-12 minutes until the mixture is very thick and pulls away from the pan.",
+     "timerSec": 660
+    },
+    {
+     "text": "Stir in the butter a spoonful at a time, then take off the heat and cool for 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the oven to 180°C and butter a 20 cm square tin. Beat the eggs, cardamom and raisins into the semolina mixture until smooth."
+    },
+    {
+     "text": "Spread in the tin, smooth the top and sprinkle evenly with poppy seeds."
+    },
+    {
+     "text": "Bake for 45-50 minutes until the top is golden brown, then switch to the grill for 2-3 minutes to brown the top further.",
+     "timerSec": 2850
+    },
+    {
+     "text": "Cool completely before cutting into squares; it firms up as it cools."
+    }
+   ],
+   "tips": [
+    "Stir without stopping while cooking the semolina or it will stick and scorch."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C9883A",
+     "#F2D9A6",
+     "#3B2F2F"
+    ]
+   }
+  },
+  {
+   "id": "shwe-yin-aye",
+   "title": "Shwe Yin Aye",
+   "country": "MM",
+   "cuisine": "burmese",
+   "course": "dessert",
+   "description": "An icy coconut-milk dessert with agar jelly, sago pearls and soft bread, made to beat the hot season.",
+   "story": "Shwe yin aye means 'golden heart cooler'. It is sold everywhere during the scorching weeks around Thingyan, the Burmese New Year water festival in April, and stalls often hand it out free as an act of merit.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "spring"
+   ],
+   "ingredients": [
+    {
+     "id": "agar_agar",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "powder"
+    },
+    {
+     "id": "water",
+     "qty": 720,
+     "unit": "ml",
+     "note": "for the jelly"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "divided"
+    },
+    {
+     "id": "pandan_leaves",
+     "qty": 2,
+     "unit": "piece",
+     "note": "knotted",
+     "optional": true
+    },
+    {
+     "id": "sabudana",
+     "qty": 0.33,
+     "unit": "cup",
+     "note": "small sago pearls"
+    },
+    {
+     "id": "water",
+     "qty": 1000,
+     "unit": "ml",
+     "note": "for boiling sago",
+     "group": "Sago"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "white_bread",
+     "qty": 3,
+     "unit": "slice",
+     "note": "crusts removed, cubed"
+    },
+    {
+     "id": "ice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "crushed"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the jelly water to a boil with the agar, 4 tbsp of the sugar and the pandan. Boil 2 minutes, stirring, until the agar dissolves fully. Remove the pandan, pour into a shallow dish and leave to set for 1 hour, then cut into cubes.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Boil the sago in the second pot of water for 12-15 minutes, stirring often, until the pearls are clear with no white centre. Rinse under cold water and drain.",
+     "timerSec": 840
+    },
+    {
+     "text": "Warm the coconut milk with the remaining sugar and salt just until the sugar dissolves, then chill.",
+     "timerSec": 300
+    },
+    {
+     "text": "To serve, put jelly cubes, sago and bread cubes into tall glasses or bowls."
+    },
+    {
+     "text": "Add crushed ice, pour over the cold coconut milk and serve immediately."
+    }
+   ],
+   "tips": [
+    "Colour some of the jelly green with pandan or red with a few drops of beetroot juice for the traditional look."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#F7F3E8",
+     "#8DB255",
+     "#E8B04B"
+    ]
+   }
+  }
+ ]
+}

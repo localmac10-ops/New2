@@ -1,0 +1,946 @@
+{
+ "cuisine": "australian",
+ "recipes": [
+  {
+   "id": "aussie-meat-pie",
+   "title": "Australian Meat Pie",
+   "country": "AU",
+   "cuisine": "australian",
+   "course": "main",
+   "description": "A hand-sized pie of rich minced-beef gravy in shortcrust pastry with a flaky puff top.",
+   "story": "The meat pie is an Australian icon, sold at bakeries, service stations and football grounds and traditionally eaten topped with tomato sauce.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "comfort",
+    "make-ahead",
+    "lunchbox"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "vegetable_oil",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 750,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "beef_stock",
+     "qty": 360,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "worcestershire_sauce",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 10,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "dried_thyme",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "mixed with 2 tbsp water",
+     "group": "Filling"
+    },
+    {
+     "id": "maida",
+     "qty": 2.5,
+     "unit": "cup",
+     "group": "Pastry"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Pastry"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 10,
+     "unit": "tbsp",
+     "note": "cold, cubed",
+     "group": "Pastry"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Pastry"
+    },
+    {
+     "id": "water",
+     "qty": 90,
+     "unit": "ml",
+     "note": "ice-cold",
+     "group": "Pastry"
+    },
+    {
+     "id": "puff_pastry",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sheets, for the lids",
+     "group": "Pastry"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten",
+     "group": "Pastry"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 6,
+     "unit": "tbsp",
+     "note": "to serve",
+     "group": "Pastry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the onion in the oil 5 minutes, add the mince and brown 8 minutes, breaking it up. Stir in the flour for 1 minute.",
+     "timerSec": 780
+    },
+    {
+     "text": "Add the stock, Worcestershire, ketchup, soy, thyme, salt and pepper and simmer 20 minutes. Stir in the cornstarch slurry and cook until thick and glossy. Cool completely.",
+     "timerSec": 1260
+    },
+    {
+     "text": "For the shortcrust, rub the butter into the flour and salt, then add the yolk and ice water and press into a dough. Chill 30 minutes."
+    },
+    {
+     "text": "Heat the oven to 200°C with a tray inside. Roll out the shortcrust, cut rounds and line six greased 12 cm pie tins."
+    },
+    {
+     "text": "Fill with the cold mince, brush the edges with egg, top with rounds of puff pastry and press to seal. Brush the tops with egg and cut a small slit."
+    },
+    {
+     "text": "Bake on the hot tray 25–30 minutes until the puff tops are risen and deep golden.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Rest 5 minutes, then serve with a generous dollop of tomato sauce.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Cold filling and a hot tray help avoid a soggy bottom.",
+    "Add diced mushrooms or cheese for popular bakery variations."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C68B4E",
+     "#7A4520",
+     "#C2452D"
+    ]
+   }
+  },
+  {
+   "id": "aussie-sausage-rolls",
+   "title": "Sausage Rolls",
+   "country": "AU",
+   "cuisine": "australian",
+   "course": "snack",
+   "description": "Seasoned pork and vegetable filling rolled in buttery puff pastry and baked until flaky.",
+   "story": "Sausage rolls came from Britain and became a staple of Australian bakeries, children's parties and the backyard barbecue.",
+   "servings": 12,
+   "prepMin": 25,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "party",
+    "kid-friendly",
+    "lunchbox"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_mince",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely grated"
+    },
+    {
+     "id": "zucchini",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "grated and squeezed",
+     "optional": true
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "dried_thyme",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "puff_pastry",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sheets, thawed"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten, for glazing",
+     "group": "To finish"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true,
+     "group": "To finish"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "to serve",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200°C and line two trays with baking paper."
+    },
+    {
+     "text": "Mix the pork, onion, carrot, zucchini, breadcrumbs, egg, herbs, salt and pepper thoroughly with your hands."
+    },
+    {
+     "text": "Cut each pastry sheet in half. Pipe or spoon a log of filling along the long edge of each strip."
+    },
+    {
+     "text": "Brush the far edge with beaten egg, roll up and press to seal, seam side down. Cut each log into 4 pieces."
+    },
+    {
+     "text": "Place on the trays, brush with egg, cut two small slashes in the top and sprinkle with sesame seeds."
+    },
+    {
+     "text": "Bake 25–30 minutes until puffed and golden and the filling is cooked through.",
+     "timerSec": 1650
+    },
+    {
+     "text": "Serve warm with tomato sauce."
+    }
+   ],
+   "tips": [
+    "Keep the pastry cold so it puffs well; chill the rolls 15 minutes before baking if it softens.",
+    "Unbaked rolls freeze well; bake from frozen for 35 minutes."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#D9A55B",
+     "#8B5A3B",
+     "#C2452D"
+    ]
+   }
+  },
+  {
+   "id": "chicken-parmigiana",
+   "title": "Chicken Parmigiana",
+   "country": "AU",
+   "cuisine": "australian",
+   "course": "main",
+   "description": "A crumbed chicken schnitzel topped with tomato sauce, ham and melted cheese, pub-style.",
+   "story": "The 'parma' or 'parmi' is an Australian pub classic, served with chips and salad; it evolved from the Italian eggplant dish brought by Italian migrants.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "comfort",
+    "kid-friendly",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "qty": 2,
+     "unit": "piece",
+     "note": "large, halved horizontally"
+    },
+    {
+     "id": "maida",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "panko or dried"
+    },
+    {
+     "id": "parmesan",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 200,
+     "unit": "ml",
+     "note": "for shallow frying"
+    },
+    {
+     "id": "tomato_puree",
+     "qty": 240,
+     "unit": "ml",
+     "group": "Topping"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Topping"
+    },
+    {
+     "id": "dried_oregano",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Topping"
+    },
+    {
+     "id": "ham",
+     "qty": 4,
+     "unit": "slice",
+     "optional": true,
+     "group": "Topping"
+    },
+    {
+     "id": "mozzarella",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "grated",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pound the chicken pieces between baking paper to an even 1 cm thickness and season with salt and pepper."
+    },
+    {
+     "text": "Simmer the tomato purée with the garlic, oregano and a pinch of salt 10 minutes until thick.",
+     "timerSec": 600
+    },
+    {
+     "text": "Mix the breadcrumbs and parmesan. Dust each piece in flour, dip in egg, then press into the crumbs."
+    },
+    {
+     "text": "Shallow-fry in hot oil over medium-high heat 3–4 minutes per side until golden and cooked through. Drain.",
+     "timerSec": 420
+    },
+    {
+     "text": "Heat the grill. Put the schnitzels on a tray, spread with sauce, add ham and cover with mozzarella."
+    },
+    {
+     "text": "Grill 4–5 minutes until the cheese is bubbling and browned in spots.",
+     "timerSec": 270
+    },
+    {
+     "text": "Serve with chips and a green salad."
+    }
+   ],
+   "tips": [
+    "Rest the crumbed chicken in the fridge 15 minutes for a crust that stays on.",
+    "Some pubs skip the ham; both are authentic."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A55B",
+     "#C2452D",
+     "#F3EEDC"
+    ]
+   }
+  },
+  {
+   "id": "garlic-prawns-barbecue",
+   "title": "Barbecued Garlic Prawns",
+   "country": "AU",
+   "cuisine": "australian",
+   "course": "main",
+   "description": "Juicy king prawns grilled with garlic, chilli, lemon and parsley butter.",
+   "story": "Prawns on the barbecue are a summer and Christmas Day tradition in Australia, where the holiday falls in the heat of summer.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "grill",
+    "quick",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "christmas",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "tiger_prawns",
+     "qty": 1,
+     "unit": "kg",
+     "note": "shell on, deveined"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "butter",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "softened"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "minced"
+    },
+    {
+     "id": "chili_flakes",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest and juice"
+    },
+    {
+     "id": "parsley",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "baguette",
+     "qty": 1,
+     "unit": "piece",
+     "note": "crusty, to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cut down the back of each prawn shell with scissors and remove the vein, leaving the shell on."
+    },
+    {
+     "text": "Mash the butter with the garlic, chili, lemon zest, half the parsley, salt and pepper."
+    },
+    {
+     "text": "Toss the prawns with the olive oil and half the garlic butter and marinate 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat a barbecue or grill pan to high."
+    },
+    {
+     "text": "Grill the prawns 2–3 minutes per side until the shells are pink and charred and the flesh is just opaque.",
+     "timerSec": 300
+    },
+    {
+     "text": "Toss with the remaining garlic butter, lemon juice and parsley and serve with crusty bread to mop up the juices."
+    }
+   ],
+   "tips": [
+    "Leaving the shells on protects the prawns and adds flavour.",
+    "Overcooked prawns turn rubbery; take them off as soon as they curl into a C."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F08A5D",
+     "#F6E3A1",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "damper",
+   "title": "Damper",
+   "country": "AU",
+   "cuisine": "australian",
+   "course": "bread",
+   "description": "A rustic soda bread with a crunchy crust, traditionally baked in the coals of a campfire.",
+   "story": "Damper was the simple bread of stockmen and travellers in the Australian bush, made from flour, water and a little fat and baked in the ashes; Aboriginal Australians had long baked their own seed breads in hot ashes.",
+   "servings": 8,
+   "prepMin": 10,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "bread",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "cold, cubed"
+    },
+    {
+     "id": "milk",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "as needed"
+    },
+    {
+     "id": "golden_syrup",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 200°C and dust a tray with flour."
+    },
+    {
+     "text": "Mix the flour, baking powder and salt, then rub in the butter until it looks like breadcrumbs."
+    },
+    {
+     "text": "Pour in the milk and mix with a knife to a soft, sticky dough, adding water if needed."
+    },
+    {
+     "text": "Knead lightly on a floured surface just until smooth, shape into a 18 cm round and place on the tray. Cut a deep cross on top."
+    },
+    {
+     "text": "Bake 30–35 minutes until golden and the loaf sounds hollow when tapped underneath.",
+     "timerSec": 1950
+    },
+    {
+     "text": "Serve warm, torn into chunks with butter and golden syrup, or with stews."
+    }
+   ],
+   "tips": [
+    "To cook over a campfire, wrap the dough in a floured cast-iron camp oven and bury it in hot coals for 30 minutes.",
+    "Add grated cheese and herbs for a savoury damper."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#E3C27A",
+     "#B8742F",
+     "#F3DDB0"
+    ]
+   }
+  },
+  {
+   "id": "lamingtons",
+   "title": "Lamingtons",
+   "country": "AU",
+   "cuisine": "australian",
+   "course": "dessert",
+   "description": "Squares of light sponge cake dipped in chocolate icing and rolled in desiccated coconut.",
+   "story": "Lamingtons are generally said to be named after Lord Lamington, Governor of Queensland around 1900. They are a staple of Australian bakeries and school fundraising 'lamington drives'.",
+   "servings": 16,
+   "prepMin": 40,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "party",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Sponge"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Sponge"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Sponge"
+    },
+    {
+     "id": "unsalted_butter",
+     "qty": 8,
+     "unit": "tbsp",
+     "note": "softened",
+     "group": "Sponge"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.75,
+     "unit": "cup",
+     "group": "Sponge"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Sponge"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sponge"
+    },
+    {
+     "id": "milk",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Sponge"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 3,
+     "unit": "cup",
+     "group": "Icing"
+    },
+    {
+     "id": "cocoa_powder",
+     "qty": 0.33,
+     "unit": "cup",
+     "group": "Icing"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "melted",
+     "group": "Icing"
+    },
+    {
+     "id": "milk",
+     "qty": 160,
+     "unit": "ml",
+     "note": "hot",
+     "group": "Icing"
+    },
+    {
+     "id": "desiccated_coconut",
+     "qty": 2.5,
+     "unit": "cup",
+     "group": "Coating"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180°C and line a 20 × 30 cm tin with baking paper."
+    },
+    {
+     "text": "Beat the butter and sugar 3 minutes until pale, then beat in the eggs one at a time and the vanilla.",
+     "timerSec": 180
+    },
+    {
+     "text": "Fold in the flour, baking powder and salt alternately with the milk."
+    },
+    {
+     "text": "Spread in the tin and bake 25–30 minutes until golden and springy. Cool completely, then chill 1 hour (or use day-old cake) so it cuts cleanly.",
+     "timerSec": 5400
+    },
+    {
+     "text": "Cut the cake into 16 squares."
+    },
+    {
+     "text": "Whisk the powdered sugar, cocoa, butter and hot milk to a thin, glossy icing. Set the bowl over hot water to keep it fluid."
+    },
+    {
+     "text": "Using two forks, dip each square in icing, let the excess drip, then roll in coconut. Set on a rack."
+    },
+    {
+     "text": "Leave 1 hour for the icing to set.",
+     "timerSec": 3600
+    }
+   ],
+   "tips": [
+    "Day-old or chilled sponge holds together much better when dipping.",
+    "Split and fill with jam and cream for a popular variation."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#4A2C1A",
+     "#F6F1E6",
+     "#C68B4E"
+    ]
+   }
+  },
+  {
+   "id": "anzac-biscuits",
+   "title": "Anzac Biscuits",
+   "country": "AU",
+   "cuisine": "australian",
+   "course": "dessert",
+   "description": "Chewy-crisp golden oat and coconut biscuits sweetened with golden syrup.",
+   "story": "Anzac biscuits are linked with the Australian and New Zealand Army Corps of the First World War and are baked across both countries around Anzac Day, 25 April.",
+   "servings": 20,
+   "prepMin": 15,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "budget",
+    "lunchbox"
+   ],
+   "seasons": [
+    "autumn",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rolled_oats",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "desiccated_coconut",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "butter",
+     "qty": 8,
+     "unit": "tbsp"
+    },
+    {
+     "id": "golden_syrup",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 30,
+     "unit": "ml",
+     "note": "boiling"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 170°C and line two trays with baking paper."
+    },
+    {
+     "text": "Mix the oats, flour, coconut and sugar in a bowl."
+    },
+    {
+     "text": "Melt the butter and golden syrup in a saucepan over low heat."
+    },
+    {
+     "text": "Dissolve the baking soda in the boiling water and stir into the butter; it will foam up."
+    },
+    {
+     "text": "Pour the foaming mixture into the dry ingredients and mix well."
+    },
+    {
+     "text": "Roll tablespoonfuls into balls, place 5 cm apart and flatten slightly."
+    },
+    {
+     "text": "Bake 12–15 minutes until golden brown; shorter for chewy, longer for crisp. Cool on the trays.",
+     "timerSec": 810
+    }
+   ],
+   "tips": [
+    "They firm up as they cool, so don't overbake.",
+    "Kept airtight, they last for weeks, which is part of their history."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C68B4E",
+     "#E8C48A",
+     "#8B5A2B"
+    ]
+   }
+  }
+ ]
+}

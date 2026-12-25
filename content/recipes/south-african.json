@@ -1,0 +1,1082 @@
+{
+ "cuisine": "south-african",
+ "recipes": [
+  {
+   "id": "bobotie",
+   "title": "Bobotie",
+   "country": "ZA",
+   "cuisine": "south-african",
+   "course": "main",
+   "description": "Gently curried, fruity baked mince under a golden savoury custard.",
+   "story": "Bobotie is often called South Africa's national dish, developed in the Cape Malay community from spices brought by enslaved and indentured people from South and Southeast Asia. It is served with yellow rice and chutney.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 55,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "baked",
+    "comfort",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "white_bread",
+     "qty": 2,
+     "unit": "slice",
+     "note": "crusts removed"
+    },
+    {
+     "id": "milk",
+     "qty": 300,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "mild"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 800,
+     "unit": "g"
+    },
+    {
+     "id": "fruit_jam",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "apricot jam or fruit chutney"
+    },
+    {
+     "id": "raisins",
+     "qty": 0.33,
+     "unit": "cup"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "almonds",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "slivered",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Topping"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Topping"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the bread in 120 ml of the milk."
+    },
+    {
+     "text": "Fry the onions in the oil until soft and golden, 8 minutes, then add the garlic, curry powder and turmeric for 1 minute.",
+     "timerSec": 540
+    },
+    {
+     "text": "Add the mince and brown, breaking it up, 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Squeeze out the bread (keep the milk) and mash it into the mince with the jam, raisins, lemon juice, almonds and salt. Cook 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Heat the oven to 180°C. Spread the mixture in a baking dish and level the top."
+    },
+    {
+     "text": "Beat the eggs with all the remaining milk, including the soaking milk, and a pinch of salt; pour over the meat and tuck in the bay leaves."
+    },
+    {
+     "text": "Bake until the custard is set and golden, 30-35 minutes.",
+     "timerSec": 1950
+    },
+    {
+     "text": "Serve with yellow rice, chutney and sliced banana."
+    }
+   ],
+   "tips": [
+    "The sweet-sour balance is key: taste and adjust with more jam or lemon.",
+    "Lentils can replace the mince for a vegetarian bobotie."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E8C36A",
+     "#7A4A2A",
+     "#4C7A2B"
+    ]
+   }
+  },
+  {
+   "id": "bunny-chow",
+   "title": "Bunny Chow",
+   "country": "ZA",
+   "cuisine": "south-african",
+   "course": "main",
+   "description": "Hollowed-out loaf filled with spicy mutton and potato curry.",
+   "story": "Bunny chow was created by Durban's Indian community in the mid-20th century as a portable lunch; the bread is the container and the scooped-out piece is used to mop up the curry.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 105,
+   "difficulty": 2,
+   "spice": 3,
+   "tags": [
+    "street-food",
+    "curry",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "mutton",
+     "qty": 800,
+     "unit": "g",
+     "note": "lamb or mutton on the bone, small pieces"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "star_anise",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "fennel_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "curry_leaves",
+     "qty": 1,
+     "unit": "sprig"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "Durban-style hot masala"
+    },
+    {
+     "id": "garam_masala",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "white_bread",
+     "qty": 800,
+     "unit": "g",
+     "note": "1 unsliced white loaf, cut into quarters"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil and fry the whole spices for 30 seconds, then the onions and curry leaves until golden, 10 minutes.",
+     "timerSec": 630
+    },
+    {
+     "text": "Add the ginger-garlic paste and ground spices with a splash of water and fry 2 minutes.",
+     "timerSec": 120
+    },
+    {
+     "text": "Add the meat and brown well, 10 minutes, then the tomatoes and salt and cook until the oil separates, 10 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Add the water, cover and simmer until the meat is nearly tender, 50 minutes.",
+     "timerSec": 3000
+    },
+    {
+     "text": "Add the potatoes and simmer until soft and the gravy is thick, 20-25 minutes. Stir in the coriander.",
+     "timerSec": 1350
+    },
+    {
+     "text": "Scoop out the soft centre of each quarter loaf, leaving a 2 cm wall. Ladle in the curry, replace the bread 'lid' and serve with grated carrot salad."
+    }
+   ],
+   "tips": [
+    "Use a firm, unsliced white sandwich loaf so it holds the gravy.",
+    "Sugar bean curry is the classic vegetarian filling."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#B5401F",
+     "#E8D4A0",
+     "#8C5A2B"
+    ]
+   }
+  },
+  {
+   "id": "chakalaka",
+   "title": "Chakalaka",
+   "country": "ZA",
+   "cuisine": "south-african",
+   "course": "side",
+   "description": "Spicy relish of peppers, carrots, onions and baked beans.",
+   "story": "Chakalaka is said to have started in the townships of Johannesburg, cooked by mineworkers from canned and fresh vegetables. It is a fixture at every braai and Sunday lunch.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "budget",
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "red_bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "carrot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "baked_beans",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "1 can"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil and cook the onions until soft, 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add garlic, ginger, chilies and curry powder and stir 1 minute.",
+     "timerSec": 60
+    },
+    {
+     "text": "Add the peppers and carrots and cook until softened, 6 minutes.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the tomatoes, salt and sugar and simmer 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Stir in the baked beans and heat through, 3 minutes. Serve warm or cold with pap and braai meat.",
+     "timerSec": 180
+    }
+   ],
+   "tips": [
+    "It tastes even better the next day.",
+    "Adjust the chili to suit your crowd."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C2401E",
+     "#E5771E",
+     "#4C7A2B"
+    ]
+   }
+  },
+  {
+   "id": "pap-en-sous",
+   "title": "Pap en Sous",
+   "country": "ZA",
+   "cuisine": "south-african",
+   "course": "side",
+   "description": "Stiff white maize pap with a sweet tomato and onion sauce.",
+   "story": "Pap, maize porridge, is the staple carbohydrate across South Africa. At a braai it is served firm with a tomato-onion sauce, called sous or smoor.",
+   "servings": 6,
+   "prepMin": 10,
+   "cookMin": 40,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "budget",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cornmeal",
+     "qty": 2.5,
+     "unit": "cup",
+     "note": "white maize meal"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Sauce"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Sauce"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "optional": true,
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the water and salt to a boil. Pour in the maize meal in one go into the centre without stirring, cover and cook on low for 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Stir hard with a wooden spoon until smooth and stiff, then cover and steam on the lowest heat for 25-30 minutes, stirring once or twice.",
+     "timerSec": 1650
+    },
+    {
+     "text": "For the sauce, cook the onions in oil until soft and golden, 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the tomatoes, chili, sugar, salt and pepper and simmer until thick, 12 minutes.",
+     "timerSec": 720
+    },
+    {
+     "text": "Stir the butter into the pap and serve with the sauce spooned over."
+    }
+   ],
+   "tips": [
+    "Covering the pot lets the pap steam and lose its raw taste.",
+    "For krummelpap, use less water and stir with a fork into crumbs."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F4EFE0",
+     "#C9302C"
+    ]
+   }
+  },
+  {
+   "id": "malva-pudding",
+   "title": "Malva Pudding",
+   "country": "ZA",
+   "cuisine": "south-african",
+   "course": "dessert",
+   "description": "Spongy, caramel-like baked apricot pudding soaked in a hot buttery cream sauce.",
+   "story": "Malva pudding is a Cape Dutch-rooted dessert and a staple of South African family Sunday lunches, usually served warm with custard or ice cream.",
+   "servings": 8,
+   "prepMin": 15,
+   "cookMin": 45,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "baked",
+    "comfort",
+    "festive"
+   ],
+   "seasons": [
+    "winter",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "sugar",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "fruit_jam",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "apricot"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "melted"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "milk",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Sauce"
+    },
+    {
+     "id": "butter",
+     "qty": 100,
+     "unit": "g",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Sauce"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "note": "hot",
+     "group": "Sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 180°C and grease a 20 x 25 cm baking dish."
+    },
+    {
+     "text": "Beat the sugar and egg until pale and thick, 3 minutes, then beat in the jam.",
+     "timerSec": 180
+    },
+    {
+     "text": "Sift the flour, soda and salt. Mix the melted butter, vinegar and milk. Fold both into the egg mixture alternately until smooth."
+    },
+    {
+     "text": "Pour into the dish and bake until deep brown and a skewer comes out clean, 40-45 minutes.",
+     "timerSec": 2550
+    },
+    {
+     "text": "Meanwhile heat the cream, butter, sugar and water until the butter melts and the sugar dissolves."
+    },
+    {
+     "text": "Pour the hot sauce over the pudding as soon as it comes out of the oven and let it soak in for 10 minutes. Serve warm with custard.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Pour the sauce slowly so it all soaks in.",
+    "It reheats well, covered, in a low oven."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#8C4B1E",
+     "#E3A65A",
+     "#F5E6C9"
+    ]
+   }
+  },
+  {
+   "id": "melktert",
+   "title": "Melktert",
+   "country": "ZA",
+   "cuisine": "south-african",
+   "course": "dessert",
+   "description": "Creamy cinnamon-dusted milk custard tart in a sweet buttery crust.",
+   "story": "Melktert, milk tart, comes from the Dutch settlers at the Cape and is a fixture at church bake sales and family gatherings. 27 February is celebrated as National Milk Tart Day.",
+   "servings": 10,
+   "prepMin": 30,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "baked",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Crust"
+    },
+    {
+     "id": "butter",
+     "qty": 100,
+     "unit": "g",
+     "note": "cold, cubed",
+     "group": "Crust"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Crust"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Crust"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Crust"
+    },
+    {
+     "id": "milk",
+     "qty": 1,
+     "unit": "l",
+     "group": "Filling"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Filling"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Filling"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Filling"
+    },
+    {
+     "id": "vanilla_extract",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "to dust"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the butter into the flour, sugar and baking powder, add the egg and bring together. Press into a 24 cm pie dish and chill 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Prick the base, line with paper and beans and bake at 190°C for 15 minutes, then without beans 8 minutes until golden. Cool.",
+     "timerSec": 1380
+    },
+    {
+     "text": "Heat 850 ml milk with the butter and cinnamon stick until just boiling."
+    },
+    {
+     "text": "Whisk the remaining milk with the sugar, cornstarch, flour and eggs until smooth."
+    },
+    {
+     "text": "Whisk a ladle of hot milk into the egg mixture, then pour it all back into the pot. Cook, stirring constantly, until thick and smooth, 5-6 minutes. Remove the cinnamon and add vanilla.",
+     "timerSec": 330
+    },
+    {
+     "text": "Pour into the baked crust, dust with cinnamon and cool, then chill until set, 2 hours.",
+     "timerSec": 7200
+    }
+   ],
+   "tips": [
+    "Stir constantly once thickening starts to avoid lumps.",
+    "Dust cinnamon while the filling is warm so it sticks."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3E6C4",
+     "#B5803A",
+     "#8C4B1E"
+    ]
+   }
+  },
+  {
+   "id": "koeksisters",
+   "title": "Koeksisters",
+   "country": "ZA",
+   "cuisine": "south-african",
+   "course": "dessert",
+   "description": "Crisp braided doughnuts plunged into ice-cold spiced syrup.",
+   "story": "Koeksisters are an Afrikaner treat whose name comes from the Dutch for cake. A statue of a koeksister even stands in the town of Orania.",
+   "servings": 20,
+   "prepMin": 60,
+   "cookMin": 30,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "fried",
+    "make-ahead",
+    "festive"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "sugar",
+     "qty": 4,
+     "unit": "cup",
+     "group": "Syrup"
+    },
+    {
+     "id": "water",
+     "qty": 480,
+     "unit": "ml",
+     "group": "Syrup"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Syrup"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Syrup"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "sliced",
+     "group": "Syrup"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dough"
+    },
+    {
+     "id": "milk",
+     "qty": 180,
+     "unit": "ml",
+     "group": "Dough"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "l",
+     "note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "A day ahead, boil the syrup ingredients for 5 minutes until the sugar dissolves, cool and chill overnight. Keep it very cold, in two bowls over ice.",
+     "timerSec": 300
+    },
+    {
+     "text": "Rub the butter into the flour, baking powder and salt, add the milk and knead into a soft dough. Cover and rest 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Roll 5 mm thick and cut into 3 x 10 cm strips. Cut each into three strands joined at the top, plait them and pinch the ends."
+    },
+    {
+     "text": "Fry in oil at 170°C until golden, about 2 minutes per side.",
+     "timerSec": 240
+    },
+    {
+     "text": "Drop straight from the oil into the ice-cold syrup, leave 1 minute, then lift onto a rack. Alternate syrup bowls to keep them cold.",
+     "timerSec": 60
+    },
+    {
+     "text": "Drain on a rack and store in the fridge."
+    }
+   ],
+   "tips": [
+    "The contrast of hot dough and very cold syrup is what makes them crisp and syrupy.",
+    "Keep one syrup bowl in the freezer while using the other."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C8862E",
+     "#F4D27A"
+    ]
+   }
+  },
+  {
+   "id": "vetkoek",
+   "title": "Vetkoek",
+   "country": "ZA",
+   "cuisine": "south-african",
+   "course": "bread",
+   "description": "Golden fried bread puffs, split and filled with curried mince or jam.",
+   "story": "Vetkoek, 'fat cake', is an Afrikaans fried bread sold at roadside stalls and made at home for weekend lunches, filled with savoury mince or with syrup and cheese.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "bread",
+    "kid-friendly",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 4,
+     "unit": "cup"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 400,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "l",
+     "note": "for frying"
+    },
+    {
+     "id": "fruit_jam",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "apricot, to serve",
+     "optional": true
+    },
+    {
+     "id": "cheddar",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "grated, to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, yeast, sugar and salt, add the water and knead into a soft dough, 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Cover and rise until doubled, about 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Knock back and divide into 8 balls; flatten slightly and rest 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat the oil to 170°C and fry 2-3 at a time, turning, until puffed and deep golden, 4-5 minutes. Check one is cooked inside.",
+     "timerSec": 270
+    },
+    {
+     "text": "Drain on paper. Split and fill with curried mince, or jam and cheese."
+    }
+   ],
+   "tips": [
+    "If they brown too fast, lower the heat so the centre cooks.",
+    "The curried mince filling is like a simple bobotie base without the custard."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#C8862E",
+     "#F1DEB0"
+    ]
+   }
+  }
+ ]
+}

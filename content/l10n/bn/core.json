@@ -1,0 +1,6463 @@
+{
+ "ingredients": {
+  "milk": {
+   "name": "দুধ (ফুল ক্রিম)",
+   "aka": [
+    "dudh",
+    "দুধ"
+   ]
+  },
+  "condensed_milk": {
+   "name": "কনডেন্সড মিল্ক",
+   "aka": [
+    "condensed milk",
+    "মিল্কমেড"
+   ]
+  },
+  "evaporated_milk": {
+   "name": "ইভাপোরেটেড মিল্ক",
+   "aka": [
+    "evaporated milk"
+   ]
+  },
+  "milk_powder": {
+   "name": "গুঁড়ো দুধ",
+   "aka": [
+    "guro dudh",
+    "milk powder"
+   ]
+  },
+  "curd": {
+   "name": "টক দই",
+   "aka": [
+    "doi",
+    "দই",
+    "tok doi"
+   ]
+  },
+  "greek_yogurt": {
+   "name": "ঝোলানো দই (গ্রিক ইয়োগার্ট)",
+   "aka": [
+    "hung curd",
+    "greek yogurt",
+    "চাক্কা"
+   ]
+  },
+  "labneh": {
+   "name": "লাবনে",
+   "aka": [
+    "labneh"
+   ]
+  },
+  "buttermilk": {
+   "name": "ঘোল",
+   "aka": [
+    "ghol",
+    "মাঠা",
+    "ছাঁচ",
+    "buttermilk"
+   ]
+  },
+  "kefir": {
+   "name": "কেফির",
+   "aka": [
+    "kefir"
+   ]
+  },
+  "paneer": {
+   "name": "পনির",
+   "aka": [
+    "ponir",
+    "paneer"
+   ]
+  },
+  "chhena": {
+   "name": "ছানা",
+   "aka": [
+    "chhana",
+    "chhena"
+   ]
+  },
+  "khoya": {
+   "name": "খোয়া ক্ষীর",
+   "aka": [
+    "khoya",
+    "খোয়া",
+    "mawa"
+   ]
+  },
+  "ghee": {
+   "name": "ঘি",
+   "aka": [
+    "ghee",
+    "ghi"
+   ]
+  },
+  "butter": {
+   "name": "মাখন (নোনতা)",
+   "aka": [
+    "makhon",
+    "butter"
+   ]
+  },
+  "unsalted_butter": {
+   "name": "আনসল্টেড মাখন",
+   "aka": [
+    "unsalted butter",
+    "সাদা মাখন"
+   ]
+  },
+  "fresh_cream": {
+   "name": "ফ্রেশ ক্রিম",
+   "aka": [
+    "cream",
+    "মালাই",
+    "সর"
+   ]
+  },
+  "heavy_cream": {
+   "name": "হেভি ক্রিম (হুইপিং ক্রিম)",
+   "aka": [
+    "whipping cream",
+    "heavy cream"
+   ]
+  },
+  "sour_cream": {
+   "name": "সাওয়ার ক্রিম",
+   "aka": [
+    "sour cream"
+   ]
+  },
+  "cream_cheese": {
+   "name": "ক্রিম চিজ",
+   "aka": [
+    "cream cheese"
+   ]
+  },
+  "cheddar": {
+   "name": "চেডার চিজ",
+   "aka": [
+    "cheddar",
+    "চিজ"
+   ]
+  },
+  "processed_cheese": {
+   "name": "প্রসেসড চিজ",
+   "aka": [
+    "cheese slice",
+    "চিজ স্লাইস"
+   ]
+  },
+  "mozzarella": {
+   "name": "মোৎজারেলা চিজ",
+   "aka": [
+    "mozzarella",
+    "পিৎজা চিজ"
+   ]
+  },
+  "parmesan": {
+   "name": "পারমেজান চিজ",
+   "aka": [
+    "parmesan"
+   ]
+  },
+  "pecorino": {
+   "name": "পেকোরিনো রোমানো",
+   "aka": [
+    "pecorino"
+   ]
+  },
+  "feta": {
+   "name": "ফেটা চিজ",
+   "aka": [
+    "feta"
+   ]
+  },
+  "halloumi": {
+   "name": "হালুমি চিজ",
+   "aka": [
+    "halloumi"
+   ]
+  },
+  "queso_fresco": {
+   "name": "কেসো ফ্রেস্কো",
+   "aka": [
+    "queso fresco"
+   ]
+  },
+  "gruyere": {
+   "name": "গ্রুইয়ের চিজ",
+   "aka": [
+    "gruyere"
+   ]
+  },
+  "emmental": {
+   "name": "এমেন্টাল চিজ",
+   "aka": [
+    "emmental",
+    "swiss cheese"
+   ]
+  },
+  "gouda": {
+   "name": "গাউডা চিজ",
+   "aka": [
+    "gouda"
+   ]
+  },
+  "manchego": {
+   "name": "মানচেগো চিজ",
+   "aka": [
+    "manchego"
+   ]
+  },
+  "ricotta": {
+   "name": "রিকোটা চিজ",
+   "aka": [
+    "ricotta"
+   ]
+  },
+  "mascarpone": {
+   "name": "মাসকারপোনে",
+   "aka": [
+    "mascarpone"
+   ]
+  },
+  "cottage_cheese": {
+   "name": "কটেজ চিজ",
+   "aka": [
+    "cottage cheese"
+   ]
+  },
+  "goat_cheese": {
+   "name": "ছাগলের দুধের চিজ",
+   "aka": [
+    "goat cheese"
+   ]
+  },
+  "cheese_curds": {
+   "name": "চিজ কার্ডস",
+   "aka": [
+    "cheese curds"
+   ]
+  },
+  "dulce_de_leche": {
+   "name": "দুলসে দে লেচে",
+   "aka": [
+    "dulce de leche"
+   ]
+  },
+  "vanilla_ice_cream": {
+   "name": "ভ্যানিলা আইসক্রিম",
+   "aka": [
+    "ice cream",
+    "আইসক্রিম"
+   ]
+  },
+  "egg": {
+   "name": "ডিম",
+   "aka": [
+    "dim",
+    "egg"
+   ]
+  },
+  "egg_white": {
+   "name": "ডিমের সাদা অংশ",
+   "aka": [
+    "egg white",
+    "ডিমের সাদা"
+   ]
+  },
+  "egg_yolk": {
+   "name": "ডিমের কুসুম",
+   "aka": [
+    "egg yolk",
+    "kusum"
+   ]
+  },
+  "graham_crackers": {
+   "name": "গ্রাহাম ক্র্যাকার",
+   "aka": [
+    "graham crackers",
+    "ডাইজেস্টিভ বিস্কুট"
+   ]
+  },
+  "soda_crackers": {
+   "name": "সোডা ক্র্যাকার",
+   "aka": [
+    "soda crackers",
+    "নোনতা বিস্কুট"
+   ]
+  },
+  "beef_heart": {
+   "name": "গরুর হৃৎপিণ্ড",
+   "aka": [
+    "beef heart"
+   ]
+  },
+  "aji_panca_paste": {
+   "name": "আহি পানকা পেস্ট",
+   "aka": [
+    "aji panca"
+   ]
+  },
+  "purple_corn": {
+   "name": "শুকনো বেগুনি ভুট্টা",
+   "aka": [
+    "purple corn",
+    "maiz morado"
+   ]
+  },
+  "pasilla_chili": {
+   "name": "পাসিয়া লঙ্কা (শুকনো)",
+   "aka": [
+    "pasilla chili"
+   ]
+  },
+  "mulato_chili": {
+   "name": "মুলাতো লঙ্কা (শুকনো)",
+   "aka": [
+    "mulato chili"
+   ]
+  },
+  "hominy": {
+   "name": "হোমিনি (সেদ্ধ ভুট্টা দানা)",
+   "aka": [
+    "hominy",
+    "pozole"
+   ]
+  },
+  "corn_husks": {
+   "name": "শুকনো ভুট্টার খোসা",
+   "aka": [
+    "corn husks"
+   ]
+  },
+  "grits": {
+   "name": "গ্রিটস (মোটা ভুট্টার দানা)",
+   "aka": [
+    "grits"
+   ]
+  },
+  "cranberries": {
+   "name": "ক্র্যানবেরি",
+   "aka": [
+    "cranberry"
+   ]
+  },
+  "blue_cheese": {
+   "name": "ব্লু চিজ",
+   "aka": [
+    "blue cheese",
+    "gorgonzola"
+   ]
+  },
+  "preserved_mustard_greens": {
+   "name": "জারানো সর্ষে শাক",
+   "aka": [
+    "preserved mustard greens",
+    "zha cai"
+   ]
+  },
+  "preserved_radish": {
+   "name": "নোনা মুলো",
+   "aka": [
+    "preserved radish",
+    "chai poh"
+   ]
+  },
+  "sweet_bean_sauce": {
+   "name": "সুইট বিন সস",
+   "aka": [
+    "sweet bean sauce",
+    "tianmianjiang"
+   ]
+  },
+  "oysters": {
+   "name": "ঝিনুক (অয়েস্টার)",
+   "aka": [
+    "oysters",
+    "oyster"
+   ]
+  },
+  "plum_sauce": {
+   "name": "প্লাম সস",
+   "aka": [
+    "plum sauce"
+   ]
+  },
+  "pickled_ginger": {
+   "name": "আচারি আদা (সুশি আদা)",
+   "aka": [
+    "pickled ginger",
+    "gari"
+   ]
+  },
+  "fish_cake": {
+   "name": "ফিশ কেক",
+   "aka": [
+    "fish cake",
+    "eomuk"
+   ]
+  },
+  "kashk": {
+   "name": "কাশক (তরল ঘোল)",
+   "aka": [
+    "kashk"
+   ]
+  },
+  "jameed": {
+   "name": "জামিদ (শুকনো নোনা দই)",
+   "aka": [
+    "jameed"
+   ]
+  },
+  "mahlab": {
+   "name": "মাহলাব",
+   "aka": [
+    "mahlab",
+    "mahleb"
+   ]
+  },
+  "pepper_paste": {
+   "name": "লাল ক্যাপসিকাম পেস্ট (বিবের সালচাসি)",
+   "aka": [
+    "pepper paste",
+    "biber salcasi"
+   ]
+  },
+  "pepper_soup_spice": {
+   "name": "পেপার স্যুপ মশলা",
+   "aka": [
+    "pepper soup spice"
+   ]
+  },
+  "anise_seeds": {
+   "name": "আনিস দানা",
+   "aka": [
+    "anise",
+    "aniseed"
+   ]
+  },
+  "wheat_berries": {
+   "name": "গোটা গম (হারিস গম)",
+   "aka": [
+    "wheat berries",
+    "গম"
+   ]
+  },
+  "rye_flour": {
+   "name": "রাই আটা",
+   "aka": [
+    "rye flour"
+   ]
+  },
+  "red_cabbage": {
+   "name": "লাল বাঁধাকপি",
+   "aka": [
+    "red cabbage",
+    "বেগুনি বাঁধাকপি"
+   ]
+  },
+  "horseradish": {
+   "name": "হর্সর‍্যাডিশ",
+   "aka": [
+    "horseradish"
+   ]
+  },
+  "belgian_endive": {
+   "name": "বেলজিয়ান এন্ডিভ",
+   "aka": [
+    "endive",
+    "chicory"
+   ]
+  },
+  "candied_peel": {
+   "name": "মিছরি-মাখা লেবুর খোসা",
+   "aka": [
+    "candied peel",
+    "mixed peel"
+   ]
+  },
+  "prunes": {
+   "name": "শুকনো আলুবোখারা",
+   "aka": [
+    "prunes",
+    "aloo bukhara"
+   ]
+  },
+  "hazelnuts": {
+   "name": "হেজেলনাট",
+   "aka": [
+    "hazelnut"
+   ]
+  },
+  "green_tea_leaves": {
+   "name": "গ্রিন টি পাতা",
+   "aka": [
+    "green tea",
+    "কাহওয়া"
+   ]
+  },
+  "chaat_papdi": {
+   "name": "পাপড়ি (চাটের)",
+   "aka": [
+    "papdi",
+    "papri"
+   ]
+  },
+  "sage": {
+   "name": "সেজ পাতা",
+   "aka": [
+    "sage"
+   ]
+  },
+  "dried_porcini": {
+   "name": "শুকনো পোর্চিনি মাশরুম",
+   "aka": [
+    "porcini"
+   ]
+  },
+  "bomba_rice": {
+   "name": "পায়েয়া চাল (বোম্বা)",
+   "aka": [
+    "paella rice",
+    "bomba"
+   ]
+  },
+  "lard": {
+   "name": "শুয়োরের চর্বি (লার্ড)",
+   "aka": [
+    "lard"
+   ]
+  },
+  "vine_leaves": {
+   "name": "আঙুর পাতা (নোনা জলে)",
+   "aka": [
+    "vine leaves",
+    "grape leaves"
+   ]
+  },
+  "sherry_vinegar": {
+   "name": "শেরি ভিনিগার",
+   "aka": [
+    "sherry vinegar"
+   ]
+  },
+  "ricotta_salata": {
+   "name": "রিকোটা সালাটা",
+   "aka": [
+    "ricotta salata"
+   ]
+  },
+  "rice_ada": {
+   "name": "চালের আদা (পায়েসের জন্য)",
+   "aka": [
+    "ada",
+    "rice ada"
+   ]
+  },
+  "fermented_tea_leaves": {
+   "name": "গাঁজানো চা পাতা",
+   "aka": [
+    "laphet",
+    "fermented tea leaves"
+   ]
+  },
+  "gotu_kola": {
+   "name": "থানকুনি পাতা",
+   "aka": [
+    "thankuni",
+    "gotu kola"
+   ]
+  },
+  "fermented_fish_paste": {
+   "name": "গাঁজানো মাছের পেস্ট",
+   "aka": [
+    "prahok",
+    "fish paste"
+   ]
+  },
+  "massaman_curry_paste": {
+   "name": "মাসামান কারি পেস্ট",
+   "aka": [
+    "massaman curry paste"
+   ]
+  },
+  "gundruk": {
+   "name": "গুন্দ্রুক (গাঁজানো শুকনো শাক)",
+   "aka": [
+    "gundruk"
+   ]
+  },
+  "potato_salli": {
+   "name": "আলুর সল্লি (আলু ঝুরিভাজা)",
+   "aka": [
+    "salli",
+    "আলু ঝুরি",
+    "jhuri bhaja"
+   ]
+  },
+  "king_chili": {
+   "name": "ভূত জলকিয়া",
+   "aka": [
+    "bhut jolokia",
+    "নাগা লঙ্কা",
+    "raja mircha"
+   ]
+  },
+  "basmati_rice": {
+   "name": "বাসমতি চাল",
+   "aka": [
+    "basmati"
+   ]
+  },
+  "rice": {
+   "name": "চাল (সাদা, লম্বা দানা)",
+   "aka": [
+    "chal",
+    "ভাত",
+    "rice"
+   ]
+  },
+  "sona_masoori_rice": {
+   "name": "সোনা মাসুরি চাল",
+   "aka": [
+    "sona masoori"
+   ]
+  },
+  "idli_rice": {
+   "name": "সেদ্ধ চাল (ইডলি চাল)",
+   "aka": [
+    "siddho chal",
+    "idli rice",
+    "boiled rice"
+   ]
+  },
+  "red_rice": {
+   "name": "লাল চাল (কেরালা মাট্টা)",
+   "aka": [
+    "lal chal",
+    "matta rice"
+   ]
+  },
+  "short_grain_aromatic_rice": {
+   "name": "গোবিন্দভোগ চাল (ছোট দানার সুগন্ধি চাল)",
+   "aka": [
+    "gobindobhog",
+    "কালোজিরা চাল",
+    "kalijeera"
+   ]
+  },
+  "jasmine_rice": {
+   "name": "জেসমিন চাল",
+   "aka": [
+    "jasmine rice"
+   ]
+  },
+  "sushi_rice": {
+   "name": "জাপানি ছোট দানার চাল (সুশি চাল)",
+   "aka": [
+    "sushi rice"
+   ]
+  },
+  "arborio_rice": {
+   "name": "আরবোরিও চাল",
+   "aka": [
+    "arborio",
+    "risotto rice"
+   ]
+  },
+  "glutinous_rice": {
+   "name": "বিন্নি চাল (আঠালো চাল)",
+   "aka": [
+    "binni chal",
+    "sticky rice"
+   ]
+  },
+  "brown_rice": {
+   "name": "ব্রাউন রাইস (ঢেঁকিছাঁটা চাল)",
+   "aka": [
+    "brown rice",
+    "লাল চাল"
+   ]
+  },
+  "black_rice": {
+   "name": "কালো চাল",
+   "aka": [
+    "black rice",
+    "chak-hao"
+   ]
+  },
+  "puffed_rice": {
+   "name": "মুড়ি",
+   "aka": [
+    "muri",
+    "puffed rice"
+   ]
+  },
+  "flattened_rice": {
+   "name": "চিঁড়ে",
+   "aka": [
+    "chire",
+    "চিড়া",
+    "poha"
+   ]
+  },
+  "rice_flour": {
+   "name": "চালের গুঁড়ো",
+   "aka": [
+    "chaler guro",
+    "rice flour"
+   ]
+  },
+  "glutinous_rice_flour": {
+   "name": "আঠালো চালের গুঁড়ো",
+   "aka": [
+    "glutinous rice flour",
+    "mochiko"
+   ]
+  },
+  "rice_cakes": {
+   "name": "কোরিয়ান রাইস কেক (তক)",
+   "aka": [
+    "tteok",
+    "rice cakes"
+   ]
+  },
+  "atta": {
+   "name": "আটা (গমের)",
+   "aka": [
+    "ata",
+    "atta"
+   ]
+  },
+  "maida": {
+   "name": "ময়দা",
+   "aka": [
+    "moyda",
+    "maida"
+   ]
+  },
+  "bread_flour": {
+   "name": "ব্রেড ফ্লাওয়ার",
+   "aka": [
+    "bread flour"
+   ]
+  },
+  "semolina": {
+   "name": "সুজি",
+   "aka": [
+    "suji",
+    "rava"
+   ]
+  },
+  "broken_wheat": {
+   "name": "ভাঙা গম (দালিয়া)",
+   "aka": [
+    "dalia",
+    "গমের দানা"
+   ]
+  },
+  "bulgur": {
+   "name": "বুলগুর",
+   "aka": [
+    "bulgur"
+   ]
+  },
+  "freekeh": {
+   "name": "ফ্রিকেহ",
+   "aka": [
+    "freekeh"
+   ]
+  },
+  "couscous": {
+   "name": "কুসকুস",
+   "aka": [
+    "couscous"
+   ]
+  },
+  "pearl_barley": {
+   "name": "যব (পার্ল বার্লি)",
+   "aka": [
+    "job",
+    "barley"
+   ]
+  },
+  "rolled_oats": {
+   "name": "ওটস",
+   "aka": [
+    "oats"
+   ]
+  },
+  "cornmeal": {
+   "name": "ভুট্টার আটা",
+   "aka": [
+    "bhuttar ata",
+    "makki atta",
+    "cornmeal"
+   ]
+  },
+  "masa_harina": {
+   "name": "মাসা হারিনা",
+   "aka": [
+    "masa harina"
+   ]
+  },
+  "masarepa": {
+   "name": "মাসারেপা",
+   "aka": [
+    "masarepa"
+   ]
+  },
+  "ragi_flour": {
+   "name": "রাগি আটা",
+   "aka": [
+    "ragi",
+    "মারুয়া"
+   ]
+  },
+  "jowar_flour": {
+   "name": "জোয়ার আটা",
+   "aka": [
+    "jowar"
+   ]
+  },
+  "bajra_flour": {
+   "name": "বাজরা আটা",
+   "aka": [
+    "bajra"
+   ]
+  },
+  "foxtail_millet": {
+   "name": "কাউন চাল",
+   "aka": [
+    "kaun",
+    "foxtail millet"
+   ]
+  },
+  "teff_flour": {
+   "name": "টেফ আটা",
+   "aka": [
+    "teff"
+   ]
+  },
+  "kuttu_atta": {
+   "name": "কুট্টু আটা (বাকহুইট)",
+   "aka": [
+    "kuttu",
+    "buckwheat flour"
+   ]
+  },
+  "buckwheat_groats": {
+   "name": "বাকহুইট দানা",
+   "aka": [
+    "buckwheat",
+    "kasha"
+   ]
+  },
+  "singhara_atta": {
+   "name": "পানিফলের আটা",
+   "aka": [
+    "paniphal",
+    "singhara"
+   ]
+  },
+  "rajgira_atta": {
+   "name": "রাজগিরা আটা",
+   "aka": [
+    "rajgira",
+    "amaranth flour"
+   ]
+  },
+  "samak_rice": {
+   "name": "শ্যামা চাল (সামক)",
+   "aka": [
+    "samak",
+    "shyama chal"
+   ]
+  },
+  "sabudana": {
+   "name": "সাবু",
+   "aka": [
+    "sabu",
+    "sabudana"
+   ]
+  },
+  "quinoa": {
+   "name": "কিনোয়া",
+   "aka": [
+    "quinoa"
+   ]
+  },
+  "gari": {
+   "name": "গারি (কাসাভা দানা)",
+   "aka": [
+    "gari"
+   ]
+  },
+  "spaghetti": {
+   "name": "স্প্যাগেটি",
+   "aka": [
+    "spaghetti",
+    "পাস্তা"
+   ]
+  },
+  "short_pasta": {
+   "name": "ছোট পাস্তা (পেনে/ম্যাকারনি)",
+   "aka": [
+    "pasta",
+    "macaroni",
+    "penne"
+   ]
+  },
+  "lasagne_sheets": {
+   "name": "লাজানিয়া শিট",
+   "aka": [
+    "lasagne"
+   ]
+  },
+  "egg_noodles": {
+   "name": "এগ নুডলস",
+   "aka": [
+    "egg noodles"
+   ]
+  },
+  "hakka_noodles": {
+   "name": "হাক্কা নুডলস",
+   "aka": [
+    "hakka noodles",
+    "chowmein",
+    "চাউমিন"
+   ]
+  },
+  "ramen_noodles": {
+   "name": "রামেন নুডলস",
+   "aka": [
+    "ramen"
+   ]
+  },
+  "udon": {
+   "name": "উডন নুডলস",
+   "aka": [
+    "udon"
+   ]
+  },
+  "soba": {
+   "name": "সোবা নুডলস",
+   "aka": [
+    "soba"
+   ]
+  },
+  "rice_noodles": {
+   "name": "চ্যাপ্টা রাইস নুডলস",
+   "aka": [
+    "rice noodles",
+    "flat noodles"
+   ]
+  },
+  "rice_vermicelli": {
+   "name": "চালের সেমাই (রাইস ভার্মিসেলি)",
+   "aka": [
+    "rice vermicelli",
+    "bee hoon"
+   ]
+  },
+  "glass_noodles": {
+   "name": "গ্লাস নুডলস",
+   "aka": [
+    "glass noodles"
+   ]
+  },
+  "wheat_vermicelli": {
+   "name": "সেমাই",
+   "aka": [
+    "semai",
+    "vermicelli"
+   ]
+  },
+  "rice_paper": {
+   "name": "রাইস পেপার",
+   "aka": [
+    "rice paper"
+   ]
+  },
+  "dumpling_wrappers": {
+   "name": "মোমো/ডাম্পলিং শিট",
+   "aka": [
+    "momo wrapper",
+    "dumpling wrappers"
+   ]
+  },
+  "spring_roll_wrappers": {
+   "name": "স্প্রিং রোল শিট",
+   "aka": [
+    "spring roll sheet",
+    "সামোসা পাট্টি"
+   ]
+  },
+  "phyllo_dough": {
+   "name": "ফিলো পেস্ট্রি",
+   "aka": [
+    "phyllo",
+    "filo"
+   ]
+  },
+  "puff_pastry": {
+   "name": "পাফ পেস্ট্রি",
+   "aka": [
+    "puff pastry"
+   ]
+  },
+  "white_bread": {
+   "name": "পাউরুটি (সাদা)",
+   "aka": [
+    "pauruti",
+    "bread"
+   ]
+  },
+  "whole_wheat_bread": {
+   "name": "ব্রাউন ব্রেড",
+   "aka": [
+    "brown bread",
+    "আটার পাউরুটি"
+   ]
+  },
+  "pav": {
+   "name": "পাঁউ (নরম বান রুটি)",
+   "aka": [
+    "pav",
+    "pao",
+    "বান রুটি"
+   ]
+  },
+  "burger_buns": {
+   "name": "বার্গার বান",
+   "aka": [
+    "burger bun"
+   ]
+  },
+  "baguette": {
+   "name": "বাগেত",
+   "aka": [
+    "baguette",
+    "french bread"
+   ]
+  },
+  "rye_bread": {
+   "name": "রাই ব্রেড",
+   "aka": [
+    "rye bread"
+   ]
+  },
+  "pita_bread": {
+   "name": "পিটা রুটি",
+   "aka": [
+    "pita"
+   ]
+  },
+  "flour_tortillas": {
+   "name": "ময়দার টর্টিয়া",
+   "aka": [
+    "flour tortilla",
+    "wrap"
+   ]
+  },
+  "corn_tortillas": {
+   "name": "ভুট্টার টর্টিয়া",
+   "aka": [
+    "corn tortilla"
+   ]
+  },
+  "breadcrumbs": {
+   "name": "ব্রেডক্রাম্ব (রুটির গুঁড়ো)",
+   "aka": [
+    "breadcrumbs",
+    "panko"
+   ]
+  },
+  "ladyfingers": {
+   "name": "লেডিফিঙ্গার বিস্কুট",
+   "aka": [
+    "ladyfinger",
+    "savoiardi"
+   ]
+  },
+  "puri_shells": {
+   "name": "ফুচকার পুরি",
+   "aka": [
+    "phuchka",
+    "fuchka",
+    "golgappa",
+    "pani puri"
+   ]
+  },
+  "toor_dal": {
+   "name": "অড়হর ডাল",
+   "aka": [
+    "arhar dal",
+    "toor dal",
+    "তুর ডাল"
+   ]
+  },
+  "moong_dal": {
+   "name": "মুগ ডাল",
+   "aka": [
+    "mug dal",
+    "moong dal"
+   ]
+  },
+  "green_moong": {
+   "name": "গোটা সবুজ মুগ",
+   "aka": [
+    "sobuj mug",
+    "whole moong"
+   ]
+  },
+  "masoor_dal": {
+   "name": "মুসুর ডাল",
+   "aka": [
+    "musur dal",
+    "masoor dal",
+    "red lentils"
+   ]
+  },
+  "brown_lentils": {
+   "name": "গোটা মুসুর",
+   "aka": [
+    "gota musur",
+    "whole masoor"
+   ]
+  },
+  "urad_dal": {
+   "name": "বিউলির ডাল (খোসা ছাড়ানো)",
+   "aka": [
+    "biulir dal",
+    "urad dal",
+    "কলাইয়ের ডাল"
+   ]
+  },
+  "whole_urad": {
+   "name": "গোটা কালো কলাই",
+   "aka": [
+    "kalo kolai",
+    "whole urad",
+    "মাষকলাই"
+   ]
+  },
+  "chana_dal": {
+   "name": "ছোলার ডাল",
+   "aka": [
+    "cholar dal",
+    "chana dal"
+   ]
+  },
+  "kala_chana": {
+   "name": "কালো ছোলা",
+   "aka": [
+    "kalo chola",
+    "kala chana"
+   ]
+  },
+  "chickpeas": {
+   "name": "কাবুলি ছোলা",
+   "aka": [
+    "kabuli chola",
+    "chickpeas",
+    "chole"
+   ]
+  },
+  "canned_chickpeas": {
+   "name": "টিনের সেদ্ধ ছোলা",
+   "aka": [
+    "canned chickpeas"
+   ]
+  },
+  "rajma": {
+   "name": "রাজমা",
+   "aka": [
+    "rajma",
+    "kidney beans"
+   ]
+  },
+  "black_beans": {
+   "name": "কালো বিনস",
+   "aka": [
+    "black beans"
+   ]
+  },
+  "canned_black_beans": {
+   "name": "টিনের কালো বিনস",
+   "aka": [
+    "canned black beans"
+   ]
+  },
+  "pinto_beans": {
+   "name": "পিন্টো বিনস",
+   "aka": [
+    "pinto beans"
+   ]
+  },
+  "white_beans": {
+   "name": "সাদা বিনস (ক্যানেলিনি)",
+   "aka": [
+    "white beans",
+    "cannellini"
+   ]
+  },
+  "baked_beans": {
+   "name": "বেকড বিনস (টিনের)",
+   "aka": [
+    "baked beans"
+   ]
+  },
+  "black_eyed_peas": {
+   "name": "বরবটির দানা (লোবিয়া)",
+   "aka": [
+    "lobia",
+    "black eyed peas"
+   ]
+  },
+  "fava_beans": {
+   "name": "শুকনো ফাভা বিন (বাকলা)",
+   "aka": [
+    "fava beans",
+    "broad beans"
+   ]
+  },
+  "yellow_split_peas": {
+   "name": "মটর ডাল",
+   "aka": [
+    "motor dal",
+    "split peas"
+   ]
+  },
+  "dried_white_peas": {
+   "name": "শুকনো সাদা মটর",
+   "aka": [
+    "sada motor",
+    "white peas",
+    "ghugni motor"
+   ]
+  },
+  "moth_beans": {
+   "name": "মথ ডাল (মটকি)",
+   "aka": [
+    "matki",
+    "moth beans"
+   ]
+  },
+  "horse_gram": {
+   "name": "কুলথি কলাই",
+   "aka": [
+    "kulthi",
+    "horse gram"
+   ]
+  },
+  "adzuki_beans": {
+   "name": "আদজুকি বিন (লাল বিন)",
+   "aka": [
+    "adzuki",
+    "azuki"
+   ]
+  },
+  "soybeans": {
+   "name": "সয়াবিন (শুকনো)",
+   "aka": [
+    "soyabean"
+   ]
+  },
+  "soya_chunks": {
+   "name": "সয়াবিনের বড়ি",
+   "aka": [
+    "soyabean bori",
+    "soya chunks"
+   ]
+  },
+  "tofu": {
+   "name": "টোফু",
+   "aka": [
+    "tofu"
+   ]
+  },
+  "silken_tofu": {
+   "name": "সিল্কেন টোফু (নরম টোফু)",
+   "aka": [
+    "silken tofu"
+   ]
+  },
+  "tempeh": {
+   "name": "টেম্পে",
+   "aka": [
+    "tempeh"
+   ]
+  },
+  "besan": {
+   "name": "বেসন",
+   "aka": [
+    "besan",
+    "gram flour"
+   ]
+  },
+  "sattu": {
+   "name": "ছাতু",
+   "aka": [
+    "chhatu",
+    "sattu"
+   ]
+  },
+  "roasted_chana_dal": {
+   "name": "ভাজা ছোলা (ছোলার ডাল ভাজা)",
+   "aka": [
+    "bhaja chola",
+    "roasted gram"
+   ]
+  },
+  "papad": {
+   "name": "পাঁপড়",
+   "aka": [
+    "papor",
+    "papad"
+   ]
+  },
+  "sev": {
+   "name": "সেও ভাজা (ঝুরিভাজা)",
+   "aka": [
+    "sev",
+    "jhuri bhaja",
+    "bhujia"
+   ]
+  },
+  "boondi": {
+   "name": "বোঁদে (নোনতা)",
+   "aka": [
+    "bonde",
+    "boondi"
+   ]
+  },
+  "chicken_whole": {
+   "name": "গোটা মুরগি",
+   "aka": [
+    "murgi",
+    "whole chicken"
+   ]
+  },
+  "chicken_curry_cut": {
+   "name": "মুরগির মাংস (হাড়সহ কারি কাট)",
+   "aka": [
+    "murgir mangsho",
+    "chicken"
+   ]
+  },
+  "chicken_breast": {
+   "name": "মুরগির বুকের মাংস (হাড় ছাড়া)",
+   "aka": [
+    "chicken breast",
+    "boneless chicken"
+   ]
+  },
+  "chicken_thigh": {
+   "name": "মুরগির থাই (হাড় ছাড়া)",
+   "aka": [
+    "chicken thigh"
+   ]
+  },
+  "chicken_drumstick": {
+   "name": "মুরগির ঠ্যাং (ড্রামস্টিক)",
+   "aka": [
+    "drumstick",
+    "tangri"
+   ]
+  },
+  "chicken_wings": {
+   "name": "মুরগির ডানা (উইংস)",
+   "aka": [
+    "chicken wings"
+   ]
+  },
+  "chicken_mince": {
+   "name": "মুরগির কিমা",
+   "aka": [
+    "chicken keema"
+   ]
+  },
+  "chicken_liver": {
+   "name": "মুরগির মেটে",
+   "aka": [
+    "mete",
+    "chicken liver"
+   ]
+  },
+  "duck": {
+   "name": "হাঁস (গোটা)",
+   "aka": [
+    "hans",
+    "duck",
+    "হাঁসের মাংস"
+   ]
+  },
+  "turkey": {
+   "name": "টার্কি (গোটা)",
+   "aka": [
+    "turkey"
+   ]
+  },
+  "mutton": {
+   "name": "খাসির মাংস (কারি কাট)",
+   "aka": [
+    "khasir mangsho",
+    "mutton",
+    "পাঁঠার মাংস"
+   ]
+  },
+  "mutton_boneless": {
+   "name": "খাসির মাংস (হাড় ছাড়া)",
+   "aka": [
+    "boneless mutton"
+   ]
+  },
+  "mutton_mince": {
+   "name": "খাসির কিমা",
+   "aka": [
+    "keema",
+    "mutton keema"
+   ]
+  },
+  "goat_trotters": {
+   "name": "খাসির পায়া",
+   "aka": [
+    "paya"
+   ]
+  },
+  "lamb": {
+   "name": "ভেড়ার মাংস (লেগ/শোল্ডার)",
+   "aka": [
+    "bherar mangsho",
+    "lamb"
+   ]
+  },
+  "lamb_mince": {
+   "name": "ভেড়ার কিমা",
+   "aka": [
+    "lamb mince"
+   ]
+  },
+  "lamb_chops": {
+   "name": "ল্যাম্ব চপ (ভেড়ার চাঁপ)",
+   "aka": [
+    "lamb chops",
+    "chaap"
+   ]
+  },
+  "lamb_shank": {
+   "name": "ভেড়ার নলি",
+   "aka": [
+    "nalli",
+    "lamb shank"
+   ]
+  },
+  "beef": {
+   "name": "গরুর মাংস (স্টু কাট)",
+   "aka": [
+    "gorur mangsho",
+    "beef"
+   ]
+  },
+  "beef_steak": {
+   "name": "বিফ স্টেক",
+   "aka": [
+    "beef steak"
+   ]
+  },
+  "beef_mince": {
+   "name": "গরুর কিমা",
+   "aka": [
+    "beef keema"
+   ]
+  },
+  "beef_brisket": {
+   "name": "গরুর বুকের মাংস (ব্রিসকেট)",
+   "aka": [
+    "brisket"
+   ]
+  },
+  "beef_short_ribs": {
+   "name": "গরুর পাঁজরের মাংস (শর্ট রিবস)",
+   "aka": [
+    "short ribs",
+    "galbi"
+   ]
+  },
+  "oxtail": {
+   "name": "গরুর লেজ (অক্সটেল)",
+   "aka": [
+    "oxtail"
+   ]
+  },
+  "corned_beef": {
+   "name": "কর্নড বিফ",
+   "aka": [
+    "corned beef"
+   ]
+  },
+  "veal": {
+   "name": "বাছুরের মাংসের কাটলেট (ভিল)",
+   "aka": [
+    "veal"
+   ]
+  },
+  "pork": {
+   "name": "শুয়োরের মাংস (শোল্ডার)",
+   "aka": [
+    "pork"
+   ]
+  },
+  "pork_belly": {
+   "name": "শুয়োরের পেটের মাংস (পর্ক বেলি)",
+   "aka": [
+    "pork belly"
+   ]
+  },
+  "pork_mince": {
+   "name": "শুয়োরের কিমা",
+   "aka": [
+    "pork mince"
+   ]
+  },
+  "pork_chops": {
+   "name": "পর্ক চপ",
+   "aka": [
+    "pork chops"
+   ]
+  },
+  "pork_ribs": {
+   "name": "পর্ক রিবস",
+   "aka": [
+    "pork ribs"
+   ]
+  },
+  "bacon": {
+   "name": "বেকন",
+   "aka": [
+    "bacon"
+   ]
+  },
+  "ham": {
+   "name": "হ্যাম",
+   "aka": [
+    "ham"
+   ]
+  },
+  "prosciutto": {
+   "name": "প্রোশুটো (শুকনো হ্যাম)",
+   "aka": [
+    "prosciutto"
+   ]
+  },
+  "chorizo": {
+   "name": "কোরিজো সসেজ",
+   "aka": [
+    "chorizo"
+   ]
+  },
+  "pork_sausage": {
+   "name": "পর্ক সসেজ",
+   "aka": [
+    "sausage",
+    "সসেজ"
+   ]
+  },
+  "smoked_sausage": {
+   "name": "স্মোকড সসেজ",
+   "aka": [
+    "smoked sausage",
+    "kielbasa"
+   ]
+  },
+  "frankfurter": {
+   "name": "ফ্রাঙ্কফুর্টার (হট ডগ সসেজ)",
+   "aka": [
+    "hot dog",
+    "frankfurter"
+   ]
+  },
+  "pepperoni": {
+   "name": "পেপারোনি",
+   "aka": [
+    "pepperoni",
+    "salami"
+   ]
+  },
+  "chinese_sausage": {
+   "name": "চাইনিজ সসেজ (লাপ চিয়ং)",
+   "aka": [
+    "lap cheong"
+   ]
+  },
+  "rohu": {
+   "name": "রুই মাছ",
+   "aka": [
+    "rui",
+    "rui maach",
+    "rohu"
+   ]
+  },
+  "hilsa": {
+   "name": "ইলিশ মাছ",
+   "aka": [
+    "ilish",
+    "hilsa"
+   ]
+  },
+  "pomfret": {
+   "name": "পমফ্রেট (রূপচাঁদা)",
+   "aka": [
+    "pomfret",
+    "rupchanda"
+   ]
+  },
+  "surmai": {
+   "name": "সুরমাই মাছ (সিয়ার ফিশ)",
+   "aka": [
+    "surmai",
+    "seer fish",
+    "king fish"
+   ]
+  },
+  "mackerel": {
+   "name": "ম্যাকারেল (বাংড়া)",
+   "aka": [
+    "mackerel",
+    "bangda"
+   ]
+  },
+  "sardines": {
+   "name": "সার্ডিন মাছ",
+   "aka": [
+    "sardine",
+    "khoira"
+   ]
+  },
+  "basa": {
+   "name": "বাসা মাছের ফিলে",
+   "aka": [
+    "basa",
+    "pangas"
+   ]
+  },
+  "barramundi": {
+   "name": "ভেটকি মাছ",
+   "aka": [
+    "bhetki",
+    "bekti"
+   ]
+  },
+  "salmon": {
+   "name": "স্যামন মাছ",
+   "aka": [
+    "salmon"
+   ]
+  },
+  "smoked_salmon": {
+   "name": "স্মোকড স্যামন",
+   "aka": [
+    "smoked salmon"
+   ]
+  },
+  "tuna": {
+   "name": "টুনা মাছ (তাজা)",
+   "aka": [
+    "tuna"
+   ]
+  },
+  "canned_tuna": {
+   "name": "টিনের টুনা",
+   "aka": [
+    "canned tuna"
+   ]
+  },
+  "cod": {
+   "name": "কড মাছ (সাদা মাছের ফিলে)",
+   "aka": [
+    "cod",
+    "white fish"
+   ]
+  },
+  "tilapia": {
+   "name": "তেলাপিয়া মাছ",
+   "aka": [
+    "telapia",
+    "tilapia"
+   ]
+  },
+  "catfish": {
+   "name": "মাগুর মাছ",
+   "aka": [
+    "magur",
+    "singi",
+    "catfish",
+    "শিঙি"
+   ]
+  },
+  "snapper": {
+   "name": "রেড স্ন্যাপার",
+   "aka": [
+    "snapper"
+   ]
+  },
+  "herring": {
+   "name": "হেরিং মাছ",
+   "aka": [
+    "herring"
+   ]
+  },
+  "anchovies": {
+   "name": "মৌরলা মাছ (অ্যাঙ্কোভি)",
+   "aka": [
+    "mourola",
+    "anchovy"
+   ]
+  },
+  "anchovy_fillets": {
+   "name": "অ্যাঙ্কোভি ফিলে (তেলে ডোবানো)",
+   "aka": [
+    "anchovy fillets"
+   ]
+  },
+  "dried_anchovies": {
+   "name": "শুঁটকি মৌরলা (শুকনো অ্যাঙ্কোভি)",
+   "aka": [
+    "dried anchovies",
+    "ikan bilis"
+   ]
+  },
+  "dried_fish": {
+   "name": "শুঁটকি মাছ",
+   "aka": [
+    "shutki",
+    "dried fish"
+   ]
+  },
+  "salt_cod": {
+   "name": "নোনা কড মাছ (বাকালাউ)",
+   "aka": [
+    "salt cod",
+    "bacalhau"
+   ]
+  },
+  "prawns": {
+   "name": "চিংড়ি মাছ",
+   "aka": [
+    "chingri",
+    "prawns",
+    "shrimp"
+   ]
+  },
+  "tiger_prawns": {
+   "name": "বাগদা চিংড়ি (বড়)",
+   "aka": [
+    "bagda chingri",
+    "golda chingri",
+    "tiger prawns",
+    "গলদা চিংড়ি"
+   ]
+  },
+  "dried_shrimp": {
+   "name": "শুঁটকি চিংড়ি",
+   "aka": [
+    "shutki chingri",
+    "dried shrimp"
+   ]
+  },
+  "crab": {
+   "name": "কাঁকড়া",
+   "aka": [
+    "kakra",
+    "crab"
+   ]
+  },
+  "lobster": {
+   "name": "লবস্টার",
+   "aka": [
+    "lobster"
+   ]
+  },
+  "squid": {
+   "name": "স্কুইড",
+   "aka": [
+    "squid",
+    "calamari"
+   ]
+  },
+  "octopus": {
+   "name": "অক্টোপাস",
+   "aka": [
+    "octopus"
+   ]
+  },
+  "mussels": {
+   "name": "ঝিনুক (মাসেল)",
+   "aka": [
+    "mussels",
+    "jhinuk"
+   ]
+  },
+  "clams": {
+   "name": "ক্ল্যাম (ঝিনুক)",
+   "aka": [
+    "clams"
+   ]
+  },
+  "vegetable_oil": {
+   "name": "সাদা তেল (রিফাইন্ড)",
+   "aka": [
+    "sada tel",
+    "refined oil",
+    "vegetable oil"
+   ]
+  },
+  "mustard_oil": {
+   "name": "সর্ষের তেল",
+   "aka": [
+    "sorsher tel",
+    "mustard oil"
+   ]
+  },
+  "coconut_oil": {
+   "name": "নারকেল তেল",
+   "aka": [
+    "narkel tel",
+    "coconut oil"
+   ]
+  },
+  "groundnut_oil": {
+   "name": "বাদাম তেল",
+   "aka": [
+    "badam tel",
+    "groundnut oil"
+   ]
+  },
+  "sesame_oil": {
+   "name": "তিলের তেল",
+   "aka": [
+    "tiler tel",
+    "sesame oil"
+   ]
+  },
+  "toasted_sesame_oil": {
+   "name": "ভাজা তিলের তেল (টোস্টেড)",
+   "aka": [
+    "toasted sesame oil"
+   ]
+  },
+  "olive_oil": {
+   "name": "অলিভ অয়েল",
+   "aka": [
+    "olive oil",
+    "জলপাই তেল"
+   ]
+  },
+  "red_palm_oil": {
+   "name": "লাল পাম তেল",
+   "aka": [
+    "palm oil"
+   ]
+  },
+  "chili_oil": {
+   "name": "চিলি অয়েল (লঙ্কার তেল)",
+   "aka": [
+    "chili oil"
+   ]
+  },
+  "white_vinegar": {
+   "name": "সাদা ভিনিগার",
+   "aka": [
+    "vinegar",
+    "সিরকা"
+   ]
+  },
+  "apple_cider_vinegar": {
+   "name": "অ্যাপল সাইডার ভিনিগার",
+   "aka": [
+    "apple cider vinegar"
+   ]
+  },
+  "rice_vinegar": {
+   "name": "রাইস ভিনিগার",
+   "aka": [
+    "rice vinegar"
+   ]
+  },
+  "red_wine_vinegar": {
+   "name": "রেড ওয়াইন ভিনিগার",
+   "aka": [
+    "red wine vinegar"
+   ]
+  },
+  "balsamic_vinegar": {
+   "name": "বালসামিক ভিনিগার",
+   "aka": [
+    "balsamic"
+   ]
+  },
+  "malt_vinegar": {
+   "name": "মল্ট ভিনিগার",
+   "aka": [
+    "malt vinegar"
+   ]
+  },
+  "black_vinegar": {
+   "name": "চাইনিজ কালো ভিনিগার",
+   "aka": [
+    "black vinegar",
+    "chinkiang vinegar"
+   ]
+  },
+  "soy_sauce": {
+   "name": "সয়া সস (হালকা)",
+   "aka": [
+    "soy sauce",
+    "soya sauce"
+   ]
+  },
+  "dark_soy_sauce": {
+   "name": "ডার্ক সয়া সস",
+   "aka": [
+    "dark soy sauce"
+   ]
+  },
+  "kecap_manis": {
+   "name": "মিষ্টি সয়া সস (কেচাপ মানিস)",
+   "aka": [
+    "kecap manis"
+   ]
+  },
+  "fish_sauce": {
+   "name": "ফিশ সস",
+   "aka": [
+    "fish sauce"
+   ]
+  },
+  "oyster_sauce": {
+   "name": "অয়েস্টার সস",
+   "aka": [
+    "oyster sauce"
+   ]
+  },
+  "hoisin_sauce": {
+   "name": "হয়সিন সস",
+   "aka": [
+    "hoisin"
+   ]
+  },
+  "doubanjiang": {
+   "name": "চিলি বিন পেস্ট (দৌবানজিয়াং)",
+   "aka": [
+    "doubanjiang"
+   ]
+  },
+  "fermented_black_beans": {
+   "name": "গাঁজানো কালো বিন (দৌচি)",
+   "aka": [
+    "douchi",
+    "black beans"
+   ]
+  },
+  "gochujang": {
+   "name": "গোচুজাং",
+   "aka": [
+    "gochujang"
+   ]
+  },
+  "doenjang": {
+   "name": "দোয়েনজাং",
+   "aka": [
+    "doenjang"
+   ]
+  },
+  "miso": {
+   "name": "মিসো পেস্ট",
+   "aka": [
+    "miso"
+   ]
+  },
+  "mirin": {
+   "name": "মিরিন",
+   "aka": [
+    "mirin"
+   ]
+  },
+  "sake": {
+   "name": "সাকে (রান্নার রাইস ওয়াইন)",
+   "aka": [
+    "sake"
+   ]
+  },
+  "shaoxing_wine": {
+   "name": "শাওশিং ওয়াইন",
+   "aka": [
+    "shaoxing wine"
+   ]
+  },
+  "sweet_chili_sauce": {
+   "name": "সুইট চিলি সস",
+   "aka": [
+    "sweet chili sauce"
+   ]
+  },
+  "sriracha": {
+   "name": "রেড চিলি সস",
+   "aka": [
+    "red chilli sauce",
+    "sriracha",
+    "লাল লঙ্কার সস"
+   ]
+  },
+  "green_chili_sauce": {
+   "name": "গ্রিন চিলি সস",
+   "aka": [
+    "green chilli sauce",
+    "কাঁচালঙ্কার সস"
+   ]
+  },
+  "hot_sauce": {
+   "name": "হট সস",
+   "aka": [
+    "hot sauce",
+    "tabasco"
+   ]
+  },
+  "sambal_oelek": {
+   "name": "সাম্বাল (লঙ্কা বাটা)",
+   "aka": [
+    "sambal"
+   ]
+  },
+  "shrimp_paste": {
+   "name": "চিংড়ি পেস্ট (বেলাচান)",
+   "aka": [
+    "shrimp paste",
+    "belacan"
+   ]
+  },
+  "red_curry_paste": {
+   "name": "থাই রেড কারি পেস্ট",
+   "aka": [
+    "red curry paste"
+   ]
+  },
+  "green_curry_paste": {
+   "name": "থাই গ্রিন কারি পেস্ট",
+   "aka": [
+    "green curry paste"
+   ]
+  },
+  "japanese_curry_roux": {
+   "name": "জাপানি কারি রু",
+   "aka": [
+    "curry roux"
+   ]
+  },
+  "dashi": {
+   "name": "দাশি স্টক",
+   "aka": [
+    "dashi"
+   ]
+  },
+  "bonito_flakes": {
+   "name": "বোনিটো ফ্লেক্স (কাৎসুওবুশি)",
+   "aka": [
+    "katsuobushi",
+    "bonito flakes"
+   ]
+  },
+  "kombu": {
+   "name": "কম্বু (শুকনো সামুদ্রিক শৈবাল)",
+   "aka": [
+    "kombu",
+    "kelp"
+   ]
+  },
+  "nori": {
+   "name": "নোরি শিট",
+   "aka": [
+    "nori",
+    "seaweed"
+   ]
+  },
+  "wakame": {
+   "name": "ওয়াকামে (শুকনো)",
+   "aka": [
+    "wakame"
+   ]
+  },
+  "worcestershire_sauce": {
+   "name": "উস্টারশায়ার সস",
+   "aka": [
+    "worcestershire sauce"
+   ]
+  },
+  "tomato_ketchup": {
+   "name": "টমেটো কেচাপ",
+   "aka": [
+    "ketchup",
+    "টমেটো সস"
+   ]
+  },
+  "bbq_sauce": {
+   "name": "বারবিকিউ সস",
+   "aka": [
+    "bbq sauce"
+   ]
+  },
+  "mayonnaise": {
+   "name": "মেয়োনিজ",
+   "aka": [
+    "mayo",
+    "mayonnaise"
+   ]
+  },
+  "prepared_mustard": {
+   "name": "তৈরি মাস্টার্ড (কাসুন্দি)",
+   "aka": [
+    "kasundi",
+    "mustard",
+    "কাসুন্দি",
+    "ডিজন মাস্টার্ড"
+   ]
+  },
+  "harissa": {
+   "name": "হারিসা",
+   "aka": [
+    "harissa"
+   ]
+  },
+  "chipotle_in_adobo": {
+   "name": "আডোবো সসে চিপোটলে লঙ্কা",
+   "aka": [
+    "chipotle"
+   ]
+  },
+  "aji_amarillo_paste": {
+   "name": "আহি আমারিয়ো পেস্ট",
+   "aka": [
+    "aji amarillo"
+   ]
+  },
+  "tahini": {
+   "name": "তাহিনি (তিলবাটা)",
+   "aka": [
+    "tahini",
+    "til bata"
+   ]
+  },
+  "peanut_butter": {
+   "name": "পিনাট বাটার",
+   "aka": [
+    "peanut butter",
+    "চিনেবাদাম বাটা"
+   ]
+  },
+  "pomegranate_molasses": {
+   "name": "ডালিমের ঘন রস (পমগ্রানেট মোলাসেস)",
+   "aka": [
+    "pomegranate molasses"
+   ]
+  },
+  "tamarind": {
+   "name": "তেঁতুল",
+   "aka": [
+    "tetul",
+    "tamarind"
+   ]
+  },
+  "tamarind_paste": {
+   "name": "তেঁতুলের ক্বাথ (পেস্ট)",
+   "aka": [
+    "tetul paste",
+    "tamarind paste"
+   ]
+  },
+  "ginger_garlic_paste": {
+   "name": "আদা-রসুন বাটা",
+   "aka": [
+    "ada rosun bata",
+    "ginger garlic paste"
+   ]
+  },
+  "fried_onions": {
+   "name": "বেরেস্তা (ভাজা পেঁয়াজ)",
+   "aka": [
+    "beresta",
+    "birista",
+    "fried onions"
+   ]
+  },
+  "mango_pickle": {
+   "name": "আমের আচার",
+   "aka": [
+    "amer achar",
+    "mango pickle"
+   ]
+  },
+  "kimchi": {
+   "name": "কিমচি",
+   "aka": [
+    "kimchi"
+   ]
+  },
+  "sauerkraut": {
+   "name": "সাওয়ারক্রাউট (গাঁজানো বাঁধাকপি)",
+   "aka": [
+    "sauerkraut"
+   ]
+  },
+  "dill_pickles": {
+   "name": "শসার আচার (গারকিন)",
+   "aka": [
+    "gherkins",
+    "pickles"
+   ]
+  },
+  "preserved_lemon": {
+   "name": "নোনা লেবু (প্রিজার্ভড লেমন)",
+   "aka": [
+    "preserved lemon"
+   ]
+  },
+  "olives": {
+   "name": "জলপাই (অলিভ)",
+   "aka": [
+    "jolpai",
+    "olives"
+   ]
+  },
+  "capers": {
+   "name": "কেপার্স",
+   "aka": [
+    "capers"
+   ]
+  },
+  "canned_ackee": {
+   "name": "অ্যাকি (টিনের)",
+   "aka": [
+    "ackee"
+   ]
+  },
+  "canned_tomatoes": {
+   "name": "টিনের টমেটো",
+   "aka": [
+    "canned tomatoes"
+   ]
+  },
+  "tomato_puree": {
+   "name": "টমেটো পিউরি",
+   "aka": [
+    "tomato puree",
+    "passata"
+   ]
+  },
+  "tomato_paste": {
+   "name": "টমেটো পেস্ট",
+   "aka": [
+    "tomato paste"
+   ]
+  },
+  "chicken_stock": {
+   "name": "চিকেন স্টক (মুরগির ঝোল)",
+   "aka": [
+    "chicken stock",
+    "yakhni"
+   ]
+  },
+  "beef_stock": {
+   "name": "বিফ স্টক (মাংসের ঝোল)",
+   "aka": [
+    "beef stock",
+    "bone broth"
+   ]
+  },
+  "vegetable_stock": {
+   "name": "ভেজিটেবল স্টক (সবজির ঝোল)",
+   "aka": [
+    "vegetable stock"
+   ]
+  },
+  "stock_cube": {
+   "name": "স্টক কিউব",
+   "aka": [
+    "stock cube",
+    "maggi cube"
+   ]
+  },
+  "coconut_milk": {
+   "name": "নারকেলের দুধ",
+   "aka": [
+    "narkel dudh",
+    "coconut milk"
+   ]
+  },
+  "coconut_cream": {
+   "name": "ঘন নারকেলের দুধ (কোকোনাট ক্রিম)",
+   "aka": [
+    "coconut cream"
+   ]
+  },
+  "desiccated_coconut": {
+   "name": "শুকনো নারকেল কোরা",
+   "aka": [
+    "shukno narkel",
+    "desiccated coconut",
+    "নারকেল গুঁড়ো"
+   ]
+  },
+  "coconut_water": {
+   "name": "ডাবের জল",
+   "aka": [
+    "daber jol",
+    "coconut water"
+   ]
+  },
+  "sugar": {
+   "name": "চিনি",
+   "aka": [
+    "chini",
+    "sugar"
+   ]
+  },
+  "brown_sugar": {
+   "name": "ব্রাউন সুগার",
+   "aka": [
+    "brown sugar"
+   ]
+  },
+  "powdered_sugar": {
+   "name": "গুঁড়ো চিনি",
+   "aka": [
+    "guro chini",
+    "icing sugar"
+   ]
+  },
+  "jaggery": {
+   "name": "গুড়",
+   "aka": [
+    "gur",
+    "jaggery",
+    "আখের গুড়"
+   ]
+  },
+  "palm_sugar": {
+   "name": "খেজুর/তালের গুড় (পাম সুগার)",
+   "aka": [
+    "nolen gur",
+    "khejur gur",
+    "palm sugar",
+    "নলেন গুড়"
+   ]
+  },
+  "honey": {
+   "name": "মধু",
+   "aka": [
+    "modhu",
+    "honey"
+   ]
+  },
+  "maple_syrup": {
+   "name": "ম্যাপল সিরাপ",
+   "aka": [
+    "maple syrup"
+   ]
+  },
+  "golden_syrup": {
+   "name": "গোল্ডেন সিরাপ",
+   "aka": [
+    "golden syrup"
+   ]
+  },
+  "rose_syrup": {
+   "name": "গোলাপের শরবত (রোজ সিরাপ)",
+   "aka": [
+    "rose syrup",
+    "rooh afza"
+   ]
+  },
+  "gulkand": {
+   "name": "গুলকন্দ",
+   "aka": [
+    "gulkand"
+   ]
+  },
+  "fruit_jam": {
+   "name": "ফলের জ্যাম",
+   "aka": [
+    "jam",
+    "জ্যাম"
+   ]
+  },
+  "dates": {
+   "name": "খেজুর",
+   "aka": [
+    "khejur",
+    "dates"
+   ]
+  },
+  "baking_soda": {
+   "name": "খাবার সোডা (বেকিং সোডা)",
+   "aka": [
+    "khabar soda",
+    "baking soda"
+   ]
+  },
+  "baking_powder": {
+   "name": "বেকিং পাউডার",
+   "aka": [
+    "baking powder"
+   ]
+  },
+  "dry_yeast": {
+   "name": "ইনস্ট্যান্ট ড্রাই ইস্ট",
+   "aka": [
+    "yeast",
+    "ইস্ট"
+   ]
+  },
+  "cocoa_powder": {
+   "name": "কোকো পাউডার",
+   "aka": [
+    "cocoa"
+   ]
+  },
+  "dark_chocolate": {
+   "name": "ডার্ক চকোলেট",
+   "aka": [
+    "chocolate",
+    "চকোলেট"
+   ]
+  },
+  "vanilla_extract": {
+   "name": "ভ্যানিলা এসেন্স",
+   "aka": [
+    "vanilla"
+   ]
+  },
+  "gelatin": {
+   "name": "জেলাটিন",
+   "aka": [
+    "gelatin"
+   ]
+  },
+  "agar_agar": {
+   "name": "আগার আগার (চায়না গ্রাস)",
+   "aka": [
+    "china grass",
+    "agar"
+   ]
+  },
+  "cornstarch": {
+   "name": "কর্নফ্লাওয়ার",
+   "aka": [
+    "cornflour",
+    "cornstarch"
+   ]
+  },
+  "tapioca_starch": {
+   "name": "ট্যাপিওকা স্টার্চ",
+   "aka": [
+    "tapioca starch"
+   ]
+  },
+  "custard_powder": {
+   "name": "কাস্টার্ড পাউডার",
+   "aka": [
+    "custard"
+   ]
+  },
+  "saffron": {
+   "name": "জাফরান (কেশর)",
+   "aka": [
+    "jafran",
+    "kesar",
+    "saffron"
+   ]
+  },
+  "rose_water": {
+   "name": "গোলাপজল",
+   "aka": [
+    "golap jol",
+    "rose water"
+   ]
+  },
+  "kewra_water": {
+   "name": "কেওড়া জল",
+   "aka": [
+    "keora jol",
+    "kewra"
+   ]
+  },
+  "orange_blossom_water": {
+   "name": "কমলা ফুলের জল",
+   "aka": [
+    "orange blossom water"
+   ]
+  },
+  "dried_hibiscus": {
+   "name": "শুকনো জবা ফুল (হিবিস্কাস)",
+   "aka": [
+    "hibiscus",
+    "jaba",
+    "roselle"
+   ]
+  },
+  "peanuts": {
+   "name": "চিনেবাদাম",
+   "aka": [
+    "chinebadam",
+    "badam",
+    "peanuts"
+   ]
+  },
+  "cashews": {
+   "name": "কাজুবাদাম",
+   "aka": [
+    "kaju",
+    "cashew"
+   ]
+  },
+  "almonds": {
+   "name": "আমন্ড (কাঠবাদাম)",
+   "aka": [
+    "almond",
+    "kathbadam",
+    "বাদাম"
+   ]
+  },
+  "almond_flour": {
+   "name": "আমন্ড গুঁড়ো",
+   "aka": [
+    "almond flour"
+   ]
+  },
+  "pistachios": {
+   "name": "পেস্তা",
+   "aka": [
+    "pesta",
+    "pistachio"
+   ]
+  },
+  "walnuts": {
+   "name": "আখরোট",
+   "aka": [
+    "akhrot",
+    "walnut"
+   ]
+  },
+  "pine_nuts": {
+   "name": "চিলগোজা (পাইন বাদাম)",
+   "aka": [
+    "chilgoza",
+    "pine nuts"
+   ]
+  },
+  "pecans": {
+   "name": "পিক্যান বাদাম",
+   "aka": [
+    "pecan"
+   ]
+  },
+  "candlenuts": {
+   "name": "ক্যান্ডেলনাট",
+   "aka": [
+    "candlenut",
+    "kemiri"
+   ]
+  },
+  "chironji": {
+   "name": "চিরৌঞ্জি",
+   "aka": [
+    "chironji",
+    "charoli"
+   ]
+  },
+  "makhana": {
+   "name": "মাখনা (পদ্মবীজ)",
+   "aka": [
+    "makhana",
+    "fox nuts"
+   ]
+  },
+  "sesame_seeds": {
+   "name": "সাদা তিল",
+   "aka": [
+    "til",
+    "sesame"
+   ]
+  },
+  "black_sesame_seeds": {
+   "name": "কালো তিল",
+   "aka": [
+    "kalo til",
+    "black sesame"
+   ]
+  },
+  "poppy_seeds": {
+   "name": "পোস্ত",
+   "aka": [
+    "posto",
+    "poppy seeds"
+   ]
+  },
+  "melon_seeds": {
+   "name": "চারমগজ (তরমুজ-খরমুজের বীজ)",
+   "aka": [
+    "charmagaz",
+    "magaz",
+    "melon seeds"
+   ]
+  },
+  "egusi": {
+   "name": "এগুসি (বাটা তরমুজ বীজ)",
+   "aka": [
+    "egusi"
+   ]
+  },
+  "pumpkin_seeds": {
+   "name": "কুমড়োর বীজ",
+   "aka": [
+    "kumror bij",
+    "pumpkin seeds"
+   ]
+  },
+  "chia_seeds": {
+   "name": "চিয়া বীজ",
+   "aka": [
+    "chia"
+   ]
+  },
+  "basil_seeds": {
+   "name": "তোকমা দানা (সাবজা)",
+   "aka": [
+    "tokma",
+    "sabja",
+    "basil seeds"
+   ]
+  },
+  "raisins": {
+   "name": "কিশমিশ",
+   "aka": [
+    "kishmish",
+    "raisins"
+   ]
+  },
+  "dried_apricots": {
+   "name": "শুকনো খুবানি",
+   "aka": [
+    "khubani",
+    "apricot"
+   ]
+  },
+  "dried_figs": {
+   "name": "শুকনো ডুমুর (আঞ্জির)",
+   "aka": [
+    "anjeer",
+    "dried figs"
+   ]
+  },
+  "dried_barberries": {
+   "name": "শুকনো বারবেরি (জেরেশক)",
+   "aka": [
+    "zereshk",
+    "barberries"
+   ]
+  },
+  "ker_sangri": {
+   "name": "কের সাংরি (শুকনো মরুভূমির বিন)",
+   "aka": [
+    "ker sangri"
+   ]
+  },
+  "water": {
+   "name": "জল",
+   "aka": [
+    "jol",
+    "pani",
+    "পানি"
+   ]
+  },
+  "ice": {
+   "name": "বরফ",
+   "aka": [
+    "borof",
+    "ice"
+   ]
+  },
+  "soda_water": {
+   "name": "সোডা ওয়াটার",
+   "aka": [
+    "soda"
+   ]
+  },
+  "orange_juice": {
+   "name": "কমলালেবুর রস",
+   "aka": [
+    "komola rosh",
+    "orange juice"
+   ]
+  },
+  "tea_leaves": {
+   "name": "চা পাতা",
+   "aka": [
+    "cha pata",
+    "tea leaves"
+   ]
+  },
+  "coffee_powder": {
+   "name": "কফি গুঁড়ো",
+   "aka": [
+    "coffee"
+   ]
+  },
+  "instant_coffee": {
+   "name": "ইনস্ট্যান্ট কফি",
+   "aka": [
+    "instant coffee"
+   ]
+  },
+  "red_wine": {
+   "name": "রেড ওয়াইন",
+   "aka": [
+    "red wine"
+   ]
+  },
+  "white_wine": {
+   "name": "হোয়াইট ওয়াইন",
+   "aka": [
+    "white wine"
+   ]
+  },
+  "beer": {
+   "name": "বিয়ার",
+   "aka": [
+    "beer"
+   ]
+  },
+  "onion": {
+   "name": "পেঁয়াজ",
+   "aka": [
+    "peyaj",
+    "onion"
+   ]
+  },
+  "red_onion": {
+   "name": "লাল পেঁয়াজ",
+   "aka": [
+    "lal peyaj",
+    "red onion"
+   ]
+  },
+  "shallot": {
+   "name": "ছোট পেঁয়াজ (শ্যালট)",
+   "aka": [
+    "shallot",
+    "choto peyaj"
+   ]
+  },
+  "spring_onion": {
+   "name": "পেঁয়াজকলি",
+   "aka": [
+    "peyajkoli",
+    "spring onion"
+   ]
+  },
+  "leek": {
+   "name": "লিক",
+   "aka": [
+    "leek"
+   ]
+  },
+  "chives": {
+   "name": "চাইভস",
+   "aka": [
+    "chives"
+   ]
+  },
+  "garlic": {
+   "name": "রসুন",
+   "aka": [
+    "rosun",
+    "garlic"
+   ]
+  },
+  "ginger": {
+   "name": "আদা",
+   "aka": [
+    "ada",
+    "ginger"
+   ]
+  },
+  "fresh_turmeric": {
+   "name": "কাঁচা হলুদ",
+   "aka": [
+    "kacha holud",
+    "fresh turmeric"
+   ]
+  },
+  "galangal": {
+   "name": "গালাঙ্গাল",
+   "aka": [
+    "galangal"
+   ]
+  },
+  "potato": {
+   "name": "আলু",
+   "aka": [
+    "alu",
+    "aloo",
+    "potato"
+   ]
+  },
+  "baby_potato": {
+   "name": "ছোট আলু (নতুন আলু)",
+   "aka": [
+    "choto alu",
+    "baby potato",
+    "notun alu"
+   ]
+  },
+  "sweet_potato": {
+   "name": "রাঙা আলু (মিষ্টি আলু)",
+   "aka": [
+    "ranga alu",
+    "mishti alu",
+    "sweet potato"
+   ]
+  },
+  "carrot": {
+   "name": "গাজর",
+   "aka": [
+    "gajor",
+    "carrot"
+   ]
+  },
+  "beetroot": {
+   "name": "বিট",
+   "aka": [
+    "beet",
+    "beetroot"
+   ]
+  },
+  "radish": {
+   "name": "মুলো",
+   "aka": [
+    "mulo",
+    "mula",
+    "radish",
+    "মূলা"
+   ]
+  },
+  "turnip": {
+   "name": "শালগম",
+   "aka": [
+    "shalgom",
+    "turnip"
+   ]
+  },
+  "parsnip": {
+   "name": "পার্সনিপ",
+   "aka": [
+    "parsnip"
+   ]
+  },
+  "colocasia": {
+   "name": "কচু (আরবি)",
+   "aka": [
+    "kochu",
+    "arbi",
+    "taro"
+   ]
+  },
+  "elephant_yam": {
+   "name": "ওল",
+   "aka": [
+    "ol",
+    "oal",
+    "yam"
+   ]
+  },
+  "yam": {
+   "name": "খামালু (চুপড়ি আলু)",
+   "aka": [
+    "khamalu",
+    "chupri alu",
+    "yam"
+   ]
+  },
+  "cassava": {
+   "name": "শিমুল আলু (কাসাভা)",
+   "aka": [
+    "shimul alu",
+    "cassava",
+    "tapioca"
+   ]
+  },
+  "lotus_stem": {
+   "name": "পদ্মের ডাঁটা",
+   "aka": [
+    "padmer data",
+    "lotus stem",
+    "kamal kakdi"
+   ]
+  },
+  "water_chestnut": {
+   "name": "পানিফল",
+   "aka": [
+    "paniphal",
+    "singhara"
+   ]
+  },
+  "tomato": {
+   "name": "টমেটো",
+   "aka": [
+    "tomato"
+   ]
+  },
+  "cherry_tomato": {
+   "name": "চেরি টমেটো",
+   "aka": [
+    "cherry tomato"
+   ]
+  },
+  "tomatillo": {
+   "name": "টোমাটিও",
+   "aka": [
+    "tomatillo"
+   ]
+  },
+  "eggplant": {
+   "name": "বেগুন (বড়)",
+   "aka": [
+    "begun",
+    "brinjal",
+    "eggplant"
+   ]
+  },
+  "small_eggplant": {
+   "name": "ছোট বেগুন",
+   "aka": [
+    "choto begun",
+    "small brinjal"
+   ]
+  },
+  "okra": {
+   "name": "ঢেঁড়স (ভেন্ডি)",
+   "aka": [
+    "dherosh",
+    "bhindi",
+    "okra",
+    "ভেন্ডি"
+   ]
+  },
+  "bell_pepper": {
+   "name": "ক্যাপসিকাম (সবুজ)",
+   "aka": [
+    "capsicum",
+    "shimla mirch"
+   ]
+  },
+  "red_bell_pepper": {
+   "name": "লাল ক্যাপসিকাম",
+   "aka": [
+    "red capsicum"
+   ]
+  },
+  "yellow_bell_pepper": {
+   "name": "হলুদ ক্যাপসিকাম",
+   "aka": [
+    "yellow capsicum"
+   ]
+  },
+  "green_chili": {
+   "name": "কাঁচালঙ্কা",
+   "aka": [
+    "kacha lonka",
+    "kancha morich",
+    "green chilli",
+    "কাঁচা মরিচ"
+   ]
+  },
+  "fresh_red_chili": {
+   "name": "তাজা লাল লঙ্কা",
+   "aka": [
+    "lal lonka",
+    "red chilli"
+   ]
+  },
+  "bird_eye_chili": {
+   "name": "ধানি লঙ্কা (বার্ডস আই চিলি)",
+   "aka": [
+    "dhani lonka",
+    "bird's eye chilli"
+   ]
+  },
+  "bhavnagri_chili": {
+   "name": "বড় হালকা ঝালের কাঁচালঙ্কা (চপের লঙ্কা)",
+   "aka": [
+    "bhavnagri",
+    "bajji mirchi"
+   ]
+  },
+  "jalapeno": {
+   "name": "হ্যালাপিনো",
+   "aka": [
+    "jalapeno"
+   ]
+  },
+  "poblano": {
+   "name": "পোবলানো লঙ্কা",
+   "aka": [
+    "poblano"
+   ]
+  },
+  "scotch_bonnet": {
+   "name": "স্কচ বনেট লঙ্কা",
+   "aka": [
+    "scotch bonnet",
+    "habanero"
+   ]
+  },
+  "cucumber": {
+   "name": "শসা",
+   "aka": [
+    "shosha",
+    "cucumber"
+   ]
+  },
+  "zucchini": {
+   "name": "জুকিনি",
+   "aka": [
+    "zucchini"
+   ]
+  },
+  "pumpkin": {
+   "name": "কুমড়ো (লাল)",
+   "aka": [
+    "kumro",
+    "pumpkin",
+    "মিষ্টি কুমড়া"
+   ]
+  },
+  "butternut_squash": {
+   "name": "বাটারনাট স্কোয়াশ",
+   "aka": [
+    "butternut squash"
+   ]
+  },
+  "bottle_gourd": {
+   "name": "লাউ",
+   "aka": [
+    "lau",
+    "bottle gourd",
+    "lauki"
+   ]
+  },
+  "ridge_gourd": {
+   "name": "ঝিঙে",
+   "aka": [
+    "jhinge",
+    "ridge gourd"
+   ]
+  },
+  "bitter_gourd": {
+   "name": "উচ্ছে (করলা)",
+   "aka": [
+    "uchhe",
+    "korola",
+    "bitter gourd",
+    "karela"
+   ]
+  },
+  "snake_gourd": {
+   "name": "চিচিঙ্গে",
+   "aka": [
+    "chichinge",
+    "snake gourd"
+   ]
+  },
+  "ash_gourd": {
+   "name": "চালকুমড়ো",
+   "aka": [
+    "chalkumro",
+    "ash gourd",
+    "petha"
+   ]
+  },
+  "ivy_gourd": {
+   "name": "কুঁদরি (তেলাকুচা)",
+   "aka": [
+    "kundri",
+    "tindora",
+    "ivy gourd"
+   ]
+  },
+  "pointed_gourd": {
+   "name": "পটল",
+   "aka": [
+    "potol",
+    "parwal",
+    "pointed gourd"
+   ]
+  },
+  "chayote": {
+   "name": "স্কোয়াশ (ইস্কুস)",
+   "aka": [
+    "squash",
+    "iskus",
+    "chayote"
+   ]
+  },
+  "drumstick": {
+   "name": "সজনে ডাঁটা",
+   "aka": [
+    "sojne data",
+    "drumstick"
+   ]
+  },
+  "raw_banana": {
+   "name": "কাঁচকলা",
+   "aka": [
+    "kanchkola",
+    "raw banana"
+   ]
+  },
+  "plantain": {
+   "name": "পাকা প্ল্যান্টেন (রান্নার কলা)",
+   "aka": [
+    "plantain"
+   ]
+  },
+  "banana_flower": {
+   "name": "মোচা",
+   "aka": [
+    "mocha",
+    "banana flower"
+   ]
+  },
+  "raw_jackfruit": {
+   "name": "এঁচোড়",
+   "aka": [
+    "echor",
+    "raw jackfruit",
+    "kathal"
+   ]
+  },
+  "bamboo_shoot": {
+   "name": "বাঁশের কোঁড়",
+   "aka": [
+    "banshor kor",
+    "bamboo shoot"
+   ]
+  },
+  "sweet_corn": {
+   "name": "সুইট কর্ন (ভুট্টার দানা)",
+   "aka": [
+    "sweet corn",
+    "bhutta",
+    "ভুট্টা"
+   ]
+  },
+  "baby_corn": {
+   "name": "বেবি কর্ন",
+   "aka": [
+    "baby corn"
+   ]
+  },
+  "cauliflower": {
+   "name": "ফুলকপি",
+   "aka": [
+    "phulkopi",
+    "cauliflower"
+   ]
+  },
+  "cabbage": {
+   "name": "বাঁধাকপি",
+   "aka": [
+    "bandhakopi",
+    "cabbage"
+   ]
+  },
+  "napa_cabbage": {
+   "name": "চাইনিজ বাঁধাকপি",
+   "aka": [
+    "napa cabbage",
+    "chinese cabbage"
+   ]
+  },
+  "bok_choy": {
+   "name": "বক চয়",
+   "aka": [
+    "bok choy",
+    "pak choi"
+   ]
+  },
+  "gai_lan": {
+   "name": "চাইনিজ ব্রকোলি (গাই লান)",
+   "aka": [
+    "gai lan",
+    "chinese broccoli"
+   ]
+  },
+  "broccoli": {
+   "name": "ব্রকোলি",
+   "aka": [
+    "broccoli"
+   ]
+  },
+  "kohlrabi": {
+   "name": "ওলকপি",
+   "aka": [
+    "olkopi",
+    "kohlrabi"
+   ]
+  },
+  "green_peas": {
+   "name": "মটরশুঁটি",
+   "aka": [
+    "motorshuti",
+    "peas",
+    "matar"
+   ]
+  },
+  "french_beans": {
+   "name": "বিনস (ফরাস বিন)",
+   "aka": [
+    "beans",
+    "french beans"
+   ]
+  },
+  "flat_beans": {
+   "name": "শিম",
+   "aka": [
+    "shim",
+    "flat beans",
+    "papdi"
+   ]
+  },
+  "cluster_beans": {
+   "name": "ঝাড়শিম (গুয়ার)",
+   "aka": [
+    "jharshim",
+    "guar",
+    "cluster beans"
+   ]
+  },
+  "yardlong_beans": {
+   "name": "বরবটি",
+   "aka": [
+    "borboti",
+    "long beans"
+   ]
+  },
+  "bean_sprouts": {
+   "name": "অঙ্কুরিত মুগ",
+   "aka": [
+    "ankurito mug",
+    "bean sprouts",
+    "sprouts"
+   ]
+  },
+  "mushroom": {
+   "name": "বাটন মাশরুম",
+   "aka": [
+    "mushroom",
+    "ছাতু"
+   ]
+  },
+  "shiitake": {
+   "name": "শিতাকে মাশরুম (তাজা)",
+   "aka": [
+    "shiitake"
+   ]
+  },
+  "dried_shiitake": {
+   "name": "শুকনো শিতাকে মাশরুম",
+   "aka": [
+    "dried shiitake"
+   ]
+  },
+  "oyster_mushroom": {
+   "name": "অয়েস্টার মাশরুম",
+   "aka": [
+    "oyster mushroom",
+    "dhingri"
+   ]
+  },
+  "wood_ear_mushroom": {
+   "name": "উড ইয়ার মাশরুম (শুকনো)",
+   "aka": [
+    "wood ear",
+    "black fungus"
+   ]
+  },
+  "celery": {
+   "name": "সেলারি",
+   "aka": [
+    "celery"
+   ]
+  },
+  "fennel_bulb": {
+   "name": "ফেনেল বাল্ব (মৌরির কন্দ)",
+   "aka": [
+    "fennel bulb"
+   ]
+  },
+  "asparagus": {
+   "name": "অ্যাসপারাগাস",
+   "aka": [
+    "asparagus"
+   ]
+  },
+  "spinach": {
+   "name": "পালং শাক",
+   "aka": [
+    "palong shak",
+    "spinach",
+    "palak"
+   ]
+  },
+  "fenugreek_leaves": {
+   "name": "মেথি শাক",
+   "aka": [
+    "methi shak",
+    "methi",
+    "fenugreek leaves"
+   ]
+  },
+  "mustard_greens": {
+   "name": "সর্ষে শাক",
+   "aka": [
+    "sorshe shak",
+    "sarson",
+    "mustard greens"
+   ]
+  },
+  "bathua": {
+   "name": "বেথো শাক",
+   "aka": [
+    "betho shak",
+    "bathua"
+   ]
+  },
+  "amaranth_leaves": {
+   "name": "নটে শাক (লাল শাক)",
+   "aka": [
+    "note shak",
+    "lal shak",
+    "amaranth"
+   ]
+  },
+  "colocasia_leaves": {
+   "name": "কচু পাতা",
+   "aka": [
+    "kochu pata",
+    "colocasia leaves"
+   ]
+  },
+  "sorrel_leaves": {
+   "name": "গোঙ্গুরা (চুকাই/মেস্তা পাতা)",
+   "aka": [
+    "gongura",
+    "mesta pata",
+    "sorrel"
+   ]
+  },
+  "moringa_leaves": {
+   "name": "সজনে পাতা",
+   "aka": [
+    "sojne pata",
+    "moringa leaves"
+   ]
+  },
+  "water_spinach": {
+   "name": "কলমি শাক",
+   "aka": [
+    "kolmi shak",
+    "water spinach"
+   ]
+  },
+  "jute_leaves": {
+   "name": "পাট শাক",
+   "aka": [
+    "pat shak",
+    "jute leaves"
+   ]
+  },
+  "ugu_leaves": {
+   "name": "উগু পাতা (ফ্লুটেড কুমড়ো পাতা)",
+   "aka": [
+    "ugu"
+   ]
+  },
+  "collard_greens": {
+   "name": "কলার্ড গ্রিনস (হাক শাক)",
+   "aka": [
+    "collard greens",
+    "haak"
+   ]
+  },
+  "kale": {
+   "name": "কেল",
+   "aka": [
+    "kale"
+   ]
+  },
+  "lettuce": {
+   "name": "লেটুস পাতা (আইসবার্গ)",
+   "aka": [
+    "lettuce",
+    "salad pata"
+   ]
+  },
+  "romaine": {
+   "name": "রোমেইন লেটুস",
+   "aka": [
+    "romaine"
+   ]
+  },
+  "arugula": {
+   "name": "রকেট পাতা (আরুগুলা)",
+   "aka": [
+    "rocket",
+    "arugula"
+   ]
+  },
+  "betel_leaves": {
+   "name": "পান পাতা",
+   "aka": [
+    "paan",
+    "pan pata"
+   ]
+  },
+  "banana_leaf": {
+   "name": "কলাপাতা",
+   "aka": [
+    "kolapata",
+    "banana leaf"
+   ]
+  },
+  "coriander_leaves": {
+   "name": "ধনেপাতা",
+   "aka": [
+    "dhonepata",
+    "dhania",
+    "coriander",
+    "cilantro"
+   ]
+  },
+  "mint_leaves": {
+   "name": "পুদিনা পাতা",
+   "aka": [
+    "pudina",
+    "mint"
+   ]
+  },
+  "curry_leaves": {
+   "name": "কারিপাতা",
+   "aka": [
+    "karipata",
+    "curry leaves"
+   ]
+  },
+  "dill": {
+   "name": "শুলফা শাক (ডিল)",
+   "aka": [
+    "shulpha",
+    "dill",
+    "suva"
+   ]
+  },
+  "basil": {
+   "name": "বেসিল",
+   "aka": [
+    "basil"
+   ]
+  },
+  "thai_basil": {
+   "name": "থাই বেসিল",
+   "aka": [
+    "thai basil",
+    "tulsi"
+   ]
+  },
+  "parsley": {
+   "name": "পার্সলে",
+   "aka": [
+    "parsley"
+   ]
+  },
+  "rosemary": {
+   "name": "রোজমেরি (তাজা)",
+   "aka": [
+    "rosemary"
+   ]
+  },
+  "thyme": {
+   "name": "থাইম (তাজা)",
+   "aka": [
+    "thyme"
+   ]
+  },
+  "tarragon": {
+   "name": "ট্যারাগন (তাজা)",
+   "aka": [
+    "tarragon"
+   ]
+  },
+  "lemongrass": {
+   "name": "লেমনগ্রাস",
+   "aka": [
+    "lemongrass",
+    "গন্ধবেনা"
+   ]
+  },
+  "kaffir_lime_leaves": {
+   "name": "কাফির লাইম পাতা (লেবু পাতা)",
+   "aka": [
+    "kaffir lime leaves",
+    "lebu pata",
+    "গন্ধরাজ লেবু পাতা"
+   ]
+  },
+  "pandan_leaves": {
+   "name": "পান্ডান পাতা",
+   "aka": [
+    "pandan"
+   ]
+  },
+  "lemon": {
+   "name": "পাতিলেবু",
+   "aka": [
+    "patilebu",
+    "lebu",
+    "lemon",
+    "লেবু"
+   ]
+  },
+  "lemon_juice": {
+   "name": "পাতিলেবুর রস",
+   "aka": [
+    "lebur rosh",
+    "lemon juice"
+   ]
+  },
+  "lime": {
+   "name": "কাগজি লেবু (গন্ধরাজ)",
+   "aka": [
+    "gondhoraj lebu",
+    "kagji lebu",
+    "lime"
+   ]
+  },
+  "lime_juice": {
+   "name": "কাগজি লেবুর রস",
+   "aka": [
+    "lime juice"
+   ]
+  },
+  "orange": {
+   "name": "কমলালেবু",
+   "aka": [
+    "komlalebu",
+    "orange",
+    "কমলা"
+   ]
+  },
+  "raw_mango": {
+   "name": "কাঁচা আম",
+   "aka": [
+    "kacha aam",
+    "raw mango"
+   ]
+  },
+  "mango": {
+   "name": "আম (পাকা)",
+   "aka": [
+    "aam",
+    "mango"
+   ]
+  },
+  "banana": {
+   "name": "কলা",
+   "aka": [
+    "kola",
+    "banana"
+   ]
+  },
+  "apple": {
+   "name": "আপেল",
+   "aka": [
+    "apel",
+    "apple"
+   ]
+  },
+  "pear": {
+   "name": "নাশপাতি",
+   "aka": [
+    "nashpati",
+    "pear"
+   ]
+  },
+  "pineapple": {
+   "name": "আনারস",
+   "aka": [
+    "anaros",
+    "pineapple"
+   ]
+  },
+  "papaya": {
+   "name": "পেঁপে (পাকা)",
+   "aka": [
+    "pepe",
+    "papaya"
+   ]
+  },
+  "raw_papaya": {
+   "name": "কাঁচা পেঁপে",
+   "aka": [
+    "kacha pepe",
+    "green papaya"
+   ]
+  },
+  "pomegranate": {
+   "name": "বেদানা (ডালিম)",
+   "aka": [
+    "bedana",
+    "dalim",
+    "pomegranate"
+   ]
+  },
+  "grapes": {
+   "name": "আঙুর",
+   "aka": [
+    "angur",
+    "grapes"
+   ]
+  },
+  "watermelon": {
+   "name": "তরমুজ",
+   "aka": [
+    "tormuj",
+    "watermelon"
+   ]
+  },
+  "muskmelon": {
+   "name": "খরমুজ (ফুটি)",
+   "aka": [
+    "khormuj",
+    "phuti",
+    "muskmelon"
+   ]
+  },
+  "strawberry": {
+   "name": "স্ট্রবেরি",
+   "aka": [
+    "strawberry"
+   ]
+  },
+  "blueberries": {
+   "name": "ব্লুবেরি",
+   "aka": [
+    "blueberry"
+   ]
+  },
+  "cherries": {
+   "name": "চেরি",
+   "aka": [
+    "cherry"
+   ]
+  },
+  "peach": {
+   "name": "পিচ ফল",
+   "aka": [
+    "peach"
+   ]
+  },
+  "plum": {
+   "name": "আলুবোখারা (প্লাম)",
+   "aka": [
+    "plum",
+    "aloo bukhara"
+   ]
+  },
+  "guava": {
+   "name": "পেয়ারা",
+   "aka": [
+    "peyara",
+    "guava"
+   ]
+  },
+  "kiwi": {
+   "name": "কিউই ফল",
+   "aka": [
+    "kiwi"
+   ]
+  },
+  "passion_fruit": {
+   "name": "প্যাশন ফ্রুট",
+   "aka": [
+    "passion fruit"
+   ]
+  },
+  "ripe_jackfruit": {
+   "name": "পাকা কাঁঠাল",
+   "aka": [
+    "kanthal",
+    "jackfruit"
+   ]
+  },
+  "amla": {
+   "name": "আমলকি",
+   "aka": [
+    "amloki",
+    "amla"
+   ]
+  },
+  "avocado": {
+   "name": "অ্যাভোকাডো",
+   "aka": [
+    "avocado"
+   ]
+  },
+  "breadfruit": {
+   "name": "ব্রেডফ্রুট (রুটিফল)",
+   "aka": [
+    "breadfruit"
+   ]
+  },
+  "coconut": {
+   "name": "নারকেল কোরা (তাজা)",
+   "aka": [
+    "narkel",
+    "nariyal",
+    "coconut"
+   ]
+  },
+  "salt": {
+   "name": "নুন",
+   "aka": [
+    "nun",
+    "lobon",
+    "লবণ",
+    "salt"
+   ]
+  },
+  "rock_salt": {
+   "name": "সৈন্ধব লবণ",
+   "aka": [
+    "saindhav",
+    "sendha namak",
+    "rock salt"
+   ]
+  },
+  "black_salt": {
+   "name": "বিট লবণ (কালো নুন)",
+   "aka": [
+    "bit lobon",
+    "kala namak",
+    "black salt"
+   ]
+  },
+  "turmeric_powder": {
+   "name": "হলুদ গুঁড়ো",
+   "aka": [
+    "holud",
+    "turmeric"
+   ]
+  },
+  "red_chili_powder": {
+   "name": "লঙ্কা গুঁড়ো",
+   "aka": [
+    "lonka guro",
+    "morich guro",
+    "chilli powder",
+    "মরিচ গুঁড়া"
+   ]
+  },
+  "kashmiri_chili_powder": {
+   "name": "কাশ্মীরি লঙ্কা গুঁড়ো",
+   "aka": [
+    "kashmiri lonka",
+    "kashmiri chilli powder"
+   ]
+  },
+  "paprika": {
+   "name": "পাপরিকা (মিষ্টি)",
+   "aka": [
+    "paprika"
+   ]
+  },
+  "smoked_paprika": {
+   "name": "স্মোকড পাপরিকা",
+   "aka": [
+    "smoked paprika"
+   ]
+  },
+  "chili_flakes": {
+   "name": "চিলি ফ্লেক্স (লঙ্কা কুচি)",
+   "aka": [
+    "chilli flakes"
+   ]
+  },
+  "gochugaru": {
+   "name": "গোচুগারু (কোরিয়ান লঙ্কা কুচি)",
+   "aka": [
+    "gochugaru"
+   ]
+  },
+  "aleppo_pepper": {
+   "name": "আলেপ্পো লঙ্কা",
+   "aka": [
+    "aleppo pepper",
+    "pul biber"
+   ]
+  },
+  "chili_powder_blend": {
+   "name": "চিলি পাউডার (আমেরিকান মিশ্রণ)",
+   "aka": [
+    "chili powder"
+   ]
+  },
+  "dried_red_chili": {
+   "name": "শুকনো লঙ্কা",
+   "aka": [
+    "shukno lonka",
+    "dried red chilli",
+    "শুকনা মরিচ"
+   ]
+  },
+  "kashmiri_dried_chili": {
+   "name": "কাশ্মীরি শুকনো লঙ্কা",
+   "aka": [
+    "kashmiri lonka"
+   ]
+  },
+  "ancho_chili": {
+   "name": "আনচো লঙ্কা (শুকনো)",
+   "aka": [
+    "ancho"
+   ]
+  },
+  "guajillo_chili": {
+   "name": "গুয়াহিয়ো লঙ্কা (শুকনো)",
+   "aka": [
+    "guajillo"
+   ]
+  },
+  "sichuan_peppercorns": {
+   "name": "সেচুয়ান গোলমরিচ",
+   "aka": [
+    "sichuan pepper",
+    "timur"
+   ]
+  },
+  "tirphal": {
+   "name": "তিরফল",
+   "aka": [
+    "tirphal",
+    "teppal"
+   ]
+  },
+  "cumin_seeds": {
+   "name": "জিরে",
+   "aka": [
+    "jire",
+    "jeera",
+    "cumin",
+    "জিরা"
+   ]
+  },
+  "cumin_powder": {
+   "name": "জিরে গুঁড়ো",
+   "aka": [
+    "jire guro",
+    "cumin powder"
+   ]
+  },
+  "roasted_cumin_powder": {
+   "name": "ভাজা জিরে গুঁড়ো",
+   "aka": [
+    "bhaja jire guro",
+    "roasted cumin"
+   ]
+  },
+  "coriander_seeds": {
+   "name": "ধনে",
+   "aka": [
+    "dhone",
+    "coriander seeds"
+   ]
+  },
+  "coriander_powder": {
+   "name": "ধনে গুঁড়ো",
+   "aka": [
+    "dhone guro",
+    "coriander powder"
+   ]
+  },
+  "fennel_seeds": {
+   "name": "মৌরি",
+   "aka": [
+    "mouri",
+    "saunf",
+    "fennel seeds"
+   ]
+  },
+  "fennel_powder": {
+   "name": "মৌরি গুঁড়ো",
+   "aka": [
+    "mouri guro",
+    "fennel powder"
+   ]
+  },
+  "fenugreek_seeds": {
+   "name": "মেথি",
+   "aka": [
+    "methi",
+    "fenugreek seeds"
+   ]
+  },
+  "kasuri_methi": {
+   "name": "কসুরি মেথি",
+   "aka": [
+    "kasuri methi"
+   ]
+  },
+  "mustard_seeds": {
+   "name": "কালো সর্ষে",
+   "aka": [
+    "sorshe",
+    "rai",
+    "mustard seeds",
+    "সরিষা"
+   ]
+  },
+  "yellow_mustard_seeds": {
+   "name": "হলুদ সর্ষে (সাদা সর্ষে)",
+   "aka": [
+    "holud sorshe",
+    "yellow mustard"
+   ]
+  },
+  "mustard_powder": {
+   "name": "সর্ষে গুঁড়ো",
+   "aka": [
+    "sorshe guro",
+    "mustard powder"
+   ]
+  },
+  "nigella_seeds": {
+   "name": "কালোজিরে",
+   "aka": [
+    "kalojire",
+    "kalonji",
+    "nigella"
+   ]
+  },
+  "ajwain": {
+   "name": "জোয়ান",
+   "aka": [
+    "jowan",
+    "ajwain",
+    "carom seeds"
+   ]
+  },
+  "shahi_jeera": {
+   "name": "শাহি জিরে (কালো জিরে)",
+   "aka": [
+    "shahi jeera",
+    "black cumin"
+   ]
+  },
+  "caraway_seeds": {
+   "name": "ক্যারাওয়ে বীজ",
+   "aka": [
+    "caraway"
+   ]
+  },
+  "annatto_seeds": {
+   "name": "অ্যানাটো বীজ (আচিওতে)",
+   "aka": [
+    "annatto",
+    "achiote"
+   ]
+  },
+  "juniper_berries": {
+   "name": "জুনিপার বেরি",
+   "aka": [
+    "juniper"
+   ]
+  },
+  "black_peppercorns": {
+   "name": "গোটা গোলমরিচ",
+   "aka": [
+    "golmorich",
+    "black pepper",
+    "peppercorns"
+   ]
+  },
+  "black_pepper": {
+   "name": "গোলমরিচ গুঁড়ো",
+   "aka": [
+    "golmorich guro",
+    "black pepper"
+   ]
+  },
+  "white_pepper": {
+   "name": "সাদা গোলমরিচ গুঁড়ো",
+   "aka": [
+    "sada golmorich",
+    "white pepper"
+   ]
+  },
+  "green_cardamom": {
+   "name": "ছোট এলাচ",
+   "aka": [
+    "choto elach",
+    "elaichi",
+    "cardamom"
+   ]
+  },
+  "cardamom_powder": {
+   "name": "এলাচ গুঁড়ো",
+   "aka": [
+    "elach guro",
+    "cardamom powder"
+   ]
+  },
+  "black_cardamom": {
+   "name": "বড় এলাচ",
+   "aka": [
+    "boro elach",
+    "black cardamom"
+   ]
+  },
+  "cloves": {
+   "name": "লবঙ্গ",
+   "aka": [
+    "lobongo",
+    "cloves",
+    "laung"
+   ]
+  },
+  "cinnamon_stick": {
+   "name": "দারচিনি",
+   "aka": [
+    "darchini",
+    "cinnamon"
+   ]
+  },
+  "cinnamon_powder": {
+   "name": "দারচিনি গুঁড়ো",
+   "aka": [
+    "darchini guro",
+    "cinnamon powder"
+   ]
+  },
+  "bay_leaf": {
+   "name": "তেজপাতা",
+   "aka": [
+    "tejpata",
+    "bay leaf"
+   ]
+  },
+  "star_anise": {
+   "name": "চক্রফুল (স্টার অ্যানিস)",
+   "aka": [
+    "star anise",
+    "chakra phool",
+    "বাদিয়ান"
+   ]
+  },
+  "mace": {
+   "name": "জয়িত্রী",
+   "aka": [
+    "joyitri",
+    "javitri",
+    "mace"
+   ]
+  },
+  "nutmeg": {
+   "name": "জায়ফল",
+   "aka": [
+    "jayphal",
+    "nutmeg"
+   ]
+  },
+  "allspice": {
+   "name": "অলস্পাইস (কাবাবচিনি)",
+   "aka": [
+    "allspice"
+   ]
+  },
+  "dried_rose_petals": {
+   "name": "শুকনো গোলাপের পাপড়ি",
+   "aka": [
+    "golap papri",
+    "rose petals"
+   ]
+  },
+  "stone_flower": {
+   "name": "পাথরফুল (কালপাসি)",
+   "aka": [
+    "kalpasi",
+    "stone flower"
+   ]
+  },
+  "dried_lime": {
+   "name": "শুকনো লেবু (লুমি)",
+   "aka": [
+    "loomi",
+    "dried lime"
+   ]
+  },
+  "kokum": {
+   "name": "কোকম",
+   "aka": [
+    "kokum"
+   ]
+  },
+  "kudampuli": {
+   "name": "কুদাম্পুলি (মালাবার তেঁতুল)",
+   "aka": [
+    "kudampuli",
+    "malabar tamarind"
+   ]
+  },
+  "amchur": {
+   "name": "আমচুর (শুকনো আম গুঁড়ো)",
+   "aka": [
+    "amchur",
+    "amchoor"
+   ]
+  },
+  "anardana": {
+   "name": "আনারদানা",
+   "aka": [
+    "anardana"
+   ]
+  },
+  "sumac": {
+   "name": "সুমাক",
+   "aka": [
+    "sumac"
+   ]
+  },
+  "dry_ginger_powder": {
+   "name": "শুকনো আদা গুঁড়ো (শুঁঠ)",
+   "aka": [
+    "shunth",
+    "dry ginger powder"
+   ]
+  },
+  "asafoetida": {
+   "name": "হিং",
+   "aka": [
+    "hing",
+    "asafoetida"
+   ]
+  },
+  "garlic_powder": {
+   "name": "রসুন গুঁড়ো",
+   "aka": [
+    "garlic powder"
+   ]
+  },
+  "onion_powder": {
+   "name": "পেঁয়াজ গুঁড়ো",
+   "aka": [
+    "onion powder"
+   ]
+  },
+  "dried_oregano": {
+   "name": "শুকনো অরিগ্যানো",
+   "aka": [
+    "oregano"
+   ]
+  },
+  "dried_thyme": {
+   "name": "শুকনো থাইম",
+   "aka": [
+    "dried thyme"
+   ]
+  },
+  "dried_rosemary": {
+   "name": "শুকনো রোজমেরি",
+   "aka": [
+    "dried rosemary"
+   ]
+  },
+  "dried_basil": {
+   "name": "শুকনো বেসিল",
+   "aka": [
+    "dried basil"
+   ]
+  },
+  "dried_mint": {
+   "name": "শুকনো পুদিনা",
+   "aka": [
+    "shukno pudina",
+    "dried mint"
+   ]
+  },
+  "dried_sage": {
+   "name": "শুকনো সেজ",
+   "aka": [
+    "dried sage"
+   ]
+  },
+  "dried_marjoram": {
+   "name": "শুকনো মার্জোরাম",
+   "aka": [
+    "marjoram"
+   ]
+  },
+  "dried_dill": {
+   "name": "শুকনো শুলফা (ডিল)",
+   "aka": [
+    "dried dill"
+   ]
+  },
+  "herbes_de_provence": {
+   "name": "এর্ব দ্য প্রোভঁস (ফরাসি হার্ব মিশ্রণ)",
+   "aka": [
+    "herbes de provence"
+   ]
+  },
+  "italian_seasoning": {
+   "name": "ইতালিয়ান সিজনিং (মিক্সড হার্বস)",
+   "aka": [
+    "mixed herbs",
+    "italian seasoning"
+   ]
+  },
+  "garam_masala": {
+   "name": "গরম মশলা",
+   "aka": [
+    "gorom moshla",
+    "garam masala"
+   ]
+  },
+  "chaat_masala": {
+   "name": "চাট মশলা",
+   "aka": [
+    "chaat masala"
+   ]
+  },
+  "sambar_powder": {
+   "name": "সাম্বার মশলা",
+   "aka": [
+    "sambar powder"
+   ]
+  },
+  "rasam_powder": {
+   "name": "রসম মশলা",
+   "aka": [
+    "rasam powder"
+   ]
+  },
+  "goda_masala": {
+   "name": "গোডা মশলা",
+   "aka": [
+    "goda masala"
+   ]
+  },
+  "pav_bhaji_masala": {
+   "name": "পাও ভাজি মশলা",
+   "aka": [
+    "pav bhaji masala"
+   ]
+  },
+  "chole_masala": {
+   "name": "ছোলে মশলা",
+   "aka": [
+    "chole masala",
+    "chana masala"
+   ]
+  },
+  "biryani_masala": {
+   "name": "বিরিয়ানি মশলা",
+   "aka": [
+    "biryani masala"
+   ]
+  },
+  "tandoori_masala": {
+   "name": "তন্দুরি মশলা",
+   "aka": [
+    "tandoori masala"
+   ]
+  },
+  "meat_masala": {
+   "name": "মাংসের মশলা",
+   "aka": [
+    "mangsher moshla",
+    "meat masala"
+   ]
+  },
+  "panch_phoron": {
+   "name": "পাঁচফোড়ন",
+   "aka": [
+    "panchphoron",
+    "panch phoron",
+    "five spice"
+   ]
+  },
+  "curry_powder": {
+   "name": "কারি পাউডার",
+   "aka": [
+    "curry powder"
+   ]
+  },
+  "five_spice_powder": {
+   "name": "চাইনিজ ফাইভ স্পাইস",
+   "aka": [
+    "five spice",
+    "wu xiang fen"
+   ]
+  },
+  "ras_el_hanout": {
+   "name": "রাস এল হানুত",
+   "aka": [
+    "ras el hanout"
+   ]
+  },
+  "zaatar": {
+   "name": "জাতার",
+   "aka": [
+    "zaatar"
+   ]
+  },
+  "baharat": {
+   "name": "বাহারাত (সাত মশলা)",
+   "aka": [
+    "baharat",
+    "seven spice"
+   ]
+  },
+  "berbere": {
+   "name": "বারবেরে",
+   "aka": [
+    "berbere"
+   ]
+  },
+  "mitmita": {
+   "name": "মিটমিটা",
+   "aka": [
+    "mitmita"
+   ]
+  },
+  "hawaij": {
+   "name": "হাওয়াইজ",
+   "aka": [
+    "hawaij"
+   ]
+  },
+  "advieh": {
+   "name": "আদভিয়েহ (পারসিক মশলা)",
+   "aka": [
+    "advieh"
+   ]
+  },
+  "khmeli_suneli": {
+   "name": "খমেলি সুনেলি",
+   "aka": [
+    "khmeli suneli"
+   ]
+  },
+  "shichimi_togarashi": {
+   "name": "শিচিমি তোগারাশি",
+   "aka": [
+    "togarashi",
+    "shichimi"
+   ]
+  },
+  "cajun_seasoning": {
+   "name": "কাজুন সিজনিং",
+   "aka": [
+    "cajun seasoning"
+   ]
+  },
+  "suya_spice": {
+   "name": "সুয়া মশলা (ইয়াজি)",
+   "aka": [
+    "suya",
+    "yaji"
+   ]
+  }
+ },
+ "countries": {
+  "IN": {
+   "name": "ভারত",
+   "story": "ভারতে মশলা পরতে পরতে দিয়ে রান্না হয়, আর গরম ঘি বা তেলে ফোড়ন দিয়ে তাদের সুগন্ধ জাগিয়ে তোলা হয়। প্রতিটা অঞ্চলের নিজস্ব রোজকার খাবার আছে: উত্তরে গমের রুটি আর ক্রিমি কারি, দক্ষিণে ভাত, ডাল আর নারকেল। নিরামিষ রান্না বিশেষ করে সমৃদ্ধ, আর খাওয়ার শেষে প্রায়ই থাকে আচার, চাটনি আর একটু মিষ্টি।"
+  },
+  "PK": {
+   "name": "পাকিস্তান",
+   "story": "পাকিস্তানি রান্না দরাজ আর পেটভরা, যার মূলে গমের রুটি, ঢিমে আঁচে রাঁধা মাংসের কারি আর সুগন্ধি ভাত। কাঠকয়লার আঁচে কাবাব আর টিক্কা সেঁকা হয়, আর কড়াইয়ের পদ গভীর কড়াইয়ে ঝটপট রান্না হয়। খাওয়ার শেষে প্রায়ই থাকে মিষ্টি দুধ-চা বা কোনো ঘন মিষ্টি।"
+  },
+  "BD": {
+   "name": "বাংলাদেশ",
+   "story": "বাংলাদেশে ভাত আর মাছই খাবার পাতের প্রাণ, যা দেশের অসংখ্য নদীর দান। সর্ষের তেল, সর্ষে বাটা আর পাঁচফোড়ন রান্নায় আনে ঝাঁঝালো, উষ্ণ স্বাদ। ডাল, নানা রকম শাক আর দুধের তৈরি হরেক মিষ্টি মিলিয়ে রোজকার খাওয়া পূর্ণ হয়।"
+  },
+  "LK": {
+   "name": "শ্রীলঙ্কা",
+   "story": "শ্রীলঙ্কার খাবারে ভাতের সঙ্গে থাকে নানা কারি, সম্বল আর মাল্লুম, সবই নারকেল, লঙ্কা আর কারিপাতায় ঝলমলে। ভাজা কারি পাউডার রান্নায় আনে গাঢ়, সেঁকা স্বাদ। গাঁজানো চালের গোলা দিয়ে তৈরি হপার্স আর স্ট্রিং হপার্স খুব প্রিয় সকালের জলখাবার।"
+  },
+  "NP": {
+   "name": "নেপাল",
+   "story": "নেপালি খাওয়া ঘোরে ডাল-ভাতকে ঘিরে: ভাতের সঙ্গে ডাল, তরকারি আর টক-ঝাল আচার। পাহাড়ের প্রভাবে এসেছে মোমো, গরম স্যুপ আর টিমুর দিয়ে রাঁধা পদ, যা সেচুয়ান গোলমরিচের লেবু-গন্ধী আত্মীয়। খাবার সাদামাটা, পুষ্টিকর আর লম্বা দিনের পরিশ্রমের জোর জোগায়।"
+  },
+  "AF": {
+   "name": "আফগানিস্তান",
+   "story": "আফগান রান্নায় মশলা হালকা, আর মাঝখানে থাকে সুগন্ধি পোলাও, প্রায়ই তার ওপরে গাজর, কিশমিশ আর বাদাম। রুটি, কাবাব আর মান্তু বা আশাকের মতো পুর-ভরা ডাম্পলিং সবার প্রিয়। দই, তাজা হার্ব আর শুকনো ফল এই রান্নার সব জায়গায় দেখা যায়।"
+  },
+  "CN": {
+   "name": "চীন",
+   "story": "চীনের বিশাল রান্নার ঐতিহ্যে আছে ঝাল আর জিভ-অবশ করা সেচুয়ানি পদ থেকে নরম ক্যান্টনিজ ভাপানো খাবার, আর উত্তরের গমের নুডলস ও ডাম্পলিং। ওক বা চাইনিজ কড়াই রান্নার কেন্দ্রে, ভাজা, কষানো আর ভাপানো সবেতেই কাজে লাগে। স্বাদ, টেক্সচার আর রঙের ভারসাম্যই প্রতিটা খাবারের মূল কথা।"
+  },
+  "JP": {
+   "name": "জাপান",
+   "story": "জাপানি রান্না ঋতুর সঙ্গে চলে আর উপকরণের নিজস্ব স্বাদকে গুরুত্ব দেয়। কম্বু আর বোনিটো দিয়ে তৈরি দাশি ঝোল স্যুপ, সেদ্ধ পদ আর নুডলসে আনে গভীর নোনতা স্বাদ। ভাত খাবারের ভিত, সঙ্গে থাকে আচার, মিসো স্যুপ আর যত্ন করে রাঁধা মাছ বা সবজি।"
+  },
+  "KR": {
+   "name": "দক্ষিণ কোরিয়া",
+   "story": "কোরিয়ান খাবারে একসঙ্গে পাতে আসে ভাত, স্যুপ আর রঙিন নানা বানচান বা পার্শ্ব-পদ। গাঁজানো খাবার সব জায়গায়: কিমচি থেকে লঙ্কা পেস্ট গোচুজাং আর সয়াবিন পেস্ট দোয়েনজাং। গ্রিল করা মাংস, ঘন স্টু আর মেশানো ভাতের বাটি চিরকালের আরামের খাবার।"
+  },
+  "TW": {
+   "name": "তাইওয়ান",
+   "story": "তাইওয়ান বিখ্যাত তার রাতের বাজারের জন্য, যেখানে পেঁয়াজকলির প্যানকেক, কষানো শুয়োরের মাংস-ভাত আর ফ্রায়েড চিকেন সামনেই বানিয়ে দেওয়া হয়। এর রান্নায় দক্ষিণ চীনের শিকড়ের সঙ্গে মিশেছে স্থানীয় ফসল আর সামুদ্রিক মাছ। বিফ নুডল স্যুপ আর বাবল টি এখন জাতীয় প্রিয়।"
+  },
+  "TH": {
+   "name": "থাইল্যান্ড",
+   "story": "থাই রান্নায় প্রায় প্রতিটা পদে মিষ্টি, টক, নোনতা আর ঝালের ভারসাম্য থাকে। লেমনগ্রাস, গালাঙ্গাল, থাই বেসিল আর কাফির লাইম পাতার মতো তাজা হার্ব কারি, স্যুপ আর স্যালাডে সুগন্ধ ছড়ায়। রাস্তার দোকান থেকে বাড়ির রান্নাঘর, সবখানেই তৈরি হয় স্টার-ফ্রাই, নুডলস আর আঠালো ভাত।"
+  },
+  "VN": {
+   "name": "ভিয়েতনাম",
+   "story": "ভিয়েতনামের খাবার হালকা আর তাজা, তাতে পরতে পরতে হার্ব, লেবু আর ফিশ সস। ফো-এর মতো স্যুপে আর ঠান্ডা স্যালাডে রাইস নুডলসই আসল তারকা, আর বাগেত স্যান্ডউইচে ফরাসি প্রভাব আজও টিকে আছে। খাবারের সঙ্গে প্রায়ই থাকে এক ঝুড়ি হার্ব আর ডোবানোর সস।"
+  },
+  "ID": {
+   "name": "ইন্দোনেশিয়া",
+   "story": "হাজার হাজার দ্বীপ জুড়ে ছড়ানো ইন্দোনেশিয়ার রান্না লঙ্কা, ছোট পেঁয়াজ, রসুন আর সুগন্ধি মশলা বাটায় জোরালো। ভাত কেন্দ্রে, প্রায়ই তার সঙ্গে সাম্বাল, সাতে আর রেনদাংয়ের মতো ঢিমে আঁচে রাঁধা পদ। চিনেবাদামের সস, নারকেলের দুধ আর টেম্পের মতো গাঁজানো সয়া রান্নায় গভীরতা আনে।"
+  },
+  "MY": {
+   "name": "মালয়েশিয়া",
+   "story": "মালয়েশিয়ার খাবারে মালয়, চীনা আর ভারতীয় ঐতিহ্য এক প্রাণবন্ত পাতে মিলেছে। নারকেল-ভাত নাসি লেমাক, ঝাল লাকসা নুডল স্যুপ আর গ্রিল করা সাতে রোজকার প্রিয়। ঝাঁঝালো চিংড়ি পেস্ট, তেঁতুল আর পান্ডান এই রান্নাকে আলাদা চরিত্র দেয়।"
+  },
+  "SG": {
+   "name": "সিঙ্গাপুর",
+   "story": "সিঙ্গাপুরের হকার সেন্টারে মালয়, চীনা, ভারতীয় আর পেরানাকান রান্না এক ছাদের নিচে। চিকেন রাইস, চিলি ক্র্যাব, লাকসা আর রুটি প্রাটা সবার প্রিয়। বাইরে খাওয়া এখানে জীবনের অংশ, আর খাবার গোটা দেশের ভালোবাসা।"
+  },
+  "PH": {
+   "name": "ফিলিপাইন",
+   "story": "ফিলিপিনো রান্না টক, নোনতা আর মিষ্টির খেলা ভালোবাসে, প্রায়ই ভিনিগার, কালামানসি লেবু আর সয়া সস দিয়ে। আডোবো, সিনিগাং আর পানসিত ঘরে ঘরে চেনা পদ, আর প্রায় সব খাওয়াতেই ভাত থাকে। স্প্যানিশ, চীনা আর আমেরিকান প্রভাব মিশেছে দ্বীপের নিজস্ব ঐতিহ্যের সঙ্গে।"
+  },
+  "MM": {
+   "name": "মায়ানমার",
+   "story": "বর্মি রান্না দক্ষিণ আর দক্ষিণ-পূর্ব এশিয়ার মোড়ে দাঁড়িয়ে। কারি তেলে পেঁয়াজ, রসুন আর আদা দিয়ে ঢিমে আঁচে রাঁধা হয়, আর চা-পাতার স্যালাডের মতো স্যালাড মুচমুচে, টক আর মুখরোচক। মাছ আর রাইস নুডলসের স্যুপ মোহিঙ্গা সকালের খুব আদরের খাবার।"
+  },
+  "KH": {
+   "name": "কম্বোডিয়া",
+   "story": "কম্বোডিয়ার খাবারের ভিত ভাত, মাছ আর তাজা হার্ব, স্বাদ ঝাঁঝালো নয় বরং মোলায়েম ভারসাম্যের। লেমনগ্রাস, গালাঙ্গাল আর হলুদের সুগন্ধি বাটা ক্রোয়েং অনেক পদের মশলা। নারকেলের দুধে ভাপানো মাছের কারি আমোক এখানকার বিখ্যাত পদ।"
+  },
+  "LB": {
+   "name": "লেবানন",
+   "story": "লেবানিজ রান্না উজ্জ্বল অলিভ অয়েল, লেবু, রসুন আর মুঠো মুঠো তাজা হার্বে। খাওয়া প্রায়ই শুরু হয় হামাস, তাবুলে, বাবা গানুশ আর গরম রুটির ঢালাও মেজে দিয়ে। তারপর আসে গ্রিল করা মাংস, পুর-ভরা সবজি আর রসে ডোবানো পেস্ট্রি।"
+  },
+  "TR": {
+   "name": "তুরস্ক",
+   "story": "তুর্কি রান্না টেনে এনেছে শতাব্দী প্রাচীন রাজপ্রাসাদের রান্নাঘর আর গ্রামের রান্না দুটোই। কাবাব, পুর-ভরা সবজি, নোনতা পেস্ট্রি আর দই-ভরা পদ রোজকার খাবার। সকালের জলখাবার হয় এলাহি, আর খাওয়ার শেষে প্রায়ই কড়া চা বা কফি আর মিষ্টি।"
+  },
+  "IR": {
+   "name": "ইরান",
+   "story": "পারসিক রান্না বিখ্যাত সুগন্ধি ভাতের জন্য, যার তলায় থাকে মুচমুচে সোনালি পরত তাহদিগ। ঢিমে আঁচে রাঁধা স্টু বা খোরেশে মাংসের সঙ্গে হার্ব, ফল আর বাদাম মিশে হালকা টক-মিষ্টি ভারসাম্য তৈরি হয়। জাফরান, শুকনো লেবু, ডালিম আর গোলাপজল এই রান্নাকে দেয় আভিজাত্য।"
+  },
+  "SY": {
+   "name": "সিরিয়া",
+   "story": "সিরিয়ার রান্না সমৃদ্ধ লেভান্ট ঐতিহ্যের অংশ, তাতে আছে মেজে, গ্রিল করা মাংস আর সুগন্ধি ভাতের পদ। আলেপ্পো লঙ্কা, ডালিমের ঘন রস আর সুমাক আনে উষ্ণতা আর টক স্বাদ। নানা রূপের কিব্বে এখানকার খুব প্রিয় পদ।"
+  },
+  "IQ": {
+   "name": "ইরাক",
+   "story": "ইরাকি খাবার পেটভরা আর আরামের, দুই বড় নদীর মাঝের উর্বর মাটিতে তার শিকড়। ঢিমে আঁচে রাঁধা স্টুর সঙ্গে ভাত, দোলমা নামের পুর-ভরা সবজি আর গ্রিল করা মাছ চিরকালের পদ। খেজুর, শুকনো লেবু আর গরম মশলার মিশ্রণ সব জায়গায় দেখা যায়।"
+  },
+  "JO": {
+   "name": "জর্ডান",
+   "story": "জর্ডানের রান্নায় ফুটে ওঠে বেদুইন আতিথেয়তা আর লেভান্টের স্বাদ। গাঁজানো শুকনো দইয়ে রাঁধা ভেড়ার মাংস ভাতের ওপর পরিবেশন করা মানসাফ এখানকার বিখ্যাত জাতীয় পদ। মেজে, রুটি, অলিভ অয়েল আর জাতার রোজকার খাবারের অংশ।"
+  },
+  "YE": {
+   "name": "ইয়েমেন",
+   "story": "ইয়েমেনি রান্না সুগন্ধি আর উষ্ণ, হাওয়াইজের মতো মশলার মিশ্রণ স্যুপ আর কফি দুটোতেই পড়ে। ঢিমে আঁচে রাঁধা মাংস-ভাত, ঝাল কাঁচালঙ্কার চাটনি জুগ আর মাটির উনুনে সেঁকা রুটি রোজকার খাবার। মেথির ফেনা মাথায় নিয়ে টগবগে ফুটন্ত স্টু সালতাহ দুপুরের খুব প্রিয় খাবার।"
+  },
+  "AE": {
+   "name": "সংযুক্ত আরব আমিরশাহি",
+   "story": "আমিরাতি রান্নায় বেদুইন আর উপকূলের ঐতিহ্য মিশেছে বহু শতাব্দীর বাণিজ্যে আসা মশলার সঙ্গে। মাচবুসের মতো ভাতের পদে থাকে শুকনো লেবু, জাফরান আর গরম মশলা। খেজুর, এলাচ দেওয়া কফি আর লুকাইমাত নামের মিষ্টি বড়া আতিথেয়তার চিহ্ন।"
+  },
+  "MA": {
+   "name": "মরক্কো",
+   "story": "মরক্কোর রান্না সুগন্ধি আর পরতে পরতে সাজানো, ঢিমে আঁচে রাঁধা তাজিনে মাংসের সঙ্গে থাকে ফল, জলপাই বা নোনা লেবু। কুসকুস সবাই মিলে খাওয়ার এক আদরের পদ, আর রাস এল হানুতের মতো মশলা আনে উষ্ণতা। উঁচু থেকে ঢালা পুদিনা চা অভ্যর্থনার প্রতীক।"
+  },
+  "EG": {
+   "name": "মিশর",
+   "story": "মিশরের খাবার পেটভরা আর বেশিরভাগই নিরামিষ, যার ভিত বিনস, ডাল, ভাত আর রুটি। ফুল মেদামেস আর কোশারি রোজকার প্রিয়, আর ফাভা বিনের ফালাফেল তামেয়া খুব জনপ্রিয় রাস্তার খাবার। রসুন, জিরে, ধনে আর লেবু অনেক পদে স্বাদ দেয়।"
+  },
+  "TN": {
+   "name": "তিউনিসিয়া",
+   "story": "তিউনিসিয়ার রান্না বিখ্যাত তার ঝালের জন্য, হারিসা লঙ্কা বাটা স্টু, কুসকুস আর ডিমে আগুন ধরায়। অলিভ অয়েল, সামুদ্রিক মাছ আর নোনা লেবুতে ফুটে ওঠে ভূমধ্যসাগরের উপকূল। শাকশুকা, ব্রিক পেস্ট্রি আর মশলাদার কুসকুস জনপ্রিয় পদ।"
+  },
+  "ET": {
+   "name": "ইথিওপিয়া",
+   "story": "ইথিওপিয়ার খাবার পরিবেশন হয় ইনজেরার ওপর, টেফ দিয়ে তৈরি স্পঞ্জের মতো টক রুটি, যা চামচের কাজও করে। ওয়াট নামের স্টু বারবেরে মশলায় ভরপুর আর মশলাদার ঘিয়ে ঢিমে আঁচে রাঁধা। উপবাসের দিনের দীর্ঘ ঐতিহ্যের কারণে অনেক পদই পুরো নিরামিষ।"
+  },
+  "NG": {
+   "name": "নাইজেরিয়া",
+   "story": "নাইজেরিয়ার রান্না জোরালো আর পেটভরা, অনেক পদের ভিত টমেটো, লঙ্কা আর পাম তেল। জলফ রাইস, পেপার স্যুপ আর বাটা ইয়াম বা অন্য 'সোয়ালো'র সঙ্গে ঘন স্টু রোজকার খাবার। মশলা মাখানো গ্রিল করা মাংস সুয়া খুব প্রিয় রাস্তার খাবার।"
+  },
+  "GH": {
+   "name": "ঘানা",
+   "story": "ঘানার খাবার উষ্ণ আর আরামের, যার ভিত কাসাভা, প্ল্যান্টেন, ইয়াম আর ভুট্টা। চিনেবাদামের স্যুপ আর লাইট স্যুপের মতো ঘন স্যুপ-স্টু খাওয়া হয় ফুফু বা বানকুর সঙ্গে। জলফ রাইস আর মশলাদার ভাজা প্ল্যান্টেন কেলেওয়েলে জাতীয় প্রিয়।"
+  },
+  "SN": {
+   "name": "সেনেগাল",
+   "story": "সেনেগালের রান্না বিখ্যাত তার সুগন্ধি ভাত আর মাছের পদের জন্য, বিশেষ করে চেবুজেন। পেঁয়াজ, লেবু আর মাস্টার্ড দিয়ে তৈরি হয় ইয়াসা, আর চিনেবাদামের স্টু মাফে আরামের আর ঘন। প্রায়ই সবাই একটা বড় থালা থেকে একসঙ্গে খায়।"
+  },
+  "KE": {
+   "name": "কেনিয়া",
+   "story": "কেনিয়ার রান্না সাদামাটা আর তৃপ্তিদায়ক, ভুট্টার শক্ত মণ্ড উগালি খাওয়া হয় স্টু আর শাকের সঙ্গে। গ্রিল করা মাংস নিয়ামা চোমা আড্ডার প্রিয় খাবার। উপকূলের রান্নাঘরে আছে নারকেল, মশলা আর ভারত মহাসাগরের শতাব্দী প্রাচীন বাণিজ্যের প্রভাব।"
+  },
+  "ZA": {
+   "name": "দক্ষিণ আফ্রিকা",
+   "story": "দক্ষিণ আফ্রিকার খাবারে মিশেছে আফ্রিকান, ডাচ, মালয় আর ভারতীয় ঐতিহ্য। খোলা আকাশের নিচে গ্রিল করা ব্রাই এক সামাজিক রীতি, আর বোবোটি, বানি চাও আর চাকালাকা দেশের বৈচিত্র্যময় ঐতিহ্যের পরিচয়। পাপ নামের ভুট্টার মণ্ড সব জায়গায় চলে।"
+  },
+  "IT": {
+   "name": "ইতালি",
+   "story": "ইতালির রান্না অঞ্চল আর ঋতু মেনে চলে, অল্প কয়েকটা ভালো উপকরণ সহজভাবে রান্না করাই তার মূল কথা। পাস্তা, রিসোটো, পোলেন্টা আর রুটি হল ভিত, আর অলিভ অয়েল, টমেটো, চিজ ও হার্ব আনে স্বাদ। প্রতিটা অঞ্চল তার নিজের রেসিপি আর ঐতিহ্য আগলে রাখে।"
+  },
+  "FR": {
+   "name": "ফ্রান্স",
+   "story": "মাদার সস থেকে পেস্ট্রি, ফরাসি রান্না সারা পৃথিবীর রান্নার কৌশল গড়ে দিয়েছে। অঞ্চলভেদে পদ বদলায়, নরম্যান্ডির মাখন-ভরা রান্না থেকে প্রোভঁসের হার্ব আর অলিভ অয়েল। রুটি, চিজ আর ওয়াইন রোজকার জীবনের অংশ।"
+  },
+  "ES": {
+   "name": "স্পেন",
+   "story": "স্প্যানিশ রান্না প্রাণবন্ত আর আড্ডার, ভাগ করে খাওয়ার তাপাস আর পরিবারের সঙ্গে লম্বা খাওয়াদাওয়া। অলিভ অয়েল, রসুন, পাপরিকা আর জাফরান স্বাদ দেয় পায়েয়া, তরতিয়া আর নানা স্টুতে। প্রতিটা অঞ্চলের নিজস্ব বিশেষ পদ আছে, বাস্কের সামুদ্রিক মাছ থেকে আন্দালুসিয়ার ঠান্ডা স্যুপ।"
+  },
+  "PT": {
+   "name": "পর্তুগাল",
+   "story": "পর্তুগিজ রান্না সমুদ্রকে উদযাপন করে, যার কেন্দ্রে নোনা কড, সার্ডিন আর সামুদ্রিক মাছের স্টু। অলিভ অয়েল, রসুন, পিরি-পিরি লঙ্কা আর স্মোকড সসেজ আনে স্বাদ। কাস্টার্ড টার্ট আর ডিম-ভরা মিষ্টি সবার প্রিয়।"
+  },
+  "GR": {
+   "name": "গ্রিস",
+   "story": "গ্রিক রান্নার শিকড় অলিভ অয়েল, তাজা সবজি, হার্ব, ডাল-বিনস আর সামুদ্রিক মাছে। মুসাকা, সুভলাকি, স্পানাকোপিতা আর ফেটা চিজ দেওয়া সাদামাটা স্যালাড চিরকালের পদ। খাওয়া হয় আরাম করে, ভাগ করে, প্রায়ই অনেক মেজেদেসের সঙ্গে।"
+  },
+  "DE": {
+   "name": "জার্মানি",
+   "story": "জার্মান রান্না পেটভরা আর আরামের, কেন্দ্রে রোস্ট, সসেজ, আলু আর বাঁধাকপি। রুটি সেঁকা এক গর্বের ঐতিহ্য, রাই আর গমের অগুনতি পাউরুটি আর বান। আঞ্চলিক পদ, ডাম্পলিং আর উৎসবের বেকিং এই রান্নায় বৈচিত্র্য আনে।"
+  },
+  "GB": {
+   "name": "যুক্তরাজ্য",
+   "story": "ব্রিটিশ রান্নার ভিত রোস্ট, পাই, পুডিং আর ঋতুর ফসল। ফিশ অ্যান্ড চিপস, রবিবারের রোস্ট আর স্কোন সহ বিকেলের চা আদরের ঐতিহ্য। কারি হাউস আর বিশ্বের নানা প্রভাবও এখন রোজকার খাওয়ার অংশ।"
+  },
+  "IE": {
+   "name": "আয়ারল্যান্ড",
+   "story": "আইরিশ রান্না সাদামাটা আর পুষ্টিকর, যার ভিত আলু, দুধ-মাখন, ভেড়ার মাংস আর সামুদ্রিক মাছ। স্টু, সোডা ব্রেড আর কলক্যানন আরামের রোজকার খাবার। ঘাস-খাওয়া গরুর দুধ আর ঘন মাখন নিয়ে তাদের গর্ব।"
+  },
+  "HU": {
+   "name": "হাঙ্গেরি",
+   "story": "হাঙ্গেরির রান্নার পরিচয় পাপরিকা, মিষ্টি আর ঝাল দুই রকমই ব্যবহার হয়। গুলাশ, পাপরিকাশ আর পুর-ভরা বাঁধাকপি পেটভরা চিরকালের পদ, প্রায়ই ডাম্পলিং বা নুডলসের সঙ্গে। পেস্ট্রি আর পরত-দেওয়া কেক এক গর্বের ঐতিহ্য।"
+  },
+  "PL": {
+   "name": "পোল্যান্ড",
+   "story": "পোলিশ রান্না আরামের আর দরাজ, তাতে আছে পিয়েরোগি ডাম্পলিং, ঘন স্যুপ আর বাঁধাকপির পদ। গাঁজানো বাঁধাকপি, আচার আর টক রাই থেকে আসা টক স্বাদ এই রান্নার চরিত্র। রাই রুটি, সসেজ আর উৎসবের বেকিং যে কোনো উদযাপনের কেন্দ্রে।"
+  },
+  "RU": {
+   "name": "রাশিয়া",
+   "story": "রুশ রান্না লম্বা শীতের জন্য তৈরি, তাতে ঘন স্যুপ, ডাম্পলিং আর সংরক্ষিত খাবার। বর্শ, পেলমেনি আর ব্লিনি চিরকালের পদ, প্রায়ই সাওয়ার ক্রিম আর ডিল দিয়ে পরিবেশন করা হয়। আচারি সবজি, বাকহুইট আর কালো রাই রুটি রোজকার খাবার।"
+  },
+  "UA": {
+   "name": "ইউক্রেন",
+   "story": "ইউক্রেনের রান্না শস্য, বিট, বাঁধাকপি আর আলুতে সমৃদ্ধ। বর্শ, ভারেনিকি ডাম্পলিং আর পুর-ভরা বাঁধাকপি হোলুবৎসি খুব প্রিয় পদ। রুটির বিশেষ জায়গা আছে, বিশেষ করে উৎসবে আর অতিথি বরণে।"
+  },
+  "GE": {
+   "name": "জর্জিয়া",
+   "story": "জর্জিয়ার রান্না বিখ্যাত সুপ্রা নামের এলাহি ভোজের জন্য। চিজ-রুটি খাচাপুরি, খিনকালি ডাম্পলিং আর আখরোট দিয়ে তৈরি সস এখানকার পরিচয়। তাজা হার্ব, ডালিম আর মশলার মিশ্রণ খাবারকে দেয় উজ্জ্বল, আলাদা স্বাদ।"
+  },
+  "SE": {
+   "name": "সুইডেন",
+   "story": "সুইডিশ আর গোটা নর্ডিক রান্না ছোট ঋতুগুলোর পুরো সদ্ব্যবহার করে সংরক্ষণ, নুন-জারানো আর ধোঁয়া দিয়ে। জারানো স্যামন, আচারি হেরিং, মিটবল আর মুচমুচে রাই রুটি প্রথাগত খাবার। কফি বিরতিতে চলে এলাচ আর দারচিনির বান।"
+  },
+  "NL": {
+   "name": "নেদারল্যান্ডস",
+   "story": "ডাচ রান্না কাজের আর পেটভরা, তাতে আছে সবজি-আলু মাখা স্ট্যাম্পপট, মটরের স্যুপ আর চিজ। বেকারি আর রাস্তার দোকানে মেলে স্ট্রুপওয়াফেল, পোফার্টিয়েস আর ভাজা নোনতা খাবার। বাণিজ্যের ইতিহাস মশলা আর ইন্দোনেশিয়ান পদ নিয়ে এসেছে রোজকার ডাচ খাওয়ায়।"
+  },
+  "BE": {
+   "name": "বেলজিয়াম",
+   "story": "বেলজিয়ামের রান্নায় ফরাসি সূক্ষ্মতা মিশেছে উত্তরের পেটভরা পদের সঙ্গে। ফ্রাইজের সঙ্গে ঝিনুক, বিয়ারে রাঁধা গরুর মাংস আর ওয়াফল খুব প্রিয়। চকোলেট তৈরি আর বিয়ার বানানোর গভীর ঐতিহ্য জাতীয় গর্ব।"
+  },
+  "AT": {
+   "name": "অস্ট্রিয়া",
+   "story": "অস্ট্রিয়ার রান্না বিখ্যাত তার কফি হাউস সংস্কৃতি আর সুন্দর পেস্ট্রির জন্য। ভিনার শ্নিৎজেল, গুলাশ আর ডাম্পলিং পেটভরা রোজকার খাবার। স্ট্রুডেল, টর্টে আর মিষ্টি ইস্ট-রুটি দীর্ঘ বেকিং ঐতিহ্যের পরিচয়।"
+  },
+  "CH": {
+   "name": "সুইৎজারল্যান্ড",
+   "story": "সুইস রান্নায় ফুটে ওঠে পাহাড়ি পরিবেশ আর জার্মান, ফরাসি ও ইতালীয় অঞ্চলের ছাপ। চিজ কেন্দ্রে, গলিয়ে ফন্ডু আর রাক্লেট, বা সেঁকে গ্রাতাঁ। আলুর রোস্টি, মুসলি আর চকোলেট এখানকার বিখ্যাত অবদান।"
+  },
+  "US": {
+   "name": "যুক্তরাষ্ট্র",
+   "story": "আমেরিকান রান্না আঞ্চলিক ঐতিহ্য আর অভিবাসীদের রান্নার এক জোড়াতালি। বারবিকিউ, বার্গার, পাই আর আরামের খাবারের পাশে আছে দক্ষিণী, টেক্স-মেক্স আর কাজুন বিশেষ পদ। ডাইনার, খোলা মাঠে রান্না আর ছুটির দিনের ভোজ এর খাদ্য সংস্কৃতির কেন্দ্রে।"
+  },
+  "CA": {
+   "name": "কানাডা",
+   "story": "কানাডার রান্না টেনে আনে আদিবাসী, ফরাসি, ব্রিটিশ আর অভিবাসী ঐতিহ্য। ম্যাপল সিরাপ, বুনো মাছ, শিকারের মাংস আর পুটিন ও তুর্তিয়েরের মতো পেটভরা পদ এর পরিচয়। প্রতিটা প্রদেশ যোগ করে তার নিজস্ব ঋতুর পদ।"
+  },
+  "MX": {
+   "name": "মেক্সিকো",
+   "story": "মেক্সিকোর রান্নার ভিত ভুট্টা, বিনস আর লঙ্কা, চুন-জলে ভেজানো ভুট্টার মাসা থেকে তৈরি হয় টর্টিয়া আর তামালে। মোলের মতো ঘন সস, তাজা সালসা আর ঢিমে আঁচে রাঁধা মাংস এর বৈশিষ্ট্য। টাকো থেকে এলোতে, রাস্তার খাবার রোজকার জীবনের প্রাণবন্ত অংশ।"
+  },
+  "CU": {
+   "name": "কিউবা",
+   "story": "কিউবার রান্নায় স্প্যানিশ, আফ্রিকান আর ক্যারিবিয়ান প্রভাব মিশে তৈরি হয় উষ্ণ, মুখরোচক আরামের খাবার। কালো বিনস আর ভাত, ঢিমে আঁচে রাঁধা ঝুরো গরুর মাংস আর লেবুর রসে মাখানো রোস্ট পর্ক চিরকালের পদ। পেঁয়াজ, রসুন আর ক্যাপসিকামের সোফ্রিতো অনেক পদের ভিত।"
+  },
+  "JM": {
+   "name": "জ্যামাইকা",
+   "story": "জ্যামাইকার রান্না জোরালো আর ঝাল, যার মাঝে অলস্পাইস আর স্কচ বনেট লঙ্কা। জার্ক চিকেন, অ্যাকি আর নোনা মাছ, আর কারি গোট বিখ্যাত পদ। নারকেলের দুধে রাঁধা রাইস অ্যান্ড পিজ রোজকার খাবার।"
+  },
+  "PE": {
+   "name": "পেরু",
+   "story": "পেরুর রান্নায় মিশেছে আন্দিজ, স্প্যানিশ, আফ্রিকান, চীনা আর জাপানি প্রভাব। সেভিচে, লোমো সালতাদো আর আলুর নানা পদে স্থানীয় উপকরণ ফুটে ওঠে। আহি নামের দেশি লঙ্কা অনেক পদে আনে উজ্জ্বল, ফলের মতো ঝাল।"
+  },
+  "BR": {
+   "name": "ব্রাজিল",
+   "story": "ব্রাজিলের রান্নায় আদিবাসী, পর্তুগিজ আর আফ্রিকান শিকড় দেখা যায়। কালো বিনসের স্টু ফেইজোয়াদা, শুরাস্কো গ্রিল করা মাংস আর চিজ ব্রেড জাতীয় প্রিয়। গ্রীষ্মমণ্ডলীয় ফল, কাসাভা আর নারকেল ব্যাপকভাবে চলে, বিশেষ করে উত্তর আর উত্তর-পূর্বে।"
+  },
+  "AR": {
+   "name": "আর্জেন্টিনা",
+   "story": "আর্জেন্টিনার রান্না বিখ্যাত আসাদোর জন্য, কাঠের আগুনে গ্রিল করা গরুর মাংস যা পরিবার-বন্ধুদের সঙ্গে ভাগ করে খাওয়া হয়। চিমিচুরি, এম্পানাদা আর ইতালীয় প্রভাবের পাস্তা ও পিৎজা রোজকার প্রিয়। দুলসে দে লেচে অনেক মিষ্টিকে মধুর করে।"
+  },
+  "CO": {
+   "name": "কলম্বিয়া",
+   "story": "কলম্বিয়ার রান্না উপকূল থেকে পাহাড়ে বদলায়, তবে সব জায়গাতেই পেটভরা। আরেপা, আহিয়াকোর মতো ঘন স্যুপ আর এলাহি থালা বান্দেহা পাইসা চিরকালের পদ। গ্রীষ্মমণ্ডলীয় ফল, প্ল্যান্টেন আর তাজা ফলের রস সব জায়গায়।"
+  },
+  "CL": {
+   "name": "চিলি",
+   "story": "চিলির রান্না পেয়েছে লম্বা উপকূল আর উর্বর মধ্য উপত্যকার দান। সামুদ্রিক মাছের স্টু, এম্পানাদা আর ভুট্টার পাস্তেল দে চোকলো খুব প্রিয়। পেব্রের মতো তাজা সালসা অনেক খাবারের সঙ্গী।"
+  },
+  "VE": {
+   "name": "ভেনেজুয়েলা",
+   "story": "ভেনেজুয়েলার রান্নার কেন্দ্রে আরেপা, তাওয়ায় সেঁকা ভুট্টার পিঠে যা চিরে নানা রকম পুর ভরা হয়। ঝুরো গরুর মাংস, কালো বিনস, ভাত আর ভাজা প্ল্যান্টেনের পাবেয়ন ক্রিওলিও জাতীয় পদ। প্ল্যান্টেন পাতায় মোড়া আইয়াকা উৎসবের ঐতিহ্য।"
+  },
+  "AU": {
+   "name": "অস্ট্রেলিয়া",
+   "story": "অস্ট্রেলিয়ার রান্নায় মিশেছে ব্রিটিশ শিকড়, আদিবাসী উপকরণ আর জোরালো ভূমধ্যসাগরীয় ও এশীয় প্রভাব। বারবিকিউ, তাজা সামুদ্রিক মাছ আর ক্যাফে সংস্কৃতি রোজকার জীবনের কেন্দ্রে। মিট পাই, ল্যামিংটন আর পাভলোভা খুব প্রিয় পদ।"
+  },
+  "NZ": {
+   "name": "নিউজিল্যান্ড",
+   "story": "নিউজিল্যান্ডের রান্না উদযাপন করে ভেড়ার মাংস, সামুদ্রিক মাছ আর খামার-উপকূলের তাজা ফসল। মাওরিদের হাঙ্গি, মাটির উনুনে রাঁধা ভোজ, এক আদরের ঐতিহ্য। পাভলোভা, মিট পাই আর কিউই ফলের মিষ্টি জনপ্রিয়।"
+  },
+  "FJ": {
+   "name": "ফিজি",
+   "story": "ফিজির রান্নায় দ্বীপের ঐতিহ্যের সঙ্গে মিশেছে ভারতীয় প্রভাব। লেবুর রস আর নারকেলের দুধে মাখানো কাঁচা মাছ কোকোদা এখানকার পরিচয়। কচু আর কাসাভার মতো কন্দ, সঙ্গে কারি আর রুটি রোজকার খাবার।"
+  },
+  "NO": {
+   "name": "নরওয়ে",
+   "story": "নরওয়ের ঘরোয়া রান্না গড়ে উঠেছে ফিয়র্ড, খামার আর লম্বা শীত থেকে: নোনা আর শুকনো মাছ, ভেড়ার মাংস, কন্দ সবজি আর দুধ-মাখন। খাসির মাংস আর বাঁধাকপির ঢিমে আঁচের পদ ফোরিকোল এত প্রিয় যে একে জাতীয় পদ বলা হয়।"
+  },
+  "FI": {
+   "name": "ফিনল্যান্ড",
+   "story": "ফিনিশ খাবার সাদামাটা আর ঋতু মেনে চলে, যার ভিত রাই, আলু, বেরি, মাশরুম আর হ্রদের মাছ। কারেলিয়ান রাই পাই আর ক্রিমি স্যামন স্যুপ রোজকার প্রিয়, আর বনে খাবার কুড়োনো জাতীয় শখ।"
+  },
+  "DK": {
+   "name": "ডেনমার্ক",
+   "story": "ডেনমার্কের রান্না পরিচিত খোলা রাই স্যান্ডউইচ, পর্ক রোস্ট আর মাখন-ভরা পেস্ট্রির জন্য। বড়দিনে পরিবারগুলো রাতের খাবার শেষ করে রিসালামান্দে দিয়ে, ঠান্ডা চালের পুডিং যার ভেতরে লুকোনো থাকে একটা গোটা আমন্ড, আর যে সেটা পায় সে পুরস্কার জেতে।"
+  }
+ },
+ "cuisines": {
+  "punjabi": {
+   "name": "পাঞ্জাবি",
+   "description": "উত্তরের গমখেত থেকে আসা জোরালো, মাখন-ভরা রান্না, তাতে তন্দুরে সেঁকা রুটি, ক্রিমি ডাল আর টমেটো-ভরা কারি। ডাল মাখানি, মাক্কি রোটির সঙ্গে সরষোঁ কা সাগ আর ছোলে ভাটুরের কথা ভাবুন।"
+  },
+  "mughlai": {
+   "name": "মোগলাই",
+   "description": "রাজদরবারের এলাহি রান্না, যেখানে মাংস দই, ক্রিম, বাদাম আর জাফরানে ঢিমে আঁচে রাঁধা হয়। কোর্মা, নিহারি, কাবাব আর পরতে পরতে সাজানো বিরিয়ানি এর পরিচয়।"
+  },
+  "awadhi": {
+   "name": "আওধি",
+   "description": "লখনউয়ের মার্জিত রান্না, বিখ্যাত দমের জন্য, অর্থাৎ মুখ বন্ধ হাঁড়িতে ঢিমে আঁচে রাঁধা যাতে সুগন্ধগুলো আলতো করে মিশে যায়। মোলায়েম গলৌটি কাবাব, হালকা কোর্মা আর সুগন্ধি পোলাও এর পরিচয়।"
+  },
+  "rajasthani": {
+   "name": "রাজস্থানি",
+   "description": "মরুভূমির রান্না, যা ডাল, বেসন, শুকনো বিনস আর ঘি দিয়ে বহুদিন টেকে এমন স্বাদু পদ বানায়। ডাল বাটি চুরমা, গট্টে কি সবজি আর ঝাল লাল মাস চিরকালের পদ।"
+  },
+  "gujarati": {
+   "name": "গুজরাটি",
+   "description": "মূলত নিরামিষ রান্না, প্রায়ই গুড় আর কোকম থেকে আসে হালকা মিষ্টি, টক আর ঝালের ভারসাম্য। ঢোকলা আর খান্ডভির মতো ভাপানো জলখাবারের পাশে থাকে ডাল, কড়ি আর এলাহি থালি।"
+  },
+  "maharashtrian": {
+   "name": "মারাঠি",
+   "description": "ঘরোয়া হালকা বরণ ভাত থেকে ঝাল কোলহাপুরি কারি পর্যন্ত বিস্তৃত রান্না, প্রায়ই গোডা মশলা আর চিনেবাদাম দিয়ে। মিসল পাও, বড়া পাও আর পুরণ পোলি সবার প্রিয়।"
+  },
+  "goan": {
+   "name": "গোয়ান",
+   "description": "উপকূলের রান্না, যেখানে নারকেল, কোকম আর ভিনিগারের সঙ্গে মিশেছে পর্তুগিজ প্রভাব। টক-ঝাল ভিন্দালু, শাকুতি, মাছের ঝোল-ভাত আর পরতের মিষ্টি বেবিংকা এর পরিচয়।"
+  },
+  "bengali": {
+   "name": "বাঙালি",
+   "description": "সর্ষের তেল, সর্ষে বাটা আর পাঁচফোড়নে গড়া সূক্ষ্ম, পরতে পরতে স্বাদের রান্না, যার প্রাণ নদীর মাছ। সর্ষে ইলিশ, কষা মাংস আর রসগোল্লা ও মিষ্টি দইয়ের মতো দুধের মিষ্টি সবার প্রিয়।"
+  },
+  "odia": {
+   "name": "ওড়িয়া",
+   "description": "অল্প তেলে হালকা মশলার রান্না, যার কেন্দ্রে ভাত, ডাল, সবজি আর সামুদ্রিক মাছ। ডালমা, পখাল ভাত আর সেঁকা ছানার মিষ্টি ছানা পোড়া এর পরিচয়।"
+  },
+  "bihari": {
+   "name": "বিহারি",
+   "description": "মাটির গন্ধমাখা গ্রামীণ রান্না, যাতে ছাতু আর সর্ষের তেল দেদার ব্যবহার হয়। লিট্টি চোখা, ছাতুর পরোটা আর ঠেকুয়া চিরকালের পদ।"
+  },
+  "kashmiri": {
+   "name": "কাশ্মীরি",
+   "description": "সুগন্ধি রান্না, যাতে মৌরি, শুঁঠ আর গাঢ় লাল কাশ্মীরি লঙ্কা দিয়ে ঝাল ছাড়াই রং আনা হয়। রোগান জোশ, ইয়াখনি আর দম আলু এখানকার উৎসবের ওয়াজওয়ান ভোজের পরিচয়।"
+  },
+  "hyderabadi": {
+   "name": "হায়দরাবাদি",
+   "description": "মোগলাই আভিজাত্য আর দাক্ষিণাত্যের মশলার মিশেল, বিখ্যাত পরতে সাজানো দম বিরিয়ানির জন্য। হালিম, মির্চি কা সালান আর ডাবল কা মিঠা এর বিশেষ পদ।"
+  },
+  "andhra": {
+   "name": "অন্ধ্র",
+   "description": "ভারতের সবচেয়ে ঝাল রান্নাগুলোর একটা, লাল-সবুজ লঙ্কা, তেঁতুল আর তিলে ঝলমলে। গোঙ্গুরা আচার, পেসারাট্টু আর ঝাল পাপ্পু এর বিশেষ পদ।"
+  },
+  "tamil": {
+   "name": "তামিল",
+   "description": "ভাত-নির্ভর রান্না, তেঁতুল, ডাল, কারিপাতা আর সর্ষে ফোড়নে ভরপুর। সাম্বার, রসম, ইডলি, ধোসা আর পোঙ্গল রোজকার চেনা পদ।"
+  },
+  "chettinad": {
+   "name": "চেট্টিনাড",
+   "description": "চেট্টিয়ার সম্প্রদায়ের জোরালো, গোলমরিচ-ঝাঁঝালো রান্না, তাজা ভাজা আর বাটা মশলা যেমন চক্রফুল, কালপাসি আর গোলমরিচ দিয়ে। চেট্টিনাড চিকেন আর কুঝাম্বু কারি এর সবচেয়ে চেনা পদ।"
+  },
+  "kerala": {
+   "name": "কেরালা",
+   "description": "নারকেল-ভরা উপকূলের রান্না, কারিপাতা, গোলমরিচ আর নারকেল তেলে। স্টুর সঙ্গে আপ্পম, ফিশ মোলি, আভিয়াল আর কলাপাতায় পরিবেশিত উৎসবের সাদ্যা ভোজ এর পরিচয়।"
+  },
+  "udupi": {
+   "name": "উডুপি ও কর্নাটক",
+   "description": "উপকূলীয় কর্নাটকের মন্দির থেকে জন্ম নেওয়া নিরামিষ রান্না, সঙ্গে গোটা রাজ্যের নানা পদ। মুচমুচে ধোসা, রসম, বিসি বেলে বাথ আর নারকেলের কারি এর বৈশিষ্ট্য।"
+  },
+  "northeast-indian": {
+   "name": "উত্তর-পূর্ব ভারতীয়",
+   "description": "হালকা, হার্ব-প্রধান রান্না, তাতে গাঁজানো বাঁশের কোঁড়, স্মোকড মাংস আর ঝাল দেশি লঙ্কা। ভাপানো মোমো, থুকপা, অসমিয়া মাছের টেঙ্গা আর নাগা পর্কের পদ এর পরিচয়।"
+  },
+  "sindhi": {
+   "name": "সিন্ধি",
+   "description": "সিন্ধি সম্প্রদায়ের পেটভরা ঘরোয়া রান্না, বেসন, তেঁতুল আর ডুবো তেলে ভাজা রুটির প্রতি যাদের টান। সিন্ধি কড়ি, সাই ভাজি আর ডাল পকওয়ান খুব প্রিয়।"
+  },
+  "parsi": {
+   "name": "পার্সি",
+   "description": "আরামের রান্না, যাতে পারসিক শিকড়ের সঙ্গে মিশেছে গুজরাটি আর উপকূলের ভারতীয় স্বাদ, প্রায়ই টক-মিষ্টির ভারসাম্যে। ধানসাক, পাতরা নি মাছি আর আকুরির মতো ডিমের পদ এর পরিচয়।"
+  },
+  "indo-chinese": {
+   "name": "ইন্দো-চাইনিজ",
+   "description": "চাইনিজ রান্নার জোরালো ভারতীয় রূপ, সয়া সস, লঙ্কা, রসুন আর ভিনিগার জোর আঁচে নেড়েচেড়ে। চিলি চিকেন, গোবি মাঞ্চুরিয়ান আর হাক্কা নুডলস সবার প্রিয়।"
+  },
+  "indian-street": {
+   "name": "ভারতীয় রাস্তার খাবার",
+   "description": "দেশ জুড়ে ঠেলাগাড়ি আর দোকানে মেলে টক, মুচমুচে, ঝাল জলখাবার। ফুচকা, ভেলপুরি, পাও ভাজি, শিঙাড়া আর চাটনি দিয়ে সাজানো চাট এর পরিচয়।"
+  },
+  "pakistani": {
+   "name": "পাকিস্তানি",
+   "description": "গমের রুটি, ঢিমে আঁচে রাঁধা মাংসের কারি আর সুগন্ধি ভাতে গড়া পেটভরা রান্না। বিরিয়ানি, কড়াই, নিহারি আর কাঠকয়লায় সেঁকা শিক কাবাব এর পরিচয়।"
+  },
+  "bangladeshi": {
+   "name": "বাংলাদেশি",
+   "description": "সর্ষের তেল, কাঁচালঙ্কা আর পাঁচফোড়ন দিয়ে ভাত-মাছের রান্না। ভুনা কারি, নানা রকম ভর্তা আর উৎসবের কাচ্চি বিরিয়ানি খুব প্রিয়।"
+  },
+  "sri-lankan": {
+   "name": "শ্রীলঙ্কান",
+   "description": "নারকেল-ভরা ঝাল রান্না, গাঢ় ভাজা কারি পাউডার, কারিপাতা আর পান্ডান দিয়ে। ভাত-কারি, হপার্স, কোত্তু রুটি আর পোল সম্বল চিরকালের পদ।"
+  },
+  "nepali": {
+   "name": "নেপালি",
+   "description": "পুষ্টিকর হিমালয়ের রান্না, যার কেন্দ্রে ডাল-ভাত, সঙ্গে তরকারি আর টক আচার। মোমো, থুকপা আর টিমুর গোলমরিচ দেওয়া পদ এর পরিচয়।"
+  },
+  "afghan": {
+   "name": "আফগান",
+   "description": "হালকা মশলার রান্না, বিখ্যাত সুগন্ধি ভাত আর পুর-ভরা ডাম্পলিংয়ের জন্য। গাজর-কিশমিশ দেওয়া কাবুলি পোলাও, মান্তু, বোলানি রুটি আর কাবাব চিরকালের পদ।"
+  },
+  "sichuan": {
+   "name": "সেচুয়ান",
+   "description": "জোরালো, ঝাল রান্না, সেচুয়ান গোলমরিচ আর শুকনো লঙ্কার জিভ-অবশ করা ঝাল 'মালা' স্বাদের জন্য বিখ্যাত। মাপো টোফু, কুং পাও চিকেন আর ড্যান ড্যান নুডলস এর পরিচয়।"
+  },
+  "cantonese": {
+   "name": "ক্যান্টনিজ",
+   "description": "সূক্ষ্ম রান্না, যা তাজা উপকরণ, ভাপানো আর ঝটপট নাড়াচাড়া করে ভাজাকে গুরুত্ব দেয় যাতে আসল স্বাদ থাকে। ডিম সাম, চার সিউ, ভাপা মাছ আর ওয়ান্টন নুডল স্যুপ এর বৈশিষ্ট্য।"
+  },
+  "northern-chinese": {
+   "name": "উত্তর চাইনিজ",
+   "description": "গম-নির্ভর রান্না, তাতে হাতে টানা নুডলস, ডাম্পলিং আর ভাপানো বান। জিয়াওজি, রোস্ট হাঁস, পেঁয়াজকলির প্যানকেক আর পেটভরা কষানো পদ চিরকালের।"
+  },
+  "japanese": {
+   "name": "জাপানি",
+   "description": "ঋতু মেনে নিখুঁত রান্না, যার ভিত ভাত, দাশি ঝোল, সয়া সস আর মিসো। সুশি, রামেন, টেম্পুরা, তেরিয়াকি আর আরামের ডনবুরি বাটি এর পরিচয়।"
+  },
+  "korean": {
+   "name": "কোরিয়ান",
+   "description": "কিমচি, গোচুজাং আর দোয়েনজাংয়ের জোরালো গাঁজানো স্বাদ, ভাত আর অনেক পার্শ্ব-পদের সঙ্গে। বিবিমবাপ, বুলগোগি, কিমচি জিগে আর তকবোকি সবার প্রিয়।"
+  },
+  "taiwanese": {
+   "name": "তাইওয়ানিজ",
+   "description": "রাতের বাজারের রান্না, সয়া সসে কষানো মাংস, নুডলস আর মুচমুচে জলখাবারে ভরপুর। বিফ নুডল স্যুপ, কষানো পর্ক-ভাত, পেঁয়াজকলির প্যানকেক আর পপকর্ন চিকেন এর পরিচয়।"
+  },
+  "thai": {
+   "name": "থাই",
+   "description": "প্রাণবন্ত রান্না, ফিশ সস, লেবু, পাম সুগার আর লঙ্কা দিয়ে মিষ্টি, টক, নোনতা আর ঝালের ভারসাম্য। গ্রিন কারি, টম ইয়াম, প্যাড থাই আর কাঁচা পেঁপের সোম তাম স্যালাড এর পরিচয়।"
+  },
+  "vietnamese": {
+   "name": "ভিয়েতনামি",
+   "description": "তাজা, হার্ব-ভরা রান্না, ফিশ সস, লেবু আর রাইস নুডলস দিয়ে। ফো, বান মি, তাজা স্প্রিং রোল আর বুন চা চিরকালের পদ।"
+  },
+  "indonesian": {
+   "name": "ইন্দোনেশিয়ান",
+   "description": "মশলা বাটার রান্না, লঙ্কা, ছোট পেঁয়াজ, নারকেল আর চিনেবাদামে ভরপুর। নাসি গোরেং, চিনেবাদামের সস দিয়ে সাতে, গাদো-গাদো আর ঢিমে আঁচে রাঁধা রেনদাং এর পরিচয়।"
+  },
+  "malaysian": {
+   "name": "মালয়েশিয়ান",
+   "description": "নারকেল, চিংড়ি পেস্ট, তেঁতুল আর পান্ডান দিয়ে মালয়, চীনা আর ভারতীয় স্বাদের মিশেল। নাসি লেমাক, লাকসা, সাতে আর রুটি চানাই সবার প্রিয়।"
+  },
+  "singaporean": {
+   "name": "সিঙ্গাপুরি",
+   "description": "হকার সেন্টারের রান্না, যাতে মিশেছে চীনা, মালয়, ভারতীয় আর পেরানাকান ঐতিহ্য। হাইনানিজ চিকেন রাইস, চিলি ক্র্যাব, লাকসা আর চার কোয়ে তিয়াও এর পরিচয়।"
+  },
+  "filipino": {
+   "name": "ফিলিপিনো",
+   "description": "টক-নোনতা-মিষ্টি রান্না, যা ভিনিগার, সয়া সস আর কালামানসির ওপর নির্ভর করে। আডোবো, সিনিগাং, পানসিত আর লুম্পিয়া ঘরে ঘরে চেনা পদ।"
+  },
+  "burmese": {
+   "name": "বর্মি",
+   "description": "তেল-ভরা কারি আর উজ্জ্বল স্যালাড, ফিশ সস, হলুদ আর গাঁজানো চা পাতা দিয়ে। মোহিঙ্গা, চা-পাতার স্যালাড আর নারকেলের নুডল স্যুপ ওন নো খাও সোয়ে এর পরিচয়।"
+  },
+  "cambodian": {
+   "name": "কম্বোডিয়ান",
+   "description": "মোলায়েম ভারসাম্যের রান্না, ক্রোয়েং হার্ব বাটা, প্রাহোক আর তাজা হার্ব দিয়ে। ফিশ আমোক, লোক লাক আর কুই তেয়াভ নুডল স্যুপ চিরকালের পদ।"
+  },
+  "lebanese": {
+   "name": "লেবানিজ",
+   "description": "উজ্জ্বল রান্না, অলিভ অয়েল, লেবু, রসুন, সুমাক আর তাজা হার্বে ভরপুর, প্রায়ই ভাগ করে খাওয়ার মেজে হিসেবে। হামাস, তাবুলে, ফাতুশ, কিব্বে আর শাওয়ার্মা এর পরিচয়।"
+  },
+  "turkish": {
+   "name": "তুর্কি",
+   "description": "বৈচিত্র্যময় রান্না, কাঠকয়লার কাবাব থেকে অলিভ অয়েলে রাঁধা সবজি আর পরতে পরতে পেস্ট্রি। দোনার, কোফতে, লাহমাজুন, মেনেমেন আর বাকলাভা সবার প্রিয়।"
+  },
+  "persian": {
+   "name": "পারসিক",
+   "description": "মার্জিত রান্না, জাফরান, শুকনো লেবু, ডালিম আর তাজা হার্বে টক-মিষ্টি ভারসাম্য। তাহদিগ ভাত, ঘোরমে সাবজি, ফেসেনজান আর কাবাব কুবিদে এর পরিচয়।"
+  },
+  "syrian": {
+   "name": "সিরিয়ান",
+   "description": "লেভান্টের রান্না, আলেপ্পো লঙ্কা, ডালিমের ঘন রস আর গরম মশলায় ভরপুর। কিব্বে, মুহাম্মারা, ফাত্তেত হামাস আর শিশ বারাক চিরকালের পদ।"
+  },
+  "iraqi": {
+   "name": "ইরাকি",
+   "description": "পেটভরা রান্না, তাতে ভাত, ঢিমে আঁচের স্টু, শুকনো লেবু আর খেজুর। মাসগুফ গ্রিল করা মাছ, দোলমা, কুব্বা আর ভাতের সঙ্গে কুজি এর পরিচয়।"
+  },
+  "jordanian": {
+   "name": "জর্ডানিয়ান",
+   "description": "বেদুইন শিকড়ের লেভান্ট রান্না, ভেড়ার মাংস, দই, অলিভ অয়েল আর জাতার দিয়ে। মানসাফ, মাকলুবা আর সুমাক-পেঁয়াজ দেওয়া মুসাখান রুটি চিরকালের পদ।"
+  },
+  "yemeni": {
+   "name": "ইয়েমেনি",
+   "description": "হাওয়াইজ মশলা আর ঝাল জুগ চাটনিতে সুগন্ধি রান্না। মান্দি ভাত, সালতাহ স্টু, ফাহসা আর মধুতে ডোবানো বিন্ত আল সাহন এর পরিচয়।"
+  },
+  "emirati": {
+   "name": "আমিরাতি",
+   "description": "উপসাগরীয় রান্না, যা জাফরান, এলাচ আর শুকনো লেবুতে ভাত আর মাংসকে সুগন্ধি করে। মাচবুস, হারিস, বালালিত আর লুকাইমাত বড়া প্রথাগত প্রিয়।"
+  },
+  "moroccan": {
+   "name": "মরোক্কান",
+   "description": "সুগন্ধি রান্না, যার ভিত রাস এল হানুতের মতো মশলার মিশ্রণ, নোনা লেবু আর ঢিমে আঁচে ফোটানো। তাজিন, কুসকুস, হারিরা স্যুপ আর পাস্তিয়া এর পরিচয়।"
+  },
+  "egyptian": {
+   "name": "মিশরীয়",
+   "description": "পেটভরা, বেশিরভাগ নিরামিষ রান্না, ফাভা বিনস, ডাল, ভাত আর রসুন দিয়ে। কোশারি, ফুল মেদামেস, তামেয়া আর মোলোখিয়া চিরকালের পদ।"
+  },
+  "tunisian": {
+   "name": "তিউনিসিয়ান",
+   "description": "হারিসা, ক্যারাওয়ে আর অলিভ অয়েলে তেজি ভূমধ্যসাগরীয় রান্না। শাকশুকা, ছোলার স্যুপ লাবলাবি, ব্রিক পেস্ট্রি আর মাছের কুসকুস এর পরিচয়।"
+  },
+  "ethiopian": {
+   "name": "ইথিওপিয়ান",
+   "description": "বারবেরে আর মশলাদার ঘি নিতার কিব্বেতে ভরপুর স্টু, টক টেফের ইনজেরার ওপর পরিবেশিত। দোরো ওয়াট, মিসির ওয়াট আর শিরো চিরকালের পদ, সঙ্গে উপবাসের অনেক নিরামিষ পদ।"
+  },
+  "nigerian": {
+   "name": "নাইজেরিয়ান",
+   "description": "টমেটো-লঙ্কার ভিত, পাম তেল আর ধোঁয়াটে মশলার জোরালো রান্না। জলফ রাইস, এগুসি স্যুপ, পেপার স্যুপ আর সুয়া সবার প্রিয়।"
+  },
+  "ghanaian": {
+   "name": "ঘানাইয়ান",
+   "description": "কাসাভা, প্ল্যান্টেন, ইয়াম আর চিনেবাদাম-ভরা স্যুপে গড়া আরামের রান্না। ফুফুর সঙ্গে চিনেবাদামের স্যুপ, রেড-রেড বিনস স্টু, ওয়াকে আর কেলেওয়েলে এর পরিচয়।"
+  },
+  "senegalese": {
+   "name": "সেনেগালিজ",
+   "description": "মাছ, ভাত, পেঁয়াজ আর চিনেবাদামের সুগন্ধি পশ্চিম আফ্রিকান রান্না। চেবুজেন, চিকেন ইয়াসা আর চিনেবাদামের মাফে জাতীয় প্রিয়।"
+  },
+  "kenyan": {
+   "name": "কেনিয়ান",
+   "description": "ভুট্টা, শাক আর গ্রিল করা মাংসের সাদামাটা, তৃপ্তিদায়ক রান্না, সঙ্গে সোয়াহিলি উপকূলের মশলা। সুকুমা উইকির সঙ্গে উগালি, নিয়ামা চোমা আর পিলাউ চিরকালের পদ।"
+  },
+  "south-african": {
+   "name": "দক্ষিণ আফ্রিকান",
+   "description": "রামধনু রান্না, যাতে মিশেছে আফ্রিকান, কেপ মালয়, ডাচ আর ভারতীয় প্রভাব। বোবোটি, বানি চাও, চাকালাকা আর পাপের সঙ্গে ব্রাইয়ের মাংস এর পরিচয়।"
+  },
+  "italian": {
+   "name": "ইতালিয়ান",
+   "description": "আঞ্চলিক রান্না, যা ভালো উপকরণকে নিজের মতো ফুটতে দেয়, অলিভ অয়েল আর টমেটো থেকে পুরোনো চিজ পর্যন্ত। পাস্তা, রিসোটো, পিৎজা, মিনেস্ত্রোনে আর তিরামিসু সবার প্রিয়।"
+  },
+  "french": {
+   "name": "ফরাসি",
+   "description": "কৌশল-নির্ভর রান্না, যার ভিত মাখন, ওয়াইন, হার্ব আর যত্নে তৈরি সস। কক ও ভাঁ, রাতাতুই, কিশ, ক্রেপ আর ক্রেম ব্রুলে এর পরিচয়।"
+  },
+  "spanish": {
+   "name": "স্প্যানিশ",
+   "description": "আড্ডার রান্না, অলিভ অয়েল, রসুন, স্মোকড পাপরিকা আর জাফরান দিয়ে। পায়েয়া, তরতিয়া এসপানিওলা, গাসপাচো আর ভাগ করে খাওয়ার তাপাস চিরকালের পদ।"
+  },
+  "portuguese": {
+   "name": "পর্তুগিজ",
+   "description": "সমুদ্র-কেন্দ্রিক রান্না, নোনা কড, অলিভ অয়েল, রসুন আর পিরি-পিরি দিয়ে। বাকালাউয়ের পদ, কালদো ভের্দে স্যুপ আর পাস্তেইস দে নাতা এর পরিচয়।"
+  },
+  "greek": {
+   "name": "গ্রিক",
+   "description": "অলিভ অয়েল, লেবু, অরিগ্যানো, ফেটা আর প্রচুর সবজির ভূমধ্যসাগরীয় রান্না। মুসাকা, সুভলাকি, স্পানাকোপিতা আর হোরিয়াতিকি স্যালাড চিরকালের পদ।"
+  },
+  "german": {
+   "name": "জার্মান",
+   "description": "রোস্ট, সসেজ, আলু, বাঁধাকপি আর ডাম্পলিংয়ের পেটভরা রান্না, সঙ্গে গর্বের বেকিং ঐতিহ্য। শ্নিৎজেল, সাওয়ারব্রাটেন, স্পেটজলে আর প্রেটজেল সবার প্রিয়।"
+  },
+  "british": {
+   "name": "ব্রিটিশ",
+   "description": "রোস্ট, পাই, পুডিং আর চায়ের সময়ের বেকিংয়ের আরামের রান্না। ফিশ অ্যান্ড চিপস, শেপার্ডস পাই, রবিবারের রোস্ট আর স্কোন এর পরিচয়।"
+  },
+  "irish": {
+   "name": "আইরিশ",
+   "description": "আলু, মাখন, ভেড়ার মাংস আর সামুদ্রিক মাছের পুষ্টিকর রান্না। আইরিশ স্টু, কলক্যানন, বক্সটি আর সোডা ব্রেড চিরকালের পদ।"
+  },
+  "hungarian": {
+   "name": "হাঙ্গেরিয়ান",
+   "description": "পাপরিকা, পেঁয়াজ আর চর্বি বা তেলে গড়া পেটভরা রান্না। গুলাশ, চিকেন পাপরিকাশ, লাংগোশ আর পরতের কেক এর পরিচয়।"
+  },
+  "polish": {
+   "name": "পোলিশ",
+   "description": "ডাম্পলিং, বাঁধাকপি, আলু আর টক গাঁজানো স্বাদের আরামের রান্না। পিয়েরোগি, বিগোস, ঝুরেক স্যুপ আর গোওয়াবকি সবার প্রিয়।"
+  },
+  "russian": {
+   "name": "রুশ",
+   "description": "ঠান্ডা দেশের পেটভরা রান্না, বিট, বাঁধাকপি, বাকহুইট, ডিল আর সাওয়ার ক্রিম দিয়ে। বর্শ, পেলমেনি, ব্লিনি আর বিফ স্ট্রোগানফ চিরকালের পদ।"
+  },
+  "ukrainian": {
+   "name": "ইউক্রেনিয়ান",
+   "description": "বিট, শস্য, বাঁধাকপি আর আলুর সমৃদ্ধ ঘরোয়া রান্না। বর্শ, ভারেনিকি, হোলুবৎসি আর সিরনিকি খুব প্রিয়।"
+  },
+  "georgian": {
+   "name": "জর্জিয়ান",
+   "description": "ভোজের রান্না, বিখ্যাত আখরোট, তাজা হার্ব, ডালিম আর খমেলি সুনেলির মতো মশলার মিশ্রণের জন্য। খাচাপুরি, খিনকালি, পখালি আর বাদ্রিজানি এর পরিচয়।"
+  },
+  "nordic": {
+   "name": "নর্ডিক",
+   "description": "ঋতু মেনে স্ক্যান্ডিনেভিয়ান রান্না, যার কেন্দ্রে মাছ, রাই, কন্দ সবজি আর নুন-জারানো, ধোঁয়া দেওয়া ও আচার করে সংরক্ষণ। গ্রাভল্যাক্স, মিটবল, খোলা স্যান্ডউইচ আর এলাচের বান চিরকালের পদ।"
+  },
+  "dutch": {
+   "name": "ডাচ",
+   "description": "আলু, চিজ আর আরামের স্টুর কাজের, পেটভরা রান্না। স্ট্যাম্পপট, এরটেনসুপ, পোফার্টিয়েস আর স্ট্রুপওয়াফেল সবার প্রিয়।"
+  },
+  "belgian": {
+   "name": "বেলজিয়ান",
+   "description": "ফরাসি সূক্ষ্মতার পেটভরা রান্না, স্টুতে প্রায়ই বিয়ার দেওয়া হয়। মুল-ফ্রিত, কার্বোনাদ ফ্লামান্দ, ওয়াফল আর উৎকৃষ্ট চকোলেট এর পরিচয়।"
+  },
+  "austrian": {
+   "name": "অস্ট্রিয়ান",
+   "description": "কফি হাউসের রান্না, বিখ্যাত ব্রেডক্রাম্বে মোড়া মাংস, ডাম্পলিং আর জমকালো পেস্ট্রির জন্য। ভিনার শ্নিৎজেল, টাফেলস্পিৎস, অ্যাপল স্ট্রুডেল আর জাখারটর্টে চিরকালের পদ।"
+  },
+  "swiss": {
+   "name": "সুইস",
+   "description": "চিজ, আলু আর দুধ-মাখন ঘিরে আল্পসের রান্না। ফন্ডু, রাক্লেট, রোস্টি আর বির্খার মুসলি এর পরিচয়।"
+  },
+  "american": {
+   "name": "আমেরিকান",
+   "description": "আরামের খাবার আর আঞ্চলিক ঐতিহ্যের মিলনপাত্র। বার্গার, ম্যাক অ্যান্ড চিজ, প্যানকেক, চিলি আর অ্যাপল পাই চিরকালের পদ।"
+  },
+  "southern-us": {
+   "name": "আমেরিকার দক্ষিণী",
+   "description": "প্রাণের রান্না, ঢিমে আঁচে ফোটানো শাক, ভুট্টার আটা, ঘোল আর ধোঁয়াটে বারবিকিউ। ফ্রায়েড চিকেন, গ্রেভির সঙ্গে বিস্কুট, কর্নব্রেড আর পিচ কবলার এর পরিচয়।"
+  },
+  "cajun-creole": {
+   "name": "কাজুন ও ক্রেওল",
+   "description": "লুইজিয়ানার রান্না, যার ভিত গাঢ় রু আর পেঁয়াজ, সেলারি ও ক্যাপসিকামের 'হোলি ট্রিনিটি'। গাম্বো, জাম্বালায়া, এতুফে আর লাল বিনস-ভাত চিরকালের পদ।"
+  },
+  "canadian": {
+   "name": "কানাডিয়ান",
+   "description": "ফরাসি, ব্রিটিশ আর আদিবাসী শিকড় আর ম্যাপলের প্রতি ভালোবাসায় গড়া পেটভরা রান্না। পুটিন, তুর্তিয়ের, বাটার টার্ট আর নানাইমো বার সবার প্রিয়।"
+  },
+  "mexican": {
+   "name": "মেক্সিকান",
+   "description": "ভুট্টার মাসা, বিনস আর তাজা ও শুকনো নানা লঙ্কায় গড়া প্রাণবন্ত রান্না। টাকো, এনচিলাডা, মোলে, তামালে আর পোজোলে এর পরিচয়।"
+  },
+  "cuban": {
+   "name": "কিউবান",
+   "description": "সোফ্রিতো, জিরে, লেবু আর রসুনে গড়া মুখরোচক ক্যারিবিয়ান রান্না। রোপা ভিয়েহা, কালো বিনস-ভাত, লেচন আসাদো আর কিউবান স্যান্ডউইচ চিরকালের পদ।"
+  },
+  "jamaican": {
+   "name": "জ্যামাইকান",
+   "description": "স্কচ বনেট লঙ্কা, অলস্পাইস আর থাইমে তেজি দ্বীপের রান্না। জার্ক চিকেন, অ্যাকি আর নোনা মাছ, কারি গোট আর রাইস অ্যান্ড পিজ এর পরিচয়।"
+  },
+  "peruvian": {
+   "name": "পেরুভিয়ান",
+   "description": "বৈচিত্র্যময় রান্না, আন্দিজের উপকরণের সঙ্গে স্প্যানিশ, চীনা আর জাপানি প্রভাব, আহি লঙ্কা আর লেবুতে উজ্জ্বল। সেভিচে, লোমো সালতাদো, আহি দে গাইয়িনা আর কাউসা চিরকালের পদ।"
+  },
+  "brazilian": {
+   "name": "ব্রাজিলিয়ান",
+   "description": "আদিবাসী, পর্তুগিজ আর আফ্রিকান ঐতিহ্যে গড়া দরাজ রান্না, কালো বিনস, কাসাভা আর নারকেল দিয়ে। ফেইজোয়াদা, পাও দে কেইজো, মোকেকা আর ব্রিগাদেইরো সবার প্রিয়।"
+  },
+  "argentine": {
+   "name": "আর্জেন্টাইন",
+   "description": "গ্রিল-কেন্দ্রিক রান্না, বিখ্যাত কাঠের আগুনে সেঁকা গরুর মাংস আর হার্ব-ভরা চিমিচুরির জন্য। আসাদো, এম্পানাদা, মিলানেসা আর দুলসে দে লেচের মিষ্টি এর পরিচয়।"
+  },
+  "colombian": {
+   "name": "কলম্বিয়ান",
+   "description": "ভুট্টা, প্ল্যান্টেন, বিনস আর গ্রীষ্মমণ্ডলীয় ফলের পেটভরা রান্না। আরেপা, আহিয়াকো, বান্দেহা পাইসা আর এম্পানাদা চিরকালের পদ।"
+  },
+  "chilean": {
+   "name": "চিলিয়ান",
+   "description": "উপকূল আর উপত্যকার রান্না, সামুদ্রিক মাছ, ভুট্টা আর তাজা সালসা দিয়ে। পাস্তেল দে চোকলো, এম্পানাদা দে পিনো, কাসুয়েলা আর পেব্রে সবার প্রিয়।"
+  },
+  "venezuelan": {
+   "name": "ভেনেজুয়েলান",
+   "description": "ভুট্টা-নির্ভর রান্না, যার কেন্দ্রে তাওয়ায় সেঁকা আরেপা। পাবেয়ন ক্রিওলিও, কাচাপা, তেকেনিওস আর উৎসবের আইয়াকা এর পরিচয়।"
+  },
+  "australian": {
+   "name": "অস্ট্রেলিয়ান",
+   "description": "আরামের রান্না, ব্রিটিশ শিকড়ের সঙ্গে ভূমধ্যসাগরীয় আর এশীয় স্বাদ, আর প্রচুর বারবিকিউ। মিট পাই, ল্যামিংটন, পাভলোভা আর গ্রিল করা সামুদ্রিক মাছ সবার প্রিয়।"
+  },
+  "new-zealand": {
+   "name": "নিউজিল্যান্ডের",
+   "description": "ভেড়ার মাংস, সামুদ্রিক মাছ আর দুধ-মাখনের তাজা রান্না, সঙ্গে মাওরিদের মাটির উনুনের ঐতিহ্য। হাঙ্গি, রোস্ট ল্যাম্ব, পাভলোভা আর হোকি পোকি আইসক্রিম চিরকালের পদ।"
+  },
+  "fijian": {
+   "name": "ফিজিয়ান",
+   "description": "নারকেল, কন্দ আর তাজা মাছের দ্বীপের রান্না, সঙ্গে ইন্দো-ফিজিয়ান কারির জোরালো প্রভাব। কোকোদা, মাটির উনুনের লোভো ভোজ আর কারির সঙ্গে রুটি এর পরিচয়।"
+  }
+ },
+ "substitutions": {
+  "sub_curd": {
+   "options": [
+    "গ্রিক ইয়োগার্ট বা ঝোলানো দই, একটু জল বা দুধ মিশিয়ে পাতলা করে নিন।",
+    "ম্যারিনেডের জন্য: 1 কাপ দুধ + 1 টেবিল চামচ পাতিলেবুর রস, 10 মিনিট রেখে দিন।",
+    "দুধ ছাড়া: ঘন নারকেলের দুধ আর একটু লেবুর রস।"
+   ]
+  },
+  "sub_greek_yogurt": {
+   "options": [
+    "সাধারণ দই মসলিন কাপড়ে 2-3 ঘণ্টা ঝুলিয়ে রাখুন যাতে জল ঝরে যায়।"
+   ]
+  },
+  "sub_ghee": {
+   "options": [
+    "আনসল্টেড মাখন: ঢিমে আঁচে ফেনা ওঠা বন্ধ না হওয়া পর্যন্ত জ্বাল দিন, বাদামি সোঁদা স্বাদ আসবে।",
+    "ফোড়নের জন্য যে কোনো সাদা তেল চলবে; স্বাদ একটু হালকা হবে।",
+    "নিরামিষাশী (ভিগান): নারকেল তেল, বিশেষ করে দক্ষিণ ভারতীয় পদে।"
+   ]
+  },
+  "sub_butter": {
+   "options": [
+    "মাখনের 3/4 পরিমাণ ঘি দিন।",
+    "ভাজার জন্য: অলিভ অয়েল বা সাদা তেল।"
+   ]
+  },
+  "sub_unsalted_butter": {
+   "options": [
+    "নোনতা মাখন দিন, আর প্রতি 50 গ্রামে রেসিপির নুন এক চিমটে কমিয়ে দিন।"
+   ]
+  },
+  "sub_fresh_cream": {
+   "options": [
+    "প্রতি 1/4 কাপ ক্রিমের বদলে 2 টেবিল চামচ গরম জলে ভেজানো কাজু 3 টেবিল চামচ দুধের সঙ্গে বেটে নিন।",
+    "দুধ ছাড়া কারির জন্য ঘন নারকেলের ক্রিম।",
+    "3 টেবিল চামচ দুধে 1 টেবিল চামচ গলানো মাখন ফেটিয়ে নিন (হুইপ করার জন্য নয়)।"
+   ]
+  },
+  "sub_heavy_cream": {
+   "options": [
+    "রান্নায় ফ্রেশ ক্রিম চলবে; হুইপ করতে হলে অন্তত 30% ফ্যাট লাগবে।",
+    "সসের জন্য 1 ভাগ গলানো মাখন আর 3 ভাগ দুধ মিশিয়ে নিন।"
+   ]
+  },
+  "sub_coconut_milk": {
+   "options": [
+    "1 কাপ নারকেল কোরা 1 কাপ গরম জলের সঙ্গে বেটে ছেঁকে নিন।",
+    "1 টেবিল চামচ শুকনো নারকেল কোরা 1/2 কাপ গরম জলের সঙ্গে বেটে ছেঁকে নিন।",
+    "ভিগান না হলে: দুধের সঙ্গে একটু ক্রিম; স্বাদ বদলে যাবে।"
+   ]
+  },
+  "sub_coconut_cream": {
+   "options": [
+    "এক টিন নারকেলের দুধ ফ্রিজে ঠান্ডা করে ওপরের ঘন স্তরটা চামচে তুলে নিন।"
+   ]
+  },
+  "sub_coconut": {
+   "options": [
+    "শুকনো নারকেল কোরা 10 মিনিট গরম জলে ভিজিয়ে নিন।"
+   ]
+  },
+  "sub_desiccated_coconut": {
+   "options": [
+    "তাজা নারকেল কোরা শুকনো কড়াইয়ে ঢিমে আঁচে নেড়ে শুকিয়ে নিন।"
+   ]
+  },
+  "sub_paneer": {
+   "options": [
+    "শক্ত টোফু, 20 মিনিট চাপা দিয়ে জল ঝরিয়ে নিন (ভিগান)।",
+    "বাড়িতে বানান: 1 লিটার দুধ ফুটিয়ে 2 টেবিল চামচ লেবুর রস দিন, ছেঁকে 1 ঘণ্টা চাপা দিয়ে রাখুন।"
+   ]
+  },
+  "sub_chhena": {
+   "options": [
+    "তাজা পনির ভেঙে মসৃণ হওয়া পর্যন্ত মেখে নিন।"
+   ]
+  },
+  "sub_khoya": {
+   "options": [
+    "1 কাপ গুঁড়ো দুধ, 1/4 কাপ দুধ আর 1 টেবিল চামচ ঘি একসঙ্গে নেড়ে নেড়ে মণ্ড না হওয়া পর্যন্ত জ্বাল দিন।",
+    "কনডেন্সড মিল্ক প্যানে জ্বাল দিয়ে ঘন করে নিন (আলাদা চিনি কমিয়ে দিন)।"
+   ]
+  },
+  "sub_condensed_milk": {
+   "options": [
+    "2 কাপ দুধ 1/2 কাপ চিনি দিয়ে ফুটিয়ে প্রায় 3/4 কাপ হওয়া পর্যন্ত মারুন।"
+   ]
+  },
+  "sub_evaporated_milk": {
+   "options": [
+    "দুধ জ্বাল দিয়ে প্রায় অর্ধেক করে নিন।"
+   ]
+  },
+  "sub_feta": {
+   "options": [
+    "ঝুরো পনির, এক চিমটে নুন আর একটু লেবুর রস দিয়ে।"
+   ]
+  },
+  "sub_ricotta": {
+   "options": [
+    "তাজা ঝুরো পনির বা ছানা।"
+   ]
+  },
+  "sub_cream_cheese": {
+   "options": [
+    "ঝোলানো দই এক চিমটে নুন দিয়ে ফেটিয়ে মসৃণ করে নিন।"
+   ]
+  },
+  "sub_mozzarella": {
+   "options": [
+    "প্রসেসড চিজ একই রকম গলে; স্বাদ একটু বেশি নোনতা।"
+   ]
+  },
+  "sub_egg": {
+   "options": [
+    "জোড়া লাগানোর জন্য: প্রতি ডিমের বদলে 1 টেবিল চামচ তিসি গুঁড়ো বা বেসন + 3 টেবিল চামচ জল।",
+    "বেকিংয়ের জন্য: প্রতি ডিমের বদলে 1/4 কাপ দই।",
+    "মিষ্টি বেকিংয়ে: প্রতি ডিমের বদলে 1/4 কাপ চটকানো পাকা কলা।"
+   ]
+  },
+  "sub_egg_yolk": {
+   "options": [
+    "কাস্টার্ড ঘন করতে 1 টেবিল চামচ কর্নফ্লাওয়ার + 1 টেবিল চামচ ফ্রেশ ক্রিম।"
+   ]
+  },
+  "sub_mayonnaise": {
+   "options": [
+    "ঘন ঝোলানো দই, এক চিমটে নুন, মাস্টার্ড আর লেবুর রস দিয়ে।"
+   ]
+  },
+  "sub_milk": {
+   "options": [
+    "দুধ ছাড়া: পাতলা নারকেলের দুধ বা সয়া মিল্ক।",
+    "জলের সঙ্গে এক চামচ ক্রিম।"
+   ]
+  },
+  "sub_onion": {
+   "options": [
+    "ছোট পেঁয়াজ (শ্যালট), একটা পেঁয়াজের বদলে মোটামুটি 3টে; স্বাদ একটু মিষ্টি।",
+    "জৈন/উপোসের রান্না: পরিমাণের জন্য বাঁধাকপি বা কাঁচা পেঁপে কুরিয়ে দিন, স্বাদের জন্য এক চিমটে হিং।"
+   ]
+  },
+  "sub_red_onion": {
+   "options": [
+    "স্যালাডের জন্য সাধারণ পেঁয়াজ 10 মিনিট ঠান্ডা জলে ভিজিয়ে নিন।"
+   ]
+  },
+  "sub_shallot": {
+   "options": [
+    "পেঁয়াজ, 3টে ছোট পেঁয়াজের বদলে মোটামুটি 1টা ছোট পেঁয়াজ।"
+   ]
+  },
+  "sub_spring_onion": {
+   "options": [
+    "সাজানোর জন্য চাইভস।",
+    "রান্নার জন্য সরু করে কাটা পেঁয়াজ।"
+   ]
+  },
+  "sub_leek": {
+   "options": [
+    "পেঁয়াজকলির সাদা আর হালকা সবুজ অংশ।"
+   ]
+  },
+  "sub_garlic": {
+   "options": [
+    "জৈন/রসুন ছাড়া: গরম তেলে এক চিমটে হিং ফুটিয়ে নিন।",
+    "প্রতি কোয়ার বদলে 1/8 চা চামচ রসুন গুঁড়ো।"
+   ]
+  },
+  "sub_ginger": {
+   "options": [
+    "প্রতি ইঞ্চি তাজা আদার বদলে 1/4 চা চামচ শুকনো আদা গুঁড়ো।"
+   ]
+  },
+  "sub_ginger_garlic_paste": {
+   "options": [
+    "সমান পরিমাণ আদা আর রসুন অল্প জল দিয়ে বেটে নিন।"
+   ]
+  },
+  "sub_dry_ginger_powder": {
+   "options": [
+    "মিহি করে কোরানো তাজা আদা, প্রতি 1/4 চা চামচ গুঁড়োর বদলে 1 চা চামচ।"
+   ]
+  },
+  "sub_galangal": {
+   "options": [
+    "তাজা আদা আর একটু লেবুর রস।"
+   ]
+  },
+  "sub_lemongrass": {
+   "options": [
+    "লেবুর খোসা কোরা আর একটু লেবুর রস।"
+   ]
+  },
+  "sub_kaffir_lime_leaves": {
+   "options": [
+    "লেবুর খোসা কোরা, প্রতি 2টো পাতার বদলে 1/2 চা চামচ।",
+    "একটা তেজপাতা আর লেবুর খোসা কোরা।"
+   ]
+  },
+  "sub_tomato": {
+   "options": [
+    "টমেটো পেস্ট, প্রতি মাঝারি টমেটোর বদলে 1 টেবিল চামচ, সঙ্গে একটু জল।",
+    "টমেটো ছাড়া টক ভিতের জন্য: দই বা তেঁতুল।"
+   ]
+  },
+  "sub_tomato_paste": {
+   "options": [
+    "3টে কুচোনো টমেটো ঘন আর গাঢ় না হওয়া পর্যন্ত কষিয়ে নিন।"
+   ]
+  },
+  "sub_cherry_tomato": {
+   "options": [
+    "সাধারণ টমেটো, ফালি করে কাটা।"
+   ]
+  },
+  "sub_tomato_ketchup": {
+   "options": [
+    "টমেটো পেস্টের সঙ্গে একটু চিনি আর ভিনিগার।"
+   ]
+  },
+  "sub_green_chili": {
+   "options": [
+    "প্রতিটা লঙ্কার বদলে 1/4 চা চামচ লঙ্কা গুঁড়ো।",
+    "হ্যালাপিনো, কম ঝাল আর বেশি শাঁসালো।"
+   ]
+  },
+  "sub_bird_eye_chili": {
+   "options": [
+    "কাঁচালঙ্কা; একই ঝালের জন্য বেশি দিন।"
+   ]
+  },
+  "sub_jalapeno": {
+   "options": [
+    "বীজ ফেলে দেওয়া কাঁচালঙ্কা।"
+   ]
+  },
+  "sub_fresh_red_chili": {
+   "options": [
+    "গরম জলে ভেজানো শুকনো লঙ্কা।"
+   ]
+  },
+  "sub_dried_red_chili": {
+   "options": [
+    "প্রতিটা লঙ্কার বদলে 1/4 চা চামচ চিলি ফ্লেক্স।"
+   ]
+  },
+  "sub_kashmiri_chili_powder": {
+   "options": [
+    "3 ভাগ পাপরিকা + 1 ভাগ লঙ্কা গুঁড়ো, কম ঝালে রঙের জন্য।"
+   ]
+  },
+  "sub_kashmiri_dried_chili": {
+   "options": [
+    "ব্যাডগি বা যে কোনো কম ঝালের শুকনো লঙ্কা।",
+    "রঙের জন্য পাপরিকা।"
+   ]
+  },
+  "sub_red_chili_powder": {
+   "options": [
+    "চিলি ফ্লেক্স মিহি করে গুঁড়িয়ে নিন।",
+    "হালকা রঙের জন্য পাপরিকা।"
+   ]
+  },
+  "sub_paprika": {
+   "options": [
+    "কাশ্মীরি লঙ্কা গুঁড়ো।"
+   ]
+  },
+  "sub_aleppo_pepper": {
+   "options": [
+    "পাপরিকার সঙ্গে এক চিমটে চিলি ফ্লেক্স মিশিয়ে নিন।"
+   ]
+  },
+  "sub_gochugaru": {
+   "options": [
+    "কাশ্মীরি লঙ্কা গুঁড়োর সঙ্গে এক চিমটে চিলি ফ্লেক্স।"
+   ]
+  },
+  "sub_gochujang": {
+   "options": [
+    "মিসো বা দোয়েনজাংয়ের সঙ্গে লঙ্কা গুঁড়ো আর একটু চিনি মিশিয়ে নিন।"
+   ]
+  },
+  "sub_sriracha": {
+   "options": [
+    "চিলি গার্লিক সস, বা লাল লঙ্কা রসুন, ভিনিগার আর চিনি দিয়ে বেটে নিন।"
+   ]
+  },
+  "sub_chili_oil": {
+   "options": [
+    "1/2 কাপ তেল গরম করে 2 টেবিল চামচ চিলি ফ্লেক্স আর একটা থেঁতো রসুনের কোয়ার ওপর ঢেলে দিন।"
+   ]
+  },
+  "sub_garam_masala": {
+   "options": [
+    "1টা দারচিনি, 6টা লবঙ্গ, 6টা ছোট এলাচ, 1 চা চামচ জিরে আর 1 চা চামচ গোটা গোলমরিচ একসঙ্গে গুঁড়িয়ে নিন।"
+   ]
+  },
+  "sub_cumin_powder": {
+   "options": [
+    "জিরে শুকনো খোলায় ভেজে গুঁড়িয়ে নিন।"
+   ]
+  },
+  "sub_roasted_cumin_powder": {
+   "options": [
+    "জিরে শুকনো খোলায় একটু গাঢ় রং না হওয়া পর্যন্ত ভেজে গুঁড়িয়ে নিন।"
+   ]
+  },
+  "sub_coriander_powder": {
+   "options": [
+    "ধনে গুঁড়িয়ে নিন।"
+   ]
+  },
+  "sub_cardamom_powder": {
+   "options": [
+    "ছোট এলাচের দানা একটু চিনি দিয়ে গুঁড়িয়ে নিন।"
+   ]
+  },
+  "sub_green_cardamom": {
+   "options": [
+    "প্রতি 3টে এলাচের বদলে 1/4 চা চামচ এলাচ গুঁড়ো।"
+   ]
+  },
+  "sub_cinnamon_powder": {
+   "options": [
+    "দারচিনি গুঁড়িয়ে নিন।"
+   ]
+  },
+  "sub_cinnamon_stick": {
+   "options": [
+    "প্রতিটা দারচিনির বদলে 1/2 চা চামচ দারচিনি গুঁড়ো, রান্নার শেষের দিকে দিন।"
+   ]
+  },
+  "sub_fennel_powder": {
+   "options": [
+    "মৌরি গুঁড়িয়ে নিন।"
+   ]
+  },
+  "sub_black_pepper": {
+   "options": [
+    "গোটা গোলমরিচ থেঁতো করে নিন।",
+    "সাদা গোলমরিচ, একটু কম পরিমাণে।"
+   ]
+  },
+  "sub_white_pepper": {
+   "options": [
+    "কালো গোলমরিচ; কালো দানা দেখা যাবে।"
+   ]
+  },
+  "sub_asafoetida": {
+   "options": [
+    "বাদ দিন; সম্ভব হলে একটু বেশি রসুন বা পেঁয়াজ দিন।"
+   ]
+  },
+  "sub_amchur": {
+   "options": [
+    "শেষে পাতিলেবুর রস দিন, প্রতি 1/2 চা চামচ আমচুরের বদলে 1 চা চামচ।",
+    "তেঁতুলের ক্বাথ, অল্প একটু।"
+   ]
+  },
+  "sub_anardana": {
+   "options": [
+    "আমচুর, অর্ধেক পরিমাণে।",
+    "ডালিমের ঘন রস, কয়েক ফোঁটা।"
+   ]
+  },
+  "sub_chaat_masala": {
+   "options": [
+    "আমচুর, ভাজা জিরে গুঁড়ো, বিট লবণ আর এক চিমটে গোলমরিচ গুঁড়ো মিশিয়ে নিন।"
+   ]
+  },
+  "sub_black_salt": {
+   "options": [
+    "সাধারণ নুন; গন্ধকের মতো সেই বিশেষ গন্ধটা থাকবে না।"
+   ]
+  },
+  "sub_rock_salt": {
+   "options": [
+    "সাধারণ নুন (তবে উপোসের রান্নায় নয়)।"
+   ]
+  },
+  "sub_kasuri_methi": {
+   "options": [
+    "তাজা মেথি শাক, ছোট এক মুঠো।",
+    "এক চিমটে মেথি, ভেজে গুঁড়িয়ে নেওয়া।"
+   ]
+  },
+  "sub_fenugreek_leaves": {
+   "options": [
+    "কসুরি মেথি, প্রতি কাপ তাজা পাতার বদলে 1 টেবিল চামচ।",
+    "পালং শাক আর এক চিমটে মেথি।"
+   ]
+  },
+  "sub_curry_leaves": {
+   "options": [
+    "আসল বিকল্প নেই; বাদ দিন বা একটা তেজপাতা আর লেবুর খোসা কোরা দিন।"
+   ]
+  },
+  "sub_coriander_leaves": {
+   "options": [
+    "রঙের জন্য পার্সলে।",
+    "পুদিনা, একটু কম পরিমাণে।"
+   ]
+  },
+  "sub_parsley": {
+   "options": [
+    "ধনেপাতা।"
+   ]
+  },
+  "sub_mint_leaves": {
+   "options": [
+    "শুকনো পুদিনা, প্রতি 1/4 কাপ তাজা পাতার বদলে 1 চা চামচ।"
+   ]
+  },
+  "sub_dried_mint": {
+   "options": [
+    "তাজা পুদিনা, 3 গুণ পরিমাণে।"
+   ]
+  },
+  "sub_thai_basil": {
+   "options": [
+    "পুদিনা আর ধনেপাতা।"
+   ]
+  },
+  "sub_dill": {
+   "options": [
+    "মৌরি গাছের পাতা বা এক চিমটে মৌরি।"
+   ]
+  },
+  "sub_sumac": {
+   "options": [
+    "লেবুর খোসা কোরা আর এক চিমটে নুন।",
+    "আমচুর, অল্প একটু।"
+   ]
+  },
+  "sub_zaatar": {
+   "options": [
+    "শুকনো পুদিনা, তিল, সুমাক আর নুন মিশিয়ে নিন।"
+   ]
+  },
+  "sub_baharat": {
+   "options": [
+    "গোলমরিচ, জিরে, ধনে, দারচিনি, লবঙ্গ আর পাপরিকা মিশিয়ে নিন।"
+   ]
+  },
+  "sub_five_spice_powder": {
+   "options": [
+    "চক্রফুল, লবঙ্গ, দারচিনি, মৌরি আর সেচুয়ান বা কালো গোলমরিচ গুঁড়িয়ে নিন।"
+   ]
+  },
+  "sub_sichuan_peppercorns": {
+   "options": [
+    "গোটা গোলমরিচ আর লেবুর খোসা কোরা; জিভ অবশ করা ভাবটা আসবে না।"
+   ]
+  },
+  "sub_saffron": {
+   "options": [
+    "রঙের জন্য এক চিমটে হলুদ (স্বাদ আলাদা হবে)।"
+   ]
+  },
+  "sub_kewra_water": {
+   "options": [
+    "গোলাপজল, অর্ধেক পরিমাণে।"
+   ]
+  },
+  "sub_rose_water": {
+   "options": [
+    "কেওড়া জল, অর্ধেক পরিমাণে।",
+    "সুগন্ধের জন্য এলাচ গুঁড়ো।"
+   ]
+  },
+  "sub_orange_blossom_water": {
+   "options": [
+    "গোলাপজল, অর্ধেক পরিমাণে।"
+   ]
+  },
+  "sub_vanilla_extract": {
+   "options": [
+    "এলাচ গুঁড়ো, এক চিমটে।"
+   ]
+  },
+  "sub_lemon_juice": {
+   "options": [
+    "কাগজি লেবুর রস।",
+    "সাদা ভিনিগার, অর্ধেক পরিমাণে।"
+   ]
+  },
+  "sub_lime_juice": {
+   "options": [
+    "পাতিলেবুর রস।"
+   ]
+  },
+  "sub_lemon": {
+   "options": [
+    "কাগজি লেবু।"
+   ]
+  },
+  "sub_lime": {
+   "options": [
+    "পাতিলেবু।"
+   ]
+  },
+  "sub_tamarind_paste": {
+   "options": [
+    "লেবুর মাপের এক দলা তেঁতুল 1/2 কাপ গরম জলে ভিজিয়ে চটকে ছেঁকে নিন।",
+    "পাতিলেবুর রস আর এক চিমটে গুড়।"
+   ]
+  },
+  "sub_tamarind": {
+   "options": [
+    "তেঁতুলের ক্বাথ, লেবুর মাপের প্রতিটা দলার বদলে 1 টেবিল চামচ।"
+   ]
+  },
+  "sub_kokum": {
+   "options": [
+    "তেঁতুলের ক্বাথ, অল্প একটু।",
+    "আমচুর।"
+   ]
+  },
+  "sub_kudampuli": {
+   "options": [
+    "তেঁতুলের ক্বাথ।",
+    "কোকম।"
+   ]
+  },
+  "sub_raw_mango": {
+   "options": [
+    "টক স্বাদের জন্য আমচুর আর একটু তেঁতুল।"
+   ]
+  },
+  "sub_pomegranate_molasses": {
+   "options": [
+    "তেঁতুলের ক্বাথের সঙ্গে একটু মধু।"
+   ]
+  },
+  "sub_white_vinegar": {
+   "options": [
+    "রাইস ভিনিগার।",
+    "পাতিলেবুর রস।"
+   ]
+  },
+  "sub_rice_vinegar": {
+   "options": [
+    "সাদা ভিনিগার একটু জল আর এক চিমটে চিনি দিয়ে পাতলা করে নিন।"
+   ]
+  },
+  "sub_black_vinegar": {
+   "options": [
+    "রাইস ভিনিগারের সঙ্গে কয়েক ফোঁটা সয়া সস আর এক চিমটে চিনি।"
+   ]
+  },
+  "sub_mirin": {
+   "options": [
+    "চিনি মেশানো রাইস ভিনিগার, প্রতি টেবিল চামচ মিরিনের বদলে 1 টেবিল চামচ ভিনিগার + 1 চা চামচ চিনি।"
+   ]
+  },
+  "sub_sake": {
+   "options": [
+    "শাওশিং ওয়াইন, বা জলের সঙ্গে এক চিমটে চিনি।"
+   ]
+  },
+  "sub_shaoxing_wine": {
+   "options": [
+    "বাদ দিন, তার বদলে একটু স্টক আর এক চিমটে চিনি দিন (মদ ছাড়া)।",
+    "সাকে।"
+   ]
+  },
+  "sub_soy_sauce": {
+   "options": [
+    "গ্লুটেন-মুক্ত: তামারি।",
+    "নুন, আর রঙের জন্য একটু ডার্ক সয়া সস।"
+   ]
+  },
+  "sub_dark_soy_sauce": {
+   "options": [
+    "সয়া সসের সঙ্গে একটু ব্রাউন সুগার।"
+   ]
+  },
+  "sub_fish_sauce": {
+   "options": [
+    "নিরামিষ: সয়া সসের সঙ্গে এক চিমটে নুন।"
+   ]
+  },
+  "sub_oyster_sauce": {
+   "options": [
+    "নিরামিষ: হয়সিন সস, বা সয়া সসের সঙ্গে একটু চিনি।"
+   ]
+  },
+  "sub_hoisin_sauce": {
+   "options": [
+    "সয়া সস, মধু, রসুন আর একটু পিনাট বাটার।"
+   ]
+  },
+  "sub_doubanjiang": {
+   "options": [
+    "চিলি ফ্লেক্স মেশানো মিসো।"
+   ]
+  },
+  "sub_doenjang": {
+   "options": [
+    "মিসো।"
+   ]
+  },
+  "sub_miso": {
+   "options": [
+    "দোয়েনজাং।"
+   ]
+  },
+  "sub_shrimp_paste": {
+   "options": [
+    "ফিশ সস, অল্প একটু।"
+   ]
+  },
+  "sub_dashi": {
+   "options": [
+    "কম্বু আর বোনিটো ফ্লেক্স গরম জলে 10 মিনিট ভিজিয়ে রাখুন।",
+    "নিরামিষ: কম্বু আর শুকনো শিতাকে মাশরুম জলে ভিজিয়ে নিন।"
+   ]
+  },
+  "sub_chicken_stock": {
+   "options": [
+    "ভেজিটেবল স্টক।",
+    "জলের সঙ্গে এক চিমটে নুন আর ভাজা পেঁয়াজ।"
+   ]
+  },
+  "sub_vegetable_stock": {
+   "options": [
+    "পেঁয়াজ, গাজর, সেলারি আর একটা তেজপাতা জলে 30 মিনিট ফুটিয়ে নিন।"
+   ]
+  },
+  "sub_sesame_oil": {
+   "options": [
+    "সাদা তেলের সঙ্গে একটু ভাজা তিলবাটা।"
+   ]
+  },
+  "sub_toasted_sesame_oil": {
+   "options": [
+    "তিল ভেজে সাদা তেলের সঙ্গে বেটে নিন।"
+   ]
+  },
+  "sub_mustard_oil": {
+   "options": [
+    "সাদা তেলের সঙ্গে এক চিমটে সর্ষে গুঁড়ো।"
+   ]
+  },
+  "sub_coconut_oil": {
+   "options": [
+    "সাদা তেল; দক্ষিণ ভারতীয় পদের সুগন্ধ কিছুটা কমবে।"
+   ]
+  },
+  "sub_olive_oil": {
+   "options": [
+    "সাদা তেল।"
+   ]
+  },
+  "sub_groundnut_oil": {
+   "options": [
+    "সাদা তেল।"
+   ]
+  },
+  "sub_tahini": {
+   "options": [
+    "ভাজা তিল একটু তেল দিয়ে বেটে নিন।"
+   ]
+  },
+  "sub_peanut_butter": {
+   "options": [
+    "ভাজা চিনেবাদাম এক চিমটে নুন দিয়ে বেটে নিন।"
+   ]
+  },
+  "sub_jaggery": {
+   "options": [
+    "ব্রাউন সুগার।",
+    "খেজুর বা তালের গুড়।"
+   ]
+  },
+  "sub_palm_sugar": {
+   "options": [
+    "আখের গুড়।",
+    "ব্রাউন সুগার।"
+   ]
+  },
+  "sub_brown_sugar": {
+   "options": [
+    "চিনির সঙ্গে একটু গুড়।"
+   ]
+  },
+  "sub_powdered_sugar": {
+   "options": [
+    "প্রতি কাপ চিনির সঙ্গে 1 চা চামচ কর্নফ্লাওয়ার দিয়ে গুঁড়িয়ে নিন।"
+   ]
+  },
+  "sub_honey": {
+   "options": [
+    "গুড়ের সিরাপ: অল্প জলে গুড় গলিয়ে নিন।"
+   ]
+  },
+  "sub_maida": {
+   "options": [
+    "আটা, তবে টেক্সচার একটু ভারী হবে।"
+   ]
+  },
+  "sub_atta": {
+   "options": [
+    "অর্ধেক ময়দা, অর্ধেক আটা।"
+   ]
+  },
+  "sub_besan": {
+   "options": [
+    "ভাজা ছোলার ডাল মিহি করে গুঁড়িয়ে নিন।"
+   ]
+  },
+  "sub_rice_flour": {
+   "options": [
+    "চাল ভিজিয়ে শুকিয়ে মিহি করে গুঁড়িয়ে নিন।"
+   ]
+  },
+  "sub_semolina": {
+   "options": [
+    "ভাঙা গম, একটু গুঁড়িয়ে।"
+   ]
+  },
+  "sub_cornstarch": {
+   "options": [
+    "চালের গুঁড়ো বা ট্যাপিওকা স্টার্চ।",
+    "ময়দা, দ্বিগুণ পরিমাণে।"
+   ]
+  },
+  "sub_tapioca_starch": {
+   "options": [
+    "কর্নফ্লাওয়ার।"
+   ]
+  },
+  "sub_baking_soda": {
+   "options": [
+    "বেকিং পাউডার, তিন গুণ পরিমাণে।"
+   ]
+  },
+  "sub_baking_powder": {
+   "options": [
+    "প্রতি 1 চা চামচের বদলে 1/4 চা চামচ খাবার সোডা + 1/2 চা চামচ পাতিলেবুর রস।"
+   ]
+  },
+  "sub_dry_yeast": {
+   "options": [
+    "রুটির জন্য: দই আর এক চিমটে খাবার সোডা।"
+   ]
+  },
+  "sub_breadcrumbs": {
+   "options": [
+    "পাউরুটি সেঁকে গুঁড়িয়ে নিন।",
+    "মুচমুচে আবরণের জন্য সুজি।"
+   ]
+  },
+  "sub_basmati_rice": {
+   "options": [
+    "যে কোনো লম্বা দানার চাল।",
+    "জেসমিন চাল, একটু নরম হবে।"
+   ]
+  },
+  "sub_jasmine_rice": {
+   "options": [
+    "বাসমতি চাল।"
+   ]
+  },
+  "sub_sushi_rice": {
+   "options": [
+    "ছোট দানার সুগন্ধি চাল (যেমন গোবিন্দভোগ)।"
+   ]
+  },
+  "sub_sona_masoori_rice": {
+   "options": [
+    "যে কোনো মাঝারি দানার চাল।"
+   ]
+  },
+  "sub_idli_rice": {
+   "options": [
+    "যে কোনো সেদ্ধ চাল।"
+   ]
+  },
+  "sub_rice_noodles": {
+   "options": [
+    "চালের সেমাই (রাইস ভার্মিসেলি)।",
+    "গ্লাস নুডলস।"
+   ]
+  },
+  "sub_hakka_noodles": {
+   "options": [
+    "এগ নুডলস।"
+   ]
+  },
+  "sub_egg_noodles": {
+   "options": [
+    "হাক্কা নুডলস (ডিম ছাড়া)।"
+   ]
+  },
+  "sub_toor_dal": {
+   "options": [
+    "মুসুর ডাল, তাড়াতাড়ি সেদ্ধ হয়।",
+    "মুগ ডাল।"
+   ]
+  },
+  "sub_masoor_dal": {
+   "options": [
+    "অড়হর ডাল, সেদ্ধ হতে বেশি সময় লাগে।"
+   ]
+  },
+  "sub_chana_dal": {
+   "options": [
+    "মটর ডাল।"
+   ]
+  },
+  "sub_chickpeas": {
+   "options": [
+    "টিনের সেদ্ধ ছোলা, জল ঝরিয়ে।"
+   ]
+  },
+  "sub_canned_chickpeas": {
+   "options": [
+    "শুকনো ছোলা সারা রাত ভিজিয়ে প্রেশার কুকারে সেদ্ধ করে নিন।"
+   ]
+  },
+  "sub_rajma": {
+   "options": [
+    "বরবটির দানা (লোবিয়া)।"
+   ]
+  },
+  "sub_pav": {
+   "options": [
+    "বার্গার বান।",
+    "পাউরুটি।"
+   ]
+  },
+  "sub_burger_buns": {
+   "options": [
+    "নরম পাঁউ।"
+   ]
+  },
+  "sub_pita_bread": {
+   "options": [
+    "নরম রুটি।"
+   ]
+  },
+  "sub_chicken_thigh": {
+   "options": [
+    "মুরগির বুকের মাংস; একটু কম সময় রাঁধুন।"
+   ]
+  },
+  "sub_chicken_breast": {
+   "options": [
+    "মুরগির থাই; বেশি রসালো হবে।"
+   ]
+  },
+  "sub_mutton": {
+   "options": [
+    "ভেড়ার মাংস।",
+    "নিরামিষ: এঁচোড় বা মাশরুম।"
+   ]
+  },
+  "sub_lamb": {
+   "options": [
+    "খাসির মাংস, বেশিক্ষণ রাঁধুন।"
+   ]
+  },
+  "sub_mutton_mince": {
+   "options": [
+    "ভেড়ার কিমা।"
+   ]
+  },
+  "sub_lamb_mince": {
+   "options": [
+    "খাসির কিমা।",
+    "মুরগির কিমা।"
+   ]
+  },
+  "sub_beef_mince": {
+   "options": [
+    "ভেড়ার কিমা।",
+    "মুরগির কিমা।"
+   ]
+  },
+  "sub_pork_mince": {
+   "options": [
+    "মুরগির কিমা, সঙ্গে একটু তেল।"
+   ]
+  },
+  "sub_pork_belly": {
+   "options": [
+    "চামড়া সহ মুরগির থাই।"
+   ]
+  },
+  "sub_prawns": {
+   "options": [
+    "শক্ত সাদা মাছ, টুকরো করে কাটা।",
+    "নিরামিষ: পনির বা টোফু।"
+   ]
+  },
+  "sub_surmai": {
+   "options": [
+    "ম্যাকারেল বা কডের মতো যে কোনো শক্ত মাছ।"
+   ]
+  },
+  "sub_rohu": {
+   "options": [
+    "মাগুর বা যে কোনো মিঠে জলের মাছ।"
+   ]
+  },
+  "sub_pomfret": {
+   "options": [
+    "স্ন্যাপার।"
+   ]
+  },
+  "sub_hilsa": {
+   "options": [
+    "ম্যাকারেল।"
+   ]
+  },
+  "sub_tofu": {
+   "options": [
+    "পনির।"
+   ]
+  },
+  "sub_silken_tofu": {
+   "options": [
+    "সাধারণ টোফু, বেটে নেওয়া।"
+   ]
+  },
+  "sub_eggplant": {
+   "options": [
+    "জুকিনি।"
+   ]
+  },
+  "sub_bottle_gourd": {
+   "options": [
+    "জুকিনি।",
+    "চালকুমড়ো।"
+   ]
+  },
+  "sub_raw_papaya": {
+   "options": [
+    "বাঁধাকপি বা লাউ।"
+   ]
+  },
+  "sub_raw_banana": {
+   "options": [
+    "আলু।",
+    "প্ল্যান্টেন।"
+   ]
+  },
+  "sub_plantain": {
+   "options": [
+    "কাঁচকলা।"
+   ]
+  },
+  "sub_sweet_potato": {
+   "options": [
+    "কুমড়ো।"
+   ]
+  },
+  "sub_spinach": {
+   "options": [
+    "নটে শাক।"
+   ]
+  },
+  "sub_gai_lan": {
+   "options": [
+    "ব্রকোলির ডাঁটা বা বক চয়।"
+   ]
+  },
+  "sub_napa_cabbage": {
+   "options": [
+    "সাধারণ বাঁধাকপি।"
+   ]
+  },
+  "sub_shiitake": {
+   "options": [
+    "সাধারণ মাশরুম।"
+   ]
+  },
+  "sub_dried_shiitake": {
+   "options": [
+    "তাজা শিতাকে মাশরুম।"
+   ]
+  },
+  "sub_bean_sprouts": {
+   "options": [
+    "অঙ্কুরিত সবুজ মুগ।"
+   ]
+  },
+  "sub_kimchi": {
+   "options": [
+    "ঝটপট আচার: চাইনিজ বাঁধাকপি, গোচুগারু, রসুন, নুন আর ভিনিগার।"
+   ]
+  },
+  "sub_bulgur": {
+   "options": [
+    "ভাঙা গম (দালিয়া)।"
+   ]
+  },
+  "sub_broken_wheat": {
+   "options": [
+    "বুলগুর।"
+   ]
+  },
+  "sub_phyllo_dough": {
+   "options": [
+    "ময়দার লেচি খুব পাতলা করে বেলে নিন।"
+   ]
+  },
+  "sub_cashews": {
+   "options": [
+    "আমন্ড, ভিজিয়ে খোসা ছাড়ানো।",
+    "চারমগজ।"
+   ]
+  },
+  "sub_almonds": {
+   "options": [
+    "কাজুবাদাম।"
+   ]
+  },
+  "sub_pistachios": {
+   "options": [
+    "আমন্ড।"
+   ]
+  },
+  "sub_pine_nuts": {
+   "options": [
+    "চিরৌঞ্জি বা সূর্যমুখীর বীজ।"
+   ]
+  },
+  "sub_chironji": {
+   "options": [
+    "কুচোনো আমন্ড।"
+   ]
+  },
+  "sub_poppy_seeds": {
+   "options": [
+    "চারমগজ বা কাজুবাটা।"
+   ]
+  },
+  "sub_melon_seeds": {
+   "options": [
+    "কাজুবাদাম।"
+   ]
+  },
+  "sub_walnuts": {
+   "options": [
+    "পিক্যান বা আমন্ড।"
+   ]
+  },
+  "sub_raisins": {
+   "options": [
+    "কুচোনো খেজুর।"
+   ]
+  },
+  "sub_dates": {
+   "options": [
+    "কিশমিশ।"
+   ]
+  },
+  "sub_sabudana": {
+   "options": [
+    "উপোসের জন্য কাছাকাছি কোনো বিকল্প নেই; ট্যাপিওকা পার্ল আর সাবু একই জিনিস।"
+   ]
+  },
+  "sub_biryani_masala": {
+   "options": [
+    "গরম মশলার সঙ্গে একটু বেশি জয়িত্রী আর জায়ফল।"
+   ]
+  },
+  "sub_sambar_powder": {
+   "options": [
+    "ধনে, ছোলার ডাল, শুকনো লঙ্কা, মেথি আর কারিপাতা ভেজে গুঁড়িয়ে নিন।"
+   ]
+  },
+  "sub_rasam_powder": {
+   "options": [
+    "ধনে, জিরে, গোটা গোলমরিচ আর শুকনো লঙ্কা ভেজে গুঁড়িয়ে নিন।"
+   ]
+  },
+  "sub_pav_bhaji_masala": {
+   "options": [
+    "গরম মশলার সঙ্গে আমচুর আর কাশ্মীরি লঙ্কা গুঁড়ো।"
+   ]
+  },
+  "sub_chole_masala": {
+   "options": [
+    "গরম মশলার সঙ্গে আমচুর আর আনারদানা।"
+   ]
+  },
+  "sub_curry_powder": {
+   "options": [
+    "হলুদ, ধনে, জিরে আর লঙ্কা গুঁড়ো মিশিয়ে নিন।"
+   ]
+  },
+  "sub_japanese_curry_roux": {
+   "options": [
+    "2 টেবিল চামচ মাখনে 2 টেবিল চামচ ময়দা আর 1 টেবিল চামচ কারি পাউডার নেড়ে নেড়ে ভেজে নিন।"
+   ]
+  },
+  "sub_green_curry_paste": {
+   "options": [
+    "কাঁচালঙ্কা, লেমনগ্রাস, রসুন, ছোট পেঁয়াজ, ধনেপাতা আর আদা বেটে নিন।"
+   ]
+  },
+  "sub_red_curry_paste": {
+   "options": [
+    "ভেজানো শুকনো লঙ্কা, লেমনগ্রাস, রসুন, ছোট পেঁয়াজ আর আদা বেটে নিন।"
+   ]
+  },
+  "sub_panch_phoron": {
+   "options": [
+    "জিরে, মৌরি, সর্ষে, কালোজিরে আর মেথি সমান ভাগে মিশিয়ে নিন।"
+   ]
+  },
+  "sub_pandan_leaves": {
+   "options": [
+    "কয়েক ফোঁটা ভ্যানিলা এসেন্স।"
+   ]
+  },
+  "sub_banana_leaf": {
+   "options": [
+    "মোড়ার জন্য বাটার পেপার বা ফয়েল।"
+   ]
+  },
+  "sub_bamboo_shoot": {
+   "options": [
+    "মুচমুচে ভাবের জন্য পানিফল।"
+   ]
+  },
+  "sub_water_chestnut": {
+   "options": [
+    "মুলো, ছোট টুকরো করে কাটা।"
+   ]
+  },
+  "sub_worcestershire_sauce": {
+   "options": [
+    "সয়া সস, তেঁতুলের ক্বাথ আর একটু চিনি।"
+   ]
+  },
+  "sub_agar_agar": {
+   "options": [
+    "নরম করে জমানো পুডিংয়ের জন্য কর্নফ্লাওয়ার (শক্ত জমবে না)।"
+   ]
+  },
+  "sub_sweet_bean_sauce": {
+   "options": [
+    "হয়সিন সস।"
+   ]
+  },
+  "sub_mango_pickle": {
+   "options": [
+    "লেবুর আচার বা যে কোনো মশলাদার আচার।"
+   ]
+  }
+ },
+ "collections": {
+  "diwali": {
+   "title": "দীপাবলির ভোজ",
+   "description": "আলোর উৎসবের জন্য মিষ্টি, নোনতা জলখাবার আর জমকালো কারি।"
+  },
+  "holi": {
+   "title": "দোলের খাবার",
+   "description": "বসন্তের উৎসবের জন্য ঠান্ডাই, গুজিয়া আর রঙিন জলখাবার।"
+  },
+  "navratri": {
+   "title": "নবরাত্রির উপোস",
+   "description": "ন'রাতের জন্য শস্য ছাড়া, পেঁয়াজ ছাড়া পদ।"
+  },
+  "ramadan": {
+   "title": "ইফতারের টেবিল",
+   "description": "রমজানে রোজা ভাঙার পদ।"
+  },
+  "eid": {
+   "title": "ঈদের ভোজ",
+   "description": "ঈদ উদযাপনের জন্য বিরিয়ানি, কাবাব আর মিষ্টি।"
+  },
+  "lunar-new-year": {
+   "title": "চান্দ্র নববর্ষ",
+   "description": "নতুন বছরের জন্য ডাম্পলিং, নুডলস আর সৌভাগ্যের পদ।"
+  },
+  "christmas": {
+   "title": "বড়দিনের টেবিল",
+   "description": "রোস্ট, কেক আর উৎসবের বেকিং।"
+  },
+  "nowruz": {
+   "title": "নওরোজ",
+   "description": "পারসিক নববর্ষের জন্য হার্ব-ভরা পদ।"
+  },
+  "onam": {
+   "title": "ওনাম সাদ্যা",
+   "description": "কলাপাতায় পরিবেশিত কেরালার ফসল-উৎসবের ভোজের পদ।"
+  },
+  "durga-puja": {
+   "title": "দুর্গাপুজো",
+   "description": "ভোগ থেকে মিষ্টি, বাঙালির পুজোর প্রিয় সব পদ।"
+  },
+  "ganesh-chaturthi": {
+   "title": "গণেশ চতুর্থী",
+   "description": "গণপতির জন্য মোদক আর ভোগ।"
+  },
+  "raksha-bandhan": {
+   "title": "রাখি বন্ধন",
+   "description": "ভাই-বোনের সঙ্গে ভাগ করে খাওয়ার মিষ্টি।"
+  },
+  "easter": {
+   "title": "ইস্টার",
+   "description": "বসন্তের বেকিং আর উৎসবের পদ।"
+  },
+  "thanksgiving": {
+   "title": "থ্যাঙ্কসগিভিং",
+   "description": "সবাই মিলে খাওয়ার টেবিলের জন্য আরামের পদ।"
+  },
+  "winter": {
+   "title": "শীতের উষ্ণতা",
+   "description": "ঠান্ডার দিনের জন্য পেটভরা, শরীর গরম করা পদ।"
+  },
+  "summer": {
+   "title": "গরমের ঠান্ডা",
+   "description": "গরমের দিনের জন্য হালকা, ঠান্ডা পদ।"
+  },
+  "monsoon": {
+   "title": "বর্ষার খাই খাই",
+   "description": "বৃষ্টির দিনের জন্য তেলেভাজা, চায়ের সঙ্গে টা আর আরামের বাটি।"
+  },
+  "quick-weeknight": {
+   "title": "ঝটপট রাতের খাবার",
+   "description": "30 মিনিট বা তার কম সময়ে টেবিলে।"
+  },
+  "budget": {
+   "title": "কম খরচে",
+   "description": "সস্তা, রোজকার উপকরণ থেকে দারুণ স্বাদ।"
+  },
+  "street-food": {
+   "title": "রাস্তার খাবার",
+   "description": "পৃথিবীর নানা রাস্তার দোকানের জলখাবার আর টুকিটাকি।"
+  },
+  "one-pot": {
+   "title": "এক হাঁড়িতে",
+   "description": "কম বাসন মাজতে হবে।"
+  },
+  "lunchbox": {
+   "title": "টিফিন বাক্স",
+   "description": "সহজে ভরা যায় আর ঠান্ডা হলেও খেতে ভালো।"
+  },
+  "breakfast": {
+   "title": "পৃথিবীর জলখাবার",
+   "description": "পৃথিবী কীভাবে দিন শুরু করে।"
+  },
+  "soups": {
+   "title": "স্যুপ",
+   "description": "পৃথিবীর নানা কোণ থেকে আরামের বাটি।"
+  },
+  "no-cook": {
+   "title": "রান্না ছাড়াই",
+   "description": "উনুন ছাড়াই স্যালাড, পানীয় আর নানা পদ।"
+  },
+  "kid-friendly": {
+   "title": "ছোটদের পছন্দ",
+   "description": "কম ঝাল, মজার পদ যা বাচ্চারা ভালোবাসে।"
+  },
+  "party": {
+   "title": "পার্টির খাবার",
+   "description": "অনেকের সঙ্গে ভাগ করে খাওয়ার পদ।"
+  },
+  "make-ahead": {
+   "title": "আগে থেকে বানিয়ে রাখুন",
+   "description": "একবার রাঁধুন, পরে আরাম করে খান।"
+  }
+ },
+ "badges": {
+  "countries-1": {
+   "title": "প্রথম ছাপ",
+   "description": "যে কোনো দেশের একটা পদ রাঁধুন।"
+  },
+  "countries-5": {
+   "title": "পাসপোর্ট তৈরি",
+   "description": "5টা দেশের পদ রাঁধুন।"
+  },
+  "countries-10": {
+   "title": "ভূপর্যটক",
+   "description": "10টা দেশের পদ রাঁধুন।"
+  },
+  "countries-20": {
+   "title": "উড়ন্ত রাঁধুনি",
+   "description": "20টা দেশের পদ রাঁধুন।"
+  },
+  "countries-35": {
+   "title": "মানচিত্র-নির্মাতা",
+   "description": "35টা দেশের পদ রাঁধুন।"
+  },
+  "countries-50": {
+   "title": "থালায় গোটা পৃথিবী",
+   "description": "50টা দেশের পদ রাঁধুন।"
+  },
+  "cooks-1": {
+   "title": "প্রথম গ্রাস",
+   "description": "আপনার প্রথম রেসিপি রাঁধুন।"
+  },
+  "cooks-10": {
+   "title": "ঘরের রাঁধুনি",
+   "description": "10টা রেসিপি রাঁধুন।"
+  },
+  "cooks-25": {
+   "title": "রান্নাঘরের নিয়মিত",
+   "description": "25টা রেসিপি রাঁধুন।"
+  },
+  "cooks-50": {
+   "title": "সহকারী শেফ",
+   "description": "50টা রেসিপি রাঁধুন।"
+  },
+  "cooks-100": {
+   "title": "প্রধান শেফ",
+   "description": "100টা রেসিপি রাঁধুন।"
+  },
+  "cooks-250": {
+   "title": "উনুনের ওস্তাদ",
+   "description": "250টা রেসিপি রাঁধুন।"
+  },
+  "region-africa": {
+   "title": "সাফারির নৈশভোজ",
+   "description": "আফ্রিকার 3টে দেশের পদ রাঁধুন।"
+  },
+  "region-americas": {
+   "title": "আমেরিকা জুড়ে কড়াই",
+   "description": "আমেরিকা মহাদেশের 3টে দেশের পদ রাঁধুন।"
+  },
+  "region-asia": {
+   "title": "রেশম পথের হাতা",
+   "description": "এশিয়ার 3টে দেশের পদ রাঁধুন।"
+  },
+  "region-europe": {
+   "title": "ইউরোপ ভ্রমণ",
+   "description": "ইউরোপের 3টে দেশের পদ রাঁধুন।"
+  },
+  "region-middle-east": {
+   "title": "মশলার পথ",
+   "description": "মধ্যপ্রাচ্যের 3টে দেশের পদ রাঁধুন।"
+  },
+  "region-oceania": {
+   "title": "দ্বীপে দ্বীপে",
+   "description": "ওশেনিয়ার 3টে দেশের পদ রাঁধুন।"
+  },
+  "streak-3": {
+   "title": "জোর কদমে",
+   "description": "পরপর 3 দিন রান্না করুন।"
+  },
+  "streak-7": {
+   "title": "স্বাদের সপ্তাহ",
+   "description": "পরপর 7 দিন রান্না করুন।"
+  },
+  "streak-14": {
+   "title": "পক্ষকালের ভোজ",
+   "description": "পরপর 14 দিন রান্না করুন।"
+  },
+  "streak-30": {
+   "title": "অদম্য রাঁধুনি",
+   "description": "পরপর 30 দিন রান্না করুন।"
+  },
+  "cuisines-5": {
+   "title": "স্বাদ-পরীক্ষক",
+   "description": "5টা আলাদা রান্নার ধারার পদ রাঁধুন।"
+  },
+  "cuisines-15": {
+   "title": "স্বাদ-সংগ্রাহক",
+   "description": "15টা আলাদা রান্নার ধারার পদ রাঁধুন।"
+  },
+  "cuisines-30": {
+   "title": "রান্নার রসিক",
+   "description": "30টা আলাদা রান্নার ধারার পদ রাঁধুন।"
+  },
+  "diet-vegan-10": {
+   "title": "সবুজের শক্তি",
+   "description": "10টা ভিগান রেসিপি রাঁধুন।"
+  },
+  "diet-jain-10": {
+   "title": "শিকড় ছাড়াই বাজিমাত",
+   "description": "10টা জৈন রেসিপি রাঁধুন।"
+  },
+  "diet-vrat-10": {
+   "title": "উপোসের ভোজ",
+   "description": "উপোসে খাওয়া যায় এমন 10টা রেসিপি রাঁধুন।"
+  },
+  "course-dessert-10": {
+   "title": "মিষ্টিমুখ",
+   "description": "10টা মিষ্টি রাঁধুন।"
+  },
+  "course-bread-10": {
+   "title": "রুটির কারিগর",
+   "description": "10 রকম রুটি সেঁকুন বা বানান।"
+  },
+  "course-soup-10": {
+   "title": "স্যুপের সাধক",
+   "description": "10টা স্যুপ রাঁধুন।"
+  },
+  "course-breakfast-10": {
+   "title": "সকাল সকাল",
+   "description": "10টা জলখাবার রাঁধুন।"
+  },
+  "favorites-10": {
+   "title": "মন-সংগ্রাহক",
+   "description": "10টা রেসিপি প্রিয় তালিকায় রাখুন।"
+  },
+  "favorites-25": {
+   "title": "গুপ্তধনের বাক্স",
+   "description": "25টা রেসিপি প্রিয় তালিকায় রাখুন।"
+  },
+  "quiz-10": {
+   "title": "কুইজ-ওস্তাদ",
+   "description": "খাবারের কুইজে 10টা প্রশ্নের ঠিক উত্তর দিন।"
+  },
+  "quiz-50": {
+   "title": "খাদ্য-পণ্ডিত",
+   "description": "খাবারের কুইজে 50টা প্রশ্নের ঠিক উত্তর দিন।"
+  }
+ }
+}

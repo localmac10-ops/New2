@@ -1,0 +1,1204 @@
+{
+ "cuisine": "bihari",
+ "recipes": [
+  {
+   "id": "litti-chokha",
+   "title": "Litti Chokha",
+   "country": "IN",
+   "cuisine": "bihari",
+   "course": "main",
+   "description": "Smoky wheat balls stuffed with tangy, spiced sattu, dipped in ghee and eaten with a rustic roasted aubergine-potato-tomato mash.",
+   "story": "Litti chokha is Bihar's best-known dish, traditionally baked on cow-dung cakes or coals and sold at roadside stalls across Bihar and eastern Uttar Pradesh. The pungent filling of roasted gram flour, mustard oil and pickle spices makes it hearty and long-lasting.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "baked",
+    "street-food",
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "atta",
+     "qty": 2,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "ajwain",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "ghee",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 0.75,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "sattu",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Filling"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated",
+     "group": "Filling"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Filling"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "ajwain",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "nigella_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "mango_pickle",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "masala and oil",
+     "optional": true,
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "eggplant",
+     "qty": 1,
+     "unit": "piece",
+     "note": "large",
+     "group": "Chokha"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "boiled",
+     "group": "Chokha"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Chokha"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "roasted or raw",
+     "group": "Chokha"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Chokha"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Chokha"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 1.5,
+     "unit": "tbsp",
+     "group": "Chokha"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Chokha"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Chokha"
+    },
+    {
+     "id": "ghee",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "melted, for dipping",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the atta, ajwain, ghee and salt with water into a firm, smooth dough. Rest 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Mix all the filling ingredients; it should hold together when squeezed. Add a few drops of water if too dry."
+    },
+    {
+     "text": "For the chokha, roast the aubergine, tomatoes and garlic over a flame for 12–15 minutes until charred and soft. Peel, then mash with the boiled potatoes, onion, chopped chillies, mustard oil, coriander and salt.",
+     "timerSec": 840
+    },
+    {
+     "text": "Divide the dough into 12 balls. Flatten each into a cup, fill with a heaped spoon of sattu, seal and roll into a smooth ball."
+    },
+    {
+     "text": "Bake the littis at 200°C for 30–35 minutes, turning halfway, until golden with cracks on the surface. (Traditionally they are roasted on coals.)",
+     "timerSec": 1980
+    },
+    {
+     "text": "Crack each hot litti lightly, dunk it in melted ghee and serve with the chokha."
+    }
+   ],
+   "tips": [
+    "For extra smokiness, char the baked littis briefly over a gas flame.",
+    "An appe pan with a lid on low heat also works: about 20 minutes, turning often."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#B8803E",
+     "#6B4A2B",
+     "#C0392B"
+    ]
+   }
+  },
+  {
+   "id": "sattu-paratha",
+   "title": "Sattu Paratha",
+   "country": "IN",
+   "cuisine": "bihari",
+   "course": "breakfast",
+   "description": "Whole-wheat parathas stuffed with roasted gram flour, onion, garlic, chilli and pickle masala.",
+   "story": "Sattu, flour of roasted chickpeas, is the protein-rich staple of Bihar, and stuffing it into a paratha makes a filling breakfast that sustains a long working day. It is eaten with curd, chokha or pickle.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "breakfast",
+    "bread",
+    "high-protein",
+    "lunchbox"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "atta",
+     "qty": 2,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 0.75,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "sattu",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Filling"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Filling"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Filling"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "ajwain",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "nigella_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "ghee",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "for cooking"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the atta and salt with water into a soft dough. Rest 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Combine the filling ingredients; it should be crumbly but hold its shape when pressed."
+    },
+    {
+     "text": "Divide the dough into 8 balls. Roll each to 10 cm, place 2 tbsp filling in the centre, gather the edges and seal."
+    },
+    {
+     "text": "Flatten and roll gently into an 18 cm paratha, dusting with flour."
+    },
+    {
+     "text": "Cook on a hot tawa over medium heat for 1 minute until spotted, flip, brush with ghee and cook, pressing, until both sides are golden and crisp, about 3 minutes in all.",
+     "timerSec": 180
+    },
+    {
+     "text": "Serve hot with curd, chokha or mango pickle."
+    }
+   ],
+   "tips": [
+    "Roll gently from the centre outwards so the dry filling doesn't burst through."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98B3C",
+     "#E7C98A",
+     "#3E7B27"
+    ]
+   }
+  },
+  {
+   "id": "sattu-sharbat",
+   "title": "Sattu Sharbat",
+   "country": "IN",
+   "cuisine": "bihari",
+   "course": "drink",
+   "description": "A savoury summer cooler of roasted gram flour whisked with water, lemon, roasted cumin and black salt.",
+   "story": "In the scorching Bihar summer, a glass of sattu ghol is the everyday energy drink, sold from roadside carts and made at home. It can be savoury, as here, or sweetened with jaggery.",
+   "servings": 2,
+   "prepMin": 5,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "no-cook",
+    "healthy",
+    "high-protein",
+    "budget"
+   ],
+   "seasons": [
+    "summer"
+   ],
+   "ingredients": [
+    {
+     "id": "sattu",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "cup",
+     "note": "chilled"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "roasted_cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "optional": true
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "very finely chopped, traditional",
+     "optional": true
+    },
+    {
+     "id": "ice",
+     "qty": 4,
+     "unit": "piece",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the sattu with 1/2 cup water to a smooth, lump-free paste."
+    },
+    {
+     "text": "Whisk in the rest of the water until frothy."
+    },
+    {
+     "text": "Add the lemon juice, cumin, black salt, chilli, mint and onion and stir well."
+    },
+    {
+     "text": "Pour over ice and serve at once, stirring before each sip as the sattu settles."
+    }
+   ],
+   "tips": [
+    "For a sweet version, skip the salt, chilli and onion and stir in jaggery dissolved in water."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#D8C29A",
+     "#6E9E3F"
+    ]
+   }
+  },
+  {
+   "id": "thekua",
+   "title": "Thekua",
+   "country": "IN",
+   "cuisine": "bihari",
+   "course": "dessert",
+   "description": "Crunchy fried wheat-and-jaggery cookies pressed with patterned moulds, scented with fennel and coconut.",
+   "story": "Thekua is the essential prasad of Chhath Puja, when it is offered to the setting and rising sun at riverbanks across Bihar. Families make it in large batches, pressing each piece on a carved wooden mould, and share it for days.",
+   "servings": 12,
+   "prepMin": 25,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "fried",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "chhath",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "atta",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "jaggery",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "grated"
+    },
+    {
+     "id": "water",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "ghee",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "melted, for the dough"
+    },
+    {
+     "id": "desiccated_coconut",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "fennel_seeds",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 500,
+     "unit": "ml",
+     "note": "or oil, for frying",
+     "group": "To fry"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm the water and jaggery until the jaggery dissolves completely. Cool to lukewarm."
+    },
+    {
+     "text": "Mix the atta, coconut, fennel and cardamom, then rub in the 4 tbsp melted ghee until it holds when squeezed."
+    },
+    {
+     "text": "Add the jaggery water gradually and knead into a firm, tight dough. Rest 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Take a lemon-sized ball, flatten it to 1 cm thick and press onto a thekua mould (or mark with a fork) to imprint the pattern."
+    },
+    {
+     "text": "Heat the ghee to medium-low and fry 4–5 thekuas at a time for 7–8 minutes, turning, until deep brown and crisp.",
+     "timerSec": 450
+    },
+    {
+     "text": "Drain and cool completely; they crisp up as they cool. Store airtight for up to two weeks."
+    }
+   ],
+   "tips": [
+    "Frying slowly on low heat cooks the thick centre through and gives the crunch.",
+    "Jain-friendly as written."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#8B4A1C",
+     "#C98A4A",
+     "#F3E6C9"
+    ]
+   }
+  },
+  {
+   "id": "dal-pitha",
+   "title": "Dal Pitha",
+   "country": "IN",
+   "cuisine": "bihari",
+   "course": "snack",
+   "description": "Bihar's 'dumplings': thin rice-flour shells filled with spiced chana dal paste, steamed and tempered.",
+   "story": "Dal pitha, sometimes called the momo of Bihar, is a homely dish of rice-flour parcels filled with a spiced lentil paste. Leftover pithas are sliced and tempered the next morning.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "steamed",
+    "healthy",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chana_dal",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "soaked 3 hours",
+     "group": "Filling"
+    },
+    {
+     "id": "garlic",
+     "qty": 5,
+     "unit": "piece",
+     "group": "Filling"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Filling"
+    },
+    {
+     "id": "green_chili",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Filling"
+    },
+    {
+     "id": "ajwain",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "rice_flour",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "cup",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "mustard_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the dal and grind coarsely with the garlic, ginger, chillies, ajwain, cumin, turmeric and salt without water."
+    },
+    {
+     "text": "Bring the water and salt to a boil, add the rice flour, stir into a lump, cover and rest 5 minutes off the heat. Knead into a smooth, soft dough while warm.",
+     "timerSec": 300
+    },
+    {
+     "text": "Take lime-sized balls, press into thin 8 cm discs, place a spoon of filling on each and fold into half-moons, pinching the edges shut."
+    },
+    {
+     "text": "Steam the pithas over boiling water for 15–18 minutes until the shells turn glossy and the filling is firm.",
+     "timerSec": 1020
+    },
+    {
+     "text": "Heat the mustard oil, crackle the mustard seeds and red chillies and pour over the pithas, or toss them in the pan for 2 minutes to crisp.",
+     "timerSec": 120
+    },
+    {
+     "text": "Garnish with coriander and serve hot with tomato or coriander chutney."
+    }
+   ],
+   "tips": [
+    "Some families boil the pithas in water instead of steaming, then serve them in the cooking liquid."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3EEDF",
+     "#E0B23C",
+     "#3E7B27"
+    ]
+   }
+  },
+  {
+   "id": "champaran-mutton",
+   "title": "Champaran Mutton",
+   "country": "IN",
+   "cuisine": "bihari",
+   "course": "main",
+   "description": "Mutton sealed in a clay pot with mustard oil, whole garlic bulbs and spices and cooked slowly in its own juices.",
+   "story": "Champaran meat, also called ahuna or handi meat, comes from the Champaran region of north-west Bihar. The meat is cooked with no added water in an earthen pot sealed with dough and set over embers, and whole heads of garlic go in unpeeled.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 100,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "one-pot",
+    "festive",
+    "high-protein"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "mutton",
+     "qty": 1,
+     "unit": "kg",
+     "note": "curry cut with some fat"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 30,
+     "unit": "piece",
+     "note": "about 3 small whole bulbs, unpeeled, tops trimmed"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "curd",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "kashmiri_chili_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "meat_masala",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "black_cardamom",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "cloves",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "atta",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "dough to seal the lid",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the mutton with the onions, ginger-garlic paste, curd, powdered spices, whole spices, dried chillies, salt and half the mustard oil. Tuck in the garlic bulbs and marinate 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Heat the remaining mustard oil in a clay handi or heavy pot until it smokes lightly, then lower the heat."
+    },
+    {
+     "text": "Add everything to the pot and stir well. Cover with the lid and seal the rim with a rope of atta dough, or use a tight lid with foil underneath."
+    },
+    {
+     "text": "Cook on low heat for 80–90 minutes, picking up the pot and shaking it every 15 minutes instead of opening it.",
+     "timerSec": 5100
+    },
+    {
+     "text": "Break the seal: the mutton should be very tender in a thick, oily gravy and the garlic soft enough to squeeze."
+    },
+    {
+     "text": "Serve with rice or roti, squeezing the soft garlic cloves over the meat."
+    }
+   ],
+   "tips": [
+    "Shaking rather than stirring keeps the seal intact so the meat cooks in its own steam.",
+    "On a gas stove, set the pot on a flat tawa to spread the heat."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#6B2A12",
+     "#A9531E",
+     "#EFE3C6"
+    ]
+   }
+  },
+  {
+   "id": "kadhi-bari",
+   "title": "Kadhi Bari",
+   "country": "IN",
+   "cuisine": "bihari",
+   "course": "main",
+   "description": "Tangy yoghurt-besan kadhi with soft fried gram-flour fritters, tempered in mustard oil with fenugreek and chillies.",
+   "story": "Kadhi bari is a Bihari weekend lunch, especially loved with rice. The baris are soft gram-flour fritters that soak up the sour kadhi, which is sharper and more mustard-scented than its western Indian cousins.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "comfort",
+    "fried"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "besan",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Bari"
+    },
+    {
+     "id": "ajwain",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Bari"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Bari"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Bari"
+    },
+    {
+     "id": "water",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Bari"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 400,
+     "unit": "ml",
+     "note": "for frying",
+     "group": "Bari"
+    },
+    {
+     "id": "curd",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "sour",
+     "group": "Kadhi"
+    },
+    {
+     "id": "besan",
+     "qty": 4,
+     "unit": "tbsp",
+     "group": "Kadhi"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "cup",
+     "group": "Kadhi"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Kadhi"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Kadhi"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Kadhi"
+    },
+    {
+     "id": "mustard_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    },
+    {
+     "id": "dried_red_chili",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Tempering"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Tempering"
+    },
+    {
+     "id": "red_chili_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Tempering"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the bari ingredients (except oil) into a thick batter and beat by hand for 3–4 minutes until light and airy."
+    },
+    {
+     "text": "Heat the mustard oil until it smokes, lower to medium and drop in spoonfuls of batter. Fry 3–4 minutes until golden and cooked through. Drain.",
+     "timerSec": 210
+    },
+    {
+     "text": "Whisk the curd, besan, water, turmeric, ginger-garlic paste and salt until smooth."
+    },
+    {
+     "text": "Heat 2 tbsp mustard oil in a pot, crackle the fenugreek and cumin, add the chillies, bay leaf and onion and fry 3 minutes until soft.",
+     "timerSec": 180
+    },
+    {
+     "text": "Pour in the curd mixture and bring to a boil, stirring constantly. Simmer 15–20 minutes, stirring occasionally, until thickened and no longer raw-tasting.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Add the baris and simmer 5 minutes so they soak up the kadhi. Finish with a pinch of chilli powder sizzled in a little oil and serve with rice.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Soak the fried baris in warm water for 5 minutes first if you like them extra soft."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F0D06A",
+     "#C98B3C",
+     "#9B2A1A"
+    ]
+   }
+  },
+  {
+   "id": "bihari-malpua",
+   "title": "Bihari Malpua",
+   "country": "IN",
+   "cuisine": "bihari",
+   "course": "dessert",
+   "description": "Lacy-edged, fennel-scented sweet pancakes fried in ghee and dipped in syrup, a Holi treat.",
+   "story": "In Bihar no Holi is complete without malpua, made in big batches and served with mutton curry or rabdi. The batter is sweetened before frying and flavoured with fennel and cardamom.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "fried",
+    "festive"
+   ],
+   "seasons": [
+    "holi"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "atta",
+     "qty": 0.25,
+     "unit": "cup"
+    },
+    {
+     "id": "semolina",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "milk",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "banana",
+     "qty": 1,
+     "unit": "piece",
+     "note": "ripe, mashed",
+     "optional": true
+    },
+    {
+     "id": "fennel_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "lightly crushed"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "for frying"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Syrup"
+    },
+    {
+     "id": "water",
+     "qty": 0.5,
+     "unit": "cup",
+     "group": "Syrup"
+    },
+    {
+     "id": "pistachios",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "slivered",
+     "group": "Syrup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the maida, atta, semolina, milk, 2 tbsp sugar, banana, fennel and cardamom into a smooth batter that flows like thick cream. Rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Boil the sugar and water for 5 minutes into a slightly sticky syrup; keep warm.",
+     "timerSec": 300
+    },
+    {
+     "text": "Heat the ghee in a shallow pan to medium. Pour in a ladle of batter from a height so it spreads into a 10 cm round."
+    },
+    {
+     "text": "Fry 2 minutes per side, spooning ghee over the top, until the edges are lacy and crisp and the centre is golden.",
+     "timerSec": 240
+    },
+    {
+     "text": "Drain, dip in the warm syrup for 1 minute and lift onto a plate.",
+     "timerSec": 60
+    },
+    {
+     "text": "Serve warm, scattered with pistachios, with rabdi if you like."
+    }
+   ],
+   "tips": [
+    "If the malpua breaks, the batter is too thin; whisk in a spoon of maida."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#B5651E",
+     "#E9B44C",
+     "#7BA05B"
+    ]
+   }
+  }
+ ]
+}

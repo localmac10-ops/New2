@@ -1,0 +1,788 @@
+{
+ "cuisine": "dutch",
+ "recipes": [
+  {
+   "id": "boerenkool-stamppot",
+   "title": "Boerenkool Stamppot",
+   "country": "NL",
+   "cuisine": "dutch",
+   "course": "main",
+   "description": "Creamy mashed potatoes with finely chopped kale, served with smoked sausage and gravy.",
+   "story": "Stamppot, mashed potatoes with vegetables, is the classic Dutch winter dinner. The kale version is traditionally served with rookworst, a smoked sausage, and a well of gravy in the middle.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "budget"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 1200,
+     "unit": "g",
+     "note": "floury, peeled and chunked"
+    },
+    {
+     "id": "kale",
+     "qty": 500,
+     "unit": "g",
+     "note": "stalks removed, finely chopped"
+    },
+    {
+     "id": "smoked_sausage",
+     "qty": 2,
+     "unit": "piece",
+     "note": "about 250 g each, rookworst"
+    },
+    {
+     "id": "milk",
+     "qty": 150,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "id": "bacon",
+     "qty": 100,
+     "unit": "g",
+     "note": "diced and fried crisp",
+     "optional": true
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "to serve"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the potatoes in a large pot with water just to cover and a pinch of salt. Pile the kale on top, cover and boil until the potatoes are tender.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Meanwhile heat the sausage in barely simmering water for 20 minutes without boiling, so it does not split.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Drain the potatoes and kale well and mash together with the butter and warm milk until fluffy."
+    },
+    {
+     "text": "Fold in the bacon if using and season with nutmeg, salt and plenty of pepper."
+    },
+    {
+     "text": "Slice the sausage and serve on top of the stamppot with mustard and gravy."
+    }
+   ],
+   "tips": [
+    "Dutch cooks often stir in a splash of vinegar or some pickled onions at the end."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#5E7A3A",
+     "#EDE2C2",
+     "#8A3A22"
+    ]
+   }
+  },
+  {
+   "id": "erwtensoep",
+   "title": "Erwtensoep (Dutch Split Pea Soup)",
+   "country": "NL",
+   "cuisine": "dutch",
+   "course": "soup",
+   "description": "A soup so thick a spoon stands up in it, loaded with pork, smoked sausage and root vegetables.",
+   "story": "Erwtensoep, also called snert, is the Dutch winter soup par excellence, traditionally eaten after ice skating. A good snert is said to be thick enough for a spoon to stand upright.",
+   "servings": 8,
+   "prepMin": 25,
+   "cookMin": 150,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "make-ahead",
+    "budget"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "yellow_split_peas",
+     "qty": 500,
+     "unit": "g",
+     "note": "green split peas preferred, rinsed"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "pork_ribs",
+     "qty": 400,
+     "unit": "g",
+     "note": "or a pork hock"
+    },
+    {
+     "id": "bacon",
+     "qty": 150,
+     "unit": "g",
+     "note": "in one piece"
+    },
+    {
+     "id": "smoked_sausage",
+     "qty": 1,
+     "unit": "piece",
+     "note": "rookworst"
+    },
+    {
+     "id": "leek",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "celery",
+     "qty": 3,
+     "unit": "piece",
+     "note": "diced, or a piece of celeriac"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "parsley",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the split peas, water, ribs and bacon in a large pot and bring to a boil, skimming off the foam."
+    },
+    {
+     "text": "Simmer gently, partly covered, stirring regularly so it does not stick, for 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Add the leeks, celery, carrot, onion and potato and simmer until the peas have dissolved and the soup is very thick.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Lift out the ribs and bacon, remove the meat from the bones, dice and return to the pot."
+    },
+    {
+     "text": "Slice the sausage, add it and heat through for 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Season, stir in the parsley and serve with rye bread topped with bacon."
+    }
+   ],
+   "tips": [
+    "The soup thickens further as it cools and is best the next day."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#8A9A3A",
+     "#8A3A22",
+     "#D9C88A"
+    ]
+   }
+  },
+  {
+   "id": "poffertjes",
+   "title": "Poffertjes",
+   "country": "NL",
+   "cuisine": "dutch",
+   "course": "snack",
+   "description": "Tiny fluffy yeast pancakes dripping with butter and dusted with powdered sugar.",
+   "story": "Poffertjes are a favourite treat at Dutch fairs and markets, cooked in special cast-iron pans with dozens of shallow hollows. The batter traditionally includes buckwheat flour.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "kid-friendly",
+    "street-food",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 125,
+     "unit": "g"
+    },
+    {
+     "id": "kuttu_atta",
+     "qty": 125,
+     "unit": "g",
+     "note": "buckwheat flour"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "id": "milk",
+     "qty": 350,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "butter",
+     "qty": 60,
+     "unit": "g",
+     "note": "melted, for the pan and to serve"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 4,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the yeast into the warm milk with the sugar and leave 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Whisk with both flours, the egg and salt to a smooth, thick batter. Cover and leave in a warm place until bubbly.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Heat a poffertjes pan (or an aebleskiver pan, or a heavy frying pan) over medium heat and brush with butter."
+    },
+    {
+     "text": "Spoon or pipe the batter into the hollows, about two-thirds full; in a flat pan, drop small coin-sized spoonfuls."
+    },
+    {
+     "text": "When the top is bubbly and the underside golden, flip each one with a fork and cook the other side, about 1 minute each.",
+     "timerSec": 90
+    },
+    {
+     "text": "Pile on plates, top with a knob of butter and dust generously with powdered sugar."
+    }
+   ],
+   "tips": [
+    "A squeeze bottle makes filling the hollows quick and neat."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A3A",
+     "#FFFFFF",
+     "#F3E3B5"
+    ]
+   }
+  },
+  {
+   "id": "appeltaart",
+   "title": "Dutch Apple Pie (Appeltaart)",
+   "country": "NL",
+   "cuisine": "dutch",
+   "course": "dessert",
+   "description": "A tall, cake-like pie packed with cinnamon apples and raisins under a lattice top.",
+   "story": "Appeltaart has been baked in the Netherlands for centuries and appears in Golden Age still-life paintings. Dutch cafés serve it with a generous dollop of whipped cream.",
+   "servings": 10,
+   "prepMin": 40,
+   "cookMin": 70,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "festive"
+   ],
+   "seasons": [
+    "autumn",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 400,
+     "unit": "g",
+     "group": "Pastry"
+    },
+    {
+     "id": "butter",
+     "qty": 250,
+     "unit": "g",
+     "note": "cold, cubed",
+     "group": "Pastry"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 175,
+     "unit": "g",
+     "group": "Pastry"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Pastry"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Pastry"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only",
+     "group": "Pastry"
+    },
+    {
+     "id": "apple",
+     "qty": 1500,
+     "unit": "g",
+     "note": "tart apples, peeled and diced",
+     "group": "Filling"
+    },
+    {
+     "id": "sugar",
+     "qty": 80,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "raisins",
+     "qty": 75,
+     "unit": "g",
+     "note": "soaked in hot water",
+     "group": "Filling"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Filling"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten, for glazing",
+     "group": "To finish"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 250,
+     "unit": "ml",
+     "note": "whipped",
+     "optional": true,
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the butter into the flour, brown sugar, salt and zest, then work in the egg to a smooth dough. Wrap and chill 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Toss the apples with the sugar, cinnamon, drained raisins and lemon juice."
+    },
+    {
+     "text": "Heat the oven to 175 C and butter a 24 cm springform tin."
+    },
+    {
+     "text": "Roll out two-thirds of the dough and line the base and sides of the tin. Sprinkle the base with breadcrumbs to soak up the juice."
+    },
+    {
+     "text": "Pile in the apples and press down lightly."
+    },
+    {
+     "text": "Roll the remaining dough, cut into strips and lay them across in a lattice. Brush with egg."
+    },
+    {
+     "text": "Bake until deep golden and the apples are tender.",
+     "timerSec": 4200
+    },
+    {
+     "text": "Cool in the tin for at least 1 hour and serve with whipped cream."
+    }
+   ],
+   "tips": [
+    "A mix of tart and sweet apples gives the best texture and flavour."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A3A",
+     "#E9D29A",
+     "#7A4A2A"
+    ]
+   }
+  },
+  {
+   "id": "bitterballen",
+   "title": "Bitterballen",
+   "country": "NL",
+   "cuisine": "dutch",
+   "course": "snack",
+   "description": "Crisp crumbed balls with a molten, savoury beef ragout centre, served with mustard.",
+   "story": "Bitterballen are the classic Dutch bar snack, served with mustard alongside a beer or a small glass of jenever. The name refers to the bitters they were originally eaten with.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 150,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "party",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 400,
+     "unit": "g",
+     "note": "stewing beef"
+    },
+    {
+     "id": "water",
+     "qty": 750,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "halved"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "butter",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "id": "maida",
+     "qty": 70,
+     "unit": "g"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "maida",
+     "qty": 50,
+     "unit": "g",
+     "group": "Coating"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "beaten",
+     "group": "Coating"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 150,
+     "unit": "g",
+     "group": "Coating"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "l",
+     "note": "for frying",
+     "group": "Coating"
+    },
+    {
+     "id": "prepared_mustard",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "to serve",
+     "group": "Coating"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the beef with the water, onion, bay and a pinch of salt until very tender.",
+     "timerSec": 7200
+    },
+    {
+     "text": "Lift out the beef and shred finely. Strain and measure 500 ml of the broth."
+    },
+    {
+     "text": "Melt the butter over medium heat, stir in the flour and cook 2 minutes, then whisk in the broth gradually to make a very thick sauce. Cook 3 minutes.",
+     "timerSec": 180
+    },
+    {
+     "text": "Stir in the beef, parsley and nutmeg and season well. Spread in a dish, cover and chill until firm, at least 3 hours.",
+     "timerSec": 10800
+    },
+    {
+     "text": "With wet hands roll the ragout into walnut-sized balls."
+    },
+    {
+     "text": "Roll in flour, dip in egg, roll in breadcrumbs, then dip in egg and crumbs again. Chill 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Fry in oil at 180 C in batches until golden brown, about 4 minutes.",
+     "timerSec": 240
+    },
+    {
+     "text": "Drain and serve hot with mustard for dipping."
+    }
+   ],
+   "tips": [
+    "The double coating stops the ragout bursting out in the hot oil."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#A0612E",
+     "#E9B65A",
+     "#F2D24B"
+    ]
+   }
+  },
+  {
+   "id": "oliebollen",
+   "title": "Oliebollen",
+   "country": "NL",
+   "cuisine": "dutch",
+   "course": "snack",
+   "description": "Puffy deep-fried yeast dumplings dotted with raisins and apple, dredged in powdered sugar.",
+   "story": "Oliebollen, literally oil balls, are the traditional Dutch treat for New Year's Eve, sold from stalls all through December. They are eaten warm and heavily dusted with powdered sugar.",
+   "servings": 20,
+   "prepMin": 20,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "festive",
+    "sweet",
+    "party"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "id": "milk",
+     "qty": 450,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "raisins",
+     "qty": 150,
+     "unit": "g",
+     "note": "soaked and drained"
+    },
+    {
+     "id": "apple",
+     "qty": 1,
+     "unit": "piece",
+     "note": "peeled and finely diced"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "zest only"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1.5,
+     "unit": "l",
+     "note": "for frying"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 100,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the yeast into the warm milk and leave 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Beat with the flour, egg, sugar and salt into a smooth, sticky batter, about 5 minutes."
+    },
+    {
+     "text": "Fold in the raisins, apple and lemon zest. Cover and leave in a warm place until doubled.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Heat the oil in a deep pan to 180 C."
+    },
+    {
+     "text": "Dip two spoons in oil, scoop a ball of batter with one and push it off into the oil with the other."
+    },
+    {
+     "text": "Fry a few at a time, turning, until deep golden all over, about 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Drain on paper, then dust generously with powdered sugar and eat warm."
+    }
+   ],
+   "tips": [
+    "Test one first and cut it open; the centre should be fully cooked."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#B8782E",
+     "#FFFFFF",
+     "#5A3A22"
+    ]
+   }
+  }
+ ]
+}

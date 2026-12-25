@@ -1,0 +1,582 @@
+[
+  {
+    "id": "punjabi",
+    "name": "Punjabi",
+    "country": "IN",
+    "region": "Punjab",
+    "description": "Robust, buttery cooking from the wheat fields of the north, with tandoor-baked breads, creamy dals and tomato-rich curries. Think dal makhani, sarson ka saag with makki roti, and chole with bhature."
+  },
+  {
+    "id": "mughlai",
+    "name": "Mughlai",
+    "country": "IN",
+    "region": "Delhi",
+    "description": "Rich royal-court cooking that slow-braises meat in yogurt, cream, nuts and saffron. Kormas, nihari, kebabs and layered biryanis are its signatures."
+  },
+  {
+    "id": "awadhi",
+    "name": "Awadhi",
+    "country": "IN",
+    "region": "Lucknow",
+    "description": "Refined Lucknowi cooking known for dum, the slow sealed-pot method that gently melds aromas. Silky galouti kebabs, delicate kormas and fragrant pulao define it."
+  },
+  {
+    "id": "rajasthani",
+    "name": "Rajasthani",
+    "country": "IN",
+    "region": "Rajasthan",
+    "description": "Desert cooking that relies on lentils, gram flour, dried beans and ghee to make long-lasting, flavourful dishes. Dal baati churma, gatte ki sabzi and fiery laal maas are classics."
+  },
+  {
+    "id": "gujarati",
+    "name": "Gujarati",
+    "country": "IN",
+    "region": "Gujarat",
+    "description": "Largely vegetarian cooking with a gentle sweet, sour and spicy balance, often from jaggery and kokum. Steamed snacks like dhokla and khandvi sit beside dal, kadhi and the generous thali."
+  },
+  {
+    "id": "maharashtrian",
+    "name": "Maharashtrian",
+    "country": "IN",
+    "region": "Maharashtra",
+    "description": "Cooking that ranges from mild home-style varan bhaat to fiery Kolhapuri curries, often seasoned with goda masala and peanuts. Misal pav, vada pav and puran poli are much-loved favourites."
+  },
+  {
+    "id": "goan",
+    "name": "Goan",
+    "country": "IN",
+    "region": "Goa",
+    "description": "Coastal cooking where coconut, kokum and vinegar meet Portuguese influence. Tangy vindaloo, xacuti, fish curry rice and the layered dessert bebinca are signatures."
+  },
+  {
+    "id": "bengali",
+    "name": "Bengali",
+    "country": "IN",
+    "region": "West Bengal",
+    "description": "Subtle, layered cooking built on mustard oil, mustard paste and panch phoron, with river fish at its heart. Shorshe ilish, kosha mangsho and milk sweets like rosogolla and mishti doi are beloved."
+  },
+  {
+    "id": "odia",
+    "name": "Odia",
+    "country": "IN",
+    "region": "Odisha",
+    "description": "Gently spiced cooking with little oil, focused on rice, lentils, vegetables and seafood. Dalma, pakhala bhata and chhena poda, a baked cheese sweet, are signatures."
+  },
+  {
+    "id": "bihari",
+    "name": "Bihari",
+    "country": "IN",
+    "region": "Bihar",
+    "description": "Earthy, rustic cooking that makes generous use of roasted gram flour called sattu and mustard oil. Litti chokha, sattu paratha and thekua are classic dishes."
+  },
+  {
+    "id": "kashmiri",
+    "name": "Kashmiri",
+    "country": "IN",
+    "region": "Kashmir",
+    "description": "Aromatic cooking that uses fennel, dried ginger and deep red Kashmiri chili for colour without fierce heat. Rogan josh, yakhni and dum aloo are hallmarks of the region's festive wazwan feast."
+  },
+  {
+    "id": "hyderabadi",
+    "name": "Hyderabadi",
+    "country": "IN",
+    "region": "Telangana",
+    "description": "A blend of Mughlai richness and Deccan spice, famous for its layered dum biryani. Haleem, mirchi ka salan and double ka meetha are signature dishes."
+  },
+  {
+    "id": "andhra",
+    "name": "Andhra",
+    "country": "IN",
+    "region": "Andhra Pradesh",
+    "description": "Some of India's spiciest cooking, bright with red and green chilies, tamarind and sesame. Gongura pickle, pesarattu and fiery pappu are signature dishes."
+  },
+  {
+    "id": "tamil",
+    "name": "Tamil",
+    "country": "IN",
+    "region": "Tamil Nadu",
+    "description": "Rice-based cooking full of tamarind, lentils, curry leaves and tempered mustard seeds. Sambar, rasam, idli, dosa and pongal are everyday classics."
+  },
+  {
+    "id": "chettinad",
+    "name": "Chettinad",
+    "country": "IN",
+    "region": "Tamil Nadu",
+    "description": "Bold, peppery cooking from the Chettiar community, using freshly roasted and ground spices like star anise, kalpasi and black pepper. Chettinad chicken and kuzhambu curries are its best-known dishes."
+  },
+  {
+    "id": "kerala",
+    "name": "Kerala",
+    "country": "IN",
+    "region": "Kerala",
+    "description": "Coconut-rich coastal cooking with curry leaves, black pepper and coconut oil. Appam with stew, fish moilee, avial and the festive sadya feast on a banana leaf are signatures."
+  },
+  {
+    "id": "udupi",
+    "name": "Udupi & Karnataka",
+    "country": "IN",
+    "region": "Karnataka",
+    "description": "Temple-born vegetarian cooking from coastal Karnataka, alongside the wider dishes of the state. Crisp dosas, rasam, bisi bele bath and coconut-based curries are hallmarks."
+  },
+  {
+    "id": "northeast-indian",
+    "name": "Northeast Indian",
+    "country": "IN",
+    "region": "Northeast",
+    "description": "Light, herb-forward cooking that features fermented bamboo shoot, smoked meats and fiery local chilies. Steamed momos, thukpa, Assamese fish tenga and Naga pork dishes are signatures."
+  },
+  {
+    "id": "sindhi",
+    "name": "Sindhi",
+    "country": "IN",
+    "region": "Sindhi community",
+    "description": "Hearty home cooking of the Sindhi community, with a fondness for gram flour, tamarind and deep-fried breads. Sindhi kadhi, sai bhaji and dal pakwan are much loved."
+  },
+  {
+    "id": "parsi",
+    "name": "Parsi",
+    "country": "IN",
+    "region": "Parsi community",
+    "description": "Comforting cooking that blends Persian roots with Gujarati and coastal Indian flavours, often balancing sweet and sour. Dhansak, patra ni machhi and egg dishes like akuri are signatures."
+  },
+  {
+    "id": "indo-chinese",
+    "name": "Indo-Chinese",
+    "country": "IN",
+    "region": "Kolkata & Mumbai",
+    "description": "A bold Indian take on Chinese cooking, with soy sauce, chili, garlic and vinegar tossed over high heat. Chilli chicken, gobi manchurian and hakka noodles are favourites."
+  },
+  {
+    "id": "indian-street",
+    "name": "Indian Street Food",
+    "country": "IN",
+    "region": "Pan-India",
+    "description": "Tangy, crunchy, spicy snacks served from carts and stalls across the country. Pani puri, bhel puri, pav bhaji, samosa and chaat layered with chutneys are icons."
+  },
+  {
+    "id": "pakistani",
+    "name": "Pakistani",
+    "country": "PK",
+    "description": "Hearty cooking built on wheat breads, slow-cooked meat curries and fragrant rice. Biryani, karahi, nihari and charcoal-grilled seekh kebabs are signatures."
+  },
+  {
+    "id": "bangladeshi",
+    "name": "Bangladeshi",
+    "country": "BD",
+    "description": "Rice and fish cooking with mustard oil, green chilies and panch phoron. Bhuna curries, bhorta mashes and festive kacchi biryani are well-loved."
+  },
+  {
+    "id": "sri-lankan",
+    "name": "Sri Lankan",
+    "country": "LK",
+    "description": "Coconut-rich, spicy cooking with dark roasted curry powders, curry leaves and pandan. Rice and curry, hoppers, kottu roti and pol sambol are classics."
+  },
+  {
+    "id": "nepali",
+    "name": "Nepali",
+    "country": "NP",
+    "description": "Wholesome Himalayan cooking centred on dal bhat with vegetable curries and tangy achar. Momo dumplings, thukpa and dishes seasoned with timur pepper are signatures."
+  },
+  {
+    "id": "afghan",
+    "name": "Afghan",
+    "country": "AF",
+    "description": "Gently spiced cooking known for its fragrant rice and filled dumplings. Kabuli pulao with carrots and raisins, mantu, bolani flatbreads and kebabs are classics."
+  },
+  {
+    "id": "sichuan",
+    "name": "Sichuan",
+    "country": "CN",
+    "region": "Sichuan",
+    "description": "Bold, fiery cooking famous for the numbing-and-hot mala flavour of Sichuan pepper and dried chilies. Mapo tofu, kung pao chicken and dan dan noodles are signatures."
+  },
+  {
+    "id": "cantonese",
+    "name": "Cantonese",
+    "country": "CN",
+    "region": "Guangdong",
+    "description": "Delicate cooking that prizes freshness, steaming and quick stir-frying to keep natural flavours. Dim sum, char siu, steamed fish and wonton noodle soup are hallmarks."
+  },
+  {
+    "id": "northern-chinese",
+    "name": "Northern Chinese",
+    "country": "CN",
+    "region": "North China",
+    "description": "Wheat-based cooking with hand-pulled noodles, dumplings and steamed buns. Jiaozi, roast duck, scallion pancakes and hearty braised dishes are classics."
+  },
+  {
+    "id": "japanese",
+    "name": "Japanese",
+    "country": "JP",
+    "description": "Seasonal, precise cooking built on rice, dashi broth, soy sauce and miso. Sushi, ramen, tempura, teriyaki and comforting donburi bowls are signatures."
+  },
+  {
+    "id": "korean",
+    "name": "Korean",
+    "country": "KR",
+    "description": "Bold fermented flavours from kimchi, gochujang and doenjang, served with rice and many side dishes. Bibimbap, bulgogi, kimchi jjigae and tteokbokki are favourites."
+  },
+  {
+    "id": "taiwanese",
+    "name": "Taiwanese",
+    "country": "TW",
+    "description": "Night-market cooking rich in soy-braised meats, noodles and crispy snacks. Beef noodle soup, braised pork rice, scallion pancakes and popcorn chicken are icons."
+  },
+  {
+    "id": "thai",
+    "name": "Thai",
+    "country": "TH",
+    "description": "Vibrant cooking that balances sweet, sour, salty and hot with fish sauce, lime, palm sugar and chili. Green curry, tom yum, pad thai and som tam papaya salad are signatures."
+  },
+  {
+    "id": "vietnamese",
+    "name": "Vietnamese",
+    "country": "VN",
+    "description": "Fresh, herb-laden cooking with fish sauce, lime and rice noodles. Pho, banh mi, fresh spring rolls and bun cha are classics."
+  },
+  {
+    "id": "indonesian",
+    "name": "Indonesian",
+    "country": "ID",
+    "description": "Spice-paste cooking rich with chili, shallot, coconut and peanut. Nasi goreng, satay with peanut sauce, gado-gado and slow-cooked rendang are signatures."
+  },
+  {
+    "id": "malaysian",
+    "name": "Malaysian",
+    "country": "MY",
+    "description": "A fusion of Malay, Chinese and Indian flavours using coconut, shrimp paste, tamarind and pandan. Nasi lemak, laksa, satay and roti canai are favourites."
+  },
+  {
+    "id": "singaporean",
+    "name": "Singaporean",
+    "country": "SG",
+    "description": "Hawker-centre cooking that blends Chinese, Malay, Indian and Peranakan traditions. Hainanese chicken rice, chili crab, laksa and char kway teow are icons."
+  },
+  {
+    "id": "filipino",
+    "name": "Filipino",
+    "country": "PH",
+    "description": "Sour-salty-sweet cooking that leans on vinegar, soy sauce and calamansi. Adobo, sinigang, pancit and lumpia are household classics."
+  },
+  {
+    "id": "burmese",
+    "name": "Burmese",
+    "country": "MM",
+    "description": "Oil-rich curries and bright salads seasoned with fish sauce, turmeric and fermented tea leaves. Mohinga, tea-leaf salad and coconut noodle soup ohn no khao swe are signatures."
+  },
+  {
+    "id": "cambodian",
+    "name": "Cambodian",
+    "country": "KH",
+    "description": "Gently balanced cooking seasoned with kroeung herb paste, prahok and fresh herbs. Fish amok, lok lak and kuy teav noodle soup are classics."
+  },
+  {
+    "id": "lebanese",
+    "name": "Lebanese",
+    "country": "LB",
+    "description": "Bright cooking full of olive oil, lemon, garlic, sumac and fresh herbs, often served as shared mezze. Hummus, tabbouleh, fattoush, kibbeh and shawarma are signatures."
+  },
+  {
+    "id": "turkish",
+    "name": "Turkish",
+    "country": "TR",
+    "description": "Varied cooking that ranges from charcoal kebabs to olive-oil vegetables and flaky pastries. Döner, köfte, lahmacun, menemen and baklava are favourites."
+  },
+  {
+    "id": "persian",
+    "name": "Persian",
+    "country": "IR",
+    "description": "Elegant cooking with saffron, dried lime, pomegranate and fresh herbs in a sweet-sour balance. Tahdig rice, ghormeh sabzi, fesenjan and kebab koobideh are signatures."
+  },
+  {
+    "id": "syrian",
+    "name": "Syrian",
+    "country": "SY",
+    "description": "Levantine cooking rich with Aleppo pepper, pomegranate molasses and warm spices. Kibbeh, muhammara, fattet hummus and shish barak are classics."
+  },
+  {
+    "id": "iraqi",
+    "name": "Iraqi",
+    "country": "IQ",
+    "description": "Hearty cooking featuring rice, slow stews, dried lime and dates. Masgouf grilled fish, dolma, kubba and quzi with rice are signatures."
+  },
+  {
+    "id": "jordanian",
+    "name": "Jordanian",
+    "country": "JO",
+    "description": "Bedouin-rooted Levantine cooking with lamb, yogurt, olive oil and za'atar. Mansaf, maqluba and musakhan flatbread with sumac onions are classics."
+  },
+  {
+    "id": "yemeni",
+    "name": "Yemeni",
+    "country": "YE",
+    "description": "Aromatic cooking seasoned with hawaij spice and fiery zhug relish. Mandi rice, saltah stew, fahsa and honey-drenched bint al sahn are signatures."
+  },
+  {
+    "id": "emirati",
+    "name": "Emirati",
+    "country": "AE",
+    "description": "Gulf cooking that perfumes rice and meat with saffron, cardamom and dried lime. Machboos, harees, balaleet and luqaimat dumplings are traditional favourites."
+  },
+  {
+    "id": "moroccan",
+    "name": "Moroccan",
+    "country": "MA",
+    "description": "Fragrant cooking built on spice blends like ras el hanout, preserved lemon and slow simmering. Tagines, couscous, harira soup and pastilla are signatures."
+  },
+  {
+    "id": "egyptian",
+    "name": "Egyptian",
+    "country": "EG",
+    "description": "Hearty, largely plant-based cooking with fava beans, lentils, rice and garlic. Koshari, ful medames, ta'ameya and molokhia are classics."
+  },
+  {
+    "id": "tunisian",
+    "name": "Tunisian",
+    "country": "TN",
+    "description": "Spirited Mediterranean cooking fired up with harissa, caraway and olive oil. Shakshuka, lablabi chickpea soup, brik pastries and fish couscous are signatures."
+  },
+  {
+    "id": "ethiopian",
+    "name": "Ethiopian",
+    "country": "ET",
+    "description": "Richly spiced stews seasoned with berbere and niter kibbeh, served on tangy teff injera. Doro wat, misir wat and shiro are classics, with many vegan fasting dishes."
+  },
+  {
+    "id": "nigerian",
+    "name": "Nigerian",
+    "country": "NG",
+    "description": "Bold cooking with tomato-pepper bases, palm oil and smoky spice. Jollof rice, egusi soup, pepper soup and suya are favourites."
+  },
+  {
+    "id": "ghanaian",
+    "name": "Ghanaian",
+    "country": "GH",
+    "description": "Comforting cooking built on cassava, plantain, yam and peanut-rich soups. Groundnut soup with fufu, red-red bean stew, waakye and kelewele are signatures."
+  },
+  {
+    "id": "senegalese",
+    "name": "Senegalese",
+    "country": "SN",
+    "description": "Fragrant West African cooking with fish, rice, onions and peanuts. Thieboudienne, chicken yassa and peanut mafé are national favourites."
+  },
+  {
+    "id": "kenyan",
+    "name": "Kenyan",
+    "country": "KE",
+    "description": "Simple, satisfying cooking based on maize, greens and grilled meat, with Swahili coastal spice. Ugali with sukuma wiki, nyama choma and pilau are classics."
+  },
+  {
+    "id": "south-african",
+    "name": "South African",
+    "country": "ZA",
+    "description": "Rainbow cooking that mixes African, Cape Malay, Dutch and Indian influences. Bobotie, bunny chow, chakalaka and braai meats with pap are signatures."
+  },
+  {
+    "id": "italian",
+    "name": "Italian",
+    "country": "IT",
+    "description": "Regional cooking that lets excellent ingredients shine, from olive oil and tomatoes to aged cheeses. Pasta, risotto, pizza, minestrone and tiramisu are beloved classics."
+  },
+  {
+    "id": "french",
+    "name": "French",
+    "country": "FR",
+    "description": "Technique-driven cooking built on butter, wine, herbs and careful sauces. Coq au vin, ratatouille, quiche, crêpes and crème brûlée are signatures."
+  },
+  {
+    "id": "spanish",
+    "name": "Spanish",
+    "country": "ES",
+    "description": "Sociable cooking with olive oil, garlic, smoked paprika and saffron. Paella, tortilla española, gazpacho and shared tapas are classics."
+  },
+  {
+    "id": "portuguese",
+    "name": "Portuguese",
+    "country": "PT",
+    "description": "Sea-focused cooking with salt cod, olive oil, garlic and piri-piri. Bacalhau dishes, caldo verde soup and pastéis de nata are signatures."
+  },
+  {
+    "id": "greek",
+    "name": "Greek",
+    "country": "GR",
+    "description": "Mediterranean cooking with olive oil, lemon, oregano, feta and plenty of vegetables. Moussaka, souvlaki, spanakopita and horiatiki salad are classics."
+  },
+  {
+    "id": "german",
+    "name": "German",
+    "country": "DE",
+    "description": "Hearty cooking of roasts, sausages, potatoes, cabbage and dumplings, plus a proud baking tradition. Schnitzel, sauerbraten, spätzle and pretzels are favourites."
+  },
+  {
+    "id": "british",
+    "name": "British",
+    "country": "GB",
+    "description": "Comforting cooking of roasts, pies, puddings and teatime bakes. Fish and chips, shepherd's pie, the Sunday roast and scones are signatures."
+  },
+  {
+    "id": "irish",
+    "name": "Irish",
+    "country": "IE",
+    "description": "Wholesome cooking that celebrates potatoes, butter, lamb and seafood. Irish stew, colcannon, boxty and soda bread are classics."
+  },
+  {
+    "id": "hungarian",
+    "name": "Hungarian",
+    "country": "HU",
+    "description": "Hearty cooking built on paprika, onions and lard or oil. Goulash, chicken paprikash, lángos and layered cakes are signatures."
+  },
+  {
+    "id": "polish",
+    "name": "Polish",
+    "country": "PL",
+    "description": "Comforting cooking with dumplings, cabbage, potatoes and tangy fermented flavours. Pierogi, bigos, żurek soup and gołąbki are favourites."
+  },
+  {
+    "id": "russian",
+    "name": "Russian",
+    "country": "RU",
+    "description": "Hearty cooking for cold climates, with beets, cabbage, buckwheat, dill and sour cream. Borscht, pelmeni, blini and beef stroganoff are classics."
+  },
+  {
+    "id": "ukrainian",
+    "name": "Ukrainian",
+    "country": "UA",
+    "description": "Rich home cooking of beets, grains, cabbage and potatoes. Borscht, varenyky, holubtsi and syrnyky are beloved."
+  },
+  {
+    "id": "georgian",
+    "name": "Georgian",
+    "country": "GE",
+    "description": "Feast cooking known for walnuts, fresh herbs, pomegranate and spice blends like khmeli suneli. Khachapuri, khinkali, pkhali and badrijani are signatures."
+  },
+  {
+    "id": "nordic",
+    "name": "Nordic",
+    "country": "SE",
+    "region": "Scandinavia",
+    "description": "Seasonal Scandinavian cooking centred on fish, rye, root vegetables and preserving by curing, smoking and pickling. Gravlax, meatballs, open sandwiches and cardamom buns are classics."
+  },
+  {
+    "id": "dutch",
+    "name": "Dutch",
+    "country": "NL",
+    "description": "Practical, hearty cooking with potatoes, cheese and comforting stews. Stamppot, erwtensoep, poffertjes and stroopwafels are favourites."
+  },
+  {
+    "id": "belgian",
+    "name": "Belgian",
+    "country": "BE",
+    "description": "Hearty cooking with French finesse, often using beer in stews. Moules-frites, carbonnade flamande, waffles and fine chocolate are signatures."
+  },
+  {
+    "id": "austrian",
+    "name": "Austrian",
+    "country": "AT",
+    "description": "Coffee-house cooking famed for crumbed meats, dumplings and grand pastries. Wiener schnitzel, tafelspitz, apple strudel and Sachertorte are classics."
+  },
+  {
+    "id": "swiss",
+    "name": "Swiss",
+    "country": "CH",
+    "description": "Alpine cooking built around cheese, potatoes and dairy. Fondue, raclette, rösti and Bircher muesli are signatures."
+  },
+  {
+    "id": "american",
+    "name": "American",
+    "country": "US",
+    "description": "A melting pot of comfort food and regional traditions. Burgers, mac and cheese, pancakes, chili and apple pie are classics."
+  },
+  {
+    "id": "southern-us",
+    "name": "Southern US",
+    "country": "US",
+    "region": "American South",
+    "description": "Soulful cooking of slow-simmered greens, cornmeal, buttermilk and smoky barbecue. Fried chicken, biscuits with gravy, cornbread and peach cobbler are signatures."
+  },
+  {
+    "id": "cajun-creole",
+    "name": "Cajun & Creole",
+    "country": "US",
+    "region": "Louisiana",
+    "description": "Louisiana cooking built on a dark roux and the holy trinity of onion, celery and bell pepper. Gumbo, jambalaya, étouffée and red beans and rice are classics."
+  },
+  {
+    "id": "canadian",
+    "name": "Canadian",
+    "country": "CA",
+    "description": "Hearty cooking shaped by French, British and Indigenous roots and a love of maple. Poutine, tourtière, butter tarts and Nanaimo bars are favourites."
+  },
+  {
+    "id": "mexican",
+    "name": "Mexican",
+    "country": "MX",
+    "description": "Vibrant cooking built on corn masa, beans and a world of fresh and dried chilies. Tacos, enchiladas, mole, tamales and pozole are signatures."
+  },
+  {
+    "id": "cuban",
+    "name": "Cuban",
+    "country": "CU",
+    "description": "Savoury Caribbean cooking built on sofrito, cumin, citrus and garlic. Ropa vieja, black beans and rice, lechón asado and Cuban sandwiches are classics."
+  },
+  {
+    "id": "jamaican",
+    "name": "Jamaican",
+    "country": "JM",
+    "description": "Bold island cooking fired by Scotch bonnet chilies, allspice and thyme. Jerk chicken, ackee and saltfish, curry goat and rice and peas are signatures."
+  },
+  {
+    "id": "peruvian",
+    "name": "Peruvian",
+    "country": "PE",
+    "description": "Diverse cooking that blends Andean ingredients with Spanish, Chinese and Japanese influence, lit up by ají chilies and lime. Ceviche, lomo saltado, ají de gallina and causa are classics."
+  },
+  {
+    "id": "brazilian",
+    "name": "Brazilian",
+    "country": "BR",
+    "description": "Generous cooking rooted in Indigenous, Portuguese and African traditions, with black beans, cassava and coconut. Feijoada, pão de queijo, moqueca and brigadeiros are favourites."
+  },
+  {
+    "id": "argentine",
+    "name": "Argentine",
+    "country": "AR",
+    "description": "Grill-focused cooking famous for wood-fired beef and herby chimichurri. Asado, empanadas, milanesa and dulce de leche desserts are signatures."
+  },
+  {
+    "id": "colombian",
+    "name": "Colombian",
+    "country": "CO",
+    "description": "Hearty cooking of corn, plantain, beans and tropical fruit. Arepas, ajiaco, bandeja paisa and empanadas are classics."
+  },
+  {
+    "id": "chilean",
+    "name": "Chilean",
+    "country": "CL",
+    "description": "Coastal and valley cooking with seafood, corn and fresh salsas. Pastel de choclo, empanadas de pino, cazuela and pebre are favourites."
+  },
+  {
+    "id": "venezuelan",
+    "name": "Venezuelan",
+    "country": "VE",
+    "description": "Corn-based cooking centred on the griddled arepa. Pabellón criollo, cachapas, tequeños and festive hallacas are signatures."
+  },
+  {
+    "id": "australian",
+    "name": "Australian",
+    "country": "AU",
+    "description": "Relaxed cooking that blends British roots with Mediterranean and Asian flavours and plenty of barbecue. Meat pies, lamingtons, pavlova and grilled seafood are favourites."
+  },
+  {
+    "id": "new-zealand",
+    "name": "New Zealand",
+    "country": "NZ",
+    "description": "Fresh cooking of lamb, seafood and dairy, alongside Māori earth-oven traditions. Hāngi, roast lamb, pavlova and hokey pokey ice cream are classics."
+  },
+  {
+    "id": "fijian",
+    "name": "Fijian",
+    "country": "FJ",
+    "description": "Island cooking of coconut, root crops and fresh fish, with strong Indo-Fijian curry influence. Kokoda, lovo earth-oven feasts and roti with curry are signatures."
+  }
+]

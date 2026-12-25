@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation -->
+    <string name="nav_explore">এক্সপ্লোর</string>
+    <string name="nav_pantry">প্যান্ট্রি</string>
+    <string name="nav_planner">প্ল্যানার</string>
+    <string name="nav_passport">পাসপোর্ট</string>
+    <string name="nav_me">আমি</string>
+    <string name="back">ফিরে যান</string>
+    <string name="close">বন্ধ করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="save">সেভ করুন</string>
+    <string name="delete">মুছুন</string>
+    <string name="done">হয়ে গেছে</string>
+    <string name="add">যোগ করুন</string>
+    <string name="edit">এডিট</string>
+    <string name="share">শেয়ার</string>
+    <string name="see_all">সব দেখুন</string>
+    <string name="clear">সাফ করুন</string>
+    <string name="apply">প্রয়োগ করুন</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="loading_content">আপনার রান্নাঘর সাজানো হচ্ছে…</string>
+    <string name="loading_failed">রেসিপি লোড করা গেল না। অ্যাপটা আবার চালু করুন।</string>
+
+    <!-- Explore -->
+    <string name="explore_greeting">আজ কী রান্না হবে?</string>
+    <string name="search_hint">পদ, উপকরণ, দেশ খুঁজুন</string>
+    <string name="dish_of_day">আজকের পদ</string>
+    <string name="in_season">এখন মরসুমি</string>
+    <string name="quick_meals">30 মিনিটে তৈরি</string>
+    <string name="cuisines">কুইজিন</string>
+    <string name="region_asia">এশিয়া</string>
+    <string name="region_middle_east">মধ্যপ্রাচ্য</string>
+    <string name="region_europe">ইউরোপ</string>
+    <string name="region_africa">আফ্রিকা</string>
+    <string name="region_americas">আমেরিকা</string>
+    <string name="region_oceania">ওশেনিয়া</string>
+    <string name="collections">কালেকশন</string>
+    <string name="recently_cooked">আবার রাঁধুন</string>
+    <string name="favorites">পছন্দের</string>
+    <string name="all_recipes">সব রেসিপি</string>
+    <plurals name="recipes_count">
+        <item quantity="one">%1$dটি রেসিপি</item>
+        <item quantity="other">%1$dটি রেসিপি</item>
+    </plurals>
+    <string name="no_results">কোনো রেসিপি মিলল না। ফিল্টার কমিয়ে দেখুন।</string>
+    <string name="diet_filter_active">ডায়েট ফিল্টার চালু: %1$s</string>
+
+    <!-- Filters -->
+    <string name="filters">ফিল্টার</string>
+    <string name="filter_diet">ডায়েট</string>
+    <string name="filter_course">পদের ধরন</string>
+    <string name="filter_time">সর্বোচ্চ সময়</string>
+    <string name="filter_difficulty">কতটা কঠিন</string>
+    <string name="filter_spice">সর্বোচ্চ ঝাল</string>
+    <string name="filter_any">যেকোনো</string>
+    <string name="minutes_short">%1$d মিনিট</string>
+    <string name="hours_minutes_short">%1$d ঘণ্টা %2$d মিনিট</string>
+    <string name="hours_short">%1$d ঘণ্টা</string>
+
+    <string name="diet_veg">নিরামিষ</string>
+    <string name="diet_eggetarian">নিরামিষ + ডিম</string>
+    <string name="diet_vegan">ভিগান</string>
+    <string name="diet_jain">জৈন</string>
+    <string name="diet_vrat">ব্রত / উপোস</string>
+    <string name="diet_no_pork_alcohol">পর্ক / অ্যালকোহল ছাড়া</string>
+    <string name="diet_no_beef">বিফ ছাড়া</string>
+    <string name="diet_gluten_free">গ্লুটেন-ফ্রি</string>
+    <string name="diet_dairy_free">ডেয়ারি-ফ্রি</string>
+    <string name="diet_nut_free">বাদাম ছাড়া</string>
+    <string name="diet_egg_free">ডিম ছাড়া</string>
+    <string name="diet_info_title">ডায়েট লেবেল কীভাবে ঠিক হয়</string>
+    <string name="diet_info_body">লেবেলগুলো প্রতিটা উপকরণ দেখে ঠিক করা হয়। নিরামিষ মানে মাছ, মাংস বা ডিম নেই। \"নিরামিষ + ডিম\"-এ ডিম চলে। জৈন-এ পেঁয়াজ, রসুন, মাটির নিচের সবজি (কন্দ), মাশরুম, মধু আর ডিম বাদ। ব্রত-তে শুধু সেই উপকরণ আছে যা সাধারণত নবরাত্রির উপোসে খাওয়া হয়; প্রতিটা পরিবারের নিয়ম আলাদা। \"পর্ক / অ্যালকোহল ছাড়া\" মানে হালাল সার্টিফিকেশন নয়। ঐচ্ছিক উপকরণ ধরা হয় না। প্যাকেটের জিনিসের লেবেল সবসময় দেখে নিন।</string>
+
+    <string name="course_breakfast">জলখাবার</string>
+    <string name="course_main">মূল পদ</string>
+    <string name="course_side">সাইড ডিশ</string>
+    <string name="course_soup">স্যুপ</string>
+    <string name="course_salad">স্যালাড</string>
+    <string name="course_snack">স্ন্যাকস</string>
+    <string name="course_dessert">মিষ্টি</string>
+    <string name="course_drink">পানীয়</string>
+    <string name="course_bread">রুটি</string>
+    <string name="course_condiment">চাটনি / সস</string>
+
+    <string name="difficulty_1">সহজ</string>
+    <string name="difficulty_2">মাঝারি</string>
+    <string name="difficulty_3">কঠিন</string>
+    <string name="spice_0">একদম হালকা</string>
+    <string name="spice_1">অল্প ঝাল</string>
+    <string name="spice_2">ঝাল</string>
+    <string name="spice_3">খুব ঝাল</string>
+
+    <!-- Recipe -->
+    <string name="servings">কতজনের</string>
+    <plurals name="servings_n">
+        <item quantity="one">%1$d জনের</item>
+        <item quantity="other">%1$d জনের</item>
+    </plurals>
+    <string name="prep">প্রস্তুতি</string>
+    <string name="cook">রান্না</string>
+    <string name="ingredients">উপকরণ</string>
+    <string name="method">প্রণালী</string>
+    <string name="tips">টিপস</string>
+    <string name="story">পদের গল্প</string>
+    <string name="nutrition">জনপ্রতি পুষ্টি</string>
+    <string name="nutrition_note">আনুমানিক হিসাব, ওপরের পরিমাণ ধরে সাধারণ খাদ্য-তালিকা থেকে করা। ঐচ্ছিক আর \"স্বাদমতো\" জিনিস ধরা হয়নি।</string>
+    <string name="kcal_value">%1$d ক্যালোরি</string>
+    <string name="protein">প্রোটিন</string>
+    <string name="carbs">কার্বস</string>
+    <string name="fat">ফ্যাট</string>
+    <string name="fiber">ফাইবার</string>
+    <string name="sugar">চিনি</string>
+    <string name="sodium">সোডিয়াম</string>
+    <string name="grams_value">%1$s গ্রাম</string>
+    <string name="mg_value">%1$d মিগ্রা</string>
+    <string name="cost_per_serving">জনপ্রতি খরচ</string>
+    <string name="cost_note">গড় খুচরো দাম থেকে মোটামুটি হিসাব; আপনার এলাকার দাম আলাদা হবে।</string>
+    <string name="allergens">এতে আছে</string>
+    <string name="allergens_optional">ঐচ্ছিক জিনিসে থাকতে পারে: %1$s</string>
+    <string name="allergen_note">অ্যালার্জেনের তথ্য উপকরণ থেকে নেওয়া; প্রোডাক্টের লেবেল সবসময় দেখে নিন।</string>
+    <string name="allergen_gluten">গ্লুটেন</string>
+    <string name="allergen_dairy">দুধ</string>
+    <string name="allergen_egg">ডিম</string>
+    <string name="allergen_peanut">চিনেবাদাম</string>
+    <string name="allergen_tree_nut">কাজু, আমন্ড ইত্যাদি</string>
+    <string name="allergen_soy">সয়া</string>
+    <string name="allergen_fish">মাছ</string>
+    <string name="allergen_shellfish">চিংড়ি-কাঁকড়া</string>
+    <string name="allergen_sesame">তিল</string>
+    <string name="allergen_mustard">সর্ষে</string>
+    <string name="allergen_celery">সেলারি</string>
+    <string name="allergen_sulphite">সালফাইট</string>
+    <string name="allergen_lupin">লুপিন</string>
+    <string name="allergen_mollusc">ঝিনুক-শামুক</string>
+    <string name="no_allergens">সাধারণ কোনো অ্যালার্জেন পাওয়া যায়নি</string>
+    <string name="units_original">আসল</string>
+    <string name="units_metric">মেট্রিক</string>
+    <string name="units_us">US</string>
+    <string name="optional">ঐচ্ছিক</string>
+    <string name="to_taste">স্বাদমতো</string>
+    <string name="as_needed">পরিমাণমতো</string>
+    <string name="substitutes">বিকল্প</string>
+    <string name="no_substitutes">এই উপকরণের কোনো বিকল্প দেওয়া নেই।</string>
+    <string name="start_cooking">রান্না শুরু করুন</string>
+    <string name="add_to_plan">প্ল্যানে যোগ করুন</string>
+    <string name="add_to_grocery">বাজারের লিস্টে যোগ করুন</string>
+    <plurals name="added_to_grocery">
+        <item quantity="one">%1$dটি জিনিস বাজারের লিস্টে যোগ হল</item>
+        <item quantity="other">%1$dটি জিনিস বাজারের লিস্টে যোগ হল</item>
+    </plurals>
+    <string name="favorite_add">পছন্দের তালিকায় রাখুন</string>
+    <string name="favorite_remove">পছন্দের তালিকা থেকে সরান</string>
+    <string name="mark_cooked">আমি এটা রেঁধেছি</string>
+    <string name="cooked_stamp">%1$s-এর স্ট্যাম্প পেলেন!</string>
+    <string name="recipe_missing">এই রেসিপিটা আর পাওয়া যাচ্ছে না।</string>
+    <string name="your_recipe">আপনার রেসিপি</string>
+
+    <!-- Units display -->
+    <string name="unit_g">গ্রাম</string>
+    <string name="unit_kg">কেজি</string>
+    <string name="unit_ml">মিলি</string>
+    <string name="unit_l">লিটার</string>
+    <string name="unit_tsp">চা-চামচ</string>
+    <string name="unit_tbsp">টেবিল-চামচ</string>
+    <string name="unit_cup">কাপ</string>
+    <string name="unit_pinch">চিমটে</string>
+    <string name="unit_sprig">ডাঁটি</string>
+    <string name="unit_slice">স্লাইস</string>
+    <string name="unit_handful">মুঠো</string>
+    <string name="unit_oz">আউন্স</string>
+    <string name="unit_lb">পাউন্ড</string>
+
+    <!-- Cook mode -->
+    <string name="step_x_of_y">ধাপ %1$d / %2$d</string>
+    <string name="next">পরের</string>
+    <string name="previous">আগের</string>
+    <string name="finish">শেষ</string>
+    <string name="read_aloud">পড়ে শোনান</string>
+    <string name="stop_reading">পড়া থামান</string>
+    <string name="for_this_step">এই ধাপের জন্য</string>
+    <string name="start_timer">%1$s-এর টাইমার চালু করুন</string>
+    <string name="timers">টাইমার</string>
+    <string name="timer_done">%1$s হয়ে গেছে!</string>
+    <string name="timer_finished">হয়ে গেছে!</string>
+    <string name="timer_label_step">ধাপ %1$d</string>
+    <string name="cancel_timer">টাইমার বাতিল</string>
+    <string name="add_minute">+1 মিনিট</string>
+    <string name="custom_timer">নিজের টাইমার</string>
+    <string name="timer_minutes">মিনিট</string>
+    <string name="cooked_question">রান্না হয়ে গেছে? স্ট্যাম্প নিয়ে নিন!</string>
+    <string name="rate_dish">কেমন হল?</string>
+    <string name="notes_hint">পরের বারের জন্য নোট (ঐচ্ছিক)</string>
+    <string name="tts_unavailable">এই ফোনে পড়ে শোনানোর সুবিধা নেই।</string>
+    <string name="notif_channel_timers">রান্নার টাইমার</string>
+    <string name="notif_channel_timers_desc">রান্নার টাইমার শেষ হলে অ্যালার্ট</string>
+
+    <!-- Pantry -->
+    <string name="pantry_title">যা আছে, তা দিয়েই রাঁধুন</string>
+    <string name="pantry_subtitle">রান্নাঘরে যা আছে টিক দিন। কী কী নেই দেখে আমরা পদ সাজিয়ে দেব।</string>
+    <string name="pantry_search_hint">উপকরণ খুঁজুন</string>
+    <plurals name="pantry_you_have">
+        <item quantity="one">আপনার কাছে %1$dটি উপকরণ আছে</item>
+        <item quantity="other">আপনার কাছে %1$dটি উপকরণ আছে</item>
+    </plurals>
+    <string name="pantry_assume_staples">রোজকার জিনিস ধরে নিন (নুন, তেল, জল, সাধারণ মশলা)</string>
+    <string name="pantry_cook_now">এখনই রাঁধুন</string>
+    <string name="pantry_missing_list">নেই: %1$s</string>
+    <string name="pantry_swap_list">বদলে চলবে: %1$s</string>
+    <string name="pantry_empty">কী রাঁধতে পারবেন দেখতে কয়েকটা উপকরণ যোগ করুন।</string>
+    <string name="pantry_no_match">এখনও কাছাকাছি কিছু নেই। আরও উপকরণ যোগ করুন বা আরও বেশি না-থাকা জিনিস চলতে দিন।</string>
+    <string name="pantry_leftover">বাড়তি খাবারে নতুন পদ</string>
+    <string name="pantry_leftover_hint">বেঁচে যাওয়া একটা জিনিস বাছুন; প্রতিটা পদে সেটা থাকবে।</string>
+    <string name="pantry_max_missing">বড়জোর %1$dটি না থাকলেও চলবে</string>
+    <string name="pantry_clear">প্যান্ট্রি খালি করুন</string>
+    <string name="pantry_matches">পদ</string>
+    <string name="pantry_my_items">আমার প্যান্ট্রি</string>
+    <string name="substitution_guide">বিকল্পের গাইড</string>
+    <string name="substitution_search_hint">কী ফুরিয়ে গেছে?</string>
+
+    <!-- Planner / grocery -->
+    <string name="planner_title">মিল প্ল্যানার</string>
+    <string name="slot_breakfast">জলখাবার</string>
+    <string name="slot_lunch">দুপুরের খাবার</string>
+    <string name="slot_dinner">রাতের খাবার</string>
+    <string name="slot_snack">স্ন্যাকস</string>
+    <string name="plan_empty_slot">পদ যোগ করুন</string>
+    <string name="plan_pick_day">কোন দিন?</string>
+    <string name="plan_pick_slot">কোন বেলায়?</string>
+    <string name="plan_week_to_grocery">এই সপ্তাহের বাজারের লিস্ট বানান</string>
+    <string name="plan_skip_pantry">প্যান্ট্রিতে যা আছে তা বাদ দিন</string>
+    <string name="this_week">এই সপ্তাহ</string>
+    <string name="next_week">পরের সপ্তাহ</string>
+    <string name="prev_week">আগের সপ্তাহ</string>
+    <string name="grocery_title">বাজারের লিস্ট</string>
+    <string name="grocery_empty">লিস্ট খালি। প্ল্যানার বা যেকোনো রেসিপি পেজ থেকে রেসিপি যোগ করুন।</string>
+    <string name="grocery_add_item_hint">জিনিস যোগ করুন</string>
+    <string name="grocery_clear_checked">টিক দেওয়া জিনিস সরান</string>
+    <string name="grocery_archive">বাজার শেষ (লিস্ট আর্কাইভ করুন)</string>
+    <string name="grocery_archived">পুরনো লিস্ট</string>
+    <string name="grocery_list_title">বাজার %1$s</string>
+    <string name="aisle_produce">ফল &amp; সবজি</string>
+    <string name="aisle_herbs">হার্বস ও পাতা</string>
+    <string name="aisle_dairy">দুধ-দই</string>
+    <string name="aisle_eggs">ডিম</string>
+    <string name="aisle_meat">মাংস</string>
+    <string name="aisle_seafood">মাছ &amp; সি-ফুড</string>
+    <string name="aisle_bakery">বেকারি</string>
+    <string name="aisle_grains">চাল, আটা &amp; পাস্তা</string>
+    <string name="aisle_pulses">ডাল &amp; বিনস</string>
+    <string name="aisle_spices">মশলা</string>
+    <string name="aisle_oils">তেল &amp; ঘি</string>
+    <string name="aisle_condiments">সস &amp; চাটনি</string>
+    <string name="aisle_baking">বেকিং</string>
+    <string name="aisle_nuts">বাদাম, বীজ &amp; শুকনো ফল</string>
+    <string name="aisle_frozen">ফ্রোজেন</string>
+    <string name="aisle_canned">টিন &amp; বয়ামের জিনিস</string>
+    <string name="aisle_beverages">পানীয়</string>
+    <string name="aisle_international">বিদেশি খাবার</string>
+    <string name="aisle_other">অন্যান্য</string>
+
+    <!-- Passport -->
+    <string name="passport_title">অ্যাটলাস পাসপোর্ট</string>
+    <string name="passport_stats">%1$dটি দেশ · %2$dটি কুইজিন · %3$dটি পদ রান্না</string>
+    <string name="passport_streak">টানা %1$d দিন</string>
+    <plurals name="passport_best_streak">
+        <item quantity="one">সেরা রেকর্ড: টানা %1$d দিন</item>
+        <item quantity="other">সেরা রেকর্ড: টানা %1$d দিন</item>
+    </plurals>
+    <string name="stamps">স্ট্যাম্প</string>
+    <string name="badges">ব্যাজ</string>
+    <string name="badge_earned">পেয়েছেন</string>
+    <string name="badge_progress">%1$d / %2$d</string>
+    <string name="country_no_recipes">এখানকার রেসিপি এখনও নেই। আপডেটে আসতে পারে!</string>
+    <string name="stamp_collected">স্ট্যাম্প পেয়েছেন</string>
+    <string name="stamp_missing">এই স্ট্যাম্প পেতে একটা পদ রাঁধুন</string>
+    <string name="quiz_title">ফুড কুইজ</string>
+    <string name="quiz_start">কুইজ খেলুন</string>
+    <string name="quiz_q_dish_country">%1$s কোন দেশের পদ?</string>
+    <string name="quiz_q_country_dish">কোন পদটা %1$s-এর?</string>
+    <string name="quiz_q_dish_cuisine">%1$s কোন কুইজিনের পদ?</string>
+    <string name="quiz_correct">ঠিক!</string>
+    <string name="quiz_wrong">হল না। উত্তর: %1$s।</string>
+    <string name="quiz_score">স্কোর: %1$d / %2$d</string>
+    <string name="quiz_finished">কুইজ শেষ!</string>
+    <string name="quiz_play_again">আবার খেলুন</string>
+    <plurals name="quiz_lifetime">
+        <item quantity="one">এখন পর্যন্ত %1$dটি সঠিক উত্তর</item>
+        <item quantity="other">এখন পর্যন্ত %1$dটি সঠিক উত্তর</item>
+    </plurals>
+
+    <!-- Me -->
+    <string name="me_title">আমার রান্নাঘর</string>
+    <string name="history">রান্নার হিস্ট্রি</string>
+    <string name="history_empty">আপনি যা রাঁধবেন, এখানে দেখা যাবে।</string>
+    <string name="favorites_empty">যেকোনো রেসিপিতে হার্ট-এ ট্যাপ করুন, এখানে সেভ হয়ে যাবে।</string>
+    <string name="my_recipes">আমার রেসিপি</string>
+    <string name="my_recipes_empty">বাড়ির রেসিপি লিখে রাখুন; অ্যাপের সব জায়গায় কাজ করবে।</string>
+    <string name="new_recipe">নতুন রেসিপি</string>
+    <string name="settings">সেটিংস</string>
+    <string name="updates">আপডেট &amp; নতুন কনটেন্ট</string>
+    <string name="about">অ্যাপ সম্পর্কে &amp; প্রাইভেসি</string>
+    <string name="backup">ব্যাকআপ &amp; রিস্টোর</string>
+    <string name="backup_export">ব্যাকআপ ফাইল এক্সপোর্ট করুন</string>
+    <string name="backup_import">ব্যাকআপ ফাইল থেকে রিস্টোর করুন</string>
+    <string name="backup_done">ব্যাকআপ সেভ হয়েছে</string>
+    <plurals name="backup_restored">
+        <item quantity="one">%1$dটি জিনিস রিস্টোর হয়েছে</item>
+        <item quantity="other">%1$dটি জিনিস রিস্টোর হয়েছে</item>
+    </plurals>
+    <string name="backup_failed">এই ফাইলটা Recipe Atlas ব্যাকআপ হিসেবে পড়া গেল না।</string>
+    <string name="backup_explain">আপনার পছন্দের রেসিপি, হিস্ট্রি, প্ল্যান, বাজারের লিস্ট, প্যান্ট্রি আর নিজের রেসিপি আপনার বাছাই করা একটা ফাইলে সেভ হয়। কিছুই আপলোড হয় না।</string>
+    <string name="backup_restore_warning">রিস্টোর করলে এখনকার পছন্দের রেসিপি, হিস্ট্রি, প্ল্যান, বাজারের লিস্ট, প্যান্ট্রি আর নিজের রেসিপি বদলে যাবে।</string>
+
+    <!-- Editor -->
+    <string name="editor_title">আপনার রেসিপি</string>
+    <string name="editor_name">পদের নাম</string>
+    <string name="editor_description">ছোট বিবরণ</string>
+    <string name="editor_country">দেশ</string>
+    <string name="editor_cuisine">কুইজিন</string>
+    <string name="editor_ingredients">উপকরণ</string>
+    <string name="editor_add_ingredient">উপকরণ যোগ করুন</string>
+    <string name="editor_qty">পরিমাণ</string>
+    <string name="editor_unit">একক</string>
+    <string name="editor_note">নোট</string>
+    <string name="editor_steps">ধাপ</string>
+    <string name="editor_add_step">ধাপ যোগ করুন</string>
+    <string name="editor_step_hint">ধাপ %1$d</string>
+    <string name="editor_tips">টিপস (প্রতি লাইনে একটা)</string>
+    <string name="editor_prep_min">প্রস্তুতি (মিনিট)</string>
+    <string name="editor_cook_min">রান্না (মিনিট)</string>
+    <string name="editor_missing_name">পদের একটা নাম দিন</string>
+    <string name="editor_missing_ingredients">অন্তত একটা উপকরণ দিন</string>
+    <string name="editor_missing_steps">অন্তত একটা ধাপ দিন</string>
+    <string name="editor_delete_confirm">এই রেসিপিটা মুছে দেবেন?</string>
+    <string name="editor_pick_ingredient">উপকরণ বাছুন</string>
+    <string name="editor_look">পরিবেশনের ধরন</string>
+
+    <!-- Settings -->
+    <string name="settings_language">ভাষা</string>
+    <string name="settings_language_system">ফোনের ভাষা</string>
+    <string name="settings_diet">আমার ডায়েট (ডিফল্ট ফিল্টার)</string>
+    <string name="settings_units">মাপের একক</string>
+    <string name="settings_currency">খরচের হিসাবের মুদ্রা</string>
+    <string name="settings_theme">থিম</string>
+    <string name="theme_system">সিস্টেম</string>
+    <string name="theme_light">লাইট</string>
+    <string name="theme_dark">ডার্ক</string>
+    <string name="settings_keep_screen_on">রান্নার মোডে স্ক্রিন চালু রাখুন</string>
+    <string name="settings_tts_rate">পড়ে শোনানোর গতি</string>
+    <string name="settings_auto_update">নতুন রেসিপি নিজে থেকেই ডাউনলোড করুন</string>
+    <string name="settings_wifi_only">শুধু Wi-Fi-তে</string>
+
+    <!-- Updates -->
+    <string name="updates_check">আপডেট দেখুন</string>
+    <string name="updates_checking">দেখা হচ্ছে…</string>
+    <string name="updates_up_to_date">আপনার কাছে একদম নতুন রেসিপি আছে।</string>
+    <string name="updates_installed">%1$s ইনস্টল হয়েছে (ভার্সন %2$d)</string>
+    <string name="updates_failed">আপডেট সার্ভারে পৌঁছানো গেল না। আপনার রেসিপি অফলাইনেও চলবে।</string>
+    <string name="updates_packs">ইনস্টল করা কনটেন্ট</string>
+    <string name="updates_last_check">শেষ দেখা হয়েছে: %1$s</string>
+    <string name="updates_never">কখনও না</string>
+    <string name="updates_explain">Recipe Atlas পুরোপুরি অফলাইনে চলে। অনলাইন থাকলে একটা পাবলিক কনটেন্ট সার্ভার থেকে নতুন কুইজিন, মরসুমি কালেকশন আর সংশোধন ডাউনলোড করতে পারে। কোনো ব্যক্তিগত তথ্য পাঠানো হয় না।</string>
+    <string name="pack_version">ভার্সন %1$d</string>
+
+    <!-- About -->
+    <string name="about_body">Recipe Atlas ফ্রি, এতে কোনো বিজ্ঞাপন নেই, অ্যাকাউন্ট নেই, ট্র্যাকিং নেই। আপনার তথ্য এই ফোনেই থাকে। একমাত্র নেটওয়ার্ক রিকোয়েস্ট হল নতুন রেসিপি প্যাক আছে কি না দেখা, সেটাও ঐচ্ছিক।\n\nপুষ্টি, খরচ আর ডায়েট লেবেল শুধু আন্দাজ দেওয়ার জন্য, চিকিৎসা বা ডায়েটের পরামর্শ নয়।\n\nবিশ্বের মানচিত্র: Natural Earth (পাবলিক ডোমেন)। রেসিপি ও লেখা: Recipe Atlas-এর জন্য লেখা নিজস্ব কনটেন্ট।</string>
+    <string name="version_x">ভার্সন %1$s</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_title">Recipe Atlas-এ স্বাগত</string>
+    <string name="onboard_body">নিজের রান্নাঘরে বসে সারা বিশ্বের রান্না করুন। অফলাইনে চলে, বিজ্ঞাপন নেই, সাইন-আপ নেই।</string>
+    <string name="onboard_diet">কোনো ডায়েট মেনে চলেন?</string>
+    <string name="onboard_start">চলুন রাঁধি</string>
+    <string name="onboard_skip">স্কিপ</string>
+    <string name="ok">ঠিক আছে</string>
+    <string name="all">সব</string>
+    <string name="map_has_recipes">রেসিপি আছে</string>
+    <string name="passport_regions">যেসব অঞ্চল ঘুরেছেন</string>
+    <string name="quiz_not_enough">কুইজের জন্য এখনও যথেষ্ট পদ নেই। পরের কনটেন্ট আপডেটের পর আবার দেখুন।</string>
+    <plurals name="cooked_times">
+        <item quantity="one">%1$d বার রান্না হয়েছে</item>
+        <item quantity="other">%1$d বার রান্না হয়েছে</item>
+    </plurals>
+    <string name="history_delete_confirm">%1$s হিস্ট্রি থেকে সরাবেন? শুধু এই একবারই রাঁধা হলে এর স্ট্যাম্পও চলে যাবে।</string>
+    <string name="about_licenses">ওপেন-সোর্স কম্পোনেন্ট: AndroidX, Jetpack Compose, Kotlin ও kotlinx লাইব্রেরি (Apache License 2.0)। বিশ্ব মানচিত্রের রেখা: Natural Earth, পাবলিক ডোমেন।</string>
+    <string name="saved">সেভ হয়েছে</string>
+    <string name="report_problem">এই রেসিপির সমস্যা জানান</string>
+    <string name="allergen_banner">এতে আছে: %1$s। উপকরণের তালিকা থেকে হিসাব করা, তাই অ্যালার্জি থাকলে প্যাকেটের লেবেল দেখে নিন।</string>
+    <string name="auto_backup_note">আপনার ডেটা Android-এর ক্লাউড ব্যাকআপেও নিজে থেকে সেভ হয় (ফোনের সেটিংসে চালু থাকলে) এবং নতুন ফোনে ফিরে আসে।</string>
+    <string name="lang_quality_note">হিন্দি, বাংলা, মারাঠি, গুজরাটি, তামিল ও তেলুগুতে রান্নার ধাপ ও গল্পও অনূদিত। অন্য ভাষায় এগুলো আপাতত ইংরেজিতে দেখায়। কিছু শব্দ মাতৃভাষী কাউকে দিয়ে দেখানো দরকার।</string>
+    <string name="crash_share">ক্র্যাশ লগ শেয়ার করুন</string>
+    <string name="crash_note">গতবার অ্যাপ হঠাৎ বন্ধ হয়ে গিয়েছিল। আপনি শেয়ার না করলে লগ এই ফোনেই থাকে।</string>
+</resources>

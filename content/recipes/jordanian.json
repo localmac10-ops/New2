@@ -1,0 +1,676 @@
+{
+ "cuisine": "jordanian",
+ "recipes": [
+  {
+   "id": "mansaf",
+   "title": "Mansaf",
+   "country": "JO",
+   "cuisine": "jordanian",
+   "course": "main",
+   "description": "Tender lamb cooked in tangy jameed yogurt sauce, served over rice and flatbread with toasted nuts.",
+   "story": "Mansaf is Jordan's national dish, rooted in Bedouin hospitality and served on a large shared platter at weddings, funerals and Eid. It is traditionally eaten standing, with the right hand.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 150,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "high-protein",
+    "rice"
+   ],
+   "seasons": [
+    "eid",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb",
+     "qty": 1.5,
+     "unit": "kg",
+     "note": "bone-in shoulder or leg, large chunks"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "jameed",
+     "qty": 1,
+     "unit": "piece",
+     "note": "about 150 g, soaked overnight and blended smooth with 750 ml water"
+    },
+    {
+     "id": "greek_yogurt",
+     "qty": 1,
+     "unit": "cup",
+     "note": "to soften the sauce",
+     "optional": true
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "basmati_rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "rinsed and soaked 30 minutes",
+     "group": "Rice"
+    },
+    {
+     "id": "ghee",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Rice"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Rice"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Rice"
+    },
+    {
+     "id": "pita_bread",
+     "qty": 2,
+     "unit": "piece",
+     "note": "thin shrak bread or large flatbread",
+     "group": "To serve"
+    },
+    {
+     "id": "almonds",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "blanched",
+     "group": "To serve"
+    },
+    {
+     "id": "pine_nuts",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "To serve"
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "To serve"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cover the lamb with the water, bring to a boil and skim well. Add the onion, bay leaves and cardamom and simmer 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Strain the blended jameed into a separate pot and heat over medium, stirring constantly in one direction, until it simmers, about 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Transfer the lamb pieces into the jameed with 2 ladles of the lamb broth and the turmeric. Simmer gently until the meat is very tender, 45-60 minutes, stirring often.",
+     "timerSec": 3300
+    },
+    {
+     "text": "For the rice, warm the ghee and turmeric, add the drained rice and stir, then add 4.5 cups of lamb broth and the salt. Bring to a boil, cover and cook on low for 18 minutes.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Fry the almonds and pine nuts in ghee until golden."
+    },
+    {
+     "text": "Line a large platter with the flatbread, moisten it with a ladle of jameed sauce, mound the rice on top and arrange the lamb over it."
+    },
+    {
+     "text": "Scatter with nuts and parsley and serve with the remaining hot jameed sauce in a bowl to pour over."
+    }
+   ],
+   "tips": [
+    "Stir jameed constantly in one direction as it heats, or it may split.",
+    "Jameed is salty: taste before adding any salt to the sauce."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#F2E9D6",
+     "#E3B04B",
+     "#8C5A2B"
+    ]
+   }
+  },
+  {
+   "id": "maqluba",
+   "title": "Maqluba",
+   "country": "JO",
+   "cuisine": "jordanian",
+   "course": "main",
+   "description": "Layered pot of spiced rice, chicken and fried vegetables, flipped upside down at the table.",
+   "story": "Maqluba means 'upside down', and the dramatic flip of the pot is part of the meal. It is a Friday family dish across Jordan and Palestine.",
+   "servings": 6,
+   "prepMin": 40,
+   "cookMin": 75,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "festive",
+    "rice",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1.2,
+     "unit": "kg",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "quartered"
+    },
+    {
+     "id": "baharat",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 2.5,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "eggplant",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced in 1.5 cm rounds"
+    },
+    {
+     "id": "cauliflower",
+     "qty": 1,
+     "unit": "piece",
+     "note": "small, in florets"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "basmati_rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "medium grain or basmati, soaked 30 minutes"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "almonds",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "fried, to finish"
+    },
+    {
+     "id": "pine_nuts",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "fried, to finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the chicken with the onion, 1 tsp baharat, cinnamon, bay leaves, 1.5 tsp salt and water until cooked, 35 minutes. Reserve the broth.",
+     "timerSec": 2100
+    },
+    {
+     "text": "Meanwhile salt the aubergine for 15 minutes, pat dry, then fry the aubergine, cauliflower and potato in batches until deep golden. Drain.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Line the base of a deep pot with the tomato slices and the chicken pieces."
+    },
+    {
+     "text": "Layer the fried vegetables over the chicken, then the drained rice mixed with the remaining baharat, turmeric and salt. Press down gently."
+    },
+    {
+     "text": "Pour over hot broth to cover the rice by 2 cm. Bring to a boil, then cover and cook on the lowest heat for 30-35 minutes until the rice is tender.",
+     "timerSec": 2000
+    },
+    {
+     "text": "Rest 10 minutes, place a large tray over the pot and flip it in one confident motion. Lift the pot slowly.",
+     "timerSec": 600
+    },
+    {
+     "text": "Scatter with fried nuts and serve with yogurt and a chopped salad."
+    }
+   ],
+   "tips": [
+    "Pressing the layers firmly helps the maqluba keep its cake shape.",
+    "Tap the pot all over before lifting to release it."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#C78A3E",
+     "#3E2A3B",
+     "#E8D4A0"
+    ]
+   }
+  },
+  {
+   "id": "musakhan",
+   "title": "Musakhan",
+   "country": "JO",
+   "cuisine": "jordanian",
+   "course": "main",
+   "description": "Roast sumac chicken over flatbread piled with sweet onions and olive oil.",
+   "story": "Musakhan comes from the olive-growing villages of Palestine and is a favourite in Jordan, traditionally made after the olive harvest to celebrate the new oil. Taboon bread soaks up the onion juices.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "festive",
+    "high-protein"
+   ],
+   "seasons": [
+    "autumn",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1.2,
+     "unit": "kg",
+     "note": "bone-in pieces with skin"
+    },
+    {
+     "id": "sumac",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "divided"
+    },
+    {
+     "id": "allspice",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 160,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "onion",
+     "qty": 5,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "pita_bread",
+     "qty": 4,
+     "unit": "piece",
+     "note": "large taboon or flatbread"
+    },
+    {
+     "id": "pine_nuts",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the chicken with 1 tbsp sumac, allspice, cinnamon, 1 tsp salt and 2 tbsp olive oil."
+    },
+    {
+     "text": "Roast at 200°C until cooked and golden, 45-50 minutes.",
+     "timerSec": 2850
+    },
+    {
+     "text": "Meanwhile cook the onions slowly in 100 ml olive oil with the remaining salt over medium-low heat until very soft and sweet but not brown, 25 minutes. Stir in the remaining sumac.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Toast the pine nuts in a little oil until golden."
+    },
+    {
+     "text": "Brush the breads with oil, spread them thickly with the sumac onions and set the chicken on top."
+    },
+    {
+     "text": "Bake 10 minutes until the bread edges crisp, then scatter with pine nuts and parsley and serve.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Be generous with sumac and olive oil; they define the dish.",
+    "Leftover onions and shredded chicken make excellent rolls wrapped in thin bread."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#6E2A2A",
+     "#C98A3E",
+     "#E9D7A8"
+    ]
+   }
+  },
+  {
+   "id": "galayet-bandora",
+   "title": "Galayet Bandora",
+   "country": "JO",
+   "cuisine": "jordanian",
+   "course": "main",
+   "description": "Quick pan of tomatoes stewed in olive oil with garlic and chili, scooped up with bread.",
+   "story": "Galayet bandora, fried tomatoes, is a simple everyday dish of Jordan's countryside, cooked in summer when tomatoes are cheap and full of flavour. It is eaten from the pan with bread.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "one-pot",
+    "budget",
+    "healthy"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "olive_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "tomato",
+     "qty": 6,
+     "unit": "piece",
+     "note": "ripe, diced"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "pine_nuts",
+     "qty": 2,
+     "unit": "tbsp",
+     "optional": true
+    },
+    {
+     "id": "pita_bread",
+     "qty": 4,
+     "unit": "piece",
+     "note": "to serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the olive oil in a pan over medium heat and soften the onion for 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the garlic and chilies and cook 1 minute until fragrant.",
+     "timerSec": 60
+    },
+    {
+     "text": "Add the tomatoes and salt, cover and simmer until the tomatoes collapse into a thick, jammy sauce, 12-15 minutes.",
+     "timerSec": 840
+    },
+    {
+     "text": "Season with pepper, top with toasted pine nuts and serve hot in the pan with bread."
+    }
+   ],
+   "tips": [
+    "Use the ripest tomatoes you can find.",
+    "Some families add cubes of lamb fried with the onions."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#C9302C",
+     "#E57A2B",
+     "#5B8C2A"
+    ]
+   }
+  },
+  {
+   "id": "shorbet-freekeh",
+   "title": "Shorbet Freekeh",
+   "country": "JO",
+   "cuisine": "jordanian",
+   "course": "soup",
+   "description": "Hearty, smoky green-wheat soup with chicken and warm spices.",
+   "story": "Freekeh soup is one of the most common soups on Jordanian and Palestinian tables during Ramadan, valued for being filling after a day of fasting.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 60,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "high-protein"
+   ],
+   "seasons": [
+    "ramadan",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 500,
+     "unit": "g",
+     "note": "boneless"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "freekeh",
+     "qty": 1,
+     "unit": "cup",
+     "note": "cracked, rinsed"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 1.75,
+     "unit": "l"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "allspice",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a pot and brown the chicken on both sides, 6 minutes; lift out.",
+     "timerSec": 360
+    },
+    {
+     "text": "Soften the onion in the same pot for 5 minutes, then add the freekeh and stir for 2 minutes.",
+     "timerSec": 420
+    },
+    {
+     "text": "Add the stock, chicken, cinnamon, allspice, cumin, salt and pepper and bring to a boil."
+    },
+    {
+     "text": "Cover and simmer on low until the freekeh is tender and the soup thick, 40-45 minutes.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Shred the chicken back into the soup, adjust the seasoning and serve with lemon and parsley."
+    }
+   ],
+   "tips": [
+    "Add hot water if it thickens too much on standing.",
+    "Whole freekeh grains give more chew; simmer 15 minutes longer."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#7A6A3A",
+     "#C9A35A",
+     "#4C7A2B"
+    ]
+   }
+  }
+ ]
+}

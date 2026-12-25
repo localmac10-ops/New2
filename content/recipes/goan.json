@@ -1,0 +1,1497 @@
+{
+ "cuisine": "goan",
+ "recipes": [
+  {
+   "id": "pork-vindaloo",
+   "title": "Goan Pork Vindaloo",
+   "country": "IN",
+   "cuisine": "goan",
+   "course": "main",
+   "description": "Pork braised in a sharp, garlicky paste of Kashmiri chillies and vinegar until deep red and tender.",
+   "story": "Vindaloo descends from the Portuguese 'carne de vinha d'alhos', meat in wine and garlic, which Goan cooks remade with palm vinegar, local chillies and spices. It is a Goan Catholic celebration dish and, like many vinegar curries, tastes better the next day.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 3,
+   "tags": [
+    "curry",
+    "festive",
+    "make-ahead",
+    "high-protein"
+   ],
+   "seasons": [
+    "christmas",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "pork",
+     "qty": 1,
+     "unit": "kg",
+     "note": "shoulder with some fat, 4 cm cubes"
+    },
+    {
+     "id": "kashmiri_dried_chili",
+     "qty": 15,
+     "unit": "piece",
+     "note": "seeded",
+     "group": "Vindaloo paste"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Vindaloo paste"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Vindaloo paste"
+    },
+    {
+     "id": "cloves",
+     "qty": 8,
+     "unit": "piece",
+     "group": "Vindaloo paste"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Vindaloo paste"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Vindaloo paste"
+    },
+    {
+     "id": "garlic",
+     "qty": 15,
+     "unit": "piece",
+     "group": "Vindaloo paste"
+    },
+    {
+     "id": "ginger",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Vindaloo paste"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 120,
+     "unit": "ml",
+     "note": "or Goan coconut toddy vinegar",
+     "group": "Vindaloo paste"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "finely sliced"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "or jaggery"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the chillies in the vinegar for 30 minutes, then grind with all the other paste ingredients until very smooth.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Rub the pork with the paste and 1 tsp salt and marinate in the fridge for at least 6 hours or overnight.",
+     "timerSec": 21600
+    },
+    {
+     "text": "Heat the oil in a heavy pot on medium and fry the onions for 10–12 minutes until deep golden.",
+     "timerSec": 660
+    },
+    {
+     "text": "Add the pork and all the marinade and fry, stirring, for 8–10 minutes until the paste darkens and smells toasty.",
+     "timerSec": 540
+    },
+    {
+     "text": "Add the water, sugar and remaining salt, bring to a simmer, cover and cook on low for 60–75 minutes, stirring occasionally, until the pork is very tender.",
+     "timerSec": 4200
+    },
+    {
+     "text": "Uncover and simmer 5 minutes to thicken the gravy so it clings to the meat; taste for the hot-sour-sweet balance.",
+     "timerSec": 300
+    },
+    {
+     "text": "Rest for a few hours or overnight if you can, then reheat and serve with rice or sannas."
+    }
+   ],
+   "tips": [
+    "Real vindaloo is about vinegar and garlic, not just heat; Kashmiri chillies give colour without overwhelming fire.",
+    "There are no potatoes in a Goan vindaloo; the 'aloo' is a later mix-up with the Hindi word."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#8E1F10",
+     "#C0461E",
+     "#F5E3C2"
+    ]
+   }
+  },
+  {
+   "id": "chicken-xacuti",
+   "title": "Chicken Xacuti",
+   "country": "IN",
+   "cuisine": "goan",
+   "course": "main",
+   "description": "Chicken in a complex, nutty gravy of roasted coconut, poppy seeds and a dozen whole spices.",
+   "story": "Xacuti (pronounced sha-coo-tee) is one of Goa's most aromatic curries, shared by Hindu and Catholic kitchens. Its depth comes from slowly roasting grated coconut and spices before grinding them together.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 45,
+   "difficulty": 3,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "festive",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 800,
+     "unit": "g"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "coconut",
+     "qty": 1,
+     "unit": "cup",
+     "note": "grated",
+     "group": "Xacuti masala"
+    },
+    {
+     "id": "kashmiri_dried_chili",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Xacuti masala"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Xacuti masala"
+    },
+    {
+     "id": "poppy_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Xacuti masala"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Xacuti masala"
+    },
+    {
+     "id": "fennel_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Xacuti masala"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Xacuti masala"
+    },
+    {
+     "id": "fenugreek_seeds",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Xacuti masala"
+    },
+    {
+     "id": "cloves",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Xacuti masala"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Xacuti masala"
+    },
+    {
+     "id": "star_anise",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Xacuti masala"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Xacuti masala"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Xacuti masala"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "1 sliced for the masala, 1 chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the chicken with turmeric and 1 tsp salt and set aside for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "In 1 tsp oil, roast the sliced onion and grated coconut on medium-low for 10–12 minutes, stirring, until evenly deep brown. Lift out.",
+     "timerSec": 660
+    },
+    {
+     "text": "In the same pan dry-roast the chillies and whole spices for 2 minutes until fragrant, adding the poppy seeds for the last 30 seconds.",
+     "timerSec": 120
+    },
+    {
+     "text": "Grind the coconut, spices and garlic with about 1 cup water into a fine paste."
+    },
+    {
+     "text": "Heat the remaining oil in a pot, fry the chopped onion 5 minutes until golden, add the tomato and cook 3 minutes until soft.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the chicken and fry 5 minutes, then stir in the masala paste and fry 3 minutes more.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the remaining water, tamarind and salt, cover and simmer for 20–25 minutes until the chicken is tender and the gravy coats the back of a spoon.",
+     "timerSec": 1380
+    },
+    {
+     "text": "Serve with pao, poi bread or rice."
+    }
+   ],
+   "tips": [
+    "Roast the coconut slowly and evenly; it is what makes xacuti dark and nutty.",
+    "The same masala is used for mushroom or vegetable xacuti."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#7A4A22",
+     "#A7652E",
+     "#F2E2C0"
+    ]
+   }
+  },
+  {
+   "id": "goan-fish-curry",
+   "title": "Goan Fish Curry",
+   "country": "IN",
+   "cuisine": "goan",
+   "course": "main",
+   "description": "Everyday coconut-red fish curry, soured with tamarind and kokum, the heart of 'xit-kodi' (rice and curry).",
+   "story": "'Xit-kodi', rice with fish curry, is the everyday meal of Goa and a source of local identity. Every household grinds its own coconut-chilli masala and uses whatever fish the market had that morning.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "high-protein",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "pomfret",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cut into thick slices, or 500 g kingfish"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "coconut",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "grated",
+     "group": "Masala"
+    },
+    {
+     "id": "kashmiri_dried_chili",
+     "qty": 8,
+     "unit": "piece",
+     "group": "Masala"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Masala"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Masala"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Masala"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Masala"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Masala"
+    },
+    {
+     "id": "tamarind",
+     "qty": 1,
+     "unit": "piece",
+     "note": "lime-sized ball, seedless",
+     "group": "Masala"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely sliced"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "slit"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "optional": true
+    },
+    {
+     "id": "kokum",
+     "qty": 3,
+     "unit": "piece",
+     "optional": true
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Marinate the fish with turmeric and half the salt for 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Grind the coconut, chillies, whole spices, garlic, ginger and tamarind with 1 cup water to a very smooth, bright orange paste."
+    },
+    {
+     "text": "Heat the coconut oil in a clay or heavy pot on medium and fry the onion and green chillies for 4 minutes until soft.",
+     "timerSec": 240
+    },
+    {
+     "text": "Add the tomato if using and cook 2 minutes, then add the masala, remaining water and salt.",
+     "timerSec": 120
+    },
+    {
+     "text": "Bring to a gentle boil and simmer 6–8 minutes until the raw coconut smell disappears and a thin film of oil appears.",
+     "timerSec": 420
+    },
+    {
+     "text": "Slide in the fish and kokum and simmer 5–7 minutes without stirring, just swirling the pot, until the fish is opaque.",
+     "timerSec": 360
+    },
+    {
+     "text": "Rest for 10 minutes and serve with boiled red rice.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "The curry should be pourable; Goans eat it with plenty of rice.",
+    "Prawns, mackerel or kingfish are equally traditional."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#E2702C",
+     "#F4C27A",
+     "#FFFFFF"
+    ]
+   }
+  },
+  {
+   "id": "chicken-cafreal",
+   "title": "Chicken Cafreal",
+   "country": "IN",
+   "cuisine": "goan",
+   "course": "main",
+   "description": "Chicken marinated in a vivid green coriander, chilli and spice paste, then pan-fried until charred at the edges.",
+   "story": "Cafreal is believed to have arrived in Goa with soldiers from Portugal's African colonies, and was adapted with local coriander, chillies and toddy vinegar. Taverns serve it with potato wedges, salad and pão.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "grill",
+    "party",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1,
+     "unit": "kg",
+     "note": "large pieces, slashed"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "cup",
+     "note": "with tender stems",
+     "group": "Green masala"
+    },
+    {
+     "id": "mint_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "group": "Green masala"
+    },
+    {
+     "id": "green_chili",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Green masala"
+    },
+    {
+     "id": "garlic",
+     "qty": 10,
+     "unit": "piece",
+     "group": "Green masala"
+    },
+    {
+     "id": "ginger",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Green masala"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Green masala"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Green masala"
+    },
+    {
+     "id": "cloves",
+     "qty": 5,
+     "unit": "piece",
+     "group": "Green masala"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Green masala"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Green masala"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Green masala"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Green masala"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Green masala"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 4,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Grind all the green masala ingredients into a smooth, thick paste with as little water as possible."
+    },
+    {
+     "text": "Coat the chicken thoroughly with the paste and marinate for at least 4 hours, ideally overnight.",
+     "timerSec": 14400
+    },
+    {
+     "text": "Heat the oil in a wide heavy pan on medium-high and add the chicken pieces in one layer, keeping the leftover marinade."
+    },
+    {
+     "text": "Sear 4–5 minutes per side until patches of the masala char.",
+     "timerSec": 540
+    },
+    {
+     "text": "Add the leftover marinade and the water, cover and cook on low for 15–20 minutes until the chicken is cooked through.",
+     "timerSec": 1080
+    },
+    {
+     "text": "Uncover and cook on high, turning the pieces, for 3–5 minutes until the masala is dry and clings to the chicken.",
+     "timerSec": 240
+    },
+    {
+     "text": "Serve with lime wedges, fried potatoes and pão."
+    }
+   ],
+   "tips": [
+    "Keep the masala bright by not over-cooking the paste before the chicken goes in."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#3F6B1F",
+     "#6E8F2A",
+     "#5A3A1E"
+    ]
+   }
+  },
+  {
+   "id": "prawn-balchao",
+   "title": "Prawn Balchão",
+   "country": "IN",
+   "cuisine": "goan",
+   "course": "condiment",
+   "description": "A fiery, tangy, sweet prawn pickle-curry cooked down in a vinegar and red chilli masala.",
+   "story": "Balchão is a Goan preserve of prawns in a spiced vinegar masala; its name is usually traced to balichão, a fermented shrimp preparation from Portuguese Macau. It is eaten in small amounts with rice and keeps well, which made it a useful monsoon dish.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 30,
+   "difficulty": 2,
+   "spice": 3,
+   "tags": [
+    "make-ahead",
+    "party"
+   ],
+   "seasons": [
+    "monsoon",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "prawns",
+     "qty": 500,
+     "unit": "g",
+     "note": "small, peeled and deveined"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "kashmiri_dried_chili",
+     "qty": 15,
+     "unit": "piece",
+     "group": "Balchão masala"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Balchão masala"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Balchão masala"
+    },
+    {
+     "id": "cloves",
+     "qty": 6,
+     "unit": "piece",
+     "group": "Balchão masala"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Balchão masala"
+    },
+    {
+     "id": "garlic",
+     "qty": 12,
+     "unit": "piece",
+     "group": "Balchão masala"
+    },
+    {
+     "id": "ginger",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Balchão masala"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 150,
+     "unit": "ml",
+     "group": "Balchão masala"
+    },
+    {
+     "id": "dried_shrimp",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "lightly toasted, traditional",
+     "optional": true,
+     "group": "Balchão masala"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the prawns with 1 tsp salt and the turmeric and leave 15 minutes. Pat very dry.",
+     "timerSec": 900
+    },
+    {
+     "text": "Soak the chillies in the vinegar for 30 minutes, then grind with the spices, garlic, ginger and dried shrimp to a smooth paste.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat half the oil in a heavy pan on high and fry the prawns 2–3 minutes until they curl and lose their raw look. Lift out.",
+     "timerSec": 150
+    },
+    {
+     "text": "Add the remaining oil and fry the onions on medium for 12–15 minutes until dark golden.",
+     "timerSec": 840
+    },
+    {
+     "text": "Add the tomatoes and cook 5 minutes until mushy, then add the masala paste and fry 8–10 minutes until the oil separates and the colour deepens.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the prawns, sugar and remaining salt and cook 5 minutes until thick and jammy, with oil on the surface.",
+     "timerSec": 300
+    },
+    {
+     "text": "Cool and store in a clean glass jar in the fridge. It improves after a day and keeps about two weeks."
+    }
+   ],
+   "tips": [
+    "Always use a dry spoon; moisture spoils the pickle.",
+    "The oil should float on top: that seal is what preserves it."
+   ],
+   "art": {
+    "vessel": "jar",
+    "colors": [
+     "#8E1F10",
+     "#C0461E",
+     "#F2B37A"
+    ]
+   }
+  },
+  {
+   "id": "rava-fried-fish",
+   "title": "Rava Fried Fish",
+   "country": "IN",
+   "cuisine": "goan",
+   "course": "side",
+   "description": "Kingfish slices in a spicy recheado-style rub, coated in semolina and shallow-fried until crackling.",
+   "story": "Rava fry is how Goan beach shacks and home kitchens alike treat a fresh catch: a quick masala rub, a coat of coarse semolina and a hot pan. It is served alongside fish curry and rice or as a starter with a cold drink.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 2,
+   "tags": [
+    "fried",
+    "quick",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "surmai",
+     "qty": 6,
+     "unit": "piece",
+     "note": "1 cm thick kingfish steaks"
+    },
+    {
+     "id": "kashmiri_chili_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "ginger_garlic_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "semolina",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "coarse"
+    },
+    {
+     "id": "rice_flour",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "or vegetable oil"
+    },
+    {
+     "id": "lime",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges",
+     "group": "To serve"
+    },
+    {
+     "id": "red_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "rings",
+     "optional": true,
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the fish dry. Mix the chilli powder, turmeric, ginger-garlic paste, lime juice and salt into a thick paste and rub over both sides of each steak."
+    },
+    {
+     "text": "Marinate for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Mix the semolina and rice flour on a plate and press each steak firmly into it to coat both sides."
+    },
+    {
+     "text": "Heat the oil in a wide pan over medium-high heat until shimmering and lay in the fish without crowding."
+    },
+    {
+     "text": "Fry 3–4 minutes per side until the crust is deep golden and crisp and the fish flakes at the centre.",
+     "timerSec": 420
+    },
+    {
+     "text": "Drain briefly on paper and serve at once with lime wedges and onion rings."
+    }
+   ],
+   "tips": [
+    "Don't move the fish for the first 2 minutes so the crust sets.",
+    "Mackerel, pomfret or prawns can be done the same way."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#B5541E",
+     "#E8B04A",
+     "#F5F0E1"
+    ]
+   }
+  },
+  {
+   "id": "bebinca",
+   "title": "Bebinca",
+   "country": "IN",
+   "cuisine": "goan",
+   "course": "dessert",
+   "description": "The queen of Goan sweets: many thin layers of coconut-milk and egg-yolk batter, each one grilled in ghee.",
+   "story": "Bebinca is the essential Goan Christmas dessert, traditionally built in seven to sixteen layers, each cooked under heat from above before the next is poured. Its slow layering made it a dish for occasions and patient hands.",
+   "servings": 12,
+   "prepMin": 20,
+   "cookMin": 120,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "festive",
+    "baked",
+    "make-ahead"
+   ],
+   "seasons": [
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "coconut_milk",
+     "qty": 600,
+     "unit": "ml",
+     "note": "thick"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 10,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 1.5,
+     "unit": "cup"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "freshly grated"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.25,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "ghee",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "melted"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Warm half the coconut milk and dissolve the sugar in it; cool. Beat the yolks until pale, then whisk in the sweetened coconut milk, the rest of the coconut milk, flour, nutmeg and salt until smooth. Rest 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the oven grill (broiler) to high. Put 2 tbsp ghee in a deep 8-inch baking tin and heat it under the grill for 3 minutes.",
+     "timerSec": 180
+    },
+    {
+     "text": "Pour in a ladle of batter (about 1/2 cup) to make a thin layer and grill 8–10 minutes until set and spotted golden-brown.",
+     "timerSec": 540
+    },
+    {
+     "text": "Spoon 1 tsp ghee over the layer, pour on the next ladle of batter and grill again until browned. Repeat until the batter is finished, usually 7–9 layers.",
+     "timerSec": 540
+    },
+    {
+     "text": "Finish the last layer, then bake at 180°C for 10 minutes to cook through.",
+     "timerSec": 600
+    },
+    {
+     "text": "Cool completely in the tin, ideally overnight, then turn out upside down and cut into thin slices to show the layers."
+    }
+   ],
+   "tips": [
+    "A darker grill mark on each layer gives the striped look; do not let it burn.",
+    "Keeps a week in the fridge; serve at room temperature."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#8B4A1C",
+     "#E3A94A",
+     "#F2D59B"
+    ]
+   }
+  },
+  {
+   "id": "sol-kadhi",
+   "title": "Sol Kadhi",
+   "country": "IN",
+   "cuisine": "goan",
+   "course": "drink",
+   "description": "A blush-pink cooler of coconut milk and kokum with a hint of garlic and green chilli.",
+   "story": "Sol kadhi is drunk all along the Konkan coast, from Goa to Ratnagiri, at the end of a fish-and-rice meal. Kokum, the sun-dried rind of a coastal fruit, gives it its colour and its tang.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "no-cook",
+    "quick",
+    "healthy"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "kokum",
+     "qty": 10,
+     "unit": "piece"
+    },
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "cup",
+     "note": "warm, for soaking kokum"
+    },
+    {
+     "id": "coconut",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "grated"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "warm, for coconut milk",
+     "group": "Coconut milk"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the kokum in 1 cup warm water for 30 minutes, then squeeze the rinds well and strain, keeping the deep red liquid.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Blend the coconut with garlic, chilli and 1.5 cups warm water for 2 minutes."
+    },
+    {
+     "text": "Strain through muslin or a fine sieve, squeezing hard to extract the milk."
+    },
+    {
+     "text": "Stir the kokum extract into the coconut milk with the salt and sugar; it turns a soft pink."
+    },
+    {
+     "text": "Chill for 30 minutes, garnish with coriander and serve with or after the meal.",
+     "timerSec": 1800
+    }
+   ],
+   "tips": [
+    "Mix the kokum into the coconut milk only when both are cool to prevent curdling."
+   ],
+   "art": {
+    "vessel": "glass",
+    "colors": [
+     "#D98BA3",
+     "#F5E1E8",
+     "#3E7B27"
+    ]
+   }
+  },
+  {
+   "id": "khatkhate",
+   "title": "Khatkhate",
+   "country": "IN",
+   "cuisine": "goan",
+   "course": "main",
+   "description": "A Goan Hindu festive stew of many vegetables and lentils in a coconut and tirphal masala.",
+   "story": "Khatkhate is cooked by Goan Hindu families for festivals and weddings, using five or more seasonal vegetables. It is flavoured with tirphal, a small Konkan berry related to Sichuan pepper, which gives a gentle tingle.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "festive",
+    "one-pot",
+    "healthy",
+    "curry"
+   ],
+   "seasons": [
+    "ganesh-chaturthi",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "toor_dal",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "water",
+     "qty": 4,
+     "unit": "cup"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sweet_corn",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cobs, cut in rounds"
+    },
+    {
+     "id": "drumstick",
+     "qty": 2,
+     "unit": "piece",
+     "note": "cut into 7 cm lengths"
+    },
+    {
+     "id": "pumpkin",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "cubed"
+    },
+    {
+     "id": "raw_banana",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cubed"
+    },
+    {
+     "id": "sweet_potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cubed"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cubed"
+    },
+    {
+     "id": "french_beans",
+     "qty": 1,
+     "unit": "cup",
+     "note": "cut"
+    },
+    {
+     "id": "coconut",
+     "qty": 1,
+     "unit": "cup",
+     "note": "grated",
+     "group": "Masala"
+    },
+    {
+     "id": "kashmiri_dried_chili",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Masala"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Masala"
+    },
+    {
+     "id": "tirphal",
+     "qty": 6,
+     "unit": "piece",
+     "note": "crushed, seeds discarded",
+     "group": "Masala"
+    },
+    {
+     "id": "jaggery",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the toor dal with 1.5 cups water and the turmeric until soft, about 15 minutes in a pressure cooker, and mash lightly.",
+     "timerSec": 900
+    },
+    {
+     "text": "In a large pot, boil the corn, drumstick, carrot and sweet potato in 2 cups water for 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the pumpkin, raw banana and beans and cook 8 more minutes until all the vegetables are just tender.",
+     "timerSec": 480
+    },
+    {
+     "text": "Grind the coconut, chillies and tamarind with 1/2 cup water to a coarse paste."
+    },
+    {
+     "text": "Add the dal, masala paste, jaggery and salt to the vegetables and simmer gently for 8–10 minutes, stirring carefully, until thick.",
+     "timerSec": 540
+    },
+    {
+     "text": "Soak the crushed tirphal in 2 tbsp water for 5 minutes and add only the soaked skins and water at the end; simmer 2 minutes and rest covered for 10 minutes before serving.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Tirphal is strong; too much tastes bitter. If you can't find it, a pinch of crushed Sichuan pepper is the nearest substitute.",
+    "No onion or garlic, as is traditional for festival cooking."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#E0A030",
+     "#5C8A2E",
+     "#C0461E"
+    ]
+   }
+  },
+  {
+   "id": "alsande-tonak",
+   "title": "Alsande Tonak",
+   "country": "IN",
+   "cuisine": "goan",
+   "course": "main",
+   "description": "Black-eyed peas in a roasted coconut and spice gravy, a beloved Goan Hindu vegetarian curry.",
+   "story": "Tonak is the name Goan Hindu kitchens give to a thick curry in roasted coconut masala, made with beans, peas or mushrooms. Alsande tonak, with black-eyed peas, is often eaten with puri or pão for breakfast or a festive lunch.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 40,
+   "difficulty": 2,
+   "spice": 2,
+   "tags": [
+    "curry",
+    "high-protein",
+    "comfort",
+    "budget"
+   ],
+   "seasons": [
+    "everyday",
+    "monsoon"
+   ],
+   "ingredients": [
+    {
+     "id": "black_eyed_peas",
+     "qty": 1,
+     "unit": "cup",
+     "note": "soaked 6 hours"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "coconut",
+     "qty": 1,
+     "unit": "cup",
+     "note": "grated",
+     "group": "Masala"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "1 sliced for masala, 1 chopped"
+    },
+    {
+     "id": "kashmiri_dried_chili",
+     "qty": 5,
+     "unit": "piece",
+     "group": "Masala"
+    },
+    {
+     "id": "coriander_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Masala"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Masala"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Masala"
+    },
+    {
+     "id": "cloves",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Masala"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Masala"
+    },
+    {
+     "id": "poppy_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Masala"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Masala"
+    },
+    {
+     "id": "coconut_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "tamarind_paste",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "jaggery",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.25,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pressure-cook the soaked peas with 2 cups water and a little salt for 2 whistles, about 8 minutes, until tender but whole.",
+     "timerSec": 480
+    },
+    {
+     "text": "Roast the sliced onion and coconut in 1 tsp oil on medium-low for 8–10 minutes until deep brown.",
+     "timerSec": 540
+    },
+    {
+     "text": "Dry-roast the chillies and whole spices for 2 minutes, adding poppy seeds at the end. Grind with the coconut, onion, garlic and 1 cup water to a fine paste.",
+     "timerSec": 120
+    },
+    {
+     "text": "Heat the remaining oil, fry the chopped onion 5 minutes until golden, add tomato and turmeric and cook 3 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add the masala and fry 4 minutes, then add the peas with their cooking liquid, tamarind, jaggery and salt.",
+     "timerSec": 240
+    },
+    {
+     "text": "Simmer for 10 minutes until thick and glossy, and serve with puri, pão or rice.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "Mushrooms, green peas or chickpeas make equally good tonak with the same masala."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#8A4E22",
+     "#D9B884",
+     "#3E7B27"
+    ]
+   }
+  }
+ ]
+}

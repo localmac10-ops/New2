@@ -1,0 +1,247 @@
+[
+ {
+  "id": "kashk",
+  "name": "Kashk (liquid whey)",
+  "aka": [
+   "kashk",
+   "kashke",
+   "qurut (liquid)",
+   "Persian whey"
+  ],
+  "aisle": "international",
+  "tags": [
+   "dairy",
+   "fermented"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "nutrition": {
+   "kcal": 105,
+   "protein": 10,
+   "carbs": 6,
+   "fat": 4.5,
+   "fiber": 0,
+   "sugar": 4,
+   "sodium_mg": 1000
+  },
+  "gramsPer": {
+   "ml": 1.1,
+   "tbsp": 17,
+   "cup": 260
+  },
+  "price": {
+   "INR": 1200,
+   "USD": 12
+  },
+  "staple": false
+ },
+ {
+  "id": "jameed",
+  "name": "Jameed (dried salted yogurt)",
+  "aka": [
+   "jamid",
+   "jameed ball",
+   "liquid jameed (reconstituted)",
+   "kurut"
+  ],
+  "aisle": "international",
+  "tags": [
+   "dairy",
+   "fermented"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "nutrition": {
+   "kcal": 410,
+   "protein": 45,
+   "carbs": 12,
+   "fat": 20,
+   "fiber": 0,
+   "sugar": 4,
+   "sodium_mg": 2000
+  },
+  "gramsPer": {
+   "piece": 150
+  },
+  "price": {
+   "INR": 2500,
+   "USD": 25
+  },
+  "staple": false
+ },
+ {
+  "id": "mahlab",
+  "name": "Mahlab (ground cherry kernels)",
+  "aka": [
+   "mahleb",
+   "mahlepi",
+   "mahlep",
+   "St Lucie cherry kernels"
+  ],
+  "aisle": "spices",
+  "tags": [
+   "spice",
+   "seed"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 460,
+   "protein": 20,
+   "carbs": 40,
+   "fat": 25,
+   "fiber": 15,
+   "sugar": 2,
+   "sodium_mg": 10
+  },
+  "gramsPer": {
+   "tsp": 2.5,
+   "tbsp": 7.5
+  },
+  "price": {
+   "INR": 4000,
+   "USD": 60
+  },
+  "staple": false
+ },
+ {
+  "id": "pepper_paste",
+  "name": "Red pepper paste (biber salçası)",
+  "aka": [
+   "biber salçası",
+   "Turkish pepper paste",
+   "red pepper paste",
+   "tatlı biber salçası",
+   "acı biber salçası"
+  ],
+  "aisle": "international",
+  "tags": [
+   "vegetable"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 66,
+   "protein": 2.5,
+   "carbs": 12,
+   "fat": 0.8,
+   "fiber": 4,
+   "sugar": 8,
+   "sodium_mg": 2000
+  },
+  "gramsPer": {
+   "tbsp": 17,
+   "tsp": 6
+  },
+  "price": {
+   "INR": 600,
+   "USD": 9
+  },
+  "staple": false
+ },
+ {
+  "id": "pepper_soup_spice",
+  "name": "Pepper soup spice",
+  "aka": [
+   "pepper soup seasoning",
+   "pepper soup mix",
+   "calabash nutmeg blend"
+  ],
+  "aisle": "international",
+  "tags": [
+   "spice"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 330,
+   "protein": 10,
+   "carbs": 55,
+   "fat": 9,
+   "fiber": 25,
+   "sugar": 3,
+   "sodium_mg": 40
+  },
+  "gramsPer": {
+   "tsp": 2.5,
+   "tbsp": 7.5
+  },
+  "price": {
+   "INR": 2000,
+   "USD": 30
+  },
+  "staple": false
+ },
+ {
+  "id": "anise_seeds",
+  "name": "Anise seeds",
+  "aka": [
+   "aniseed",
+   "anis",
+   "habbet hlawa",
+   "nafaa",
+   "yansun",
+   "saunf vilayati"
+  ],
+  "aisle": "spices",
+  "tags": [
+   "spice",
+   "seed"
+  ],
+  "allergens": [],
+  "nutrition": {
+   "kcal": 337,
+   "protein": 17.6,
+   "carbs": 50,
+   "fat": 15.9,
+   "fiber": 14.6,
+   "sugar": 0,
+   "sodium_mg": 16
+  },
+  "gramsPer": {
+   "tsp": 2.1,
+   "tbsp": 6.7
+  },
+  "price": {
+   "INR": 800,
+   "USD": 25
+  },
+  "staple": false
+ },
+ {
+  "id": "wheat_berries",
+  "name": "Whole wheat grain (harees wheat)",
+  "aka": [
+   "wheat berries",
+   "harees wheat",
+   "jareesh (coarse)",
+   "peeled wheat",
+   "buğday",
+   "sabut gehun"
+  ],
+  "aisle": "grains",
+  "tags": [
+   "grain",
+   "gluten"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "nutrition": {
+   "kcal": 340,
+   "protein": 13,
+   "carbs": 72,
+   "fat": 2.5,
+   "fiber": 12,
+   "sugar": 0.4,
+   "sodium_mg": 2
+  },
+  "gramsPer": {
+   "cup": 190
+  },
+  "price": {
+   "INR": 120,
+   "USD": 4
+  },
+  "staple": false
+ }
+]

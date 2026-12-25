@@ -1,0 +1,1529 @@
+{
+ "cuisine": "persian",
+ "recipes": [
+  {
+   "id": "chelow-tahdig",
+   "title": "Chelow with Tahdig",
+   "country": "IR",
+   "cuisine": "persian",
+   "course": "side",
+   "description": "Fluffy steamed saffron basmati with a golden, crackling crust from the bottom of the pot.",
+   "story": "Chelow is the Persian method of parboiling and then steaming rice until each grain is long and separate. The crisp crust, tahdig ('bottom of the pot'), is the most fought-over part of an Iranian meal.",
+   "servings": 6,
+   "prepMin": 75,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "rice",
+    "festive",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "nowruz"
+   ],
+   "ingredients": [
+    {
+     "id": "basmati_rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "rinsed until clear"
+    },
+    {
+     "id": "salt",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "for soaking and boiling"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "l",
+     "note": "for boiling"
+    },
+    {
+     "id": "saffron",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "ground, steeped in 3 tbsp hot water"
+    },
+    {
+     "id": "curd",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "plain yogurt, for the crust"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "melted"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the rinsed rice in cold water with 1 tbsp salt for 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Bring 3 litres of water with 2 tbsp salt to a rolling boil, add the drained rice and boil for 6-7 minutes until the grains are soft outside but still firm in the centre.",
+     "timerSec": 400
+    },
+    {
+     "text": "Drain in a colander and rinse briefly with lukewarm water."
+    },
+    {
+     "text": "Mix 1 cup of the rice with the yogurt and 1 tbsp of the saffron water. Heat the oil in a non-stick pot over medium heat and spread this mixture evenly over the base."
+    },
+    {
+     "text": "Pile the remaining rice on top in a cone, poke 5 holes to the base with a spoon handle and drizzle over the butter and 2 tbsp water."
+    },
+    {
+     "text": "Wrap the lid in a clean tea towel, cover tightly and cook on medium for 10 minutes until you hear sizzling, then on the lowest heat for 45 minutes.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Mix a few spoonfuls of rice with the remaining saffron water. Set the pot in a little cold water for 1 minute to release the crust, then spoon the rice onto a platter, top with the saffron rice and serve the tahdig in broken pieces."
+    }
+   ],
+   "tips": [
+    "Taste a grain while boiling: it should bend without breaking.",
+    "The towel-wrapped lid stops condensation dripping back onto the rice."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F6EEDC",
+     "#E9A825",
+     "#C77A1E"
+    ]
+   }
+  },
+  {
+   "id": "ghormeh-sabzi",
+   "title": "Ghormeh Sabzi",
+   "country": "IR",
+   "cuisine": "persian",
+   "course": "main",
+   "description": "Deep green slow-cooked herb stew with lamb, kidney beans and tangy dried limes.",
+   "story": "Ghormeh sabzi is widely considered Iran's national dish, a stew whose herbs are fried until dark and fragrant. It is served with chelow at family gatherings and on Nowruz.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 150,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "curry",
+    "make-ahead",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "nowruz",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb",
+     "qty": 700,
+     "unit": "g",
+     "note": "boneless shoulder, 3 cm cubes"
+    },
+    {
+     "id": "rajma",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 80,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "parsley",
+     "qty": 3,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "chives",
+     "qty": 1,
+     "unit": "cup",
+     "note": "finely chopped (or leek greens)"
+    },
+    {
+     "id": "fenugreek_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "fresh, chopped (or 2 tbsp dried)"
+    },
+    {
+     "id": "dried_lime",
+     "qty": 4,
+     "unit": "piece",
+     "note": "pierced"
+    },
+    {
+     "id": "water",
+     "qty": 1.2,
+     "unit": "l",
+     "note": "hot"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 15,
+     "unit": "ml",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat 3 tbsp oil in a heavy pot and fry the onions over medium heat until golden, 10 minutes. Stir in the turmeric.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the lamb and brown on all sides, 8 minutes, then add the drained beans and hot water. Bring to a boil, cover and simmer on low for 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Meanwhile fry all the herbs in the remaining oil in a wide pan over medium heat, stirring often, until they turn very dark green and smell fragrant, 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Stir the fried herbs and pierced dried limes into the stew with the salt and pepper."
+    },
+    {
+     "text": "Cover and simmer on low until the meat is very tender, the beans creamy and oil rises to the surface, about 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Taste, add lime juice for more tartness, and serve with chelow rice."
+    }
+   ],
+   "tips": [
+    "Frying the herbs well is what gives the stew its deep flavour; do not rush it.",
+    "Press the dried limes against the pot halfway through to release more sourness, but do not let them stew too long or the stew may turn bitter."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#2F4A1E",
+     "#6B4A2A",
+     "#8C2F2A"
+    ]
+   }
+  },
+  {
+   "id": "fesenjan",
+   "title": "Fesenjan",
+   "country": "IR",
+   "cuisine": "persian",
+   "course": "main",
+   "description": "Chicken simmered in a dark, glossy sauce of ground walnuts and pomegranate molasses.",
+   "story": "Fesenjan, with its sweet-sour balance, comes from the Caspian province of Gilan and is a dish for celebrations, weddings and the Persian winter solstice night of Yalda.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 120,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "comfort",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "nowruz"
+   ],
+   "ingredients": [
+    {
+     "id": "walnuts",
+     "qty": 2.5,
+     "unit": "cup",
+     "note": "finely ground"
+    },
+    {
+     "id": "chicken_thigh",
+     "qty": 900,
+     "unit": "g",
+     "note": "boneless or bone-in pieces"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "pomegranate_molasses",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "water",
+     "qty": 720,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "adjust to taste"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "pomegranate",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "arils, to finish",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the ground walnuts in a dry heavy pot over low heat, stirring constantly, until fragrant and a shade darker, 6-8 minutes.",
+     "timerSec": 420
+    },
+    {
+     "text": "Add the water, bring to a boil and simmer on low, stirring now and then, for 1 hour until the walnut oil starts to rise.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Meanwhile brown the onion in oil until golden, add the turmeric and chicken and sear for 6 minutes.",
+     "timerSec": 360
+    },
+    {
+     "text": "Stir the pomegranate molasses, sugar, cinnamon and salt into the walnut sauce, then add the chicken and onions."
+    },
+    {
+     "text": "Cover and simmer gently until the chicken is tender and the sauce is thick and dark brown, 40-50 minutes, stirring to stop it catching.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Balance the sweet and sour with more molasses or sugar, scatter with pomegranate arils and serve with chelow."
+    }
+   ],
+   "tips": [
+    "The longer the walnuts cook, the darker and richer the sauce becomes.",
+    "Some families add roasted squash or butternut for a vegetarian version."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#4A2A1E",
+     "#7A3B2A",
+     "#B22234"
+    ]
+   }
+  },
+  {
+   "id": "kebab-koobideh",
+   "title": "Kebab Koobideh",
+   "country": "IR",
+   "cuisine": "persian",
+   "course": "main",
+   "description": "Juicy minced lamb and beef kebabs with onion and sumac, served with saffron rice.",
+   "story": "Koobideh, meaning 'pounded', is the most popular kebab in Iran. With chelow rice, grilled tomato and a raw egg yolk or butter on top it becomes chelow kabab, often called the national dish.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "grill",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "nowruz"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb_mince",
+     "qty": 400,
+     "unit": "g",
+     "note": "with some fat"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "large, grated and squeezed very dry"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "halved, for grilling",
+     "group": "To serve"
+    },
+    {
+     "id": "sumac",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "To serve"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "melted",
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knead the meats with the onion, salt, pepper, turmeric and baking soda for 5 minutes until sticky and smooth.",
+     "timerSec": 300
+    },
+    {
+     "text": "Cover and refrigerate for at least 1 hour, or overnight.",
+     "timerSec": 3600
+    },
+    {
+     "text": "With wet hands, shape portions of meat along wide flat skewers into long kebabs, pressing grooves with your fingers."
+    },
+    {
+     "text": "Grill over very hot charcoal, turning frequently in the first minute so the meat sets on the skewer, then cook until browned and just done, 6-8 minutes in total; grill the tomatoes alongside.",
+     "timerSec": 420
+    },
+    {
+     "text": "Brush with melted butter, slide onto bread or rice with a fork, and sprinkle with sumac."
+    }
+   ],
+   "tips": [
+    "Squeeze the onion juice out thoroughly or the kebabs will slide off.",
+    "Turn quickly at first; this is what keeps koobideh on the skewer."
+   ],
+   "art": {
+    "vessel": "skewer",
+    "colors": [
+     "#7A3E22",
+     "#C9302C",
+     "#F4E3B8"
+    ]
+   }
+  },
+  {
+   "id": "kashk-e-bademjan",
+   "title": "Kashk-e Bademjan",
+   "country": "IR",
+   "cuisine": "persian",
+   "course": "side",
+   "description": "Mashed fried aubergine with tangy kashk, crisp onions, garlic and mint oil.",
+   "story": "Kashk-e bademjan is a beloved Persian dip and appetiser. Kashk, fermented whey, gives it a savoury tang unlike anything else.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 40,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "party",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday",
+    "nowruz"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 3,
+     "unit": "piece",
+     "note": "peeled and cut in thick slices"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "id": "kashk",
+     "qty": 100,
+     "unit": "ml",
+     "note": "plus extra to garnish"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "dried_mint",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "To finish"
+    },
+    {
+     "id": "walnuts",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "To finish"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch",
+     "note": "steeped in 1 tbsp hot water",
+     "optional": true,
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Salt the aubergine slices for 15 minutes, pat dry, then fry in 80 ml oil over medium-high heat until golden and soft, about 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "In another pan fry the onions in 2 tbsp oil until deep golden, 12 minutes; set aside a third for garnish. Add the garlic and turmeric to the rest and cook 1 minute.",
+     "timerSec": 780
+    },
+    {
+     "text": "Add the aubergine and water, mash roughly and simmer for 10 minutes until thick and soft.",
+     "timerSec": 600
+    },
+    {
+     "text": "Stir in the kashk and salt and cook 2 minutes more.",
+     "timerSec": 120
+    },
+    {
+     "text": "Warm the remaining oil, take off the heat and stir in the dried mint for a few seconds."
+    },
+    {
+     "text": "Spread in a dish and decorate with swirls of kashk, mint oil, the reserved onions, walnuts and saffron water. Serve with flatbread."
+    }
+   ],
+   "tips": [
+    "Kashk is salty, so season only after adding it.",
+    "Do not let the mint oil sit on the heat; it scorches instantly."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#8C6A43",
+     "#F2EADB",
+     "#3D5A1E"
+    ]
+   }
+  },
+  {
+   "id": "mirza-ghasemi",
+   "title": "Mirza Ghasemi",
+   "country": "IR",
+   "cuisine": "persian",
+   "course": "side",
+   "description": "Smoky charred aubergine with garlic, tomatoes and soft eggs.",
+   "story": "Mirza ghasemi comes from Gilan on Iran's Caspian coast, a region known for garlic-rich cooking. It is eaten warm with bread or rice.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 40,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "healthy",
+    "comfort"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "eggplant",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "garlic",
+     "qty": 6,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "peeled and chopped"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "lightly beaten"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Char the aubergines over a gas flame or under a hot grill, turning, until black and collapsed, 20 minutes. Peel and chop the flesh.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Heat the oil over medium heat and fry the garlic until pale golden, 1-2 minutes, then add the turmeric.",
+     "timerSec": 90
+    },
+    {
+     "text": "Add the tomatoes and cook until soft and saucy, 6 minutes.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the aubergine, salt and pepper and cook for 5 minutes, mashing slightly.",
+     "timerSec": 300
+    },
+    {
+     "text": "Make a well, pour in the eggs, let them set for a minute, then fold through until just cooked. Serve warm with bread.",
+     "timerSec": 60
+    }
+   ],
+   "tips": [
+    "Use plenty of garlic; it defines the dish.",
+    "Charring over a flame gives the essential smoky taste."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#A0522D",
+     "#E7C26A",
+     "#5A3A23"
+    ]
+   }
+  },
+  {
+   "id": "ash-reshteh",
+   "title": "Ash Reshteh",
+   "country": "IR",
+   "cuisine": "persian",
+   "course": "soup",
+   "description": "Thick herb, bean and noodle soup topped with kashk, crisp onions and mint oil.",
+   "story": "Ash reshteh is made for Nowruz and especially for the gathering before a long journey; the noodles are said to represent the threads of life and good fortune.",
+   "servings": 8,
+   "prepMin": 30,
+   "cookMin": 120,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "festive",
+    "healthy"
+   ],
+   "seasons": [
+    "nowruz",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "chickpeas",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "rajma",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "brown_lentils",
+     "qty": 0.5,
+     "unit": "cup"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 2.5,
+     "unit": "l"
+    },
+    {
+     "id": "spinach",
+     "qty": 4,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "dill",
+     "qty": 1,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "chives",
+     "qty": 1,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "spaghetti",
+     "qty": 200,
+     "unit": "g",
+     "note": "reshteh noodles or linguine, broken in half"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "mixed with a little water"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "kashk",
+     "qty": 120,
+     "unit": "ml",
+     "group": "To finish"
+    },
+    {
+     "id": "dried_mint",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "To finish"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the onions in 80 ml oil over medium heat until deep golden, 15 minutes. Remove two-thirds for garnish.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the garlic and turmeric to the pot, then the drained chickpeas, beans and the water. Bring to a boil and simmer for 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Add the lentils and simmer for 25 minutes until all the pulses are tender.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Add all the herbs and spinach and simmer 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Add the noodles and cook until tender, 10 minutes, stirring so they do not stick; stir in the flour paste to thicken, with salt and pepper.",
+     "timerSec": 600
+    },
+    {
+     "text": "Thin the kashk with a little water and stir half into the soup."
+    },
+    {
+     "text": "Sizzle the dried mint in 2 tbsp oil for a few seconds. Serve the soup topped with the remaining kashk, fried onions and mint oil."
+    }
+   ],
+   "tips": [
+    "The soup thickens on standing; loosen with hot water when reheating.",
+    "Use kashk sparingly at first as it is salty."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#4B6B2A",
+     "#E9DFC8",
+     "#8B5A2B"
+    ]
+   }
+  },
+  {
+   "id": "kuku-sabzi",
+   "title": "Kuku Sabzi",
+   "country": "IR",
+   "cuisine": "persian",
+   "course": "main",
+   "description": "A thick, emerald-green herb frittata studded with walnuts and barberries.",
+   "story": "Kuku sabzi is traditionally served at the Nowruz new year meal, its green colour symbolising rebirth and spring. It is eaten warm or cold with bread, yogurt and pickles.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 35,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "festive",
+    "make-ahead",
+    "healthy",
+    "lunchbox"
+   ],
+   "seasons": [
+    "nowruz",
+    "spring"
+   ],
+   "ingredients": [
+    {
+     "id": "parsley",
+     "qty": 2,
+     "unit": "cup",
+     "note": "very finely chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "cup",
+     "note": "very finely chopped"
+    },
+    {
+     "id": "dill",
+     "qty": 1,
+     "unit": "cup",
+     "note": "very finely chopped"
+    },
+    {
+     "id": "chives",
+     "qty": 1,
+     "unit": "cup",
+     "note": "very finely chopped (or spring onion greens)"
+    },
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "walnuts",
+     "qty": 0.33,
+     "unit": "cup",
+     "note": "chopped"
+    },
+    {
+     "id": "dried_barberries",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "rinsed"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wash the herbs and dry them very thoroughly, then chop very finely."
+    },
+    {
+     "text": "Beat the eggs with the flour, baking powder, turmeric, salt and pepper, then stir in the herbs, walnuts and barberries. The mixture should be mostly green."
+    },
+    {
+     "text": "Heat the oil in a 25 cm non-stick pan over medium heat, pour in the mixture and smooth the top."
+    },
+    {
+     "text": "Cover and cook on low until the base is set and browned, about 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Cut into quarters, flip each piece (or slide onto a plate and invert), and cook the other side, uncovered, for 10-12 minutes.",
+     "timerSec": 660
+    },
+    {
+     "text": "Serve warm or at room temperature in wedges with yogurt and flatbread."
+    }
+   ],
+   "tips": [
+    "Dry herbs are essential or the kuku will be soggy.",
+    "It keeps well and makes a great sandwich filling."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#2E5A1C",
+     "#6B8E23",
+     "#8B1E2E"
+    ]
+   }
+  },
+  {
+   "id": "sabzi-polo",
+   "title": "Sabzi Polo",
+   "country": "IR",
+   "cuisine": "persian",
+   "course": "side",
+   "description": "Fragrant steamed rice layered with heaps of fresh green herbs and garlic.",
+   "story": "Sabzi polo ba mahi, herbed rice with fish, is the classic Persian New Year's Day meal; the greens stand for renewal and the fish for life. The rice is also served with roast chicken through the year.",
+   "servings": 6,
+   "prepMin": 60,
+   "cookMin": 60,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "rice",
+    "festive"
+   ],
+   "seasons": [
+    "nowruz",
+    "spring"
+   ],
+   "ingredients": [
+    {
+     "id": "basmati_rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "rinsed and soaked 1 hour in salted water"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for boiling"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "l"
+    },
+    {
+     "id": "dill",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "parsley",
+     "qty": 1,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 1,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "chives",
+     "qty": 1,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "melted"
+    },
+    {
+     "id": "saffron",
+     "qty": 0.25,
+     "unit": "tsp",
+     "note": "steeped in 2 tbsp hot water",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the water and salt to a rolling boil, add the drained rice and boil 6-7 minutes until just soft outside, then drain and rinse briefly.",
+     "timerSec": 400
+    },
+    {
+     "text": "Mix the herbs and garlic together."
+    },
+    {
+     "text": "Heat the oil in a non-stick pot. Layer rice and herbs alternately, finishing with rice, mounding it into a cone."
+    },
+    {
+     "text": "Make a few holes with a spoon handle, drizzle with butter and 3 tbsp water."
+    },
+    {
+     "text": "Cover with a towel-wrapped lid, cook on medium for 10 minutes, then on the lowest heat for 45 minutes.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Gently mix, drizzle with saffron water and serve with fried or baked fish, keeping the crust for the table."
+    }
+   ],
+   "tips": [
+    "Chop herbs as dry as possible so they do not clump.",
+    "A pinch of dried fenugreek adds a classic note."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#4C7A2B",
+     "#F2EDDC",
+     "#E3A72F"
+    ]
+   }
+  },
+  {
+   "id": "zereshk-polo-ba-morgh",
+   "title": "Zereshk Polo ba Morgh",
+   "country": "IR",
+   "cuisine": "persian",
+   "course": "main",
+   "description": "Saffron rice jewelled with tart barberries, served with tender braised chicken.",
+   "story": "Zereshk polo is a celebratory rice served at weddings and family feasts. The sharp, ruby barberries are a speciality of Khorasan in eastern Iran.",
+   "servings": 6,
+   "prepMin": 75,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "rice",
+    "festive",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "nowruz"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1.2,
+     "unit": "kg",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml",
+     "note": "divided"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 480,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "note": "for the chicken"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "basmati_rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "soaked 1 hour in salted water",
+     "group": "Rice"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "for boiling",
+     "group": "Rice"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "l",
+     "group": "Rice"
+    },
+    {
+     "id": "butter",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Rice"
+    },
+    {
+     "id": "saffron",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "ground, steeped in 4 tbsp hot water",
+     "group": "Rice"
+    },
+    {
+     "id": "dried_barberries",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "picked over and rinsed",
+     "group": "Barberries"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Barberries"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Barberries"
+    },
+    {
+     "id": "pistachios",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "slivered",
+     "optional": true,
+     "group": "Barberries"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the onions in 2 tbsp oil until golden, add turmeric and chicken and brown for 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Add tomato paste, 2 tbsp of the saffron water, salt, pepper and 480 ml water. Cover and simmer until tender, 45 minutes, then uncover to reduce the sauce.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Meanwhile boil the drained rice in the salted water for 6-7 minutes until just soft outside, then drain.",
+     "timerSec": 400
+    },
+    {
+     "text": "Heat the remaining oil and 2 tbsp butter in a non-stick pot, add the rice in a mound, poke holes, add 3 tbsp water, cover with a towel-wrapped lid and steam on low for 45 minutes.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Just before serving, melt 1 tbsp butter over low heat, add the barberries and sugar and stir for 1-2 minutes until they plump; they burn quickly.",
+     "timerSec": 90
+    },
+    {
+     "text": "Mix some rice with the remaining saffron water. Spoon the white rice onto a platter, top with saffron rice, barberries and pistachios, and serve with the chicken and its sauce."
+    }
+   ],
+   "tips": [
+    "Barberries scorch in seconds; keep the heat low.",
+    "Soak barberries briefly in cold water to remove grit."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F3E7C9",
+     "#E9A825",
+     "#B0182A"
+    ]
+   }
+  },
+  {
+   "id": "salad-shirazi",
+   "title": "Salad Shirazi",
+   "country": "IR",
+   "cuisine": "persian",
+   "course": "salad",
+   "description": "Tiny diced cucumber, tomato and onion with lime and dried mint.",
+   "story": "This fresh chopped salad comes from Shiraz in southern Iran and is served alongside rice, kebabs and stews to cut their richness.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 0,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "no-cook",
+    "healthy"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "cucumber",
+     "qty": 3,
+     "unit": "piece",
+     "note": "small, finely diced"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "firm, finely diced"
+    },
+    {
+     "id": "red_onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "finely diced"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 45,
+     "unit": "ml",
+     "note": "or unripe grape juice"
+    },
+    {
+     "id": "olive_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dried_mint",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "pinch"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dice the cucumber, tomato and onion into very small, even cubes, about 5 mm."
+    },
+    {
+     "text": "Combine in a bowl."
+    },
+    {
+     "text": "Add the lime juice, olive oil, dried mint, salt and pepper and toss."
+    },
+    {
+     "text": "Chill for 10 minutes and serve with kebabs or rice.",
+     "timerSec": 600
+    }
+   ],
+   "tips": [
+    "The smaller and more even the dice, the better.",
+    "Persian cucumbers have thin skins and few seeds, ideal here."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#6BA84F",
+     "#D7322B",
+     "#F0EAD6"
+    ]
+   }
+  },
+  {
+   "id": "sholeh-zard",
+   "title": "Sholeh Zard",
+   "country": "IR",
+   "cuisine": "persian",
+   "course": "dessert",
+   "description": "Golden saffron rice pudding scented with rose water and cardamom.",
+   "story": "Sholeh zard is cooked in large pots as nazri, food offered to neighbours and the poor for vows and religious occasions, and decorated with cinnamon patterns.",
+   "servings": 8,
+   "prepMin": 15,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "festive",
+    "make-ahead"
+   ],
+   "seasons": [
+    "ramadan",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "short_grain_aromatic_rice",
+     "qty": 0.75,
+     "unit": "cup",
+     "note": "or any short-grain rice, soaked 1 hour"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "cup"
+    },
+    {
+     "id": "saffron",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "ground, steeped in 3 tbsp hot water"
+    },
+    {
+     "id": "rose_water",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "almonds",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "slivered",
+     "group": "To decorate"
+    },
+    {
+     "id": "pistachios",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "slivered",
+     "group": "To decorate"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "To decorate"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Drain the rice, add to a pot with the water and bring to a boil, skimming the foam."
+    },
+    {
+     "text": "Simmer on low, stirring occasionally, until the rice is very soft and starting to break up, 35-40 minutes.",
+     "timerSec": 2250
+    },
+    {
+     "text": "Stir in the sugar and cook 10 minutes more until thick and glossy.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the saffron water, rose water, cardamom, butter and almonds, cover and cook on the lowest heat for 20 minutes, stirring now and then.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Pour into a serving dish or small bowls and let cool."
+    },
+    {
+     "text": "Decorate with lines or patterns of cinnamon and slivered pistachios. Serve at room temperature or chilled."
+    }
+   ],
+   "tips": [
+    "Add sugar only after the rice is soft, or the grains stay hard.",
+    "Grind saffron with a pinch of sugar for the most colour."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2B521",
+     "#8C4B1E",
+     "#7BA23F"
+    ]
+   }
+  }
+ ]
+}

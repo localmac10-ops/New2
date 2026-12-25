@@ -1,0 +1,629 @@
+{
+ "cuisine": "irish",
+ "recipes": [
+  {
+   "id": "irish-stew",
+   "title": "Irish Stew",
+   "country": "IE",
+   "cuisine": "irish",
+   "course": "main",
+   "description": "Lamb, potatoes and onions slowly simmered into a soothing, savoury one-pot stew.",
+   "story": "Irish stew is a simple farmhouse dish of mutton or lamb, potatoes and onions, and cooks argue over whether carrots belong in it. Some of the potatoes break down to thicken the broth naturally.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 120,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "high-protein",
+    "budget"
+   ],
+   "seasons": [
+    "winter",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb",
+     "qty": 1200,
+     "unit": "g",
+     "note": "neck or shoulder, on the bone, in chunks"
+    },
+    {
+     "id": "potato",
+     "qty": 1200,
+     "unit": "g",
+     "note": "half floury, half waxy, peeled"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "thickly sliced"
+    },
+    {
+     "id": "carrot",
+     "qty": 3,
+     "unit": "piece",
+     "note": "thickly sliced"
+    },
+    {
+     "id": "water",
+     "qty": 1200,
+     "unit": "ml",
+     "note": "or light lamb or chicken stock"
+    },
+    {
+     "id": "thyme",
+     "qty": 4,
+     "unit": "sprig"
+    },
+    {
+     "id": "bay_leaf",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "pearl_barley",
+     "qty": 50,
+     "unit": "g",
+     "note": "rinsed",
+     "optional": true
+    },
+    {
+     "id": "parsley",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the lamb in a large pot, cover with the cold water and bring slowly to a boil, skimming off the grey foam as it rises."
+    },
+    {
+     "text": "Add the onions, carrots, thyme, bay and barley if using, plus a good pinch of salt. Cover and simmer gently for 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Cut the floury potatoes into small pieces and the waxy ones into large chunks, and add them all to the pot."
+    },
+    {
+     "text": "Simmer covered until the lamb is very tender and the small potatoes have collapsed to thicken the broth.",
+     "timerSec": 2700
+    },
+    {
+     "text": "Skim off any fat from the surface, season well with salt and pepper and stir in the parsley."
+    },
+    {
+     "text": "Serve in deep bowls with soda bread and butter."
+    }
+   ],
+   "tips": [
+    "Like most stews it is better made a day ahead; chill and lift off the fat before reheating."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#D9C9A3",
+     "#E07B39",
+     "#4F7A35"
+    ]
+   }
+  },
+  {
+   "id": "colcannon",
+   "title": "Colcannon",
+   "country": "IE",
+   "cuisine": "irish",
+   "course": "side",
+   "description": "Buttery mashed potato folded with tender kale or cabbage and spring onions.",
+   "story": "Colcannon is traditionally eaten in Ireland at Halloween, when small charms such as a ring or coin were sometimes hidden in it to tell fortunes. A well of melting butter in the centre is part of the dish.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "budget",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "autumn",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "kg",
+     "note": "floury, peeled and chunked"
+    },
+    {
+     "id": "kale",
+     "qty": 200,
+     "unit": "g",
+     "note": "or green cabbage, stalks removed, shredded"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "milk",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "butter",
+     "qty": 70,
+     "unit": "g",
+     "note": "plus extra to serve"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes in salted water until completely tender.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Meanwhile cook the kale in a little boiling salted water until tender, drain well and chop finely.",
+     "timerSec": 300
+    },
+    {
+     "text": "Warm the milk with the spring onions in a small pan for 3 minutes.",
+     "timerSec": 180
+    },
+    {
+     "text": "Drain the potatoes, let them steam dry for a minute, then mash with the butter."
+    },
+    {
+     "text": "Beat in the hot milk and spring onions, then fold in the kale. Season well."
+    },
+    {
+     "text": "Serve piled in a bowl with a well in the middle holding a knob of butter."
+    }
+   ],
+   "tips": [
+    "Leftover colcannon fried in butter until crisp makes a fine breakfast."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2E6C0",
+     "#3E6B2F",
+     "#F6D55C"
+    ]
+   }
+  },
+  {
+   "id": "boxty",
+   "title": "Boxty (Potato Pancakes)",
+   "country": "IE",
+   "cuisine": "irish",
+   "course": "breakfast",
+   "description": "Griddle pancakes of grated raw and mashed potato, crisp outside and soft within.",
+   "story": "Boxty is a potato pancake associated with the north-west midlands of Ireland, especially Leitrim and Cavan. An old rhyme warns that a girl who cannot make boxty will never get a husband.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "breakfast",
+    "fried",
+    "budget",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 500,
+     "unit": "g",
+     "note": "floury, half peeled raw, half boiled and mashed"
+    },
+    {
+     "id": "maida",
+     "qty": 120,
+     "unit": "g"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "buttermilk",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 40,
+     "unit": "g",
+     "note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Peel the potatoes. Boil a third of them until soft, then mash and cool. Grate the rest finely onto a clean cloth and squeeze out as much liquid as possible."
+    },
+    {
+     "text": "Mix the grated potato with the cold mashed potato, flour, baking soda and salt."
+    },
+    {
+     "text": "Stir in enough buttermilk to make a thick, dropping batter."
+    },
+    {
+     "text": "Melt some butter in a heavy frying pan over medium heat and drop in large spoonfuls, flattening them slightly."
+    },
+    {
+     "text": "Fry until golden and crisp underneath, then flip and cook the other side, about 4 minutes each side.",
+     "timerSec": 480
+    },
+    {
+     "text": "Keep warm while you cook the rest and serve with bacon and eggs or simply with butter."
+    }
+   ],
+   "tips": [
+    "Squeezing the grated potato dry is what makes boxty crisp rather than soggy."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A85B",
+     "#F3E5C0",
+     "#8A5A2B"
+    ]
+   }
+  },
+  {
+   "id": "irish-soda-bread",
+   "title": "Irish Brown Soda Bread",
+   "country": "IE",
+   "cuisine": "irish",
+   "course": "bread",
+   "description": "A rustic, nutty wholemeal loaf raised with buttermilk and soda, no yeast or kneading.",
+   "story": "Soda bread became the everyday Irish loaf in the nineteenth century, when bicarbonate of soda arrived and soft Irish wheat suited quick breads better than yeast. A cross is cut into the top before baking.",
+   "servings": 8,
+   "prepMin": 10,
+   "cookMin": 40,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "bread",
+    "baked",
+    "budget",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "atta",
+     "qty": 250,
+     "unit": "g",
+     "note": "coarse wholemeal flour"
+    },
+    {
+     "id": "maida",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "rolled_oats",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "baking_soda",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "buttermilk",
+     "qty": 450,
+     "unit": "ml"
+    },
+    {
+     "id": "honey",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 220 C and dust a baking tray with flour."
+    },
+    {
+     "text": "Mix the flours, oats, baking soda and salt in a large bowl and make a well."
+    },
+    {
+     "text": "Pour in most of the buttermilk (and honey if using) and stir with your hand or a spoon into a soft, sticky dough; add the rest if dry."
+    },
+    {
+     "text": "Turn onto a floured surface, shape gently into a round about 5 cm thick without kneading."
+    },
+    {
+     "text": "Set on the tray and cut a deep cross across the top, almost to the edges."
+    },
+    {
+     "text": "Bake 15 minutes, then lower to 200 C and bake until the loaf sounds hollow when tapped underneath.",
+     "timerSec": 2400
+    },
+    {
+     "text": "Wrap in a clean tea towel and cool on a rack; this keeps the crust soft."
+    }
+   ],
+   "tips": [
+    "Work fast once the buttermilk goes in; the soda starts reacting at once."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#8C6239",
+     "#C9A26B",
+     "#F2E3C6"
+    ]
+   }
+  },
+  {
+   "id": "dublin-coddle",
+   "title": "Dublin Coddle",
+   "country": "IE",
+   "cuisine": "irish",
+   "course": "main",
+   "description": "Sausages, bacon, potatoes and onions slowly stewed together in a peppery broth.",
+   "story": "Coddle is a traditional Dublin dish, long made on Saturday nights from whatever sausages and bacon were left in the house. The name comes from coddling, or gently simmering, the ingredients.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 90,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "budget"
+   ],
+   "seasons": [
+    "winter",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_sausage",
+     "qty": 8,
+     "unit": "piece"
+    },
+    {
+     "id": "bacon",
+     "qty": 200,
+     "unit": "g",
+     "note": "thick rashers, cut in pieces"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "kg",
+     "note": "peeled and thickly sliced"
+    },
+    {
+     "id": "onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "thickly sliced"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "id": "parsley",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "chopped"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 160 C."
+    },
+    {
+     "text": "Brown the sausages and bacon lightly in a frying pan over medium heat, about 6 minutes, then cut the sausages in half.",
+     "timerSec": 360
+    },
+    {
+     "text": "In a heavy casserole layer the onions, potatoes, sausages and bacon, sprinkling each layer with parsley and pepper."
+    },
+    {
+     "text": "Pour over the stock; it should come about three-quarters of the way up."
+    },
+    {
+     "text": "Cover tightly and cook in the oven until the potatoes are soft and the top layer has softened into the broth.",
+     "timerSec": 4500
+    },
+    {
+     "text": "Uncover for the last 15 minutes if you like a browner top, then serve in bowls with soda bread."
+    }
+   ],
+   "tips": [
+    "Good butcher's sausages make all the difference to this simple dish."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#C9B48A",
+     "#8C4A2F",
+     "#5E8A3A"
+    ]
+   }
+  },
+  {
+   "id": "barmbrack",
+   "title": "Barmbrack (Tea Brack)",
+   "country": "IE",
+   "cuisine": "irish",
+   "course": "bread",
+   "description": "A dense, sliceable fruit loaf made with tea-soaked raisins and warm spice.",
+   "story": "Barmbrack is the traditional Irish Halloween loaf. A ring was baked inside, and whoever found it in their slice was said to be married within the year.",
+   "servings": 12,
+   "prepMin": 20,
+   "cookMin": 70,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "sweet",
+    "make-ahead",
+    "festive"
+   ],
+   "seasons": [
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "raisins",
+     "qty": 375,
+     "unit": "g",
+     "note": "mixed raisins and sultanas"
+    },
+    {
+     "id": "candied_peel",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "id": "tea_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "brewed in 300 ml boiling water and strained"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "note": "boiling, for the tea"
+    },
+    {
+     "id": "brown_sugar",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "maida",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "nutmeg",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "allspice",
+     "qty": 0.5,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brew strong tea with the boiling water, strain, and pour it over the dried fruit, peel and sugar. Cover and soak overnight."
+    },
+    {
+     "text": "Heat the oven to 170 C and line a 900 g loaf tin."
+    },
+    {
+     "text": "Stir the egg into the soaked fruit, then fold in the flour, baking powder and spices until just combined."
+    },
+    {
+     "text": "If you like, wrap a clean ring in baking paper and push it into the batter."
+    },
+    {
+     "text": "Spoon into the tin, level the top and bake until firm and a skewer comes out clean.",
+     "timerSec": 4200
+    },
+    {
+     "text": "Cool in the tin, then wrap and leave a day before slicing. Serve buttered."
+    }
+   ],
+   "tips": [
+    "It keeps well for a week and is good toasted."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#5C3420",
+     "#8C5A2B",
+     "#E0B07A"
+    ]
+   }
+  }
+ ]
+}

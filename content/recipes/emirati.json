@@ -1,0 +1,686 @@
+{
+ "cuisine": "emirati",
+ "recipes": [
+  {
+   "id": "chicken-machboos",
+   "title": "Chicken Machboos",
+   "country": "AE",
+   "cuisine": "emirati",
+   "course": "main",
+   "description": "Spiced chicken and rice cooked together with tomato, dried lime and warm Gulf spices.",
+   "story": "Machboos is the best-known everyday dish of the Emirates and the wider Gulf, rice cooked in the same pot as the meat so it absorbs all its flavour. Dried lime, called loomi, gives its distinctive tang.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "rice",
+    "comfort",
+    "high-protein"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1.2,
+     "unit": "kg",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "ghee",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "grated"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "slit"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dried_lime",
+     "qty": 3,
+     "unit": "piece",
+     "note": "pierced"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "cloves",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "coriander_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 1.2,
+     "unit": "l",
+     "note": "hot"
+    },
+    {
+     "id": "basmati_rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "soaked 30 minutes"
+    },
+    {
+     "id": "rose_water",
+     "qty": 15,
+     "unit": "ml",
+     "group": "To finish"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch",
+     "note": "steeped in 2 tbsp warm water",
+     "group": "To finish"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "chopped",
+     "group": "To finish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the ghee in a large pot and fry the onions over medium heat until deep golden, 12 minutes.",
+     "timerSec": 720
+    },
+    {
+     "text": "Add garlic, ginger, chilies and whole spices for 1 minute, then the ground spices and chicken; brown for 8 minutes.",
+     "timerSec": 540
+    },
+    {
+     "text": "Add the tomatoes, tomato paste and dried limes and cook until soft, 5 minutes, then pour in the hot water with the salt. Simmer covered until the chicken is cooked, 25 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Lift out the chicken and roast it at 220°C for 15 minutes to brown, or keep warm.",
+     "timerSec": 900
+    },
+    {
+     "text": "Measure about 4.5 cups of liquid in the pot (top up with water if needed), bring to a boil and add the drained rice."
+    },
+    {
+     "text": "Cook uncovered until the liquid sinks below the rice surface, then drizzle with rose water and saffron, cover tightly and steam on the lowest heat for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Fluff the rice onto a platter, top with the chicken and coriander and serve with a tomato-chili salsa and yogurt."
+    }
+   ],
+   "tips": [
+    "Pierce the dried limes so the flavour gets out.",
+    "Lamb or shrimp machboos is made the same way."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#C98A3E",
+     "#8C4B1E",
+     "#E3B04B"
+    ]
+   }
+  },
+  {
+   "id": "harees",
+   "title": "Harees",
+   "country": "AE",
+   "cuisine": "emirati",
+   "course": "main",
+   "description": "Silky, porridge-like wheat slow-cooked with lamb until it melts together, finished with ghee.",
+   "story": "Harees is one of the oldest dishes of the Gulf, essential on Ramadan iftar tables and at Eid and weddings. It is beaten with a wooden stick, the madhrab, until completely smooth.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 240,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "festive",
+    "high-protein"
+   ],
+   "seasons": [
+    "ramadan",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "wheat_berries",
+     "qty": 2,
+     "unit": "cup",
+     "note": "soaked overnight"
+    },
+    {
+     "id": "lamb",
+     "qty": 700,
+     "unit": "g",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "water",
+     "qty": 2.5,
+     "unit": "l"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "ghee",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "to finish"
+    },
+    {
+     "id": "cinnamon_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "to finish",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the lamb in a large pot with the water, bring to a boil and skim thoroughly."
+    },
+    {
+     "text": "Add the drained wheat, cinnamon and cardamom, then cover and simmer on very low heat for 3 hours, stirring every 20 minutes and adding hot water if it gets too thick.",
+     "timerSec": 10800
+    },
+    {
+     "text": "Remove the bones and whole spices, add the salt and beat the mixture hard with a wooden spoon or pulse briefly with a stick blender until smooth and stretchy."
+    },
+    {
+     "text": "Cook 30 minutes more on low, stirring, until thick and porridge-like.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Spoon into bowls, make a well in the centre and fill it with melted ghee, dusting with cinnamon if you like."
+    }
+   ],
+   "tips": [
+    "A pressure cooker cuts the cooking to about an hour.",
+    "Keep stirring near the end: harees catches easily on the bottom."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E6D6B5",
+     "#C99B4A"
+    ]
+   }
+  },
+  {
+   "id": "balaleet",
+   "title": "Balaleet",
+   "country": "AE",
+   "cuisine": "emirati",
+   "course": "breakfast",
+   "description": "Sweet saffron and cardamom vermicelli topped with a thin savoury omelette.",
+   "story": "Balaleet is a traditional Emirati breakfast and Eid morning dish. The pairing of sweet, perfumed noodles and plain egg is typical of Gulf home cooking.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "breakfast",
+    "sweet",
+    "quick",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "eid",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "wheat_vermicelli",
+     "qty": 2,
+     "unit": "cup",
+     "note": "thin, broken"
+    },
+    {
+     "id": "ghee",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 720,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.33,
+     "unit": "cup"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch",
+     "note": "steeped in 2 tbsp warm water"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "rose_water",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Omelette"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Omelette"
+    },
+    {
+     "id": "ghee",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Omelette"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the vermicelli in ghee over medium heat until golden, 2-3 minutes.",
+     "timerSec": 150
+    },
+    {
+     "text": "Add the water, bring to a boil and cook until just tender, 4 minutes; drain off any extra water.",
+     "timerSec": 240
+    },
+    {
+     "text": "Stir in the sugar, saffron, cardamom and rose water and cook on low for 3 minutes until glossy.",
+     "timerSec": 180
+    },
+    {
+     "text": "Beat the eggs with salt and cook as a thin omelette in a lightly greased pan, 2 minutes.",
+     "timerSec": 120
+    },
+    {
+     "text": "Spoon the vermicelli onto a plate and lay the omelette over the top."
+    }
+   ],
+   "tips": [
+    "Adjust sugar to taste: some families like it quite sweet.",
+    "A few slivered pistachios on top are a nice finish."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E9B83A",
+     "#F5E1A0",
+     "#F7D35A"
+    ]
+   }
+  },
+  {
+   "id": "luqaimat",
+   "title": "Luqaimat",
+   "country": "AE",
+   "cuisine": "emirati",
+   "course": "dessert",
+   "description": "Crisp, golden dumplings drizzled with date syrup and sesame.",
+   "story": "Luqaimat, 'little bites', are the signature sweet of Emirati Ramadan, fried in large quantities for iftar and shared with neighbours.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "fried",
+    "party"
+   ],
+   "seasons": [
+    "ramadan",
+    "eid"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "cup"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "saffron",
+     "qty": 1,
+     "unit": "pinch",
+     "note": "steeped in 1 tbsp warm water"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "dates",
+     "qty": 8,
+     "unit": "piece",
+     "note": "simmered with 120 ml water and strained, for syrup"
+    },
+    {
+     "id": "honey",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "to mix into the syrup",
+     "optional": true
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "toasted"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour, yeast, sugar, cardamom, saffron, cornstarch and salt with the warm water into a thick, sticky batter."
+    },
+    {
+     "text": "Cover and leave to rise until doubled and bubbly, about 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Make a date syrup by simmering the dates in the water for 10 minutes, mashing, then straining; reduce until syrupy and stir in honey if you like.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the oil to 175°C. Squeeze batter through your fist and scoop off small balls with a wet spoon into the oil."
+    },
+    {
+     "text": "Fry, turning, until deep golden and crisp, 4-5 minutes per batch.",
+     "timerSec": 270
+    },
+    {
+     "text": "Drain, toss in the warm date syrup and sprinkle with sesame. Serve warm."
+    }
+   ],
+   "tips": [
+    "Dip the spoon in water between each ball so the batter slides off.",
+    "Fry at a steady medium heat so they cook through before browning."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C8862E",
+     "#5A2E17",
+     "#F4E2B8"
+    ]
+   }
+  },
+  {
+   "id": "thereed",
+   "title": "Thereed",
+   "country": "AE",
+   "cuisine": "emirati",
+   "course": "main",
+   "description": "Hearty lamb and vegetable stew poured over layers of thin bread.",
+   "story": "Thereed is a Gulf stew said to have been a favourite of the Prophet Muhammad, which makes it especially popular during Ramadan. The bread soaks up the spiced broth.",
+   "servings": 6,
+   "prepMin": 25,
+   "cookMin": 120,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "festive"
+   ],
+   "seasons": [
+    "ramadan",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "lamb",
+     "qty": 800,
+     "unit": "g",
+     "note": "bone-in pieces"
+    },
+    {
+     "id": "ghee",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato_paste",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dried_lime",
+     "qty": 2,
+     "unit": "piece",
+     "note": "pierced"
+    },
+    {
+     "id": "baharat",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "turmeric_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chunks"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chunks"
+    },
+    {
+     "id": "zucchini",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chunks"
+    },
+    {
+     "id": "pumpkin",
+     "qty": 2,
+     "unit": "cup",
+     "note": "chunks"
+    },
+    {
+     "id": "pita_bread",
+     "qty": 4,
+     "unit": "piece",
+     "note": "thin regag bread or flatbread, torn"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the onions in ghee until golden, 8 minutes, add the garlic and lamb and brown for 8 minutes.",
+     "timerSec": 960
+    },
+    {
+     "text": "Add the tomatoes, tomato paste, dried limes, baharat, turmeric and salt and cook 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Pour in the water, bring to a boil, cover and simmer until the lamb is tender, 1 hour 15 minutes.",
+     "timerSec": 4500
+    },
+    {
+     "text": "Add the potatoes and carrots for 15 minutes, then the zucchini and pumpkin for 10 minutes more until all are soft.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Layer the bread in a deep dish, ladle over broth to soak it, then pile the meat and vegetables on top with more sauce. Serve at once."
+    }
+   ],
+   "tips": [
+    "Use thin bread so it soaks the broth quickly.",
+    "A spoon of tomato-chili paste on the side adds heat."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#B5562A",
+     "#E39B3A",
+     "#E8D7AF"
+    ]
+   }
+  }
+ ]
+}

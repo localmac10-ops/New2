@@ -1,0 +1,6563 @@
+{
+ "ingredients": {
+  "milk": {
+   "name": "ಹಾಲು",
+   "aka": [
+    "haalu",
+    "milk"
+   ]
+  },
+  "condensed_milk": {
+   "name": "ಕಂಡೆನ್ಸ್ಡ್ ಮಿಲ್ಕ್ (ಸಿಹಿ ಹಾಲು)",
+   "aka": [
+    "condensed milk",
+    "milkmaid"
+   ]
+  },
+  "evaporated_milk": {
+   "name": "ಇವಾಪೊರೇಟೆಡ್ ಮಿಲ್ಕ್ (ಇಂಗಿಸಿದ ಹಾಲು)",
+   "aka": [
+    "evaporated milk"
+   ]
+  },
+  "milk_powder": {
+   "name": "ಹಾಲಿನ ಪುಡಿ",
+   "aka": [
+    "haalina pudi",
+    "milk powder"
+   ]
+  },
+  "curd": {
+   "name": "ಮೊಸರು",
+   "aka": [
+    "mosaru",
+    "curd",
+    "yogurt"
+   ]
+  },
+  "greek_yogurt": {
+   "name": "ಗಟ್ಟಿ ಮೊಸರು (ಗ್ರೀಕ್ ಯೋಗರ್ಟ್)",
+   "aka": [
+    "hung curd",
+    "Greek yogurt",
+    "gatti mosaru"
+   ]
+  },
+  "labneh": {
+   "name": "ಲಬ್ನೆ",
+   "aka": [
+    "labneh"
+   ]
+  },
+  "buttermilk": {
+   "name": "ಮಜ್ಜಿಗೆ",
+   "aka": [
+    "majjige",
+    "buttermilk",
+    "chaas"
+   ]
+  },
+  "kefir": {
+   "name": "ಕೆಫಿರ್",
+   "aka": [
+    "kefir"
+   ]
+  },
+  "paneer": {
+   "name": "ಪನೀರ್",
+   "aka": [
+    "paneer",
+    "cottage cheese"
+   ]
+  },
+  "chhena": {
+   "name": "ಛೇನಾ (ಹಾಲಿನ ಗಿಣ್ಣು)",
+   "aka": [
+    "chhena",
+    "chenna"
+   ]
+  },
+  "khoya": {
+   "name": "ಖೋವಾ (ಮಾವಾ)",
+   "aka": [
+    "khoya",
+    "khova",
+    "mawa",
+    "palkova"
+   ]
+  },
+  "ghee": {
+   "name": "ತುಪ್ಪ",
+   "aka": [
+    "tuppa",
+    "ghee"
+   ]
+  },
+  "butter": {
+   "name": "ಬೆಣ್ಣೆ (ಉಪ್ಪಿನ)",
+   "aka": [
+    "benne",
+    "butter"
+   ]
+  },
+  "unsalted_butter": {
+   "name": "ಉಪ್ಪಿಲ್ಲದ ಬೆಣ್ಣೆ",
+   "aka": [
+    "benne",
+    "unsalted butter",
+    "white butter"
+   ]
+  },
+  "fresh_cream": {
+   "name": "ಫ್ರೆಶ್ ಕ್ರೀಮ್ (ಕೆನೆ)",
+   "aka": [
+    "kene",
+    "fresh cream",
+    "malai"
+   ]
+  },
+  "heavy_cream": {
+   "name": "ಹೆವಿ ಕ್ರೀಮ್ (ವಿಪ್ಪಿಂಗ್ ಕ್ರೀಮ್)",
+   "aka": [
+    "heavy cream",
+    "whipping cream"
+   ]
+  },
+  "sour_cream": {
+   "name": "ಸಾರ್ ಕ್ರೀಮ್ (ಹುಳಿ ಕೆನೆ)",
+   "aka": [
+    "sour cream"
+   ]
+  },
+  "cream_cheese": {
+   "name": "ಕ್ರೀಮ್ ಚೀಸ್",
+   "aka": [
+    "cream cheese"
+   ]
+  },
+  "cheddar": {
+   "name": "ಚೆಡ್ಡಾರ್ ಚೀಸ್",
+   "aka": [
+    "cheddar",
+    "cheese"
+   ]
+  },
+  "processed_cheese": {
+   "name": "ಪ್ರೊಸೆಸ್ಡ್ ಚೀಸ್",
+   "aka": [
+    "cheese slices",
+    "processed cheese"
+   ]
+  },
+  "mozzarella": {
+   "name": "ಮೊಝರೆಲ್ಲಾ ಚೀಸ್",
+   "aka": [
+    "mozzarella",
+    "pizza cheese"
+   ]
+  },
+  "parmesan": {
+   "name": "ಪಾರ್ಮೆಸಾನ್ ಚೀಸ್",
+   "aka": [
+    "parmesan"
+   ]
+  },
+  "pecorino": {
+   "name": "ಪೆಕೊರಿನೊ ರೊಮಾನೊ ಚೀಸ್",
+   "aka": [
+    "pecorino"
+   ]
+  },
+  "feta": {
+   "name": "ಫೆಟಾ ಚೀಸ್",
+   "aka": [
+    "feta"
+   ]
+  },
+  "halloumi": {
+   "name": "ಹಲ್ಲೂಮಿ ಚೀಸ್",
+   "aka": [
+    "halloumi"
+   ]
+  },
+  "queso_fresco": {
+   "name": "ಕೇಸೊ ಫ್ರೆಸ್ಕೊ ಚೀಸ್",
+   "aka": [
+    "queso fresco"
+   ]
+  },
+  "gruyere": {
+   "name": "ಗ್ರೂಯೇರ್ ಚೀಸ್",
+   "aka": [
+    "gruyere"
+   ]
+  },
+  "emmental": {
+   "name": "ಎಮೆಂಟಲ್ ಚೀಸ್",
+   "aka": [
+    "emmental",
+    "Swiss cheese"
+   ]
+  },
+  "gouda": {
+   "name": "ಗೌಡಾ ಚೀಸ್",
+   "aka": [
+    "gouda"
+   ]
+  },
+  "manchego": {
+   "name": "ಮಂಚೆಗೊ ಚೀಸ್",
+   "aka": [
+    "manchego"
+   ]
+  },
+  "ricotta": {
+   "name": "ರಿಕೊಟ್ಟಾ ಚೀಸ್",
+   "aka": [
+    "ricotta"
+   ]
+  },
+  "mascarpone": {
+   "name": "ಮಸ್ಕಾರ್ಪೋನೆ ಚೀಸ್",
+   "aka": [
+    "mascarpone"
+   ]
+  },
+  "cottage_cheese": {
+   "name": "ಕಾಟೇಜ್ ಚೀಸ್",
+   "aka": [
+    "cottage cheese",
+    "quark"
+   ]
+  },
+  "goat_cheese": {
+   "name": "ಮೇಕೆ ಹಾಲಿನ ಚೀಸ್",
+   "aka": [
+    "goat cheese",
+    "chevre"
+   ]
+  },
+  "cheese_curds": {
+   "name": "ಚೀಸ್ ಕರ್ಡ್ಸ್",
+   "aka": [
+    "cheese curds"
+   ]
+  },
+  "dulce_de_leche": {
+   "name": "ದುಲ್ಸೆ ದೆ ಲೆಚೆ",
+   "aka": [
+    "dulce de leche"
+   ]
+  },
+  "vanilla_ice_cream": {
+   "name": "ವೆನಿಲ್ಲಾ ಐಸ್‌ಕ್ರೀಮ್",
+   "aka": [
+    "ice cream",
+    "vanilla ice cream"
+   ]
+  },
+  "egg": {
+   "name": "ಮೊಟ್ಟೆ",
+   "aka": [
+    "motte",
+    "egg"
+   ]
+  },
+  "egg_white": {
+   "name": "ಮೊಟ್ಟೆಯ ಬಿಳಿಭಾಗ",
+   "aka": [
+    "motteya bili",
+    "egg white"
+   ]
+  },
+  "egg_yolk": {
+   "name": "ಮೊಟ್ಟೆಯ ಹಳದಿಭಾಗ",
+   "aka": [
+    "motteya haladi",
+    "egg yolk"
+   ]
+  },
+  "graham_crackers": {
+   "name": "ಗ್ರಹಾಮ್ ಕ್ರ್ಯಾಕರ್ಸ್",
+   "aka": [
+    "graham crackers",
+    "digestive biscuits"
+   ]
+  },
+  "soda_crackers": {
+   "name": "ಸೋಡಾ ಕ್ರ್ಯಾಕರ್ಸ್",
+   "aka": [
+    "soda crackers",
+    "saltines"
+   ]
+  },
+  "beef_heart": {
+   "name": "ಗೋಮಾಂಸದ ಹೃದಯ",
+   "aka": [
+    "beef heart"
+   ]
+  },
+  "aji_panca_paste": {
+   "name": "ಆಹಿ ಪಂಕಾ ಪೇಸ್ಟ್",
+   "aka": [
+    "aji panca"
+   ]
+  },
+  "purple_corn": {
+   "name": "ಒಣ ನೇರಳೆ ಮೆಕ್ಕೆಜೋಳ",
+   "aka": [
+    "purple corn",
+    "maiz morado"
+   ]
+  },
+  "pasilla_chili": {
+   "name": "ಪಾಸಿಯಾ ಮೆಣಸಿನಕಾಯಿ (ಒಣ)",
+   "aka": [
+    "pasilla chili"
+   ]
+  },
+  "mulato_chili": {
+   "name": "ಮುಲಾಟೊ ಮೆಣಸಿನಕಾಯಿ (ಒಣ)",
+   "aka": [
+    "mulato chili"
+   ]
+  },
+  "hominy": {
+   "name": "ಹೋಮಿನಿ (ಬೇಯಿಸಿದ ಜೋಳ)",
+   "aka": [
+    "hominy",
+    "pozole corn"
+   ]
+  },
+  "corn_husks": {
+   "name": "ಒಣ ಮೆಕ್ಕೆಜೋಳದ ಸಿಪ್ಪೆ",
+   "aka": [
+    "corn husks"
+   ]
+  },
+  "grits": {
+   "name": "ಗ್ರಿಟ್ಸ್ (ಮೆಕ್ಕೆಜೋಳದ ತರಿ)",
+   "aka": [
+    "grits"
+   ]
+  },
+  "cranberries": {
+   "name": "ಕ್ರ್ಯಾನ್‌ಬೆರಿ",
+   "aka": [
+    "cranberry"
+   ]
+  },
+  "blue_cheese": {
+   "name": "ಬ್ಲೂ ಚೀಸ್",
+   "aka": [
+    "blue cheese",
+    "gorgonzola"
+   ]
+  },
+  "preserved_mustard_greens": {
+   "name": "ಉಪ್ಪಿನಲ್ಲಿ ಹಾಕಿದ ಸಾಸಿವೆ ಸೊಪ್ಪು",
+   "aka": [
+    "preserved mustard greens",
+    "ya cai"
+   ]
+  },
+  "preserved_radish": {
+   "name": "ಉಪ್ಪಿನಲ್ಲಿ ಹಾಕಿದ ಮೂಲಂಗಿ",
+   "aka": [
+    "preserved radish",
+    "chai poh"
+   ]
+  },
+  "sweet_bean_sauce": {
+   "name": "ಸ್ವೀಟ್ ಬೀನ್ ಸಾಸ್",
+   "aka": [
+    "sweet bean sauce",
+    "tianmianjiang"
+   ]
+  },
+  "oysters": {
+   "name": "ಸಿಂಪಿ (ಆಯ್ಸ್ಟರ್)",
+   "aka": [
+    "oysters",
+    "kalle"
+   ]
+  },
+  "plum_sauce": {
+   "name": "ಪ್ಲಮ್ ಸಾಸ್",
+   "aka": [
+    "plum sauce"
+   ]
+  },
+  "pickled_ginger": {
+   "name": "ಉಪ್ಪಿನಕಾಯಿ ಶುಂಠಿ (ಗಾರಿ)",
+   "aka": [
+    "pickled ginger",
+    "gari"
+   ]
+  },
+  "fish_cake": {
+   "name": "ಫಿಶ್ ಕೇಕ್",
+   "aka": [
+    "fish cake"
+   ]
+  },
+  "kashk": {
+   "name": "ಕಶ್ಕ್ (ದ್ರವ ಮೊಸರು ನೀರು)",
+   "aka": [
+    "kashk"
+   ]
+  },
+  "jameed": {
+   "name": "ಜಮೀದ್ (ಒಣಗಿಸಿದ ಉಪ್ಪಿನ ಮೊಸರು)",
+   "aka": [
+    "jameed"
+   ]
+  },
+  "mahlab": {
+   "name": "ಮಹ್ಲಬ್",
+   "aka": [
+    "mahlab"
+   ]
+  },
+  "pepper_paste": {
+   "name": "ಕೆಂಪು ಮೆಣಸಿನ ಪೇಸ್ಟ್ (ಬಿಬರ್ ಸಾಲ್ಚಾಸಿ)",
+   "aka": [
+    "biber salcasi",
+    "red pepper paste"
+   ]
+  },
+  "pepper_soup_spice": {
+   "name": "ಪೆಪ್ಪರ್ ಸೂಪ್ ಮಸಾಲೆ",
+   "aka": [
+    "pepper soup spice"
+   ]
+  },
+  "anise_seeds": {
+   "name": "ಅನಿಸ್ ಬೀಜ (ಸೀಮೆ ಸೋಂಪು)",
+   "aka": [
+    "aniseed",
+    "anise"
+   ]
+  },
+  "wheat_berries": {
+   "name": "ಇಡೀ ಗೋಧಿ",
+   "aka": [
+    "idi godhi",
+    "wheat berries",
+    "harees wheat"
+   ]
+  },
+  "rye_flour": {
+   "name": "ರೈ ಹಿಟ್ಟು",
+   "aka": [
+    "rye flour"
+   ]
+  },
+  "red_cabbage": {
+   "name": "ಕೆಂಪು ಎಲೆಕೋಸು",
+   "aka": [
+    "kempu elekosu",
+    "red cabbage"
+   ]
+  },
+  "horseradish": {
+   "name": "ಹಾರ್ಸ್‌ರ‍್ಯಾಡಿಶ್",
+   "aka": [
+    "horseradish"
+   ]
+  },
+  "belgian_endive": {
+   "name": "ಬೆಲ್ಜಿಯನ್ ಎಂಡಿವ್",
+   "aka": [
+    "endive",
+    "chicory"
+   ]
+  },
+  "candied_peel": {
+   "name": "ಸಕ್ಕರೆ ಪಾಕದ ಕಿತ್ತಳೆ ಸಿಪ್ಪೆ",
+   "aka": [
+    "candied peel",
+    "tutti frutti"
+   ]
+  },
+  "prunes": {
+   "name": "ಒಣ ಪ್ಲಮ್ (ಪ್ರೂನ್ಸ್)",
+   "aka": [
+    "prunes",
+    "aloo bukhara"
+   ]
+  },
+  "hazelnuts": {
+   "name": "ಹೇಝಲ್‌ನಟ್",
+   "aka": [
+    "hazelnuts"
+   ]
+  },
+  "green_tea_leaves": {
+   "name": "ಹಸಿರು ಚಹಾ ಎಲೆ",
+   "aka": [
+    "green tea",
+    "kahwa"
+   ]
+  },
+  "chaat_papdi": {
+   "name": "ಪಾಪ್ಡಿ (ಚಾಟ್ ಪುರಿ)",
+   "aka": [
+    "papdi",
+    "papri",
+    "chaat puri"
+   ]
+  },
+  "sage": {
+   "name": "ಸೇಜ್ ಎಲೆ",
+   "aka": [
+    "sage"
+   ]
+  },
+  "dried_porcini": {
+   "name": "ಒಣ ಪೋರ್ಚಿನಿ ಅಣಬೆ",
+   "aka": [
+    "porcini",
+    "dried mushrooms"
+   ]
+  },
+  "bomba_rice": {
+   "name": "ಪಾಯೆಲ್ಲಾ ಅಕ್ಕಿ (ಬೊಂಬಾ)",
+   "aka": [
+    "bomba rice",
+    "paella rice"
+   ]
+  },
+  "lard": {
+   "name": "ಹಂದಿ ಕೊಬ್ಬು (ಲಾರ್ಡ್)",
+   "aka": [
+    "lard"
+   ]
+  },
+  "vine_leaves": {
+   "name": "ದ್ರಾಕ್ಷಿ ಎಲೆ (ಉಪ್ಪುನೀರಿನಲ್ಲಿ)",
+   "aka": [
+    "vine leaves",
+    "grape leaves"
+   ]
+  },
+  "sherry_vinegar": {
+   "name": "ಶೆರಿ ವಿನೆಗರ್",
+   "aka": [
+    "sherry vinegar"
+   ]
+  },
+  "ricotta_salata": {
+   "name": "ರಿಕೊಟ್ಟಾ ಸಲಾಟಾ",
+   "aka": [
+    "ricotta salata"
+   ]
+  },
+  "rice_ada": {
+   "name": "ಅಕ್ಕಿ ಅಡೆ (ಪಾಯಸಕ್ಕೆ)",
+   "aka": [
+    "ada",
+    "rice ada",
+    "palada"
+   ]
+  },
+  "fermented_tea_leaves": {
+   "name": "ಹುದುಗಿಸಿದ ಚಹಾ ಎಲೆ",
+   "aka": [
+    "laphet",
+    "fermented tea leaves"
+   ]
+  },
+  "gotu_kola": {
+   "name": "ಒಂದೆಲಗ",
+   "aka": [
+    "ondelaga",
+    "gotu kola",
+    "brahmi"
+   ]
+  },
+  "fermented_fish_paste": {
+   "name": "ಹುದುಗಿಸಿದ ಮೀನಿನ ಪೇಸ್ಟ್",
+   "aka": [
+    "prahok",
+    "fermented fish paste"
+   ]
+  },
+  "massaman_curry_paste": {
+   "name": "ಮಸ್ಸಮನ್ ಕರಿ ಪೇಸ್ಟ್",
+   "aka": [
+    "massaman curry paste"
+   ]
+  },
+  "gundruk": {
+   "name": "ಗುಂಡ್ರುಕ್ (ಹುದುಗಿಸಿ ಒಣಗಿಸಿದ ಸೊಪ್ಪು)",
+   "aka": [
+    "gundruk"
+   ]
+  },
+  "potato_salli": {
+   "name": "ಆಲೂ ಸಳ್ಳಿ (ಆಲೂಗಡ್ಡೆ ಸೇವ್)",
+   "aka": [
+    "salli",
+    "potato sticks"
+   ]
+  },
+  "king_chili": {
+   "name": "ಭೂತ್ ಜೊಲೊಕಿಯಾ ಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "bhut jolokia",
+    "king chilli",
+    "ghost pepper"
+   ]
+  },
+  "basmati_rice": {
+   "name": "ಬಾಸ್ಮತಿ ಅಕ್ಕಿ",
+   "aka": [
+    "basmati",
+    "basmati akki"
+   ]
+  },
+  "rice": {
+   "name": "ಅಕ್ಕಿ (ಬಿಳಿ, ಉದ್ದ ಕಾಳು)",
+   "aka": [
+    "akki",
+    "anna",
+    "rice"
+   ]
+  },
+  "sona_masoori_rice": {
+   "name": "ಸೋನಾ ಮಸೂರಿ ಅಕ್ಕಿ",
+   "aka": [
+    "sona masoori",
+    "sona masuri"
+   ]
+  },
+  "idli_rice": {
+   "name": "ಇಡ್ಲಿ ಅಕ್ಕಿ (ಕುಸುಬಲಕ್ಕಿ)",
+   "aka": [
+    "idli akki",
+    "kusubalakki",
+    "usinakki",
+    "parboiled rice"
+   ]
+  },
+  "red_rice": {
+   "name": "ಕೆಂಪಕ್ಕಿ (ಮಟ್ಟಾ ಅಕ್ಕಿ)",
+   "aka": [
+    "kempakki",
+    "matta rice",
+    "kaje rice",
+    "red rice"
+   ]
+  },
+  "short_grain_aromatic_rice": {
+   "name": "ಗಿಡ್ಡ ಕಾಳಿನ ಸುವಾಸನೆಯ ಅಕ್ಕಿ",
+   "aka": [
+    "jeerige sanna",
+    "gobindobhog",
+    "seeraga samba"
+   ]
+  },
+  "jasmine_rice": {
+   "name": "ಜಾಸ್ಮಿನ್ ಅಕ್ಕಿ",
+   "aka": [
+    "jasmine rice"
+   ]
+  },
+  "sushi_rice": {
+   "name": "ಜಪಾನೀ ಗಿಡ್ಡ ಕಾಳಿನ ಅಕ್ಕಿ",
+   "aka": [
+    "sushi rice"
+   ]
+  },
+  "arborio_rice": {
+   "name": "ಆರ್ಬೊರಿಯೊ ಅಕ್ಕಿ",
+   "aka": [
+    "arborio",
+    "risotto rice"
+   ]
+  },
+  "glutinous_rice": {
+   "name": "ಜಿಗುಟು ಅಕ್ಕಿ (ಸ್ಟಿಕಿ ರೈಸ್)",
+   "aka": [
+    "sticky rice",
+    "glutinous rice"
+   ]
+  },
+  "brown_rice": {
+   "name": "ಕಂದು ಅಕ್ಕಿ (ಬ್ರೌನ್ ರೈಸ್)",
+   "aka": [
+    "brown rice",
+    "unpolished rice"
+   ]
+  },
+  "black_rice": {
+   "name": "ಕಪ್ಪು ಅಕ್ಕಿ",
+   "aka": [
+    "kappu akki",
+    "black rice"
+   ]
+  },
+  "puffed_rice": {
+   "name": "ಕಡಲೆಪುರಿ (ಮಂಡಕ್ಕಿ)",
+   "aka": [
+    "kadlepuri",
+    "mandakki",
+    "churumuri",
+    "puffed rice"
+   ]
+  },
+  "flattened_rice": {
+   "name": "ಅವಲಕ್ಕಿ",
+   "aka": [
+    "avalakki",
+    "poha",
+    "beaten rice"
+   ]
+  },
+  "rice_flour": {
+   "name": "ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "aka": [
+    "akki hittu",
+    "rice flour"
+   ]
+  },
+  "glutinous_rice_flour": {
+   "name": "ಜಿಗುಟು ಅಕ್ಕಿ ಹಿಟ್ಟು",
+   "aka": [
+    "glutinous rice flour",
+    "mochiko"
+   ]
+  },
+  "rice_cakes": {
+   "name": "ಕೊರಿಯನ್ ಅಕ್ಕಿ ಕೇಕ್ (ಟ್ಟಿಯೊಕ್)",
+   "aka": [
+    "tteok",
+    "rice cakes"
+   ]
+  },
+  "atta": {
+   "name": "ಗೋಧಿ ಹಿಟ್ಟು",
+   "aka": [
+    "godhi hittu",
+    "atta",
+    "wheat flour"
+   ]
+  },
+  "maida": {
+   "name": "ಮೈದಾ ಹಿಟ್ಟು",
+   "aka": [
+    "maida",
+    "all purpose flour"
+   ]
+  },
+  "bread_flour": {
+   "name": "ಬ್ರೆಡ್ ಹಿಟ್ಟು",
+   "aka": [
+    "bread flour",
+    "strong flour"
+   ]
+  },
+  "semolina": {
+   "name": "ರವೆ (ಸೂಜಿ)",
+   "aka": [
+    "rave",
+    "chiroti rave",
+    "bombay rave",
+    "sooji",
+    "semolina"
+   ]
+  },
+  "broken_wheat": {
+   "name": "ಗೋಧಿ ನುಚ್ಚು (ದಲಿಯಾ)",
+   "aka": [
+    "godhi nuchchu",
+    "godhi rave",
+    "dalia",
+    "broken wheat"
+   ]
+  },
+  "bulgur": {
+   "name": "ಬುಲ್ಗರ್ ಗೋಧಿ",
+   "aka": [
+    "bulgur"
+   ]
+  },
+  "freekeh": {
+   "name": "ಫ್ರೀಕಾ (ಹಸಿರು ಗೋಧಿ)",
+   "aka": [
+    "freekeh"
+   ]
+  },
+  "couscous": {
+   "name": "ಕೂಸ್‌ಕೂಸ್",
+   "aka": [
+    "couscous"
+   ]
+  },
+  "pearl_barley": {
+   "name": "ಬಾರ್ಲಿ (ಜವೆಗೋಧಿ)",
+   "aka": [
+    "barley",
+    "jave godhi",
+    "jau"
+   ]
+  },
+  "rolled_oats": {
+   "name": "ಓಟ್ಸ್",
+   "aka": [
+    "oats",
+    "rolled oats"
+   ]
+  },
+  "cornmeal": {
+   "name": "ಮೆಕ್ಕೆಜೋಳದ ಹಿಟ್ಟು",
+   "aka": [
+    "mekkejolada hittu",
+    "makki atta",
+    "cornmeal",
+    "polenta"
+   ]
+  },
+  "masa_harina": {
+   "name": "ಮಾಸಾ ಹರಿನಾ (ಜೋಳದ ಹಿಟ್ಟು)",
+   "aka": [
+    "masa harina"
+   ]
+  },
+  "masarepa": {
+   "name": "ಮಸಾರೆಪಾ (ಬೇಯಿಸಿದ ಜೋಳದ ಹಿಟ್ಟು)",
+   "aka": [
+    "masarepa",
+    "arepa flour"
+   ]
+  },
+  "ragi_flour": {
+   "name": "ರಾಗಿ ಹಿಟ್ಟು",
+   "aka": [
+    "ragi hittu",
+    "ragi",
+    "finger millet"
+   ]
+  },
+  "jowar_flour": {
+   "name": "ಜೋಳದ ಹಿಟ್ಟು",
+   "aka": [
+    "jolada hittu",
+    "jola",
+    "jowar",
+    "sorghum flour"
+   ]
+  },
+  "bajra_flour": {
+   "name": "ಸಜ್ಜೆ ಹಿಟ್ಟು",
+   "aka": [
+    "sajje hittu",
+    "sajje",
+    "bajra",
+    "pearl millet"
+   ]
+  },
+  "foxtail_millet": {
+   "name": "ನವಣೆ",
+   "aka": [
+    "navane",
+    "foxtail millet"
+   ]
+  },
+  "teff_flour": {
+   "name": "ಟೆಫ್ ಹಿಟ್ಟು",
+   "aka": [
+    "teff"
+   ]
+  },
+  "kuttu_atta": {
+   "name": "ಕುಟ್ಟು ಹಿಟ್ಟು (ಬಕ್‌ವೀಟ್)",
+   "aka": [
+    "kuttu atta",
+    "buckwheat flour"
+   ]
+  },
+  "buckwheat_groats": {
+   "name": "ಬಕ್‌ವೀಟ್ ಕಾಳು (ಕುಟ್ಟು)",
+   "aka": [
+    "buckwheat",
+    "kuttu",
+    "kasha"
+   ]
+  },
+  "singhara_atta": {
+   "name": "ಸಿಂಗಾಡ ಹಿಟ್ಟು",
+   "aka": [
+    "singhara atta",
+    "water chestnut flour"
+   ]
+  },
+  "rajgira_atta": {
+   "name": "ರಾಜಗಿರಾ ಹಿಟ್ಟು (ದಂಟಿನ ಬೀಜ)",
+   "aka": [
+    "rajgira",
+    "amaranth flour"
+   ]
+  },
+  "samak_rice": {
+   "name": "ಊದಲು (ಸಾಮಕ್ ಅಕ್ಕಿ)",
+   "aka": [
+    "udalu",
+    "samak rice",
+    "barnyard millet"
+   ]
+  },
+  "sabudana": {
+   "name": "ಸಬ್ಬಕ್ಕಿ",
+   "aka": [
+    "sabbakki",
+    "sabudana",
+    "sago"
+   ]
+  },
+  "quinoa": {
+   "name": "ಕೀನ್ವಾ",
+   "aka": [
+    "quinoa"
+   ]
+  },
+  "gari": {
+   "name": "ಗಾರಿ (ಮರಗೆಣಸಿನ ಕಾಳು)",
+   "aka": [
+    "gari",
+    "cassava flour"
+   ]
+  },
+  "spaghetti": {
+   "name": "ಸ್ಪಘೆಟ್ಟಿ",
+   "aka": [
+    "spaghetti",
+    "pasta"
+   ]
+  },
+  "short_pasta": {
+   "name": "ಸಣ್ಣ ಪಾಸ್ತಾ (ಪೆನ್ನೆ/ಮ್ಯಾಕರೋನಿ)",
+   "aka": [
+    "pasta",
+    "penne",
+    "macaroni"
+   ]
+  },
+  "lasagne_sheets": {
+   "name": "ಲಸಾನ್ಯ ಶೀಟ್",
+   "aka": [
+    "lasagne"
+   ]
+  },
+  "egg_noodles": {
+   "name": "ಎಗ್ ನೂಡಲ್ಸ್",
+   "aka": [
+    "egg noodles"
+   ]
+  },
+  "hakka_noodles": {
+   "name": "ಹಕ್ಕಾ ನೂಡಲ್ಸ್",
+   "aka": [
+    "hakka noodles",
+    "noodles"
+   ]
+  },
+  "ramen_noodles": {
+   "name": "ರಾಮೆನ್ ನೂಡಲ್ಸ್",
+   "aka": [
+    "ramen"
+   ]
+  },
+  "udon": {
+   "name": "ಉಡಾನ್ ನೂಡಲ್ಸ್",
+   "aka": [
+    "udon"
+   ]
+  },
+  "soba": {
+   "name": "ಸೋಬಾ ನೂಡಲ್ಸ್",
+   "aka": [
+    "soba"
+   ]
+  },
+  "rice_noodles": {
+   "name": "ಚಪ್ಪಟೆ ಅಕ್ಕಿ ನೂಡಲ್ಸ್",
+   "aka": [
+    "rice noodles",
+    "flat rice noodles"
+   ]
+  },
+  "rice_vermicelli": {
+   "name": "ಅಕ್ಕಿ ಶಾವಿಗೆ",
+   "aka": [
+    "akki shavige",
+    "rice vermicelli"
+   ]
+  },
+  "glass_noodles": {
+   "name": "ಗ್ಲಾಸ್ ನೂಡಲ್ಸ್",
+   "aka": [
+    "glass noodles"
+   ]
+  },
+  "wheat_vermicelli": {
+   "name": "ಶಾವಿಗೆ",
+   "aka": [
+    "shavige",
+    "semiya",
+    "vermicelli"
+   ]
+  },
+  "rice_paper": {
+   "name": "ರೈಸ್ ಪೇಪರ್",
+   "aka": [
+    "rice paper"
+   ]
+  },
+  "dumpling_wrappers": {
+   "name": "ಡಂಪ್ಲಿಂಗ್ ಹಾಳೆಗಳು (ಮೊಮೊ ಹಾಳೆ)",
+   "aka": [
+    "momo wrappers",
+    "dumpling wrappers",
+    "wonton wrappers"
+   ]
+  },
+  "spring_roll_wrappers": {
+   "name": "ಸ್ಪ್ರಿಂಗ್ ರೋಲ್ ಹಾಳೆಗಳು (ಸಮೋಸಾ ಪಟ್ಟಿ)",
+   "aka": [
+    "samosa patti",
+    "spring roll wrappers"
+   ]
+  },
+  "phyllo_dough": {
+   "name": "ಫಿಲೊ ಪೇಸ್ಟ್ರಿ",
+   "aka": [
+    "phyllo",
+    "filo"
+   ]
+  },
+  "puff_pastry": {
+   "name": "ಪಫ್ ಪೇಸ್ಟ್ರಿ",
+   "aka": [
+    "puff pastry"
+   ]
+  },
+  "white_bread": {
+   "name": "ಬಿಳಿ ಬ್ರೆಡ್",
+   "aka": [
+    "bread",
+    "white bread"
+   ]
+  },
+  "whole_wheat_bread": {
+   "name": "ಗೋಧಿ ಬ್ರೆಡ್ (ಬ್ರೌನ್ ಬ್ರೆಡ್)",
+   "aka": [
+    "brown bread",
+    "whole wheat bread"
+   ]
+  },
+  "pav": {
+   "name": "ಪಾವ್ (ಬನ್)",
+   "aka": [
+    "pav",
+    "bun"
+   ]
+  },
+  "burger_buns": {
+   "name": "ಬರ್ಗರ್ ಬನ್",
+   "aka": [
+    "burger buns"
+   ]
+  },
+  "baguette": {
+   "name": "ಬ್ಯಾಗೆಟ್ (ಫ್ರೆಂಚ್ ಬ್ರೆಡ್)",
+   "aka": [
+    "baguette",
+    "French bread"
+   ]
+  },
+  "rye_bread": {
+   "name": "ರೈ ಬ್ರೆಡ್",
+   "aka": [
+    "rye bread"
+   ]
+  },
+  "pita_bread": {
+   "name": "ಪಿಟಾ ಬ್ರೆಡ್",
+   "aka": [
+    "pita",
+    "khubz"
+   ]
+  },
+  "flour_tortillas": {
+   "name": "ಮೈದಾ ಟೋರ್ಟಿಯಾ",
+   "aka": [
+    "tortillas",
+    "wraps"
+   ]
+  },
+  "corn_tortillas": {
+   "name": "ಜೋಳದ ಟೋರ್ಟಿಯಾ",
+   "aka": [
+    "corn tortillas"
+   ]
+  },
+  "breadcrumbs": {
+   "name": "ಬ್ರೆಡ್ ಪುಡಿ",
+   "aka": [
+    "bread crumbs",
+    "panko"
+   ]
+  },
+  "ladyfingers": {
+   "name": "ಲೇಡಿಫಿಂಗರ್ ಬಿಸ್ಕತ್",
+   "aka": [
+    "ladyfingers",
+    "savoiardi"
+   ]
+  },
+  "puri_shells": {
+   "name": "ಪಾನಿಪುರಿ ಪುರಿ",
+   "aka": [
+    "pani puri",
+    "golgappa"
+   ]
+  },
+  "toor_dal": {
+   "name": "ತೊಗರಿಬೇಳೆ",
+   "aka": [
+    "togari bele",
+    "toor dal",
+    "arhar dal"
+   ]
+  },
+  "moong_dal": {
+   "name": "ಹೆಸರುಬೇಳೆ",
+   "aka": [
+    "hesaru bele",
+    "moong dal"
+   ]
+  },
+  "green_moong": {
+   "name": "ಹೆಸರುಕಾಳು",
+   "aka": [
+    "hesaru kalu",
+    "green moong",
+    "green gram"
+   ]
+  },
+  "masoor_dal": {
+   "name": "ಮಸೂರ್ ಬೇಳೆ (ಕೆಂಪು ಬೇಳೆ)",
+   "aka": [
+    "masoor dal",
+    "red lentils"
+   ]
+  },
+  "brown_lentils": {
+   "name": "ಇಡೀ ಮಸೂರ್ ಕಾಳು",
+   "aka": [
+    "masoor kalu",
+    "whole masoor",
+    "brown lentils"
+   ]
+  },
+  "urad_dal": {
+   "name": "ಉದ್ದಿನ ಬೇಳೆ",
+   "aka": [
+    "uddina bele",
+    "urad dal"
+   ]
+  },
+  "whole_urad": {
+   "name": "ಇಡೀ ಉದ್ದು (ಕಪ್ಪು ಉದ್ದು)",
+   "aka": [
+    "uddu",
+    "kappu uddu",
+    "whole urad",
+    "black gram"
+   ]
+  },
+  "chana_dal": {
+   "name": "ಕಡಲೆಬೇಳೆ",
+   "aka": [
+    "kadale bele",
+    "chana dal"
+   ]
+  },
+  "kala_chana": {
+   "name": "ಕಪ್ಪು ಕಡಲೆಕಾಳು",
+   "aka": [
+    "kadale kalu",
+    "kappu kadale",
+    "kala chana"
+   ]
+  },
+  "chickpeas": {
+   "name": "ಕಾಬೂಲಿ ಕಡಲೆ (ಬಿಳಿ ಕಡಲೆಕಾಳು)",
+   "aka": [
+    "kabuli kadale",
+    "bili kadale",
+    "chole",
+    "chickpeas"
+   ]
+  },
+  "canned_chickpeas": {
+   "name": "ಡಬ್ಬಿಯ ಕಡಲೆಕಾಳು",
+   "aka": [
+    "canned chickpeas"
+   ]
+  },
+  "rajma": {
+   "name": "ರಾಜ್ಮಾ",
+   "aka": [
+    "rajma",
+    "kidney beans"
+   ]
+  },
+  "black_beans": {
+   "name": "ಕಪ್ಪು ಬೀನ್ಸ್",
+   "aka": [
+    "black beans"
+   ]
+  },
+  "canned_black_beans": {
+   "name": "ಡಬ್ಬಿಯ ಕಪ್ಪು ಬೀನ್ಸ್",
+   "aka": [
+    "canned black beans"
+   ]
+  },
+  "pinto_beans": {
+   "name": "ಪಿಂಟೊ ಬೀನ್ಸ್",
+   "aka": [
+    "pinto beans"
+   ]
+  },
+  "white_beans": {
+   "name": "ಬಿಳಿ ಬೀನ್ಸ್",
+   "aka": [
+    "white beans",
+    "cannellini"
+   ]
+  },
+  "baked_beans": {
+   "name": "ಬೇಕ್ಡ್ ಬೀನ್ಸ್ (ಡಬ್ಬಿ)",
+   "aka": [
+    "baked beans"
+   ]
+  },
+  "black_eyed_peas": {
+   "name": "ಅಲಸಂದೆ ಕಾಳು",
+   "aka": [
+    "alasande",
+    "lobia",
+    "cowpeas"
+   ]
+  },
+  "fava_beans": {
+   "name": "ಫಾವಾ ಬೀನ್ಸ್ (ಒಣ)",
+   "aka": [
+    "fava beans",
+    "broad beans"
+   ]
+  },
+  "yellow_split_peas": {
+   "name": "ಹಳದಿ ಒಡೆದ ಬಟಾಣಿ",
+   "aka": [
+    "batani bele",
+    "yellow split peas"
+   ]
+  },
+  "dried_white_peas": {
+   "name": "ಒಣ ಬಿಳಿ ಬಟಾಣಿ",
+   "aka": [
+    "batani",
+    "dried peas",
+    "white peas",
+    "ragda"
+   ]
+  },
+  "moth_beans": {
+   "name": "ಮಡಕೆ ಕಾಳು (ಮಟ್ಕಿ)",
+   "aka": [
+    "madake kalu",
+    "matki",
+    "moth beans"
+   ]
+  },
+  "horse_gram": {
+   "name": "ಹುರುಳಿ",
+   "aka": [
+    "hurali",
+    "huruli",
+    "horse gram"
+   ]
+  },
+  "adzuki_beans": {
+   "name": "ಅಡ್ಜುಕಿ ಬೀನ್ಸ್",
+   "aka": [
+    "adzuki",
+    "red beans"
+   ]
+  },
+  "soybeans": {
+   "name": "ಸೋಯಾ ಅವರೆ (ಒಣ)",
+   "aka": [
+    "soya beans",
+    "soybeans"
+   ]
+  },
+  "soya_chunks": {
+   "name": "ಸೋಯಾ ಚಂಕ್ಸ್ (ಮೀಲ್ ಮೇಕರ್)",
+   "aka": [
+    "soya chunks",
+    "meal maker"
+   ]
+  },
+  "tofu": {
+   "name": "ಟೋಫು (ಗಟ್ಟಿ)",
+   "aka": [
+    "tofu"
+   ]
+  },
+  "silken_tofu": {
+   "name": "ಸಿಲ್ಕನ್ ಟೋಫು (ಮೃದು)",
+   "aka": [
+    "silken tofu",
+    "soft tofu"
+   ]
+  },
+  "tempeh": {
+   "name": "ಟೆಂಪೆ",
+   "aka": [
+    "tempeh"
+   ]
+  },
+  "besan": {
+   "name": "ಕಡಲೆಹಿಟ್ಟು",
+   "aka": [
+    "kadle hittu",
+    "besan",
+    "gram flour"
+   ]
+  },
+  "sattu": {
+   "name": "ಸತ್ತು (ಹುರಿದ ಕಡಲೆಹಿಟ್ಟು)",
+   "aka": [
+    "sattu"
+   ]
+  },
+  "roasted_chana_dal": {
+   "name": "ಹುರಿಗಡಲೆ (ಪುಟಾಣಿ)",
+   "aka": [
+    "hurigadale",
+    "putani",
+    "roasted gram"
+   ]
+  },
+  "papad": {
+   "name": "ಹಪ್ಪಳ",
+   "aka": [
+    "happala",
+    "papad"
+   ]
+  },
+  "sev": {
+   "name": "ಸೇವ್ (ಖಾರಾ ಸೇವ್)",
+   "aka": [
+    "sev",
+    "khara sev",
+    "omapodi"
+   ]
+  },
+  "boondi": {
+   "name": "ಬೂಂದಿ",
+   "aka": [
+    "boondi",
+    "khara boondi"
+   ]
+  },
+  "chicken_whole": {
+   "name": "ಇಡೀ ಕೋಳಿ",
+   "aka": [
+    "koli",
+    "whole chicken"
+   ]
+  },
+  "chicken_curry_cut": {
+   "name": "ಚಿಕನ್ ಕರಿ ಕಟ್ (ಮೂಳೆ ಸಹಿತ)",
+   "aka": [
+    "koli",
+    "chicken",
+    "curry cut"
+   ]
+  },
+  "chicken_breast": {
+   "name": "ಚಿಕನ್ ಬ್ರೆಸ್ಟ್ (ಮೂಳೆ ರಹಿತ)",
+   "aka": [
+    "boneless chicken",
+    "chicken breast"
+   ]
+  },
+  "chicken_thigh": {
+   "name": "ಚಿಕನ್ ತೊಡೆ (ಮೂಳೆ ರಹಿತ)",
+   "aka": [
+    "chicken thigh"
+   ]
+  },
+  "chicken_drumstick": {
+   "name": "ಚಿಕನ್ ಲೆಗ್ (ಡ್ರಮ್‌ಸ್ಟಿಕ್)",
+   "aka": [
+    "chicken leg",
+    "drumstick",
+    "tangdi"
+   ]
+  },
+  "chicken_wings": {
+   "name": "ಚಿಕನ್ ವಿಂಗ್ಸ್",
+   "aka": [
+    "chicken wings",
+    "lollipop"
+   ]
+  },
+  "chicken_mince": {
+   "name": "ಚಿಕನ್ ಕೀಮಾ",
+   "aka": [
+    "chicken keema",
+    "chicken mince"
+   ]
+  },
+  "chicken_liver": {
+   "name": "ಕೋಳಿ ಲಿವರ್ (ಪಿತ್ತಜನಕಾಂಗ)",
+   "aka": [
+    "chicken liver",
+    "kaleji"
+   ]
+  },
+  "duck": {
+   "name": "ಬಾತುಕೋಳಿ",
+   "aka": [
+    "batukoli",
+    "duck"
+   ]
+  },
+  "turkey": {
+   "name": "ಟರ್ಕಿ ಕೋಳಿ",
+   "aka": [
+    "turkey"
+   ]
+  },
+  "mutton": {
+   "name": "ಮಟನ್ (ಮೇಕೆ ಮಾಂಸ, ಕರಿ ಕಟ್)",
+   "aka": [
+    "mutton",
+    "mamsa",
+    "goat meat"
+   ]
+  },
+  "mutton_boneless": {
+   "name": "ಮಟನ್ (ಮೂಳೆ ರಹಿತ)",
+   "aka": [
+    "boneless mutton"
+   ]
+  },
+  "mutton_mince": {
+   "name": "ಮಟನ್ ಕೀಮಾ",
+   "aka": [
+    "keema",
+    "mutton mince"
+   ]
+  },
+  "goat_trotters": {
+   "name": "ಮೇಕೆ ಕಾಲು (ಪಾಯಾ)",
+   "aka": [
+    "paya",
+    "kaal",
+    "trotters"
+   ]
+  },
+  "lamb": {
+   "name": "ಕುರಿಮರಿ ಮಾಂಸ",
+   "aka": [
+    "lamb",
+    "kuri mamsa"
+   ]
+  },
+  "lamb_mince": {
+   "name": "ಕುರಿಮರಿ ಕೀಮಾ",
+   "aka": [
+    "lamb mince"
+   ]
+  },
+  "lamb_chops": {
+   "name": "ಕುರಿಮರಿ ಚಾಪ್ಸ್",
+   "aka": [
+    "lamb chops",
+    "mutton chops"
+   ]
+  },
+  "lamb_shank": {
+   "name": "ಕುರಿಮರಿ ನಳ್ಳಿ (ಶ್ಯಾಂಕ್)",
+   "aka": [
+    "nalli",
+    "lamb shank"
+   ]
+  },
+  "beef": {
+   "name": "ಗೋಮಾಂಸ (ಸ್ಟ್ಯೂ ಕಟ್)",
+   "aka": [
+    "beef"
+   ]
+  },
+  "beef_steak": {
+   "name": "ಬೀಫ್ ಸ್ಟೀಕ್",
+   "aka": [
+    "beef steak",
+    "sirloin"
+   ]
+  },
+  "beef_mince": {
+   "name": "ಬೀಫ್ ಕೀಮಾ",
+   "aka": [
+    "beef mince",
+    "ground beef"
+   ]
+  },
+  "beef_brisket": {
+   "name": "ಬೀಫ್ ಬ್ರಿಸ್ಕೆಟ್",
+   "aka": [
+    "brisket"
+   ]
+  },
+  "beef_short_ribs": {
+   "name": "ಬೀಫ್ ಶಾರ್ಟ್ ರಿಬ್ಸ್",
+   "aka": [
+    "short ribs",
+    "galbi"
+   ]
+  },
+  "oxtail": {
+   "name": "ಎತ್ತಿನ ಬಾಲ (ಆಕ್ಸ್‌ಟೇಲ್)",
+   "aka": [
+    "oxtail"
+   ]
+  },
+  "corned_beef": {
+   "name": "ಕಾರ್ನ್ಡ್ ಬೀಫ್",
+   "aka": [
+    "corned beef"
+   ]
+  },
+  "veal": {
+   "name": "ಕರುವಿನ ಮಾಂಸ (ವೀಲ್)",
+   "aka": [
+    "veal"
+   ]
+  },
+  "pork": {
+   "name": "ಹಂದಿಮಾಂಸ (ಭುಜ)",
+   "aka": [
+    "handi mamsa",
+    "pork"
+   ]
+  },
+  "pork_belly": {
+   "name": "ಹಂದಿಮಾಂಸದ ಹೊಟ್ಟೆ ಭಾಗ",
+   "aka": [
+    "pork belly"
+   ]
+  },
+  "pork_mince": {
+   "name": "ಹಂದಿಮಾಂಸದ ಕೀಮಾ",
+   "aka": [
+    "pork mince"
+   ]
+  },
+  "pork_chops": {
+   "name": "ಪೋರ್ಕ್ ಚಾಪ್ಸ್",
+   "aka": [
+    "pork chops"
+   ]
+  },
+  "pork_ribs": {
+   "name": "ಪೋರ್ಕ್ ರಿಬ್ಸ್",
+   "aka": [
+    "pork ribs",
+    "spare ribs"
+   ]
+  },
+  "bacon": {
+   "name": "ಬೇಕನ್",
+   "aka": [
+    "bacon"
+   ]
+  },
+  "ham": {
+   "name": "ಹ್ಯಾಮ್",
+   "aka": [
+    "ham"
+   ]
+  },
+  "prosciutto": {
+   "name": "ಪ್ರೊಶುಟ್ಟೊ (ಉಪ್ಪು ಹಾಕಿದ ಹ್ಯಾಮ್)",
+   "aka": [
+    "prosciutto",
+    "cured ham"
+   ]
+  },
+  "chorizo": {
+   "name": "ಚೊರಿಜೊ ಸಾಸೇಜ್",
+   "aka": [
+    "chorizo",
+    "Goan sausage"
+   ]
+  },
+  "pork_sausage": {
+   "name": "ಪೋರ್ಕ್ ಸಾಸೇಜ್",
+   "aka": [
+    "pork sausage"
+   ]
+  },
+  "smoked_sausage": {
+   "name": "ಹೊಗೆಯಾಡಿಸಿದ ಸಾಸೇಜ್",
+   "aka": [
+    "smoked sausage",
+    "kielbasa"
+   ]
+  },
+  "frankfurter": {
+   "name": "ಫ್ರ್ಯಾಂಕ್‌ಫರ್ಟರ್ (ಹಾಟ್ ಡಾಗ್ ಸಾಸೇಜ್)",
+   "aka": [
+    "hot dogs",
+    "frankfurter"
+   ]
+  },
+  "pepperoni": {
+   "name": "ಪೆಪ್ಪರೋನಿ",
+   "aka": [
+    "pepperoni",
+    "salami"
+   ]
+  },
+  "chinese_sausage": {
+   "name": "ಚೈನೀಸ್ ಸಾಸೇಜ್ (ಲ್ಯಾಪ್ ಚೆಯಾಂಗ್)",
+   "aka": [
+    "lap cheong"
+   ]
+  },
+  "rohu": {
+   "name": "ರೋಹು ಮೀನು",
+   "aka": [
+    "rohu",
+    "carp"
+   ]
+  },
+  "hilsa": {
+   "name": "ಹಿಲ್ಸಾ ಮೀನು (ಇಲಿಶ್)",
+   "aka": [
+    "hilsa",
+    "ilish"
+   ]
+  },
+  "pomfret": {
+   "name": "ಮಾಂಜಿ ಮೀನು (ಪಾಂಫ್ರೆಟ್)",
+   "aka": [
+    "manji",
+    "pomfret"
+   ]
+  },
+  "surmai": {
+   "name": "ಅಂಜಲ್ ಮೀನು (ಸುರ್ಮಾಯಿ)",
+   "aka": [
+    "anjal",
+    "surmai",
+    "seer fish",
+    "kingfish"
+   ]
+  },
+  "mackerel": {
+   "name": "ಬಂಗುಡೆ",
+   "aka": [
+    "bangude",
+    "mackerel"
+   ]
+  },
+  "sardines": {
+   "name": "ಬೂತಾಯಿ (ಸಾರ್ಡೀನ್)",
+   "aka": [
+    "bhutai",
+    "boothai",
+    "tarle",
+    "sardines"
+   ]
+  },
+  "basa": {
+   "name": "ಬಾಸಾ ಮೀನು",
+   "aka": [
+    "basa"
+   ]
+  },
+  "barramundi": {
+   "name": "ಬರಮುಂಡಿ (ಭೇಟ್ಕಿ, ಸೀ ಬಾಸ್)",
+   "aka": [
+    "barramundi",
+    "bhetki",
+    "sea bass"
+   ]
+  },
+  "salmon": {
+   "name": "ಸಾಲ್ಮನ್ ಮೀನು",
+   "aka": [
+    "salmon"
+   ]
+  },
+  "smoked_salmon": {
+   "name": "ಹೊಗೆಯಾಡಿಸಿದ ಸಾಲ್ಮನ್",
+   "aka": [
+    "smoked salmon"
+   ]
+  },
+  "tuna": {
+   "name": "ಟ್ಯೂನಾ ಮೀನು (ಕೇದರ್)",
+   "aka": [
+    "tuna",
+    "kedar"
+   ]
+  },
+  "canned_tuna": {
+   "name": "ಡಬ್ಬಿಯ ಟ್ಯೂನಾ",
+   "aka": [
+    "canned tuna"
+   ]
+  },
+  "cod": {
+   "name": "ಕಾಡ್ ಮೀನು (ಬಿಳಿ ಮೀನು)",
+   "aka": [
+    "cod",
+    "white fish"
+   ]
+  },
+  "tilapia": {
+   "name": "ತಿಲಾಪಿಯಾ ಮೀನು",
+   "aka": [
+    "tilapia"
+   ]
+  },
+  "catfish": {
+   "name": "ಮುರುಗೋಡು (ಕ್ಯಾಟ್‌ಫಿಶ್)",
+   "aka": [
+    "catfish",
+    "magur"
+   ]
+  },
+  "snapper": {
+   "name": "ಕೆಂಪು ಸ್ನ್ಯಾಪರ್ (ಕೆಂಪು ಮೀನು)",
+   "aka": [
+    "red snapper",
+    "kempu meenu"
+   ]
+  },
+  "herring": {
+   "name": "ಹೆರಿಂಗ್ ಮೀನು",
+   "aka": [
+    "herring"
+   ]
+  },
+  "anchovies": {
+   "name": "ಆಂಕೋವಿ ಮೀನು (ಸಣ್ಣ ಮೀನು)",
+   "aka": [
+    "anchovies",
+    "nethili"
+   ]
+  },
+  "anchovy_fillets": {
+   "name": "ಆಂಕೋವಿ ಫಿಲೆಟ್ (ಎಣ್ಣೆಯಲ್ಲಿ)",
+   "aka": [
+    "anchovy fillets"
+   ]
+  },
+  "dried_anchovies": {
+   "name": "ಒಣ ಆಂಕೋವಿ ಮೀನು",
+   "aka": [
+    "dried anchovies",
+    "ikan bilis"
+   ]
+  },
+  "dried_fish": {
+   "name": "ಒಣಮೀನು (ಉಪ್ಪು ಹಾಕಿದ)",
+   "aka": [
+    "onameenu",
+    "dried fish",
+    "karuvadu"
+   ]
+  },
+  "salt_cod": {
+   "name": "ಉಪ್ಪು ಹಾಕಿದ ಕಾಡ್ (ಬಕಾಲ್ಯಾವ್)",
+   "aka": [
+    "salt cod",
+    "bacalhau"
+   ]
+  },
+  "prawns": {
+   "name": "ಸಿಗಡಿ",
+   "aka": [
+    "sigadi",
+    "prawns",
+    "shrimp"
+   ]
+  },
+  "tiger_prawns": {
+   "name": "ದೊಡ್ಡ ಸಿಗಡಿ (ಟೈಗರ್ ಪ್ರಾನ್ಸ್)",
+   "aka": [
+    "tiger prawns",
+    "jumbo prawns"
+   ]
+  },
+  "dried_shrimp": {
+   "name": "ಒಣ ಸಿಗಡಿ",
+   "aka": [
+    "ona sigadi",
+    "dried shrimp"
+   ]
+  },
+  "crab": {
+   "name": "ಏಡಿ",
+   "aka": [
+    "edi",
+    "crab"
+   ]
+  },
+  "lobster": {
+   "name": "ನಳ್ಳಿ (ಲಾಬ್‌ಸ್ಟರ್)",
+   "aka": [
+    "lobster"
+   ]
+  },
+  "squid": {
+   "name": "ಬೊಂಡಾಸ್ (ಸ್ಕ್ವಿಡ್)",
+   "aka": [
+    "bondas",
+    "squid",
+    "calamari"
+   ]
+  },
+  "octopus": {
+   "name": "ಆಕ್ಟೋಪಸ್ (ಅಷ್ಟಪದಿ)",
+   "aka": [
+    "octopus"
+   ]
+  },
+  "mussels": {
+   "name": "ಪಚ್ಚಿಲೆ (ಮಸಲ್ಸ್)",
+   "aka": [
+    "pachile",
+    "mussels"
+   ]
+  },
+  "clams": {
+   "name": "ಮರುವಾಯಿ (ಕ್ಲಾಮ್ಸ್)",
+   "aka": [
+    "marvai",
+    "clams"
+   ]
+  },
+  "vegetable_oil": {
+   "name": "ಅಡುಗೆ ಎಣ್ಣೆ",
+   "aka": [
+    "aduge enne",
+    "refined oil",
+    "sunflower oil",
+    "vegetable oil"
+   ]
+  },
+  "mustard_oil": {
+   "name": "ಸಾಸಿವೆ ಎಣ್ಣೆ",
+   "aka": [
+    "sasive enne",
+    "mustard oil"
+   ]
+  },
+  "coconut_oil": {
+   "name": "ತೆಂಗಿನೆಣ್ಣೆ (ಕೊಬ್ಬರಿ ಎಣ್ಣೆ)",
+   "aka": [
+    "tengina enne",
+    "kobbari enne",
+    "coconut oil"
+   ]
+  },
+  "groundnut_oil": {
+   "name": "ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+   "aka": [
+    "kadlekai enne",
+    "groundnut oil",
+    "peanut oil"
+   ]
+  },
+  "sesame_oil": {
+   "name": "ಎಳ್ಳೆಣ್ಣೆ",
+   "aka": [
+    "ellenne",
+    "gingelly oil",
+    "sesame oil"
+   ]
+  },
+  "toasted_sesame_oil": {
+   "name": "ಹುರಿದ ಎಳ್ಳಿನ ಎಣ್ಣೆ",
+   "aka": [
+    "toasted sesame oil"
+   ]
+  },
+  "olive_oil": {
+   "name": "ಆಲಿವ್ ಎಣ್ಣೆ",
+   "aka": [
+    "olive oil"
+   ]
+  },
+  "red_palm_oil": {
+   "name": "ಕೆಂಪು ತಾಳೆ ಎಣ್ಣೆ",
+   "aka": [
+    "palm oil"
+   ]
+  },
+  "chili_oil": {
+   "name": "ಚಿಲ್ಲಿ ಆಯಿಲ್ (ಮೆಣಸಿನ ಎಣ್ಣೆ)",
+   "aka": [
+    "chili oil"
+   ]
+  },
+  "white_vinegar": {
+   "name": "ಬಿಳಿ ವಿನೆಗರ್",
+   "aka": [
+    "vinegar",
+    "white vinegar"
+   ]
+  },
+  "apple_cider_vinegar": {
+   "name": "ಆಪಲ್ ಸೈಡರ್ ವಿನೆಗರ್",
+   "aka": [
+    "apple cider vinegar"
+   ]
+  },
+  "rice_vinegar": {
+   "name": "ರೈಸ್ ವಿನೆಗರ್",
+   "aka": [
+    "rice vinegar"
+   ]
+  },
+  "red_wine_vinegar": {
+   "name": "ರೆಡ್ ವೈನ್ ವಿನೆಗರ್",
+   "aka": [
+    "red wine vinegar"
+   ]
+  },
+  "balsamic_vinegar": {
+   "name": "ಬಾಲ್ಸಾಮಿಕ್ ವಿನೆಗರ್",
+   "aka": [
+    "balsamic vinegar"
+   ]
+  },
+  "malt_vinegar": {
+   "name": "ಮಾಲ್ಟ್ ವಿನೆಗರ್",
+   "aka": [
+    "malt vinegar"
+   ]
+  },
+  "black_vinegar": {
+   "name": "ಚೈನೀಸ್ ಬ್ಲ್ಯಾಕ್ ವಿನೆಗರ್",
+   "aka": [
+    "black vinegar"
+   ]
+  },
+  "soy_sauce": {
+   "name": "ಸೋಯಾ ಸಾಸ್ (ಲೈಟ್)",
+   "aka": [
+    "soy sauce"
+   ]
+  },
+  "dark_soy_sauce": {
+   "name": "ಡಾರ್ಕ್ ಸೋಯಾ ಸಾಸ್",
+   "aka": [
+    "dark soy sauce"
+   ]
+  },
+  "kecap_manis": {
+   "name": "ಸಿಹಿ ಸೋಯಾ ಸಾಸ್ (ಕೆಚಾಪ್ ಮನಿಸ್)",
+   "aka": [
+    "kecap manis"
+   ]
+  },
+  "fish_sauce": {
+   "name": "ಫಿಶ್ ಸಾಸ್",
+   "aka": [
+    "fish sauce"
+   ]
+  },
+  "oyster_sauce": {
+   "name": "ಆಯ್ಸ್ಟರ್ ಸಾಸ್",
+   "aka": [
+    "oyster sauce"
+   ]
+  },
+  "hoisin_sauce": {
+   "name": "ಹೊಯ್ಸಿನ್ ಸಾಸ್",
+   "aka": [
+    "hoisin"
+   ]
+  },
+  "doubanjiang": {
+   "name": "ಚಿಲ್ಲಿ ಬೀನ್ ಪೇಸ್ಟ್ (ಡೌಬಾನ್‌ಜಿಯಾಂಗ್)",
+   "aka": [
+    "doubanjiang"
+   ]
+  },
+  "fermented_black_beans": {
+   "name": "ಹುದುಗಿಸಿದ ಕಪ್ಪು ಬೀನ್ಸ್ (ಡೌಚಿ)",
+   "aka": [
+    "douchi",
+    "fermented black beans"
+   ]
+  },
+  "gochujang": {
+   "name": "ಗೋಚುಜಾಂಗ್",
+   "aka": [
+    "gochujang"
+   ]
+  },
+  "doenjang": {
+   "name": "ಡೋಎನ್‌ಜಾಂಗ್",
+   "aka": [
+    "doenjang"
+   ]
+  },
+  "miso": {
+   "name": "ಮಿಸೋ ಪೇಸ್ಟ್",
+   "aka": [
+    "miso"
+   ]
+  },
+  "mirin": {
+   "name": "ಮಿರಿನ್",
+   "aka": [
+    "mirin"
+   ]
+  },
+  "sake": {
+   "name": "ಸಾಕೇ (ಅಡುಗೆಯ ಅಕ್ಕಿ ವೈನ್)",
+   "aka": [
+    "sake",
+    "rice wine"
+   ]
+  },
+  "shaoxing_wine": {
+   "name": "ಶಾಓಶಿಂಗ್ ವೈನ್",
+   "aka": [
+    "shaoxing wine"
+   ]
+  },
+  "sweet_chili_sauce": {
+   "name": "ಸ್ವೀಟ್ ಚಿಲ್ಲಿ ಸಾಸ್",
+   "aka": [
+    "sweet chili sauce"
+   ]
+  },
+  "sriracha": {
+   "name": "ರೆಡ್ ಚಿಲ್ಲಿ ಸಾಸ್",
+   "aka": [
+    "red chilli sauce",
+    "sriracha"
+   ]
+  },
+  "green_chili_sauce": {
+   "name": "ಗ್ರೀನ್ ಚಿಲ್ಲಿ ಸಾಸ್",
+   "aka": [
+    "green chilli sauce"
+   ]
+  },
+  "hot_sauce": {
+   "name": "ಹಾಟ್ ಸಾಸ್ (ಪೆಪ್ಪರ್ ಸಾಸ್)",
+   "aka": [
+    "hot sauce",
+    "tabasco"
+   ]
+  },
+  "sambal_oelek": {
+   "name": "ಸಂಬಲ್ (ಮೆಣಸಿನ ಪೇಸ್ಟ್)",
+   "aka": [
+    "sambal"
+   ]
+  },
+  "shrimp_paste": {
+   "name": "ಸೀಗಡಿ ಪೇಸ್ಟ್ (ಬೆಲಾಚನ್)",
+   "aka": [
+    "shrimp paste",
+    "belacan"
+   ]
+  },
+  "red_curry_paste": {
+   "name": "ಥಾಯ್ ರೆಡ್ ಕರಿ ಪೇಸ್ಟ್",
+   "aka": [
+    "red curry paste"
+   ]
+  },
+  "green_curry_paste": {
+   "name": "ಥಾಯ್ ಗ್ರೀನ್ ಕರಿ ಪೇಸ್ಟ್",
+   "aka": [
+    "green curry paste"
+   ]
+  },
+  "japanese_curry_roux": {
+   "name": "ಜಪಾನೀ ಕರಿ ರೂ",
+   "aka": [
+    "japanese curry roux"
+   ]
+  },
+  "dashi": {
+   "name": "ದಾಶಿ ಸಾರು",
+   "aka": [
+    "dashi"
+   ]
+  },
+  "bonito_flakes": {
+   "name": "ಬೊನಿಟೊ ಚೂರುಗಳು (ಕಟ್ಸುವೊಬುಶಿ)",
+   "aka": [
+    "katsuobushi",
+    "bonito flakes"
+   ]
+  },
+  "kombu": {
+   "name": "ಕೊಂಬು (ಒಣ ಕಡಲಕಳೆ)",
+   "aka": [
+    "kombu",
+    "kelp"
+   ]
+  },
+  "nori": {
+   "name": "ನೋರಿ ಹಾಳೆಗಳು (ಕಡಲಕಳೆ)",
+   "aka": [
+    "nori",
+    "seaweed"
+   ]
+  },
+  "wakame": {
+   "name": "ವಾಕಾಮೆ (ಒಣ ಕಡಲಕಳೆ)",
+   "aka": [
+    "wakame",
+    "seaweed"
+   ]
+  },
+  "worcestershire_sauce": {
+   "name": "ವೂಸ್ಟರ್‌ಶೈರ್ ಸಾಸ್",
+   "aka": [
+    "worcestershire sauce"
+   ]
+  },
+  "tomato_ketchup": {
+   "name": "ಟೊಮೆಟೊ ಕೆಚಪ್ (ಸಾಸ್)",
+   "aka": [
+    "ketchup",
+    "tomato sauce"
+   ]
+  },
+  "bbq_sauce": {
+   "name": "ಬಾರ್ಬೆಕ್ಯೂ ಸಾಸ್",
+   "aka": [
+    "bbq sauce"
+   ]
+  },
+  "mayonnaise": {
+   "name": "ಮೇಯನೀಸ್",
+   "aka": [
+    "mayonnaise",
+    "mayo"
+   ]
+  },
+  "prepared_mustard": {
+   "name": "ಮಸ್ಟರ್ಡ್ ಸಾಸ್ (ಸಾಸಿವೆ ಸಾಸ್)",
+   "aka": [
+    "mustard sauce",
+    "dijon",
+    "kasundi"
+   ]
+  },
+  "harissa": {
+   "name": "ಹರಿಸ್ಸಾ",
+   "aka": [
+    "harissa"
+   ]
+  },
+  "chipotle_in_adobo": {
+   "name": "ಅಡೋಬೊದಲ್ಲಿ ಚಿಪೋಟ್ಲೆ ಮೆಣಸು",
+   "aka": [
+    "chipotle"
+   ]
+  },
+  "aji_amarillo_paste": {
+   "name": "ಆಹಿ ಅಮರಿಯೊ ಪೇಸ್ಟ್",
+   "aka": [
+    "aji amarillo"
+   ]
+  },
+  "tahini": {
+   "name": "ತಹಿನಿ (ಎಳ್ಳಿನ ಪೇಸ್ಟ್)",
+   "aka": [
+    "tahini",
+    "sesame paste"
+   ]
+  },
+  "peanut_butter": {
+   "name": "ಪೀನಟ್ ಬಟರ್ (ಕಡಲೆಕಾಯಿ ಬೆಣ್ಣೆ)",
+   "aka": [
+    "peanut butter"
+   ]
+  },
+  "pomegranate_molasses": {
+   "name": "ದಾಳಿಂಬೆ ಕಾಕಂಬಿ",
+   "aka": [
+    "pomegranate molasses"
+   ]
+  },
+  "tamarind": {
+   "name": "ಹುಣಸೆಹಣ್ಣು",
+   "aka": [
+    "hunase hannu",
+    "hunase",
+    "tamarind",
+    "imli"
+   ]
+  },
+  "tamarind_paste": {
+   "name": "ಹುಣಸೆ ಪೇಸ್ಟ್ (ಹುಣಸೆ ರಸ)",
+   "aka": [
+    "hunase rasa",
+    "tamarind paste"
+   ]
+  },
+  "ginger_garlic_paste": {
+   "name": "ಶುಂಠಿ-ಬೆಳ್ಳುಳ್ಳಿ ಪೇಸ್ಟ್",
+   "aka": [
+    "shunti bellulli paste",
+    "ginger garlic paste"
+   ]
+  },
+  "fried_onions": {
+   "name": "ಕರಿದ ಈರುಳ್ಳಿ (ಬಿರಿಸ್ತಾ)",
+   "aka": [
+    "birista",
+    "fried onions"
+   ]
+  },
+  "mango_pickle": {
+   "name": "ಮಾವಿನಕಾಯಿ ಉಪ್ಪಿನಕಾಯಿ",
+   "aka": [
+    "mavinakayi uppinakayi",
+    "mango pickle"
+   ]
+  },
+  "kimchi": {
+   "name": "ಕಿಮ್ಚಿ",
+   "aka": [
+    "kimchi"
+   ]
+  },
+  "sauerkraut": {
+   "name": "ಸಾವರ್‌ಕ್ರಾಟ್ (ಹುದುಗಿಸಿದ ಎಲೆಕೋಸು)",
+   "aka": [
+    "sauerkraut"
+   ]
+  },
+  "dill_pickles": {
+   "name": "ಉಪ್ಪಿನಕಾಯಿ ಸೌತೆಕಾಯಿ (ಗರ್ಕಿನ್)",
+   "aka": [
+    "gherkins",
+    "pickles"
+   ]
+  },
+  "preserved_lemon": {
+   "name": "ಉಪ್ಪಿನಲ್ಲಿ ಹಾಕಿದ ನಿಂಬೆ",
+   "aka": [
+    "preserved lemon"
+   ]
+  },
+  "olives": {
+   "name": "ಆಲಿವ್ ಕಾಯಿ",
+   "aka": [
+    "olives"
+   ]
+  },
+  "capers": {
+   "name": "ಕೇಪರ್ಸ್",
+   "aka": [
+    "capers"
+   ]
+  },
+  "canned_ackee": {
+   "name": "ಆಕೀ (ಡಬ್ಬಿ)",
+   "aka": [
+    "ackee"
+   ]
+  },
+  "canned_tomatoes": {
+   "name": "ಡಬ್ಬಿಯ ಟೊಮೆಟೊ",
+   "aka": [
+    "canned tomatoes"
+   ]
+  },
+  "tomato_puree": {
+   "name": "ಟೊಮೆಟೊ ಪ್ಯೂರಿ",
+   "aka": [
+    "tomato puree",
+    "passata"
+   ]
+  },
+  "tomato_paste": {
+   "name": "ಟೊಮೆಟೊ ಪೇಸ್ಟ್",
+   "aka": [
+    "tomato paste"
+   ]
+  },
+  "chicken_stock": {
+   "name": "ಚಿಕನ್ ಸ್ಟಾಕ್ (ಕೋಳಿ ಸಾರು)",
+   "aka": [
+    "chicken stock",
+    "yakhni"
+   ]
+  },
+  "beef_stock": {
+   "name": "ಬೀಫ್ ಸ್ಟಾಕ್",
+   "aka": [
+    "beef stock"
+   ]
+  },
+  "vegetable_stock": {
+   "name": "ತರಕಾರಿ ಸ್ಟಾಕ್ (ತರಕಾರಿ ಸಾರು)",
+   "aka": [
+    "vegetable stock"
+   ]
+  },
+  "stock_cube": {
+   "name": "ಸ್ಟಾಕ್ ಕ್ಯೂಬ್",
+   "aka": [
+    "stock cube",
+    "bouillon",
+    "maggi cube"
+   ]
+  },
+  "coconut_milk": {
+   "name": "ತೆಂಗಿನ ಹಾಲು (ಕಾಯಿ ಹಾಲು)",
+   "aka": [
+    "kayi halu",
+    "tengina halu",
+    "coconut milk"
+   ]
+  },
+  "coconut_cream": {
+   "name": "ತೆಂಗಿನ ಕ್ರೀಮ್ (ಗಟ್ಟಿ ಕಾಯಿ ಹಾಲು)",
+   "aka": [
+    "coconut cream"
+   ]
+  },
+  "desiccated_coconut": {
+   "name": "ಒಣ ಕೊಬ್ಬರಿ ತುರಿ",
+   "aka": [
+    "kobbari",
+    "kobbari turi",
+    "desiccated coconut",
+    "copra"
+   ]
+  },
+  "coconut_water": {
+   "name": "ಎಳನೀರು",
+   "aka": [
+    "elaneeru",
+    "coconut water"
+   ]
+  },
+  "sugar": {
+   "name": "ಸಕ್ಕರೆ",
+   "aka": [
+    "sakkare",
+    "sugar"
+   ]
+  },
+  "brown_sugar": {
+   "name": "ಕಂದು ಸಕ್ಕರೆ",
+   "aka": [
+    "brown sugar"
+   ]
+  },
+  "powdered_sugar": {
+   "name": "ಸಕ್ಕರೆ ಪುಡಿ (ಐಸಿಂಗ್ ಶುಗರ್)",
+   "aka": [
+    "sakkare pudi",
+    "icing sugar",
+    "powdered sugar"
+   ]
+  },
+  "jaggery": {
+   "name": "ಬೆಲ್ಲ",
+   "aka": [
+    "bella",
+    "jaggery",
+    "gur"
+   ]
+  },
+  "palm_sugar": {
+   "name": "ತಾಳೆ ಬೆಲ್ಲ",
+   "aka": [
+    "taale bella",
+    "palm sugar",
+    "karupatti",
+    "coconut sugar"
+   ]
+  },
+  "honey": {
+   "name": "ಜೇನುತುಪ್ಪ",
+   "aka": [
+    "jenutuppa",
+    "honey"
+   ]
+  },
+  "maple_syrup": {
+   "name": "ಮೇಪಲ್ ಸಿರಪ್",
+   "aka": [
+    "maple syrup"
+   ]
+  },
+  "golden_syrup": {
+   "name": "ಗೋಲ್ಡನ್ ಸಿರಪ್",
+   "aka": [
+    "golden syrup"
+   ]
+  },
+  "rose_syrup": {
+   "name": "ಗುಲಾಬಿ ಸಿರಪ್ (ರೋಸ್ ಶರಬತ್)",
+   "aka": [
+    "rose syrup",
+    "rose sharbat"
+   ]
+  },
+  "gulkand": {
+   "name": "ಗುಲ್ಕಂದ್ (ಗುಲಾಬಿ ದಳದ ಮುರಬ್ಬ)",
+   "aka": [
+    "gulkand"
+   ]
+  },
+  "fruit_jam": {
+   "name": "ಹಣ್ಣಿನ ಜಾಮ್",
+   "aka": [
+    "jam",
+    "fruit jam"
+   ]
+  },
+  "dates": {
+   "name": "ಖರ್ಜೂರ",
+   "aka": [
+    "kharjura",
+    "dates"
+   ]
+  },
+  "baking_soda": {
+   "name": "ಅಡುಗೆ ಸೋಡಾ",
+   "aka": [
+    "aduge soda",
+    "baking soda",
+    "cooking soda"
+   ]
+  },
+  "baking_powder": {
+   "name": "ಬೇಕಿಂಗ್ ಪೌಡರ್",
+   "aka": [
+    "baking powder"
+   ]
+  },
+  "dry_yeast": {
+   "name": "ಇನ್‌ಸ್ಟಂಟ್ ಡ್ರೈ ಯೀಸ್ಟ್",
+   "aka": [
+    "yeast",
+    "dry yeast"
+   ]
+  },
+  "cocoa_powder": {
+   "name": "ಕೋಕೋ ಪುಡಿ",
+   "aka": [
+    "cocoa powder"
+   ]
+  },
+  "dark_chocolate": {
+   "name": "ಡಾರ್ಕ್ ಚಾಕೊಲೇಟ್",
+   "aka": [
+    "dark chocolate",
+    "chocolate"
+   ]
+  },
+  "vanilla_extract": {
+   "name": "ವೆನಿಲ್ಲಾ ಎಸೆನ್ಸ್",
+   "aka": [
+    "vanilla essence",
+    "vanilla extract"
+   ]
+  },
+  "gelatin": {
+   "name": "ಜೆಲಾಟಿನ್",
+   "aka": [
+    "gelatin"
+   ]
+  },
+  "agar_agar": {
+   "name": "ಅಗರ್ ಅಗರ್ (ಚೈನಾ ಗ್ರಾಸ್)",
+   "aka": [
+    "agar agar",
+    "china grass"
+   ]
+  },
+  "cornstarch": {
+   "name": "ಕಾರ್ನ್‌ಫ್ಲೋರ್ (ಜೋಳದ ಪಿಷ್ಟ)",
+   "aka": [
+    "cornflour",
+    "cornstarch"
+   ]
+  },
+  "tapioca_starch": {
+   "name": "ಟಪಿಯೋಕಾ ಸ್ಟಾರ್ಚ್ (ಮರಗೆಣಸಿನ ಪಿಷ್ಟ)",
+   "aka": [
+    "tapioca starch"
+   ]
+  },
+  "custard_powder": {
+   "name": "ಕಸ್ಟರ್ಡ್ ಪೌಡರ್",
+   "aka": [
+    "custard powder"
+   ]
+  },
+  "saffron": {
+   "name": "ಕೇಸರಿ",
+   "aka": [
+    "kesari",
+    "kesar",
+    "saffron"
+   ]
+  },
+  "rose_water": {
+   "name": "ಗುಲಾಬಿ ಜಲ (ಪನ್ನೀರು)",
+   "aka": [
+    "pannir",
+    "gulab jal",
+    "rose water"
+   ]
+  },
+  "kewra_water": {
+   "name": "ಕೇವ್ಡಾ ಜಲ (ಕೇದಗೆ ನೀರು)",
+   "aka": [
+    "kewra",
+    "kedage",
+    "kewra water"
+   ]
+  },
+  "orange_blossom_water": {
+   "name": "ಕಿತ್ತಳೆ ಹೂವಿನ ಜಲ",
+   "aka": [
+    "orange blossom water"
+   ]
+  },
+  "dried_hibiscus": {
+   "name": "ಒಣ ದಾಸವಾಳ ಹೂವು (ರೊಸೆಲ್)",
+   "aka": [
+    "dasavala",
+    "hibiscus",
+    "roselle",
+    "bissap"
+   ]
+  },
+  "peanuts": {
+   "name": "ಕಡಲೆಕಾಯಿ ಬೀಜ (ಶೇಂಗಾ)",
+   "aka": [
+    "kadlekai",
+    "shenga",
+    "peanuts",
+    "groundnuts"
+   ]
+  },
+  "cashews": {
+   "name": "ಗೋಡಂಬಿ",
+   "aka": [
+    "godambi",
+    "cashew",
+    "kaju"
+   ]
+  },
+  "almonds": {
+   "name": "ಬಾದಾಮಿ",
+   "aka": [
+    "badami",
+    "almonds"
+   ]
+  },
+  "almond_flour": {
+   "name": "ಬಾದಾಮಿ ಹಿಟ್ಟು",
+   "aka": [
+    "badami hittu",
+    "almond flour"
+   ]
+  },
+  "pistachios": {
+   "name": "ಪಿಸ್ತಾ",
+   "aka": [
+    "pista",
+    "pistachios"
+   ]
+  },
+  "walnuts": {
+   "name": "ಅಕ್ರೋಟು",
+   "aka": [
+    "akrotu",
+    "walnuts",
+    "akhrot"
+   ]
+  },
+  "pine_nuts": {
+   "name": "ಪೈನ್ ನಟ್ಸ್ (ಚಿಲ್ಗೋಜಾ)",
+   "aka": [
+    "pine nuts",
+    "chilgoza"
+   ]
+  },
+  "pecans": {
+   "name": "ಪೆಕಾನ್ ಬೀಜ",
+   "aka": [
+    "pecans"
+   ]
+  },
+  "candlenuts": {
+   "name": "ಕ್ಯಾಂಡಲ್‌ನಟ್ (ಕೆಮಿರಿ)",
+   "aka": [
+    "candlenuts",
+    "kemiri"
+   ]
+  },
+  "chironji": {
+   "name": "ಚಾರೋಳಿ",
+   "aka": [
+    "charoli",
+    "chironji"
+   ]
+  },
+  "makhana": {
+   "name": "ಮಖಾನಾ (ತಾವರೆ ಬೀಜ)",
+   "aka": [
+    "makhana",
+    "fox nuts",
+    "lotus seeds"
+   ]
+  },
+  "sesame_seeds": {
+   "name": "ಎಳ್ಳು",
+   "aka": [
+    "ellu",
+    "til",
+    "sesame seeds"
+   ]
+  },
+  "black_sesame_seeds": {
+   "name": "ಕರಿಎಳ್ಳು",
+   "aka": [
+    "kari ellu",
+    "black sesame"
+   ]
+  },
+  "poppy_seeds": {
+   "name": "ಗಸಗಸೆ",
+   "aka": [
+    "gasagase",
+    "khus khus",
+    "poppy seeds"
+   ]
+  },
+  "melon_seeds": {
+   "name": "ಕರ್ಬೂಜ ಬೀಜ (ಮಗಜ್)",
+   "aka": [
+    "magaz",
+    "melon seeds"
+   ]
+  },
+  "egusi": {
+   "name": "ಎಗುಸಿ (ಕಲ್ಲಂಗಡಿ ಬೀಜದ ಪುಡಿ)",
+   "aka": [
+    "egusi"
+   ]
+  },
+  "pumpkin_seeds": {
+   "name": "ಕುಂಬಳ ಬೀಜ",
+   "aka": [
+    "kumbala beeja",
+    "pumpkin seeds"
+   ]
+  },
+  "chia_seeds": {
+   "name": "ಚಿಯಾ ಬೀಜ",
+   "aka": [
+    "chia seeds"
+   ]
+  },
+  "basil_seeds": {
+   "name": "ಕಾಮಕಸ್ತೂರಿ ಬೀಜ (ಸಬ್ಜಾ)",
+   "aka": [
+    "kamakasturi",
+    "sabja",
+    "basil seeds"
+   ]
+  },
+  "raisins": {
+   "name": "ಒಣದ್ರಾಕ್ಷಿ",
+   "aka": [
+    "onadrakshi",
+    "kismis",
+    "raisins"
+   ]
+  },
+  "dried_apricots": {
+   "name": "ಒಣ ಏಪ್ರಿಕಾಟ್ (ಖುಬಾನಿ)",
+   "aka": [
+    "dried apricots",
+    "khubani"
+   ]
+  },
+  "dried_figs": {
+   "name": "ಒಣ ಅಂಜೂರ",
+   "aka": [
+    "anjura",
+    "dried figs"
+   ]
+  },
+  "dried_barberries": {
+   "name": "ಒಣ ಬಾರ್ಬೆರಿ (ಜೆರೆಶ್ಕ್)",
+   "aka": [
+    "barberries",
+    "zereshk"
+   ]
+  },
+  "ker_sangri": {
+   "name": "ಕೇರ್ ಸಾಂಗ್ರಿ (ಒಣ ಮರುಭೂಮಿ ಕಾಯಿ)",
+   "aka": [
+    "ker sangri"
+   ]
+  },
+  "water": {
+   "name": "ನೀರು",
+   "aka": [
+    "neeru",
+    "water"
+   ]
+  },
+  "ice": {
+   "name": "ಐಸ್ (ಮಂಜುಗಡ್ಡೆ)",
+   "aka": [
+    "ice",
+    "manjugadde"
+   ]
+  },
+  "soda_water": {
+   "name": "ಸೋಡಾ ನೀರು",
+   "aka": [
+    "soda",
+    "soda water"
+   ]
+  },
+  "orange_juice": {
+   "name": "ಕಿತ್ತಳೆ ರಸ",
+   "aka": [
+    "kittale rasa",
+    "orange juice"
+   ]
+  },
+  "tea_leaves": {
+   "name": "ಚಹಾ ಪುಡಿ (ಟೀ ಪುಡಿ)",
+   "aka": [
+    "tea pudi",
+    "chaha",
+    "tea leaves"
+   ]
+  },
+  "coffee_powder": {
+   "name": "ಕಾಫಿ ಪುಡಿ",
+   "aka": [
+    "kaapi pudi",
+    "filter coffee",
+    "coffee powder"
+   ]
+  },
+  "instant_coffee": {
+   "name": "ಇನ್‌ಸ್ಟಂಟ್ ಕಾಫಿ",
+   "aka": [
+    "instant coffee"
+   ]
+  },
+  "red_wine": {
+   "name": "ರೆಡ್ ವೈನ್",
+   "aka": [
+    "red wine"
+   ]
+  },
+  "white_wine": {
+   "name": "ವೈಟ್ ವೈನ್",
+   "aka": [
+    "white wine"
+   ]
+  },
+  "beer": {
+   "name": "ಬಿಯರ್",
+   "aka": [
+    "beer"
+   ]
+  },
+  "onion": {
+   "name": "ಈರುಳ್ಳಿ",
+   "aka": [
+    "eerulli",
+    "onion",
+    "ullagadde"
+   ]
+  },
+  "red_onion": {
+   "name": "ಕೆಂಪು ಈರುಳ್ಳಿ",
+   "aka": [
+    "kempu eerulli",
+    "red onion"
+   ]
+  },
+  "shallot": {
+   "name": "ಸಣ್ಣ ಈರುಳ್ಳಿ (ಸಾಂಬಾರ್ ಈರುಳ್ಳಿ)",
+   "aka": [
+    "sanna eerulli",
+    "sambar onion",
+    "shallots"
+   ]
+  },
+  "spring_onion": {
+   "name": "ಈರುಳ್ಳಿ ಸೊಪ್ಪು",
+   "aka": [
+    "eerulli soppu",
+    "spring onion",
+    "green onion"
+   ]
+  },
+  "leek": {
+   "name": "ಲೀಕ್",
+   "aka": [
+    "leek"
+   ]
+  },
+  "chives": {
+   "name": "ಚೈವ್ಸ್",
+   "aka": [
+    "chives"
+   ]
+  },
+  "garlic": {
+   "name": "ಬೆಳ್ಳುಳ್ಳಿ",
+   "aka": [
+    "bellulli",
+    "garlic"
+   ]
+  },
+  "ginger": {
+   "name": "ಶುಂಠಿ",
+   "aka": [
+    "shunti",
+    "ginger"
+   ]
+  },
+  "fresh_turmeric": {
+   "name": "ಹಸಿ ಅರಿಶಿನ",
+   "aka": [
+    "hasi arishina",
+    "fresh turmeric"
+   ]
+  },
+  "galangal": {
+   "name": "ಗಲಂಗಲ್",
+   "aka": [
+    "galangal",
+    "kha"
+   ]
+  },
+  "potato": {
+   "name": "ಆಲೂಗಡ್ಡೆ",
+   "aka": [
+    "alugadde",
+    "batate",
+    "potato"
+   ]
+  },
+  "baby_potato": {
+   "name": "ಸಣ್ಣ ಆಲೂಗಡ್ಡೆ",
+   "aka": [
+    "sanna alugadde",
+    "baby potatoes"
+   ]
+  },
+  "sweet_potato": {
+   "name": "ಗೆಣಸು (ಸಿಹಿ ಗೆಣಸು)",
+   "aka": [
+    "genasu",
+    "sihi genasu",
+    "sweet potato"
+   ]
+  },
+  "carrot": {
+   "name": "ಕ್ಯಾರೆಟ್ (ಗಜ್ಜರಿ)",
+   "aka": [
+    "carrot",
+    "gajjari"
+   ]
+  },
+  "beetroot": {
+   "name": "ಬೀಟ್‌ರೂಟ್",
+   "aka": [
+    "beetroot"
+   ]
+  },
+  "radish": {
+   "name": "ಮೂಲಂಗಿ",
+   "aka": [
+    "moolangi",
+    "radish"
+   ]
+  },
+  "turnip": {
+   "name": "ಟರ್ನಿಪ್ (ಶಲ್ಗಂ)",
+   "aka": [
+    "turnip",
+    "shalgam"
+   ]
+  },
+  "parsnip": {
+   "name": "ಪಾರ್ಸ್ನಿಪ್",
+   "aka": [
+    "parsnip"
+   ]
+  },
+  "colocasia": {
+   "name": "ಕೆಸುವಿನ ಗೆಡ್ಡೆ",
+   "aka": [
+    "kesuvina gadde",
+    "arbi",
+    "colocasia",
+    "taro"
+   ]
+  },
+  "elephant_yam": {
+   "name": "ಸುವರ್ಣಗೆಡ್ಡೆ",
+   "aka": [
+    "suvarna gadde",
+    "elephant yam",
+    "suran"
+   ]
+  },
+  "yam": {
+   "name": "ಗೆಣಸು (ಬಿಳಿ/ನೇರಳೆ)",
+   "aka": [
+    "genasu",
+    "yam",
+    "purple yam"
+   ]
+  },
+  "cassava": {
+   "name": "ಮರಗೆಣಸು",
+   "aka": [
+    "maragenasu",
+    "cassava",
+    "tapioca"
+   ]
+  },
+  "lotus_stem": {
+   "name": "ತಾವರೆ ದಂಟು",
+   "aka": [
+    "tavare dantu",
+    "lotus stem",
+    "kamal kakdi"
+   ]
+  },
+  "water_chestnut": {
+   "name": "ಸಿಂಗಾಡ (ವಾಟರ್ ಚೆಸ್ಟ್‌ನಟ್)",
+   "aka": [
+    "singhara",
+    "water chestnut"
+   ]
+  },
+  "tomato": {
+   "name": "ಟೊಮೆಟೊ",
+   "aka": [
+    "tomato",
+    "tamata"
+   ]
+  },
+  "cherry_tomato": {
+   "name": "ಚೆರ್ರಿ ಟೊಮೆಟೊ",
+   "aka": [
+    "cherry tomatoes"
+   ]
+  },
+  "tomatillo": {
+   "name": "ಟೊಮಾಟಿಯೊ (ಹಸಿರು ಟೊಮೆಟೊ)",
+   "aka": [
+    "tomatillo"
+   ]
+  },
+  "eggplant": {
+   "name": "ದೊಡ್ಡ ಬದನೆಕಾಯಿ",
+   "aka": [
+    "badanekai",
+    "brinjal",
+    "eggplant"
+   ]
+  },
+  "small_eggplant": {
+   "name": "ಸಣ್ಣ ಬದನೆಕಾಯಿ",
+   "aka": [
+    "sanna badanekai",
+    "gulla",
+    "brinjal"
+   ]
+  },
+  "okra": {
+   "name": "ಬೆಂಡೆಕಾಯಿ",
+   "aka": [
+    "bendekai",
+    "okra",
+    "ladies finger"
+   ]
+  },
+  "bell_pepper": {
+   "name": "ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿ (ಕ್ಯಾಪ್ಸಿಕಂ)",
+   "aka": [
+    "dappa menasinakai",
+    "capsicum",
+    "shimla mirch"
+   ]
+  },
+  "red_bell_pepper": {
+   "name": "ಕೆಂಪು ಕ್ಯಾಪ್ಸಿಕಂ",
+   "aka": [
+    "red capsicum",
+    "red bell pepper"
+   ]
+  },
+  "yellow_bell_pepper": {
+   "name": "ಹಳದಿ ಕ್ಯಾಪ್ಸಿಕಂ",
+   "aka": [
+    "yellow capsicum"
+   ]
+  },
+  "green_chili": {
+   "name": "ಹಸಿಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "hasi menasinakai",
+    "green chilli"
+   ]
+  },
+  "fresh_red_chili": {
+   "name": "ಹಸಿ ಕೆಂಪು ಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "kempu menasinakai",
+    "red chilli"
+   ]
+  },
+  "bird_eye_chili": {
+   "name": "ಗಾಂಧಾರಿ ಮೆಣಸು",
+   "aka": [
+    "gandhari menasu",
+    "bird eye chili",
+    "thai chili"
+   ]
+  },
+  "bhavnagri_chili": {
+   "name": "ಬಜ್ಜಿ ಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "bajji menasinakai",
+    "bhavnagri mirch"
+   ]
+  },
+  "jalapeno": {
+   "name": "ಹಾಲಪೇನೋ ಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "jalapeno"
+   ]
+  },
+  "poblano": {
+   "name": "ಪೊಬ್ಲಾನೊ ಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "poblano"
+   ]
+  },
+  "scotch_bonnet": {
+   "name": "ಸ್ಕಾಚ್ ಬಾನೆಟ್ ಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "scotch bonnet",
+    "habanero"
+   ]
+  },
+  "cucumber": {
+   "name": "ಸೌತೆಕಾಯಿ",
+   "aka": [
+    "southekai",
+    "cucumber"
+   ]
+  },
+  "zucchini": {
+   "name": "ಜುಕಿನಿ",
+   "aka": [
+    "zucchini"
+   ]
+  },
+  "pumpkin": {
+   "name": "ಸಿಹಿ ಕುಂಬಳಕಾಯಿ (ಕೆಂಪು)",
+   "aka": [
+    "sihi kumbalakai",
+    "pumpkin"
+   ]
+  },
+  "butternut_squash": {
+   "name": "ಬಟರ್‌ನಟ್ ಸ್ಕ್ವಾಶ್",
+   "aka": [
+    "butternut squash"
+   ]
+  },
+  "bottle_gourd": {
+   "name": "ಸೋರೆಕಾಯಿ",
+   "aka": [
+    "sorekai",
+    "bottle gourd",
+    "lauki"
+   ]
+  },
+  "ridge_gourd": {
+   "name": "ಹೀರೇಕಾಯಿ",
+   "aka": [
+    "heerekai",
+    "ridge gourd"
+   ]
+  },
+  "bitter_gourd": {
+   "name": "ಹಾಗಲಕಾಯಿ",
+   "aka": [
+    "hagalakai",
+    "bitter gourd",
+    "karela"
+   ]
+  },
+  "snake_gourd": {
+   "name": "ಪಡವಲಕಾಯಿ",
+   "aka": [
+    "padavalakai",
+    "snake gourd"
+   ]
+  },
+  "ash_gourd": {
+   "name": "ಬೂದುಗುಂಬಳಕಾಯಿ",
+   "aka": [
+    "boodu kumbalakai",
+    "ash gourd"
+   ]
+  },
+  "ivy_gourd": {
+   "name": "ತೊಂಡೆಕಾಯಿ",
+   "aka": [
+    "tondekai",
+    "ivy gourd",
+    "tindora"
+   ]
+  },
+  "pointed_gourd": {
+   "name": "ಪರ್ವಲ್ (ಪಟೋಲ)",
+   "aka": [
+    "parwal",
+    "pointed gourd"
+   ]
+  },
+  "chayote": {
+   "name": "ಸೀಮೆ ಬದನೆಕಾಯಿ (ಚೌ ಚೌ)",
+   "aka": [
+    "seeme badanekai",
+    "chow chow",
+    "chayote"
+   ]
+  },
+  "drumstick": {
+   "name": "ನುಗ್ಗೆಕಾಯಿ",
+   "aka": [
+    "nuggekai",
+    "drumstick",
+    "moringa"
+   ]
+  },
+  "raw_banana": {
+   "name": "ಬಾಳೆಕಾಯಿ",
+   "aka": [
+    "balekai",
+    "raw banana"
+   ]
+  },
+  "plantain": {
+   "name": "ಮಾಗಿದ ನೇಂದ್ರ ಬಾಳೆಹಣ್ಣು (ಪ್ಲಾಂಟೈನ್)",
+   "aka": [
+    "nendra bale",
+    "plantain"
+   ]
+  },
+  "banana_flower": {
+   "name": "ಬಾಳೆ ಹೂವು",
+   "aka": [
+    "bale hoovu",
+    "banana flower"
+   ]
+  },
+  "raw_jackfruit": {
+   "name": "ಹಲಸಿನಕಾಯಿ (ಎಳೆ ಹಲಸು)",
+   "aka": [
+    "halasinakai",
+    "raw jackfruit"
+   ]
+  },
+  "bamboo_shoot": {
+   "name": "ಕಳಲೆ (ಬಿದಿರು ಮೊಳಕೆ)",
+   "aka": [
+    "kalale",
+    "bamboo shoot"
+   ]
+  },
+  "sweet_corn": {
+   "name": "ಸಿಹಿ ಮೆಕ್ಕೆಜೋಳ (ಸ್ವೀಟ್ ಕಾರ್ನ್)",
+   "aka": [
+    "sweet corn",
+    "mekkejola",
+    "bhutta"
+   ]
+  },
+  "baby_corn": {
+   "name": "ಬೇಬಿ ಕಾರ್ನ್",
+   "aka": [
+    "baby corn"
+   ]
+  },
+  "cauliflower": {
+   "name": "ಹೂಕೋಸು",
+   "aka": [
+    "hookosu",
+    "gobi",
+    "cauliflower"
+   ]
+  },
+  "cabbage": {
+   "name": "ಎಲೆಕೋಸು",
+   "aka": [
+    "elekosu",
+    "cabbage"
+   ]
+  },
+  "napa_cabbage": {
+   "name": "ನಾಪಾ ಎಲೆಕೋಸು (ಚೈನೀಸ್ ಕ್ಯಾಬೇಜ್)",
+   "aka": [
+    "napa cabbage",
+    "chinese cabbage"
+   ]
+  },
+  "bok_choy": {
+   "name": "ಬೊಕ್ ಚೋಯ್",
+   "aka": [
+    "bok choy",
+    "pak choi"
+   ]
+  },
+  "gai_lan": {
+   "name": "ಚೈನೀಸ್ ಬ್ರೊಕೊಲಿ (ಗೈ ಲಾನ್)",
+   "aka": [
+    "gai lan",
+    "chinese broccoli"
+   ]
+  },
+  "broccoli": {
+   "name": "ಬ್ರೊಕೊಲಿ",
+   "aka": [
+    "broccoli"
+   ]
+  },
+  "kohlrabi": {
+   "name": "ನವಿಲುಕೋಸು",
+   "aka": [
+    "navilu kosu",
+    "knol khol",
+    "kohlrabi"
+   ]
+  },
+  "green_peas": {
+   "name": "ಹಸಿ ಬಟಾಣಿ",
+   "aka": [
+    "batani",
+    "green peas",
+    "matar"
+   ]
+  },
+  "french_beans": {
+   "name": "ಹುರುಳಿಕಾಯಿ (ಬೀನ್ಸ್)",
+   "aka": [
+    "hurulikai",
+    "beans",
+    "french beans"
+   ]
+  },
+  "flat_beans": {
+   "name": "ಚಪ್ಪರದ ಅವರೆಕಾಯಿ",
+   "aka": [
+    "avarekai",
+    "chappara avare",
+    "flat beans",
+    "papdi"
+   ]
+  },
+  "cluster_beans": {
+   "name": "ಗೋರಿಕಾಯಿ",
+   "aka": [
+    "gorikai",
+    "cluster beans",
+    "gavar"
+   ]
+  },
+  "yardlong_beans": {
+   "name": "ಉದ್ದ ಅಲಸಂದೆಕಾಯಿ",
+   "aka": [
+    "alasande kai",
+    "long beans",
+    "yardlong beans"
+   ]
+  },
+  "bean_sprouts": {
+   "name": "ಮೊಳಕೆ ಕಾಳು (ಹೆಸರುಕಾಳು ಮೊಳಕೆ)",
+   "aka": [
+    "molake kalu",
+    "bean sprouts",
+    "moong sprouts"
+   ]
+  },
+  "mushroom": {
+   "name": "ಅಣಬೆ (ಬಟನ್ ಮಶ್ರೂಮ್)",
+   "aka": [
+    "anabe",
+    "mushroom",
+    "button mushroom"
+   ]
+  },
+  "shiitake": {
+   "name": "ಶಿಟಾಕೆ ಅಣಬೆ (ತಾಜಾ)",
+   "aka": [
+    "shiitake"
+   ]
+  },
+  "dried_shiitake": {
+   "name": "ಒಣ ಶಿಟಾಕೆ ಅಣಬೆ",
+   "aka": [
+    "dried shiitake"
+   ]
+  },
+  "oyster_mushroom": {
+   "name": "ಆಯ್ಸ್ಟರ್ ಅಣಬೆ",
+   "aka": [
+    "oyster mushroom"
+   ]
+  },
+  "wood_ear_mushroom": {
+   "name": "ವುಡ್ ಇಯರ್ ಅಣಬೆ (ಒಣ)",
+   "aka": [
+    "wood ear",
+    "black fungus"
+   ]
+  },
+  "celery": {
+   "name": "ಸೆಲರಿ",
+   "aka": [
+    "celery"
+   ]
+  },
+  "fennel_bulb": {
+   "name": "ಸೋಂಪಿನ ಗಡ್ಡೆ (ಫೆನೆಲ್ ಬಲ್ಬ್)",
+   "aka": [
+    "fennel bulb"
+   ]
+  },
+  "asparagus": {
+   "name": "ಆಸ್ಪರಾಗಸ್ (ಶತಾವರಿ)",
+   "aka": [
+    "asparagus"
+   ]
+  },
+  "spinach": {
+   "name": "ಪಾಲಕ್ ಸೊಪ್ಪು",
+   "aka": [
+    "palak",
+    "palak soppu",
+    "spinach"
+   ]
+  },
+  "fenugreek_leaves": {
+   "name": "ಮೆಂತ್ಯ ಸೊಪ್ಪು",
+   "aka": [
+    "menthya soppu",
+    "methi",
+    "fenugreek leaves"
+   ]
+  },
+  "mustard_greens": {
+   "name": "ಸಾಸಿವೆ ಸೊಪ್ಪು",
+   "aka": [
+    "sasive soppu",
+    "sarson",
+    "mustard greens"
+   ]
+  },
+  "bathua": {
+   "name": "ಚಕ್ಕೋತ ಸೊಪ್ಪು (ಬಥುವಾ)",
+   "aka": [
+    "chakkota soppu",
+    "bathua"
+   ]
+  },
+  "amaranth_leaves": {
+   "name": "ದಂಟಿನ ಸೊಪ್ಪು (ಹರಿವೆ ಸೊಪ್ಪು)",
+   "aka": [
+    "dantina soppu",
+    "harive soppu",
+    "amaranth"
+   ]
+  },
+  "colocasia_leaves": {
+   "name": "ಕೆಸುವಿನ ಎಲೆ",
+   "aka": [
+    "kesuvina ele",
+    "pathrode leaves",
+    "colocasia leaves"
+   ]
+  },
+  "sorrel_leaves": {
+   "name": "ಪುಂಡಿ ಸೊಪ್ಪು (ಗೋಂಗೂರ)",
+   "aka": [
+    "pundi soppu",
+    "gongura",
+    "sorrel"
+   ]
+  },
+  "moringa_leaves": {
+   "name": "ನುಗ್ಗೆ ಸೊಪ್ಪು",
+   "aka": [
+    "nugge soppu",
+    "moringa leaves",
+    "drumstick leaves"
+   ]
+  },
+  "water_spinach": {
+   "name": "ನೀರು ಪಾಲಕ್ (ಕಂಗ್‌ಕಾಂಗ್)",
+   "aka": [
+    "kangkong",
+    "water spinach"
+   ]
+  },
+  "jute_leaves": {
+   "name": "ಸೆಣಬಿನ ಸೊಪ್ಪು (ಮೊಲೊಖಿಯಾ)",
+   "aka": [
+    "jute leaves",
+    "molokhia"
+   ]
+  },
+  "ugu_leaves": {
+   "name": "ಉಗು ಎಲೆ (ಫ್ಲೂಟೆಡ್ ಕುಂಬಳದ ಎಲೆ)",
+   "aka": [
+    "ugu",
+    "fluted pumpkin leaves"
+   ]
+  },
+  "collard_greens": {
+   "name": "ಕೊಲಾರ್ಡ್ ಸೊಪ್ಪು (ಹಾಖ್)",
+   "aka": [
+    "collard greens",
+    "haak",
+    "sukuma wiki"
+   ]
+  },
+  "kale": {
+   "name": "ಕೇಲ್ ಸೊಪ್ಪು",
+   "aka": [
+    "kale"
+   ]
+  },
+  "lettuce": {
+   "name": "ಲೆಟ್ಯೂಸ್ (ಐಸ್‌ಬರ್ಗ್)",
+   "aka": [
+    "lettuce",
+    "iceberg"
+   ]
+  },
+  "romaine": {
+   "name": "ರೊಮೇನ್ ಲೆಟ್ಯೂಸ್",
+   "aka": [
+    "romaine",
+    "cos lettuce"
+   ]
+  },
+  "arugula": {
+   "name": "ರಾಕೆಟ್ ಸೊಪ್ಪು (ಅರುಗುಲಾ)",
+   "aka": [
+    "rocket",
+    "arugula"
+   ]
+  },
+  "betel_leaves": {
+   "name": "ವೀಳ್ಯದೆಲೆ",
+   "aka": [
+    "veelyadele",
+    "paan",
+    "betel leaves"
+   ]
+  },
+  "banana_leaf": {
+   "name": "ಬಾಳೆ ಎಲೆ",
+   "aka": [
+    "bale ele",
+    "banana leaf"
+   ]
+  },
+  "coriander_leaves": {
+   "name": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು",
+   "aka": [
+    "kottambari soppu",
+    "coriander leaves",
+    "cilantro",
+    "dhaniya"
+   ]
+  },
+  "mint_leaves": {
+   "name": "ಪುದೀನ ಸೊಪ್ಪು",
+   "aka": [
+    "pudina",
+    "mint leaves"
+   ]
+  },
+  "curry_leaves": {
+   "name": "ಕರಿಬೇವು",
+   "aka": [
+    "karibevu",
+    "curry leaves"
+   ]
+  },
+  "dill": {
+   "name": "ಸಬ್ಬಸಿಗೆ ಸೊಪ್ಪು",
+   "aka": [
+    "sabbasige soppu",
+    "dill",
+    "suva"
+   ]
+  },
+  "basil": {
+   "name": "ಬೇಸಿಲ್ (ಸಿಹಿ ತುಳಸಿ)",
+   "aka": [
+    "basil",
+    "sweet basil"
+   ]
+  },
+  "thai_basil": {
+   "name": "ಥಾಯ್ ಬೇಸಿಲ್ (ಥಾಯ್ ತುಳಸಿ)",
+   "aka": [
+    "thai basil",
+    "tulsi"
+   ]
+  },
+  "parsley": {
+   "name": "ಪಾರ್ಸ್ಲಿ ಸೊಪ್ಪು",
+   "aka": [
+    "parsley"
+   ]
+  },
+  "rosemary": {
+   "name": "ರೋಸ್ಮರಿ",
+   "aka": [
+    "rosemary"
+   ]
+  },
+  "thyme": {
+   "name": "ಥೈಮ್",
+   "aka": [
+    "thyme"
+   ]
+  },
+  "tarragon": {
+   "name": "ಟ್ಯಾರಗನ್",
+   "aka": [
+    "tarragon"
+   ]
+  },
+  "lemongrass": {
+   "name": "ಮಜ್ಜಿಗೆ ಹುಲ್ಲು (ಲೆಮನ್‌ಗ್ರಾಸ್)",
+   "aka": [
+    "majjige hullu",
+    "lemongrass"
+   ]
+  },
+  "kaffir_lime_leaves": {
+   "name": "ಕಾಫಿರ್ ಲೈಮ್ ಎಲೆ",
+   "aka": [
+    "kaffir lime leaves",
+    "makrut lime leaves"
+   ]
+  },
+  "pandan_leaves": {
+   "name": "ಪಾಂಡನ್ ಎಲೆ (ರಂಪೆ)",
+   "aka": [
+    "pandan",
+    "rampe",
+    "screwpine leaves"
+   ]
+  },
+  "lemon": {
+   "name": "ನಿಂಬೆಹಣ್ಣು",
+   "aka": [
+    "nimbe hannu",
+    "lemon"
+   ]
+  },
+  "lemon_juice": {
+   "name": "ನಿಂಬೆರಸ",
+   "aka": [
+    "nimbe rasa",
+    "lemon juice"
+   ]
+  },
+  "lime": {
+   "name": "ಲೈಮ್ (ಹಸಿರು ನಿಂಬೆ)",
+   "aka": [
+    "lime"
+   ]
+  },
+  "lime_juice": {
+   "name": "ಲೈಮ್ ರಸ",
+   "aka": [
+    "lime juice"
+   ]
+  },
+  "orange": {
+   "name": "ಕಿತ್ತಳೆಹಣ್ಣು",
+   "aka": [
+    "kittale",
+    "orange"
+   ]
+  },
+  "raw_mango": {
+   "name": "ಮಾವಿನಕಾಯಿ",
+   "aka": [
+    "mavinakai",
+    "raw mango"
+   ]
+  },
+  "mango": {
+   "name": "ಮಾವಿನಹಣ್ಣು",
+   "aka": [
+    "mavina hannu",
+    "mango"
+   ]
+  },
+  "banana": {
+   "name": "ಬಾಳೆಹಣ್ಣು",
+   "aka": [
+    "bale hannu",
+    "banana"
+   ]
+  },
+  "apple": {
+   "name": "ಸೇಬು",
+   "aka": [
+    "sebu",
+    "apple"
+   ]
+  },
+  "pear": {
+   "name": "ಪೇರ್ ಹಣ್ಣು (ನಾಸ್ಪತಿ)",
+   "aka": [
+    "pear",
+    "nashpati"
+   ]
+  },
+  "pineapple": {
+   "name": "ಅನಾನಸ್",
+   "aka": [
+    "ananas",
+    "pineapple"
+   ]
+  },
+  "papaya": {
+   "name": "ಪರಂಗಿಹಣ್ಣು",
+   "aka": [
+    "parangi hannu",
+    "papaya"
+   ]
+  },
+  "raw_papaya": {
+   "name": "ಪರಂಗಿಕಾಯಿ",
+   "aka": [
+    "parangi kai",
+    "raw papaya",
+    "green papaya"
+   ]
+  },
+  "pomegranate": {
+   "name": "ದಾಳಿಂಬೆ",
+   "aka": [
+    "dalimbe",
+    "pomegranate"
+   ]
+  },
+  "grapes": {
+   "name": "ದ್ರಾಕ್ಷಿ",
+   "aka": [
+    "drakshi",
+    "grapes"
+   ]
+  },
+  "watermelon": {
+   "name": "ಕಲ್ಲಂಗಡಿ ಹಣ್ಣು",
+   "aka": [
+    "kallangadi",
+    "watermelon"
+   ]
+  },
+  "muskmelon": {
+   "name": "ಕರ್ಬೂಜ ಹಣ್ಣು",
+   "aka": [
+    "karbuja",
+    "muskmelon"
+   ]
+  },
+  "strawberry": {
+   "name": "ಸ್ಟ್ರಾಬೆರಿ",
+   "aka": [
+    "strawberry"
+   ]
+  },
+  "blueberries": {
+   "name": "ಬ್ಲೂಬೆರಿ",
+   "aka": [
+    "blueberries"
+   ]
+  },
+  "cherries": {
+   "name": "ಚೆರ್ರಿ ಹಣ್ಣು",
+   "aka": [
+    "cherries"
+   ]
+  },
+  "peach": {
+   "name": "ಪೀಚ್ ಹಣ್ಣು",
+   "aka": [
+    "peach"
+   ]
+  },
+  "plum": {
+   "name": "ಪ್ಲಮ್ ಹಣ್ಣು (ಆಲೂ ಬುಖಾರಾ)",
+   "aka": [
+    "plum",
+    "aloo bukhara"
+   ]
+  },
+  "guava": {
+   "name": "ಸೀಬೆಹಣ್ಣು (ಪೇರಲ)",
+   "aka": [
+    "seebe",
+    "perala",
+    "guava"
+   ]
+  },
+  "kiwi": {
+   "name": "ಕಿವಿ ಹಣ್ಣು",
+   "aka": [
+    "kiwi"
+   ]
+  },
+  "passion_fruit": {
+   "name": "ಪ್ಯಾಶನ್ ಫ್ರೂಟ್",
+   "aka": [
+    "passion fruit"
+   ]
+  },
+  "ripe_jackfruit": {
+   "name": "ಹಲಸಿನಹಣ್ಣು",
+   "aka": [
+    "halasina hannu",
+    "jackfruit"
+   ]
+  },
+  "amla": {
+   "name": "ನೆಲ್ಲಿಕಾಯಿ",
+   "aka": [
+    "nellikai",
+    "amla",
+    "gooseberry"
+   ]
+  },
+  "avocado": {
+   "name": "ಬೆಣ್ಣೆಹಣ್ಣು (ಅವಕಾಡೊ)",
+   "aka": [
+    "benne hannu",
+    "avocado",
+    "butter fruit"
+   ]
+  },
+  "breadfruit": {
+   "name": "ದೀವಿ ಹಲಸು",
+   "aka": [
+    "deevi halasu",
+    "breadfruit"
+   ]
+  },
+  "coconut": {
+   "name": "ತೆಂಗಿನಕಾಯಿ ತುರಿ (ಹಸಿ ಕಾಯಿತುರಿ)",
+   "aka": [
+    "kayi turi",
+    "tengina kayi",
+    "coconut"
+   ]
+  },
+  "salt": {
+   "name": "ಉಪ್ಪು",
+   "aka": [
+    "uppu",
+    "salt"
+   ]
+  },
+  "rock_salt": {
+   "name": "ಸೈಂಧವ ಲವಣ (ಸೇಂಧಾ ನಮಕ್)",
+   "aka": [
+    "saindhava lavana",
+    "sendha namak",
+    "rock salt"
+   ]
+  },
+  "black_salt": {
+   "name": "ಕಪ್ಪು ಉಪ್ಪು (ಕಾಲಾ ನಮಕ್)",
+   "aka": [
+    "kappu uppu",
+    "kala namak",
+    "black salt"
+   ]
+  },
+  "turmeric_powder": {
+   "name": "ಅರಿಶಿನ ಪುಡಿ",
+   "aka": [
+    "arishina",
+    "turmeric",
+    "haldi"
+   ]
+  },
+  "red_chili_powder": {
+   "name": "ಅಚ್ಚ ಖಾರದ ಪುಡಿ (ಮೆಣಸಿನ ಪುಡಿ)",
+   "aka": [
+    "khara pudi",
+    "menasina pudi",
+    "chilli powder"
+   ]
+  },
+  "kashmiri_chili_powder": {
+   "name": "ಕಾಶ್ಮೀರಿ ಮೆಣಸಿನ ಪುಡಿ",
+   "aka": [
+    "kashmiri chilli powder",
+    "byadgi menasina pudi"
+   ]
+  },
+  "paprika": {
+   "name": "ಪಾಪ್ರಿಕಾ (ಸಿಹಿ)",
+   "aka": [
+    "paprika"
+   ]
+  },
+  "smoked_paprika": {
+   "name": "ಹೊಗೆಯಾಡಿಸಿದ ಪಾಪ್ರಿಕಾ",
+   "aka": [
+    "smoked paprika"
+   ]
+  },
+  "chili_flakes": {
+   "name": "ಚಿಲ್ಲಿ ಫ್ಲೇಕ್ಸ್ (ಜಜ್ಜಿದ ಒಣಮೆಣಸು)",
+   "aka": [
+    "chilli flakes"
+   ]
+  },
+  "gochugaru": {
+   "name": "ಗೋಚುಗಾರು (ಕೊರಿಯನ್ ಮೆಣಸಿನ ಚೂರು)",
+   "aka": [
+    "gochugaru"
+   ]
+  },
+  "aleppo_pepper": {
+   "name": "ಅಲೆಪ್ಪೊ ಮೆಣಸು",
+   "aka": [
+    "aleppo pepper",
+    "pul biber"
+   ]
+  },
+  "chili_powder_blend": {
+   "name": "ಚಿಲ್ಲಿ ಪೌಡರ್ (ಅಮೆರಿಕನ್ ಮಿಶ್ರಣ)",
+   "aka": [
+    "chili powder blend"
+   ]
+  },
+  "dried_red_chili": {
+   "name": "ಒಣಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "ona menasinakai",
+    "byadgi",
+    "guntur",
+    "dried red chilli"
+   ]
+  },
+  "kashmiri_dried_chili": {
+   "name": "ಕಾಶ್ಮೀರಿ ಒಣಮೆಣಸಿನಕಾಯಿ",
+   "aka": [
+    "kashmiri chilli"
+   ]
+  },
+  "ancho_chili": {
+   "name": "ಆಂಚೊ ಮೆಣಸಿನಕಾಯಿ (ಒಣ)",
+   "aka": [
+    "ancho"
+   ]
+  },
+  "guajillo_chili": {
+   "name": "ಗ್ವಾಹಿಯೊ ಮೆಣಸಿನಕಾಯಿ (ಒಣ)",
+   "aka": [
+    "guajillo"
+   ]
+  },
+  "sichuan_peppercorns": {
+   "name": "ಸಿಚುವಾನ್ ಮೆಣಸು",
+   "aka": [
+    "sichuan pepper",
+    "timur"
+   ]
+  },
+  "tirphal": {
+   "name": "ತಿರ್ಫಳ (ತೆಪ್ಪಲ್)",
+   "aka": [
+    "tirphal",
+    "teppal"
+   ]
+  },
+  "cumin_seeds": {
+   "name": "ಜೀರಿಗೆ",
+   "aka": [
+    "jeerige",
+    "jeera",
+    "cumin"
+   ]
+  },
+  "cumin_powder": {
+   "name": "ಜೀರಿಗೆ ಪುಡಿ",
+   "aka": [
+    "jeerige pudi",
+    "cumin powder"
+   ]
+  },
+  "roasted_cumin_powder": {
+   "name": "ಹುರಿದ ಜೀರಿಗೆ ಪುಡಿ",
+   "aka": [
+    "hurida jeerige pudi",
+    "roasted cumin powder"
+   ]
+  },
+  "coriander_seeds": {
+   "name": "ಧನಿಯಾ (ಕೊತ್ತಂಬರಿ ಬೀಜ)",
+   "aka": [
+    "dhaniya",
+    "kottambari beeja",
+    "coriander seeds"
+   ]
+  },
+  "coriander_powder": {
+   "name": "ಧನಿಯಾ ಪುಡಿ",
+   "aka": [
+    "dhaniya pudi",
+    "coriander powder"
+   ]
+  },
+  "fennel_seeds": {
+   "name": "ಸೋಂಪು",
+   "aka": [
+    "sompu",
+    "saunf",
+    "fennel seeds"
+   ]
+  },
+  "fennel_powder": {
+   "name": "ಸೋಂಪಿನ ಪುಡಿ",
+   "aka": [
+    "sompu pudi",
+    "fennel powder"
+   ]
+  },
+  "fenugreek_seeds": {
+   "name": "ಮೆಂತ್ಯ",
+   "aka": [
+    "menthya",
+    "methi seeds",
+    "fenugreek seeds"
+   ]
+  },
+  "kasuri_methi": {
+   "name": "ಕಸೂರಿ ಮೇಥಿ (ಒಣ ಮೆಂತ್ಯ ಸೊಪ್ಪು)",
+   "aka": [
+    "kasuri methi"
+   ]
+  },
+  "mustard_seeds": {
+   "name": "ಸಾಸಿವೆ",
+   "aka": [
+    "sasive",
+    "rai",
+    "mustard seeds"
+   ]
+  },
+  "yellow_mustard_seeds": {
+   "name": "ಹಳದಿ ಸಾಸಿವೆ",
+   "aka": [
+    "haladi sasive",
+    "yellow mustard"
+   ]
+  },
+  "mustard_powder": {
+   "name": "ಸಾಸಿವೆ ಪುಡಿ",
+   "aka": [
+    "sasive pudi",
+    "mustard powder"
+   ]
+  },
+  "nigella_seeds": {
+   "name": "ಕರಿಜೀರಿಗೆ (ಕಲೋಂಜಿ)",
+   "aka": [
+    "kari jeerige",
+    "kalonji",
+    "nigella"
+   ]
+  },
+  "ajwain": {
+   "name": "ಓಮ (ಅಜವಾನ)",
+   "aka": [
+    "oma",
+    "ajwain",
+    "carom seeds"
+   ]
+  },
+  "shahi_jeera": {
+   "name": "ಶಾಹಿ ಜೀರಿಗೆ (ಕಪ್ಪು ಜೀರಿಗೆ)",
+   "aka": [
+    "shahi jeera",
+    "black cumin"
+   ]
+  },
+  "caraway_seeds": {
+   "name": "ಕ್ಯಾರವೇ ಬೀಜ (ಶಾಜೀರಿಗೆ)",
+   "aka": [
+    "caraway"
+   ]
+  },
+  "annatto_seeds": {
+   "name": "ಅನ್ನಾಟೊ ಬೀಜ (ಸಿಂಧೂರ ಬೀಜ)",
+   "aka": [
+    "annatto",
+    "achiote"
+   ]
+  },
+  "juniper_berries": {
+   "name": "ಜುನಿಪರ್ ಬೆರಿ",
+   "aka": [
+    "juniper"
+   ]
+  },
+  "black_peppercorns": {
+   "name": "ಕಾಳುಮೆಣಸು",
+   "aka": [
+    "kalu menasu",
+    "menasu",
+    "black pepper"
+   ]
+  },
+  "black_pepper": {
+   "name": "ಕಾಳುಮೆಣಸಿನ ಪುಡಿ",
+   "aka": [
+    "menasina pudi",
+    "pepper powder",
+    "black pepper"
+   ]
+  },
+  "white_pepper": {
+   "name": "ಬಿಳಿ ಮೆಣಸಿನ ಪುಡಿ",
+   "aka": [
+    "bili menasu",
+    "white pepper"
+   ]
+  },
+  "green_cardamom": {
+   "name": "ಏಲಕ್ಕಿ",
+   "aka": [
+    "elakki",
+    "yalakki",
+    "cardamom",
+    "elaichi"
+   ]
+  },
+  "cardamom_powder": {
+   "name": "ಏಲಕ್ಕಿ ಪುಡಿ",
+   "aka": [
+    "elakki pudi",
+    "cardamom powder"
+   ]
+  },
+  "black_cardamom": {
+   "name": "ದೊಡ್ಡ ಏಲಕ್ಕಿ (ಕಪ್ಪು ಏಲಕ್ಕಿ)",
+   "aka": [
+    "dodda elakki",
+    "black cardamom",
+    "badi elaichi"
+   ]
+  },
+  "cloves": {
+   "name": "ಲವಂಗ",
+   "aka": [
+    "lavanga",
+    "cloves"
+   ]
+  },
+  "cinnamon_stick": {
+   "name": "ಚಕ್ಕೆ (ದಾಲ್ಚಿನ್ನಿ)",
+   "aka": [
+    "chakke",
+    "dalchini",
+    "cinnamon"
+   ]
+  },
+  "cinnamon_powder": {
+   "name": "ಚಕ್ಕೆ ಪುಡಿ (ದಾಲ್ಚಿನ್ನಿ ಪುಡಿ)",
+   "aka": [
+    "chakke pudi",
+    "cinnamon powder"
+   ]
+  },
+  "bay_leaf": {
+   "name": "ಪಲಾವ್ ಎಲೆ (ಪತ್ರೆ)",
+   "aka": [
+    "palav ele",
+    "patre",
+    "bay leaf",
+    "tej patta"
+   ]
+  },
+  "star_anise": {
+   "name": "ಚಕ್ರಮೊಗ್ಗು",
+   "aka": [
+    "chakramoggu",
+    "star anise"
+   ]
+  },
+  "mace": {
+   "name": "ಜಾಪತ್ರೆ",
+   "aka": [
+    "japatre",
+    "mace",
+    "javitri"
+   ]
+  },
+  "nutmeg": {
+   "name": "ಜಾಯಿಕಾಯಿ",
+   "aka": [
+    "jayikai",
+    "nutmeg"
+   ]
+  },
+  "allspice": {
+   "name": "ಆಲ್‌ಸ್ಪೈಸ್ (ಕಬಾಬ್ ಚೀನಿ)",
+   "aka": [
+    "allspice",
+    "pimento"
+   ]
+  },
+  "dried_rose_petals": {
+   "name": "ಒಣ ಗುಲಾಬಿ ದಳ",
+   "aka": [
+    "gulabi dala",
+    "rose petals"
+   ]
+  },
+  "stone_flower": {
+   "name": "ಕಲ್ಲು ಹೂವು (ಕಲ್ಪಾಸಿ)",
+   "aka": [
+    "kallu hoovu",
+    "kalpasi",
+    "dagad phool",
+    "stone flower"
+   ]
+  },
+  "dried_lime": {
+   "name": "ಒಣ ಲೈಮ್ (ಲೂಮಿ)",
+   "aka": [
+    "loomi",
+    "dried lime",
+    "black lime"
+   ]
+  },
+  "kokum": {
+   "name": "ಪುನರ್ಪುಳಿ (ಕೋಕಂ)",
+   "aka": [
+    "punarpuli",
+    "murugalu",
+    "kokum"
+   ]
+  },
+  "kudampuli": {
+   "name": "ಉಪ್ಪಾಗೆ ಹುಳಿ (ಕುಡಂಪುಳಿ)",
+   "aka": [
+    "uppage",
+    "kudampuli",
+    "malabar tamarind"
+   ]
+  },
+  "amchur": {
+   "name": "ಆಮ್‌ಚೂರ್ (ಒಣ ಮಾವಿನಕಾಯಿ ಪುಡಿ)",
+   "aka": [
+    "amchur",
+    "mango powder"
+   ]
+  },
+  "anardana": {
+   "name": "ಅನಾರ್‌ದಾನಾ (ಒಣ ದಾಳಿಂಬೆ ಬೀಜ)",
+   "aka": [
+    "anardana",
+    "dried pomegranate seeds"
+   ]
+  },
+  "sumac": {
+   "name": "ಸುಮಾಕ್",
+   "aka": [
+    "sumac"
+   ]
+  },
+  "dry_ginger_powder": {
+   "name": "ಒಣಶುಂಠಿ ಪುಡಿ",
+   "aka": [
+    "ona shunti",
+    "shunti pudi",
+    "dry ginger powder",
+    "sonth"
+   ]
+  },
+  "asafoetida": {
+   "name": "ಇಂಗು",
+   "aka": [
+    "ingu",
+    "hing",
+    "asafoetida"
+   ]
+  },
+  "garlic_powder": {
+   "name": "ಬೆಳ್ಳುಳ್ಳಿ ಪುಡಿ",
+   "aka": [
+    "bellulli pudi",
+    "garlic powder"
+   ]
+  },
+  "onion_powder": {
+   "name": "ಈರುಳ್ಳಿ ಪುಡಿ",
+   "aka": [
+    "eerulli pudi",
+    "onion powder"
+   ]
+  },
+  "dried_oregano": {
+   "name": "ಒಣ ಓರೆಗಾನೊ",
+   "aka": [
+    "oregano"
+   ]
+  },
+  "dried_thyme": {
+   "name": "ಒಣ ಥೈಮ್",
+   "aka": [
+    "dried thyme"
+   ]
+  },
+  "dried_rosemary": {
+   "name": "ಒಣ ರೋಸ್ಮರಿ",
+   "aka": [
+    "dried rosemary"
+   ]
+  },
+  "dried_basil": {
+   "name": "ಒಣ ಬೇಸಿಲ್",
+   "aka": [
+    "dried basil"
+   ]
+  },
+  "dried_mint": {
+   "name": "ಒಣ ಪುದೀನ",
+   "aka": [
+    "ona pudina",
+    "dried mint"
+   ]
+  },
+  "dried_sage": {
+   "name": "ಒಣ ಸೇಜ್",
+   "aka": [
+    "dried sage"
+   ]
+  },
+  "dried_marjoram": {
+   "name": "ಒಣ ಮರ್ಜೋರಮ್",
+   "aka": [
+    "marjoram"
+   ]
+  },
+  "dried_dill": {
+   "name": "ಒಣ ಸಬ್ಬಸಿಗೆ ಸೊಪ್ಪು",
+   "aka": [
+    "ona sabbasige",
+    "dried dill"
+   ]
+  },
+  "herbes_de_provence": {
+   "name": "ಹರ್ಬ್ಸ್ ದ ಪ್ರೊವಾನ್ಸ್ (ಫ್ರೆಂಚ್ ಸೊಪ್ಪಿನ ಮಿಶ್ರಣ)",
+   "aka": [
+    "herbes de provence"
+   ]
+  },
+  "italian_seasoning": {
+   "name": "ಇಟಾಲಿಯನ್ ಸೀಸನಿಂಗ್ (ಒಣ ಸೊಪ್ಪಿನ ಮಿಶ್ರಣ)",
+   "aka": [
+    "italian seasoning",
+    "mixed herbs",
+    "oregano mix"
+   ]
+  },
+  "garam_masala": {
+   "name": "ಗರಂ ಮಸಾಲೆ",
+   "aka": [
+    "garam masala"
+   ]
+  },
+  "chaat_masala": {
+   "name": "ಚಾಟ್ ಮಸಾಲೆ",
+   "aka": [
+    "chaat masala"
+   ]
+  },
+  "sambar_powder": {
+   "name": "ಸಾಂಬಾರ್ ಪುಡಿ (ಹುಳಿ ಪುಡಿ)",
+   "aka": [
+    "sambar pudi",
+    "huli pudi",
+    "sambar powder"
+   ]
+  },
+  "rasam_powder": {
+   "name": "ಸಾರಿನ ಪುಡಿ (ರಸಂ ಪುಡಿ)",
+   "aka": [
+    "saarina pudi",
+    "rasam powder"
+   ]
+  },
+  "goda_masala": {
+   "name": "ಗೋಡಾ ಮಸಾಲೆ",
+   "aka": [
+    "goda masala",
+    "kala masala"
+   ]
+  },
+  "pav_bhaji_masala": {
+   "name": "ಪಾವ್ ಭಾಜಿ ಮಸಾಲೆ",
+   "aka": [
+    "pav bhaji masala"
+   ]
+  },
+  "chole_masala": {
+   "name": "ಛೋಲೆ ಮಸಾಲೆ",
+   "aka": [
+    "chole masala",
+    "chana masala"
+   ]
+  },
+  "biryani_masala": {
+   "name": "ಬಿರಿಯಾನಿ ಮಸಾಲೆ",
+   "aka": [
+    "biryani masala"
+   ]
+  },
+  "tandoori_masala": {
+   "name": "ತಂದೂರಿ ಮಸಾಲೆ",
+   "aka": [
+    "tandoori masala"
+   ]
+  },
+  "meat_masala": {
+   "name": "ಮಾಂಸದ ಮಸಾಲೆ (ಮಟನ್ ಮಸಾಲೆ)",
+   "aka": [
+    "meat masala",
+    "chicken masala",
+    "mutton masala"
+   ]
+  },
+  "panch_phoron": {
+   "name": "ಪಂಚ್ ಫೋರನ್ (ಬಂಗಾಳಿ ಐದು ಮಸಾಲೆ)",
+   "aka": [
+    "panch phoron"
+   ]
+  },
+  "curry_powder": {
+   "name": "ಕರಿ ಪುಡಿ",
+   "aka": [
+    "curry powder"
+   ]
+  },
+  "five_spice_powder": {
+   "name": "ಚೈನೀಸ್ ಫೈವ್ ಸ್ಪೈಸ್ ಪುಡಿ",
+   "aka": [
+    "five spice"
+   ]
+  },
+  "ras_el_hanout": {
+   "name": "ರಾಸ್ ಎಲ್ ಹನೌತ್",
+   "aka": [
+    "ras el hanout"
+   ]
+  },
+  "zaatar": {
+   "name": "ಜಾತರ್",
+   "aka": [
+    "zaatar"
+   ]
+  },
+  "baharat": {
+   "name": "ಬಹಾರಾತ್ (ಏಳು ಮಸಾಲೆ)",
+   "aka": [
+    "baharat",
+    "seven spice"
+   ]
+  },
+  "berbere": {
+   "name": "ಬರ್ಬೆರೆ ಮಸಾಲೆ",
+   "aka": [
+    "berbere"
+   ]
+  },
+  "mitmita": {
+   "name": "ಮಿಟ್ಮಿಟಾ ಮಸಾಲೆ",
+   "aka": [
+    "mitmita"
+   ]
+  },
+  "hawaij": {
+   "name": "ಹವಾಯಿಜ್ ಮಸಾಲೆ",
+   "aka": [
+    "hawaij"
+   ]
+  },
+  "advieh": {
+   "name": "ಅದ್ವಿಯೆ (ಪರ್ಷಿಯನ್ ಮಸಾಲೆ ಮಿಶ್ರಣ)",
+   "aka": [
+    "advieh"
+   ]
+  },
+  "khmeli_suneli": {
+   "name": "ಖ್ಮೇಲಿ ಸುನೇಲಿ",
+   "aka": [
+    "khmeli suneli"
+   ]
+  },
+  "shichimi_togarashi": {
+   "name": "ಶಿಚಿಮಿ ತೊಗರಾಶಿ",
+   "aka": [
+    "shichimi togarashi"
+   ]
+  },
+  "cajun_seasoning": {
+   "name": "ಕೇಜನ್ ಸೀಸನಿಂಗ್",
+   "aka": [
+    "cajun seasoning"
+   ]
+  },
+  "suya_spice": {
+   "name": "ಸುಯಾ ಮಸಾಲೆ (ಯಾಜಿ)",
+   "aka": [
+    "suya spice",
+    "yaji"
+   ]
+  }
+ },
+ "countries": {
+  "IN": {
+   "name": "ಭಾರತ",
+   "story": "ಭಾರತದ ಅಡುಗೆಯಲ್ಲಿ ಮಸಾಲೆಗಳನ್ನು ಪದರ ಪದರವಾಗಿ ಸೇರಿಸುತ್ತಾರೆ; ಬಿಸಿ ತುಪ್ಪ ಅಥವಾ ಎಣ್ಣೆಯಲ್ಲಿ ಒಗ್ಗರಣೆ ಹಾಕಿ ಅವುಗಳ ಪರಿಮಳವನ್ನು ಎಬ್ಬಿಸುತ್ತಾರೆ. ಪ್ರತಿ ಪ್ರದೇಶಕ್ಕೂ ತನ್ನದೇ ಆದ ಮುಖ್ಯ ಆಹಾರಗಳಿವೆ: ಉತ್ತರದಲ್ಲಿ ಗೋಧಿ ರೊಟ್ಟಿ ಮತ್ತು ಕೆನೆಭರಿತ ಕರಿಗಳು, ದಕ್ಷಿಣದಲ್ಲಿ ಅಕ್ಕಿ, ಬೇಳೆ ಮತ್ತು ತೆಂಗಿನಕಾಯಿ. ಸಸ್ಯಾಹಾರಿ ಅಡುಗೆ ವಿಶೇಷವಾಗಿ ಸಮೃದ್ಧ; ಊಟ ಹೆಚ್ಚಾಗಿ ಉಪ್ಪಿನಕಾಯಿ, ಚಟ್ನಿ ಮತ್ತು ಒಂದು ಸಿಹಿಯೊಂದಿಗೆ ಮುಗಿಯುತ್ತದೆ."
+  },
+  "PK": {
+   "name": "ಪಾಕಿಸ್ತಾನ",
+   "story": "ಪಾಕಿಸ್ತಾನದ ಅಡುಗೆ ಧಾರಾಳ ಮತ್ತು ಹೊಟ್ಟೆ ತುಂಬಿಸುವಂಥದ್ದು; ಗೋಧಿ ರೊಟ್ಟಿ, ನಿಧಾನವಾಗಿ ಬೇಯಿಸಿದ ಮಾಂಸದ ಕರಿ ಮತ್ತು ಸುವಾಸನೆಯ ಅನ್ನ ಇದರ ಆಧಾರ. ಇದ್ದಿಲಿನ ಒಲೆಗಳಲ್ಲಿ ಕಬಾಬ್ ಮತ್ತು ಟಿಕ್ಕಾ ಸುಡುತ್ತಾರೆ; ಕಡಾಯಿ ತಿನಿಸುಗಳನ್ನು ಆಳವಾದ ಬಾಣಲೆಯಲ್ಲಿ ಬೇಗನೆ ಬೇಯಿಸುತ್ತಾರೆ. ಊಟ ಹೆಚ್ಚಾಗಿ ಸಿಹಿಯಾದ ಹಾಲಿನ ಚಹಾ ಅಥವಾ ಸಮೃದ್ಧ ಸಿಹಿತಿಂಡಿಯೊಂದಿಗೆ ಮುಗಿಯುತ್ತದೆ."
+  },
+  "BD": {
+   "name": "ಬಾಂಗ್ಲಾದೇಶ",
+   "story": "ಬಾಂಗ್ಲಾದೇಶದಲ್ಲಿ ಅಲ್ಲಿನ ಹಲವು ನದಿಗಳಿಂದಾಗಿ ಅನ್ನ ಮತ್ತು ಮೀನು ಊಟದ ಹೃದಯ. ಸಾಸಿವೆ ಎಣ್ಣೆ, ಸಾಸಿವೆ ಪೇಸ್ಟ್ ಮತ್ತು ಪಂಚ್ ಫೋರನ್ ಎಂಬ ಐದು ಮಸಾಲೆಗಳ ಮಿಶ್ರಣ ತಿನಿಸುಗಳಿಗೆ ಚುರುಕಾದ, ಬೆಚ್ಚನೆಯ ರುಚಿ ಕೊಡುತ್ತವೆ. ಬೇಳೆ ದಾಲ್, ಸೊಪ್ಪು ಮತ್ತು ಬಗೆಬಗೆಯ ಹಾಲಿನ ಸಿಹಿಗಳು ದಿನದ ಊಟವನ್ನು ಪೂರ್ಣಗೊಳಿಸುತ್ತವೆ."
+  },
+  "LK": {
+   "name": "ಶ್ರೀಲಂಕಾ",
+   "story": "ಶ್ರೀಲಂಕಾದ ಊಟದಲ್ಲಿ ಅನ್ನದ ಜೊತೆಗೆ ಕರಿ, ಸಂಬೋಲ್ ಮತ್ತು ಮಲ್ಲುಂಗಳ ಸಾಲೇ ಇರುತ್ತದೆ; ಎಲ್ಲವೂ ತೆಂಗಿನಕಾಯಿ, ಮೆಣಸಿನಕಾಯಿ ಮತ್ತು ಕರಿಬೇವಿನಿಂದ ಮಿಂಚುತ್ತವೆ. ಹುರಿದ ಕರಿ ಪುಡಿಗಳು ಗಾಢವಾದ, ಸುಟ್ಟ ಪರಿಮಳದ ಆಳ ನೀಡುತ್ತವೆ. ಹುದುಗಿಸಿದ ಅಕ್ಕಿ ಹಿಟ್ಟಿನಿಂದ ಮಾಡುವ ಹಾಪರ್ಸ್ (ಅಪ್ಪಂ) ಮತ್ತು ಸ್ಟ್ರಿಂಗ್ ಹಾಪರ್ಸ್ (ಶಾವಿಗೆ) ಬಹಳ ಪ್ರಿಯವಾದ ಬೆಳಗಿನ ತಿಂಡಿಗಳು."
+  },
+  "NP": {
+   "name": "ನೇಪಾಳ",
+   "story": "ನೇಪಾಳದ ಊಟ ದಾಲ್ ಭಾತ್ ಸುತ್ತ ಸುತ್ತುತ್ತದೆ: ಅನ್ನದ ಜೊತೆ ಬೇಳೆ ಸಾರು, ತರಕಾರಿ ಕರಿ ಮತ್ತು ಹುಳಿ ಉಪ್ಪಿನಕಾಯಿ. ಪರ್ವತಗಳ ಪ್ರಭಾವದಿಂದ ಮೊಮೊ ಎಂಬ ಡಂಪ್ಲಿಂಗ್, ಬೆಚ್ಚನೆಯ ಸೂಪ್ ಮತ್ತು ಸಿಚುವಾನ್ ಮೆಣಸಿನ ಸಂಬಂಧಿಯಾದ ನಿಂಬೆ ಪರಿಮಳದ ಟಿಮೂರ್ ಬಳಸಿದ ತಿನಿಸುಗಳು ಬಂದಿವೆ. ಆಹಾರ ಸರಳ, ಪೌಷ್ಟಿಕ ಮತ್ತು ದೀರ್ಘ ದಿನಗಳಿಗೆ ಶಕ್ತಿ ನೀಡುವಂಥದ್ದು."
+  },
+  "AF": {
+   "name": "ಅಫ್ಘಾನಿಸ್ತಾನ",
+   "story": "ಅಫ್ಘಾನ್ ಅಡುಗೆ ಹಗುರ ಮಸಾಲೆಯದು; ಹೆಚ್ಚಾಗಿ ಕ್ಯಾರೆಟ್, ಒಣದ್ರಾಕ್ಷಿ ಮತ್ತು ಬೀಜಗಳನ್ನು ಮೇಲೆ ಹರಡಿದ ಸುವಾಸನೆಯ ಪುಲಾವ್ ಇದರ ಕೇಂದ್ರ. ರೊಟ್ಟಿ, ಸುಟ್ಟ ಕಬಾಬ್ ಮತ್ತು ಮಂಟು, ಆಶಕ್‌ನಂತಹ ಹೂರಣದ ಡಂಪ್ಲಿಂಗ್‌ಗಳು ಮೆಚ್ಚಿನವು. ಮೊಸರು, ತಾಜಾ ಸೊಪ್ಪು ಮತ್ತು ಒಣಹಣ್ಣುಗಳು ಎಲ್ಲೆಡೆ ಕಾಣಸಿಗುತ್ತವೆ."
+  },
+  "CN": {
+   "name": "ಚೀನಾ",
+   "story": "ಚೀನಾದ ವಿಶಾಲ ಅಡುಗೆ ಪರಂಪರೆ ಖಾರವಾದ, ನಾಲಿಗೆ ಜುಮ್ಮೆನಿಸುವ ಸಿಚುವಾನ್ ತಿನಿಸುಗಳಿಂದ ನಾಜೂಕಿನ ಕ್ಯಾಂಟನೀಸ್ ಹಬೆ ಅಡುಗೆ ಮತ್ತು ಉತ್ತರದ ಗೋಧಿ ನೂಡಲ್ಸ್, ಡಂಪ್ಲಿಂಗ್‌ಗಳವರೆಗೆ ಹರಡಿದೆ. ವೋಕ್ ಬಾಣಲೆ ಕೇಂದ್ರ; ಹುರಿಯಲು, ಬ್ರೇಸ್ ಮಾಡಲು ಮತ್ತು ಹಬೆಯಲ್ಲಿ ಬೇಯಿಸಲು ಅದನ್ನೇ ಬಳಸುತ್ತಾರೆ. ರುಚಿ, ರಚನೆ ಮತ್ತು ಬಣ್ಣದ ಸಮತೋಲನ ಪ್ರತಿ ಊಟಕ್ಕೂ ದಾರಿ ತೋರುತ್ತದೆ."
+  },
+  "JP": {
+   "name": "ಜಪಾನ್",
+   "story": "ಜಪಾನಿನ ಅಡುಗೆ ಋತುಮಾನ ಮತ್ತು ಸಾಮಗ್ರಿಗಳ ನೈಸರ್ಗಿಕ ರುಚಿಯನ್ನು ಸಂಭ್ರಮಿಸುತ್ತದೆ. ಕಡಲಕಳೆ ಮತ್ತು ಬೊನಿಟೊ ಮೀನಿನಿಂದ ಮಾಡಿದ ದಾಶಿ ಸಾರು ಸೂಪ್, ಕುದಿಸಿದ ತಿನಿಸು ಮತ್ತು ನೂಡಲ್ಸ್‌ಗೆ ರುಚಿಯ ಆಳ ನೀಡುತ್ತದೆ. ಅನ್ನ ಊಟದ ಅಡಿಪಾಯ; ಜೊತೆಗೆ ಉಪ್ಪಿನಕಾಯಿ, ಮಿಸೋ ಸೂಪ್ ಮತ್ತು ಜಾಗರೂಕತೆಯಿಂದ ತಯಾರಿಸಿದ ಮೀನು ಅಥವಾ ತರಕಾರಿ."
+  },
+  "KR": {
+   "name": "ದಕ್ಷಿಣ ಕೊರಿಯಾ",
+   "story": "ಕೊರಿಯನ್ ಊಟದಲ್ಲಿ ಅನ್ನ, ಸೂಪ್ ಮತ್ತು ಬಣ್ಣಬಣ್ಣದ ಬಾಂಚಾನ್ ಪಕ್ಕದ ತಿನಿಸುಗಳು ಒಟ್ಟಿಗೆ ಮೇಜಿಗೆ ಬರುತ್ತವೆ. ಕಿಮ್ಚಿಯಿಂದ ಹಿಡಿದು ಮೆಣಸಿನ ಪೇಸ್ಟ್ ಗೋಚುಜಾಂಗ್ ಮತ್ತು ಸೋಯಾ ಪೇಸ್ಟ್ ಡೋಎನ್‌ಜಾಂಗ್‌ವರೆಗೆ ಹುದುಗುವಿಕೆ ಎಲ್ಲೆಡೆ ಇದೆ. ಸುಟ್ಟ ಮಾಂಸ, ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಸ್ಟ್ಯೂ ಮತ್ತು ಕಲಸಿದ ಅನ್ನದ ಬಟ್ಟಲುಗಳು ಮನತಣಿಸುವ ಮೆಚ್ಚಿನವು."
+  },
+  "TW": {
+   "name": "ತೈವಾನ್",
+   "story": "ತೈವಾನ್ ತನ್ನ ರಾತ್ರಿ ಸಂತೆಗಳಿಗೆ ಪ್ರಸಿದ್ಧ; ಅಲ್ಲಿ ಈರುಳ್ಳಿಹೂವಿನ ಪ್ಯಾನ್‌ಕೇಕ್, ಬ್ರೇಸ್ಡ್ ಪೋರ್ಕ್ ರೈಸ್ ಮತ್ತು ಫ್ರೈಡ್ ಚಿಕನ್‌ನಂತಹ ತಿಂಡಿಗಳನ್ನು ಆಗಲೇ ಮಾಡಿ ಕೊಡುತ್ತಾರೆ. ಇಲ್ಲಿನ ಅಡುಗೆ ದಕ್ಷಿಣ ಚೀನಾದ ಬೇರುಗಳನ್ನು ಸ್ಥಳೀಯ ಬೆಳೆ ಮತ್ತು ಸಮುದ್ರಾಹಾರದೊಂದಿಗೆ ಬೆರೆಸುತ್ತದೆ. ಬೀಫ್ ನೂಡಲ್ ಸೂಪ್ ಮತ್ತು ಬಬಲ್ ಟೀ ರಾಷ್ಟ್ರೀಯ ಮೆಚ್ಚಿನವಾಗಿವೆ."
+  },
+  "TH": {
+   "name": "ಥಾಯ್ಲೆಂಡ್",
+   "story": "ಥಾಯ್ ಅಡುಗೆ ಬಹುತೇಕ ಪ್ರತಿ ತಿನಿಸಿನಲ್ಲೂ ಸಿಹಿ, ಹುಳಿ, ಉಪ್ಪು ಮತ್ತು ಖಾರವನ್ನು ಸಮತೋಲನಗೊಳಿಸುತ್ತದೆ. ಲೆಮನ್‌ಗ್ರಾಸ್, ಗಲಂಗಲ್, ಥಾಯ್ ತುಳಸಿ ಮತ್ತು ಕಾಫಿರ್ ಲೈಮ್ ಎಲೆಗಳಂತಹ ತಾಜಾ ಸೊಪ್ಪುಗಳು ಕರಿ, ಸೂಪ್ ಮತ್ತು ಸಲಾಡ್‌ಗಳಿಗೆ ಪರಿಮಳ ನೀಡುತ್ತವೆ. ಬೀದಿ ಅಂಗಡಿಗಳು ಮತ್ತು ಮನೆಯ ಅಡುಗೆಮನೆಗಳೆರಡರಲ್ಲೂ ಸ್ಟಿರ್-ಫ್ರೈ, ನೂಡಲ್ಸ್ ಮತ್ತು ಜಿಗುಟು ಅನ್ನ ತಯಾರಾಗುತ್ತವೆ."
+  },
+  "VN": {
+   "name": "ವಿಯೆಟ್ನಾಂ",
+   "story": "ವಿಯೆಟ್ನಾಮೀ ಆಹಾರ ಹಗುರ ಮತ್ತು ತಾಜಾ; ಸೊಪ್ಪುಗಳು, ಲೈಮ್ ಮತ್ತು ಫಿಶ್ ಸಾಸ್‌ನ ಪದರಗಳಿಂದ ಕೂಡಿದೆ. ಫೋದಂತಹ ಸೂಪ್‌ಗಳಲ್ಲಿ ಮತ್ತು ತಣ್ಣನೆಯ ಸಲಾಡ್‌ಗಳಲ್ಲಿ ಅಕ್ಕಿ ನೂಡಲ್ಸ್ ಪ್ರಮುಖ; ಬ್ಯಾಗೆಟ್ ಸ್ಯಾಂಡ್‌ವಿಚ್‌ಗಳು ಉಳಿದುಕೊಂಡ ಫ್ರೆಂಚ್ ಪ್ರಭಾವವನ್ನು ತೋರಿಸುತ್ತವೆ. ಊಟದ ಜೊತೆಗೆ ಹೆಚ್ಚಾಗಿ ಒಂದು ಬುಟ್ಟಿ ಸೊಪ್ಪು ಮತ್ತು ಅದ್ದಿ ತಿನ್ನುವ ಸಾಸ್ ಬರುತ್ತದೆ."
+  },
+  "ID": {
+   "name": "ಇಂಡೋನೇಷಿಯಾ",
+   "story": "ಸಾವಿರಾರು ದ್ವೀಪಗಳಲ್ಲಿ ಹರಡಿರುವ ಇಂಡೋನೇಷಿಯಾದ ಅಡುಗೆ ಮೆಣಸಿನಕಾಯಿ, ಸಣ್ಣ ಈರುಳ್ಳಿ, ಬೆಳ್ಳುಳ್ಳಿ ಮತ್ತು ಸುವಾಸನೆಯ ಮಸಾಲೆ ಪೇಸ್ಟ್‌ಗಳಿಂದ ಖಡಕ್ಕಾಗಿದೆ. ಅನ್ನ ಕೇಂದ್ರ; ಹೆಚ್ಚಾಗಿ ಸಂಬಲ್, ಸಾತೆ ಮತ್ತು ರೆಂಡಾಂಗ್‌ನಂತಹ ನಿಧಾನವಾಗಿ ಬೇಯಿಸಿದ ತಿನಿಸುಗಳೊಂದಿಗೆ ಬಡಿಸುತ್ತಾರೆ. ಕಡಲೆಕಾಯಿ ಸಾಸ್, ತೆಂಗಿನ ಹಾಲು ಮತ್ತು ಟೆಂಪೆಯಂತಹ ಹುದುಗಿಸಿದ ಸೋಯಾ ಉತ್ಪನ್ನಗಳು ಆಳ ನೀಡುತ್ತವೆ."
+  },
+  "MY": {
+   "name": "ಮಲೇಷಿಯಾ",
+   "story": "ಮಲೇಷಿಯಾದ ಆಹಾರ ಮಲಯ್, ಚೀನೀ ಮತ್ತು ಭಾರತೀಯ ಪರಂಪರೆಗಳನ್ನು ಒಂದೇ ರೋಮಾಂಚಕ ಮೇಜಿಗೆ ತರುತ್ತದೆ. ತೆಂಗಿನ ಅನ್ನ ನಾಸಿ ಲೆಮಾಕ್, ಖಾರದ ಲಕ್ಸಾ ನೂಡಲ್ ಸೂಪ್ ಮತ್ತು ಸುಟ್ಟ ಸಾತೆ ದಿನನಿತ್ಯದ ಮೆಚ್ಚಿನವು. ಘಾಟಾದ ಸೀಗಡಿ ಪೇಸ್ಟ್, ಹುಣಸೆಹಣ್ಣು ಮತ್ತು ಪಾಂಡನ್ ಈ ಅಡುಗೆಗೆ ವಿಶಿಷ್ಟ ಗುಣ ನೀಡುತ್ತವೆ."
+  },
+  "SG": {
+   "name": "ಸಿಂಗಾಪುರ",
+   "story": "ಸಿಂಗಾಪುರದ ಹಾಕರ್ ಸೆಂಟರ್‌ಗಳು ಮಲಯ್, ಚೀನೀ, ಭಾರತೀಯ ಮತ್ತು ಪೆರನಕನ್ ಅಡುಗೆಯನ್ನು ಒಂದೇ ಸೂರಿನಡಿ ಸೇರಿಸುತ್ತವೆ. ಚಿಕನ್ ರೈಸ್, ಚಿಲ್ಲಿ ಕ್ರ್ಯಾಬ್, ಲಕ್ಸಾ ಮತ್ತು ರೊಟಿ ಪ್ರಾಟಾ ಎಲ್ಲರಿಗೂ ಪ್ರಿಯವಾದ ಮುಖ್ಯ ಆಹಾರಗಳು. ಹೊರಗೆ ತಿನ್ನುವುದು ಇಲ್ಲಿ ಜೀವನ ಶೈಲಿ, ಮತ್ತು ಆಹಾರ ಇಡೀ ದೇಶದ ಹಂಚಿಕೊಂಡ ಒಲವು."
+  },
+  "PH": {
+   "name": "ಫಿಲಿಪೈನ್ಸ್",
+   "story": "ಫಿಲಿಪಿನೋ ಅಡುಗೆಗೆ ಹುಳಿ, ಉಪ್ಪು ಮತ್ತು ಸಿಹಿಯ ಆಟ ಇಷ್ಟ; ಹೆಚ್ಚಾಗಿ ವಿನೆಗರ್, ಕಲಮಾನ್ಸಿ ಮತ್ತು ಸೋಯಾ ಸಾಸ್ ಬಳಸುತ್ತಾರೆ. ಅಡೋಬೊ, ಸಿನಿಗಾಂಗ್ ಮತ್ತು ಪಾನ್ಸಿಟ್ ಮನೆಮನೆಯ ಮೆಚ್ಚಿನವು; ಬಹುತೇಕ ಪ್ರತಿ ಊಟದ ಜೊತೆಗೂ ಅನ್ನ ಇರುತ್ತದೆ. ಸ್ಪ್ಯಾನಿಷ್, ಚೀನೀ ಮತ್ತು ಅಮೆರಿಕನ್ ಪ್ರಭಾವಗಳು ದ್ವೀಪದ ಪರಂಪರೆಯೊಂದಿಗೆ ಬೆರೆತಿವೆ."
+  },
+  "MM": {
+   "name": "ಮ್ಯಾನ್ಮಾರ್",
+   "story": "ಬರ್ಮೀ ಅಡುಗೆ ದಕ್ಷಿಣ ಏಷ್ಯಾ ಮತ್ತು ಆಗ್ನೇಯ ಏಷ್ಯಾದ ಸಂಗಮದಲ್ಲಿದೆ. ಕರಿಗಳನ್ನು ಈರುಳ್ಳಿ, ಬೆಳ್ಳುಳ್ಳಿ ಮತ್ತು ಶುಂಠಿಯೊಂದಿಗೆ ಎಣ್ಣೆಯಲ್ಲಿ ನಿಧಾನವಾಗಿ ಬೇಯಿಸುತ್ತಾರೆ; ಚಹಾ ಎಲೆಯ ಸಲಾಡ್‌ನಂತಹ ಸಲಾಡ್‌ಗಳು ಕುರುಕಲು, ಹುಳಿ ಮತ್ತು ರುಚಿಕರ. ಮೀನು ಮತ್ತು ಅಕ್ಕಿ ನೂಡಲ್ಸ್‌ನ ಸೂಪ್ ಮೊಹಿಂಗಾ ಬಹಳ ಪ್ರಿಯವಾದ ಬೆಳಗಿನ ತಿಂಡಿ."
+  },
+  "KH": {
+   "name": "ಕಾಂಬೋಡಿಯಾ",
+   "story": "ಕಾಂಬೋಡಿಯಾದ ಆಹಾರ ಅಕ್ಕಿ, ಮೀನು ಮತ್ತು ತಾಜಾ ಸೊಪ್ಪುಗಳ ಮೇಲೆ ಕಟ್ಟಲಾಗಿದೆ; ರುಚಿಗಳು ಖಾರಕ್ಕಿಂತ ಹಿತವಾದ ಸಮತೋಲನದಲ್ಲಿರುತ್ತವೆ. ಲೆಮನ್‌ಗ್ರಾಸ್, ಗಲಂಗಲ್ ಮತ್ತು ಅರಿಶಿನದ ಸುವಾಸನೆಯ ಪೇಸ್ಟ್ ಕ್ರೋಯುಂಗ್ ಹಲವು ತಿನಿಸುಗಳಿಗೆ ರುಚಿ ನೀಡುತ್ತದೆ. ಹಬೆಯಲ್ಲಿ ಬೇಯಿಸಿದ ತೆಂಗಿನ ಮೀನಿನ ಕರಿ ಅಮೋಕ್ ಪ್ರಸಿದ್ಧ ವಿಶೇಷ ತಿನಿಸು."
+  },
+  "LB": {
+   "name": "ಲೆಬನಾನ್",
+   "story": "ಲೆಬನೀ ಅಡುಗೆ ಆಲಿವ್ ಎಣ್ಣೆ, ನಿಂಬೆ, ಬೆಳ್ಳುಳ್ಳಿ ಮತ್ತು ಹಿಡಿಗಟ್ಟಲೆ ತಾಜಾ ಸೊಪ್ಪುಗಳಿಂದ ಮಿಂಚುತ್ತದೆ. ಊಟ ಹೆಚ್ಚಾಗಿ ಹಮ್ಮಸ್, ತಬ್ಬೂಲೆ, ಬಾಬಾ ಗನೂಶ್ ಮತ್ತು ಬಿಸಿ ರೊಟ್ಟಿಯ ಭರ್ಜರಿ ಮೆಜ್ಜೆಯಿಂದ ಶುರುವಾಗುತ್ತದೆ. ನಂತರ ಸುಟ್ಟ ಮಾಂಸ, ಹೂರಣ ತುಂಬಿದ ತರಕಾರಿಗಳು ಮತ್ತು ಪಾಕದಲ್ಲಿ ನೆನೆದ ಪೇಸ್ಟ್ರಿಗಳು ಬರುತ್ತವೆ."
+  },
+  "TR": {
+   "name": "ಟರ್ಕಿ",
+   "story": "ಟರ್ಕಿಯ ಅಡುಗೆ ಶತಮಾನಗಳ ಅರಮನೆ ಅಡುಗೆಮನೆ ಮತ್ತು ಹಳ್ಳಿ ಅಡುಗೆಯಿಂದ ಬೆಳೆದಿದೆ. ಸುಟ್ಟ ಕಬಾಬ್, ಹೂರಣ ತುಂಬಿದ ತರಕಾರಿ, ಉಪ್ಪಿನ ಪೇಸ್ಟ್ರಿ ಮತ್ತು ಮೊಸರು ತುಂಬಿದ ತಿನಿಸುಗಳು ದಿನನಿತ್ಯದ ಆಹಾರ. ಬೆಳಗಿನ ತಿಂಡಿ ಭರ್ಜರಿಯಾಗಿರುತ್ತದೆ, ಮತ್ತು ಊಟ ಹೆಚ್ಚಾಗಿ ಕಡಕ್ ಚಹಾ ಅಥವಾ ಕಾಫಿ ಮತ್ತು ಒಂದು ಸಿಹಿಯೊಂದಿಗೆ ಮುಗಿಯುತ್ತದೆ."
+  },
+  "IR": {
+   "name": "ಇರಾನ್",
+   "story": "ಪರ್ಷಿಯನ್ ಅಡುಗೆ ತಹ್ದಿಗ್ ಎಂಬ ಗರಿಗರಿ ಚಿನ್ನದ ಬಣ್ಣದ ತಳವಿರುವ ಪರಿಮಳಭರಿತ ಅನ್ನಕ್ಕೆ ಹೆಸರಾಗಿದೆ. ಖೋರೆಶ್ ಎಂಬ ನಿಧಾನವಾಗಿ ಕುದಿಸಿದ ಸ್ಟ್ಯೂಗಳು ಮಾಂಸವನ್ನು ಸೊಪ್ಪು, ಹಣ್ಣು ಮತ್ತು ಬೀಜಗಳೊಂದಿಗೆ ಹಿತವಾದ ಸಿಹಿ-ಹುಳಿ ಸಮತೋಲನದಲ್ಲಿ ಬೆರೆಸುತ್ತವೆ. ಕೇಸರಿ, ಒಣ ಲೈಮ್, ದಾಳಿಂಬೆ ಮತ್ತು ಗುಲಾಬಿ ಜಲ ಈ ಅಡುಗೆಗೆ ಸೊಬಗು ನೀಡುತ್ತವೆ."
+  },
+  "SY": {
+   "name": "ಸಿರಿಯಾ",
+   "story": "ಸಿರಿಯನ್ ಅಡುಗೆ ಮೆಜ್ಜೆ, ಸುಟ್ಟ ಮಾಂಸ ಮತ್ತು ಸುವಾಸನೆಯ ಅನ್ನದ ತಿನಿಸುಗಳಿರುವ ಸಮೃದ್ಧ ಲೆವಾಂಟ್ ಪರಂಪರೆಯ ಭಾಗ. ಅಲೆಪ್ಪೊ ಮೆಣಸು, ದಾಳಿಂಬೆ ಕಾಕಂಬಿ ಮತ್ತು ಸುಮಾಕ್ ಬೆಚ್ಚನೆಯ ರುಚಿ ಮತ್ತು ಹುಳಿ ನೀಡುತ್ತವೆ. ಬಗೆಬಗೆಯ ರೂಪಗಳಲ್ಲಿ ಮಾಡುವ ಕಿಬ್ಬೆ ಬಹಳ ಪ್ರಿಯವಾದ ವಿಶೇಷ ತಿನಿಸು."
+  },
+  "IQ": {
+   "name": "ಇರಾಕ್",
+   "story": "ಎರಡು ಮಹಾನದಿಗಳ ನಡುವಿನ ಫಲವತ್ತಾದ ನೆಲದಲ್ಲಿ ಬೇರೂರಿದ ಇರಾಕಿ ಆಹಾರ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ, ಮನತಣಿಸುವಂಥದ್ದು. ನಿಧಾನವಾಗಿ ಬೇಯಿಸಿದ ಸ್ಟ್ಯೂ ಜೊತೆ ಅನ್ನ, ಡೋಲ್ಮಾ ಎಂಬ ಹೂರಣ ತುಂಬಿದ ತರಕಾರಿ ಮತ್ತು ಸುಟ್ಟ ಮೀನು ಪ್ರಸಿದ್ಧ. ಖರ್ಜೂರ, ಒಣ ಲೈಮ್ ಮತ್ತು ಬೆಚ್ಚನೆಯ ಮಸಾಲೆ ಮಿಶ್ರಣಗಳು ಎಲ್ಲೆಡೆ ಕಾಣಸಿಗುತ್ತವೆ."
+  },
+  "JO": {
+   "name": "ಜೋರ್ಡಾನ್",
+   "story": "ಜೋರ್ಡಾನಿನ ಅಡುಗೆ ಬೆಡೂಯಿನ್ ಆತಿಥ್ಯ ಮತ್ತು ಲೆವಾಂಟ್ ರುಚಿಗಳನ್ನು ಪ್ರತಿಬಿಂಬಿಸುತ್ತದೆ. ಹುದುಗಿಸಿ ಒಣಗಿಸಿದ ಮೊಸರಿನಲ್ಲಿ ಬೇಯಿಸಿ ಅನ್ನದ ಮೇಲೆ ಬಡಿಸುವ ಕುರಿಮಾಂಸ ಮನ್ಸಫ್ ಪ್ರಸಿದ್ಧ ರಾಷ್ಟ್ರೀಯ ತಿನಿಸು. ಮೆಜ್ಜೆ, ರೊಟ್ಟಿ, ಆಲಿವ್ ಎಣ್ಣೆ ಮತ್ತು ಜಾತರ್ ದಿನನಿತ್ಯದ ಊಟದ ಭಾಗ."
+  },
+  "YE": {
+   "name": "ಯೆಮೆನ್",
+   "story": "ಯೆಮೆನಿ ಅಡುಗೆ ಸುವಾಸನೆಯ, ಬೆಚ್ಚನೆಯದು; ಹವಾಯಿಜ್‌ನಂತಹ ಮಸಾಲೆ ಮಿಶ್ರಣಗಳು ಸೂಪ್ ಮತ್ತು ಕಾಫಿ ಎರಡಕ್ಕೂ ರುಚಿ ನೀಡುತ್ತವೆ. ನಿಧಾನವಾಗಿ ಬೇಯಿಸಿದ ಮಾಂಸ-ಅನ್ನದ ತಿನಿಸುಗಳು, ಜುಗ್ ಎಂಬ ಖಾರದ ಹಸಿಮೆಣಸಿನ ಚಟ್ನಿ ಮತ್ತು ಮಣ್ಣಿನ ಒಲೆಯಲ್ಲಿ ಸುಟ್ಟ ರೊಟ್ಟಿಗಳು ಮುಖ್ಯ ಆಹಾರ. ಮೆಂತ್ಯದ ನೊರೆಯನ್ನು ಮೇಲೆ ಹರಡಿದ, ಕುದಿಯುವ ಸ್ಟ್ಯೂ ಸಲ್ತಾ ಬಹಳ ಪ್ರಿಯವಾದ ಮಧ್ಯಾಹ್ನದ ಊಟ."
+  },
+  "AE": {
+   "name": "ಯುನೈಟೆಡ್ ಅರಬ್ ಎಮಿರೇಟ್ಸ್",
+   "story": "ಎಮಿರಾಟಿ ಅಡುಗೆ ಬೆಡೂಯಿನ್ ಮತ್ತು ಕರಾವಳಿ ಪರಂಪರೆಗಳನ್ನು ಶತಮಾನಗಳ ವ್ಯಾಪಾರದಿಂದ ಬಂದ ಮಸಾಲೆಗಳೊಂದಿಗೆ ಬೆರೆಸುತ್ತದೆ. ಮಚ್ಬೂಸ್‌ನಂತಹ ಅನ್ನದ ತಿನಿಸುಗಳಿಗೆ ಒಣ ಲೈಮ್, ಕೇಸರಿ ಮತ್ತು ಬೆಚ್ಚನೆಯ ಮಸಾಲೆಗಳ ರುಚಿ. ಖರ್ಜೂರ, ಏಲಕ್ಕಿ ಕಾಫಿ ಮತ್ತು ಲುಕೈಮಾತ್ ಎಂಬ ಸಿಹಿ ಉಂಡೆಗಳು ಆತಿಥ್ಯದ ಸಂಕೇತಗಳು."
+  },
+  "MA": {
+   "name": "ಮೊರಾಕೊ",
+   "story": "ಮೊರಾಕನ್ ಅಡುಗೆ ಸುವಾಸನೆಯ, ಪದರ ಪದರದ ಅಡುಗೆ; ನಿಧಾನವಾಗಿ ಬೇಯಿಸಿದ ಟಜೀನ್‌ಗಳಲ್ಲಿ ಮಾಂಸವನ್ನು ಹಣ್ಣು, ಆಲಿವ್ ಅಥವಾ ಉಪ್ಪಿನಲ್ಲಿ ಹಾಕಿದ ನಿಂಬೆಯೊಂದಿಗೆ ಬೇಯಿಸುತ್ತಾರೆ. ಕೂಸ್‌ಕೂಸ್ ಎಲ್ಲರೂ ಹಂಚಿ ತಿನ್ನುವ ಪ್ರಿಯ ತಿನಿಸು, ಮತ್ತು ರಾಸ್ ಎಲ್ ಹನೌತ್‌ನಂತಹ ಮಸಾಲೆ ಮಿಶ್ರಣಗಳು ಬೆಚ್ಚನೆಯ ರುಚಿ ನೀಡುತ್ತವೆ. ಎತ್ತರದಿಂದ ಸುರಿಯುವ ಪುದೀನ ಚಹಾ ಸ್ವಾಗತದ ಸಂಕೇತ."
+  },
+  "EG": {
+   "name": "ಈಜಿಪ್ಟ್",
+   "story": "ಈಜಿಪ್ಟಿನ ಆಹಾರ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ, ಹೆಚ್ಚಾಗಿ ಸಸ್ಯಾಧಾರಿತ ಆಹಾರ; ಬೀನ್ಸ್, ಬೇಳೆ, ಅಕ್ಕಿ ಮತ್ತು ರೊಟ್ಟಿಯ ಮೇಲೆ ಕಟ್ಟಲಾಗಿದೆ. ಫೂಲ್ ಮೆದಮೆಸ್ ಮತ್ತು ಕೊಶಾರಿ ದಿನನಿತ್ಯದ ಮೆಚ್ಚಿನವು; ಫಾವಾ ಬೀನ್ಸ್‌ನ ಫಲಾಫೆಲ್ ತಾಮೆಯಾ ಎಲ್ಲರ ಪ್ರಿಯ ಬೀದಿ ತಿಂಡಿ. ಬೆಳ್ಳುಳ್ಳಿ, ಜೀರಿಗೆ, ಕೊತ್ತಂಬರಿ ಮತ್ತು ನಿಂಬೆ ಹಲವು ತಿನಿಸುಗಳಿಗೆ ರುಚಿ ನೀಡುತ್ತವೆ."
+  },
+  "TN": {
+   "name": "ಟ್ಯುನೀಷಿಯಾ",
+   "story": "ಟ್ಯುನೀಷಿಯನ್ ಅಡುಗೆ ತನ್ನ ಖಾರಕ್ಕೆ ಹೆಸರಾಗಿದೆ; ಹರಿಸ್ಸಾ ಮೆಣಸಿನ ಪೇಸ್ಟ್ ಸ್ಟ್ಯೂ, ಕೂಸ್‌ಕೂಸ್ ಮತ್ತು ಮೊಟ್ಟೆಗಳಿಗೆ ಬೆಂಕಿಯಂತಹ ಖಾರ ಸೇರಿಸುತ್ತದೆ. ಆಲಿವ್ ಎಣ್ಣೆ, ಸಮುದ್ರಾಹಾರ ಮತ್ತು ಉಪ್ಪಿನಲ್ಲಿ ಹಾಕಿದ ನಿಂಬೆ ಅದರ ಮೆಡಿಟರೇನಿಯನ್ ಕರಾವಳಿಯನ್ನು ಪ್ರತಿಬಿಂಬಿಸುತ್ತವೆ. ಶಕ್ಷುಕಾ, ಬ್ರಿಕ್ ಪೇಸ್ಟ್ರಿ ಮತ್ತು ಮಸಾಲೆ ಕೂಸ್‌ಕೂಸ್ ಜನಪ್ರಿಯ ತಿನಿಸುಗಳು."
+  },
+  "ET": {
+   "name": "ಇಥಿಯೋಪಿಯಾ",
+   "story": "ಇಥಿಯೋಪಿಯಾದ ಊಟವನ್ನು ಟೆಫ್ ಧಾನ್ಯದಿಂದ ಮಾಡಿದ ಸ್ಪಂಜಿನಂತಹ, ಹುಳಿಯಾದ ರೊಟ್ಟಿ ಇಂಜೆರಾ ಮೇಲೆ ಬಡಿಸುತ್ತಾರೆ; ಅದೇ ಚಮಚದಂತೆಯೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ವಾಟ್ ಎಂಬ ಸ್ಟ್ಯೂಗಳಿಗೆ ಬರ್ಬೆರೆ ಮಸಾಲೆ ಧಾರಾಳವಾಗಿ ಹಾಕಿ, ಮಸಾಲೆ ಬೆರೆಸಿದ ತುಪ್ಪದಲ್ಲಿ ನಿಧಾನವಾಗಿ ಬೇಯಿಸುತ್ತಾರೆ. ಉಪವಾಸದ ದಿನಗಳ ದೀರ್ಘ ಪರಂಪರೆಯಿಂದಾಗಿ ಹಲವು ತಿನಿಸುಗಳು ವೀಗನ್."
+  },
+  "NG": {
+   "name": "ನೈಜೀರಿಯಾ",
+   "story": "ನೈಜೀರಿಯನ್ ಅಡುಗೆ ಖಡಕ್ ಮತ್ತು ಹೊಟ್ಟೆ ತುಂಬಿಸುವಂಥದ್ದು; ಹಲವು ತಿನಿಸುಗಳ ಬುನಾದಿ ಟೊಮೆಟೊ, ಮೆಣಸಿನಕಾಯಿ ಮತ್ತು ತಾಳೆ ಎಣ್ಣೆ. ಜೊಲೊಫ್ ರೈಸ್, ಪೆಪ್ಪರ್ ಸೂಪ್ ಮತ್ತು ಕುಟ್ಟಿದ ಗೆಣಸು ಅಥವಾ ಇತರ 'ಸ್ವಾಲೋ'ಗಳ ಜೊತೆ ಬಡಿಸುವ ದಪ್ಪ ಸ್ಟ್ಯೂಗಳು ದಿನನಿತ್ಯದ ಆಹಾರ. ಮಸಾಲೆ ಹಚ್ಚಿ ಸುಟ್ಟ ಮಾಂಸ ಸುಯಾ ಎಲ್ಲರ ಪ್ರಿಯ ಬೀದಿ ತಿಂಡಿ."
+  },
+  "GH": {
+   "name": "ಘಾನಾ",
+   "story": "ಘಾನಾದ ಆಹಾರ ಬೆಚ್ಚನೆಯ, ಮನತಣಿಸುವಂಥದ್ದು; ಮರಗೆಣಸು, ಬಾಳೆಕಾಯಿ, ಗೆಣಸು ಮತ್ತು ಮೆಕ್ಕೆಜೋಳದಂತಹ ಮುಖ್ಯ ಆಹಾರಗಳ ಮೇಲೆ ಕಟ್ಟಲಾಗಿದೆ. ಕಡಲೆಕಾಯಿ ಸೂಪ್ ಮತ್ತು ಲೈಟ್ ಸೂಪ್‌ನಂತಹ ಸಮೃದ್ಧ ಸೂಪ್-ಸ್ಟ್ಯೂಗಳನ್ನು ಫುಫು ಅಥವಾ ಬಂಕು ಜೊತೆ ಬಡಿಸುತ್ತಾರೆ. ಜೊಲೊಫ್ ರೈಸ್ ಮತ್ತು ಮಸಾಲೆ ಹಚ್ಚಿ ಕರಿದ ಬಾಳೆಹಣ್ಣು ಕೆಲೆವೆಲೆ ರಾಷ್ಟ್ರೀಯ ಮೆಚ್ಚಿನವು."
+  },
+  "SN": {
+   "name": "ಸೆನೆಗಲ್",
+   "story": "ಸೆನೆಗಲ್‌ನ ಅಡುಗೆ ಸುವಾಸನೆಯ ಅನ್ನ ಮತ್ತು ಮೀನಿನ ತಿನಿಸುಗಳಿಗೆ, ವಿಶೇಷವಾಗಿ ಚೆಬು ಜೆನ್‌ಗೆ ಹೆಸರಾಗಿದೆ. ಈರುಳ್ಳಿ, ನಿಂಬೆ ಮತ್ತು ಸಾಸಿವೆ ಯಾಸಾಗೆ ರುಚಿ ನೀಡುತ್ತವೆ; ಕಡಲೆಕಾಯಿ ಆಧಾರಿತ ಮಾಫೆ ಸ್ಟ್ಯೂ ಸಮೃದ್ಧ ಮತ್ತು ಮನತಣಿಸುವಂಥದ್ದು. ಊಟವನ್ನು ಹೆಚ್ಚಾಗಿ ಒಂದೇ ದೊಡ್ಡ ತಟ್ಟೆಯಿಂದ ಹಂಚಿ ತಿನ್ನುತ್ತಾರೆ."
+  },
+  "KE": {
+   "name": "ಕೀನ್ಯಾ",
+   "story": "ಕೀನ್ಯಾದ ಅಡುಗೆ ಸರಳ ಮತ್ತು ತೃಪ್ತಿಕರ; ಮೆಕ್ಕೆಜೋಳದ ಗಟ್ಟಿ ಮುದ್ದೆ ಉಗಾಲಿಯನ್ನು ಸ್ಟ್ಯೂ ಮತ್ತು ಸೊಪ್ಪಿನ ಜೊತೆ ಬಡಿಸುತ್ತಾರೆ. ಸುಟ್ಟ ಮಾಂಸ ನ್ಯಾಮಾ ಚೋಮಾ ಜನ ಸೇರುವಾಗಿನ ಮೆಚ್ಚಿನ ತಿನಿಸು. ಕರಾವಳಿಯ ಅಡುಗೆಮನೆಗಳು ತೆಂಗಿನಕಾಯಿ, ಮಸಾಲೆಗಳು ಮತ್ತು ಶತಮಾನಗಳ ಹಿಂದೂ ಮಹಾಸಾಗರ ವ್ಯಾಪಾರದ ಪ್ರಭಾವವನ್ನು ಸೇರಿಸುತ್ತವೆ."
+  },
+  "ZA": {
+   "name": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ",
+   "story": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾದ ಆಹಾರ ಆಫ್ರಿಕನ್, ಡಚ್, ಮಲಯ್ ಮತ್ತು ಭಾರತೀಯ ಪರಂಪರೆಗಳನ್ನು ಬೆರೆಸುತ್ತದೆ. ಹೊರಾಂಗಣದಲ್ಲಿ ಮಾಂಸ ಸುಡುವ ಬ್ರಾಯ್ ಒಂದು ಸಾಮಾಜಿಕ ಆಚರಣೆ; ಬೊಬೋಟಿ, ಬನ್ನಿ ಚೌ ಮತ್ತು ಚಕಲಾಕಾ ದೇಶದ ವೈವಿಧ್ಯಮಯ ಪರಂಪರೆಯನ್ನು ತೋರಿಸುತ್ತವೆ. ಪಾಪ್ ಎಂಬ ಮೆಕ್ಕೆಜೋಳದ ಮುದ್ದೆ ವ್ಯಾಪಕವಾದ ಮುಖ್ಯ ಆಹಾರ."
+  },
+  "IT": {
+   "name": "ಇಟಲಿ",
+   "story": "ಇಟಾಲಿಯನ್ ಅಡುಗೆ ಪ್ರಾದೇಶಿಕ ಮತ್ತು ಋತುಮಾನದ್ದು; ಕೆಲವೇ ಉತ್ತಮ ಸಾಮಗ್ರಿಗಳನ್ನು ಸರಳವಾಗಿ ಬಳಸುವುದರ ಮೇಲೆ ಕಟ್ಟಲಾಗಿದೆ. ಪಾಸ್ತಾ, ರಿಸೊಟ್ಟೊ, ಪೊಲೆಂಟಾ ಮತ್ತು ಬ್ರೆಡ್ ಬುನಾದಿ; ಆಲಿವ್ ಎಣ್ಣೆ, ಟೊಮೆಟೊ, ಚೀಸ್ ಮತ್ತು ಸೊಪ್ಪುಗಳು ರುಚಿ ಸೇರಿಸುತ್ತವೆ. ಪ್ರತಿ ಪ್ರದೇಶವೂ ತನ್ನದೇ ರೆಸಿಪಿ ಮತ್ತು ಪರಂಪರೆಗಳನ್ನು ಜತನದಿಂದ ಕಾಪಾಡುತ್ತದೆ."
+  },
+  "FR": {
+   "name": "ಫ್ರಾನ್ಸ್",
+   "story": "ಮೂಲ ಸಾಸ್‌ಗಳಿಂದ ಪೇಸ್ಟ್ರಿಯವರೆಗೆ ಫ್ರೆಂಚ್ ಅಡುಗೆ ಜಗತ್ತಿನಾದ್ಯಂತ ಅಡುಗೆ ತಂತ್ರಗಳನ್ನು ರೂಪಿಸಿದೆ. ಪ್ರಾದೇಶಿಕ ತಿನಿಸುಗಳು ಬೆಣ್ಣೆ ತುಂಬಿದ ನಾರ್ಮಂಡಿ ಅಡುಗೆಯಿಂದ ಪ್ರೊವಾನ್ಸ್‌ನ ಸೊಪ್ಪು ಮತ್ತು ಆಲಿವ್ ಎಣ್ಣೆಯವರೆಗೆ ಹರಡಿವೆ. ಬ್ರೆಡ್, ಚೀಸ್ ಮತ್ತು ವೈನ್ ದಿನನಿತ್ಯದ ಜೀವನದ ಭಾಗ."
+  },
+  "ES": {
+   "name": "ಸ್ಪೇನ್",
+   "story": "ಸ್ಪ್ಯಾನಿಷ್ ಅಡುಗೆ ಉತ್ಸಾಹಭರಿತ ಮತ್ತು ಸಾಮಾಜಿಕ; ಹಂಚಿ ತಿನ್ನಲೆಂದೇ ಇರುವ ತಪಾಸ್ ಮತ್ತು ಕುಟುಂಬದೊಂದಿಗೆ ದೀರ್ಘ ಊಟಗಳು. ಆಲಿವ್ ಎಣ್ಣೆ, ಬೆಳ್ಳುಳ್ಳಿ, ಪಾಪ್ರಿಕಾ ಮತ್ತು ಕೇಸರಿ ಪಾಯೆಲ್ಲಾ, ಟೋರ್ಟಿಯಾ ಮತ್ತು ಸ್ಟ್ಯೂಗಳಿಗೆ ರುಚಿ ನೀಡುತ್ತವೆ. ಬಾಸ್ಕ್ ಸಮುದ್ರಾಹಾರದಿಂದ ಆಂಡಲೂಸಿಯಾದ ತಣ್ಣನೆಯ ಸೂಪ್‌ಗಳವರೆಗೆ ಪ್ರತಿ ಪ್ರದೇಶಕ್ಕೂ ತನ್ನದೇ ವಿಶೇಷ ತಿನಿಸುಗಳಿವೆ."
+  },
+  "PT": {
+   "name": "ಪೋರ್ಚುಗಲ್",
+   "story": "ಪೋರ್ಚುಗೀಸ್ ಅಡುಗೆ ಸಮುದ್ರವನ್ನು ಸಂಭ್ರಮಿಸುತ್ತದೆ; ಉಪ್ಪು ಹಾಕಿದ ಕಾಡ್, ಸಾರ್ಡೀನ್ (ಬೂತಾಯಿ) ಮತ್ತು ಸಮುದ್ರಾಹಾರದ ಸ್ಟ್ಯೂಗಳು ಇದರ ಕೇಂದ್ರ. ಆಲಿವ್ ಎಣ್ಣೆ, ಬೆಳ್ಳುಳ್ಳಿ, ಪಿರಿ-ಪಿರಿ ಮತ್ತು ಹೊಗೆಯಾಡಿಸಿದ ಸಾಸೇಜ್‌ಗಳು ರುಚಿ ಸೇರಿಸುತ್ತವೆ. ಕಸ್ಟರ್ಡ್ ಟಾರ್ಟ್‌ಗಳು ಮತ್ತು ಮೊಟ್ಟೆ ತುಂಬಿದ ಸಿಹಿಗಳು ಎಲ್ಲರ ಪ್ರಿಯ."
+  },
+  "GR": {
+   "name": "ಗ್ರೀಸ್",
+   "story": "ಗ್ರೀಕ್ ಅಡುಗೆ ಆಲಿವ್ ಎಣ್ಣೆ, ತಾಜಾ ತರಕಾರಿ, ಸೊಪ್ಪು, ಕಾಳುಗಳು ಮತ್ತು ಸಮುದ್ರಾಹಾರದಲ್ಲಿ ಬೇರೂರಿದೆ. ಮುಸಾಕಾ, ಸೌವ್ಲಾಕಿ, ಸ್ಪಾನಕೋಪಿಟಾ ಮತ್ತು ಫೆಟಾ ಚೀಸ್‌ನ ಸರಳ ಸಲಾಡ್‌ಗಳು ಪ್ರಸಿದ್ಧ. ಊಟ ನಿರಾಳವಾಗಿ, ಹಂಚಿಕೊಂಡು ನಡೆಯುತ್ತದೆ; ಹೆಚ್ಚಾಗಿ ಸಾಕಷ್ಟು ಮೆಜೆಡೆಸ್ ತಿನಿಸುಗಳೊಂದಿಗೆ."
+  },
+  "DE": {
+   "name": "ಜರ್ಮನಿ",
+   "story": "ಜರ್ಮನ್ ಅಡುಗೆ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ, ಮನತಣಿಸುವಂಥದ್ದು; ರೋಸ್ಟ್, ಸಾಸೇಜ್, ಆಲೂಗಡ್ಡೆ ಮತ್ತು ಎಲೆಕೋಸು ಇದರ ಕೇಂದ್ರ. ಬ್ರೆಡ್ ಬೇಕ್ ಮಾಡುವುದು ಹೆಮ್ಮೆಯ ಪರಂಪರೆ; ಲೆಕ್ಕವಿಲ್ಲದಷ್ಟು ರೈ ಮತ್ತು ಗೋಧಿ ಬ್ರೆಡ್‌ಗಳು ಮತ್ತು ಬನ್‌ಗಳಿವೆ. ಪ್ರಾದೇಶಿಕ ತಿನಿಸುಗಳು, ಡಂಪ್ಲಿಂಗ್‌ಗಳು ಮತ್ತು ಹಬ್ಬದ ಬೇಕಿಂಗ್ ವೈವಿಧ್ಯ ತರುತ್ತವೆ."
+  },
+  "GB": {
+   "name": "ಯುನೈಟೆಡ್ ಕಿಂಗ್‌ಡಮ್",
+   "story": "ಬ್ರಿಟಿಷ್ ಅಡುಗೆ ರೋಸ್ಟ್, ಪೈ, ಪುಡ್ಡಿಂಗ್ ಮತ್ತು ಋತುಮಾನದ ಬೆಳೆಗಳ ಮೇಲೆ ಕಟ್ಟಲಾಗಿದೆ. ಫಿಶ್ ಅಂಡ್ ಚಿಪ್ಸ್, ಸಂಡೇ ರೋಸ್ಟ್ ಮತ್ತು ಸ್ಕೋನ್‌ಗಳೊಂದಿಗಿನ ಸಂಜೆ ಚಹಾ ಪ್ರೀತಿಯ ಪರಂಪರೆಗಳು. ಕರಿ ಹೌಸ್‌ಗಳು ಮತ್ತು ಜಾಗತಿಕ ಪ್ರಭಾವಗಳೂ ದಿನನಿತ್ಯದ ಊಟದ ಭಾಗವಾಗಿವೆ."
+  },
+  "IE": {
+   "name": "ಐರ್ಲೆಂಡ್",
+   "story": "ಐರಿಶ್ ಅಡುಗೆ ಸರಳ ಮತ್ತು ಪೌಷ್ಟಿಕ; ಆಲೂಗಡ್ಡೆ, ಹೈನು, ಕುರಿಮಾಂಸ ಮತ್ತು ಸಮುದ್ರಾಹಾರದ ಮೇಲೆ ಕಟ್ಟಲಾಗಿದೆ. ಸ್ಟ್ಯೂ, ಸೋಡಾ ಬ್ರೆಡ್ ಮತ್ತು ಕೊಲ್‌ಕ್ಯಾನನ್ ಮನತಣಿಸುವ ಮುಖ್ಯ ಆಹಾರಗಳು. ಹುಲ್ಲು ಮೇಯುವ ದನಗಳ ಸಮೃದ್ಧ ಬೆಣ್ಣೆ ಮತ್ತು ತಾಜಾ ಹಾಲು ಹೆಮ್ಮೆಯ ವಿಷಯಗಳು."
+  },
+  "HU": {
+   "name": "ಹಂಗೇರಿ",
+   "story": "ಹಂಗೇರಿಯನ್ ಅಡುಗೆಯ ಗುರುತು ಪಾಪ್ರಿಕಾ; ಸಿಹಿ ಮತ್ತು ಖಾರ ಎರಡೂ ಬಗೆಯಲ್ಲಿ ಬಳಸುತ್ತಾರೆ. ಗೂಲಾಶ್, ಪಾಪ್ರಿಕಾಶ್ ಮತ್ತು ಹೂರಣ ತುಂಬಿದ ಎಲೆಕೋಸು ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಪ್ರಸಿದ್ಧ ತಿನಿಸುಗಳು; ಹೆಚ್ಚಾಗಿ ಡಂಪ್ಲಿಂಗ್ ಅಥವಾ ನೂಡಲ್ಸ್ ಜೊತೆ ಬಡಿಸುತ್ತಾರೆ. ಪೇಸ್ಟ್ರಿ ಮತ್ತು ಪದರದ ಕೇಕ್‌ಗಳು ಹೆಮ್ಮೆಯ ಪರಂಪರೆ."
+  },
+  "PL": {
+   "name": "ಪೋಲೆಂಡ್",
+   "story": "ಪೋಲಿಷ್ ಅಡುಗೆ ಮನತಣಿಸುವ, ಧಾರಾಳವಾದದ್ದು; ಪಿಯೆರೋಗಿ ಡಂಪ್ಲಿಂಗ್, ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಸೂಪ್ ಮತ್ತು ಎಲೆಕೋಸಿನ ತಿನಿಸುಗಳು. ಹುದುಗಿಸಿದ ಎಲೆಕೋಸು, ಉಪ್ಪಿನಕಾಯಿ ಮತ್ತು ಹುಳಿಬಂದ ರೈಯಿಂದ ಬರುವ ಹುಳಿ ರುಚಿ ವಿಶಿಷ್ಟತೆ ನೀಡುತ್ತದೆ. ರೈ ಬ್ರೆಡ್, ಸಾಸೇಜ್ ಮತ್ತು ಹಬ್ಬದ ಬೇಕಿಂಗ್ ಆಚರಣೆಗಳ ಕೇಂದ್ರ."
+  },
+  "RU": {
+   "name": "ರಷ್ಯಾ",
+   "story": "ರಷ್ಯನ್ ಅಡುಗೆ ದೀರ್ಘ ಚಳಿಗಾಲಕ್ಕಾಗಿ ರೂಪುಗೊಂಡಿದೆ; ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಸೂಪ್, ಡಂಪ್ಲಿಂಗ್ ಮತ್ತು ಸಂರಕ್ಷಿಸಿದ ಆಹಾರಗಳು. ಬೋರ್ಷ್ಟ್, ಪೆಲ್ಮೆನಿ ಮತ್ತು ಬ್ಲಿನಿ ಪ್ರಸಿದ್ಧ; ಹೆಚ್ಚಾಗಿ ಹುಳಿ ಕ್ರೀಮ್ ಮತ್ತು ಸಬ್ಬಸಿಗೆ ಸೊಪ್ಪಿನೊಂದಿಗೆ ಬಡಿಸುತ್ತಾರೆ. ಉಪ್ಪಿನಕಾಯಿ ತರಕಾರಿ, ಬಕ್‌ವೀಟ್ ಮತ್ತು ಕಪ್ಪು ರೈ ಬ್ರೆಡ್ ದಿನನಿತ್ಯದ ಆಹಾರ."
+  },
+  "UA": {
+   "name": "ಉಕ್ರೇನ್",
+   "story": "ಉಕ್ರೇನಿಯನ್ ಅಡುಗೆ ಧಾನ್ಯ, ಬೀಟ್‌ರೂಟ್, ಎಲೆಕೋಸು ಮತ್ತು ಆಲೂಗಡ್ಡೆಯಿಂದ ಸಮೃದ್ಧವಾಗಿದೆ. ಬೋರ್ಷ್ಟ್, ವರೆನಿಕಿ ಡಂಪ್ಲಿಂಗ್ ಮತ್ತು ಹೂರಣ ತುಂಬಿದ ಎಲೆಕೋಸು ಹೊಲುಬ್ತ್ಸಿ ಬಹಳ ಪ್ರಿಯವಾದ ತಿನಿಸುಗಳು. ಬ್ರೆಡ್‌ಗೆ ವಿಶೇಷ ಸ್ಥಾನವಿದೆ, ವಿಶೇಷವಾಗಿ ಹಬ್ಬಗಳಲ್ಲಿ ಮತ್ತು ಅತಿಥಿಗಳನ್ನು ಸ್ವಾಗತಿಸುವಾಗ."
+  },
+  "GE": {
+   "name": "ಜಾರ್ಜಿಯಾ",
+   "story": "ಜಾರ್ಜಿಯನ್ ಅಡುಗೆ ಸುಪ್ರಾ ಎಂಬ ಧಾರಾಳ ಔತಣಗಳಿಗೆ ಪ್ರಸಿದ್ಧ. ಖಚಾಪುರಿ ಚೀಸ್ ಬ್ರೆಡ್, ಖಿಂಕಾಲಿ ಡಂಪ್ಲಿಂಗ್ ಮತ್ತು ಅಕ್ರೋಟು ಆಧಾರಿತ ಸಾಸ್‌ಗಳು ಇದರ ಗುರುತು. ತಾಜಾ ಸೊಪ್ಪು, ದಾಳಿಂಬೆ ಮತ್ತು ಮಸಾಲೆ ಮಿಶ್ರಣಗಳು ಆಹಾರಕ್ಕೆ ಎದ್ದುಕಾಣುವ, ವಿಶಿಷ್ಟ ರುಚಿ ನೀಡುತ್ತವೆ."
+  },
+  "SE": {
+   "name": "ಸ್ವೀಡನ್",
+   "story": "ಸ್ವೀಡಿಷ್ ಮತ್ತು ವಿಶಾಲ ನಾರ್ಡಿಕ್ ಅಡುಗೆ ಸಣ್ಣ ಋತುಗಳನ್ನು ಸಂರಕ್ಷಣೆ, ಉಪ್ಪು ಹಾಕುವುದು ಮತ್ತು ಹೊಗೆಯಾಡಿಸುವುದರಿಂದ ಸದುಪಯೋಗಪಡಿಸಿಕೊಳ್ಳುತ್ತದೆ. ಉಪ್ಪು ಹಾಕಿದ ಸಾಲ್ಮನ್, ಉಪ್ಪಿನಕಾಯಿ ಹೆರಿಂಗ್, ಮೀಟ್‌ಬಾಲ್ ಮತ್ತು ಗರಿಗರಿ ರೈ ಬ್ರೆಡ್ ಸಾಂಪ್ರದಾಯಿಕ. ಏಲಕ್ಕಿ ಮತ್ತು ದಾಲ್ಚಿನ್ನಿ ಬನ್‌ಗಳನ್ನು ಕಾಫಿ ವಿರಾಮದಲ್ಲಿ ಸವಿಯುತ್ತಾರೆ."
+  },
+  "NL": {
+   "name": "ನೆದರ್‌ಲ್ಯಾಂಡ್ಸ್",
+   "story": "ಡಚ್ ಅಡುಗೆ ಪ್ರಾಯೋಗಿಕ ಮತ್ತು ಹೊಟ್ಟೆ ತುಂಬಿಸುವಂಥದ್ದು; ಮಸೆದ ತರಕಾರಿಯ ಸ್ಟಾಂಪ್‌ಪಾಟ್, ಬಟಾಣಿ ಸೂಪ್ ಮತ್ತು ಚೀಸ್. ಬೇಕರಿಗಳು ಮತ್ತು ಬೀದಿ ಅಂಗಡಿಗಳಲ್ಲಿ ಸ್ಟ್ರೂಪ್‌ವಾಫೆಲ್, ಪೊಫರ್ಟ್ಯೆಸ್ ಮತ್ತು ಕರಿದ ತಿಂಡಿಗಳು ಸಿಗುತ್ತವೆ. ವ್ಯಾಪಾರದ ಇತಿಹಾಸ ಮಸಾಲೆಗಳು ಮತ್ತು ಇಂಡೋನೇಷಿಯನ್ ತಿನಿಸುಗಳನ್ನು ದಿನನಿತ್ಯದ ಡಚ್ ಊಟಕ್ಕೆ ತಂದಿದೆ."
+  },
+  "BE": {
+   "name": "ಬೆಲ್ಜಿಯಂ",
+   "story": "ಬೆಲ್ಜಿಯನ್ ಅಡುಗೆ ಫ್ರೆಂಚ್ ನಾಜೂಕನ್ನು ಉತ್ತರದ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ತಿನಿಸುಗಳೊಂದಿಗೆ ಬೆರೆಸುತ್ತದೆ. ಫ್ರೈಸ್ ಜೊತೆ ಕಪ್ಪೆಚಿಪ್ಪು (ಮಸಲ್ಸ್), ಬಿಯರ್‌ನಲ್ಲಿ ಬೇಯಿಸಿದ ಗೋಮಾಂಸ ಮತ್ತು ವಾಫಲ್‌ಗಳು ಬಹಳ ಪ್ರಿಯ. ಚಾಕೊಲೇಟ್ ತಯಾರಿಕೆ ಮತ್ತು ಆಳವಾದ ಬಿಯರ್ ತಯಾರಿಕೆಯ ಪರಂಪರೆ ರಾಷ್ಟ್ರೀಯ ಹೆಮ್ಮೆ."
+  },
+  "AT": {
+   "name": "ಆಸ್ಟ್ರಿಯಾ",
+   "story": "ಆಸ್ಟ್ರಿಯನ್ ಅಡುಗೆ ತನ್ನ ಕಾಫಿ-ಹೌಸ್ ಸಂಸ್ಕೃತಿ ಮತ್ತು ಸೊಗಸಾದ ಪೇಸ್ಟ್ರಿಗಳಿಗೆ ಪ್ರಸಿದ್ಧ. ವೀನರ್ ಶ್ನಿಟ್ಸೆಲ್, ಗೂಲಾಶ್ ಮತ್ತು ಡಂಪ್ಲಿಂಗ್‌ಗಳು ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಮುಖ್ಯ ಆಹಾರಗಳು. ಸ್ಟ್ರೂಡೆಲ್, ಟೋರ್ಟೆ ಮತ್ತು ಸಿಹಿ ಯೀಸ್ಟ್ ಬ್ರೆಡ್‌ಗಳು ದೀರ್ಘ ಬೇಕಿಂಗ್ ಪರಂಪರೆಯನ್ನು ತೋರಿಸುತ್ತವೆ."
+  },
+  "CH": {
+   "name": "ಸ್ವಿಟ್ಜರ್ಲೆಂಡ್",
+   "story": "ಸ್ವಿಸ್ ಅಡುಗೆ ತನ್ನ ಪರ್ವತ ಪರಿಸರ ಮತ್ತು ಜರ್ಮನ್, ಫ್ರೆಂಚ್, ಇಟಾಲಿಯನ್ ಪ್ರದೇಶಗಳನ್ನು ಪ್ರತಿಬಿಂಬಿಸುತ್ತದೆ. ಚೀಸ್ ಕೇಂದ್ರ; ಫಾಂಡ್ಯು ಮತ್ತು ರಾಕ್ಲೆಟ್‌ನಲ್ಲಿ ಕರಗಿಸುತ್ತಾರೆ ಅಥವಾ ಗ್ರಾಟಿನ್‌ಗಳಲ್ಲಿ ಬೇಕ್ ಮಾಡುತ್ತಾರೆ. ರೋಸ್ಟಿ ಆಲೂಗಡ್ಡೆ ಕೇಕ್, ಮ್ಯೂಸ್ಲಿ ಮತ್ತು ಚಾಕೊಲೇಟ್ ಇದರ ಪ್ರಸಿದ್ಧ ಕೊಡುಗೆಗಳು."
+  },
+  "US": {
+   "name": "ಅಮೆರಿಕ ಸಂಯುಕ್ತ ಸಂಸ್ಥಾನ",
+   "story": "ಅಮೆರಿಕನ್ ಅಡುಗೆ ಪ್ರಾದೇಶಿಕ ಪರಂಪರೆಗಳು ಮತ್ತು ವಲಸಿಗರ ಅಡುಗೆಗಳ ಕೌದಿಯಂತಿದೆ. ಬಾರ್ಬೆಕ್ಯೂ, ಬರ್ಗರ್, ಪೈ ಮತ್ತು ಮನತಣಿಸುವ ಆಹಾರ ದಕ್ಷಿಣದ, ಟೆಕ್ಸ್-ಮೆಕ್ಸ್ ಮತ್ತು ಕೇಜನ್ ವಿಶೇಷ ತಿನಿಸುಗಳ ಜೊತೆಗಿವೆ. ಡೈನರ್‌ಗಳು, ಹೊರಾಂಗಣ ಅಡುಗೆ ಕೂಟಗಳು ಮತ್ತು ಹಬ್ಬದ ಔತಣಗಳು ಇಲ್ಲಿನ ಆಹಾರ ಸಂಸ್ಕೃತಿಯ ಕೇಂದ್ರ."
+  },
+  "CA": {
+   "name": "ಕೆನಡಾ",
+   "story": "ಕೆನಡಿಯನ್ ಅಡುಗೆ ಮೂಲನಿವಾಸಿ, ಫ್ರೆಂಚ್, ಬ್ರಿಟಿಷ್ ಮತ್ತು ವಲಸಿಗ ಪರಂಪರೆಗಳಿಂದ ಬೆಳೆದಿದೆ. ಮೇಪಲ್ ಸಿರಪ್, ಕಾಡು ಮೀನು, ಬೇಟೆ ಮಾಂಸ ಮತ್ತು ಪುಟೀನ್, ಟೂರ್ಟಿಯೇರ್‌ನಂತಹ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ತಿನಿಸುಗಳು ಇದರ ಪ್ರತೀಕಗಳು. ಪ್ರತಿ ಪ್ರಾಂತ್ಯವೂ ತನ್ನದೇ ಋತುಮಾನದ ವಿಶೇಷ ತಿನಿಸುಗಳನ್ನು ಸೇರಿಸುತ್ತದೆ."
+  },
+  "MX": {
+   "name": "ಮೆಕ್ಸಿಕೋ",
+   "story": "ಮೆಕ್ಸಿಕನ್ ಅಡುಗೆ ಮೆಕ್ಕೆಜೋಳ, ಬೀನ್ಸ್ ಮತ್ತು ಮೆಣಸಿನಕಾಯಿಗಳ ಮೇಲೆ ಕಟ್ಟಲಾಗಿದೆ; ಸುಣ್ಣದ ನೀರಿನಲ್ಲಿ ಸಂಸ್ಕರಿಸಿದ ಜೋಳದ ಮಾಸಾ ಹಿಟ್ಟಿನಿಂದ ಟೋರ್ಟಿಯಾ ಮತ್ತು ಟಮಾಲೆ ಮಾಡುತ್ತಾರೆ. ಮೋಲೆಯಂತಹ ಸಮೃದ್ಧ ಸಾಸ್‌ಗಳು, ತಾಜಾ ಸಾಲ್ಸಾಗಳು ಮತ್ತು ನಿಧಾನವಾಗಿ ಬೇಯಿಸಿದ ಮಾಂಸ ಇದರ ಗುರುತು. ಟಾಕೋದಿಂದ ಎಲೋಟೆವರೆಗಿನ ಬೀದಿ ತಿಂಡಿ ದಿನನಿತ್ಯದ ಜೀವನದ ಜೀವಂತ ಭಾಗ."
+  },
+  "CU": {
+   "name": "ಕ್ಯೂಬಾ",
+   "story": "ಕ್ಯೂಬನ್ ಅಡುಗೆ ಸ್ಪ್ಯಾನಿಷ್, ಆಫ್ರಿಕನ್ ಮತ್ತು ಕೆರಿಬಿಯನ್ ಪ್ರಭಾವಗಳನ್ನು ಬೆಚ್ಚನೆಯ, ರುಚಿಕರ, ಮನತಣಿಸುವ ಆಹಾರವಾಗಿ ಬೆರೆಸುತ್ತದೆ. ಕಪ್ಪು ಬೀನ್ಸ್-ಅನ್ನ, ನಿಧಾನವಾಗಿ ಬೇಯಿಸಿ ಚೂರು ಮಾಡಿದ ಗೋಮಾಂಸ ಮತ್ತು ಸಿಟ್ರಸ್ ಮ್ಯಾರಿನೇಡ್‌ನ ರೋಸ್ಟ್ ಹಂದಿಮಾಂಸ ಪ್ರಸಿದ್ಧ. ಈರುಳ್ಳಿ, ಬೆಳ್ಳುಳ್ಳಿ ಮತ್ತು ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿಯ ಸೊಫ್ರಿಟೊ ಹಲವು ತಿನಿಸುಗಳ ಬುನಾದಿ."
+  },
+  "JM": {
+   "name": "ಜಮೈಕಾ",
+   "story": "ಜಮೈಕನ್ ಅಡುಗೆ ಖಡಕ್ ಮತ್ತು ಖಾರ; ಆಲ್‌ಸ್ಪೈಸ್ ಮತ್ತು ಸ್ಕಾಚ್ ಬಾನೆಟ್ ಮೆಣಸಿನಕಾಯಿ ಇದರ ಹೃದಯ. ಜರ್ಕ್ ಚಿಕನ್, ಆಕೀ ಅಂಡ್ ಸಾಲ್ಟ್‌ಫಿಶ್ ಮತ್ತು ಕರಿ ಗೋಟ್ ಪ್ರಸಿದ್ಧ ತಿನಿಸುಗಳು. ತೆಂಗಿನ ಹಾಲಿನಲ್ಲಿ ಬೇಯಿಸಿದ ರೈಸ್ ಅಂಡ್ ಪೀಸ್ ದಿನನಿತ್ಯದ ಮುಖ್ಯ ಆಹಾರ."
+  },
+  "PE": {
+   "name": "ಪೆರು",
+   "story": "ಪೆರುವಿಯನ್ ಅಡುಗೆ ಆಂಡೀಸ್, ಸ್ಪ್ಯಾನಿಷ್, ಆಫ್ರಿಕನ್, ಚೀನೀ ಮತ್ತು ಜಪಾನೀ ಪ್ರಭಾವಗಳನ್ನು ಒಟ್ಟುಗೂಡಿಸುತ್ತದೆ. ಸೆವಿಚೆ, ಲೋಮೋ ಸಾಲ್ಟಾಡೋ ಮತ್ತು ಆಲೂಗಡ್ಡೆ ತಿನಿಸುಗಳು ಸ್ಥಳೀಯ ಸಾಮಗ್ರಿಗಳನ್ನು ಪ್ರದರ್ಶಿಸುತ್ತವೆ. ಆಹಿ ಎಂಬ ಸ್ಥಳೀಯ ಮೆಣಸಿನಕಾಯಿಗಳು ಹಲವು ತಿನಿಸುಗಳಿಗೆ ಚುರುಕಾದ, ಹಣ್ಣಿನಂತಹ ಖಾರ ನೀಡುತ್ತವೆ."
+  },
+  "BR": {
+   "name": "ಬ್ರೆಜಿಲ್",
+   "story": "ಬ್ರೆಜಿಲಿಯನ್ ಅಡುಗೆ ಮೂಲನಿವಾಸಿ, ಪೋರ್ಚುಗೀಸ್ ಮತ್ತು ಆಫ್ರಿಕನ್ ಬೇರುಗಳನ್ನು ಪ್ರತಿಬಿಂಬಿಸುತ್ತದೆ. ಫೈಜೋವಾಡಾ ಕಪ್ಪು ಬೀನ್ಸ್ ಸ್ಟ್ಯೂ, ಚುರಾಸ್ಕೊ ಸುಟ್ಟ ಮಾಂಸ ಮತ್ತು ಚೀಸ್ ಬ್ರೆಡ್ ರಾಷ್ಟ್ರೀಯ ಮೆಚ್ಚಿನವು. ಉಷ್ಣವಲಯದ ಹಣ್ಣುಗಳು, ಮರಗೆಣಸು ಮತ್ತು ತೆಂಗಿನಕಾಯಿ ವ್ಯಾಪಕವಾಗಿ ಕಾಣಸಿಗುತ್ತವೆ, ವಿಶೇಷವಾಗಿ ಉತ್ತರ ಮತ್ತು ಈಶಾನ್ಯದಲ್ಲಿ."
+  },
+  "AR": {
+   "name": "ಅರ್ಜೆಂಟೀನಾ",
+   "story": "ಅರ್ಜೆಂಟೀನಾದ ಅಡುಗೆ ಅಸಾಡೋಗೆ ಪ್ರಸಿದ್ಧ; ಕಟ್ಟಿಗೆ ಉರಿಯಲ್ಲಿ ಸುಟ್ಟ ಗೋಮಾಂಸವನ್ನು ಕುಟುಂಬ ಮತ್ತು ಸ್ನೇಹಿತರೊಂದಿಗೆ ಹಂಚಿ ತಿನ್ನುತ್ತಾರೆ. ಚಿಮಿಚುರಿ, ಎಂಪನಾಡಾ ಮತ್ತು ಇಟಾಲಿಯನ್ ಪ್ರಭಾವದ ಪಾಸ್ತಾ, ಪಿಜ್ಜಾ ದಿನನಿತ್ಯದ ಮೆಚ್ಚಿನವು. ದುಲ್ಸೆ ದೆ ಲೆಚೆ ಹಲವು ಸಿಹಿಗಳಿಗೆ ಸಿಹಿ ನೀಡುತ್ತದೆ."
+  },
+  "CO": {
+   "name": "ಕೊಲಂಬಿಯಾ",
+   "story": "ಕೊಲಂಬಿಯನ್ ಅಡುಗೆ ಕರಾವಳಿಯಿಂದ ಪರ್ವತಗಳವರೆಗೆ ಬದಲಾಗುತ್ತದೆ, ಆದರೆ ಎಲ್ಲೆಡೆ ಹೊಟ್ಟೆ ತುಂಬಿಸುವಂಥದ್ದು. ಅರೆಪಾ, ಅಹಿಯಾಕೊದಂತಹ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಸೂಪ್ ಮತ್ತು ಭರ್ಜರಿ ಬಂದೇಹಾ ಪೈಸಾ ತಟ್ಟೆ ಪ್ರಸಿದ್ಧ. ಉಷ್ಣವಲಯದ ಹಣ್ಣುಗಳು, ಬಾಳೆಕಾಯಿ ಮತ್ತು ತಾಜಾ ಜ್ಯೂಸ್‌ಗಳು ಎಲ್ಲೆಡೆ ಇವೆ."
+  },
+  "CL": {
+   "name": "ಚಿಲಿ",
+   "story": "ಚಿಲಿಯ ಅಡುಗೆಗೆ ಉದ್ದನೆಯ ಕರಾವಳಿ ಮತ್ತು ಫಲವತ್ತಾದ ಮಧ್ಯ ಕಣಿವೆಗಳ ಲಾಭವಿದೆ. ಸಮುದ್ರಾಹಾರದ ಸ್ಟ್ಯೂ, ಎಂಪನಾಡಾ ಮತ್ತು ಮೆಕ್ಕೆಜೋಳದ ಪಾಸ್ಟೆಲ್ ದೆ ಚೋಕ್ಲೋ ಬಹಳ ಪ್ರಿಯ. ಪೆಬ್ರೆಯಂತಹ ತಾಜಾ ಸಾಲ್ಸಾಗಳು ಹಲವು ಊಟಗಳ ಜೊತೆ ಇರುತ್ತವೆ."
+  },
+  "VE": {
+   "name": "ವೆನೆಜುವೆಲಾ",
+   "story": "ವೆನೆಜುವೆಲನ್ ಅಡುಗೆಯ ಕೇಂದ್ರ ಅರೆಪಾ; ತವಾದಲ್ಲಿ ಸುಟ್ಟ ಜೋಳದ ರೊಟ್ಟಿಯನ್ನು ಸೀಳಿ ಬಗೆಬಗೆಯ ಹೂರಣ ತುಂಬುತ್ತಾರೆ. ಚೂರು ಮಾಡಿದ ಗೋಮಾಂಸ, ಕಪ್ಪು ಬೀನ್ಸ್, ಅನ್ನ ಮತ್ತು ಕರಿದ ಬಾಳೆಹಣ್ಣಿನ ಪಬೆಯೋನ್ ಕ್ರಿಯೊಯೊ ರಾಷ್ಟ್ರೀಯ ತಿನಿಸು. ಬಾಳೆ ಎಲೆಯಲ್ಲಿ ಸುತ್ತಿದ ಅಯಾಕಾ ಹಬ್ಬದ ಪರಂಪರೆ."
+  },
+  "AU": {
+   "name": "ಆಸ್ಟ್ರೇಲಿಯಾ",
+   "story": "ಆಸ್ಟ್ರೇಲಿಯನ್ ಅಡುಗೆ ಬ್ರಿಟಿಷ್ ಬೇರುಗಳು, ಮೂಲನಿವಾಸಿ ಸಾಮಗ್ರಿಗಳು ಮತ್ತು ಗಾಢವಾದ ಮೆಡಿಟರೇನಿಯನ್, ಏಷ್ಯನ್ ಪ್ರಭಾವಗಳನ್ನು ಬೆರೆಸುತ್ತದೆ. ಬಾರ್ಬೆಕ್ಯೂ, ತಾಜಾ ಸಮುದ್ರಾಹಾರ ಮತ್ತು ಕೆಫೆ ಸಂಸ್ಕೃತಿ ದಿನನಿತ್ಯದ ಜೀವನದ ಕೇಂದ್ರ. ಮೀಟ್ ಪೈ, ಲ್ಯಾಮಿಂಗ್ಟನ್ ಮತ್ತು ಪಾವ್ಲೋವಾ ಬಹಳ ಪ್ರಿಯವಾದ ತಿನಿಸುಗಳು."
+  },
+  "NZ": {
+   "name": "ನ್ಯೂಜಿಲೆಂಡ್",
+   "story": "ನ್ಯೂಜಿಲೆಂಡ್ ಅಡುಗೆ ಅಲ್ಲಿನ ತೋಟ ಮತ್ತು ಕರಾವಳಿಗಳ ಕುರಿಮಾಂಸ, ಸಮುದ್ರಾಹಾರ ಮತ್ತು ತಾಜಾ ಬೆಳೆಗಳನ್ನು ಸಂಭ್ರಮಿಸುತ್ತದೆ. ಮಾವೊರಿಗಳ ಹಾಂಗಿ ಎಂಬ ಮಣ್ಣಿನೊಲೆಯ ಔತಣ ಪ್ರೀತಿಯ ಪರಂಪರೆ. ಪಾವ್ಲೋವಾ, ಮೀಟ್ ಪೈ ಮತ್ತು ಕಿವಿಹಣ್ಣಿನ ಸಿಹಿಗಳು ಜನಪ್ರಿಯ ಮೆಚ್ಚಿನವು."
+  },
+  "FJ": {
+   "name": "ಫಿಜಿ",
+   "story": "ಫಿಜಿಯನ್ ಅಡುಗೆ ದ್ವೀಪದ ಪರಂಪರೆ ಮತ್ತು ಭಾರತೀಯ ಪ್ರಭಾವಗಳಿಂದ ಬೆಳೆದಿದೆ. ಸಿಟ್ರಸ್ ರಸ ಮತ್ತು ತೆಂಗಿನ ಹಾಲಿನಲ್ಲಿ ನೆನೆಸಿದ ಹಸಿ ಮೀನು ಕೊಕೊಡಾ ಇದರ ಗುರುತಿನ ತಿನಿಸು. ಕೆಸುವಿನ ಗೆಡ್ಡೆ, ಮರಗೆಣಸಿನಂತಹ ಗೆಡ್ಡೆ ಬೆಳೆಗಳು, ಜೊತೆಗೆ ಕರಿ ಮತ್ತು ರೊಟ್ಟಿ ದಿನನಿತ್ಯದ ಮುಖ್ಯ ಆಹಾರ."
+  },
+  "NO": {
+   "name": "ನಾರ್ವೆ",
+   "story": "ನಾರ್ವೆಯ ಮನೆಯಡುಗೆ ಫ್ಯೋರ್ಡ್‌ಗಳು, ತೋಟಗಳು ಮತ್ತು ದೀರ್ಘ ಚಳಿಗಾಲದಿಂದ ಬೆಳೆದಿದೆ: ಉಪ್ಪು ಹಾಕಿ ಒಣಗಿಸಿದ ಮೀನು, ಕುರಿಮಾಂಸ, ಗೆಡ್ಡೆ ತರಕಾರಿಗಳು ಮತ್ತು ಹೈನು. ಕುರಿಮಾಂಸ ಮತ್ತು ಎಲೆಕೋಸನ್ನು ನಿಧಾನವಾಗಿ ಬೇಯಿಸುವ ಫಾರಿಕಾಲ್ ಎಷ್ಟು ಪ್ರಿಯವೆಂದರೆ ಅದನ್ನು ರಾಷ್ಟ್ರೀಯ ತಿನಿಸು ಎನ್ನುತ್ತಾರೆ."
+  },
+  "FI": {
+   "name": "ಫಿನ್‌ಲ್ಯಾಂಡ್",
+   "story": "ಫಿನ್ನಿಷ್ ಆಹಾರ ಸರಳ ಮತ್ತು ಋತುಮಾನದ್ದು; ರೈ, ಆಲೂಗಡ್ಡೆ, ಬೆರ್ರಿಗಳು, ಅಣಬೆಗಳು ಮತ್ತು ಸರೋವರದ ಮೀನಿನ ಮೇಲೆ ಕಟ್ಟಲಾಗಿದೆ. ಕರೇಲಿಯನ್ ರೈ ಪೈ ಮತ್ತು ಕೆನೆಭರಿತ ಸಾಲ್ಮನ್ ಸೂಪ್ ದಿನನಿತ್ಯದ ಮೆಚ್ಚಿನವು, ಮತ್ತು ಕಾಡಿನಲ್ಲಿ ಆಹಾರ ಹುಡುಕುವುದು ರಾಷ್ಟ್ರೀಯ ಹವ್ಯಾಸ."
+  },
+  "DK": {
+   "name": "ಡೆನ್ಮಾರ್ಕ್",
+   "story": "ಡ್ಯಾನಿಷ್ ಅಡುಗೆ ತೆರೆದ ರೈ ಸ್ಯಾಂಡ್‌ವಿಚ್, ಹಂದಿಮಾಂಸದ ರೋಸ್ಟ್ ಮತ್ತು ಸಮೃದ್ಧ ಪೇಸ್ಟ್ರಿಗಳಿಗೆ ಹೆಸರಾಗಿದೆ. ಕ್ರಿಸ್‌ಮಸ್‌ನಲ್ಲಿ ಕುಟುಂಬಗಳು ರಿಸಾಲಮಾಂಡ್‌ನೊಂದಿಗೆ ಊಟ ಮುಗಿಸುತ್ತವೆ; ಈ ತಣ್ಣನೆಯ ಅಕ್ಕಿ ಪಾಯಸದಲ್ಲಿ ಒಂದು ಇಡೀ ಬಾದಾಮಿ ಅಡಗಿರುತ್ತದೆ, ಅದು ಸಿಕ್ಕವರಿಗೆ ಬಹುಮಾನ."
+  }
+ },
+ "cuisines": {
+  "punjabi": {
+   "name": "ಪಂಜಾಬಿ",
+   "description": "ಉತ್ತರದ ಗೋಧಿ ಹೊಲಗಳಿಂದ ಬಂದ ಗಟ್ಟಿಯಾದ, ಬೆಣ್ಣೆ ತುಂಬಿದ ಅಡುಗೆ; ತಂದೂರಿನಲ್ಲಿ ಸುಟ್ಟ ರೊಟ್ಟಿಗಳು, ಕೆನೆಭರಿತ ದಾಲ್‌ಗಳು ಮತ್ತು ಟೊಮೆಟೊ ತುಂಬಿದ ಕರಿಗಳು. ದಾಲ್ ಮಖನಿ, ಮಕ್ಕಿ ರೊಟ್ಟಿಯೊಂದಿಗೆ ಸರ್ಸೋಂ ಕಾ ಸಾಗ್, ಭಟೂರೆಯೊಂದಿಗೆ ಛೋಲೆ ನೆನಪಿಸಿಕೊಳ್ಳಿ."
+  },
+  "mughlai": {
+   "name": "ಮೊಘಲಾಯಿ",
+   "description": "ಮಾಂಸವನ್ನು ಮೊಸರು, ಕ್ರೀಮ್, ಬೀಜಗಳು ಮತ್ತು ಕೇಸರಿಯಲ್ಲಿ ನಿಧಾನವಾಗಿ ಬೇಯಿಸುವ ಸಮೃದ್ಧ ರಾಜದರ್ಬಾರಿನ ಅಡುಗೆ. ಕೋರ್ಮಾ, ನಿಹಾರಿ, ಕಬಾಬ್ ಮತ್ತು ಪದರ ಪದರದ ಬಿರಿಯಾನಿಗಳು ಇದರ ಗುರುತು."
+  },
+  "awadhi": {
+   "name": "ಅವಧಿ",
+   "description": "ದಮ್‌ಗೆ ಹೆಸರಾದ ನಾಜೂಕಿನ ಲಖನೌ ಅಡುಗೆ; ಮುಚ್ಚಿದ ಪಾತ್ರೆಯಲ್ಲಿ ನಿಧಾನವಾಗಿ ಬೇಯಿಸಿ ಸುವಾಸನೆಗಳನ್ನು ಮೆಲ್ಲನೆ ಬೆರೆಸುವ ವಿಧಾನ. ಮೆತ್ತನೆಯ ಗಲೌಟಿ ಕಬಾಬ್, ಸೂಕ್ಷ್ಮ ಕೋರ್ಮಾ ಮತ್ತು ಸುವಾಸನೆಯ ಪುಲಾವ್ ಇದರ ಗುರುತು."
+  },
+  "rajasthani": {
+   "name": "ರಾಜಸ್ಥಾನಿ",
+   "description": "ಬೇಳೆ, ಕಡಲೆಹಿಟ್ಟು, ಒಣ ಕಾಳುಗಳು ಮತ್ತು ತುಪ್ಪದಿಂದ ಬಹಳ ದಿನ ಬಾಳುವ, ರುಚಿಕರ ತಿನಿಸುಗಳನ್ನು ಮಾಡುವ ಮರುಭೂಮಿಯ ಅಡುಗೆ. ದಾಲ್ ಬಾಟಿ ಚೂರ್ಮಾ, ಗಟ್ಟೆ ಕೀ ಸಬ್ಜಿ ಮತ್ತು ಖಾರವಾದ ಲಾಲ್ ಮಾಸ್ ಪ್ರಸಿದ್ಧ."
+  },
+  "gujarati": {
+   "name": "ಗುಜರಾತಿ",
+   "description": "ಬೆಲ್ಲ ಮತ್ತು ಕೋಕಂನಿಂದ ಬರುವ ಸಿಹಿ, ಹುಳಿ, ಖಾರದ ಹಿತವಾದ ಸಮತೋಲನವಿರುವ ಹೆಚ್ಚಾಗಿ ಸಸ್ಯಾಹಾರಿ ಅಡುಗೆ. ಢೋಕ್ಲಾ, ಖಾಂಡ್ವಿಯಂತಹ ಹಬೆಯ ತಿಂಡಿಗಳ ಜೊತೆಗೆ ದಾಲ್, ಕಢಿ ಮತ್ತು ಭರ್ಜರಿ ಥಾಲಿ."
+  },
+  "maharashtrian": {
+   "name": "ಮಹಾರಾಷ್ಟ್ರೀಯ",
+   "description": "ಸಪ್ಪೆಯಾದ ಮನೆಯ ವರಣ್ ಭಾತ್‌ನಿಂದ ಖಾರವಾದ ಕೊಲ್ಹಾಪುರಿ ಕರಿಗಳವರೆಗೆ ಹರಡಿರುವ ಅಡುಗೆ; ಹೆಚ್ಚಾಗಿ ಗೋಡಾ ಮಸಾಲೆ ಮತ್ತು ಕಡಲೆಕಾಯಿಯ ರುಚಿ. ಮಿಸಳ್ ಪಾವ್, ವಡಾ ಪಾವ್ ಮತ್ತು ಪೂರಣ್ ಪೋಳಿ ಎಲ್ಲರ ಮೆಚ್ಚಿನವು."
+  },
+  "goan": {
+   "name": "ಗೋವಾ",
+   "description": "ತೆಂಗಿನಕಾಯಿ, ಕೋಕಂ ಮತ್ತು ವಿನೆಗರ್ ಪೋರ್ಚುಗೀಸ್ ಪ್ರಭಾವದೊಂದಿಗೆ ಬೆರೆಯುವ ಕರಾವಳಿ ಅಡುಗೆ. ಹುಳಿ ವಿಂದಾಲೂ, ಶಕುತಿ, ಮೀನು ಸಾರು-ಅನ್ನ ಮತ್ತು ಪದರದ ಸಿಹಿ ಬೆಬಿಂಕಾ ಇದರ ಗುರುತು."
+  },
+  "bengali": {
+   "name": "ಬಂಗಾಳಿ",
+   "description": "ಸಾಸಿವೆ ಎಣ್ಣೆ, ಸಾಸಿವೆ ಪೇಸ್ಟ್ ಮತ್ತು ಪಂಚ್ ಫೋರನ್ ಮೇಲೆ ಕಟ್ಟಿದ, ನದಿ ಮೀನನ್ನು ಕೇಂದ್ರವಾಗಿಟ್ಟ ನಾಜೂಕಿನ ಅಡುಗೆ. ಶೋರ್ಷೆ ಇಲಿಶ್, ಕೋಶಾ ಮಾಂಗ್ಶೋ ಮತ್ತು ರಸಗುಲ್ಲ, ಮಿಷ್ಟಿ ದೊಯಿಯಂತಹ ಹಾಲಿನ ಸಿಹಿಗಳು ಎಲ್ಲರಿಗೂ ಪ್ರಿಯ."
+  },
+  "odia": {
+   "name": "ಒಡಿಯಾ",
+   "description": "ಅಕ್ಕಿ, ಬೇಳೆ, ತರಕಾರಿ ಮತ್ತು ಸಮುದ್ರಾಹಾರದ ಮೇಲೆ ಗಮನವಿರುವ, ಕಡಿಮೆ ಎಣ್ಣೆಯ ಹಗುರ ಮಸಾಲೆಯ ಅಡುಗೆ. ದಾಲ್ಮಾ, ಪಖಾಳ ಭಾತ ಮತ್ತು ಬೇಕ್ ಮಾಡಿದ ಪನೀರ್ ಸಿಹಿ ಛೇನಾ ಪೋಡಾ ಇದರ ಗುರುತು."
+  },
+  "bihari": {
+   "name": "ಬಿಹಾರಿ",
+   "description": "ಸತ್ತು ಎಂಬ ಹುರಿದ ಕಡಲೆಹಿಟ್ಟು ಮತ್ತು ಸಾಸಿವೆ ಎಣ್ಣೆಯನ್ನು ಧಾರಾಳವಾಗಿ ಬಳಸುವ ಮಣ್ಣಿನ ಸೊಗಡಿನ ಹಳ್ಳಿ ಅಡುಗೆ. ಲಿಟ್ಟಿ ಚೋಖಾ, ಸತ್ತು ಪರಾಠ ಮತ್ತು ಠೇಕುವಾ ಪ್ರಸಿದ್ಧ ತಿನಿಸುಗಳು."
+  },
+  "kashmiri": {
+   "name": "ಕಾಶ್ಮೀರಿ",
+   "description": "ಸೋಂಪು, ಒಣಶುಂಠಿ ಮತ್ತು ಗಾಢ ಕೆಂಪು ಕಾಶ್ಮೀರಿ ಮೆಣಸಿನಕಾಯಿಯನ್ನು ಹೆಚ್ಚು ಖಾರವಿಲ್ಲದೆ ಬಣ್ಣಕ್ಕಾಗಿ ಬಳಸುವ ಸುವಾಸನೆಯ ಅಡುಗೆ. ರೋಗನ್ ಜೋಶ್, ಯಖ್ನಿ ಮತ್ತು ದಮ್ ಆಲೂ ಇಲ್ಲಿನ ಹಬ್ಬದ ವಾಜ್ವಾನ್ ಔತಣದ ಗುರುತುಗಳು."
+  },
+  "hyderabadi": {
+   "name": "ಹೈದರಾಬಾದಿ",
+   "description": "ಮೊಘಲಾಯಿ ಸಮೃದ್ಧಿ ಮತ್ತು ದಖ್ಖನಿ ಮಸಾಲೆಯ ಮಿಶ್ರಣ; ಪದರದ ದಮ್ ಬಿರಿಯಾನಿಗೆ ಪ್ರಸಿದ್ಧ. ಹಲೀಮ್, ಮಿರ್ಚಿ ಕಾ ಸಾಲನ್ ಮತ್ತು ಡಬಲ್ ಕಾ ಮೀಠಾ ಇದರ ಗುರುತು."
+  },
+  "andhra": {
+   "name": "ಆಂಧ್ರ",
+   "description": "ಕೆಂಪು-ಹಸಿರು ಮೆಣಸಿನಕಾಯಿ, ಹುಣಸೆಹಣ್ಣು ಮತ್ತು ಎಳ್ಳಿನಿಂದ ಮಿಂಚುವ, ಭಾರತದ ಅತ್ಯಂತ ಖಾರದ ಅಡುಗೆಗಳಲ್ಲಿ ಒಂದು. ಗೋಂಗೂರ ಉಪ್ಪಿನಕಾಯಿ, ಪೆಸರಟ್ಟು ಮತ್ತು ಖಾರವಾದ ಪಪ್ಪು ಇದರ ಗುರುತು."
+  },
+  "tamil": {
+   "name": "ತಮಿಳು",
+   "description": "ಹುಣಸೆಹಣ್ಣು, ಬೇಳೆ, ಕರಿಬೇವು ಮತ್ತು ಸಾಸಿವೆ ಒಗ್ಗರಣೆ ತುಂಬಿದ ಅನ್ನ ಆಧಾರಿತ ಅಡುಗೆ. ಸಾಂಬಾರ್, ರಸಂ, ಇಡ್ಲಿ, ದೋಸೆ ಮತ್ತು ಪೊಂಗಲ್ ದಿನನಿತ್ಯದ ಮೆಚ್ಚಿನವು."
+  },
+  "chettinad": {
+   "name": "ಚೆಟ್ಟಿನಾಡ್",
+   "description": "ಚೆಟ್ಟಿಯಾರ್ ಸಮುದಾಯದ ಖಡಕ್, ಕಾಳುಮೆಣಸು ತುಂಬಿದ ಅಡುಗೆ; ಚಕ್ರಮೊಗ್ಗು, ಕಲ್ಪಾಸಿ, ಕಾಳುಮೆಣಸಿನಂತಹ ಆಗ ತಾನೆ ಹುರಿದು ಪುಡಿಮಾಡಿದ ಮಸಾಲೆಗಳ ಬಳಕೆ. ಚೆಟ್ಟಿನಾಡ್ ಚಿಕನ್ ಮತ್ತು ಕುಳಂಬು ಸಾರುಗಳು ಹೆಚ್ಚು ಪ್ರಸಿದ್ಧ."
+  },
+  "kerala": {
+   "name": "ಕೇರಳ",
+   "description": "ಕರಿಬೇವು, ಕಾಳುಮೆಣಸು ಮತ್ತು ತೆಂಗಿನೆಣ್ಣೆಯೊಂದಿಗೆ ತೆಂಗಿನಕಾಯಿ ತುಂಬಿದ ಕರಾವಳಿ ಅಡುಗೆ. ಸ್ಟ್ಯೂ ಜೊತೆ ಅಪ್ಪಂ, ಮೀನ್ ಮೊಯಿಲಿ, ಅವಿಯಲ್ ಮತ್ತು ಬಾಳೆ ಎಲೆಯ ಮೇಲಿನ ಹಬ್ಬದ ಸದ್ಯ ಇದರ ಗುರುತು."
+  },
+  "udupi": {
+   "name": "ಉಡುಪಿ ಮತ್ತು ಕರ್ನಾಟಕ",
+   "description": "ಕರಾವಳಿ ಕರ್ನಾಟಕದ ದೇವಾಲಯಗಳಲ್ಲಿ ಹುಟ್ಟಿದ ಸಸ್ಯಾಹಾರಿ ಅಡುಗೆ, ಜೊತೆಗೆ ರಾಜ್ಯದ ಇತರ ತಿನಿಸುಗಳು. ಗರಿಗರಿ ದೋಸೆ, ಸಾರು, ಬಿಸಿಬೇಳೆಬಾತ್ ಮತ್ತು ತೆಂಗಿನಕಾಯಿ ಆಧಾರಿತ ಕೂಟು-ಗೊಜ್ಜುಗಳು ಇದರ ಗುರುತು."
+  },
+  "northeast-indian": {
+   "name": "ಈಶಾನ್ಯ ಭಾರತೀಯ",
+   "description": "ಹುದುಗಿಸಿದ ಬಿದಿರು ಕಳಲೆ, ಹೊಗೆಯಾಡಿಸಿದ ಮಾಂಸ ಮತ್ತು ಖಾರದ ಸ್ಥಳೀಯ ಮೆಣಸಿನಕಾಯಿಗಳಿರುವ ಹಗುರವಾದ, ಸೊಪ್ಪು ಪ್ರಧಾನ ಅಡುಗೆ. ಹಬೆಯ ಮೊಮೊ, ತುಕ್ಪಾ, ಅಸ್ಸಾಮಿ ಮೀನಿನ ಟೆಂಗಾ ಮತ್ತು ನಾಗಾ ಹಂದಿಮಾಂಸದ ತಿನಿಸುಗಳು ಇದರ ಗುರುತು."
+  },
+  "sindhi": {
+   "name": "ಸಿಂಧಿ",
+   "description": "ಕಡಲೆಹಿಟ್ಟು, ಹುಣಸೆಹಣ್ಣು ಮತ್ತು ಕರಿದ ರೊಟ್ಟಿಗಳ ಬಗ್ಗೆ ಒಲವಿರುವ ಸಿಂಧಿ ಸಮುದಾಯದ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಮನೆಯಡುಗೆ. ಸಿಂಧಿ ಕಢಿ, ಸಾಯಿ ಭಾಜಿ ಮತ್ತು ದಾಲ್ ಪಕ್ವಾನ್ ಬಹಳ ಪ್ರಿಯ."
+  },
+  "parsi": {
+   "name": "ಪಾರ್ಸಿ",
+   "description": "ಪರ್ಷಿಯನ್ ಬೇರುಗಳನ್ನು ಗುಜರಾತಿ ಮತ್ತು ಕರಾವಳಿ ಭಾರತದ ರುಚಿಗಳೊಂದಿಗೆ ಬೆರೆಸುವ, ಹೆಚ್ಚಾಗಿ ಸಿಹಿ-ಹುಳಿಯನ್ನು ಸಮತೋಲನಗೊಳಿಸುವ ಮನತಣಿಸುವ ಅಡುಗೆ. ಧನ್ಸಾಕ್, ಪಾತ್ರ ನಿ ಮಚ್ಛಿ ಮತ್ತು ಅಕೂರಿಯಂತಹ ಮೊಟ್ಟೆ ತಿನಿಸುಗಳು ಇದರ ಗುರುತು."
+  },
+  "indo-chinese": {
+   "name": "ಇಂಡೋ-ಚೈನೀಸ್",
+   "description": "ಸೋಯಾ ಸಾಸ್, ಮೆಣಸಿನಕಾಯಿ, ಬೆಳ್ಳುಳ್ಳಿ ಮತ್ತು ವಿನೆಗರ್ ಅನ್ನು ಜೋರು ಉರಿಯಲ್ಲಿ ಕಲಕುವ, ಚೈನೀಸ್ ಅಡುಗೆಯ ಖಡಕ್ ಭಾರತೀಯ ರೂಪ. ಚಿಲ್ಲಿ ಚಿಕನ್, ಗೋಬಿ ಮಂಚೂರಿ ಮತ್ತು ಹಕ್ಕಾ ನೂಡಲ್ಸ್ ಮೆಚ್ಚಿನವು."
+  },
+  "indian-street": {
+   "name": "ಭಾರತೀಯ ಬೀದಿ ತಿಂಡಿ",
+   "description": "ದೇಶದಾದ್ಯಂತ ತಳ್ಳುಗಾಡಿ ಮತ್ತು ಅಂಗಡಿಗಳಲ್ಲಿ ಸಿಗುವ ಹುಳಿ, ಕುರುಕಲು, ಖಾರದ ತಿಂಡಿಗಳು. ಪಾನಿಪುರಿ, ಭೇಲ್‌ಪುರಿ, ಪಾವ್ ಭಾಜಿ, ಸಮೋಸಾ ಮತ್ತು ಚಟ್ನಿಗಳ ಪದರವಿರುವ ಚಾಟ್ ಇದರ ಪ್ರತೀಕಗಳು."
+  },
+  "pakistani": {
+   "name": "ಪಾಕಿಸ್ತಾನಿ",
+   "description": "ಗೋಧಿ ರೊಟ್ಟಿಗಳು, ನಿಧಾನವಾಗಿ ಬೇಯಿಸಿದ ಮಾಂಸದ ಕರಿಗಳು ಮತ್ತು ಸುವಾಸನೆಯ ಅಕ್ಕಿಯ ಮೇಲೆ ಕಟ್ಟಿದ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಅಡುಗೆ. ಬಿರಿಯಾನಿ, ಕಡಾಯಿ, ನಿಹಾರಿ ಮತ್ತು ಇದ್ದಿಲಿನಲ್ಲಿ ಸುಟ್ಟ ಸೀಖ್ ಕಬಾಬ್ ಇದರ ಗುರುತು."
+  },
+  "bangladeshi": {
+   "name": "ಬಾಂಗ್ಲಾದೇಶಿ",
+   "description": "ಸಾಸಿವೆ ಎಣ್ಣೆ, ಹಸಿಮೆಣಸಿನಕಾಯಿ ಮತ್ತು ಪಂಚ್ ಫೋರನ್ ಇರುವ ಅನ್ನ-ಮೀನಿನ ಅಡುಗೆ. ಭುನಾ ಕರಿಗಳು, ಭೋರ್ತಾ ಮಸೆದ ತಿನಿಸುಗಳು ಮತ್ತು ಹಬ್ಬದ ಕಚ್ಚಿ ಬಿರಿಯಾನಿ ಬಹಳ ಪ್ರಿಯ."
+  },
+  "sri-lankan": {
+   "name": "ಶ್ರೀಲಂಕಾ",
+   "description": "ಗಾಢವಾಗಿ ಹುರಿದ ಕರಿ ಪುಡಿ, ಕರಿಬೇವು ಮತ್ತು ಪಾಂಡನ್ ಎಲೆಯಿರುವ ತೆಂಗಿನಕಾಯಿ ತುಂಬಿದ ಖಾರದ ಅಡುಗೆ. ರೈಸ್ ಅಂಡ್ ಕರಿ, ಹಾಪರ್ಸ್ (ಅಪ್ಪಂ), ಕೊತ್ತು ರೊಟ್ಟಿ ಮತ್ತು ಪೊಲ್ ಸಂಬೋಲ್ ಪ್ರಸಿದ್ಧ."
+  },
+  "nepali": {
+   "name": "ನೇಪಾಳಿ",
+   "description": "ತರಕಾರಿ ಕರಿಗಳು ಮತ್ತು ಹುಳಿ ಅಚಾರ್ ಜೊತೆಗಿನ ದಾಲ್ ಭಾತ್ ಕೇಂದ್ರವಾಗಿರುವ ಪೌಷ್ಟಿಕ ಹಿಮಾಲಯದ ಅಡುಗೆ. ಮೊಮೊ, ತುಕ್ಪಾ ಮತ್ತು ಟಿಮೂರ್ ಮೆಣಸಿನ ರುಚಿಯ ತಿನಿಸುಗಳು ಇದರ ಗುರುತು."
+  },
+  "afghan": {
+   "name": "ಅಫ್ಘಾನ್",
+   "description": "ಸುವಾಸನೆಯ ಅನ್ನ ಮತ್ತು ಹೂರಣ ತುಂಬಿದ ಡಂಪ್ಲಿಂಗ್‌ಗಳಿಗೆ ಹೆಸರಾದ ಹಗುರ ಮಸಾಲೆಯ ಅಡುಗೆ. ಕ್ಯಾರೆಟ್-ಒಣದ್ರಾಕ್ಷಿಯ ಕಾಬೂಲಿ ಪುಲಾವ್, ಮಂಟು, ಬೋಲಾನಿ ರೊಟ್ಟಿ ಮತ್ತು ಕಬಾಬ್‌ಗಳು ಪ್ರಸಿದ್ಧ."
+  },
+  "sichuan": {
+   "name": "ಸಿಚುವಾನ್",
+   "description": "ಸಿಚುವಾನ್ ಮೆಣಸು ಮತ್ತು ಒಣಮೆಣಸಿನಕಾಯಿಯ ನಾಲಿಗೆ ಜುಮ್ಮೆನಿಸುವ ಖಾರದ 'ಮಾಲಾ' ರುಚಿಗೆ ಪ್ರಸಿದ್ಧವಾದ ಖಡಕ್ ಅಡುಗೆ. ಮಾಪೊ ಟೋಫು, ಕುಂಗ್ ಪಾವೊ ಚಿಕನ್ ಮತ್ತು ಡಾನ್ ಡಾನ್ ನೂಡಲ್ಸ್ ಇದರ ಗುರುತು."
+  },
+  "cantonese": {
+   "name": "ಕ್ಯಾಂಟನೀಸ್",
+   "description": "ನೈಸರ್ಗಿಕ ರುಚಿ ಉಳಿಸಲು ತಾಜಾತನ, ಹಬೆಯಲ್ಲಿ ಬೇಯಿಸುವುದು ಮತ್ತು ಬೇಗನೆ ಹುರಿಯುವುದಕ್ಕೆ ಮಹತ್ವ ನೀಡುವ ನಾಜೂಕಿನ ಅಡುಗೆ. ಡಿಮ್ ಸಮ್, ಚಾರ್ ಸಿಯು, ಹಬೆಯ ಮೀನು ಮತ್ತು ವಾಂಟನ್ ನೂಡಲ್ ಸೂಪ್ ಇದರ ಗುರುತು."
+  },
+  "northern-chinese": {
+   "name": "ಉತ್ತರ ಚೀನೀ",
+   "description": "ಕೈಯಲ್ಲಿ ಎಳೆದ ನೂಡಲ್ಸ್, ಡಂಪ್ಲಿಂಗ್ ಮತ್ತು ಹಬೆಯ ಬನ್‌ಗಳಿರುವ ಗೋಧಿ ಆಧಾರಿತ ಅಡುಗೆ. ಜಿಯಾವೋಜಿ, ರೋಸ್ಟ್ ಬಾತುಕೋಳಿ, ಈರುಳ್ಳಿಹೂವಿನ ಪ್ಯಾನ್‌ಕೇಕ್ ಮತ್ತು ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಬ್ರೇಸ್ ಮಾಡಿದ ತಿನಿಸುಗಳು ಪ್ರಸಿದ್ಧ."
+  },
+  "japanese": {
+   "name": "ಜಪಾನೀಸ್",
+   "description": "ಅನ್ನ, ದಾಶಿ ಸಾರು, ಸೋಯಾ ಸಾಸ್ ಮತ್ತು ಮಿಸೋ ಮೇಲೆ ಕಟ್ಟಿದ, ಋತುಮಾನಕ್ಕೆ ತಕ್ಕ ನಿಖರ ಅಡುಗೆ. ಸುಶಿ, ರಾಮೆನ್, ಟೆಂಪುರಾ, ಟೆರಿಯಾಕಿ ಮತ್ತು ಮನತಣಿಸುವ ಡೊನ್‌ಬುರಿ ಬಟ್ಟಲುಗಳು ಇದರ ಗುರುತು."
+  },
+  "korean": {
+   "name": "ಕೊರಿಯನ್",
+   "description": "ಕಿಮ್ಚಿ, ಗೋಚುಜಾಂಗ್ ಮತ್ತು ಡೋಎನ್‌ಜಾಂಗ್‌ನ ಖಡಕ್ ಹುದುಗಿದ ರುಚಿಗಳು, ಅನ್ನ ಮತ್ತು ಹಲವು ಪಕ್ಕದ ತಿನಿಸುಗಳೊಂದಿಗೆ. ಬಿಬಿಂಬಾಪ್, ಬುಲ್ಗೋಗಿ, ಕಿಮ್ಚಿ ಜಿಗೇ ಮತ್ತು ಟ್ಟಿಯೊಕ್‌ಬೊಕ್ಕಿ ಮೆಚ್ಚಿನವು."
+  },
+  "taiwanese": {
+   "name": "ತೈವಾನೀಸ್",
+   "description": "ಸೋಯಾದಲ್ಲಿ ಬೇಯಿಸಿದ ಮಾಂಸ, ನೂಡಲ್ಸ್ ಮತ್ತು ಗರಿಗರಿ ತಿಂಡಿಗಳಿಂದ ತುಂಬಿದ ರಾತ್ರಿ ಸಂತೆಯ ಅಡುಗೆ. ಬೀಫ್ ನೂಡಲ್ ಸೂಪ್, ಬ್ರೇಸ್ಡ್ ಪೋರ್ಕ್ ರೈಸ್, ಈರುಳ್ಳಿಹೂವಿನ ಪ್ಯಾನ್‌ಕೇಕ್ ಮತ್ತು ಪಾಪ್‌ಕಾರ್ನ್ ಚಿಕನ್ ಇದರ ಪ್ರತೀಕಗಳು."
+  },
+  "thai": {
+   "name": "ಥಾಯ್",
+   "description": "ಫಿಶ್ ಸಾಸ್, ಲೈಮ್, ತಾಳೆ ಬೆಲ್ಲ ಮತ್ತು ಮೆಣಸಿನಕಾಯಿಯಿಂದ ಸಿಹಿ, ಹುಳಿ, ಉಪ್ಪು, ಖಾರವನ್ನು ಸಮತೋಲನಗೊಳಿಸುವ ರೋಮಾಂಚಕ ಅಡುಗೆ. ಗ್ರೀನ್ ಕರಿ, ಟಾಮ್ ಯಮ್, ಪ್ಯಾಡ್ ಥಾಯ್ ಮತ್ತು ಸೋಮ್ ಟಾಮ್ ಪರಂಗಿ ಸಲಾಡ್ ಇದರ ಗುರುತು."
+  },
+  "vietnamese": {
+   "name": "ವಿಯೆಟ್ನಾಮೀಸ್",
+   "description": "ಫಿಶ್ ಸಾಸ್, ಲೈಮ್ ಮತ್ತು ಅಕ್ಕಿ ನೂಡಲ್ಸ್ ಇರುವ, ತಾಜಾ ಸೊಪ್ಪುಗಳಿಂದ ತುಂಬಿದ ಅಡುಗೆ. ಫೋ, ಬಾನ್ ಮಿ, ತಾಜಾ ಸ್ಪ್ರಿಂಗ್ ರೋಲ್ ಮತ್ತು ಬುನ್ ಚಾ ಪ್ರಸಿದ್ಧ."
+  },
+  "indonesian": {
+   "name": "ಇಂಡೋನೇಷಿಯನ್",
+   "description": "ಮೆಣಸಿನಕಾಯಿ, ಸಣ್ಣ ಈರುಳ್ಳಿ, ತೆಂಗಿನಕಾಯಿ ಮತ್ತು ಕಡಲೆಕಾಯಿ ತುಂಬಿದ ಮಸಾಲೆ ಪೇಸ್ಟ್ ಅಡುಗೆ. ನಾಸಿ ಗೊರೆಂಗ್, ಕಡಲೆಕಾಯಿ ಸಾಸ್ ಜೊತೆ ಸಾತೆ, ಗಾಡೋ-ಗಾಡೋ ಮತ್ತು ನಿಧಾನವಾಗಿ ಬೇಯಿಸಿದ ರೆಂಡಾಂಗ್ ಇದರ ಗುರುತು."
+  },
+  "malaysian": {
+   "name": "ಮಲೇಷಿಯನ್",
+   "description": "ತೆಂಗಿನಕಾಯಿ, ಸೀಗಡಿ ಪೇಸ್ಟ್, ಹುಣಸೆಹಣ್ಣು ಮತ್ತು ಪಾಂಡನ್ ಬಳಸುವ ಮಲಯ್, ಚೀನೀ ಮತ್ತು ಭಾರತೀಯ ರುಚಿಗಳ ಸಮ್ಮಿಲನ. ನಾಸಿ ಲೆಮಾಕ್, ಲಕ್ಸಾ, ಸಾತೆ ಮತ್ತು ರೊಟಿ ಚನಾಯ್ ಮೆಚ್ಚಿನವು."
+  },
+  "singaporean": {
+   "name": "ಸಿಂಗಾಪುರಿ",
+   "description": "ಚೀನೀ, ಮಲಯ್, ಭಾರತೀಯ ಮತ್ತು ಪೆರನಕನ್ ಪರಂಪರೆಗಳನ್ನು ಬೆರೆಸುವ ಹಾಕರ್ ಸೆಂಟರ್ ಅಡುಗೆ. ಹೈನಾನೀಸ್ ಚಿಕನ್ ರೈಸ್, ಚಿಲ್ಲಿ ಕ್ರ್ಯಾಬ್, ಲಕ್ಸಾ ಮತ್ತು ಚಾರ್ ಕ್ವೇ ಟಿಯೋ ಇದರ ಪ್ರತೀಕಗಳು."
+  },
+  "filipino": {
+   "name": "ಫಿಲಿಪಿನೋ",
+   "description": "ವಿನೆಗರ್, ಸೋಯಾ ಸಾಸ್ ಮತ್ತು ಕಲಮಾನ್ಸಿ ಮೇಲೆ ಅವಲಂಬಿಸಿದ ಹುಳಿ-ಉಪ್ಪು-ಸಿಹಿ ಅಡುಗೆ. ಅಡೋಬೊ, ಸಿನಿಗಾಂಗ್, ಪಾನ್ಸಿಟ್ ಮತ್ತು ಲುಂಪಿಯಾ ಮನೆಮನೆಯ ಮೆಚ್ಚಿನವು."
+  },
+  "burmese": {
+   "name": "ಬರ್ಮೀಸ್",
+   "description": "ಫಿಶ್ ಸಾಸ್, ಅರಿಶಿನ ಮತ್ತು ಹುದುಗಿಸಿದ ಚಹಾ ಎಲೆಗಳಿಂದ ರುಚಿ ಪಡೆದ ಎಣ್ಣೆಭರಿತ ಕರಿಗಳು ಮತ್ತು ಚುರುಕಾದ ಸಲಾಡ್‌ಗಳು. ಮೊಹಿಂಗಾ, ಚಹಾ ಎಲೆಯ ಸಲಾಡ್ ಮತ್ತು ತೆಂಗಿನ ನೂಡಲ್ ಸೂಪ್ ಓನ್ ನೋ ಖಾವ್ ಸ್ವೇ ಇದರ ಗುರುತು."
+  },
+  "cambodian": {
+   "name": "ಕಾಂಬೋಡಿಯನ್",
+   "description": "ಕ್ರೋಯುಂಗ್ ಸೊಪ್ಪಿನ ಪೇಸ್ಟ್, ಪ್ರಹೋಕ್ ಮತ್ತು ತಾಜಾ ಸೊಪ್ಪುಗಳಿಂದ ರುಚಿ ಪಡೆದ ಹಿತವಾದ ಸಮತೋಲನದ ಅಡುಗೆ. ಫಿಶ್ ಅಮೋಕ್, ಲೋಕ್ ಲಾಕ್ ಮತ್ತು ಕುಯ್ ಟೀವ್ ನೂಡಲ್ ಸೂಪ್ ಪ್ರಸಿದ್ಧ."
+  },
+  "lebanese": {
+   "name": "ಲೆಬನೀಸ್",
+   "description": "ಆಲಿವ್ ಎಣ್ಣೆ, ನಿಂಬೆ, ಬೆಳ್ಳುಳ್ಳಿ, ಸುಮಾಕ್ ಮತ್ತು ತಾಜಾ ಸೊಪ್ಪುಗಳಿಂದ ತುಂಬಿದ, ಹೆಚ್ಚಾಗಿ ಹಂಚಿ ತಿನ್ನುವ ಮೆಜ್ಜೆಯಾಗಿ ಬಡಿಸುವ ಚುರುಕಾದ ಅಡುಗೆ. ಹಮ್ಮಸ್, ತಬ್ಬೂಲೆ, ಫತ್ತೂಶ್, ಕಿಬ್ಬೆ ಮತ್ತು ಶವರ್ಮಾ ಇದರ ಗುರುತು."
+  },
+  "turkish": {
+   "name": "ಟರ್ಕಿಶ್",
+   "description": "ಇದ್ದಿಲಿನ ಕಬಾಬ್‌ಗಳಿಂದ ಆಲಿವ್ ಎಣ್ಣೆಯ ತರಕಾರಿಗಳು ಮತ್ತು ಪದರ ಪದರದ ಪೇಸ್ಟ್ರಿಗಳವರೆಗೆ ಹರಡಿರುವ ವೈವಿಧ್ಯಮಯ ಅಡುಗೆ. ಡೋನರ್, ಕೋಫ್ತೆ, ಲಹ್ಮಾಜುನ್, ಮೆನೆಮೆನ್ ಮತ್ತು ಬಕ್ಲಾವಾ ಮೆಚ್ಚಿನವು."
+  },
+  "persian": {
+   "name": "ಪರ್ಷಿಯನ್",
+   "description": "ಕೇಸರಿ, ಒಣ ಲೈಮ್, ದಾಳಿಂಬೆ ಮತ್ತು ತಾಜಾ ಸೊಪ್ಪುಗಳೊಂದಿಗೆ ಸಿಹಿ-ಹುಳಿ ಸಮತೋಲನದ ಸೊಗಸಾದ ಅಡುಗೆ. ತಹ್ದಿಗ್ ಅನ್ನ, ಘೋರ್ಮೆ ಸಬ್ಜಿ, ಫೆಸೆಂಜಾನ್ ಮತ್ತು ಕಬಾಬ್ ಕೂಬಿದೆ ಇದರ ಗುರುತು."
+  },
+  "syrian": {
+   "name": "ಸಿರಿಯನ್",
+   "description": "ಅಲೆಪ್ಪೊ ಮೆಣಸು, ದಾಳಿಂಬೆ ಕಾಕಂಬಿ ಮತ್ತು ಬೆಚ್ಚನೆಯ ಮಸಾಲೆಗಳಿಂದ ಸಮೃದ್ಧವಾದ ಲೆವಾಂಟ್ ಅಡುಗೆ. ಕಿಬ್ಬೆ, ಮುಹಮ್ಮರಾ, ಫತ್ತೆತ್ ಹಮ್ಮಸ್ ಮತ್ತು ಶಿಶ್ ಬರಕ್ ಪ್ರಸಿದ್ಧ."
+  },
+  "iraqi": {
+   "name": "ಇರಾಕಿ",
+   "description": "ಅನ್ನ, ನಿಧಾನವಾಗಿ ಬೇಯಿಸಿದ ಸ್ಟ್ಯೂ, ಒಣ ಲೈಮ್ ಮತ್ತು ಖರ್ಜೂರವಿರುವ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಅಡುಗೆ. ಮಸ್ಗೂಫ್ ಸುಟ್ಟ ಮೀನು, ಡೋಲ್ಮಾ, ಕುಬ್ಬಾ ಮತ್ತು ಅನ್ನದೊಂದಿಗೆ ಕೂಜಿ ಇದರ ಗುರುತು."
+  },
+  "jordanian": {
+   "name": "ಜೋರ್ಡಾನಿಯನ್",
+   "description": "ಕುರಿಮಾಂಸ, ಮೊಸರು, ಆಲಿವ್ ಎಣ್ಣೆ ಮತ್ತು ಜಾತರ್ ಇರುವ, ಬೆಡೂಯಿನ್ ಬೇರಿನ ಲೆವಾಂಟ್ ಅಡುಗೆ. ಮನ್ಸಫ್, ಮಕ್ಲೂಬಾ ಮತ್ತು ಸುಮಾಕ್ ಈರುಳ್ಳಿಯ ಮುಸಖಾನ್ ರೊಟ್ಟಿ ಪ್ರಸಿದ್ಧ."
+  },
+  "yemeni": {
+   "name": "ಯೆಮೆನಿ",
+   "description": "ಹವಾಯಿಜ್ ಮಸಾಲೆ ಮತ್ತು ಖಾರದ ಜುಗ್ ಚಟ್ನಿಯಿಂದ ರುಚಿ ಪಡೆದ ಸುವಾಸನೆಯ ಅಡುಗೆ. ಮಂಡಿ ಅನ್ನ, ಸಲ್ತಾ ಸ್ಟ್ಯೂ, ಫಹ್ಸಾ ಮತ್ತು ಜೇನಿನಲ್ಲಿ ನೆನೆದ ಬಿಂತ್ ಅಲ್ ಸಹನ್ ಇದರ ಗುರುತು."
+  },
+  "emirati": {
+   "name": "ಎಮಿರಾಟಿ",
+   "description": "ಅನ್ನ ಮತ್ತು ಮಾಂಸಕ್ಕೆ ಕೇಸರಿ, ಏಲಕ್ಕಿ ಮತ್ತು ಒಣ ಲೈಮ್‌ನ ಪರಿಮಳ ನೀಡುವ ಕೊಲ್ಲಿ ಅಡುಗೆ. ಮಚ್ಬೂಸ್, ಹರೀಸ್, ಬಲಾಲೀತ್ ಮತ್ತು ಲುಕೈಮಾತ್ ಉಂಡೆಗಳು ಸಾಂಪ್ರದಾಯಿಕ ಮೆಚ್ಚಿನವು."
+  },
+  "moroccan": {
+   "name": "ಮೊರಾಕನ್",
+   "description": "ರಾಸ್ ಎಲ್ ಹನೌತ್‌ನಂತಹ ಮಸಾಲೆ ಮಿಶ್ರಣ, ಉಪ್ಪಿನಲ್ಲಿ ಹಾಕಿದ ನಿಂಬೆ ಮತ್ತು ನಿಧಾನವಾಗಿ ಕುದಿಸುವುದರ ಮೇಲೆ ಕಟ್ಟಿದ ಸುವಾಸನೆಯ ಅಡುಗೆ. ಟಜೀನ್, ಕೂಸ್‌ಕೂಸ್, ಹರೀರಾ ಸೂಪ್ ಮತ್ತು ಪಾಸ್ಟಿಲ್ಲಾ ಇದರ ಗುರುತು."
+  },
+  "egyptian": {
+   "name": "ಈಜಿಪ್ಷಿಯನ್",
+   "description": "ಫಾವಾ ಬೀನ್ಸ್, ಬೇಳೆ, ಅಕ್ಕಿ ಮತ್ತು ಬೆಳ್ಳುಳ್ಳಿಯಿರುವ, ಹೆಚ್ಚಾಗಿ ಸಸ್ಯಾಧಾರಿತ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಅಡುಗೆ. ಕೊಶಾರಿ, ಫೂಲ್ ಮೆದಮೆಸ್, ತಾಮೆಯಾ ಮತ್ತು ಮೊಲೊಖಿಯಾ ಪ್ರಸಿದ್ಧ."
+  },
+  "tunisian": {
+   "name": "ಟ್ಯುನೀಷಿಯನ್",
+   "description": "ಹರಿಸ್ಸಾ, ಶಾಜೀರಿಗೆ ಮತ್ತು ಆಲಿವ್ ಎಣ್ಣೆಯಿಂದ ಕಾವೇರಿದ ಉತ್ಸಾಹಭರಿತ ಮೆಡಿಟರೇನಿಯನ್ ಅಡುಗೆ. ಶಕ್ಷುಕಾ, ಲಬ್ಲಬಿ ಕಡಲೆ ಸೂಪ್, ಬ್ರಿಕ್ ಪೇಸ್ಟ್ರಿ ಮತ್ತು ಮೀನಿನ ಕೂಸ್‌ಕೂಸ್ ಇದರ ಗುರುತು."
+  },
+  "ethiopian": {
+   "name": "ಇಥಿಯೋಪಿಯನ್",
+   "description": "ಬರ್ಬೆರೆ ಮತ್ತು ನಿಟರ್ ಕಿಬ್ಬೆಯಿಂದ ರುಚಿ ಪಡೆದ, ಹುಳಿಯಾದ ಟೆಫ್ ಇಂಜೆರಾ ಮೇಲೆ ಬಡಿಸುವ ಮಸಾಲೆಭರಿತ ಸ್ಟ್ಯೂಗಳು. ಡೋರೋ ವಾಟ್, ಮಿಸಿರ್ ವಾಟ್ ಮತ್ತು ಶಿರೋ ಪ್ರಸಿದ್ಧ; ಉಪವಾಸದ ಹಲವು ವೀಗನ್ ತಿನಿಸುಗಳೂ ಇವೆ."
+  },
+  "nigerian": {
+   "name": "ನೈಜೀರಿಯನ್",
+   "description": "ಟೊಮೆಟೊ-ಮೆಣಸಿನ ಬೇಸ್, ತಾಳೆ ಎಣ್ಣೆ ಮತ್ತು ಹೊಗೆಯ ಮಸಾಲೆಯ ಖಡಕ್ ಅಡುಗೆ. ಜೊಲೊಫ್ ರೈಸ್, ಎಗುಸಿ ಸೂಪ್, ಪೆಪ್ಪರ್ ಸೂಪ್ ಮತ್ತು ಸುಯಾ ಮೆಚ್ಚಿನವು."
+  },
+  "ghanaian": {
+   "name": "ಘಾನಾ",
+   "description": "ಮರಗೆಣಸು, ಬಾಳೆಕಾಯಿ, ಗೆಣಸು ಮತ್ತು ಕಡಲೆಕಾಯಿ ತುಂಬಿದ ಸೂಪ್‌ಗಳ ಮೇಲೆ ಕಟ್ಟಿದ ಮನತಣಿಸುವ ಅಡುಗೆ. ಫುಫು ಜೊತೆ ಕಡಲೆಕಾಯಿ ಸೂಪ್, ರೆಡ್-ರೆಡ್ ಬೀನ್ಸ್ ಸ್ಟ್ಯೂ, ವಾಕ್ಯೆ ಮತ್ತು ಕೆಲೆವೆಲೆ ಇದರ ಗುರುತು."
+  },
+  "senegalese": {
+   "name": "ಸೆನೆಗಲೀಸ್",
+   "description": "ಮೀನು, ಅಕ್ಕಿ, ಈರುಳ್ಳಿ ಮತ್ತು ಕಡಲೆಕಾಯಿಯಿರುವ ಸುವಾಸನೆಯ ಪಶ್ಚಿಮ ಆಫ್ರಿಕಾದ ಅಡುಗೆ. ಚೆಬು ಜೆನ್, ಚಿಕನ್ ಯಾಸಾ ಮತ್ತು ಕಡಲೆಕಾಯಿಯ ಮಾಫೆ ರಾಷ್ಟ್ರೀಯ ಮೆಚ್ಚಿನವು."
+  },
+  "kenyan": {
+   "name": "ಕೀನ್ಯಾ",
+   "description": "ಮೆಕ್ಕೆಜೋಳ, ಸೊಪ್ಪು ಮತ್ತು ಸುಟ್ಟ ಮಾಂಸದ ಮೇಲೆ ಆಧರಿಸಿದ, ಸ್ವಾಹಿಲಿ ಕರಾವಳಿ ಮಸಾಲೆಯ ಸರಳ, ತೃಪ್ತಿಕರ ಅಡುಗೆ. ಸುಕುಮಾ ವಿಕಿ ಜೊತೆ ಉಗಾಲಿ, ನ್ಯಾಮಾ ಚೋಮಾ ಮತ್ತು ಪಿಲಾವ್ ಪ್ರಸಿದ್ಧ."
+  },
+  "south-african": {
+   "name": "ದಕ್ಷಿಣ ಆಫ್ರಿಕನ್",
+   "description": "ಆಫ್ರಿಕನ್, ಕೇಪ್ ಮಲಯ್, ಡಚ್ ಮತ್ತು ಭಾರತೀಯ ಪ್ರಭಾವಗಳನ್ನು ಬೆರೆಸುವ 'ಕಾಮನಬಿಲ್ಲಿನ' ಅಡುಗೆ. ಬೊಬೋಟಿ, ಬನ್ನಿ ಚೌ, ಚಕಲಾಕಾ ಮತ್ತು ಪಾಪ್ ಜೊತೆ ಬ್ರಾಯ್ ಮಾಂಸ ಇದರ ಗುರುತು."
+  },
+  "italian": {
+   "name": "ಇಟಾಲಿಯನ್",
+   "description": "ಆಲಿವ್ ಎಣ್ಣೆ, ಟೊಮೆಟೊದಿಂದ ಹಳೆಯ ಚೀಸ್‌ಗಳವರೆಗೆ ಉತ್ತಮ ಸಾಮಗ್ರಿಗಳನ್ನೇ ಮಿಂಚುವಂತೆ ಮಾಡುವ ಪ್ರಾದೇಶಿಕ ಅಡುಗೆ. ಪಾಸ್ತಾ, ರಿಸೊಟ್ಟೊ, ಪಿಜ್ಜಾ, ಮಿನೆಸ್ಟ್ರೋನೆ ಮತ್ತು ತಿರಾಮಿಸು ಎಲ್ಲರ ಮೆಚ್ಚಿನವು."
+  },
+  "french": {
+   "name": "ಫ್ರೆಂಚ್",
+   "description": "ಬೆಣ್ಣೆ, ವೈನ್, ಸೊಪ್ಪುಗಳು ಮತ್ತು ಜಾಗರೂಕತೆಯಿಂದ ಮಾಡಿದ ಸಾಸ್‌ಗಳ ಮೇಲೆ ಕಟ್ಟಿದ, ತಂತ್ರಕ್ಕೆ ಮಹತ್ವ ನೀಡುವ ಅಡುಗೆ. ಕೋಕ್ ಓ ವಿನ್, ರಟಾಟುಯಿ, ಕೀಶ್, ಕ್ರೇಪ್ ಮತ್ತು ಕ್ರೀಮ್ ಬ್ರೂಲೇ ಇದರ ಗುರುತು."
+  },
+  "spanish": {
+   "name": "ಸ್ಪ್ಯಾನಿಷ್",
+   "description": "ಆಲಿವ್ ಎಣ್ಣೆ, ಬೆಳ್ಳುಳ್ಳಿ, ಹೊಗೆಯಾಡಿಸಿದ ಪಾಪ್ರಿಕಾ ಮತ್ತು ಕೇಸರಿಯಿರುವ, ಒಟ್ಟಿಗೆ ಕೂತು ತಿನ್ನುವ ಅಡುಗೆ. ಪಾಯೆಲ್ಲಾ, ಟೋರ್ಟಿಯಾ ಎಸ್ಪಾನ್ಯೋಲಾ, ಗಾಸ್ಪಾಚೊ ಮತ್ತು ಹಂಚಿ ತಿನ್ನುವ ತಪಾಸ್ ಪ್ರಸಿದ್ಧ."
+  },
+  "portuguese": {
+   "name": "ಪೋರ್ಚುಗೀಸ್",
+   "description": "ಉಪ್ಪು ಹಾಕಿದ ಕಾಡ್ ಮೀನು, ಆಲಿವ್ ಎಣ್ಣೆ, ಬೆಳ್ಳುಳ್ಳಿ ಮತ್ತು ಪಿರಿ-ಪಿರಿಯಿರುವ ಸಮುದ್ರ ಕೇಂದ್ರಿತ ಅಡುಗೆ. ಬಕಾಲ್ಯಾವ್ ತಿನಿಸುಗಳು, ಕಾಲ್ಡೋ ವೆರ್ಡೆ ಸೂಪ್ ಮತ್ತು ಪಾಸ್ಟೇಶ್ ದ ನಾಟಾ ಇದರ ಗುರುತು."
+  },
+  "greek": {
+   "name": "ಗ್ರೀಕ್",
+   "description": "ಆಲಿವ್ ಎಣ್ಣೆ, ನಿಂಬೆ, ಓರೆಗಾನೊ, ಫೆಟಾ ಮತ್ತು ಸಾಕಷ್ಟು ತರಕಾರಿಗಳಿರುವ ಮೆಡಿಟರೇನಿಯನ್ ಅಡುಗೆ. ಮುಸಾಕಾ, ಸೌವ್ಲಾಕಿ, ಸ್ಪಾನಕೋಪಿಟಾ ಮತ್ತು ಹೋರಿಯಾಟಿಕಿ ಸಲಾಡ್ ಪ್ರಸಿದ್ಧ."
+  },
+  "german": {
+   "name": "ಜರ್ಮನ್",
+   "description": "ರೋಸ್ಟ್, ಸಾಸೇಜ್, ಆಲೂಗಡ್ಡೆ, ಎಲೆಕೋಸು ಮತ್ತು ಡಂಪ್ಲಿಂಗ್‌ಗಳ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಅಡುಗೆ, ಜೊತೆಗೆ ಹೆಮ್ಮೆಯ ಬೇಕಿಂಗ್ ಪರಂಪರೆ. ಶ್ನಿಟ್ಸೆಲ್, ಸಾವರ್‌ಬ್ರಾಟೆನ್, ಶ್ಪೆಟ್ಸ್ಲೆ ಮತ್ತು ಪ್ರೆಟ್ಸೆಲ್ ಮೆಚ್ಚಿನವು."
+  },
+  "british": {
+   "name": "ಬ್ರಿಟಿಷ್",
+   "description": "ರೋಸ್ಟ್, ಪೈ, ಪುಡ್ಡಿಂಗ್ ಮತ್ತು ಸಂಜೆ ಚಹಾದ ಬೇಕ್ ತಿನಿಸುಗಳ ಮನತಣಿಸುವ ಅಡುಗೆ. ಫಿಶ್ ಅಂಡ್ ಚಿಪ್ಸ್, ಶೆಫರ್ಡ್ಸ್ ಪೈ, ಸಂಡೇ ರೋಸ್ಟ್ ಮತ್ತು ಸ್ಕೋನ್ ಇದರ ಗುರುತು."
+  },
+  "irish": {
+   "name": "ಐರಿಶ್",
+   "description": "ಆಲೂಗಡ್ಡೆ, ಬೆಣ್ಣೆ, ಕುರಿಮಾಂಸ ಮತ್ತು ಸಮುದ್ರಾಹಾರವನ್ನು ಸಂಭ್ರಮಿಸುವ ಪೌಷ್ಟಿಕ ಅಡುಗೆ. ಐರಿಶ್ ಸ್ಟ್ಯೂ, ಕೊಲ್‌ಕ್ಯಾನನ್, ಬಾಕ್ಸ್ಟಿ ಮತ್ತು ಸೋಡಾ ಬ್ರೆಡ್ ಪ್ರಸಿದ್ಧ."
+  },
+  "hungarian": {
+   "name": "ಹಂಗೇರಿಯನ್",
+   "description": "ಪಾಪ್ರಿಕಾ, ಈರುಳ್ಳಿ ಮತ್ತು ಕೊಬ್ಬು ಅಥವಾ ಎಣ್ಣೆಯ ಮೇಲೆ ಕಟ್ಟಿದ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಅಡುಗೆ. ಗೂಲಾಶ್, ಚಿಕನ್ ಪಾಪ್ರಿಕಾಶ್, ಲಾಂಗೋಶ್ ಮತ್ತು ಪದರದ ಕೇಕ್‌ಗಳು ಇದರ ಗುರುತು."
+  },
+  "polish": {
+   "name": "ಪೋಲಿಷ್",
+   "description": "ಡಂಪ್ಲಿಂಗ್, ಎಲೆಕೋಸು, ಆಲೂಗಡ್ಡೆ ಮತ್ತು ಹುದುಗಿದ ಹುಳಿ ರುಚಿಗಳ ಮನತಣಿಸುವ ಅಡುಗೆ. ಪಿಯೆರೋಗಿ, ಬಿಗೋಸ್, ಜುರೆಕ್ ಸೂಪ್ ಮತ್ತು ಗೊವೊಂಬ್ಕಿ ಮೆಚ್ಚಿನವು."
+  },
+  "russian": {
+   "name": "ರಷ್ಯನ್",
+   "description": "ಬೀಟ್‌ರೂಟ್, ಎಲೆಕೋಸು, ಹುರುಳಿ ಧಾನ್ಯ (ಬಕ್‌ವೀಟ್), ಸಬ್ಬಸಿಗೆ ಸೊಪ್ಪು ಮತ್ತು ಹುಳಿ ಕ್ರೀಮ್‌ನೊಂದಿಗೆ ಚಳಿಯ ಹವಾಮಾನಕ್ಕೆ ತಕ್ಕ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಅಡುಗೆ. ಬೋರ್ಷ್ಟ್, ಪೆಲ್ಮೆನಿ, ಬ್ಲಿನಿ ಮತ್ತು ಬೀಫ್ ಸ್ಟ್ರೋಗನಾಫ್ ಪ್ರಸಿದ್ಧ."
+  },
+  "ukrainian": {
+   "name": "ಉಕ್ರೇನಿಯನ್",
+   "description": "ಬೀಟ್‌ರೂಟ್, ಧಾನ್ಯಗಳು, ಎಲೆಕೋಸು ಮತ್ತು ಆಲೂಗಡ್ಡೆಯ ಸಮೃದ್ಧ ಮನೆಯಡುಗೆ. ಬೋರ್ಷ್ಟ್, ವರೆನಿಕಿ, ಹೊಲುಬ್ತ್ಸಿ ಮತ್ತು ಸಿರ್ನಿಕಿ ಬಹಳ ಪ್ರಿಯ."
+  },
+  "georgian": {
+   "name": "ಜಾರ್ಜಿಯನ್",
+   "description": "ಅಕ್ರೋಟು, ತಾಜಾ ಸೊಪ್ಪು, ದಾಳಿಂಬೆ ಮತ್ತು ಖ್ಮೇಲಿ ಸುನೇಲಿಯಂತಹ ಮಸಾಲೆ ಮಿಶ್ರಣಗಳಿಗೆ ಹೆಸರಾದ ಔತಣದ ಅಡುಗೆ. ಖಚಾಪುರಿ, ಖಿಂಕಾಲಿ, ಪ್ಖಾಲಿ ಮತ್ತು ಬದ್ರಿಜಾನಿ ಇದರ ಗುರುತು."
+  },
+  "nordic": {
+   "name": "ನಾರ್ಡಿಕ್",
+   "description": "ಮೀನು, ರೈ, ಗೆಡ್ಡೆ ತರಕಾರಿಗಳು ಮತ್ತು ಉಪ್ಪು ಹಾಕುವುದು, ಹೊಗೆಯಾಡಿಸುವುದು, ಉಪ್ಪಿನಕಾಯಿ ಹಾಕುವುದರ ಮೂಲಕ ಸಂರಕ್ಷಿಸುವುದನ್ನು ಕೇಂದ್ರವಾಗಿಟ್ಟ ಋತುಮಾನದ ಸ್ಕ್ಯಾಂಡಿನೇವಿಯನ್ ಅಡುಗೆ. ಗ್ರಾವ್‌ಲ್ಯಾಕ್ಸ್, ಮೀಟ್‌ಬಾಲ್, ಓಪನ್ ಸ್ಯಾಂಡ್‌ವಿಚ್ ಮತ್ತು ಏಲಕ್ಕಿ ಬನ್ ಪ್ರಸಿದ್ಧ."
+  },
+  "dutch": {
+   "name": "ಡಚ್",
+   "description": "ಆಲೂಗಡ್ಡೆ, ಚೀಸ್ ಮತ್ತು ಮನತಣಿಸುವ ಸ್ಟ್ಯೂಗಳಿರುವ ಪ್ರಾಯೋಗಿಕ, ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಅಡುಗೆ. ಸ್ಟಾಂಪ್‌ಪಾಟ್, ಎರ್ವ್ಟನ್‌ಸೂಪ್, ಪೊಫರ್ಟ್ಯೆಸ್ ಮತ್ತು ಸ್ಟ್ರೂಪ್‌ವಾಫೆಲ್ ಮೆಚ್ಚಿನವು."
+  },
+  "belgian": {
+   "name": "ಬೆಲ್ಜಿಯನ್",
+   "description": "ಫ್ರೆಂಚ್ ನಾಜೂಕಿನ, ಹೆಚ್ಚಾಗಿ ಸ್ಟ್ಯೂಗಳಲ್ಲಿ ಬಿಯರ್ ಬಳಸುವ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಅಡುಗೆ. ಮೂಲ್-ಫ್ರಿಟ್, ಕಾರ್ಬೊನಾಡ್ ಫ್ಲಾಮಾಂಡ್, ವಾಫಲ್ ಮತ್ತು ಉತ್ತಮ ಚಾಕೊಲೇಟ್ ಇದರ ಗುರುತು."
+  },
+  "austrian": {
+   "name": "ಆಸ್ಟ್ರಿಯನ್",
+   "description": "ಬ್ರೆಡ್ ತುಂಡು ಲೇಪಿಸಿದ ಮಾಂಸ, ಡಂಪ್ಲಿಂಗ್ ಮತ್ತು ಭವ್ಯ ಪೇಸ್ಟ್ರಿಗಳಿಗೆ ಹೆಸರಾದ ಕಾಫಿ-ಹೌಸ್ ಅಡುಗೆ. ವೀನರ್ ಶ್ನಿಟ್ಸೆಲ್, ಟಾಫೆಲ್‌ಶ್ಪಿಟ್ಸ್, ಆಪಲ್ ಸ್ಟ್ರೂಡೆಲ್ ಮತ್ತು ಸಾಖರ್‌ಟೋರ್ಟೆ ಪ್ರಸಿದ್ಧ."
+  },
+  "swiss": {
+   "name": "ಸ್ವಿಸ್",
+   "description": "ಚೀಸ್, ಆಲೂಗಡ್ಡೆ ಮತ್ತು ಹೈನು ಉತ್ಪನ್ನಗಳ ಸುತ್ತ ಕಟ್ಟಿದ ಆಲ್ಪ್ಸ್ ಪರ್ವತದ ಅಡುಗೆ. ಫಾಂಡ್ಯು, ರಾಕ್ಲೆಟ್, ರೋಸ್ಟಿ ಮತ್ತು ಬಿರ್ಖರ್ ಮ್ಯೂಸ್ಲಿ ಇದರ ಗುರುತು."
+  },
+  "american": {
+   "name": "ಅಮೆರಿಕನ್",
+   "description": "ಮನತಣಿಸುವ ಆಹಾರ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ಪರಂಪರೆಗಳ ಸಂಗಮ. ಬರ್ಗರ್, ಮ್ಯಾಕ್ ಅಂಡ್ ಚೀಸ್, ಪ್ಯಾನ್‌ಕೇಕ್, ಚಿಲ್ಲಿ ಮತ್ತು ಆಪಲ್ ಪೈ ಪ್ರಸಿದ್ಧ."
+  },
+  "southern-us": {
+   "name": "ಅಮೆರಿಕದ ದಕ್ಷಿಣ ರಾಜ್ಯಗಳು",
+   "description": "ನಿಧಾನವಾಗಿ ಕುದಿಸಿದ ಸೊಪ್ಪು, ಮೆಕ್ಕೆಜೋಳದ ಹಿಟ್ಟು, ಮಜ್ಜಿಗೆ ಮತ್ತು ಹೊಗೆಯ ಬಾರ್ಬೆಕ್ಯೂಗಳ ಆತ್ಮೀಯ ಅಡುಗೆ. ಫ್ರೈಡ್ ಚಿಕನ್, ಗ್ರೇವಿ ಜೊತೆ ಬಿಸ್ಕತ್, ಕಾರ್ನ್‌ಬ್ರೆಡ್ ಮತ್ತು ಪೀಚ್ ಕಾಬ್ಲರ್ ಇದರ ಗುರುತು."
+  },
+  "cajun-creole": {
+   "name": "ಕೇಜನ್ ಮತ್ತು ಕ್ರಿಯೋಲ್",
+   "description": "ಗಾಢ ರೂ ಮತ್ತು ಈರುಳ್ಳಿ, ಸೆಲರಿ, ದಪ್ಪ ಮೆಣಸಿನಕಾಯಿಯ 'ಪವಿತ್ರ ತ್ರಿಮೂರ್ತಿ' ಮೇಲೆ ಕಟ್ಟಿದ ಲೂಯಿಸಿಯಾನಾ ಅಡುಗೆ. ಗಂಬೋ, ಜಂಬಲಾಯಾ, ಎಟುಫೆ ಮತ್ತು ರೆಡ್ ಬೀನ್ಸ್ ಅಂಡ್ ರೈಸ್ ಪ್ರಸಿದ್ಧ."
+  },
+  "canadian": {
+   "name": "ಕೆನಡಿಯನ್",
+   "description": "ಫ್ರೆಂಚ್, ಬ್ರಿಟಿಷ್ ಮತ್ತು ಮೂಲನಿವಾಸಿ ಬೇರುಗಳು ಹಾಗೂ ಮೇಪಲ್ ಪ್ರೀತಿಯಿಂದ ರೂಪುಗೊಂಡ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಅಡುಗೆ. ಪುಟೀನ್, ಟೂರ್ಟಿಯೇರ್, ಬಟರ್ ಟಾರ್ಟ್ ಮತ್ತು ನನೈಮೋ ಬಾರ್ ಮೆಚ್ಚಿನವು."
+  },
+  "mexican": {
+   "name": "ಮೆಕ್ಸಿಕನ್",
+   "description": "ಮೆಕ್ಕೆಜೋಳದ ಮಾಸಾ, ಬೀನ್ಸ್ ಮತ್ತು ಬಗೆಬಗೆಯ ತಾಜಾ ಹಾಗೂ ಒಣ ಮೆಣಸಿನಕಾಯಿಗಳ ಮೇಲೆ ಕಟ್ಟಿದ ರೋಮಾಂಚಕ ಅಡುಗೆ. ಟಾಕೋ, ಎಂಚಿಲಾಡಾ, ಮೋಲೆ, ಟಮಾಲೆ ಮತ್ತು ಪೊಸೋಲೆ ಇದರ ಗುರುತು."
+  },
+  "cuban": {
+   "name": "ಕ್ಯೂಬನ್",
+   "description": "ಸೊಫ್ರಿಟೊ, ಜೀರಿಗೆ, ಸಿಟ್ರಸ್ ಹಣ್ಣು ಮತ್ತು ಬೆಳ್ಳುಳ್ಳಿಯ ಮೇಲೆ ಕಟ್ಟಿದ ರುಚಿಕರ ಕೆರಿಬಿಯನ್ ಅಡುಗೆ. ರೋಪಾ ವಿಯೆಹಾ, ಕಪ್ಪು ಬೀನ್ಸ್-ಅನ್ನ, ಲೆಚೋನ್ ಅಸಾಡೋ ಮತ್ತು ಕ್ಯೂಬನ್ ಸ್ಯಾಂಡ್‌ವಿಚ್ ಪ್ರಸಿದ್ಧ."
+  },
+  "jamaican": {
+   "name": "ಜಮೈಕನ್",
+   "description": "ಸ್ಕಾಚ್ ಬಾನೆಟ್ ಮೆಣಸಿನಕಾಯಿ, ಆಲ್‌ಸ್ಪೈಸ್ ಮತ್ತು ಥೈಮ್‌ನಿಂದ ಕಾವೇರಿದ ಖಡಕ್ ದ್ವೀಪದ ಅಡುಗೆ. ಜರ್ಕ್ ಚಿಕನ್, ಆಕೀ ಅಂಡ್ ಸಾಲ್ಟ್‌ಫಿಶ್, ಕರಿ ಗೋಟ್ ಮತ್ತು ರೈಸ್ ಅಂಡ್ ಪೀಸ್ ಇದರ ಗುರುತು."
+  },
+  "peruvian": {
+   "name": "ಪೆರುವಿಯನ್",
+   "description": "ಆಂಡೀಸ್ ಸಾಮಗ್ರಿಗಳನ್ನು ಸ್ಪ್ಯಾನಿಷ್, ಚೀನೀ ಮತ್ತು ಜಪಾನೀ ಪ್ರಭಾವಗಳೊಂದಿಗೆ ಬೆರೆಸಿ, ಆಹಿ ಮೆಣಸು ಮತ್ತು ಲೈಮ್‌ನಿಂದ ಮಿಂಚಿಸುವ ವೈವಿಧ್ಯಮಯ ಅಡುಗೆ. ಸೆವಿಚೆ, ಲೋಮೋ ಸಾಲ್ಟಾಡೋ, ಆಹಿ ದೆ ಗಾಯಿನಾ ಮತ್ತು ಕೌಸಾ ಪ್ರಸಿದ್ಧ."
+  },
+  "brazilian": {
+   "name": "ಬ್ರೆಜಿಲಿಯನ್",
+   "description": "ಕಪ್ಪು ಬೀನ್ಸ್, ಮರಗೆಣಸು ಮತ್ತು ತೆಂಗಿನಕಾಯಿಯೊಂದಿಗೆ, ಮೂಲನಿವಾಸಿ, ಪೋರ್ಚುಗೀಸ್ ಮತ್ತು ಆಫ್ರಿಕನ್ ಪರಂಪರೆಯಲ್ಲಿ ಬೇರೂರಿದ ಧಾರಾಳ ಅಡುಗೆ. ಫೈಜೋವಾಡಾ, ಪಾವ್ ದ ಕೇಜೊ, ಮೊಕೆಕಾ ಮತ್ತು ಬ್ರಿಗಾಡೇರೊ ಮೆಚ್ಚಿನವು."
+  },
+  "argentine": {
+   "name": "ಅರ್ಜೆಂಟೀನಿಯನ್",
+   "description": "ಕಟ್ಟಿಗೆ ಉರಿಯಲ್ಲಿ ಸುಟ್ಟ ಗೋಮಾಂಸ ಮತ್ತು ಸೊಪ್ಪುಭರಿತ ಚಿಮಿಚುರಿಗೆ ಪ್ರಸಿದ್ಧವಾದ ಗ್ರಿಲ್ ಕೇಂದ್ರಿತ ಅಡುಗೆ. ಅಸಾಡೋ, ಎಂಪನಾಡಾ, ಮಿಲನೇಸಾ ಮತ್ತು ದುಲ್ಸೆ ದೆ ಲೆಚೆ ಸಿಹಿಗಳು ಇದರ ಗುರುತು."
+  },
+  "colombian": {
+   "name": "ಕೊಲಂಬಿಯನ್",
+   "description": "ಮೆಕ್ಕೆಜೋಳ, ಬಾಳೆಕಾಯಿ, ಬೀನ್ಸ್ ಮತ್ತು ಉಷ್ಣವಲಯದ ಹಣ್ಣುಗಳ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ ಅಡುಗೆ. ಅರೆಪಾ, ಅಹಿಯಾಕೊ, ಬಂದೇಹಾ ಪೈಸಾ ಮತ್ತು ಎಂಪನಾಡಾ ಪ್ರಸಿದ್ಧ."
+  },
+  "chilean": {
+   "name": "ಚಿಲಿಯನ್",
+   "description": "ಸಮುದ್ರಾಹಾರ, ಮೆಕ್ಕೆಜೋಳ ಮತ್ತು ತಾಜಾ ಸಾಲ್ಸಾಗಳಿರುವ ಕರಾವಳಿ ಮತ್ತು ಕಣಿವೆಯ ಅಡುಗೆ. ಪಾಸ್ಟೆಲ್ ದೆ ಚೋಕ್ಲೋ, ಎಂಪನಾಡಾಸ್ ದೆ ಪಿನೋ, ಕಸುವೆಲಾ ಮತ್ತು ಪೆಬ್ರೆ ಮೆಚ್ಚಿನವು."
+  },
+  "venezuelan": {
+   "name": "ವೆನೆಜುವೆಲನ್",
+   "description": "ತವಾದಲ್ಲಿ ಸುಟ್ಟ ಅರೆಪಾವನ್ನು ಕೇಂದ್ರವಾಗಿಟ್ಟ ಮೆಕ್ಕೆಜೋಳ ಆಧಾರಿತ ಅಡುಗೆ. ಪಬೆಯೋನ್ ಕ್ರಿಯೊಯೊ, ಕಚಾಪಾ, ಟೆಕೆನ್ಯೋ ಮತ್ತು ಹಬ್ಬದ ಅಯಾಕಾ ಇದರ ಗುರುತು."
+  },
+  "australian": {
+   "name": "ಆಸ್ಟ್ರೇಲಿಯನ್",
+   "description": "ಬ್ರಿಟಿಷ್ ಬೇರುಗಳನ್ನು ಮೆಡಿಟರೇನಿಯನ್ ಮತ್ತು ಏಷ್ಯನ್ ರುಚಿಗಳು ಹಾಗೂ ಸಾಕಷ್ಟು ಬಾರ್ಬೆಕ್ಯೂ ಜೊತೆ ಬೆರೆಸುವ ನಿರಾಳ ಅಡುಗೆ. ಮೀಟ್ ಪೈ, ಲ್ಯಾಮಿಂಗ್ಟನ್, ಪಾವ್ಲೋವಾ ಮತ್ತು ಸುಟ್ಟ ಸಮುದ್ರಾಹಾರ ಮೆಚ್ಚಿನವು."
+  },
+  "new-zealand": {
+   "name": "ನ್ಯೂಜಿಲೆಂಡ್",
+   "description": "ಮಾವೊರಿಗಳ ಮಣ್ಣಿನೊಲೆ ಪರಂಪರೆಯ ಜೊತೆಗೆ ಕುರಿಮಾಂಸ, ಸಮುದ್ರಾಹಾರ ಮತ್ತು ಹೈನು ಉತ್ಪನ್ನಗಳ ತಾಜಾ ಅಡುಗೆ. ಹಾಂಗಿ, ರೋಸ್ಟ್ ಕುರಿಮಾಂಸ, ಪಾವ್ಲೋವಾ ಮತ್ತು ಹೋಕಿ ಪೋಕಿ ಐಸ್‌ಕ್ರೀಮ್ ಪ್ರಸಿದ್ಧ."
+  },
+  "fijian": {
+   "name": "ಫಿಜಿಯನ್",
+   "description": "ಇಂಡೋ-ಫಿಜಿಯನ್ ಕರಿಯ ಗಾಢ ಪ್ರಭಾವದೊಂದಿಗೆ ತೆಂಗಿನಕಾಯಿ, ಗೆಡ್ಡೆ ಬೆಳೆಗಳು ಮತ್ತು ತಾಜಾ ಮೀನಿನ ದ್ವೀಪದ ಅಡುಗೆ. ಕೊಕೊಡಾ, ಲೊವೊ ಮಣ್ಣಿನೊಲೆ ಔತಣ ಮತ್ತು ಕರಿ ಜೊತೆ ರೊಟ್ಟಿ ಇದರ ಗುರುತು."
+  }
+ },
+ "substitutions": {
+  "sub_curd": {
+   "options": [
+    "ಗ್ರೀಕ್ ಯೋಗರ್ಟ್‌ಗೆ (ಗಟ್ಟಿ ಮೊಸರು) ಸ್ವಲ್ಪ ನೀರು ಅಥವಾ ಹಾಲು ಸೇರಿಸಿ ತೆಳುವಾಗಿಸಿ.",
+    "ಮ್ಯಾರಿನೇಡ್‌ಗೆ: 1 ಕಪ್ ಹಾಲು + 1 ಟೇಬಲ್ ಚಮಚ ನಿಂಬೆರಸ, 10 ನಿಮಿಷ ಇಡಿ.",
+    "ಹಾಲಿನ ಉತ್ಪನ್ನವಿಲ್ಲದೆ: ಗಟ್ಟಿ ತೆಂಗಿನ ಹಾಲಿಗೆ ಸ್ವಲ್ಪ ಲೈಮ್ ರಸ ಹಿಂಡಿ."
+   ]
+  },
+  "sub_greek_yogurt": {
+   "options": [
+    "ಸಾದಾ ಮೊಸರನ್ನು ಮಸ್ಲಿನ್ ಬಟ್ಟೆಯಲ್ಲಿ 2-3 ಗಂಟೆ ನೇತುಹಾಕಿ ನೀರು ಸೋರಿಸಿ."
+   ]
+  },
+  "sub_ghee": {
+   "options": [
+    "ಉಪ್ಪಿಲ್ಲದ ಬೆಣ್ಣೆ: ನೊರೆ ನಿಲ್ಲುವವರೆಗೆ ಮೆಲ್ಲನೆ ಕಾಯಿಸಿದರೆ ಘಮ ಹೆಚ್ಚುತ್ತದೆ.",
+    "ಒಗ್ಗರಣೆಗೆ ಸಾಮಾನ್ಯ ಎಣ್ಣೆ ಸಾಕು; ರುಚಿ ಸ್ವಲ್ಪ ಹಗುರವಾಗುತ್ತದೆ.",
+    "ವೀಗನ್: ತೆಂಗಿನೆಣ್ಣೆ, ವಿಶೇಷವಾಗಿ ದಕ್ಷಿಣ ಭಾರತದ ಅಡುಗೆಗಳಲ್ಲಿ."
+   ]
+  },
+  "sub_butter": {
+   "options": [
+    "ಬೆಣ್ಣೆಯ 3/4 ಭಾಗದಷ್ಟು ತುಪ್ಪ ಬಳಸಿ.",
+    "ಬಾಡಿಸಲು: ಆಲಿವ್ ಎಣ್ಣೆ ಅಥವಾ ಸಾಮಾನ್ಯ ಎಣ್ಣೆ."
+   ]
+  },
+  "sub_unsalted_butter": {
+   "options": [
+    "ಉಪ್ಪಿನ ಬೆಣ್ಣೆ ಬಳಸಿ, ಪ್ರತಿ 50 ಗ್ರಾಂಗೆ ರೆಸಿಪಿಯ ಉಪ್ಪನ್ನು ಒಂದು ಚಿಟಿಕೆ ಕಡಿಮೆ ಮಾಡಿ."
+   ]
+  },
+  "sub_fresh_cream": {
+   "options": [
+    "ಪ್ರತಿ 1/4 ಕಪ್ ಕ್ರೀಮ್‌ಗೆ ಬಿಸಿನೀರಿನಲ್ಲಿ ನೆನೆಸಿದ 2 ಟೇಬಲ್ ಚಮಚ ಗೋಡಂಬಿಯನ್ನು 3 ಟೇಬಲ್ ಚಮಚ ಹಾಲಿನೊಂದಿಗೆ ರುಬ್ಬಿ.",
+    "ಹಾಲಿನ ಉತ್ಪನ್ನವಿಲ್ಲದ ಕರಿಗೆ ಗಟ್ಟಿ ತೆಂಗಿನ ಕ್ರೀಮ್.",
+    "3 ಟೇಬಲ್ ಚಮಚ ಹಾಲಿಗೆ 1 ಟೇಬಲ್ ಚಮಚ ಕರಗಿಸಿದ ಬೆಣ್ಣೆ ಕಲಕಿ (ವಿಪ್ ಮಾಡಲು ಆಗುವುದಿಲ್ಲ)."
+   ]
+  },
+  "sub_heavy_cream": {
+   "options": [
+    "ಅಡುಗೆಗೆ ಫ್ರೆಶ್ ಕ್ರೀಮ್ ಸಾಕು; ವಿಪ್ ಮಾಡಲು ಕನಿಷ್ಠ 30% ಕೊಬ್ಬು ಬೇಕು.",
+    "ಸಾಸ್‌ಗಳಿಗೆ 1 ಭಾಗ ಕರಗಿಸಿದ ಬೆಣ್ಣೆಯನ್ನು 3 ಭಾಗ ಹಾಲಿನೊಂದಿಗೆ ಬೆರೆಸಿ."
+   ]
+  },
+  "sub_coconut_milk": {
+   "options": [
+    "1 ಕಪ್ ಕಾಯಿತುರಿಯನ್ನು 1 ಕಪ್ ಉಗುರುಬೆಚ್ಚಗಿನ ನೀರಿನೊಂದಿಗೆ ರುಬ್ಬಿ ಸೋಸಿ.",
+    "1 ಟೇಬಲ್ ಚಮಚ ಒಣ ಕೊಬ್ಬರಿ ತುರಿಯನ್ನು 1/2 ಕಪ್ ಬಿಸಿನೀರಿನೊಂದಿಗೆ ರುಬ್ಬಿ ಸೋಸಿ.",
+    "ವೀಗನ್ ಅಗತ್ಯವಿಲ್ಲದಿದ್ದರೆ: ಸ್ವಲ್ಪ ಕ್ರೀಮ್ ಸೇರಿಸಿದ ಹಾಲು; ರುಚಿ ಬದಲಾಗುತ್ತದೆ."
+   ]
+  },
+  "sub_coconut_cream": {
+   "options": [
+    "ತೆಂಗಿನ ಹಾಲಿನ ಡಬ್ಬಿಯನ್ನು ಫ್ರಿಜ್‌ನಲ್ಲಿಟ್ಟು ಮೇಲಿನ ಗಟ್ಟಿ ಪದರವನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ."
+   ]
+  },
+  "sub_coconut": {
+   "options": [
+    "ಒಣ ಕೊಬ್ಬರಿ ತುರಿಯನ್ನು ಉಗುರುಬೆಚ್ಚಗಿನ ನೀರಿನಲ್ಲಿ 10 ನಿಮಿಷ ನೆನೆಸಿ."
+   ]
+  },
+  "sub_desiccated_coconut": {
+   "options": [
+    "ಹಸಿ ಕಾಯಿತುರಿಯನ್ನು ಒಣ ಬಾಣಲೆಯಲ್ಲಿ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಒಣಗಿಸಿ."
+   ]
+  },
+  "sub_paneer": {
+   "options": [
+    "ಗಟ್ಟಿ ಟೋಫು, 20 ನಿಮಿಷ ಒತ್ತಿ ಇಟ್ಟದ್ದು (ವೀಗನ್).",
+    "ಮನೆಯಲ್ಲೇ ಮಾಡಿ: 1 ಲೀಟರ್ ಹಾಲು ಕುದಿಸಿ, 2 ಟೇಬಲ್ ಚಮಚ ನಿಂಬೆರಸ ಹಾಕಿ, ಸೋಸಿ 1 ಗಂಟೆ ಒತ್ತಿ ಇಡಿ."
+   ]
+  },
+  "sub_chhena": {
+   "options": [
+    "ತಾಜಾ ಪನೀರ್ ಪುಡಿಮಾಡಿ ನಯವಾಗುವವರೆಗೆ ನಾದಿ."
+   ]
+  },
+  "sub_khoya": {
+   "options": [
+    "1 ಕಪ್ ಹಾಲಿನ ಪುಡಿಯನ್ನು 1/4 ಕಪ್ ಹಾಲು ಮತ್ತು 1 ಟೇಬಲ್ ಚಮಚ ತುಪ್ಪದೊಂದಿಗೆ ಮುದ್ದೆಯಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.",
+    "ಕಂಡೆನ್ಸ್ಡ್ ಮಿಲ್ಕ್ ಅನ್ನು ಬಾಣಲೆಯಲ್ಲಿ ಗಟ್ಟಿಯಾಗುವವರೆಗೆ ಇಂಗಿಸಿ (ಸೇರಿಸುವ ಸಕ್ಕರೆ ಕಡಿಮೆ ಮಾಡಿ)."
+   ]
+  },
+  "sub_condensed_milk": {
+   "options": [
+    "2 ಕಪ್ ಹಾಲನ್ನು 1/2 ಕಪ್ ಸಕ್ಕರೆಯೊಂದಿಗೆ ಸುಮಾರು 3/4 ಕಪ್ ಆಗುವವರೆಗೆ ಕುದಿಸಿ ಇಂಗಿಸಿ."
+   ]
+  },
+  "sub_evaporated_milk": {
+   "options": [
+    "ಹಾಲನ್ನು ಸುಮಾರು ಅರ್ಧದಷ್ಟು ಆಗುವವರೆಗೆ ಕುದಿಸಿ ಇಂಗಿಸಿ."
+   ]
+  },
+  "sub_feta": {
+   "options": [
+    "ಪುಡಿಮಾಡಿದ ಪನೀರ್‌ಗೆ ಚಿಟಿಕೆ ಉಪ್ಪು ಮತ್ತು ಸ್ವಲ್ಪ ನಿಂಬೆರಸ."
+   ]
+  },
+  "sub_ricotta": {
+   "options": [
+    "ತಾಜಾ ಪುಡಿಮಾಡಿದ ಪನೀರ್ ಅಥವಾ ಛೇನಾ."
+   ]
+  },
+  "sub_cream_cheese": {
+   "options": [
+    "ನೀರು ಸೋರಿಸಿದ ಗಟ್ಟಿ ಮೊಸರನ್ನು ಚಿಟಿಕೆ ಉಪ್ಪಿನೊಂದಿಗೆ ನಯವಾಗಿ ಕಲಕಿ."
+   ]
+  },
+  "sub_mozzarella": {
+   "options": [
+    "ಪ್ರೊಸೆಸ್ಡ್ ಚೀಸ್ ಹೀಗೆಯೇ ಕರಗುತ್ತದೆ; ರುಚಿ ಹೆಚ್ಚು ಉಪ್ಪು."
+   ]
+  },
+  "sub_egg": {
+   "options": [
+    "ಬೆಸೆಯಲು: ಪ್ರತಿ ಮೊಟ್ಟೆಗೆ 1 ಟೇಬಲ್ ಚಮಚ ಅಗಸೆ ಬೀಜದ ಪುಡಿ ಅಥವಾ ಕಡಲೆಹಿಟ್ಟು + 3 ಟೇಬಲ್ ಚಮಚ ನೀರು.",
+    "ಬೇಕಿಂಗ್‌ಗೆ: ಪ್ರತಿ ಮೊಟ್ಟೆಗೆ 1/4 ಕಪ್ ಮೊಸರು.",
+    "ಸಿಹಿ ಬೇಕಿಂಗ್‌ಗೆ: ಪ್ರತಿ ಮೊಟ್ಟೆಗೆ 1/4 ಕಪ್ ಕಿವುಚಿದ ಮಾಗಿದ ಬಾಳೆಹಣ್ಣು."
+   ]
+  },
+  "sub_egg_yolk": {
+   "options": [
+    "ಕಸ್ಟರ್ಡ್ ಗಟ್ಟಿಯಾಗಿಸಲು 1 ಟೇಬಲ್ ಚಮಚ ಕಾರ್ನ್‌ಫ್ಲೋರ್ + 1 ಟೇಬಲ್ ಚಮಚ ಫ್ರೆಶ್ ಕ್ರೀಮ್."
+   ]
+  },
+  "sub_mayonnaise": {
+   "options": [
+    "ನೀರು ಸೋರಿಸಿದ ಗಟ್ಟಿ ಮೊಸರಿಗೆ ಚಿಟಿಕೆ ಉಪ್ಪು, ಸಾಸಿವೆ ಮತ್ತು ನಿಂಬೆರಸ."
+   ]
+  },
+  "sub_milk": {
+   "options": [
+    "ಹಾಲಿನ ಉತ್ಪನ್ನವಿಲ್ಲದೆ: ತೆಳು ತೆಂಗಿನ ಹಾಲು ಅಥವಾ ಸೋಯಾ ಹಾಲು.",
+    "ನೀರಿಗೆ ಒಂದು ಚಮಚ ಕ್ರೀಮ್."
+   ]
+  },
+  "sub_onion": {
+   "options": [
+    "ಸಣ್ಣ ಈರುಳ್ಳಿ, ಒಂದು ಈರುಳ್ಳಿಗೆ ಸುಮಾರು 3; ಹೆಚ್ಚು ಸಿಹಿ.",
+    "ಜೈನ/ಉಪವಾಸ: ಗಾತ್ರಕ್ಕೆ ತುರಿದ ಎಲೆಕೋಸು ಅಥವಾ ಪರಂಗಿಕಾಯಿ, ರುಚಿಗೆ ಚಿಟಿಕೆ ಇಂಗು."
+   ]
+  },
+  "sub_red_onion": {
+   "options": [
+    "ಸಲಾಡ್‌ಗೆ ಸಾಮಾನ್ಯ ಈರುಳ್ಳಿಯನ್ನು ತಣ್ಣೀರಿನಲ್ಲಿ 10 ನಿಮಿಷ ನೆನೆಸಿ."
+   ]
+  },
+  "sub_shallot": {
+   "options": [
+    "ಈರುಳ್ಳಿ, 3 ಸಣ್ಣ ಈರುಳ್ಳಿಗೆ ಸುಮಾರು 1 ಚಿಕ್ಕ ಈರುಳ್ಳಿ."
+   ]
+  },
+  "sub_spring_onion": {
+   "options": [
+    "ಅಲಂಕಾರಕ್ಕೆ ಚೈವ್ಸ್.",
+    "ಅಡುಗೆಗೆ ಸಣ್ಣಗೆ ಹೆಚ್ಚಿದ ಈರುಳ್ಳಿ."
+   ]
+  },
+  "sub_leek": {
+   "options": [
+    "ಈರುಳ್ಳಿ ಸೊಪ್ಪು, ಬಿಳಿ ಮತ್ತು ತಿಳಿ ಹಸಿರು ಭಾಗಗಳು."
+   ]
+  },
+  "sub_garlic": {
+   "options": [
+    "ಜೈನ/ಬೆಳ್ಳುಳ್ಳಿ ಇಲ್ಲದೆ: ಬಿಸಿ ಎಣ್ಣೆಯಲ್ಲಿ ಚಿಟಿಕೆ ಇಂಗು.",
+    "ಪ್ರತಿ ಎಸಳಿಗೆ 1/8 ಟೀ ಚಮಚ ಬೆಳ್ಳುಳ್ಳಿ ಪುಡಿ."
+   ]
+  },
+  "sub_ginger": {
+   "options": [
+    "ಪ್ರತಿ ಇಂಚು ಹಸಿ ಶುಂಠಿಗೆ 1/4 ಟೀ ಚಮಚ ಒಣಶುಂಠಿ ಪುಡಿ."
+   ]
+  },
+  "sub_ginger_garlic_paste": {
+   "options": [
+    "ಸಮ ಪ್ರಮಾಣದ ಶುಂಠಿ ಮತ್ತು ಬೆಳ್ಳುಳ್ಳಿಯನ್ನು ಸ್ವಲ್ಪ ನೀರಿನೊಂದಿಗೆ ರುಬ್ಬಿ."
+   ]
+  },
+  "sub_dry_ginger_powder": {
+   "options": [
+    "ಸಣ್ಣಗೆ ತುರಿದ ಹಸಿ ಶುಂಠಿ, ಪ್ರತಿ 1/4 ಟೀ ಚಮಚ ಪುಡಿಗೆ 1 ಟೀ ಚಮಚ."
+   ]
+  },
+  "sub_galangal": {
+   "options": [
+    "ಹಸಿ ಶುಂಠಿಗೆ ಸ್ವಲ್ಪ ಲೈಮ್ ರಸ ಹಿಂಡಿ."
+   ]
+  },
+  "sub_lemongrass": {
+   "options": [
+    "ಲೈಮ್ ಸಿಪ್ಪೆಯ ತುರಿ ಮತ್ತು ಸ್ವಲ್ಪ ಲೈಮ್ ರಸ."
+   ]
+  },
+  "sub_kaffir_lime_leaves": {
+   "options": [
+    "ಲೈಮ್ ಸಿಪ್ಪೆಯ ತುರಿ, 2 ಎಲೆಗಳಿಗೆ 1/2 ಟೀ ಚಮಚ.",
+    "ಒಂದು ಪಲಾವ್ ಎಲೆ ಮತ್ತು ಲೈಮ್ ಸಿಪ್ಪೆಯ ತುರಿ."
+   ]
+  },
+  "sub_tomato": {
+   "options": [
+    "ಟೊಮೆಟೊ ಪೇಸ್ಟ್, ಪ್ರತಿ ಮಧ್ಯಮ ಟೊಮೆಟೊಗೆ 1 ಟೇಬಲ್ ಚಮಚ ಮತ್ತು ಸ್ವಲ್ಪ ನೀರು.",
+    "ಟೊಮೆಟೊ ಇಲ್ಲದೆ ಹುಳಿ ಬುನಾದಿ: ಮೊಸರು ಅಥವಾ ಹುಣಸೆಹಣ್ಣು."
+   ]
+  },
+  "sub_tomato_paste": {
+   "options": [
+    "3 ಹೆಚ್ಚಿದ ಟೊಮೆಟೊಗಳನ್ನು ಗಟ್ಟಿಯಾಗಿ ಗಾಢ ಬಣ್ಣ ಬರುವವರೆಗೆ ಬೇಯಿಸಿ."
+   ]
+  },
+  "sub_cherry_tomato": {
+   "options": [
+    "ಸಾಮಾನ್ಯ ಟೊಮೆಟೊ, ಹೋಳುಗಳಾಗಿ ಕತ್ತರಿಸಿ."
+   ]
+  },
+  "sub_tomato_ketchup": {
+   "options": [
+    "ಟೊಮೆಟೊ ಪೇಸ್ಟ್‌ಗೆ ಸ್ವಲ್ಪ ಸಕ್ಕರೆ ಮತ್ತು ವಿನೆಗರ್."
+   ]
+  },
+  "sub_green_chili": {
+   "options": [
+    "ಪ್ರತಿ ಮೆಣಸಿನಕಾಯಿಗೆ 1/4 ಟೀ ಚಮಚ ಅಚ್ಚ ಖಾರದ ಪುಡಿ.",
+    "ಹಾಲಪೇನೋ, ಕಡಿಮೆ ಖಾರ ಮತ್ತು ಹೆಚ್ಚು ತಿರುಳು."
+   ]
+  },
+  "sub_bird_eye_chili": {
+   "options": [
+    "ಹಸಿಮೆಣಸಿನಕಾಯಿ; ಅಷ್ಟೇ ಖಾರಕ್ಕೆ ಹೆಚ್ಚು ಬಳಸಿ."
+   ]
+  },
+  "sub_jalapeno": {
+   "options": [
+    "ಬೀಜ ತೆಗೆದ ಹಸಿಮೆಣಸಿನಕಾಯಿ."
+   ]
+  },
+  "sub_fresh_red_chili": {
+   "options": [
+    "ಬಿಸಿನೀರಿನಲ್ಲಿ ನೆನೆಸಿದ ಒಣಮೆಣಸಿನಕಾಯಿ."
+   ]
+  },
+  "sub_dried_red_chili": {
+   "options": [
+    "ಪ್ರತಿ ಮೆಣಸಿನಕಾಯಿಗೆ 1/4 ಟೀ ಚಮಚ ಚಿಲ್ಲಿ ಫ್ಲೇಕ್ಸ್."
+   ]
+  },
+  "sub_kashmiri_chili_powder": {
+   "options": [
+    "ಹೆಚ್ಚು ಖಾರವಿಲ್ಲದೆ ಬಣ್ಣಕ್ಕಾಗಿ 3 ಭಾಗ ಪಾಪ್ರಿಕಾ + 1 ಭಾಗ ಅಚ್ಚ ಖಾರದ ಪುಡಿ."
+   ]
+  },
+  "sub_kashmiri_dried_chili": {
+   "options": [
+    "ಬ್ಯಾಡಗಿ ಅಥವಾ ಯಾವುದೇ ಕಡಿಮೆ ಖಾರದ ಒಣಮೆಣಸಿನಕಾಯಿ.",
+    "ಬಣ್ಣಕ್ಕಾಗಿ ಪಾಪ್ರಿಕಾ."
+   ]
+  },
+  "sub_red_chili_powder": {
+   "options": [
+    "ಚಿಲ್ಲಿ ಫ್ಲೇಕ್ಸ್ ನುಣ್ಣಗೆ ಪುಡಿಮಾಡಿ.",
+    "ಕಡಿಮೆ ಖಾರದ ಬಣ್ಣಕ್ಕೆ ಪಾಪ್ರಿಕಾ."
+   ]
+  },
+  "sub_paprika": {
+   "options": [
+    "ಕಾಶ್ಮೀರಿ ಮೆಣಸಿನ ಪುಡಿ."
+   ]
+  },
+  "sub_aleppo_pepper": {
+   "options": [
+    "ಪಾಪ್ರಿಕಾ ಮತ್ತು ಚಿಟಿಕೆ ಚಿಲ್ಲಿ ಫ್ಲೇಕ್ಸ್ ಬೆರೆಸಿ."
+   ]
+  },
+  "sub_gochugaru": {
+   "options": [
+    "ಕಾಶ್ಮೀರಿ ಮೆಣಸಿನ ಪುಡಿಗೆ ಚಿಟಿಕೆ ಚಿಲ್ಲಿ ಫ್ಲೇಕ್ಸ್."
+   ]
+  },
+  "sub_gochujang": {
+   "options": [
+    "ಮಿಸೋ ಅಥವಾ ಡೋಎನ್‌ಜಾಂಗ್‌ಗೆ ಮೆಣಸಿನ ಪುಡಿ ಮತ್ತು ಸ್ವಲ್ಪ ಸಕ್ಕರೆ ಬೆರೆಸಿ."
+   ]
+  },
+  "sub_sriracha": {
+   "options": [
+    "ಚಿಲ್ಲಿ ಗಾರ್ಲಿಕ್ ಸಾಸ್, ಅಥವಾ ಕೆಂಪು ಮೆಣಸಿನಕಾಯಿಯನ್ನು ಬೆಳ್ಳುಳ್ಳಿ, ವಿನೆಗರ್ ಮತ್ತು ಸಕ್ಕರೆಯೊಂದಿಗೆ ರುಬ್ಬಿ."
+   ]
+  },
+  "sub_chili_oil": {
+   "options": [
+    "1/2 ಕಪ್ ಎಣ್ಣೆ ಕಾಯಿಸಿ, 2 ಟೇಬಲ್ ಚಮಚ ಚಿಲ್ಲಿ ಫ್ಲೇಕ್ಸ್ ಮತ್ತು ಜಜ್ಜಿದ ಒಂದು ಬೆಳ್ಳುಳ್ಳಿ ಎಸಳಿನ ಮೇಲೆ ಸುರಿಯಿರಿ."
+   ]
+  },
+  "sub_garam_masala": {
+   "options": [
+    "1 ಚಕ್ಕೆ ತುಂಡು, 6 ಲವಂಗ, 6 ಏಲಕ್ಕಿ, 1 ಟೀ ಚಮಚ ಜೀರಿಗೆ ಮತ್ತು 1 ಟೀ ಚಮಚ ಕಾಳುಮೆಣಸು ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_cumin_powder": {
+   "options": [
+    "ಜೀರಿಗೆಯನ್ನು ಎಣ್ಣೆಯಿಲ್ಲದೆ ಹುರಿದು ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_roasted_cumin_powder": {
+   "options": [
+    "ಜೀರಿಗೆಯನ್ನು ಎಣ್ಣೆಯಿಲ್ಲದೆ ಬಣ್ಣ ಗಾಢವಾಗುವವರೆಗೆ ಹುರಿದು, ನಂತರ ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_coriander_powder": {
+   "options": [
+    "ಧನಿಯಾ (ಕೊತ್ತಂಬರಿ ಬೀಜ) ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_cardamom_powder": {
+   "options": [
+    "ಏಲಕ್ಕಿ ಬೀಜಗಳನ್ನು ಸ್ವಲ್ಪ ಸಕ್ಕರೆಯೊಂದಿಗೆ ಜಜ್ಜಿ ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_green_cardamom": {
+   "options": [
+    "ಪ್ರತಿ 3 ಏಲಕ್ಕಿಗೆ 1/4 ಟೀ ಚಮಚ ಏಲಕ್ಕಿ ಪುಡಿ."
+   ]
+  },
+  "sub_cinnamon_powder": {
+   "options": [
+    "ಚಕ್ಕೆ (ದಾಲ್ಚಿನ್ನಿ) ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_cinnamon_stick": {
+   "options": [
+    "ಪ್ರತಿ ಚಕ್ಕೆ ತುಂಡಿಗೆ 1/2 ಟೀ ಚಮಚ ಚಕ್ಕೆ ಪುಡಿ, ಅಡುಗೆಯ ಕೊನೆಯ ಹಂತದಲ್ಲಿ ಸೇರಿಸಿ."
+   ]
+  },
+  "sub_fennel_powder": {
+   "options": [
+    "ಸೋಂಪು ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_black_pepper": {
+   "options": [
+    "ಕಾಳುಮೆಣಸು ಜಜ್ಜಿ.",
+    "ಬಿಳಿ ಮೆಣಸು, ಸ್ವಲ್ಪ ಕಡಿಮೆ."
+   ]
+  },
+  "sub_white_pepper": {
+   "options": [
+    "ಕಾಳುಮೆಣಸು; ಕಪ್ಪು ಚುಕ್ಕೆಗಳು ಕಾಣುತ್ತವೆ."
+   ]
+  },
+  "sub_asafoetida": {
+   "options": [
+    "ಹಾಕದೆ ಬಿಡಿ; ಸರಿಯೆನಿಸಿದರೆ ಸ್ವಲ್ಪ ಹೆಚ್ಚು ಬೆಳ್ಳುಳ್ಳಿ ಅಥವಾ ಈರುಳ್ಳಿ ಸೇರಿಸಿ."
+   ]
+  },
+  "sub_amchur": {
+   "options": [
+    "ಕೊನೆಯಲ್ಲಿ ನಿಂಬೆರಸ, ಪ್ರತಿ 1/2 ಟೀ ಚಮಚ ಆಮ್‌ಚೂರ್‌ಗೆ 1 ಟೀ ಚಮಚ.",
+    "ಸ್ವಲ್ಪ ಹುಣಸೆ ರಸ."
+   ]
+  },
+  "sub_anardana": {
+   "options": [
+    "ಆಮ್‌ಚೂರ್, ಅರ್ಧದಷ್ಟು.",
+    "ದಾಳಿಂಬೆ ಕಾಕಂಬಿ, ಕೆಲವು ಹನಿಗಳು."
+   ]
+  },
+  "sub_chaat_masala": {
+   "options": [
+    "ಆಮ್‌ಚೂರ್, ಹುರಿದ ಜೀರಿಗೆ ಪುಡಿ, ಕಪ್ಪು ಉಪ್ಪು ಮತ್ತು ಚಿಟಿಕೆ ಕಾಳುಮೆಣಸಿನ ಪುಡಿ ಬೆರೆಸಿ."
+   ]
+  },
+  "sub_black_salt": {
+   "options": [
+    "ಸಾಮಾನ್ಯ ಉಪ್ಪು; ಗಂಧಕದಂತಹ ವಿಶೇಷ ರುಚಿ ಇರುವುದಿಲ್ಲ."
+   ]
+  },
+  "sub_rock_salt": {
+   "options": [
+    "ಸಾಮಾನ್ಯ ಉಪ್ಪು (ಆದರೆ ಉಪವಾಸಕ್ಕೆ ಅಲ್ಲ)."
+   ]
+  },
+  "sub_kasuri_methi": {
+   "options": [
+    "ತಾಜಾ ಮೆಂತ್ಯ ಸೊಪ್ಪು, ಒಂದು ಸಣ್ಣ ಹಿಡಿ.",
+    "ಚಿಟಿಕೆ ಮೆಂತ್ಯ, ಹುರಿದು ಜಜ್ಜಿ."
+   ]
+  },
+  "sub_fenugreek_leaves": {
+   "options": [
+    "ಕಸೂರಿ ಮೇಥಿ, ಪ್ರತಿ ಕಪ್ ತಾಜಾ ಸೊಪ್ಪಿಗೆ 1 ಟೇಬಲ್ ಚಮಚ.",
+    "ಚಿಟಿಕೆ ಮೆಂತ್ಯದೊಂದಿಗೆ ಪಾಲಕ್ ಸೊಪ್ಪು."
+   ]
+  },
+  "sub_curry_leaves": {
+   "options": [
+    "ನಿಜವಾದ ಪರ್ಯಾಯವಿಲ್ಲ; ಹಾಕದೆ ಬಿಡಿ ಅಥವಾ ಪಲಾವ್ ಎಲೆ ಮತ್ತು ಲೈಮ್ ಸಿಪ್ಪೆಯ ತುರಿ ಸೇರಿಸಿ."
+   ]
+  },
+  "sub_coriander_leaves": {
+   "options": [
+    "ಬಣ್ಣಕ್ಕೆ ಪಾರ್ಸ್ಲಿ.",
+    "ಪುದೀನ, ಕಡಿಮೆ ಪ್ರಮಾಣದಲ್ಲಿ."
+   ]
+  },
+  "sub_parsley": {
+   "options": [
+    "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು."
+   ]
+  },
+  "sub_mint_leaves": {
+   "options": [
+    "ಒಣ ಪುದೀನ, ಪ್ರತಿ 1/4 ಕಪ್ ತಾಜಾ ಸೊಪ್ಪಿಗೆ 1 ಟೀ ಚಮಚ."
+   ]
+  },
+  "sub_dried_mint": {
+   "options": [
+    "ತಾಜಾ ಪುದೀನ, 3 ಪಟ್ಟು."
+   ]
+  },
+  "sub_thai_basil": {
+   "options": [
+    "ಪುದೀನ ಮತ್ತು ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು."
+   ]
+  },
+  "sub_dill": {
+   "options": [
+    "ಸೋಂಪಿನ ಸೊಪ್ಪು ಅಥವಾ ಚಿಟಿಕೆ ಸೋಂಪು."
+   ]
+  },
+  "sub_sumac": {
+   "options": [
+    "ನಿಂಬೆ ಸಿಪ್ಪೆಯ ತುರಿಗೆ ಚಿಟಿಕೆ ಉಪ್ಪು.",
+    "ಸ್ವಲ್ಪ ಆಮ್‌ಚೂರ್."
+   ]
+  },
+  "sub_zaatar": {
+   "options": [
+    "ಒಣ ಪುದೀನ, ಎಳ್ಳು, ಸುಮಾಕ್ ಮತ್ತು ಉಪ್ಪು ಬೆರೆಸಿ."
+   ]
+  },
+  "sub_baharat": {
+   "options": [
+    "ಕಾಳುಮೆಣಸು, ಜೀರಿಗೆ, ಧನಿಯಾ, ಚಕ್ಕೆ, ಲವಂಗ ಮತ್ತು ಪಾಪ್ರಿಕಾ ಬೆರೆಸಿ."
+   ]
+  },
+  "sub_five_spice_powder": {
+   "options": [
+    "ಚಕ್ರಮೊಗ್ಗು, ಲವಂಗ, ಚಕ್ಕೆ, ಸೋಂಪು ಮತ್ತು ಸಿಚುವಾನ್ ಮೆಣಸು ಅಥವಾ ಕಾಳುಮೆಣಸು ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_sichuan_peppercorns": {
+   "options": [
+    "ಕಾಳುಮೆಣಸು ಮತ್ತು ನಿಂಬೆ ಸಿಪ್ಪೆಯ ತುರಿ; ನಾಲಿಗೆ ಜುಮ್ಮೆನಿಸುವುದಿಲ್ಲ."
+   ]
+  },
+  "sub_saffron": {
+   "options": [
+    "ಬಣ್ಣಕ್ಕೆ ಚಿಟಿಕೆ ಅರಿಶಿನ (ರುಚಿ ಬೇರೆ)."
+   ]
+  },
+  "sub_kewra_water": {
+   "options": [
+    "ಗುಲಾಬಿ ಜಲ, ಅರ್ಧದಷ್ಟು."
+   ]
+  },
+  "sub_rose_water": {
+   "options": [
+    "ಕೇವ್ಡಾ ಜಲ, ಅರ್ಧದಷ್ಟು.",
+    "ಪರಿಮಳಕ್ಕೆ ಏಲಕ್ಕಿ ಪುಡಿ."
+   ]
+  },
+  "sub_orange_blossom_water": {
+   "options": [
+    "ಗುಲಾಬಿ ಜಲ, ಅರ್ಧದಷ್ಟು."
+   ]
+  },
+  "sub_vanilla_extract": {
+   "options": [
+    "ಚಿಟಿಕೆ ಏಲಕ್ಕಿ ಪುಡಿ."
+   ]
+  },
+  "sub_lemon_juice": {
+   "options": [
+    "ಲೈಮ್ ರಸ.",
+    "ಬಿಳಿ ವಿನೆಗರ್, ಅರ್ಧದಷ್ಟು."
+   ]
+  },
+  "sub_lime_juice": {
+   "options": [
+    "ನಿಂಬೆರಸ."
+   ]
+  },
+  "sub_lemon": {
+   "options": [
+    "ಲೈಮ್."
+   ]
+  },
+  "sub_lime": {
+   "options": [
+    "ನಿಂಬೆಹಣ್ಣು."
+   ]
+  },
+  "sub_tamarind_paste": {
+   "options": [
+    "ನಿಂಬೆ ಗಾತ್ರದ ಹುಣಸೆಹಣ್ಣನ್ನು 1/2 ಕಪ್ ಬಿಸಿನೀರಿನಲ್ಲಿ ನೆನೆಸಿ, ಕಿವುಚಿ ಸೋಸಿ.",
+    "ಚಿಟಿಕೆ ಬೆಲ್ಲದೊಂದಿಗೆ ನಿಂಬೆರಸ."
+   ]
+  },
+  "sub_tamarind": {
+   "options": [
+    "ಹುಣಸೆ ಪೇಸ್ಟ್, ಪ್ರತಿ ನಿಂಬೆ ಗಾತ್ರದ ಉಂಡೆಗೆ 1 ಟೇಬಲ್ ಚಮಚ."
+   ]
+  },
+  "sub_kokum": {
+   "options": [
+    "ಸ್ವಲ್ಪ ಹುಣಸೆ ಪೇಸ್ಟ್.",
+    "ಆಮ್‌ಚೂರ್."
+   ]
+  },
+  "sub_kudampuli": {
+   "options": [
+    "ಹುಣಸೆ ಪೇಸ್ಟ್.",
+    "ಕೋಕಂ (ಪುನರ್ಪುಳಿ)."
+   ]
+  },
+  "sub_raw_mango": {
+   "options": [
+    "ಹುಳಿಗಾಗಿ ಆಮ್‌ಚೂರ್ ಮತ್ತು ಸ್ವಲ್ಪ ಹುಣಸೆಹಣ್ಣು."
+   ]
+  },
+  "sub_pomegranate_molasses": {
+   "options": [
+    "ಸ್ವಲ್ಪ ಜೇನುತುಪ್ಪದೊಂದಿಗೆ ಹುಣಸೆ ಪೇಸ್ಟ್."
+   ]
+  },
+  "sub_white_vinegar": {
+   "options": [
+    "ರೈಸ್ ವಿನೆಗರ್.",
+    "ನಿಂಬೆರಸ."
+   ]
+  },
+  "sub_rice_vinegar": {
+   "options": [
+    "ಸ್ವಲ್ಪ ನೀರು ಮತ್ತು ಚಿಟಿಕೆ ಸಕ್ಕರೆ ಬೆರೆಸಿ ತೆಳುವಾಗಿಸಿದ ಬಿಳಿ ವಿನೆಗರ್."
+   ]
+  },
+  "sub_black_vinegar": {
+   "options": [
+    "ರೈಸ್ ವಿನೆಗರ್‌ಗೆ ಕೆಲವು ಹನಿ ಸೋಯಾ ಸಾಸ್ ಮತ್ತು ಚಿಟಿಕೆ ಸಕ್ಕರೆ."
+   ]
+  },
+  "sub_mirin": {
+   "options": [
+    "ಸಕ್ಕರೆ ಬೆರೆಸಿದ ರೈಸ್ ವಿನೆಗರ್, ಪ್ರತಿ ಟೇಬಲ್ ಚಮಚ ಮಿರಿನ್‌ಗೆ 1 ಟೇಬಲ್ ಚಮಚ + 1 ಟೀ ಚಮಚ."
+   ]
+  },
+  "sub_sake": {
+   "options": [
+    "ಶಾಓಶಿಂಗ್ ವೈನ್, ಅಥವಾ ಚಿಟಿಕೆ ಸಕ್ಕರೆ ಬೆರೆಸಿದ ನೀರು."
+   ]
+  },
+  "sub_shaoxing_wine": {
+   "options": [
+    "ಹಾಕದೆ ಬಿಟ್ಟು ಸ್ವಲ್ಪ ಸ್ಟಾಕ್ ಮತ್ತು ಚಿಟಿಕೆ ಸಕ್ಕರೆ ಸೇರಿಸಿ (ಮದ್ಯವಿಲ್ಲದೆ).",
+    "ಸಾಕೇ."
+   ]
+  },
+  "sub_soy_sauce": {
+   "options": [
+    "ಗ್ಲುಟೆನ್ ಇಲ್ಲದೆ: ತಮಾರಿ.",
+    "ಉಪ್ಪು, ಬಣ್ಣಕ್ಕೆ ಸ್ವಲ್ಪ ಡಾರ್ಕ್ ಸೋಯಾ."
+   ]
+  },
+  "sub_dark_soy_sauce": {
+   "options": [
+    "ಸ್ವಲ್ಪ ಕಂದು ಸಕ್ಕರೆ ಬೆರೆಸಿದ ಸೋಯಾ ಸಾಸ್."
+   ]
+  },
+  "sub_fish_sauce": {
+   "options": [
+    "ಸಸ್ಯಾಹಾರಿ: ಚಿಟಿಕೆ ಉಪ್ಪಿನೊಂದಿಗೆ ಸೋಯಾ ಸಾಸ್."
+   ]
+  },
+  "sub_oyster_sauce": {
+   "options": [
+    "ಸಸ್ಯಾಹಾರಿ: ಹೊಯ್ಸಿನ್ ಅಥವಾ ಸ್ವಲ್ಪ ಸಕ್ಕರೆ ಬೆರೆಸಿದ ಸೋಯಾ ಸಾಸ್."
+   ]
+  },
+  "sub_hoisin_sauce": {
+   "options": [
+    "ಸೋಯಾ ಸಾಸ್, ಜೇನುತುಪ್ಪ, ಬೆಳ್ಳುಳ್ಳಿ ಮತ್ತು ಸ್ವಲ್ಪ ಪೀನಟ್ ಬಟರ್."
+   ]
+  },
+  "sub_doubanjiang": {
+   "options": [
+    "ಚಿಲ್ಲಿ ಫ್ಲೇಕ್ಸ್ ಬೆರೆಸಿದ ಮಿಸೋ."
+   ]
+  },
+  "sub_doenjang": {
+   "options": [
+    "ಮಿಸೋ."
+   ]
+  },
+  "sub_miso": {
+   "options": [
+    "ಡೋಎನ್‌ಜಾಂಗ್."
+   ]
+  },
+  "sub_shrimp_paste": {
+   "options": [
+    "ಸ್ವಲ್ಪ ಫಿಶ್ ಸಾಸ್."
+   ]
+  },
+  "sub_dashi": {
+   "options": [
+    "ಕೊಂಬು ಮತ್ತು ಬೊನಿಟೊ ಚೂರುಗಳನ್ನು ಬಿಸಿನೀರಿನಲ್ಲಿ 10 ನಿಮಿಷ ನೆನೆಸಿ.",
+    "ಸಸ್ಯಾಹಾರಿ: ಕೊಂಬು ಮತ್ತು ಒಣ ಶಿಟಾಕೆ ಅಣಬೆಯನ್ನು ನೀರಿನಲ್ಲಿ ನೆನೆಸಿ."
+   ]
+  },
+  "sub_chicken_stock": {
+   "options": [
+    "ತರಕಾರಿ ಸ್ಟಾಕ್.",
+    "ಚಿಟಿಕೆ ಉಪ್ಪು ಮತ್ತು ಬಾಡಿಸಿದ ಈರುಳ್ಳಿ ಸೇರಿಸಿದ ನೀರು."
+   ]
+  },
+  "sub_vegetable_stock": {
+   "options": [
+    "ಈರುಳ್ಳಿ, ಕ್ಯಾರೆಟ್, ಸೆಲರಿ ಮತ್ತು ಒಂದು ಪಲಾವ್ ಎಲೆಯನ್ನು ನೀರಿನಲ್ಲಿ 30 ನಿಮಿಷ ಕುದಿಸಿ."
+   ]
+  },
+  "sub_sesame_oil": {
+   "options": [
+    "ಸ್ವಲ್ಪ ಹುರಿದ ಎಳ್ಳಿನ ಪೇಸ್ಟ್ ಬೆರೆಸಿದ ಸಾಮಾನ್ಯ ಎಣ್ಣೆ."
+   ]
+  },
+  "sub_toasted_sesame_oil": {
+   "options": [
+    "ಎಳ್ಳು ಹುರಿದು ಸಾಮಾನ್ಯ ಎಣ್ಣೆಯೊಂದಿಗೆ ರುಬ್ಬಿ."
+   ]
+  },
+  "sub_mustard_oil": {
+   "options": [
+    "ಚಿಟಿಕೆ ಸಾಸಿವೆ ಪುಡಿ ಬೆರೆಸಿದ ಸಾಮಾನ್ಯ ಎಣ್ಣೆ."
+   ]
+  },
+  "sub_coconut_oil": {
+   "options": [
+    "ಸಾಮಾನ್ಯ ಎಣ್ಣೆ; ದಕ್ಷಿಣ ಭಾರತದ ಅಡುಗೆಗಳ ಘಮ ಸ್ವಲ್ಪ ಕಡಿಮೆಯಾಗುತ್ತದೆ."
+   ]
+  },
+  "sub_olive_oil": {
+   "options": [
+    "ಸಾಮಾನ್ಯ ಎಣ್ಣೆ."
+   ]
+  },
+  "sub_groundnut_oil": {
+   "options": [
+    "ಸಾಮಾನ್ಯ ಎಣ್ಣೆ."
+   ]
+  },
+  "sub_tahini": {
+   "options": [
+    "ಹುರಿದ ಎಳ್ಳನ್ನು ಸ್ವಲ್ಪ ಎಣ್ಣೆಯೊಂದಿಗೆ ರುಬ್ಬಿ."
+   ]
+  },
+  "sub_peanut_butter": {
+   "options": [
+    "ಹುರಿದ ಕಡಲೆಕಾಯಿ ಬೀಜವನ್ನು ಚಿಟಿಕೆ ಉಪ್ಪಿನೊಂದಿಗೆ ರುಬ್ಬಿ."
+   ]
+  },
+  "sub_jaggery": {
+   "options": [
+    "ಕಂದು ಸಕ್ಕರೆ.",
+    "ತಾಳೆ ಬೆಲ್ಲ."
+   ]
+  },
+  "sub_palm_sugar": {
+   "options": [
+    "ಬೆಲ್ಲ.",
+    "ಕಂದು ಸಕ್ಕರೆ."
+   ]
+  },
+  "sub_brown_sugar": {
+   "options": [
+    "ಸ್ವಲ್ಪ ಬೆಲ್ಲ ಬೆರೆಸಿದ ಸಕ್ಕರೆ."
+   ]
+  },
+  "sub_powdered_sugar": {
+   "options": [
+    "ಪ್ರತಿ ಕಪ್ ಸಕ್ಕರೆಗೆ 1 ಟೀ ಚಮಚ ಕಾರ್ನ್‌ಫ್ಲೋರ್ ಸೇರಿಸಿ ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_honey": {
+   "options": [
+    "ಬೆಲ್ಲದ ಪಾಕ: ಸ್ವಲ್ಪ ನೀರಿನಲ್ಲಿ ಬೆಲ್ಲ ಕರಗಿಸಿ."
+   ]
+  },
+  "sub_maida": {
+   "options": [
+    "ಗೋಧಿ ಹಿಟ್ಟು, ಆದರೆ ಸ್ವಲ್ಪ ಗಟ್ಟಿಯಾಗುತ್ತದೆ."
+   ]
+  },
+  "sub_atta": {
+   "options": [
+    "ಅರ್ಧ ಮೈದಾ, ಅರ್ಧ ಗೋಧಿ ಹಿಟ್ಟು."
+   ]
+  },
+  "sub_besan": {
+   "options": [
+    "ಹುರಿಗಡಲೆ ಅಥವಾ ಹುರಿದ ಕಡಲೆಬೇಳೆಯನ್ನು ನುಣ್ಣಗೆ ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_rice_flour": {
+   "options": [
+    "ನೆನೆಸಿ ಒಣಗಿಸಿದ ಅಕ್ಕಿಯನ್ನು ನುಣ್ಣಗೆ ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_semolina": {
+   "options": [
+    "ಗೋಧಿ ನುಚ್ಚು, ಸ್ವಲ್ಪ ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_cornstarch": {
+   "options": [
+    "ಅಕ್ಕಿ ಹಿಟ್ಟು ಅಥವಾ ಟಪಿಯೋಕಾ ಸ್ಟಾರ್ಚ್.",
+    "ಮೈದಾ, ಎರಡು ಪಟ್ಟು."
+   ]
+  },
+  "sub_tapioca_starch": {
+   "options": [
+    "ಕಾರ್ನ್‌ಫ್ಲೋರ್."
+   ]
+  },
+  "sub_baking_soda": {
+   "options": [
+    "ಬೇಕಿಂಗ್ ಪೌಡರ್, ಮೂರು ಪಟ್ಟು."
+   ]
+  },
+  "sub_baking_powder": {
+   "options": [
+    "ಪ್ರತಿ 1 ಟೀ ಚಮಚಕ್ಕೆ 1/4 ಟೀ ಚಮಚ ಅಡುಗೆ ಸೋಡಾ + 1/2 ಟೀ ಚಮಚ ನಿಂಬೆರಸ."
+   ]
+  },
+  "sub_dry_yeast": {
+   "options": [
+    "ರೊಟ್ಟಿಗಳಿಗೆ: ಮೊಸರು ಮತ್ತು ಚಿಟಿಕೆ ಅಡುಗೆ ಸೋಡಾ."
+   ]
+  },
+  "sub_breadcrumbs": {
+   "options": [
+    "ಬಿಳಿ ಬ್ರೆಡ್ ಸುಟ್ಟು ಪುಡಿಮಾಡಿ.",
+    "ಮೇಲ್ಪದರಕ್ಕೆ ಚಿರೋಟಿ ರವೆ."
+   ]
+  },
+  "sub_basmati_rice": {
+   "options": [
+    "ಯಾವುದೇ ಉದ್ದ ಕಾಳಿನ ಅಕ್ಕಿ.",
+    "ಜಾಸ್ಮಿನ್ ಅಕ್ಕಿ, ಹೆಚ್ಚು ಮೆತ್ತಗೆ."
+   ]
+  },
+  "sub_jasmine_rice": {
+   "options": [
+    "ಬಾಸ್ಮತಿ ಅಕ್ಕಿ."
+   ]
+  },
+  "sub_sushi_rice": {
+   "options": [
+    "ಗಿಡ್ಡ ಕಾಳಿನ ಸುವಾಸನೆಯ ಅಕ್ಕಿ."
+   ]
+  },
+  "sub_sona_masoori_rice": {
+   "options": [
+    "ಯಾವುದೇ ಮಧ್ಯಮ ಕಾಳಿನ ಅಕ್ಕಿ."
+   ]
+  },
+  "sub_idli_rice": {
+   "options": [
+    "ಯಾವುದೇ ಕುಸುಬಲಕ್ಕಿ (ಉಸಿನಕ್ಕಿ)."
+   ]
+  },
+  "sub_rice_noodles": {
+   "options": [
+    "ಅಕ್ಕಿ ಶಾವಿಗೆ.",
+    "ಗ್ಲಾಸ್ ನೂಡಲ್ಸ್."
+   ]
+  },
+  "sub_hakka_noodles": {
+   "options": [
+    "ಎಗ್ ನೂಡಲ್ಸ್."
+   ]
+  },
+  "sub_egg_noodles": {
+   "options": [
+    "ಹಕ್ಕಾ ನೂಡಲ್ಸ್ (ಮೊಟ್ಟೆ ಇಲ್ಲದ್ದು)."
+   ]
+  },
+  "sub_toor_dal": {
+   "options": [
+    "ಮಸೂರ್ ಬೇಳೆ, ಬೇಗ ಬೇಯುತ್ತದೆ.",
+    "ಹೆಸರುಬೇಳೆ."
+   ]
+  },
+  "sub_masoor_dal": {
+   "options": [
+    "ತೊಗರಿಬೇಳೆ, ಬೇಯಲು ಹೆಚ್ಚು ಸಮಯ ಬೇಕು."
+   ]
+  },
+  "sub_chana_dal": {
+   "options": [
+    "ಹಳದಿ ಒಡೆದ ಬಟಾಣಿ."
+   ]
+  },
+  "sub_chickpeas": {
+   "options": [
+    "ಡಬ್ಬಿಯ ಕಡಲೆಕಾಳು, ನೀರು ಬಸಿದು."
+   ]
+  },
+  "sub_canned_chickpeas": {
+   "options": [
+    "ಒಣ ಕಡಲೆಕಾಳನ್ನು ರಾತ್ರಿಯಿಡೀ ನೆನೆಸಿ ಕುಕ್ಕರ್‌ನಲ್ಲಿ ಬೇಯಿಸಿ."
+   ]
+  },
+  "sub_rajma": {
+   "options": [
+    "ಅಲಸಂದೆ ಕಾಳು."
+   ]
+  },
+  "sub_pav": {
+   "options": [
+    "ಬರ್ಗರ್ ಬನ್.",
+    "ಬಿಳಿ ಬ್ರೆಡ್."
+   ]
+  },
+  "sub_burger_buns": {
+   "options": [
+    "ಮೆತ್ತನೆಯ ಪಾವ್ ಬನ್."
+   ]
+  },
+  "sub_pita_bread": {
+   "options": [
+    "ಮೆತ್ತನೆಯ ಚಪಾತಿ."
+   ]
+  },
+  "sub_chicken_thigh": {
+   "options": [
+    "ಚಿಕನ್ ಬ್ರೆಸ್ಟ್; ಸ್ವಲ್ಪ ಕಡಿಮೆ ಬೇಯಿಸಿ."
+   ]
+  },
+  "sub_chicken_breast": {
+   "options": [
+    "ಚಿಕನ್ ತೊಡೆ ಭಾಗ; ಹೆಚ್ಚು ರಸಭರಿತ."
+   ]
+  },
+  "sub_mutton": {
+   "options": [
+    "ಕುರಿಮರಿ ಮಾಂಸ.",
+    "ಸಸ್ಯಾಹಾರಿ: ಹಲಸಿನಕಾಯಿ ಅಥವಾ ಅಣಬೆ."
+   ]
+  },
+  "sub_lamb": {
+   "options": [
+    "ಮಟನ್, ಹೆಚ್ಚು ಹೊತ್ತು ಬೇಯಿಸಿ."
+   ]
+  },
+  "sub_mutton_mince": {
+   "options": [
+    "ಕುರಿಮರಿ ಕೀಮಾ."
+   ]
+  },
+  "sub_lamb_mince": {
+   "options": [
+    "ಮಟನ್ ಕೀಮಾ.",
+    "ಚಿಕನ್ ಕೀಮಾ."
+   ]
+  },
+  "sub_beef_mince": {
+   "options": [
+    "ಕುರಿಮರಿ ಕೀಮಾ.",
+    "ಚಿಕನ್ ಕೀಮಾ."
+   ]
+  },
+  "sub_pork_mince": {
+   "options": [
+    "ಸ್ವಲ್ಪ ಎಣ್ಣೆ ಸೇರಿಸಿದ ಚಿಕನ್ ಕೀಮಾ."
+   ]
+  },
+  "sub_pork_belly": {
+   "options": [
+    "ಚರ್ಮ ಸಹಿತ ಚಿಕನ್ ತೊಡೆ ಭಾಗ."
+   ]
+  },
+  "sub_prawns": {
+   "options": [
+    "ತುಂಡುಗಳಾಗಿ ಕತ್ತರಿಸಿದ ಗಟ್ಟಿ ಬಿಳಿ ಮೀನು.",
+    "ಸಸ್ಯಾಹಾರಿ: ಪನೀರ್ ಅಥವಾ ಟೋಫು."
+   ]
+  },
+  "sub_surmai": {
+   "options": [
+    "ಬಂಗುಡೆ ಅಥವಾ ಕಾಡ್‌ನಂತಹ ಯಾವುದೇ ಗಟ್ಟಿ ಮೀನು."
+   ]
+  },
+  "sub_rohu": {
+   "options": [
+    "ಕ್ಯಾಟ್‌ಫಿಶ್ ಅಥವಾ ಯಾವುದೇ ಸಿಹಿನೀರಿನ ಮೀನು."
+   ]
+  },
+  "sub_pomfret": {
+   "options": [
+    "ಸ್ನ್ಯಾಪರ್ (ಕೆಂಪು ಮೀನು)."
+   ]
+  },
+  "sub_hilsa": {
+   "options": [
+    "ಬಂಗುಡೆ."
+   ]
+  },
+  "sub_tofu": {
+   "options": [
+    "ಪನೀರ್."
+   ]
+  },
+  "sub_silken_tofu": {
+   "options": [
+    "ಸಾಮಾನ್ಯ ಟೋಫು, ರುಬ್ಬಿ."
+   ]
+  },
+  "sub_eggplant": {
+   "options": [
+    "ಜುಕಿನಿ."
+   ]
+  },
+  "sub_bottle_gourd": {
+   "options": [
+    "ಜುಕಿನಿ.",
+    "ಬೂದುಗುಂಬಳ."
+   ]
+  },
+  "sub_raw_papaya": {
+   "options": [
+    "ಎಲೆಕೋಸು ಅಥವಾ ಸೋರೆಕಾಯಿ."
+   ]
+  },
+  "sub_raw_banana": {
+   "options": [
+    "ಆಲೂಗಡ್ಡೆ.",
+    "ಪ್ಲಾಂಟೈನ್ (ದೊಡ್ಡ ಬಾಳೆಕಾಯಿ)."
+   ]
+  },
+  "sub_plantain": {
+   "options": [
+    "ಬಾಳೆಕಾಯಿ."
+   ]
+  },
+  "sub_sweet_potato": {
+   "options": [
+    "ಸಿಹಿ ಕುಂಬಳಕಾಯಿ."
+   ]
+  },
+  "sub_spinach": {
+   "options": [
+    "ದಂಟಿನ ಸೊಪ್ಪು (ಹರಿವೆ)."
+   ]
+  },
+  "sub_gai_lan": {
+   "options": [
+    "ಬ್ರೊಕೊಲಿ ದಂಟು ಅಥವಾ ಬೊಕ್ ಚೋಯ್."
+   ]
+  },
+  "sub_napa_cabbage": {
+   "options": [
+    "ಸಾಮಾನ್ಯ ಎಲೆಕೋಸು."
+   ]
+  },
+  "sub_shiitake": {
+   "options": [
+    "ಅಣಬೆ."
+   ]
+  },
+  "sub_dried_shiitake": {
+   "options": [
+    "ತಾಜಾ ಶಿಟಾಕೆ ಅಣಬೆ."
+   ]
+  },
+  "sub_bean_sprouts": {
+   "options": [
+    "ಮೊಳಕೆ ಬರಿಸಿದ ಹೆಸರುಕಾಳು."
+   ]
+  },
+  "sub_kimchi": {
+   "options": [
+    "ತಕ್ಷಣದ ಉಪ್ಪಿನಕಾಯಿ: ನಾಪಾ ಎಲೆಕೋಸು, ಗೋಚುಗಾರು, ಬೆಳ್ಳುಳ್ಳಿ, ಉಪ್ಪು ಮತ್ತು ವಿನೆಗರ್."
+   ]
+  },
+  "sub_bulgur": {
+   "options": [
+    "ಗೋಧಿ ನುಚ್ಚು."
+   ]
+  },
+  "sub_broken_wheat": {
+   "options": [
+    "ಬುಲ್ಗರ್."
+   ]
+  },
+  "sub_phyllo_dough": {
+   "options": [
+    "ತುಂಬಾ ತೆಳುವಾಗಿ ಲಟ್ಟಿಸಿದ ಮೈದಾ ಹಿಟ್ಟು."
+   ]
+  },
+  "sub_cashews": {
+   "options": [
+    "ನೆನೆಸಿ ಸಿಪ್ಪೆ ತೆಗೆದ ಬಾದಾಮಿ.",
+    "ಕರ್ಬೂಜ ಬೀಜ."
+   ]
+  },
+  "sub_almonds": {
+   "options": [
+    "ಗೋಡಂಬಿ."
+   ]
+  },
+  "sub_pistachios": {
+   "options": [
+    "ಬಾದಾಮಿ."
+   ]
+  },
+  "sub_pine_nuts": {
+   "options": [
+    "ಚಾರೋಳಿ ಅಥವಾ ಸೂರ್ಯಕಾಂತಿ ಬೀಜ."
+   ]
+  },
+  "sub_chironji": {
+   "options": [
+    "ಹೆಚ್ಚಿದ ಬಾದಾಮಿ."
+   ]
+  },
+  "sub_poppy_seeds": {
+   "options": [
+    "ಕರ್ಬೂಜ ಬೀಜ ಅಥವಾ ಗೋಡಂಬಿ ಪೇಸ್ಟ್."
+   ]
+  },
+  "sub_melon_seeds": {
+   "options": [
+    "ಗೋಡಂಬಿ."
+   ]
+  },
+  "sub_walnuts": {
+   "options": [
+    "ಪೆಕಾನ್ ಅಥವಾ ಬಾದಾಮಿ."
+   ]
+  },
+  "sub_raisins": {
+   "options": [
+    "ಹೆಚ್ಚಿದ ಖರ್ಜೂರ."
+   ]
+  },
+  "sub_dates": {
+   "options": [
+    "ಒಣದ್ರಾಕ್ಷಿ."
+   ]
+  },
+  "sub_sabudana": {
+   "options": [
+    "ಉಪವಾಸಕ್ಕೆ ಹತ್ತಿರದ ಪರ್ಯಾಯವಿಲ್ಲ; ಟಪಿಯೋಕಾ ಮುತ್ತುಗಳು ಮತ್ತು ಸಬ್ಬಕ್ಕಿ ಒಂದೇ."
+   ]
+  },
+  "sub_biryani_masala": {
+   "options": [
+    "ಹೆಚ್ಚುವರಿ ಜಾಪತ್ರೆ ಮತ್ತು ಜಾಯಿಕಾಯಿ ಸೇರಿಸಿದ ಗರಂ ಮಸಾಲೆ."
+   ]
+  },
+  "sub_sambar_powder": {
+   "options": [
+    "ಧನಿಯಾ, ಕಡಲೆಬೇಳೆ, ಒಣಮೆಣಸಿನಕಾಯಿ, ಮೆಂತ್ಯ ಮತ್ತು ಕರಿಬೇವು ಹುರಿದು ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_rasam_powder": {
+   "options": [
+    "ಧನಿಯಾ, ಜೀರಿಗೆ, ಕಾಳುಮೆಣಸು ಮತ್ತು ಒಣಮೆಣಸಿನಕಾಯಿ ಹುರಿದು ಪುಡಿಮಾಡಿ."
+   ]
+  },
+  "sub_pav_bhaji_masala": {
+   "options": [
+    "ಆಮ್‌ಚೂರ್ ಮತ್ತು ಕಾಶ್ಮೀರಿ ಮೆಣಸಿನ ಪುಡಿ ಬೆರೆಸಿದ ಗರಂ ಮಸಾಲೆ."
+   ]
+  },
+  "sub_chole_masala": {
+   "options": [
+    "ಆಮ್‌ಚೂರ್ ಮತ್ತು ಅನಾರ್‌ದಾನಾ ಬೆರೆಸಿದ ಗರಂ ಮಸಾಲೆ."
+   ]
+  },
+  "sub_curry_powder": {
+   "options": [
+    "ಅರಿಶಿನ, ಧನಿಯಾ ಪುಡಿ, ಜೀರಿಗೆ ಪುಡಿ ಮತ್ತು ಅಚ್ಚ ಖಾರದ ಪುಡಿ ಬೆರೆಸಿ."
+   ]
+  },
+  "sub_japanese_curry_roux": {
+   "options": [
+    "2 ಟೇಬಲ್ ಚಮಚ ಬೆಣ್ಣೆಯನ್ನು 2 ಟೇಬಲ್ ಚಮಚ ಮೈದಾ ಮತ್ತು 1 ಟೇಬಲ್ ಚಮಚ ಕರಿ ಪುಡಿಯೊಂದಿಗೆ ಬೇಯಿಸಿ."
+   ]
+  },
+  "sub_green_curry_paste": {
+   "options": [
+    "ಹಸಿಮೆಣಸಿನಕಾಯಿ, ಲೆಮನ್‌ಗ್ರಾಸ್, ಬೆಳ್ಳುಳ್ಳಿ, ಸಣ್ಣ ಈರುಳ್ಳಿ, ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಮತ್ತು ಶುಂಠಿ ರುಬ್ಬಿ."
+   ]
+  },
+  "sub_red_curry_paste": {
+   "options": [
+    "ನೆನೆಸಿದ ಒಣಮೆಣಸಿನಕಾಯಿ, ಲೆಮನ್‌ಗ್ರಾಸ್, ಬೆಳ್ಳುಳ್ಳಿ, ಸಣ್ಣ ಈರುಳ್ಳಿ ಮತ್ತು ಶುಂಠಿ ರುಬ್ಬಿ."
+   ]
+  },
+  "sub_panch_phoron": {
+   "options": [
+    "ಸಮ ಪ್ರಮಾಣದ ಜೀರಿಗೆ, ಸೋಂಪು, ಸಾಸಿವೆ, ಕರಿಜೀರಿಗೆ (ಕಲೋಂಜಿ) ಮತ್ತು ಮೆಂತ್ಯ ಬೆರೆಸಿ."
+   ]
+  },
+  "sub_pandan_leaves": {
+   "options": [
+    "ಕೆಲವು ಹನಿ ವೆನಿಲ್ಲಾ ಎಸೆನ್ಸ್."
+   ]
+  },
+  "sub_banana_leaf": {
+   "options": [
+    "ಸುತ್ತಲು ಬಟರ್ ಪೇಪರ್ ಅಥವಾ ಫಾಯಿಲ್."
+   ]
+  },
+  "sub_bamboo_shoot": {
+   "options": [
+    "ಕುರುಕಲುತನಕ್ಕೆ ವಾಟರ್ ಚೆಸ್ಟ್‌ನಟ್ (ಸಿಂಗಾಡ)."
+   ]
+  },
+  "sub_water_chestnut": {
+   "options": [
+    "ಮೂಲಂಗಿ, ಸಣ್ಣ ತುಂಡುಗಳಾಗಿ."
+   ]
+  },
+  "sub_worcestershire_sauce": {
+   "options": [
+    "ಸೋಯಾ ಸಾಸ್, ಹುಣಸೆ ಪೇಸ್ಟ್ ಮತ್ತು ಸ್ವಲ್ಪ ಸಕ್ಕರೆ."
+   ]
+  },
+  "sub_agar_agar": {
+   "options": [
+    "ಮೆತ್ತಗೆ ಗಟ್ಟಿಯಾಗುವ ಪುಡ್ಡಿಂಗ್‌ಗಳಿಗೆ ಕಾರ್ನ್‌ಫ್ಲೋರ್ (ಗಟ್ಟಿಯಾಗಿ ಕಟ್ಟುವುದಿಲ್ಲ)."
+   ]
+  },
+  "sub_sweet_bean_sauce": {
+   "options": [
+    "ಹೊಯ್ಸಿನ್ ಸಾಸ್."
+   ]
+  },
+  "sub_mango_pickle": {
+   "options": [
+    "ನಿಂಬೆಕಾಯಿ ಉಪ್ಪಿನಕಾಯಿ ಅಥವಾ ಯಾವುದೇ ಮಸಾಲೆ ಉಪ್ಪಿನಕಾಯಿ."
+   ]
+  }
+ },
+ "collections": {
+  "diwali": {
+   "title": "ದೀಪಾವಳಿ ಹಬ್ಬದೂಟ",
+   "description": "ದೀಪಗಳ ಹಬ್ಬಕ್ಕೆ ಸಿಹಿತಿಂಡಿ, ಕುರುಕಲು ತಿಂಡಿ ಮತ್ತು ಸಮೃದ್ಧ ಕರಿಗಳು."
+  },
+  "holi": {
+   "title": "ಹೋಳಿ ತಿನಿಸುಗಳು",
+   "description": "ವಸಂತದ ಹಬ್ಬಕ್ಕೆ ಠಂಡಾಯಿ, ಗುಜಿಯಾ ಮತ್ತು ಬಣ್ಣಬಣ್ಣದ ತಿಂಡಿಗಳು."
+  },
+  "navratri": {
+   "title": "ನವರಾತ್ರಿ ಉಪವಾಸ",
+   "description": "ಒಂಬತ್ತು ರಾತ್ರಿಗಳಿಗೆ ಧಾನ್ಯವಿಲ್ಲದ, ಈರುಳ್ಳಿ ಇಲ್ಲದ ಅಡುಗೆಗಳು."
+  },
+  "ramadan": {
+   "title": "ಇಫ್ತಾರ್ ಮೇಜು",
+   "description": "ರಂಜಾನ್‌ನಲ್ಲಿ ಉಪವಾಸ ಮುರಿಯಲು ತಿನಿಸುಗಳು."
+  },
+  "eid": {
+   "title": "ಈದ್ ಹಬ್ಬದೂಟ",
+   "description": "ಈದ್ ಆಚರಣೆಗೆ ಬಿರಿಯಾನಿ, ಕಬಾಬ್ ಮತ್ತು ಸಿಹಿತಿಂಡಿಗಳು."
+  },
+  "lunar-new-year": {
+   "title": "ಚಾಂದ್ರಮಾನ ಹೊಸ ವರ್ಷ",
+   "description": "ಹೊಸ ವರ್ಷಕ್ಕೆ ಡಂಪ್ಲಿಂಗ್, ನೂಡಲ್ಸ್ ಮತ್ತು ಶುಭ ತರುವ ತಿನಿಸುಗಳು."
+  },
+  "christmas": {
+   "title": "ಕ್ರಿಸ್‌ಮಸ್ ಮೇಜು",
+   "description": "ರೋಸ್ಟ್‌ಗಳು, ಕೇಕ್‌ಗಳು ಮತ್ತು ಹಬ್ಬದ ಬೇಕ್ ತಿನಿಸುಗಳು."
+  },
+  "nowruz": {
+   "title": "ನವರೋಜ್",
+   "description": "ಪರ್ಷಿಯನ್ ಹೊಸ ವರ್ಷಕ್ಕೆ ಸೊಪ್ಪು ತುಂಬಿದ ತಿನಿಸುಗಳು."
+  },
+  "onam": {
+   "title": "ಓಣಂ ಸದ್ಯ",
+   "description": "ಬಾಳೆ ಎಲೆಯ ಮೇಲೆ ಕೇರಳದ ಸುಗ್ಗಿ ಹಬ್ಬದೂಟದ ಅಡುಗೆಗಳು."
+  },
+  "durga-puja": {
+   "title": "ದುರ್ಗಾ ಪೂಜೆ",
+   "description": "ಭೋಗದಿಂದ ಸಿಹಿತಿಂಡಿಗಳವರೆಗೆ ಬಂಗಾಳಿ ಹಬ್ಬದ ಮೆಚ್ಚಿನ ತಿನಿಸುಗಳು."
+  },
+  "ganesh-chaturthi": {
+   "title": "ಗಣೇಶ ಚತುರ್ಥಿ",
+   "description": "ಗಣಪನಿಗೆ ಮೋದಕ ಮತ್ತು ನೈವೇದ್ಯಗಳು."
+  },
+  "raksha-bandhan": {
+   "title": "ರಕ್ಷಾ ಬಂಧನ",
+   "description": "ಅಣ್ಣ-ತಂಗಿಯರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಲು ಸಿಹಿತಿಂಡಿಗಳು."
+  },
+  "easter": {
+   "title": "ಈಸ್ಟರ್",
+   "description": "ವಸಂತದ ಬೇಕ್ ತಿನಿಸುಗಳು ಮತ್ತು ಹಬ್ಬದ ಅಡುಗೆಗಳು."
+  },
+  "thanksgiving": {
+   "title": "ಥ್ಯಾಂಕ್ಸ್‌ಗಿವಿಂಗ್",
+   "description": "ಎಲ್ಲರೂ ಒಟ್ಟಿಗೆ ಕೂತು ಉಣ್ಣಲು ಮನತಣಿಸುವ ಅಡುಗೆಗಳು."
+  },
+  "winter": {
+   "title": "ಚಳಿಗಾಲದ ಬೆಚ್ಚನೆಯ ಊಟ",
+   "description": "ಚಳಿಯ ದಿನಗಳಿಗೆ ಹೊಟ್ಟೆ ತುಂಬಿಸುವ, ಮೈ ಬೆಚ್ಚಗಾಗಿಸುವ ಅಡುಗೆಗಳು."
+  },
+  "summer": {
+   "title": "ಬೇಸಿಗೆಯ ತಂಪು",
+   "description": "ಬಿಸಿಲಿನ ದಿನಗಳಿಗೆ ಹಗುರವಾದ, ತಂಪು ನೀಡುವ ಅಡುಗೆಗಳು."
+  },
+  "monsoon": {
+   "title": "ಮಳೆಗಾಲದ ಬಯಕೆಗಳು",
+   "description": "ಮಳೆಯ ದಿನಗಳಿಗೆ ಬಜ್ಜಿ-ಬೋಂಡ, ಚಹಾ ಜೊತೆಗಿನ ತಿಂಡಿಗಳು ಮತ್ತು ಮನಸ್ಸಿಗೆ ಹಿತವಾದ ಬಟ್ಟಲುಗಳು."
+  },
+  "quick-weeknight": {
+   "title": "ವಾರದ ದಿನದ ಸುಲಭ ಅಡುಗೆ",
+   "description": "30 ನಿಮಿಷ ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಸಮಯದಲ್ಲಿ ತಟ್ಟೆಗೆ ಸಿದ್ಧ."
+  },
+  "budget": {
+   "title": "ಕಡಿಮೆ ಖರ್ಚಿನ ಅಡುಗೆ",
+   "description": "ಅಗ್ಗದ, ದಿನನಿತ್ಯದ ಸಾಮಗ್ರಿಗಳಿಂದ ಭರ್ಜರಿ ರುಚಿ."
+  },
+  "street-food": {
+   "title": "ಬೀದಿ ತಿಂಡಿ",
+   "description": "ಜಗತ್ತಿನ ಬೀದಿ ಅಂಗಡಿಗಳ ತಿಂಡಿ-ತಿನಿಸುಗಳು."
+  },
+  "one-pot": {
+   "title": "ಒಂದೇ ಪಾತ್ರೆ",
+   "description": "ತೊಳೆಯಲು ಕಡಿಮೆ ಪಾತ್ರೆಗಳು."
+  },
+  "lunchbox": {
+   "title": "ಊಟದ ಡಬ್ಬಿ",
+   "description": "ಡಬ್ಬಿಗೆ ಸುಲಭವಾಗಿ ತುಂಬಬಹುದು, ತಣ್ಣಗಾದರೂ ರುಚಿಯಾಗಿರುತ್ತದೆ."
+  },
+  "breakfast": {
+   "title": "ಜಗತ್ತಿನ ಬೆಳಗಿನ ತಿಂಡಿಗಳು",
+   "description": "ಜಗತ್ತು ತನ್ನ ದಿನವನ್ನು ಹೇಗೆ ಆರಂಭಿಸುತ್ತದೆ."
+  },
+  "soups": {
+   "title": "ಸೂಪ್‌ಗಳು",
+   "description": "ಜಗತ್ತಿನ ಮೂಲೆ ಮೂಲೆಯಿಂದ ಮನಸ್ಸಿಗೆ ಹಿತ ನೀಡುವ ಬಟ್ಟಲುಗಳು."
+  },
+  "no-cook": {
+   "title": "ಒಲೆ ಬೇಡದ ಅಡುಗೆ",
+   "description": "ಒಲೆ ಹಚ್ಚದೆ ಮಾಡುವ ಸಲಾಡ್‌ಗಳು, ಪಾನೀಯಗಳು ಮತ್ತು ತಿನಿಸುಗಳು."
+  },
+  "kid-friendly": {
+   "title": "ಮಕ್ಕಳ ಮೆಚ್ಚಿನವು",
+   "description": "ಮಕ್ಕಳು ಇಷ್ಟಪಡುವ ಕಡಿಮೆ ಖಾರದ, ಮೋಜಿನ ತಿನಿಸುಗಳು."
+  },
+  "party": {
+   "title": "ಪಾರ್ಟಿ ತಿನಿಸುಗಳು",
+   "description": "ಗುಂಪಿನೊಂದಿಗೆ ಹಂಚಿ ತಿನ್ನಲೆಂದೇ ಮಾಡಿದ ತಿನಿಸುಗಳು."
+  },
+  "make-ahead": {
+   "title": "ಮೊದಲೇ ಮಾಡಿಟ್ಟುಕೊಳ್ಳಿ",
+   "description": "ಒಮ್ಮೆ ಅಡುಗೆ ಮಾಡಿ, ನಂತರ ಚೆನ್ನಾಗಿ ಊಟ ಮಾಡಿ."
+  }
+ },
+ "badges": {
+  "countries-1": {
+   "title": "ಮೊದಲ ಮುದ್ರೆ",
+   "description": "ಯಾವುದಾದರೂ ಒಂದು ದೇಶದ ಅಡುಗೆ ಮಾಡಿ."
+  },
+  "countries-5": {
+   "title": "ಪಾಸ್‌ಪೋರ್ಟ್ ಸಿದ್ಧ",
+   "description": "5 ದೇಶಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "countries-10": {
+   "title": "ಜಗತ್ತು ಸುತ್ತುವವರು",
+   "description": "10 ದೇಶಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "countries-20": {
+   "title": "ಜೆಟ್-ಸೆಟರ್ ಬಾಣಸಿಗ",
+   "description": "20 ದೇಶಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "countries-35": {
+   "title": "ನಕ್ಷೆ ರಚನಕಾರ",
+   "description": "35 ದೇಶಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "countries-50": {
+   "title": "ತಟ್ಟೆಯಲ್ಲಿ ಜಗತ್ತು",
+   "description": "50 ದೇಶಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "cooks-1": {
+   "title": "ಮೊದಲ ತುತ್ತು",
+   "description": "ನಿಮ್ಮ ಮೊದಲ ರೆಸಿಪಿ ಮಾಡಿ."
+  },
+  "cooks-10": {
+   "title": "ಮನೆಯ ಬಾಣಸಿಗ",
+   "description": "10 ರೆಸಿಪಿಗಳನ್ನು ಮಾಡಿ."
+  },
+  "cooks-25": {
+   "title": "ಅಡುಗೆಮನೆಯ ಖಾಯಂ ಸದಸ್ಯ",
+   "description": "25 ರೆಸಿಪಿಗಳನ್ನು ಮಾಡಿ."
+  },
+  "cooks-50": {
+   "title": "ಸಹಾಯಕ ಬಾಣಸಿಗ",
+   "description": "50 ರೆಸಿಪಿಗಳನ್ನು ಮಾಡಿ."
+  },
+  "cooks-100": {
+   "title": "ಮುಖ್ಯ ಬಾಣಸಿಗ",
+   "description": "100 ರೆಸಿಪಿಗಳನ್ನು ಮಾಡಿ."
+  },
+  "cooks-250": {
+   "title": "ಒಲೆಯ ಒಡೆಯ",
+   "description": "250 ರೆಸಿಪಿಗಳನ್ನು ಮಾಡಿ."
+  },
+  "region-africa": {
+   "title": "ಸಫಾರಿ ಸಪ್ಪರ್",
+   "description": "3 ಆಫ್ರಿಕನ್ ದೇಶಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "region-americas": {
+   "title": "ಅಮೆರಿಕಾಸ್ ಬಾಣಲೆ",
+   "description": "ಅಮೆರಿಕ ಖಂಡಗಳ 3 ದೇಶಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "region-asia": {
+   "title": "ರೇಷ್ಮೆ ಹಾದಿಯ ಸೌಟು",
+   "description": "3 ಏಷ್ಯನ್ ದೇಶಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "region-europe": {
+   "title": "ಭವ್ಯ ಪ್ರವಾಸ",
+   "description": "3 ಯುರೋಪಿಯನ್ ದೇಶಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "region-middle-east": {
+   "title": "ಮಸಾಲೆ ಮಾರ್ಗ",
+   "description": "ಮಧ್ಯಪ್ರಾಚ್ಯದ 3 ದೇಶಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "region-oceania": {
+   "title": "ದ್ವೀಪದಿಂದ ದ್ವೀಪಕ್ಕೆ",
+   "description": "ಓಷಿಯಾನಿಯಾದ 3 ದೇಶಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "streak-3": {
+   "title": "ಜೋರಾದ ಓಟ",
+   "description": "ಸತತ 3 ದಿನ ಅಡುಗೆ ಮಾಡಿ."
+  },
+  "streak-7": {
+   "title": "ರುಚಿಯ ವಾರ",
+   "description": "ಸತತ 7 ದಿನ ಅಡುಗೆ ಮಾಡಿ."
+  },
+  "streak-14": {
+   "title": "ಹದಿನೈದು ದಿನಗಳ ಹಬ್ಬ",
+   "description": "ಸತತ 14 ದಿನ ಅಡುಗೆ ಮಾಡಿ."
+  },
+  "streak-30": {
+   "title": "ತಡೆಯಿಲ್ಲದ ಬಾಣಸಿಗ",
+   "description": "ಸತತ 30 ದಿನ ಅಡುಗೆ ಮಾಡಿ."
+  },
+  "cuisines-5": {
+   "title": "ರುಚಿ ಪರೀಕ್ಷಕ",
+   "description": "5 ಬೇರೆ ಬೇರೆ ಪಾಕಶೈಲಿಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "cuisines-15": {
+   "title": "ರುಚಿ ಸಂಗ್ರಾಹಕ",
+   "description": "15 ಬೇರೆ ಬೇರೆ ಪಾಕಶೈಲಿಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "cuisines-30": {
+   "title": "ಪಾಕಶೈಲಿ ಪಂಡಿತ",
+   "description": "30 ಬೇರೆ ಬೇರೆ ಪಾಕಶೈಲಿಗಳ ಅಡುಗೆಗಳನ್ನು ಮಾಡಿ."
+  },
+  "diet-vegan-10": {
+   "title": "ಸಸ್ಯ ಶಕ್ತಿ",
+   "description": "10 ವೀಗನ್ ರೆಸಿಪಿಗಳನ್ನು ಮಾಡಿ."
+  },
+  "diet-jain-10": {
+   "title": "ಬೇರುರಹಿತ ಅದ್ಭುತ",
+   "description": "ಜೈನರಿಗೆ ಸೂಕ್ತವಾದ 10 ರೆಸಿಪಿಗಳನ್ನು ಮಾಡಿ."
+  },
+  "diet-vrat-10": {
+   "title": "ಉಪವಾಸದ ಹಬ್ಬ",
+   "description": "ಉಪವಾಸಕ್ಕೆ ಸೂಕ್ತವಾದ 10 ರೆಸಿಪಿಗಳನ್ನು ಮಾಡಿ."
+  },
+  "course-dessert-10": {
+   "title": "ಸಿಹಿ ಪ್ರಿಯ",
+   "description": "10 ಸಿಹಿ ತಿನಿಸುಗಳನ್ನು ಮಾಡಿ."
+  },
+  "course-bread-10": {
+   "title": "ರೊಟ್ಟಿ ವೀರ",
+   "description": "10 ರೊಟ್ಟಿ/ಬ್ರೆಡ್‌ಗಳನ್ನು ಬೇಕ್ ಮಾಡಿ ಅಥವಾ ತಯಾರಿಸಿ."
+  },
+  "course-soup-10": {
+   "title": "ಸೂಪ್ ಜ್ಞಾನಿ",
+   "description": "10 ಸೂಪ್‌ಗಳನ್ನು ಮಾಡಿ."
+  },
+  "course-breakfast-10": {
+   "title": "ಎದ್ದು ತಿಂಡಿ ತಿನ್ನಿ",
+   "description": "10 ಬೆಳಗಿನ ತಿಂಡಿಗಳನ್ನು ಮಾಡಿ."
+  },
+  "favorites-10": {
+   "title": "ಮೆಚ್ಚಿನ ಸಂಗ್ರಾಹಕ",
+   "description": "10 ರೆಸಿಪಿಗಳನ್ನು ನಿಮ್ಮ ಮೆಚ್ಚಿನವುಗಳಿಗೆ ಸೇರಿಸಿ."
+  },
+  "favorites-25": {
+   "title": "ನಿಧಿ ಪೆಟ್ಟಿಗೆ",
+   "description": "25 ರೆಸಿಪಿಗಳನ್ನು ನಿಮ್ಮ ಮೆಚ್ಚಿನವುಗಳಿಗೆ ಸೇರಿಸಿ."
+  },
+  "quiz-10": {
+   "title": "ಕ್ವಿಜ್ ಚತುರ",
+   "description": "ಆಹಾರ ಕ್ವಿಜ್‌ನ 10 ಪ್ರಶ್ನೆಗಳಿಗೆ ಸರಿಯಾಗಿ ಉತ್ತರಿಸಿ."
+  },
+  "quiz-50": {
+   "title": "ಆಹಾರ ವಿದ್ವಾಂಸ",
+   "description": "ಆಹಾರ ಕ್ವಿಜ್‌ನ 50 ಪ್ರಶ್ನೆಗಳಿಗೆ ಸರಿಯಾಗಿ ಉತ್ತರಿಸಿ."
+  }
+ }
+}

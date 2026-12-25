@@ -1,0 +1,2115 @@
+{
+ "cuisine": "japanese",
+ "recipes": [
+  {
+   "id": "miso-soup-tofu-wakame",
+   "title": "Miso Soup with Tofu and Wakame",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "soup",
+   "description": "A gentle, savoury broth of miso with soft tofu, wakame and spring onion.",
+   "story": "Miso soup accompanies rice at Japanese meals from breakfast to dinner. This version uses a kombu and shiitake dashi, the plant-based stock long used in Buddhist temple cooking.",
+   "servings": 4,
+   "prepMin": 5,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "soup",
+    "quick",
+    "healthy",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "water",
+     "qty": 900,
+     "unit": "ml"
+    },
+    {
+     "id": "kombu",
+     "qty": 2,
+     "unit": "piece",
+     "note": "about 10 cm squares"
+    },
+    {
+     "id": "dried_shiitake",
+     "qty": 3,
+     "unit": "piece"
+    },
+    {
+     "id": "miso",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "silken_tofu",
+     "qty": 1,
+     "unit": "cup",
+     "note": "cut into 1.5 cm cubes"
+    },
+    {
+     "id": "wakame",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "dried"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "thinly sliced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak the kombu and shiitake in the water for 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Heat slowly over medium-low heat and remove the kombu just before the water boils. Simmer the shiitake 5 minutes, then remove (slice them into the soup if you like)."
+    },
+    {
+     "text": "Soak the wakame in a bowl of water for 5 minutes, then drain."
+    },
+    {
+     "text": "Add the tofu and wakame to the dashi and heat through for 1-2 minutes over low heat."
+    },
+    {
+     "text": "Put the miso in a ladle or small sieve, lower it into the pot and whisk with chopsticks until dissolved."
+    },
+    {
+     "text": "Heat until just below a simmer, without boiling, then serve topped with spring onion."
+    }
+   ],
+   "tips": [
+    "Never boil miso; it dulls the aroma.",
+    "Dried wakame swells a lot, so a little goes a long way."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C9A46A",
+     "#F4EEDF",
+     "#3F6B2A"
+    ]
+   }
+  },
+  {
+   "id": "chicken-teriyaki",
+   "title": "Chicken Teriyaki",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "main",
+   "description": "Crisp-skinned chicken thighs glazed in a shiny sweet soy and mirin sauce.",
+   "story": "Teriyaki describes a glossy ('teri') grilled or pan-fried ('yaki') finish from a sauce of soy, mirin and sake reduced around the meat. In Japan it is everyday home cooking, often packed into bento boxes.",
+   "servings": 2,
+   "prepMin": 5,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "kid-friendly",
+    "lunchbox",
+    "rice"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 2,
+     "unit": "piece",
+     "note": "boneless, skin-on, about 300 g total"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "mirin",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sake",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "cabbage",
+     "qty": 1,
+     "unit": "cup",
+     "note": "finely shredded, to serve",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pat the chicken dry, prick the skin a few times and season lightly with salt."
+    },
+    {
+     "text": "Heat the oil in a frying pan over medium heat and lay the chicken in skin-side down. Press gently with a spatula."
+    },
+    {
+     "text": "Cook for 6-7 minutes without moving until the skin is deep golden and crisp.",
+     "timerSec": 390
+    },
+    {
+     "text": "Flip and cook 4 minutes more until cooked through. Wipe out excess fat with kitchen paper.",
+     "timerSec": 240
+    },
+    {
+     "text": "Mix the sauce ingredients, pour into the pan and simmer, spooning it over the chicken, for 2 minutes until thick and glossy."
+    },
+    {
+     "text": "Slice, drizzle with the remaining glaze and sprinkle with sesame seeds. Serve with rice and shredded cabbage."
+    }
+   ],
+   "tips": [
+    "Wiping out the fat before adding the sauce helps it glaze rather than separate."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A3E17",
+     "#D99A4E",
+     "#F2EAD3"
+    ]
+   }
+  },
+  {
+   "id": "oyakodon",
+   "title": "Oyakodon",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "main",
+   "description": "Chicken and onion simmered in sweet dashi and bound with softly set egg over rice.",
+   "story": "Oyakodon means 'parent-and-child bowl', since it combines chicken and egg. It is a classic Japanese one-bowl lunch, said to have been popularised by a Tokyo chicken restaurant in the late nineteenth century.",
+   "servings": 2,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "quick",
+    "rice"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sushi_rice",
+     "qty": 1,
+     "unit": "cup",
+     "note": "cooked into about 2 bowls"
+    },
+    {
+     "id": "chicken_thigh",
+     "qty": 2,
+     "unit": "piece",
+     "note": "boneless, bite-size pieces"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "dashi",
+     "qty": 160,
+     "unit": "ml"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mirin",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 3,
+     "unit": "piece",
+     "note": "lightly beaten"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice and keep it hot."
+    },
+    {
+     "text": "Bring the dashi, soy sauce, mirin and sugar to a simmer in a small frying pan. Add the onion and simmer 2 minutes."
+    },
+    {
+     "text": "Add the chicken and simmer over medium heat for 6-7 minutes, turning once, until cooked through.",
+     "timerSec": 400
+    },
+    {
+     "text": "Beat the eggs only lightly so white and yolk are streaky. Pour two-thirds over the chicken in a circle, cover and cook 1 minute."
+    },
+    {
+     "text": "Pour in the remaining egg, cover and turn off the heat. Leave 30 seconds; the egg should be just set but still soft."
+    },
+    {
+     "text": "Slide half the mixture over each bowl of rice with some of the sauce and top with spring onion."
+    }
+   ],
+   "tips": [
+    "Leave the egg slightly runny; it continues to cook on the hot rice."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2C64A",
+     "#F4EEDF",
+     "#5E8C33"
+    ]
+   }
+  },
+  {
+   "id": "tonkatsu",
+   "title": "Tonkatsu",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "main",
+   "description": "A thick pork cutlet in an ultra-crisp panko crust with tangy katsu sauce and shredded cabbage.",
+   "story": "Tonkatsu was developed in Tokyo's Western-style restaurants in the early twentieth century, adapting European breaded cutlets to Japanese tastes; it is now a staple of dedicated katsu restaurants.",
+   "servings": 2,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_chops",
+     "qty": 2,
+     "unit": "piece",
+     "note": "boneless loin, 2 cm thick"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "note": "beaten"
+    },
+    {
+     "id": "breadcrumbs",
+     "qty": 1,
+     "unit": "cup",
+     "note": "panko"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Katsu sauce"
+    },
+    {
+     "id": "worcestershire_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Katsu sauce"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Katsu sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Katsu sauce"
+    },
+    {
+     "id": "cabbage",
+     "qty": 2,
+     "unit": "cup",
+     "note": "very finely shredded"
+    },
+    {
+     "id": "lemon",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "wedges"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Snip the fat along the edge of each chop in a few places so it stays flat, then season with salt and pepper."
+    },
+    {
+     "text": "Dust in flour, dip in egg and press firmly into the panko on both sides."
+    },
+    {
+     "text": "Heat the oil in a deep pan to 170 °C."
+    },
+    {
+     "text": "Fry the cutlets for 3 minutes, turn and fry 2-3 minutes more until deep golden and cooked through.",
+     "timerSec": 330
+    },
+    {
+     "text": "Drain upright on a rack for 3 minutes to stay crisp.",
+     "timerSec": 180
+    },
+    {
+     "text": "Stir the sauce ingredients together. Slice the cutlets into strips and serve with the cabbage, lemon, sauce and rice."
+    }
+   ],
+   "tips": [
+    "Soak the shredded cabbage in iced water for a few minutes for extra crunch."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C98A3E",
+     "#EBDCA3",
+     "#6FA34A"
+    ]
+   }
+  },
+  {
+   "id": "gyudon",
+   "title": "Gyudon (Beef Bowl)",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "main",
+   "description": "Thin slices of beef and onion simmered in sweet soy dashi and piled over rice.",
+   "story": "Gyudon became popular in the Meiji era after beef-eating spread in Japan, and today it is a fast, cheap meal served at countless beef-bowl chains.",
+   "servings": 2,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "one-pot",
+    "rice",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sushi_rice",
+     "qty": 1,
+     "unit": "cup",
+     "note": "cooked"
+    },
+    {
+     "id": "beef_steak",
+     "qty": 250,
+     "unit": "g",
+     "note": "sliced paper-thin"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "dashi",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mirin",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sake",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "pickled_ginger",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "red beni shoga",
+     "optional": true
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "note": "raw or soft-poached",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice and keep it hot."
+    },
+    {
+     "text": "Bring the dashi, soy sauce, mirin, sake and sugar to a boil in a pan and add the onion."
+    },
+    {
+     "text": "Simmer over medium heat for 5 minutes until the onion is soft.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the beef, separating the slices, and skim any foam."
+    },
+    {
+     "text": "Simmer 2-3 minutes until the beef is just cooked and has absorbed some of the sauce.",
+     "timerSec": 150
+    },
+    {
+     "text": "Spoon the beef, onion and some sauce over bowls of rice. Top with pickled ginger and an egg if you like."
+    }
+   ],
+   "tips": [
+    "Partly freezing the beef makes paper-thin slicing easy."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#7A4A2A",
+     "#F4EEDF",
+     "#D94A5A"
+    ]
+   }
+  },
+  {
+   "id": "chicken-karaage",
+   "title": "Chicken Karaage",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "snack",
+   "description": "Juicy ginger-soy marinated chicken, double-fried until shatteringly crisp.",
+   "story": "Karaage is Japan's beloved fried chicken, found in bento boxes, izakaya and convenience stores. The town of Nakatsu in Oita prefecture is famous for its many karaage shops.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "kid-friendly",
+    "party",
+    "lunchbox"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 500,
+     "unit": "g",
+     "note": "boneless, skin-on, bite-size pieces"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sake",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "grated"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "or potato starch"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "lemon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "wedges"
+    },
+    {
+     "id": "mayonnaise",
+     "qty": 2,
+     "unit": "tbsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the chicken with soy sauce, sake, ginger and garlic."
+    },
+    {
+     "text": "Marinate in the fridge for 30 minutes.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Heat the oil to 170 °C. Toss the chicken in the starch, shaking off excess."
+    },
+    {
+     "text": "Fry in batches for 3 minutes until pale gold, then rest on a rack for 4 minutes; the inside keeps cooking.",
+     "timerSec": 180
+    },
+    {
+     "text": "Raise the oil to 190 °C and fry all the chicken again for 1 minute until deep golden and very crisp."
+    },
+    {
+     "text": "Drain and serve hot with lemon wedges and mayonnaise."
+    }
+   ],
+   "tips": [
+    "Double frying keeps the meat juicy and the crust crunchy."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#C47A2C",
+     "#E8B864",
+     "#F4E27A"
+    ]
+   }
+  },
+  {
+   "id": "tamagoyaki",
+   "title": "Tamagoyaki (Rolled Omelette)",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "breakfast",
+   "description": "A sweet, layered rolled omelette, tender and neat for breakfast or bento.",
+   "story": "Tamagoyaki is cooked in thin layers that are rolled up one by one in a rectangular pan. The sweeter style is typical of the Tokyo area, and it is a favourite in children's lunchboxes.",
+   "servings": 2,
+   "prepMin": 5,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "breakfast",
+    "lunchbox",
+    "quick",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mirin",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Beat the eggs with sugar, mirin, soy sauce and salt using chopsticks, cutting through the whites rather than whisking in air."
+    },
+    {
+     "text": "Heat a rectangular or small round frying pan over medium-low heat and wipe it with oiled kitchen paper."
+    },
+    {
+     "text": "Pour in a thin layer of egg and tilt to cover the pan. When it is almost set but still moist on top, roll it from the far side towards you."
+    },
+    {
+     "text": "Push the roll to the far end, oil the pan again and pour in another thin layer, lifting the roll so the egg flows underneath."
+    },
+    {
+     "text": "When almost set, roll back towards you around the first roll. Repeat until all the egg is used."
+    },
+    {
+     "text": "Turn onto a bamboo mat or paper, shape into a neat block and rest 5 minutes before slicing."
+    }
+   ],
+   "tips": [
+    "Keep the heat low; sugary egg browns quickly.",
+    "Breaking any bubbles with chopsticks gives a smooth finish."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#F5CE4A",
+     "#F9E59A",
+     "#C98C2E"
+    ]
+   }
+  },
+  {
+   "id": "salmon-onigiri",
+   "title": "Salmon Onigiri",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "snack",
+   "description": "Hand-pressed rice triangles with flaky salted salmon, wrapped in crisp nori.",
+   "story": "Onigiri have been portable meals in Japan for centuries, carried by travellers and farmers. Salted salmon is one of the most popular fillings, alongside pickled plum and kelp.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "lunchbox",
+    "kid-friendly",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sushi_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "rinsed"
+    },
+    {
+     "id": "water",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "id": "salmon",
+     "qty": 1,
+     "unit": "piece",
+     "note": "fillet, about 150 g"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "nori",
+     "qty": 3,
+     "unit": "piece",
+     "note": "cut in half"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinse the rice until the water runs nearly clear, then soak in the measured water for 30 minutes."
+    },
+    {
+     "text": "Bring to a boil, cover and cook on the lowest heat for 13 minutes, then rest covered 10 minutes.",
+     "timerSec": 780
+    },
+    {
+     "text": "Meanwhile sprinkle the salmon with ½ teaspoon salt and grill or pan-fry for 4 minutes per side until cooked. Flake, removing skin and bones."
+    },
+    {
+     "text": "Wet your hands and rub them with a little salt. Take about 100 g of warm rice and make a dent in the middle."
+    },
+    {
+     "text": "Put a spoon of salmon in the dent, close the rice over it and press with cupped hands into a firm triangle, turning it three or four times."
+    },
+    {
+     "text": "Wrap a strip of nori around the base just before eating so it stays crisp. Sprinkle with sesame if you like."
+    }
+   ],
+   "tips": [
+    "Use warm rice; cold rice will not hold together.",
+    "Salted hands season the outside and stop the rice sticking."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F5F2EA",
+     "#1F2A22",
+     "#F08A5D"
+    ]
+   }
+  },
+  {
+   "id": "vegetable-tempura",
+   "title": "Vegetable Tempura",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "side",
+   "description": "Lacy, ultra-light batter around sweet potato, eggplant, mushroom and green beans, with a warm dipping sauce.",
+   "story": "Tempura took shape in Japan after Portuguese traders introduced batter-frying in the sixteenth century and became a famous Edo street food. Vegetable tempura is also a part of temple cuisine.",
+   "servings": 4,
+   "prepMin": 25,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sweet_potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced into 5 mm rounds"
+    },
+    {
+     "id": "eggplant",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced and fanned"
+    },
+    {
+     "id": "shiitake",
+     "qty": 6,
+     "unit": "piece",
+     "note": "stems removed"
+    },
+    {
+     "id": "french_beans",
+     "qty": 1,
+     "unit": "handful"
+    },
+    {
+     "id": "pumpkin",
+     "qty": 1,
+     "unit": "cup",
+     "note": "thin slices",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Batter"
+    },
+    {
+     "id": "egg_yolk",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Batter"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "note": "ice-cold",
+     "group": "Batter"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml",
+     "group": "Dipping sauce"
+    },
+    {
+     "id": "kombu",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Dipping sauce"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Dipping sauce"
+    },
+    {
+     "id": "mirin",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Dipping sauce"
+    },
+    {
+     "id": "radish",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "finely grated",
+     "group": "Dipping sauce"
+    }
+   ],
+   "steps": [
+    {
+     "text": "For the dipping sauce, simmer the water with the kombu for 5 minutes, remove the kombu, add soy sauce and mirin and keep warm."
+    },
+    {
+     "text": "Pat all the vegetables completely dry. Heat the oil in a deep pan to 175 °C."
+    },
+    {
+     "text": "Make the batter just before frying: mix the yolk and ice-cold water, then add the flour and stir with chopsticks only a few strokes. It should stay lumpy."
+    },
+    {
+     "text": "Dust each vegetable lightly with flour, dip into the batter and lower gently into the oil. Fry only a few pieces at a time."
+    },
+    {
+     "text": "Fry for 2-3 minutes, turning once, until the batter is crisp and pale golden and the vegetables are tender.",
+     "timerSec": 150
+    },
+    {
+     "text": "Drain on a rack and serve immediately with the warm dipping sauce and grated radish."
+    }
+   ],
+   "tips": [
+    "Cold batter and minimal mixing give the light, lacy crust.",
+    "Skim off loose bits of batter between batches."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#F2D08A",
+     "#E07A2E",
+     "#5B3A50"
+    ]
+   }
+  },
+  {
+   "id": "shoyu-ramen",
+   "title": "Shoyu Ramen",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "main",
+   "description": "Springy noodles in a clear, deep soy-seasoned broth with tender pork, a jammy egg and nori.",
+   "story": "Shoyu ramen, seasoned with soy sauce, is the style that made ramen famous in Tokyo in the early twentieth century, when Chinese-style noodle soups were adapted for Japanese tastes.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 180,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "noodles",
+    "soup",
+    "comfort"
+   ],
+   "seasons": [
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_whole",
+     "qty": 1,
+     "unit": "piece",
+     "note": "or 1 kg chicken backs and wings",
+     "group": "Broth"
+    },
+    {
+     "id": "ginger",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Broth"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Broth"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Broth"
+    },
+    {
+     "id": "kombu",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Broth"
+    },
+    {
+     "id": "dried_shiitake",
+     "qty": 3,
+     "unit": "piece",
+     "group": "Broth"
+    },
+    {
+     "id": "water",
+     "qty": 3000,
+     "unit": "ml",
+     "group": "Broth"
+    },
+    {
+     "id": "pork_belly",
+     "qty": 500,
+     "unit": "g",
+     "note": "one piece, rolled and tied",
+     "group": "Chashu"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Chashu"
+    },
+    {
+     "id": "mirin",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Chashu"
+    },
+    {
+     "id": "sake",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Chashu"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Chashu"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Toppings"
+    },
+    {
+     "id": "ramen_noodles",
+     "qty": 4,
+     "unit": "piece",
+     "note": "fresh portions",
+     "group": "Toppings"
+    },
+    {
+     "id": "nori",
+     "qty": 4,
+     "unit": "piece",
+     "note": "halved",
+     "group": "Toppings"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Toppings"
+    },
+    {
+     "id": "bamboo_shoot",
+     "qty": 0.5,
+     "unit": "cup",
+     "optional": true,
+     "group": "Toppings"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Put the chicken in a large pot with the water, bring to a boil and skim well. Add ginger, garlic and spring onion and simmer very gently, uncovered, for 2½ hours."
+    },
+    {
+     "text": "Meanwhile brown the tied pork all over in a pot, add the chashu ingredients with 250 ml water, cover and simmer for 1½ hours, turning occasionally. Reserve the braising liquid as your tare."
+    },
+    {
+     "text": "Boil the eggs for 6½ minutes, cool in iced water, peel and marinate in 4 tbsp of the chashu liquid for at least 1 hour.",
+     "timerSec": 390
+    },
+    {
+     "text": "In the last 20 minutes of the broth, add the kombu and shiitake. Strain the broth; you should have about 1.5 litres. Season lightly with salt."
+    },
+    {
+     "text": "Slice the chilled pork thinly and halve the eggs."
+    },
+    {
+     "text": "Put 2-3 tablespoons of chashu liquid in each bowl and top up with 350 ml of very hot broth. Taste and adjust."
+    },
+    {
+     "text": "Cook the noodles for about 1½-2 minutes, drain thoroughly and add to the bowls.",
+     "timerSec": 100
+    },
+    {
+     "text": "Top with pork, egg, bamboo shoot, nori and spring onion and serve immediately."
+    }
+   ],
+   "tips": [
+    "Keep the broth at a lazy simmer; rapid boiling makes it cloudy.",
+    "Chashu and eggs are best made a day ahead."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#8A5A2B",
+     "#F2C14E",
+     "#1F2A22"
+    ]
+   }
+  },
+  {
+   "id": "okonomiyaki",
+   "title": "Okonomiyaki",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "main",
+   "description": "A savoury cabbage pancake topped with pork belly, sweet-tangy sauce, mayonnaise and bonito flakes.",
+   "story": "Okonomiyaki means 'grilled as you like it'. This Osaka style mixes everything into the batter, while Hiroshima layers ingredients with noodles; both cities are proud of their versions.",
+   "servings": 2,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "street-food",
+    "comfort",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "dashi",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "cabbage",
+     "qty": 3,
+     "unit": "cup",
+     "note": "finely shredded"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "pickled_ginger",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "chopped",
+     "optional": true
+    },
+    {
+     "id": "pork_belly",
+     "qty": 6,
+     "unit": "slice",
+     "note": "thin"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "worcestershire_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "tomato_ketchup",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tsp",
+     "group": "Sauce"
+    },
+    {
+     "id": "mayonnaise",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Toppings"
+    },
+    {
+     "id": "bonito_flakes",
+     "qty": 1,
+     "unit": "handful",
+     "group": "Toppings"
+    },
+    {
+     "id": "nori",
+     "qty": 1,
+     "unit": "piece",
+     "note": "crumbled",
+     "group": "Toppings"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour and dashi into a smooth batter, then beat in the eggs."
+    },
+    {
+     "text": "Fold in the cabbage, spring onion and ginger until everything is coated with batter."
+    },
+    {
+     "text": "Heat the oil in a frying pan over medium heat. Spoon in half the mixture and shape into a round about 2 cm thick. Lay three pork slices on top."
+    },
+    {
+     "text": "Cook for 5 minutes until the base is golden.",
+     "timerSec": 300
+    },
+    {
+     "text": "Flip carefully, press lightly and cook 5 minutes more until the pork is crisp and the centre is set.",
+     "timerSec": 300
+    },
+    {
+     "text": "Flip once more so the pork is on top. Repeat with the second pancake."
+    },
+    {
+     "text": "Mix the sauce, brush it over the top, zigzag with mayonnaise and finish with bonito flakes and nori."
+    }
+   ],
+   "tips": [
+    "Do not press hard; the pancake should stay fluffy inside."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#6A3A1E",
+     "#F2E3B0",
+     "#D8A85A"
+    ]
+   }
+  },
+  {
+   "id": "yakitori",
+   "title": "Yakitori",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "snack",
+   "description": "Chicken and spring onion skewers grilled and brushed with sweet soy tare.",
+   "story": "Yakitori developed as cheap street food using every part of the chicken. Today yakitori-ya grill skewers over binchotan charcoal for after-work crowds.",
+   "servings": 4,
+   "prepMin": 30,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "grill",
+    "party",
+    "street-food"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 500,
+     "unit": "g",
+     "note": "boneless, skin-on, cut into 3 cm pieces"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 6,
+     "unit": "piece",
+     "note": "white parts, 3 cm lengths"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 80,
+     "unit": "ml",
+     "group": "Tare"
+    },
+    {
+     "id": "mirin",
+     "qty": 80,
+     "unit": "ml",
+     "group": "Tare"
+    },
+    {
+     "id": "sake",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Tare"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Tare"
+    },
+    {
+     "id": "shichimi_togarashi",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Soak bamboo skewers for 20 minutes."
+    },
+    {
+     "text": "Simmer the tare ingredients in a small pan for 8-10 minutes until reduced by a third and slightly syrupy.",
+     "timerSec": 540
+    },
+    {
+     "text": "Thread the chicken and spring onion onto skewers, alternating them and packing them tightly."
+    },
+    {
+     "text": "Grill over hot charcoal or under a hot grill for 4 minutes, turning, until lightly charred."
+    },
+    {
+     "text": "Brush with tare and grill 1 minute, then turn, brush again and repeat two or three times until glossy and cooked through, about 8-10 minutes in total."
+    },
+    {
+     "text": "Serve hot with a last brush of tare and a sprinkle of shichimi."
+    }
+   ],
+   "tips": [
+    "Wrap the exposed ends of the skewers in foil to stop them burning."
+   ],
+   "art": {
+    "vessel": "skewer",
+    "colors": [
+     "#6E3A1A",
+     "#C98A3E",
+     "#7FAF4A"
+    ]
+   }
+  },
+  {
+   "id": "nikujaga",
+   "title": "Nikujaga",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "main",
+   "description": "Potatoes, beef and onion gently simmered in sweet soy dashi until tender.",
+   "story": "Nikujaga, 'meat and potatoes', is the quintessential Japanese home-cooked stew, often described as the taste of mother's cooking. It is said to have been created for the Japanese navy in the late nineteenth century.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "make-ahead"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "beef_steak",
+     "qty": 250,
+     "unit": "g",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "potato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "medium, peeled, cut into large chunks"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut into wedges"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "cut into chunks"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "dashi",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "mirin",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sake",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "green_peas",
+     "qty": 0.25,
+     "unit": "cup",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a pot over medium-high heat and fry the beef until it just changes colour."
+    },
+    {
+     "text": "Add the onion, potato and carrot and stir for 2 minutes to coat in the fat."
+    },
+    {
+     "text": "Pour in the dashi, bring to a boil and skim off any foam."
+    },
+    {
+     "text": "Add the sugar, mirin and sake, then lay a smaller lid or a circle of baking paper directly on the surface."
+    },
+    {
+     "text": "Simmer over medium-low heat for 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the soy sauce and simmer 10-12 minutes more until the potatoes are tender and the liquid has reduced by about half.",
+     "timerSec": 660
+    },
+    {
+     "text": "Add the peas for the last minute, then leave to rest 10 minutes so the flavours soak in. Serve with rice."
+    }
+   ],
+   "tips": [
+    "A drop lid keeps the ingredients submerged and stops the potatoes breaking up.",
+    "It tastes even better the next day."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#C99A4E",
+     "#7A4A2A",
+     "#E07A2E"
+    ]
+   }
+  },
+  {
+   "id": "japanese-chicken-curry",
+   "title": "Japanese Chicken Curry",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "main",
+   "description": "A thick, mild and gently sweet curry with chicken, potato and carrot over rice.",
+   "story": "Curry arrived in Japan via the British in the late nineteenth century and was adopted by the navy. Kare raisu has since become one of Japan's most popular home dishes, especially with children.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 40,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "curry",
+    "comfort",
+    "kid-friendly",
+    "rice",
+    "one-pot"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "qty": 400,
+     "unit": "g",
+     "note": "boneless, bite-size"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chunks"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chunks"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 700,
+     "unit": "ml"
+    },
+    {
+     "id": "japanese_curry_roux",
+     "qty": 5,
+     "unit": "piece",
+     "note": "about 100 g"
+    },
+    {
+     "id": "apple",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "grated",
+     "optional": true
+    },
+    {
+     "id": "sushi_rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cooked"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a pot over medium heat and cook the onion for 8-10 minutes, stirring, until soft and light golden."
+    },
+    {
+     "text": "Add the chicken and cook until it loses its pink colour, then add carrot and potato and stir for 1 minute."
+    },
+    {
+     "text": "Add the water and grated apple, bring to a boil and skim."
+    },
+    {
+     "text": "Simmer, covered, for 15 minutes until the vegetables are tender.",
+     "timerSec": 900
+    },
+    {
+     "text": "Turn off the heat and drop in the curry roux pieces, stirring until fully dissolved."
+    },
+    {
+     "text": "Simmer gently for 5-10 minutes, stirring often, until thick.",
+     "timerSec": 420
+    },
+    {
+     "text": "Serve beside hot rice."
+    }
+   ],
+   "tips": [
+    "Turn off the heat before adding the roux so it melts without lumps.",
+    "Curry roux blocks often contain meat fat; check the label if needed."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#8A5A22",
+     "#F4EEDF",
+     "#E07A2E"
+    ]
+   }
+  },
+  {
+   "id": "gyoza",
+   "title": "Gyoza",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "snack",
+   "description": "Pan-fried dumplings with crisp, golden bottoms and juicy pork and cabbage filling.",
+   "story": "Gyoza came to Japan from Chinese jiaozi after the Second World War. Japanese cooks favoured pan-frying them with a steam finish, and cities like Utsunomiya are famous for them.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 15,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "party",
+    "street-food"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "pork_mince",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "id": "cabbage",
+     "qty": 2,
+     "unit": "cup",
+     "note": "finely chopped"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "chives",
+     "qty": 1,
+     "unit": "handful",
+     "note": "or spring onion, finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "grated"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "toasted_sesame_oil",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "dumpling_wrappers",
+     "qty": 30,
+     "unit": "piece",
+     "note": "round gyoza wrappers"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "water",
+     "qty": 100,
+     "unit": "ml",
+     "note": "for steaming"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dip"
+    },
+    {
+     "id": "rice_vinegar",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Dip"
+    },
+    {
+     "id": "chili_oil",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true,
+     "group": "Dip"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the cabbage with salt and leave 10 minutes, then squeeze dry.",
+     "timerSec": 600
+    },
+    {
+     "text": "Mix the pork, cabbage, chives, garlic, ginger, soy sauce and sesame oil and knead by hand until sticky."
+    },
+    {
+     "text": "Place a teaspoon of filling on a wrapper, wet the edge, fold in half and make 5-6 pleats along one side, pressing to seal."
+    },
+    {
+     "text": "Heat 1 tablespoon of oil in a non-stick pan over medium heat and arrange the gyoza flat-side down in rows."
+    },
+    {
+     "text": "Fry for 2 minutes until the bottoms are golden.",
+     "timerSec": 120
+    },
+    {
+     "text": "Pour in the water, cover immediately and steam for 5-6 minutes until the water has almost evaporated.",
+     "timerSec": 330
+    },
+    {
+     "text": "Uncover, drizzle the remaining oil around the edge and fry 1-2 minutes more until the bottoms are very crisp. Serve crisp side up with the dipping sauce."
+    }
+   ],
+   "tips": [
+    "Invert a plate over the pan and flip to turn out the gyoza in one piece."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D89A4A",
+     "#F2E6CE",
+     "#3B2A20"
+    ]
+   }
+  },
+  {
+   "id": "agedashi-tofu",
+   "title": "Agedashi Tofu",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "side",
+   "description": "Crisp-coated cubes of soft tofu sitting in a warm, savoury dashi broth.",
+   "story": "Agedashi tofu is a classic izakaya dish that has been made in Japan for centuries; it appears in a famous eighteenth-century collection of tofu recipes.",
+   "servings": 2,
+   "prepMin": 15,
+   "cookMin": 10,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "tofu",
+     "qty": 1,
+     "unit": "piece",
+     "note": "medium-firm block, drained and pressed"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 4,
+     "unit": "tbsp",
+     "note": "or potato starch"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 400,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "dashi",
+     "qty": 200,
+     "unit": "ml",
+     "group": "Broth"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Broth"
+    },
+    {
+     "id": "mirin",
+     "qty": 2,
+     "unit": "tbsp",
+     "group": "Broth"
+    },
+    {
+     "id": "radish",
+     "qty": 0.25,
+     "unit": "piece",
+     "note": "finely grated",
+     "group": "Garnish"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "grated",
+     "group": "Garnish"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Garnish"
+    },
+    {
+     "id": "bonito_flakes",
+     "qty": 1,
+     "unit": "tbsp",
+     "optional": true,
+     "group": "Garnish"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wrap the tofu in kitchen paper and press under a plate for 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Warm the dashi, soy sauce and mirin in a small pan."
+    },
+    {
+     "text": "Cut the tofu into 6 cubes and coat each well in starch just before frying."
+    },
+    {
+     "text": "Heat the oil to 175 °C and fry the tofu for 3-4 minutes, turning, until pale golden and crisp."
+    },
+    {
+     "text": "Drain briefly, place in shallow bowls and pour the warm broth around, not over, the tofu."
+    },
+    {
+     "text": "Top with grated radish, ginger, spring onion and bonito flakes and serve immediately."
+    }
+   ],
+   "tips": [
+    "Coat the tofu right before frying; starch left to sit turns gummy."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#E8C88A",
+     "#F4EEDF",
+     "#5E8C33"
+    ]
+   }
+  },
+  {
+   "id": "spinach-goma-ae",
+   "title": "Spinach Goma-ae",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "side",
+   "description": "Tender blanched spinach tossed in a nutty, sweet sesame dressing.",
+   "story": "Goma-ae, 'dressed with sesame', is a classic small side in Japanese home cooking and bento, made with whatever green vegetable is in season.",
+   "servings": 2,
+   "prepMin": 10,
+   "cookMin": 5,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "quick",
+    "healthy",
+    "make-ahead"
+   ],
+   "seasons": [
+    "everyday",
+    "spring"
+   ],
+   "ingredients": [
+    {
+     "id": "spinach",
+     "qty": 300,
+     "unit": "g",
+     "note": "washed"
+    },
+    {
+     "id": "sesame_seeds",
+     "qty": 3,
+     "unit": "tbsp",
+     "note": "white"
+    },
+    {
+     "id": "soy_sauce",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "mirin",
+     "qty": 1,
+     "unit": "tsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toast the sesame seeds in a dry pan over medium-low heat for 2-3 minutes, shaking, until golden and fragrant."
+    },
+    {
+     "text": "Grind them in a mortar until about half are crushed, then mix in the soy sauce, sugar and mirin."
+    },
+    {
+     "text": "Blanch the spinach in boiling salted water for 30-40 seconds until just wilted.",
+     "timerSec": 40
+    },
+    {
+     "text": "Drain into iced water to keep it green, then squeeze firmly in bundles to remove water. Cut into 4 cm lengths."
+    },
+    {
+     "text": "Toss with the sesame dressing just before serving."
+    }
+   ],
+   "tips": [
+    "Squeeze the spinach really well or the dressing will be watery."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#2F6B2A",
+     "#D9C08A"
+    ]
+   }
+  },
+  {
+   "id": "dorayaki",
+   "title": "Dorayaki",
+   "country": "JP",
+   "cuisine": "japanese",
+   "course": "dessert",
+   "description": "Two fluffy honey pancakes sandwiching a sweet red bean filling.",
+   "story": "Dorayaki is a much-loved wagashi; its name is linked to 'dora', the gong whose round shape it resembles. Red bean paste (anko) is the classic filling.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "kid-friendly",
+    "lunchbox"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "adzuki_beans",
+     "qty": 0.75,
+     "unit": "cup",
+     "group": "Red bean paste"
+    },
+    {
+     "id": "sugar",
+     "qty": 120,
+     "unit": "g",
+     "group": "Red bean paste"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Red bean paste"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Pancakes"
+    },
+    {
+     "id": "sugar",
+     "qty": 60,
+     "unit": "g",
+     "group": "Pancakes"
+    },
+    {
+     "id": "honey",
+     "qty": 1,
+     "unit": "tbsp",
+     "group": "Pancakes"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "cup",
+     "group": "Pancakes"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pancakes"
+    },
+    {
+     "id": "water",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Pancakes"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Pancakes"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cover the beans with water, bring to a boil for 2 minutes, then drain to remove bitterness. Cover with fresh water by 5 cm."
+    },
+    {
+     "text": "Simmer for 60-75 minutes, topping up water, until the beans crush easily between your fingers.",
+     "timerSec": 4200
+    },
+    {
+     "text": "Drain off most of the water, add the sugar and salt and cook over medium-low heat, stirring constantly, for 10-15 minutes until thick enough to hold a trail. Cool."
+    },
+    {
+     "text": "Whisk the eggs, sugar and honey until pale and slightly thick. Sift in the flour and baking powder, fold, and add enough water for a thick, pourable batter. Rest 15 minutes."
+    },
+    {
+     "text": "Heat a non-stick pan over low heat, wipe with oil and pour in 2 tablespoons of batter to make an 8 cm round."
+    },
+    {
+     "text": "Cook for about 1½-2 minutes until bubbles appear on top, flip and cook 30 seconds more. Keep under a damp cloth. Repeat to make 12."
+    },
+    {
+     "text": "Spread a generous spoon of bean paste on one pancake, top with another and press the edges gently together."
+    }
+   ],
+   "tips": [
+    "Wipe the pan with oiled paper each time for the even brown colour."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#B5762E",
+     "#5A2A2A",
+     "#F2D08A"
+    ]
+   }
+  }
+ ]
+}

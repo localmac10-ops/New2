@@ -1,0 +1,656 @@
+{
+ "cuisine": "kenyan",
+ "recipes": [
+  {
+   "id": "ugali",
+   "title": "Ugali",
+   "country": "KE",
+   "cuisine": "kenyan",
+   "course": "side",
+   "description": "Firm, smooth white maize porridge, cut into wedges and eaten by hand.",
+   "story": "Ugali is the staple food of Kenya, eaten with stews, greens and grilled meat at almost every meal. A ball is pinched off and dented with the thumb to scoop up the food.",
+   "servings": 4,
+   "prepMin": 2,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "budget",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "water",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "id": "cornmeal",
+     "qty": 2.5,
+     "unit": "cup",
+     "note": "fine white maize flour"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bring the water (and salt if using) to a boil in a heavy pot."
+    },
+    {
+     "text": "Sprinkle in about a third of the flour, stirring with a wooden spoon, and cook 2 minutes until it thickens like porridge.",
+     "timerSec": 120
+    },
+    {
+     "text": "Add the remaining flour gradually, pressing and folding firmly against the side of the pot to break lumps, until stiff and pulling away from the sides, 5-8 minutes.",
+     "timerSec": 420
+    },
+    {
+     "text": "Lower the heat, flatten the ugali, turn it over and cook 3-4 minutes more to firm up and lose its raw taste.",
+     "timerSec": 210
+    },
+    {
+     "text": "Turn out onto a plate, shape into a dome with a wet spoon and serve hot with sukuma wiki or stew."
+    }
+   ],
+   "tips": [
+    "Add the flour slowly and press out lumps as you go.",
+    "A slight crust at the bottom of the pot is normal; soak it off afterwards."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F4EFE0",
+     "#E8DFC5"
+    ]
+   }
+  },
+  {
+   "id": "sukuma-wiki",
+   "title": "Sukuma Wiki",
+   "country": "KE",
+   "cuisine": "kenyan",
+   "course": "side",
+   "description": "Quick-braised collard greens with tomato and onion.",
+   "story": "Sukuma wiki means 'push the week' in Swahili, because these cheap, hardy greens stretch the household budget until payday. They are almost always served with ugali.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 15,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "quick",
+    "budget",
+    "healthy"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "collard_greens",
+     "qty": 6,
+     "unit": "cup",
+     "note": "thinly shredded (1 large bunch)"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "stock_cube",
+     "qty": 0.5,
+     "unit": "piece",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a wide pan over medium heat and cook the onion until soft and lightly golden, 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the tomatoes and chili and cook until soft, 4 minutes.",
+     "timerSec": 240
+    },
+    {
+     "text": "Add the shredded greens and salt (and crumbled stock cube if using), toss well, cover and cook 4-5 minutes until tender but still bright green.",
+     "timerSec": 270
+    },
+    {
+     "text": "Serve immediately with ugali."
+    }
+   ],
+   "tips": [
+    "Roll the leaves into a tight cigar and slice very thinly so they cook fast.",
+    "Add a handful of minced beef with the onions for a heartier dish."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#2F5A1E",
+     "#C9302C"
+    ]
+   }
+  },
+  {
+   "id": "nyama-choma",
+   "title": "Nyama Choma",
+   "country": "KE",
+   "cuisine": "kenyan",
+   "course": "main",
+   "description": "Slow-grilled goat or beef with simple seasoning, served with kachumbari salad.",
+   "story": "Nyama choma, 'roasted meat', is Kenya's social meal, ordered by the kilo at roadside grills and shared among friends on weekends. Goat is the classic choice.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 90,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "grill",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "everyday",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "mutton",
+     "qty": 1.5,
+     "unit": "kg",
+     "note": "goat ribs or leg on the bone, in large pieces"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "lemon_juice",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed",
+     "optional": true
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "diced",
+     "group": "Kachumbari"
+    },
+    {
+     "id": "red_onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "thinly sliced, soaked in salted water",
+     "group": "Kachumbari"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Kachumbari"
+    },
+    {
+     "id": "green_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Kachumbari"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 30,
+     "unit": "ml",
+     "group": "Kachumbari"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Kachumbari"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rub the meat with salt, pepper, lemon juice and garlic and leave 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Prepare a charcoal grill with medium heat, the coals well covered in grey ash."
+    },
+    {
+     "text": "Grill the meat high above the coals, turning every 10 minutes, until browned and cooked through, 75-90 minutes. Sprinkle with salted water occasionally to keep it moist.",
+     "timerSec": 4800
+    },
+    {
+     "text": "Meanwhile slice the onion, soak it in cold water for 10 minutes, drain it and mix with the tomatoes, coriander, chili, lime juice and salt to make kachumbari."
+    },
+    {
+     "text": "Chop the meat into bite-size pieces on a board and serve with kachumbari and ugali."
+    }
+   ],
+   "tips": [
+    "Low, slow heat keeps goat tender; high heat makes it tough.",
+    "Soaking the onion takes away its harsh bite."
+   ],
+   "art": {
+    "vessel": "board",
+    "colors": [
+     "#6B3A22",
+     "#C9302C",
+     "#4C7A2B"
+    ]
+   }
+  },
+  {
+   "id": "pilau-kenyan",
+   "title": "Kenyan Pilau",
+   "country": "KE",
+   "cuisine": "kenyan",
+   "course": "main",
+   "description": "Brown, aromatic spiced rice cooked with beef, cumin, cardamom and cloves.",
+   "story": "Pilau came to the Kenyan coast through centuries of Indian Ocean trade, and is now served at weddings and celebrations nationwide. Its colour comes from well-browned onions and whole spices.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "rice",
+    "festive",
+    "one-pot",
+    "high-protein"
+   ],
+   "seasons": [
+    "eid",
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 600,
+     "unit": "g",
+     "note": "cubed"
+    },
+    {
+     "id": "water",
+     "qty": 1.2,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "divided"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "ginger",
+     "qty": 1,
+     "unit": "tbsp",
+     "note": "grated"
+    },
+    {
+     "id": "cumin_seeds",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "green_cardamom",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "cloves",
+     "qty": 5,
+     "unit": "piece"
+    },
+    {
+     "id": "cinnamon_stick",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "black_peppercorns",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "basmati_rice",
+     "qty": 3,
+     "unit": "cup",
+     "note": "rinsed and soaked 20 minutes"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the beef in the water with 1 tsp salt until tender, about 45 minutes. Keep the broth (about 4.5 cups).",
+     "timerSec": 2700
+    },
+    {
+     "text": "Lightly crush the whole spices. Heat the oil and fry the onions until deep brown, 12 minutes.",
+     "timerSec": 720
+    },
+    {
+     "text": "Add the spices, garlic and ginger and fry 1 minute until fragrant, then add the beef and tomatoes and cook 5 minutes.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the drained rice and stir to coat, then pour in 4.5 cups hot broth and the remaining salt."
+    },
+    {
+     "text": "Bring to a boil, cover and cook on the lowest heat until the rice is tender, 20 minutes.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Rest 5 minutes, fluff and serve with kachumbari.",
+     "timerSec": 300
+    }
+   ],
+   "tips": [
+    "Brown the onions well: they give pilau its colour.",
+    "Ready-mixed pilau masala can replace the whole spices."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#8C5A2B",
+     "#C9A35A",
+     "#5A3A1E"
+    ]
+   }
+  },
+  {
+   "id": "mandazi",
+   "title": "Mandazi",
+   "country": "KE",
+   "cuisine": "kenyan",
+   "course": "breakfast",
+   "description": "Light, fluffy fried coconut and cardamom doughnuts.",
+   "story": "Mandazi, from the Swahili coast, are eaten for breakfast with chai across East Africa. Coconut milk and cardamom reflect the region's Indian Ocean ties.",
+   "servings": 8,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "breakfast",
+    "sweet",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "ramadan"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 3,
+     "unit": "cup"
+    },
+    {
+     "id": "sugar",
+     "qty": 0.33,
+     "unit": "cup"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 2,
+     "unit": "tsp"
+    },
+    {
+     "id": "cardamom_powder",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 0.25,
+     "unit": "tsp"
+    },
+    {
+     "id": "coconut_milk",
+     "qty": 240,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "optional": true
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "l",
+     "note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the flour, sugar, yeast, cardamom and salt. Add the warm coconut milk (and egg if using) and knead into a soft, smooth dough, 8 minutes.",
+     "timerSec": 480
+    },
+    {
+     "text": "Cover and let rise until doubled, about 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Roll the dough 1 cm thick and cut into triangles."
+    },
+    {
+     "text": "Heat the oil to 175°C and fry a few at a time, turning, until puffed and golden, 2-3 minutes.",
+     "timerSec": 150
+    },
+    {
+     "text": "Drain and serve warm with spiced tea."
+    }
+   ],
+   "tips": [
+    "They should puff up within seconds; if not, the oil is too cool.",
+    "Baking powder can replace the yeast for a quicker version."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#D9A441",
+     "#F3DFB0"
+    ]
+   }
+  },
+  {
+   "id": "githeri",
+   "title": "Githeri",
+   "country": "KE",
+   "cuisine": "kenyan",
+   "course": "main",
+   "description": "Hearty stew of maize and beans with tomato and onion.",
+   "story": "Githeri is a traditional Kikuyu dish of boiled maize and beans, now eaten across Kenya and a staple of school lunches.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 40,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "one-pot",
+    "budget",
+    "healthy",
+    "comfort"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "sweet_corn",
+     "qty": 2,
+     "unit": "cup",
+     "note": "dried maize, pre-boiled, or frozen kernels"
+    },
+    {
+     "id": "rajma",
+     "qty": 1,
+     "unit": "cup",
+     "note": "dried kidney or sugar beans, soaked overnight and boiled until tender"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "potato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "curry_powder",
+     "qty": 1,
+     "unit": "tsp",
+     "optional": true
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 480,
+     "unit": "ml"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.25,
+     "unit": "cup",
+     "note": "chopped"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fry the onion in the oil until soft, 5 minutes, then add garlic and curry powder for 1 minute.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the tomatoes and cook until saucy, 5 minutes.",
+     "timerSec": 300
+    },
+    {
+     "text": "Add the carrot, potatoes, maize, beans, salt and water, bring to a boil and simmer until the potatoes are tender, 20-25 minutes.",
+     "timerSec": 1350
+    },
+    {
+     "text": "Mash a few potato pieces to thicken, stir in the coriander and serve."
+    }
+   ],
+   "tips": [
+    "Traditional githeri uses dried maize boiled for 2-3 hours with the beans.",
+    "Add greens at the end for a complete meal."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#E3B23A",
+     "#8C2F2A",
+     "#4C7A2B"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,894 @@
+{
+ "cuisine": "hungarian",
+ "recipes": [
+  {
+   "id": "gulyas",
+   "title": "Gulyás (Hungarian Goulash Soup)",
+   "country": "HU",
+   "cuisine": "hungarian",
+   "course": "soup",
+   "description": "A brick-red paprika and beef soup with potatoes, peppers and tiny pinched noodles.",
+   "story": "Gulyás takes its name from the Hungarian cattle herdsmen who cooked it in kettles over open fires on the Great Plain. In Hungary it is a hearty soup rather than a thick stew.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 120,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "comfort",
+    "high-protein",
+    "soup"
+   ],
+   "seasons": [
+    "winter",
+    "autumn"
+   ],
+   "ingredients": [
+    {
+     "id": "beef",
+     "qty": 800,
+     "unit": "g",
+     "note": "shin or chuck, in 2 cm cubes"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "paprika",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "sweet Hungarian"
+    },
+    {
+     "id": "caraway_seeds",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "crushed"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "bhavnagri_chili",
+     "qty": 1,
+     "unit": "piece",
+     "note": "or a pale wax pepper, sliced"
+    },
+    {
+     "id": "carrot",
+     "qty": 2,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "parsnip",
+     "qty": 1,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "diced"
+    },
+    {
+     "id": "water",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "maida",
+     "qty": 80,
+     "unit": "g",
+     "group": "Csipetke"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece",
+     "group": "Csipetke"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch",
+     "group": "Csipetke"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a large heavy pot over medium heat and cook the onions slowly until soft and golden, about 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Take the pot off the heat, stir in the paprika, garlic and caraway, then immediately add the beef and stir to coat; paprika burns easily."
+    },
+    {
+     "text": "Return to medium heat and cook the beef in its own juices, stirring, for 10 minutes, adding a splash of water if it catches.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the tomato, chili and 1.5 litres of water, season with salt, cover and simmer gently for 1 hour.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Meanwhile knead the flour, egg and salt into a stiff dough, rest it, then pinch off tiny pea-sized pieces onto a floured plate."
+    },
+    {
+     "text": "Add the carrot, parsnip, potatoes and the rest of the water and simmer until the beef and vegetables are tender.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Drop in the csipetke and simmer until they float and are cooked through.",
+     "timerSec": 300
+    },
+    {
+     "text": "Season and serve hot with bread and fresh hot pepper on the side."
+    }
+   ],
+   "tips": [
+    "Use good, fresh Hungarian paprika; it gives both colour and flavour."
+   ],
+   "art": {
+    "vessel": "pot",
+    "colors": [
+     "#B8361E",
+     "#E07B39",
+     "#F3D9A4"
+    ]
+   }
+  },
+  {
+   "id": "csirkepaprikas-nokedli",
+   "title": "Chicken Paprikash with Nokedli",
+   "country": "HU",
+   "cuisine": "hungarian",
+   "course": "main",
+   "description": "Chicken simmered in a velvety paprika and sour cream sauce, served with soft little dumplings.",
+   "story": "Paprikás is one of Hungary's most loved home dishes, finished with sour cream to make a pale orange, silky sauce. It is almost always eaten with nokedli, small egg dumplings similar to spätzle.",
+   "servings": 4,
+   "prepMin": 20,
+   "cookMin": 50,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "high-protein",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday",
+    "winter"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_curry_cut",
+     "qty": 1200,
+     "unit": "g",
+     "note": "thighs and drumsticks, skin on"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "paprika",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "sweet Hungarian"
+    },
+    {
+     "id": "tomato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "chopped"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 1,
+     "unit": "piece",
+     "note": "pale green or yellow, chopped"
+    },
+    {
+     "id": "water",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "maida",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "maida",
+     "qty": 300,
+     "unit": "g",
+     "group": "Nokedli"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece",
+     "group": "Nokedli"
+    },
+    {
+     "id": "water",
+     "qty": 150,
+     "unit": "ml",
+     "group": "Nokedli"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Nokedli"
+    },
+    {
+     "id": "butter",
+     "qty": 20,
+     "unit": "g",
+     "group": "Nokedli"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a wide pot over medium heat and cook the onions until soft and golden, about 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Take off the heat, stir in the paprika, then add the chicken pieces and turn to coat."
+    },
+    {
+     "text": "Add the tomato, pepper, water and salt. Cover and simmer gently, turning the chicken once, until tender.",
+     "timerSec": 2400
+    },
+    {
+     "text": "For the nokedli, beat the flour, eggs, water and salt into a thick, sticky batter."
+    },
+    {
+     "text": "Bring a large pot of salted water to a boil and press or scrape the batter into it in small pieces. When they float, boil 1 minute, drain and toss with butter."
+    },
+    {
+     "text": "Whisk the sour cream with the flour, temper with a ladle of the hot sauce, then stir it into the pot. Simmer gently for 3 minutes until thickened, without boiling hard.",
+     "timerSec": 180
+    },
+    {
+     "text": "Serve the chicken and sauce over the nokedli with a cucumber salad."
+    }
+   ],
+   "tips": [
+    "Tempering the sour cream with hot sauce stops it splitting."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E0823A",
+     "#F6E5C4",
+     "#C4442A"
+    ]
+   }
+  },
+  {
+   "id": "langos",
+   "title": "Lángos",
+   "country": "HU",
+   "cuisine": "hungarian",
+   "course": "snack",
+   "description": "Puffy deep-fried flatbread rubbed with garlic and topped with sour cream and grated cheese.",
+   "story": "Lángos is Hungary's favourite market and beach snack, sold hot from stands at Lake Balaton and in city markets. The classic topping is garlic, sour cream and grated cheese.",
+   "servings": 6,
+   "prepMin": 20,
+   "cookMin": 20,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "street-food",
+    "fried",
+    "party"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "id": "dry_yeast",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "milk",
+     "qty": 300,
+     "unit": "ml",
+     "note": "lukewarm"
+    },
+    {
+     "id": "potato",
+     "qty": 1,
+     "unit": "piece",
+     "note": "boiled and mashed"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "l",
+     "note": "for frying"
+    },
+    {
+     "id": "garlic",
+     "qty": 4,
+     "unit": "piece",
+     "note": "crushed into 3 tbsp water with a pinch of salt",
+     "group": "Toppings"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 250,
+     "unit": "g",
+     "group": "Toppings"
+    },
+    {
+     "id": "gouda",
+     "qty": 150,
+     "unit": "g",
+     "note": "or other semi-hard cheese, finely grated",
+     "group": "Toppings"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Stir the yeast and sugar into the warm milk and leave 10 minutes until foamy.",
+     "timerSec": 600
+    },
+    {
+     "text": "Mix in the flour, mashed potato and salt and knead into a soft, slightly sticky dough. Cover and rise until doubled.",
+     "timerSec": 3600
+    },
+    {
+     "text": "Divide into 6 pieces and shape into balls on an oiled tray. Rest 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat the oil in a wide, deep pan to 180 C."
+    },
+    {
+     "text": "With oiled hands stretch each ball into a thin round about 20 cm across, leaving the edge slightly thicker."
+    },
+    {
+     "text": "Fry one at a time until puffed and golden, about 1 minute per side. Drain on paper.",
+     "timerSec": 120
+    },
+    {
+     "text": "Crush the garlic with a splash of water and brush it over, spread with sour cream and scatter generously with cheese. Eat hot."
+    }
+   ],
+   "tips": [
+    "Oiled hands rather than floured stop the dough burning in the oil."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#D9A441",
+     "#F7F1E1",
+     "#F2C14E"
+    ]
+   }
+  },
+  {
+   "id": "lecso",
+   "title": "Lecsó",
+   "country": "HU",
+   "cuisine": "hungarian",
+   "course": "main",
+   "description": "A summery stew of sweet peppers and tomatoes melted down with onion and paprika.",
+   "story": "Lecsó is made in Hungary at the height of summer when pale wax peppers and tomatoes are plentiful. It is eaten on its own with bread, stirred with eggs, or cooked with sliced sausage.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 35,
+   "difficulty": 1,
+   "spice": 1,
+   "tags": [
+    "one-pot",
+    "healthy",
+    "budget"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "yellow_bell_pepper",
+     "qty": 4,
+     "unit": "piece",
+     "note": "or pale wax peppers, in strips"
+    },
+    {
+     "id": "bell_pepper",
+     "qty": 2,
+     "unit": "piece",
+     "note": "in strips"
+    },
+    {
+     "id": "tomato",
+     "qty": 4,
+     "unit": "piece",
+     "note": "ripe, peeled and chopped"
+    },
+    {
+     "id": "onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 3,
+     "unit": "tbsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 2,
+     "unit": "tsp",
+     "note": "sweet"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "note": "beaten, to finish",
+     "optional": true
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oil in a wide pan over medium heat and soften the onions until translucent, about 6 minutes.",
+     "timerSec": 360
+    },
+    {
+     "text": "Add the peppers and cook, stirring, until they begin to soften.",
+     "timerSec": 600
+    },
+    {
+     "text": "Take the pan off the heat briefly, stir in the paprika, then add the tomatoes, sugar and salt."
+    },
+    {
+     "text": "Simmer uncovered until the peppers are soft and the tomatoes have melted into a thick sauce.",
+     "timerSec": 1200
+    },
+    {
+     "text": "If using eggs, pour them in, stir gently and cook until just set. Serve with crusty bread."
+    }
+   ],
+   "tips": [
+    "Add sliced smoked sausage with the peppers for a heartier meal."
+   ],
+   "art": {
+    "vessel": "pan",
+    "colors": [
+     "#F2C230",
+     "#D9472B",
+     "#6C9A3A"
+    ]
+   }
+  },
+  {
+   "id": "rakott-krumpli",
+   "title": "Rakott Krumpli (Layered Potatoes)",
+   "country": "HU",
+   "cuisine": "hungarian",
+   "course": "main",
+   "description": "Baked layers of potato, hard-boiled egg and smoked sausage bound with sour cream.",
+   "story": "Rakott krumpli, literally layered potatoes, is a thrifty Hungarian family casserole. Its rich combination of sour cream, eggs and smoked sausage makes it a filling one-dish meal.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 45,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "baked",
+    "comfort",
+    "budget"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 1200,
+     "unit": "g",
+     "note": "waxy, scrubbed"
+    },
+    {
+     "id": "egg",
+     "qty": 6,
+     "unit": "piece"
+    },
+    {
+     "id": "smoked_sausage",
+     "qty": 250,
+     "unit": "g",
+     "note": "thinly sliced"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "id": "milk",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "id": "paprika",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "to_taste"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 1,
+     "unit": "to_taste"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the potatoes in their skins until just tender, about 20 minutes, then peel and slice.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Hard-boil the eggs for 10 minutes, cool in cold water, peel and slice.",
+     "timerSec": 600
+    },
+    {
+     "text": "Heat the oven to 190 C and butter a baking dish."
+    },
+    {
+     "text": "Whisk the sour cream with the milk, salt and pepper."
+    },
+    {
+     "text": "Layer a third of the potatoes in the dish and season, then half the eggs and sausage and a few spoonfuls of the cream. Repeat, finishing with potatoes."
+    },
+    {
+     "text": "Pour the remaining cream over the top, dot with butter and dust with paprika."
+    },
+    {
+     "text": "Bake until bubbling and golden on top.",
+     "timerSec": 2400
+    }
+   ],
+   "tips": [
+    "Leave out the sausage for a vegetarian version and add more egg."
+   ],
+   "art": {
+    "vessel": "tray",
+    "colors": [
+     "#E9C98A",
+     "#B8452A",
+     "#F5EEDA"
+    ]
+   }
+  },
+  {
+   "id": "tokfozelek",
+   "title": "Tökfőzelék (Dill Squash Stew)",
+   "country": "HU",
+   "cuisine": "hungarian",
+   "course": "main",
+   "description": "Shredded summer squash gently stewed with dill and sour cream into a tangy, creamy dish.",
+   "story": "Főzelék is a uniquely Hungarian kind of thickened vegetable stew, eaten as a main dish in canteens and homes. The squash version is flavoured with plenty of dill and a dash of vinegar.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "healthy",
+    "budget",
+    "one-pot"
+   ],
+   "seasons": [
+    "summer",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "zucchini",
+     "qty": 1,
+     "unit": "kg",
+     "note": "or marrow, peeled and coarsely grated"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "id": "onion",
+     "qty": 1,
+     "unit": "piece",
+     "note": "finely chopped"
+    },
+    {
+     "id": "maida",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "paprika",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "water",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "dill",
+     "qty": 1,
+     "unit": "handful",
+     "note": "chopped"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "sour_cream",
+     "qty": 150,
+     "unit": "g"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Toss the grated squash with the salt and leave 15 minutes, then squeeze out some of the liquid.",
+     "timerSec": 900
+    },
+    {
+     "text": "Melt the butter in a pot over medium heat and soften the onion for 5 minutes."
+    },
+    {
+     "text": "Stir in the flour and cook 1 minute without browning, then take off the heat and stir in the paprika."
+    },
+    {
+     "text": "Add the squash and water, bring to a simmer and cook, stirring often, until soft.",
+     "timerSec": 600
+    },
+    {
+     "text": "Add the dill, vinegar and sugar, then stir in the sour cream and simmer 2 minutes until thick and creamy.",
+     "timerSec": 120
+    },
+    {
+     "text": "Taste for a balance of sour and sweet and serve with fried eggs or meatballs and bread."
+    }
+   ],
+   "tips": [
+    "Főzelék should be thick enough to hold its shape on a plate."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#D8E3A5",
+     "#F7F3E3",
+     "#6E9A3E"
+    ]
+   }
+  },
+  {
+   "id": "palacsinta",
+   "title": "Palacsinta",
+   "country": "HU",
+   "cuisine": "hungarian",
+   "course": "dessert",
+   "description": "Thin Hungarian crêpes rolled around apricot jam or sweet ground walnuts.",
+   "story": "Palacsinta are Hungary's thin pancakes, eaten as a sweet course after soup or as a snack. The Budapest restaurant classic, Gundel palacsinta, fills them with walnuts and covers them in chocolate sauce.",
+   "servings": 4,
+   "prepMin": 10,
+   "cookMin": 30,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "sweet",
+    "kid-friendly",
+    "quick"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "maida",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "id": "egg",
+     "qty": 2,
+     "unit": "piece"
+    },
+    {
+     "id": "milk",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "id": "soda_water",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "id": "sugar",
+     "qty": 1,
+     "unit": "tbsp"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "pinch"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "plus extra for the pan"
+    },
+    {
+     "id": "fruit_jam",
+     "qty": 8,
+     "unit": "tbsp",
+     "note": "apricot",
+     "group": "Fillings"
+    },
+    {
+     "id": "walnuts",
+     "qty": 80,
+     "unit": "g",
+     "note": "finely ground",
+     "group": "Fillings"
+    },
+    {
+     "id": "sugar",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "Fillings"
+    },
+    {
+     "id": "powdered_sugar",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "to dust",
+     "group": "Fillings"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Whisk the flour, eggs, milk, sugar and salt until smooth, then whisk in the soda water and oil. Rest 15 minutes.",
+     "timerSec": 900
+    },
+    {
+     "text": "Heat a 22 cm frying pan over medium-high heat and wipe with a little oil."
+    },
+    {
+     "text": "Pour in a small ladle of batter and swirl to coat the base thinly. Cook until the edges lift and the underside is speckled golden, about 1 minute, then flip for 30 seconds.",
+     "timerSec": 90
+    },
+    {
+     "text": "Stack the pancakes on a plate as you go."
+    },
+    {
+     "text": "Mix the ground walnuts with the sugar."
+    },
+    {
+     "text": "Spread half the pancakes with jam and sprinkle the rest with the walnut sugar, roll or fold into quarters and dust with powdered sugar."
+    }
+   ],
+   "tips": [
+    "Soda water makes the pancakes especially thin and lacy."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8C27A",
+     "#E58A2E",
+     "#7A4B2A"
+    ]
+   }
+  }
+ ]
+}

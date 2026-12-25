@@ -1,0 +1,851 @@
+{
+ "cuisine": "colombian",
+ "recipes": [
+  {
+   "id": "ajiaco-santafereno",
+   "title": "Ajiaco Santafereño",
+   "country": "CO",
+   "cuisine": "colombian",
+   "course": "soup",
+   "description": "A creamy Bogotá chicken soup thickened by three kinds of potato, with corn, capers, cream and avocado.",
+   "story": "Ajiaco is the signature dish of Bogotá, made with several Andean potato varieties that melt into the broth; it is traditionally flavoured with guascas, a local herb.",
+   "servings": 6,
+   "prepMin": 30,
+   "cookMin": 75,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "one-pot",
+    "soup"
+   ],
+   "seasons": [
+    "winter",
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "qty": 3,
+     "unit": "piece",
+     "note": "bone-in if possible"
+    },
+    {
+     "id": "chicken_stock",
+     "qty": 2,
+     "unit": "l"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "whole"
+    },
+    {
+     "id": "garlic",
+     "qty": 3,
+     "unit": "piece",
+     "note": "crushed"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 4,
+     "unit": "sprig"
+    },
+    {
+     "id": "potato",
+     "qty": 500,
+     "unit": "g",
+     "note": "floury, thinly sliced (falls apart)"
+    },
+    {
+     "id": "baby_potato",
+     "qty": 500,
+     "unit": "g",
+     "note": "yellow, halved"
+    },
+    {
+     "id": "sweet_potato",
+     "qty": 250,
+     "unit": "g",
+     "note": "small cubes, in place of papa criolla",
+     "optional": true
+    },
+    {
+     "id": "sweet_corn",
+     "qty": 3,
+     "unit": "piece",
+     "note": "ears, cut in thirds"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "black_pepper",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "heavy_cream",
+     "qty": 120,
+     "unit": "ml",
+     "group": "To serve"
+    },
+    {
+     "id": "capers",
+     "qty": 3,
+     "unit": "tbsp",
+     "group": "To serve"
+    },
+    {
+     "id": "avocado",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "To serve"
+    },
+    {
+     "id": "rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cooked",
+     "optional": true,
+     "group": "To serve"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the chicken in the stock with the spring onions, garlic and cilantro for 30 minutes until cooked. Lift out the chicken and shred it; discard the aromatics.",
+     "timerSec": 1800
+    },
+    {
+     "text": "Add the sliced floury potatoes to the broth and simmer 20 minutes until they begin to break down.",
+     "timerSec": 1200
+    },
+    {
+     "text": "Add the yellow potatoes, sweet potato if using and corn and simmer 25 minutes more, stirring often, until the floury potatoes have dissolved and thickened the soup.",
+     "timerSec": 1500
+    },
+    {
+     "text": "Return the shredded chicken, season with salt and pepper and heat through."
+    },
+    {
+     "text": "Ladle into bowls with a piece of corn in each. Serve with the cooked rice, and put cream, capers and avocado on the table for everyone to add."
+    }
+   ],
+   "tips": [
+    "If you can find dried guascas, stir in 2 tbsp for the last 10 minutes; it is the authentic flavour.",
+    "Mash a few potatoes against the pot if the soup is not thick enough."
+   ],
+   "art": {
+    "vessel": "bowl",
+    "colors": [
+     "#F2D16B",
+     "#E8E1C8",
+     "#6BA34A"
+    ]
+   }
+  },
+  {
+   "id": "bandeja-paisa",
+   "title": "Bandeja Paisa",
+   "country": "CO",
+   "cuisine": "colombian",
+   "course": "main",
+   "description": "A generous platter of red beans, rice, ground beef, crisp pork belly, chorizo, fried egg, plantain, avocado and arepa.",
+   "story": "Bandeja paisa comes from the Antioquia region, home of the paisas; the huge platter reflects the hearty food that fuelled farm and mule-train workers.",
+   "servings": 4,
+   "prepMin": 40,
+   "cookMin": 150,
+   "difficulty": 3,
+   "spice": 0,
+   "tags": [
+    "comfort",
+    "high-protein",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "rajma",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "dried red beans, soaked overnight",
+     "group": "Beans"
+    },
+    {
+     "id": "water",
+     "qty": 1.5,
+     "unit": "l",
+     "group": "Beans"
+    },
+    {
+     "id": "carrot",
+     "qty": 1,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Beans"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "grated",
+     "group": "Beans"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Beans"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Beans"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Beans"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Beans"
+    },
+    {
+     "id": "pork_belly",
+     "qty": 500,
+     "unit": "g",
+     "note": "skin on, in 4 strips",
+     "group": "Platter"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 400,
+     "unit": "g",
+     "group": "Platter"
+    },
+    {
+     "id": "onion",
+     "qty": 0.5,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Platter"
+    },
+    {
+     "id": "chorizo",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Platter"
+    },
+    {
+     "id": "rice",
+     "qty": 2,
+     "unit": "cup",
+     "note": "cooked",
+     "group": "Platter"
+    },
+    {
+     "id": "egg",
+     "qty": 4,
+     "unit": "piece",
+     "group": "Platter"
+    },
+    {
+     "id": "plantain",
+     "qty": 2,
+     "unit": "piece",
+     "note": "ripe, sliced lengthwise",
+     "group": "Platter"
+    },
+    {
+     "id": "avocado",
+     "qty": 2,
+     "unit": "piece",
+     "note": "sliced",
+     "group": "Platter"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 120,
+     "unit": "ml",
+     "group": "Platter"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "note": "for meats",
+     "group": "Platter"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer the soaked beans in the water for 1½–2 hours until tender, adding water as needed.",
+     "timerSec": 6300
+    },
+    {
+     "text": "Fry the carrot, tomato, spring onion, garlic and cumin in 1 tbsp oil for 8 minutes to make a hogao, then stir into the beans with the salt and simmer 20 minutes until creamy.",
+     "timerSec": 1680
+    },
+    {
+     "text": "Rub the pork belly with salt and simmer in water 30 minutes. Drain, then fry skin side down in a covered pan with a little oil, turning, for 20–25 minutes until the skin puffs into crisp chicharrón.",
+     "timerSec": 3300
+    },
+    {
+     "text": "Fry the beef mince with the onion and a pinch of salt 8 minutes until fine, dry and browned.",
+     "timerSec": 480
+    },
+    {
+     "text": "Fry the chorizos 10 minutes until browned, and the plantain slices 3 minutes per side until caramelised.",
+     "timerSec": 780
+    },
+    {
+     "text": "Fry the eggs sunny side up 3 minutes.",
+     "timerSec": 180
+    },
+    {
+     "text": "Arrange on large plates: rice, a bowl of beans, minced beef, chicharrón, chorizo, plantain, avocado and a fried egg on top. Serve with arepas."
+    }
+   ],
+   "tips": [
+    "Cook the beans a day ahead to make the meal manageable.",
+    "Prick the pork skin and keep a lid handy: chicharrón spits when frying."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#7A2E22",
+     "#F3EEDC",
+     "#E8B24A"
+    ]
+   }
+  },
+  {
+   "id": "arepas-de-queso",
+   "title": "Arepas de Queso",
+   "country": "CO",
+   "cuisine": "colombian",
+   "course": "breakfast",
+   "description": "Golden griddled corn cakes with melted cheese inside, brushed with butter.",
+   "story": "Arepas have been made from corn since pre-Columbian times and are eaten daily across Colombia, especially at breakfast.",
+   "servings": 6,
+   "prepMin": 15,
+   "cookMin": 20,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "breakfast",
+    "quick",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "masarepa",
+     "qty": 2,
+     "unit": "cup",
+     "note": "white pre-cooked corn flour"
+    },
+    {
+     "id": "water",
+     "qty": 360,
+     "unit": "ml",
+     "note": "warm"
+    },
+    {
+     "id": "salt",
+     "qty": 0.75,
+     "unit": "tsp"
+    },
+    {
+     "id": "butter",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "melted, plus extra to serve"
+    },
+    {
+     "id": "mozzarella",
+     "qty": 1,
+     "unit": "cup",
+     "note": "grated"
+    },
+    {
+     "id": "queso_fresco",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "crumbled"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the masarepa and salt, then pour in the warm water and melted butter and knead 2–3 minutes until smooth and soft."
+    },
+    {
+     "text": "Rest the dough 5 minutes; it should not crack at the edges when pressed. Add a splash of water if it does.",
+     "timerSec": 300
+    },
+    {
+     "text": "Knead in both cheeses and shape into 6 balls, then flatten into discs about 1.5 cm thick."
+    },
+    {
+     "text": "Heat a griddle or non-stick pan over medium heat and brush lightly with butter."
+    },
+    {
+     "text": "Cook the arepas 6–8 minutes per side until golden spots form and they sound hollow when tapped.",
+     "timerSec": 840
+    },
+    {
+     "text": "Brush with butter and serve warm, plain or with hot chocolate and eggs."
+    }
+   ],
+   "tips": [
+    "Low, steady heat cooks the inside without burning the crust.",
+    "Split and fill with more cheese for an arepa rellena."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#F6E3A1",
+     "#E3B24A",
+     "#F6EBD2"
+    ]
+   }
+  },
+  {
+   "id": "patacones",
+   "title": "Patacones with Hogao",
+   "country": "CO",
+   "cuisine": "colombian",
+   "course": "snack",
+   "description": "Twice-fried smashed green plantains, crisp and salty, topped with a warm tomato and spring onion sauce.",
+   "story": "Patacones are eaten all over Colombia, especially on the Caribbean and Pacific coasts, as a side or snack; hogao is the country's everyday tomato sauce.",
+   "servings": 4,
+   "prepMin": 15,
+   "cookMin": 25,
+   "difficulty": 1,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "street-food",
+    "budget"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "raw_banana",
+     "qty": 3,
+     "unit": "piece",
+     "note": "green plantains"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 500,
+     "unit": "ml",
+     "note": "for frying"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Hogao"
+    },
+    {
+     "id": "tomato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "grated or finely chopped",
+     "group": "Hogao"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 4,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Hogao"
+    },
+    {
+     "id": "garlic",
+     "qty": 1,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Hogao"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.25,
+     "unit": "tsp",
+     "group": "Hogao"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Hogao"
+    }
+   ],
+   "steps": [
+    {
+     "text": "For the hogao, cook the spring onion and garlic in the oil 3 minutes over medium heat, then add tomatoes, cumin and salt and simmer 12 minutes until jammy.",
+     "timerSec": 900
+    },
+    {
+     "text": "Peel the plantains by cutting off the ends, slitting the skin lengthwise and prying it off. Cut into 4 cm pieces."
+    },
+    {
+     "text": "Heat the oil to 160°C and fry the plantain pieces 4–5 minutes until pale gold and tender but not crisp. Drain.",
+     "timerSec": 270
+    },
+    {
+     "text": "Place each piece between sheets of baking paper and smash with a flat-bottomed pan or tostonera to 1 cm thick."
+    },
+    {
+     "text": "Raise the oil to 185°C and fry the flattened rounds 2–3 minutes until golden and crisp.",
+     "timerSec": 150
+    },
+    {
+     "text": "Drain, salt immediately and serve hot topped with hogao."
+    }
+   ],
+   "tips": [
+    "Dipping smashed plantains briefly in salted water before the second fry makes them extra crisp.",
+    "Guacamole or hogao with cheese are also popular toppings."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E3B24A",
+     "#C2452D",
+     "#6BA34A"
+    ]
+   }
+  },
+  {
+   "id": "empanadas-colombianas",
+   "title": "Colombian Empanadas",
+   "country": "CO",
+   "cuisine": "colombian",
+   "course": "snack",
+   "description": "Crispy yellow-corn turnovers stuffed with potato and beef, served with tangy ají.",
+   "story": "Colombian empanadas use a corn dough instead of wheat and are a beloved street food; they are always served with ají, a fresh, sour chile sauce.",
+   "servings": 16,
+   "prepMin": 60,
+   "cookMin": 45,
+   "difficulty": 2,
+   "spice": 1,
+   "tags": [
+    "fried",
+    "street-food",
+    "party"
+   ],
+   "seasons": [
+    "everyday"
+   ],
+   "ingredients": [
+    {
+     "id": "potato",
+     "qty": 3,
+     "unit": "piece",
+     "note": "peeled, cubed",
+     "group": "Filling"
+    },
+    {
+     "id": "beef_mince",
+     "qty": 300,
+     "unit": "g",
+     "group": "Filling"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Filling"
+    },
+    {
+     "id": "tomato",
+     "qty": 2,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 3,
+     "unit": "piece",
+     "note": "chopped",
+     "group": "Filling"
+    },
+    {
+     "id": "garlic",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Filling"
+    },
+    {
+     "id": "cumin_powder",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "annatto_seeds",
+     "qty": 0.5,
+     "unit": "tsp",
+     "note": "ground, for colour",
+     "group": "Filling"
+    },
+    {
+     "id": "salt",
+     "qty": 1.5,
+     "unit": "tsp",
+     "group": "Filling"
+    },
+    {
+     "id": "masarepa",
+     "qty": 2,
+     "unit": "cup",
+     "note": "yellow pre-cooked corn flour",
+     "group": "Dough"
+    },
+    {
+     "id": "water",
+     "qty": 480,
+     "unit": "ml",
+     "note": "warm",
+     "group": "Dough"
+    },
+    {
+     "id": "salt",
+     "qty": 1,
+     "unit": "tsp",
+     "group": "Dough"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 750,
+     "unit": "ml",
+     "note": "for frying",
+     "group": "Dough"
+    },
+    {
+     "id": "coriander_leaves",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "chopped",
+     "group": "Ají"
+    },
+    {
+     "id": "spring_onion",
+     "qty": 2,
+     "unit": "piece",
+     "note": "finely chopped",
+     "group": "Ají"
+    },
+    {
+     "id": "green_chili",
+     "qty": 2,
+     "unit": "piece",
+     "note": "minced",
+     "group": "Ají"
+    },
+    {
+     "id": "white_vinegar",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Ají"
+    },
+    {
+     "id": "water",
+     "qty": 60,
+     "unit": "ml",
+     "group": "Ají"
+    },
+    {
+     "id": "lime_juice",
+     "qty": 15,
+     "unit": "ml",
+     "group": "Ají"
+    },
+    {
+     "id": "salt",
+     "qty": 0.5,
+     "unit": "tsp",
+     "group": "Ají"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix all the ají ingredients and let stand at least 30 minutes."
+    },
+    {
+     "text": "Boil the potatoes 15 minutes until tender, drain and roughly mash.",
+     "timerSec": 900
+    },
+    {
+     "text": "Fry the spring onion, tomato and garlic in the oil 5 minutes, add the beef, cumin, annatto and salt and cook 10 minutes until browned. Fold into the potatoes and cool.",
+     "timerSec": 900
+    },
+    {
+     "text": "Mix the masarepa and salt with the warm water and knead to a soft, smooth dough. Rest 10 minutes.",
+     "timerSec": 600
+    },
+    {
+     "text": "Place a walnut-sized ball of dough between two sheets of plastic and press into a thin 12 cm circle."
+    },
+    {
+     "text": "Spoon filling onto one side, use the plastic to fold the dough over into a half-moon and seal by pressing with a round cutter or the rim of a bowl."
+    },
+    {
+     "text": "Heat the oil to 180°C and fry the empanadas in batches 3–4 minutes, turning, until deep golden and crisp.",
+     "timerSec": 210
+    },
+    {
+     "text": "Drain and serve hot with the ají."
+    }
+   ],
+   "tips": [
+    "Rolling between plastic sheets keeps the soft dough from tearing.",
+    "Shaped empanadas freeze well before frying."
+   ],
+   "art": {
+    "vessel": "plate",
+    "colors": [
+     "#E8A33B",
+     "#C2452D",
+     "#4F8F3A"
+    ]
+   }
+  },
+  {
+   "id": "bunuelos-colombianos",
+   "title": "Colombian Buñuelos",
+   "country": "CO",
+   "cuisine": "colombian",
+   "course": "snack",
+   "description": "Golden, puffy fried cheese balls with a crisp shell and soft, tangy centre.",
+   "story": "Buñuelos are the iconic food of the Colombian Christmas season, eaten with natilla during the novenas, the nine evenings of prayer and gatherings before Christmas.",
+   "servings": 20,
+   "prepMin": 20,
+   "cookMin": 25,
+   "difficulty": 2,
+   "spice": 0,
+   "tags": [
+    "fried",
+    "festive",
+    "party",
+    "kid-friendly"
+   ],
+   "seasons": [
+    "christmas"
+   ],
+   "ingredients": [
+    {
+     "id": "queso_fresco",
+     "qty": 1.5,
+     "unit": "cup",
+     "note": "finely crumbled"
+    },
+    {
+     "id": "feta",
+     "qty": 0.5,
+     "unit": "cup",
+     "note": "finely crumbled, for saltiness"
+    },
+    {
+     "id": "cornstarch",
+     "qty": 0.75,
+     "unit": "cup"
+    },
+    {
+     "id": "tapioca_starch",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "sugar",
+     "qty": 2,
+     "unit": "tbsp"
+    },
+    {
+     "id": "baking_powder",
+     "qty": 0.5,
+     "unit": "tsp"
+    },
+    {
+     "id": "egg",
+     "qty": 1,
+     "unit": "piece"
+    },
+    {
+     "id": "milk",
+     "qty": 2,
+     "unit": "tbsp",
+     "note": "as needed"
+    },
+    {
+     "id": "vegetable_oil",
+     "qty": 1,
+     "unit": "l",
+     "note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mash the cheeses with your fingers until very fine and almost paste-like."
+    },
+    {
+     "text": "Add the cornstarch, tapioca starch, sugar and baking powder and mix well."
+    },
+    {
+     "text": "Add the egg and knead to a soft, smooth dough that doesn't crack; add milk a teaspoon at a time if it is dry."
+    },
+    {
+     "text": "Roll into balls about 4 cm wide, making them perfectly smooth so they don't burst."
+    },
+    {
+     "text": "Heat the oil to only 150–160°C; it should not be too hot."
+    },
+    {
+     "text": "Drop in the balls; they will sink and then rise and roll over by themselves. Fry 8–10 minutes until puffed and deep golden.",
+     "timerSec": 540
+    },
+    {
+     "text": "Drain on paper towels and serve warm."
+    }
+   ],
+   "tips": [
+    "Oil that is too hot browns them before they puff, and they may crack.",
+    "Queso costeño is traditional; the queso fresco and feta mix mimics its salty tang."
+   ],
+   "art": {
+    "vessel": "basket",
+    "colors": [
+     "#D9A441",
+     "#E8C47A",
+     "#8B5A2B"
+    ]
+   }
+  }
+ ]
+}
