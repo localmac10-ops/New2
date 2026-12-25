@@ -71,6 +71,8 @@ android {
     }
     testOptions {
         unitTests.isIncludeAndroidResources = true
+        // The UI tests start the whole app several times in one process, about 100 MB each; the default is 512 MB.
+        unitTests.all { it.maxHeapSize = "2g" }
     }
     packaging {
         resources.excludes += "/META-INF/{AL2.0,LGPL2.1}"

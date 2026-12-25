@@ -61,7 +61,7 @@ class ScreenTourTest {
         if (exists("Welcome to Recipe Atlas")) {
             shot("01-onboarding")
             tap("Vegetarian")
-            tap("Let's cook")
+            rule.onNode(hasText("Let's cook")).performScrollTo().performClick() // below the fold on a phone
         }
 
         waitFor("Explore")
